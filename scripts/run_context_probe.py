@@ -1,4 +1,5 @@
 """Probe conditional information beyond query endpoints on fresh ATLAS development proteins."""
+import argparse
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -8,6 +9,7 @@ import tomllib
 import numpy as np
 
 from prism.context import partial_scores
+from prism.context_gate import ResidualForecast, choose_context, proposed_residues
 from prism.data import atom_metadata, inspect_atlas
 from prism.geometry import residue_centers
 from prism.splits import purged_ranges
@@ -67,7 +69,35 @@ def scores_for_task(train, val, static, pair, horizon, config):
     return rows
 
 
+def gated_comparison(train, val, static, pair, horizon, config, gate):
+    h = config["history"]
+    per_replica = [trajectories(x, pair, h, horizon) for x in train]
+    fit = tuple(np.concatenate(parts) for parts in zip(*per_replica, strict=True))
+    x, f, y = fit
+    z, features, future = trajectories(val, pair, h, horizon)
+    eligible = np.setdiff1d(np.arange(len(static)), pair)
+    distances = np.linalg.norm(static[:, None] - static[list(pair)], axis=-1).min(axis=1)
+    k, ridge = gate["selected_residues"], gate["ridge"]
+    (name, strength), core, candidates = choose_context(
+        per_replica, eligible, distances, k, gate["strengths"], ridge, gate["minimum_relative_gain"])
+    kept = proposed_residues(fit, eligible, distances, k, name) if strength else np.array([], dtype=int)
+    scale = max(float(y.std()), 1e-6)
+    if strength:
+        model = ResidualForecast.fit(x, f, y, kept, strength, ridge)
+        prediction = model.predict(z, features)
+        error = float(np.mean(((future - prediction) / scale)**2))
+    else:
+        error = heldout_loss(x, y, z, future, ridge)
+    return dict(arm="gated_context", proposal=name, strength=strength, residues=kept.tolist(),
+                input_dimensions=h + 2*len(kept), normalized_mse=error, validation_targets=len(future),
+                inner_core_mse=core, inner_candidates={f"{name}_{s}": value for (name, s), value in candidates.items()})
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--gated", action="store_true")
+    args = parser.parse_args()
+    gate = tomllib.loads(Path("configs/q2_context_gate.toml").read_text()) if args.gated else None
     cfg = tomllib.loads(Path("configs/q2_context_probe.toml").read_text())
     local = tomllib.loads(Path("configs/local.toml").read_text())
     cohort_path = Path("data/splits/atlas_phase2_cohort.json")
@@ -80,7 +110,8 @@ def main():
     data = dict(protocol="Fresh development fold only. R1/R2 fit; purged R1 suffix scores",
                 config=cfg, code_commit=commit, cohort_sha256=sha256(cohort_path.read_bytes()).hexdigest(),
                 task_sha256=sha256(tasks_path.read_bytes()).hexdigest(), systems=[])
-    out = Path("results/Q2_context_probe_development.json")
+    data["gate"] = gate
+    out = Path("results/Q2_context_gate_development.json" if gate else "results/Q2_context_probe_development.json")
     if cfg["partitions_selector"] != ["train"]:
         raise ValueError("this diagnostic only accepts the development fold")
     for item in cohort:
@@ -107,8 +138,10 @@ def main():
                 continue
             pair, = task["pairs"]
             for horizon in cfg["horizons_steps"]:
-                rows.extend(dict(task=task["name"], pair=pair, horizon_steps=horizon, **row)
-                            for row in scores_for_task(training, heldout, static, pair, horizon, cfg))
+                scores = scores_for_task(training, heldout, static, pair, horizon, cfg)
+                if gate:
+                    scores.append(gated_comparison(training, heldout, static, pair, horizon, cfg, gate))
+                rows.extend(dict(task=task["name"], pair=pair, horizon_steps=horizon, **row) for row in scores)
         print(system, len(rows), flush=True)
         data["systems"].append(dict(system=system, rows=rows, native_stride=stride, dt_ns=r1.dt_ns * stride,
                                     fit_subsampled_bounds=[0, f_stop], evaluation_bounds=list(val),

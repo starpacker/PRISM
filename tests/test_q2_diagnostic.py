@@ -65,3 +65,21 @@ def test_exponential_memory_is_causal_and_fixed_size():
     assert model.cached_scalars == 18
     with pytest.raises(ValueError, match="exactly"):
         model.generate(path[:9], 4, 2, 3)
+
+
+def test_context_gate_rejects_constant_features_and_keeps_repeated_signal():
+    from prism.context_gate import choose_context
+
+    rng = np.random.default_rng(967)
+    replicas = []
+    for _ in range(2):
+        control, signal = rng.normal(size=(2, 200))
+        f = np.zeros((200, 4, 2))
+        f[:, 2, 0] = signal
+        replicas.append((control[:, None], f, 2 * control + 2 * signal))
+    options = (np.arange(4), np.arange(4), 1, (.5, 1.), .1, .02)
+    selected, *_ = choose_context(replicas, *options)
+    assert selected[0] == "residual"
+    flat = [(x, np.zeros_like(f), y) for x, f, y in replicas]
+    selected, *_ = choose_context(flat, *options)
+    assert selected == ("core", 0.)
