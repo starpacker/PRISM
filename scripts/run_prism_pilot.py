@@ -7,6 +7,7 @@ from pathlib import Path
 import subprocess
 import tomllib
 
+import joblib
 import numpy as np
 from sklearn.ensemble import RandomForestRegressor
 
@@ -124,7 +125,7 @@ def main():
     hmax = max(cfg["histories"])
     block = hmax + max(cfg["horizons_steps"])
     val_starts = np.arange(cfg["validation_starts"]) * block + hmax - 1
-    measurements, design, risks, closure_labels = [], [], [], []
+    measurements, design, risks, closure_labels, probe_labels = [], [], [], [], []
     for system in systems:
         if system.split != "train":
             continue
@@ -171,10 +172,17 @@ def main():
                         design.append(features(c, t, system.reference, dt))
                         risks.append(risk)
                         closure_labels.append(max(0, gap))
+                        probe_labels.append(probes[key][c.history])
     forest_settings = dict(n_estimators=m3["selector_trees"], min_samples_leaf=m3["minimum_leaf"],
                            random_state=m3["seed"], n_jobs=1)
     path_model = RandomForestRegressor(**forest_settings).fit(design, risks)
     closure_model = RandomForestRegressor(**forest_settings).fit(design, closure_labels)
+    probe_model = RandomForestRegressor(**forest_settings).fit(design, probe_labels)
+    checkpoint = Path("runs/M3_prism_atlas/selector.joblib")
+    checkpoint.parent.mkdir(parents=True, exist_ok=True)
+    joblib.dump({"path": path_model, "closure": closure_model, "probe": probe_model,
+                 "transition_weights": weights, "noise": noise, "slopes": slopes,
+                 "commit": commit, "config": m3, "pilot_config": cfg}, checkpoint)
     results = []
     examples = {}
     for system in systems:
@@ -191,13 +199,17 @@ def main():
             closure = np.stack([closure_model.predict(x) for x in feature_rows])
             preference = base + m3["closure_weight"] * closure
             common = base.mean(axis=0)
+            predictive_probe = np.stack([probe_model.predict(x) for x in feature_rows])
             for cap in m3["max_coordinate_scalars"]:
                 budget = Budget(max(cfg["beads"]), hmax, cap)
                 for index, task in enumerate(system.tasks):
                     for method in ("joint", "fixed", "universal", "space_only", "time_only",
-                                   "space_then_time", "time_then_space", "no_closure"):
+                                   "space_then_time", "time_then_space", "no_closure", "no_rollout_loss"):
                         if method == "no_closure":
                             choice = choose(bank, base[index], budget, "joint", common)
+                        elif method == "no_rollout_loss":
+                            choice = choose(bank, predictive_probe[index] + m3["closure_weight"] * closure[index],
+                                            budget, "joint", common)
                         else:
                             choice = choose(bank, preference[index], budget, method, common)
                         assert budget.allows(bank[choice].mapping.K, bank[choice].history)
@@ -225,6 +237,7 @@ def main():
                                 predicted_risk=predicted, eval_seconds=elapsed, **stats[task][horizon]))
     dump(Path("results/M3_prism_atlas.json"), {
         "git_commit": commit, "config": m3, "pilot_config": cfg, "device": "CPU", "precision": "float64",
+        "checkpoint": str(checkpoint), "checkpoint_sha256": sha256(checkpoint.read_bytes()).hexdigest(),
         "manifest_sha256": sha256(manifest.read_bytes()).hexdigest(),
         "split_sha256": sha256(split_path.read_bytes()).hexdigest(),
         "training_systems": [s.key for s in systems if s.split == "train"],
