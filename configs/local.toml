@@ -1,0 +1,17 @@
+[paths]
+atlas = "/liuyutian/protein_jepa/datasets/ATLAS"
+mdcath = "/liuyutian/protein_jepa/datasets/mdCATH/repo/data"
+
+[smoke]
+seed = 20261125
+per_dataset = 12
+atlas_stride = 10
+mdcath_temperature_k = 320
+contact_threshold_nm = 0.8
+min_sequence_separation = 4
+max_history = 16
+max_horizon_frames = 100
+
+[groups]
+identity = 0.30
+coverage = 0.75
