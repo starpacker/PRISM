@@ -1,0 +1,20 @@
+{
+  "status": "generated",
+  "scope": "native ATLAS local single-anchor smoke",
+  "system": "1btk_A",
+  "checkpoint_sha256": "bc90c66e7539f52c9d0514aeddd96c552061150a1eef3b10c120bc3aaff08015",
+  "upstream_commit": "81482a403b91c5a8437046da1d8d321ba97089cc",
+  "entry_sha256": "51a762521c7490757ac6d0cda439448dc2de6a64c3afffbd55357e6485dd286b",
+  "prism_commit": "a702a5defaf816935c758a47c67d3d065077b26d",
+  "anchor_sha256": "35933036b1e5ce8dc1b6455d265473da98b739909875a4ebd860d7116e1c0cea",
+  "output_sha256": "dd9b2cc9e026657a31750e00c51374d380c44b173e42c8e9ef61810208e88e6e",
+  "frames": 3,
+  "atoms": 1400,
+  "elapsed_seconds": 74.67909059114754,
+  "native_dt_ns": 0.4,
+  "seed": 20261125,
+  "gpu": "NVIDIA A800-SXM4-80GB",
+  "peak_allocated_bytes": 279667712,
+  "network": "denied in Python process",
+  "training_overlap": "not audited for PRISM"
+}
