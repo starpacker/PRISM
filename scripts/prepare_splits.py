@@ -51,7 +51,7 @@ def main():
               for (d, s), (_, err) in zip(keys, records, strict=True) if err]
     accepted = [(key, seq) for key, (seq, err) in zip(keys, records, strict=True) if not err]
     params = config["groups"]
-    binary = config["e0"]["mmseqs"]
+    binary = params["mmseqs"]
     index = {f"seq{i}": key for i, (key, _) in enumerate(accepted)}
     fasta = "".join(f">seq{i}\n{seq}\n" for i, (_, seq) in enumerate(accepted))
     with TemporaryDirectory(prefix="prism-mmseqs-") as scratch:
