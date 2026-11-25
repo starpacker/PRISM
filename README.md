@@ -18,3 +18,17 @@ OPENBLAS_NUM_THREADS=1 python -m scripts.run_atlas_pilot
 ```
 
 运行审计脚本会更新结果文件。可给 `scripts.audit_data` 传 `--out` 在临时路径验证目录。归档结果的 Git 版本和清单哈希保存在结果文件内。外部模型 smoke 需要指定已有本地资源，报告中记录相应版本。
+
+## 证据核验和 PRISM 部署
+
+```bash
+OPENBLAS_NUM_THREADS=1 python -m scripts.run_prism_pilot
+OPENBLAS_NUM_THREADS=1 python -m scripts.analyze_atlas
+OPENBLAS_NUM_THREADS=1 python -m scripts.check_evidence
+```
+
+全库分组的缓存可选。要复现本次采用的本地 canonical 序列，向 `scripts.prepare_splits` 传 `--mdcath-index` 指向本地审计 FASTA 和元数据目录，指定 `--out data/splits/global_canonical.json`。冻结版本见该 JSON 的 Git 引用。整个项目可从初始审计到候选实验逐一复核。先前工作版本的原始结果保留了与当时运行一致的清单和 Git 引用。
+
+`python -m scripts.prism_rollout --help` 显示部署接口。环境需读取本地 checkpoint 和模型配置。输入为匹配蛋白原子顺序的 nm 坐标 NPY。Observed-history 使用选中的最后 H 帧，cold-start 使用最后一帧。任务可以使用注册名，或提供包含 operator 与零基残基 pair 的 JSON。结果保存粗粒化坐标、物理时间、当前帧几何读出、哈希和实测开销。
+
+M3 先导 checkpoint 只在 ATLAS 300 K、0.1 ns 网格上训练。部署所支持的预测时长为 1 和 5 ns。

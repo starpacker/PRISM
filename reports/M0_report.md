@@ -18,5 +18,11 @@
 
 - 机器可读 manifest 为 `data/manifests/smoke.jsonl`，与 `data/manifests/data_manifest.parquet` 的 96 行 roundtrip 已核对。文件标识使用大小和三个 64 KiB 样本块的 SHA-256。该指纹覆盖抽样范围。原始数据存储仍为只读。
 - `results/M0_reference_samples.json` 含任务定义、帧编号、时间与参考值。`results/M0_e0.json` 含实际初态和未来评测索引、生成任务路径、指标和运行配置。
-- 全库 MMseqs2 联合分组已启动。取样核对覆盖所读取坐标。全库稀有损坏、不同大小 domain 的家族关联和 CATH superfamily 尚需审计。
+- 取样核对覆盖所读取坐标。全库分组结果与限制列于本报告末尾。
 - E0 使用原数据集提供的拟合坐标，保留其配准处理限制。初步 CPU 基线的耗时仅覆盖相应函数调用。M2/M3 比较仍需端到端成本、基线公平性与更完整的失败诊断。
+
+## 全库切分完成记录
+
+原始目录共有 6,787 个系统。最终合并了 5,298 条已核验本地拓扑序列与实际读取的剩余拓扑，通过原始 PDB/PSF 的插入码恢复两条缓存外的 mdCATH 记录。MMseqs2 以 30% identity 和 75% 双向覆盖找到 707 条非自身命中边。按这些边及共同 PDB ID 取连通分量，形成 5,862 个组，零排除。审计确认同组及同 PDB ID 条目均未跨全库切分，工程子集的 train/validation/test 在全库分组复核下仍互斥。全库组成见 `data/splits/global_canonical.json`。该方法约束已检出的序列同源关系，未检验全部远缘结构相似性。
+
+ConfRover 已复用官方 forward 示例和本地缓存，在 A800 上生成两帧 1.2 ns 网格轨迹，1,079 个重原子。未评为与 PRISM 的匹配比较。mdCATH 的全温度生产文件未逐帧扫描。输入文件完整性结论限于全库拓扑可用及 96 条实际抽样 replica 可用。

@@ -1,10 +1,12 @@
 # PRISM 项目状态
 
-| 阶段 | 实证状态 | 剩余工作 |
-| --- | --- | --- |
-| M0 | 96 条真实 replica 抽样通过；工程子集切分、Parquet、Q1–Q3、E0 独立 rollout 与 MDGen smoke 有记录 | 全库 MMseqs2、BioEmu2 实测运行中，家族覆盖和基线验收仍需核对 |
-| M1 | 30,240 个解析候选风险与 Monte Carlo、PCA/TICA/VAMP 评估已保存 | 非线性复跑进行中，SPIB 和联合/成本分析待验证 |
-| M2 | 已冻结训练与 replica 评测窗口，12 个 ATLAS 系统的固定、通用、任务和 VAMP-CG 候选试验在运行 | 汇总与诊断、完整基线、未见系统 |
-| M3 | 等待候选和闭合证据 | 共享动力学、预算约束下的学习选择器、独立消融与验收 |
+M0–M3 第一阶段先导及证据核验完成。当前结论为 **NO-GO 提交普适联合优势主张，GO 继续受控机制与 ATLAS 局部距离的预注册诊断**。详见 [综合研究报告](reports/M0_M3_SYNTHESIS.md)。
 
-当前仅具备机制正负对照及蛋白质管线证据。ICML 主结论仍需真实 ATLAS 对照和完整 M3 验证。
+| 阶段 | 实测证据 |
+| --- | --- |
+| [M0](reports/M0_report.md) | 96 条真实 replica 抽样，6,787 个系统的序列分组，Q1–Q3 注册表，8 系统 E0，外部模型短例 |
+| [M1](reports/M1_report.md) | 30,240 条解析候选风险、Monte Carlo、两类非线性独立 rollout、原生 SPIB 机制 smoke |
+| [M2](reports/M2_report.md) | 12 个 ATLAS 蛋白、408 个候选配置、独立 replica 路径与交叉评测，VAMP-CG、SPIB、全原子及参考波动控制 |
+| [M3](reports/M3_report.md) | 共享随机动力学和预算选择器，四个冻结测试蛋白、1,440 行对照，observed-history 与 cold-start 部署 |
+
+技术运行与论文级证据边界见 [baseline 状态](reports/BASELINE_STATUS.md) 和 [流量记录](reports/DOWNLOAD_MANIFEST.md)。全量实验、原生 VAMP-CG 示例、外部 Cα 匹配比较及 mdCATH 跨域泛化保留在后续范围。作者 VAMP-CG 代码归档未确认下载大小，目前对应示例为 BLOCKED。
