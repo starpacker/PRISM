@@ -113,13 +113,13 @@ def generate(dynamics, initial, steps, draws, seed):
 def candidate_maps(k, dim):
     # Every other coordinate is a physical observable. Candidate budget is matched.
     base = np.round(np.linspace(0, dim - 1, k)).astype(int)
-    groups = {tuple(sorted((base + offset) % dim)) for offset in range(dim)}
+    groups = {tuple(map(int, sorted((base + offset) % dim))) for offset in range(dim)}
     return sorted(groups)
 
 
-def survival(paths):
+def survival(paths, initial_sign):
     """Fraction not yet crossing zero, including right-censored paths."""
-    at_risk = np.sign(paths[..., :1])
+    at_risk = np.sign(initial_sign).reshape(-1, *([1] * (paths.ndim - 1)))
     return np.mean(np.logical_and.accumulate(paths * at_risk > 0, axis=-1),
                    axis=tuple(range(paths.ndim - 1)))
 
@@ -141,6 +141,7 @@ def evaluate(model, readout, windows, subset, h, cfg, seed):
 
 
 def main():
+    commit = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
     cfg = tomllib.loads(Path("configs/m1_nonlinear.toml").read_text())
     horizon = max(cfg["histories"]) + cfg["rollout_frames"]
     records = []
@@ -166,12 +167,13 @@ def main():
                         for j, scale in enumerate(scales):
                             metrics = path_metrics(reference[..., j], values[..., j], scale, cfg["acf_lags"])
                             survival_error = None if metrics["failed_paths"] else float(
-                                np.mean(abs(survival(reference[..., j]) - survival(values[..., j]))))
+                                np.mean(abs(survival(reference[..., j], paths[:, max(cfg["histories"]) - 1, 2 * j])
+                                            - survival(values[..., j], paths[:, max(cfg["histories"]) - 1, 2 * j]))))
                             records.append(dict(mechanism=mechanism, trial=trial, split=split, K=k, H=h, mapping=subset,
                                                 task=j, seed=noise_seed, history_scalar_count=k * h,
                                                 cpu_seconds=seconds, sign_survival_error=survival_error, **metrics))
     summary = {
-        "git_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
+        "git_commit": commit,
         "config": cfg, "elapsed_seconds": time.perf_counter() - start,
         "diagnostics": diagnostics, "rows": records,
     }
