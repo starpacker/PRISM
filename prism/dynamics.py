@@ -12,6 +12,12 @@ def shuffled_past(windows, rng):
     return windows[np.arange(len(windows))[:, None], order]
 
 
+def _history_input(windows, pool_past):
+    if pool_past:
+        windows = np.concatenate((windows[:, :-1].mean(axis=1, keepdims=True), windows[:, -1:]), axis=1)
+    return windows.transpose(0, 3, 1, 2).reshape(len(windows) * 3, -1)
+
+
 @dataclass(frozen=True)
 class LinearDynamics:
     mean: np.ndarray
@@ -19,9 +25,12 @@ class LinearDynamics:
     noise_factor: np.ndarray
     history: int
     masses: np.ndarray
+    pool_past: bool = False
 
     @classmethod
-    def fit(cls, trajectories, history, ridge=1e-4, masses=None, *, shuffle_seed=None):
+    def fit(cls, trajectories, history, ridge=1e-4, masses=None, *, shuffle_seed=None, pool_past=False):
+        if pool_past and history < 2:
+            raise ValueError("past pooling requires at least two frames")
         trajectories = tuple(np.asarray(x, dtype=np.float64) for x in trajectories)
         mean = np.concatenate(trajectories).mean(axis=0)
         beads = len(mean)
@@ -36,7 +45,7 @@ class LinearDynamics:
             x = np.stack([xyz[i:i + n] for i in range(history)], axis=1)
             if shuffler is not None:
                 x = shuffled_past(x, shuffler)
-            inputs.append(x.transpose(0, 3, 1, 2).reshape(n * 3, history * beads))
+            inputs.append(_history_input(x, pool_past))
             targets.append(xyz[history:].transpose(0, 2, 1).reshape(n * 3, beads))
         x, y = np.concatenate(inputs), np.concatenate(targets)
         gram = x.T @ x / len(x)
@@ -45,11 +54,11 @@ class LinearDynamics:
         cov = residual.T @ residual / len(residual)
         values, vectors = np.linalg.eigh(cov)
         factor = vectors * np.sqrt(np.maximum(values, 1e-12))
-        return cls(mean, coeff, factor, history, masses)
+        return cls(mean, coeff, factor, history, masses, pool_past)
 
     def step(self, queue, rng):
         shape = queue.shape
-        centered = (queue - self.mean).transpose(0, 3, 1, 2).reshape(shape[0], 3, -1)
+        centered = _history_input(queue - self.mean, self.pool_past).reshape(shape[0], 3, -1)
         mean = (centered @ self.coefficients).transpose(0, 2, 1) + self.mean
         noise = (rng.normal(size=(shape[0], 3, shape[2])) @ self.noise_factor.T).transpose(0, 2, 1)
         frames = mean + noise

@@ -10,6 +10,7 @@ import tomllib
 
 import numpy as np
 
+from prism.context import context_boundaries
 from prism.data import Replica, atom_metadata, read_sample
 from prism.dynamics import LinearDynamics, generate
 from prism.geometry import residue_centers
@@ -49,7 +50,7 @@ def distance(task, coords):
     return np.linalg.norm(coords[..., a, :] - coords[..., b, :], axis=-1)
 
 
-def train_candidate(mapping, task, train, cfg, seed):
+def train_candidate(mapping, task, train, cfg, seed, *, context=False):
     projected = [mapping.apply(x) for x in train]
     ref = np.concatenate([distance(task, x) for x in train])
     raw = np.concatenate([geometry_readout(task, z, mapping) for z in projected])
@@ -59,11 +60,14 @@ def train_candidate(mapping, task, train, cfg, seed):
     models = {}
     elapsed = {}
     hmax = max(cfg["histories"])
-    for mode, h in (("h1", 1), ("ordered", hmax), ("shuffled", hmax)):
+    modes = [("h1", 1), ("ordered", hmax), ("shuffled", hmax)]
+    if context:
+        modes.append(("pooled", hmax))
+    for mode, h in modes:
         started = time.perf_counter()
         # All arms fit identical target frames, despite having different lag lengths.
         model = LinearDynamics.fit([z[hmax-h:] for z in projected], h, cfg["ridge"], mapping.masses,
-                                   shuffle_seed=seed if mode == "shuffled" else None)
+                                   shuffle_seed=seed if mode == "shuffled" else None, pool_past=mode == "pooled")
         models[mode] = model
         elapsed[mode] = time.perf_counter() - started
     return models, (intercept, slope, scale), elapsed
@@ -101,7 +105,7 @@ def measure(mapping, task, trained, centers, starts, cfg, split_seed):
     return output, paths
 
 
-def run_system(system, rows, cfg, stride, label_data, seed):
+def run_system(system, rows, cfg, stride, label_data, seed, *, context=False):
     replicas = {i: Replica(**{name: Path(row[name]) if name in ("path", "topology") else row[name]
                              for name in Replica.__dataclass_fields__}) for i, row in rows.items()}
     masses, units, _ = atom_metadata(replicas[1])
@@ -124,14 +128,21 @@ def run_system(system, rows, cfg, stride, label_data, seed):
     for q in tasks:
         for k in cfg["beads"]:
             bank = {}
-            for name, mapping in map_bank(residue_mass, static, k, q):
-                trained = train_candidate(mapping, q, train, cfg, seed)
+            maps = list(map_bank(residue_mass, static, k, q))
+            if context:
+                for horizon in cfg["horizons_steps"]:
+                    priority = context_boundaries(train, q.pairs[0], hmax, horizon)
+                    proposal = MappingSpec.with_singletons(residue_mass, k, q.pairs[0], priority)
+                    maps.append((f"endpoint_learned_{horizon}", proposal))
+            for name, mapping in maps:
+                trained = train_candidate(mapping, q, train, cfg, seed, context=context)
                 validation_scores, _ = measure(mapping, q, trained, validation, val_starts, cfg, seed)
                 bank[name] = (mapping, trained, validation_scores)
-            for mode in ("h1", "ordered", "shuffled"):
+            for mode in next(iter(bank.values()))[1][0]:
                 for horizon in cfg["horizons_steps"]:
                     ranks = [(candidate[2][mode][horizon]["primary"], name) for name, candidate in bank.items()
-                             if name.startswith("endpoint") and candidate[2][mode][horizon]["primary"] is not None]
+                             if name.startswith("endpoint") and candidate[2][mode][horizon]["primary"] is not None
+                             and (not name.startswith("endpoint_learned") or name == f"endpoint_learned_{horizon}")]
                     choices.append(dict(task=q.name, K=k, mode=mode, horizon=horizon,
                                         endpoint_choice=min(ranks)[1] if ranks else None))
             pending.append((q, k, bank))
@@ -160,7 +171,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, default=Path("configs/q2_diagnostic.toml"))
     parser.add_argument("--out", type=Path, default=Path("results/Q2_fixed_mapping_diagnosis.json"))
+    parser.add_argument("--context", action="store_true", help="add train-residual proposals and order-invariant memory")
     args = parser.parse_args()
+    if args.context and args.out == Path("results/Q2_fixed_mapping_diagnosis.json"):
+        parser.error("--context requires a separate --out path")
     cfg = tomllib.loads(args.config.read_text())
     stride = tomllib.loads(Path("configs/local.toml").read_text())["smoke"]["atlas_stride"]
     commit = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
@@ -171,10 +185,11 @@ def main():
             cohort[row["system"]][row["replicate"]] = row
     labels = json.loads(Path("results/M0_reference_samples.json").read_text())
     report = dict(config=cfg, git_commit=commit, manifest_sha256=sha256(manifest.read_bytes()).hexdigest(),
-                  protocol="Retrospective within-protein diagnosis on previously opened systems", systems=[])
+                  protocol="Retrospective within-protein diagnosis on previously opened systems",
+                  context=args.context, systems=[])
     for i, (system, rows) in enumerate(sorted(cohort.items())):
         print(system, flush=True)
-        report["systems"].append(run_system(system, rows, cfg, stride, labels, cfg["seed"] + 100 * i))
+        report["systems"].append(run_system(system, rows, cfg, stride, labels, cfg["seed"] + 100 * i, context=args.context))
         temp = args.out.with_suffix(".tmp")
         dump(temp, report)
         temp.replace(args.out)

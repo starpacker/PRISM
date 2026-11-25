@@ -29,3 +29,25 @@ def test_shuffling_is_per_window_and_preserves_anchor_and_contents():
     np.testing.assert_array_equal(x[:, -1], y[:, -1])
     np.testing.assert_array_equal(x, np.sort(y, axis=1))
     assert (x[:, :-1] != y[:, :-1]).any()
+
+
+def test_pooled_history_is_insensitive_to_past_order():
+    from prism.dynamics import LinearDynamics
+
+    rng = np.random.default_rng(7)
+    xyz = rng.normal(size=(30, 3, 3))
+    model = LinearDynamics.fit([xyz], 8, pool_past=True)
+    a = model.step(xyz[:8][None], np.random.default_rng(3))
+    b = model.step(xyz[[6, 3, 2, 0, 1, 5, 4, 7]][None], np.random.default_rng(3))
+    np.testing.assert_allclose(a, b, atol=1e-13)
+
+
+def test_partial_correlation_removes_endpoint_history():
+    from prism.context import partial_scores
+
+    rng = np.random.default_rng(341)
+    control, signal = rng.normal(size=(2, 512))
+    y = 4 * control + signal
+    nuisance = control + rng.normal(size=len(y)) * .1
+    scores = partial_scores(control[:, None], np.column_stack((nuisance, signal)), y)
+    assert scores[1] > .98 and scores[0] < .15
