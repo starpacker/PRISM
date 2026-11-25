@@ -1,0 +1,16 @@
+seed = 17983
+trials = 3
+dimension = 8
+histories = [1, 2, 4, 8, 16]
+budgets = [2, 4, 6]
+sample_dt = 0.10
+integrator_dt = 0.01
+burn_steps = 200
+train_replicas = 12
+train_frames = 1200
+validation_replicas = 12
+test_replicas = 12
+rollout_frames = 40
+rollout_draws = 8
+ridge = 0.005
+acf_lags = [1, 2, 5, 10, 20]
