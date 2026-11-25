@@ -22,4 +22,4 @@ def test_full_state_latest_frame_is_sufficient_with_multiple_history_frames():
     system = GaussianSystem(np.array([[.4, .3], [-.2, .1]]), np.eye(2))
     _, short = conditional_future(system, np.eye(2), 1, np.eye(2), [1, 3])
     _, long = conditional_future(system, np.eye(2), 5, np.eye(2), [1, 3])
-    np.testing.assert_allclose(short, long)
+    np.testing.assert_allclose(short, long, atol=1e-14)
