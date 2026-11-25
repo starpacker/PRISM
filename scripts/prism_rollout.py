@@ -59,17 +59,18 @@ def main():
         if not lengths_ok or any(not (0 <= a < b < len(reference)) for a, b in pairs):
             raise ValueError("task-spec has an unsupported operator or residue pairs")
         task = TaskSpec(raw.get("name", op), op, pairs, args.horizon_ns, .8)
-        tasks.append(task)
+        tasks.append(replace(task, operator="pair_distance") if op == "contact" else task)
     else:
         task = next((q for q in tasks if q.name == args.task), None)
     if task is None:
         raise ValueError("query is absent in the registered static task registry for this structure")
     budget = Budget(max(cfg["beads"]), max(cfg["histories"]), args.budget)
     task = replace(task, budget=budget)
+    continuous = replace(task, operator="pair_distance") if task.operator == "contact" else task
     bank = [Candidate(mapping, h, kind) for k in cfg["beads"] if k <= len(reference)
             for kind, mapping in candidates(residue_masses, k, tasks, cfg["candidate_seed"])
             for h in cfg["histories"]]
-    x = [features(c, task, reference, dt_ns) for c in bank]
+    x = [features(c, continuous, reference, dt_ns) for c in bank]
     risks = ckpt["path"].predict(x) + ckpt["config"]["closure_weight"] * ckpt["closure"].predict(x)
     selected = bank[choose(bank, risks, budget, "joint")]
     mapping = selected.mapping
@@ -87,10 +88,12 @@ def main():
         frames = generate_cold(model, observed[0], steps, args.samples, args.seed)
     else:
         frames = generate(model, observed, steps, args.samples, args.seed)
-    slope, _ = ckpt["slopes"].get(task.operator, (1., 0.))
-    y0 = observe(task, positions, atom_masses, reference)
-    g0 = geometry_readout(task, graph.reference, mapping)
-    predicted = y0 + slope * (geometry_readout(task, frames, mapping) - g0)
+    slope, _ = ckpt["slopes"][continuous.operator]
+    y0 = observe(continuous, positions, atom_masses, reference)
+    g0 = geometry_readout(continuous, graph.reference, mapping)
+    predicted = y0 + slope * (geometry_readout(continuous, frames, mapping) - g0)
+    if task.operator == "contact":
+        predicted = predicted < task.threshold_nm
     generate_seconds = time.perf_counter() - start
     finite = np.isfinite(frames).all(axis=(1, 2, 3))
     args.out.parent.mkdir(parents=True, exist_ok=True)
