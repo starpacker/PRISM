@@ -24,6 +24,7 @@ def deny_network(event, args):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--mapping-audit", type=Path, required=True)
+    p.add_argument("--asset-root", type=Path, required=True)
     p.add_argument("--checkpoint", type=Path, required=True)
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--device", default="cuda:1")
@@ -45,7 +46,7 @@ def main():
     mapping = args.mapping_audit / f"{name}_mapping"
     meta = json.loads((anchor / "metadata.json").read_text())
     mapping_report = json.loads((mapping / "report.json").read_text())
-    msa = Path(meta["msa_path"])
+    msa = args.asset_root / meta["msa_path"]
     mapped = mapping / "mapped_anchor.npz"
     if (meta["anchor_sha256"] != checksum(anchor / "anchor.npz")
             or meta["msa_sha256"] != checksum(msa)
