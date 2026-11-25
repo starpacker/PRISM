@@ -1,4 +1,6 @@
 """Freeze dataset-wide MMseqs2 homology groups before pooled training."""
+import argparse
+import json
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 from pathlib import Path
@@ -7,6 +9,8 @@ from tempfile import TemporaryDirectory
 import tomllib
 
 from prism.splits import assign_splits
+from Bio import SeqIO
+
 from scripts.audit_data import dump, sequence, source_catalog
 
 
@@ -33,13 +37,36 @@ def cluster_hits(keys, pairs):
     return {key: ":".join(root(key)) for key in keys}
 
 
+def read_cache(directory):
+    metadata = json.loads((directory / "metadata.json").read_text())
+    fasta = directory / "queries.fasta"
+    digest = sha256(fasta.read_bytes()).hexdigest()
+    if digest != metadata["query_fasta_sha256"]:
+        raise ValueError("cached topology FASTA digest disagrees with its provenance record")
+    ids = {record.id: str(record.seq) for record in SeqIO.parse(fasta, "fasta")}
+    entries = {row["protein_id"]: row["sequence_sha256"] for row in metadata["proteins"]}
+    if set(ids) != set(entries) or any(sha256(seq.encode()).hexdigest() != entries[k] for k, seq in ids.items()):
+        raise ValueError("cached topology record ID or sequence checksum mismatch")
+    return ids, digest
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--mdcath-index", type=Path, help="locally audited topology-only FASTA and metadata")
+    parser.add_argument("--out", type=Path, default=Path("data/splits/global.json"))
+    args = parser.parse_args()
+    commit = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
     config = tomllib.loads(Path("configs/local.toml").read_text())
     catalog = source_catalog(config["paths"])
     keys = sorted((d, s) for d, systems in catalog.items() for s in systems)
 
+    cached, cache_hash = read_cache(args.mdcath_index) if args.mdcath_index else ({}, None)
+    print(f"catalogued {len(keys)} topology sources, with {len(cached)} verified cached sequences", flush=True)
+
     def load(key):
         d, s = key
+        if d == "mdCATH" and s in cached:
+            return cached[s], None
         try:
             return sequence(d, catalog[d][s]), None
         except (OSError, IndexError, ValueError, KeyError) as exc:
@@ -77,8 +104,9 @@ def main():
         raise RuntimeError("detected homologs crossed split")
     rows = [dict(dataset=d, system=s, n_residues=len(seq), seq_hash=sha256(seq.encode()).hexdigest(),
                  cluster=clusters[d, s], split=assignments[d, s]) for (d, s), seq in accepted]
-    dump(Path("data/splits/global.json"), {
-        "git_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
+    dump(args.out, {
+        "git_commit": commit, "cached_mdcath_topology_fasta_sha256": cache_hash,
+        "cached_mdcath_topology_count": len(cached),
         "mmseqs_version": subprocess.check_output([binary, "version"], text=True).strip(),
         "search_options": options, "seed": seed, "fasta_sha256": sha256(fasta.encode()).hexdigest(),
         "hit_sha256": sha256(hits.encode()).hexdigest(), "n_nonself_hits": len(pairs),
