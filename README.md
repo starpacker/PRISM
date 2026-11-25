@@ -32,3 +32,7 @@ OPENBLAS_NUM_THREADS=1 python -m scripts.check_evidence
 `python -m scripts.prism_rollout --help` 显示部署接口。环境需读取本地 checkpoint 和模型配置。输入为匹配蛋白原子顺序的 nm 坐标 NPY。Observed-history 使用选中的最后 H 帧，cold-start 使用最后一帧。任务可以使用注册名，或提供包含 operator 与零基残基 pair 的 JSON。结果保存粗粒化坐标、物理时间、当前帧几何读出、哈希和实测开销。
 
 M3 先导 checkpoint 只在 ATLAS 300 K、0.1 ns 网格上训练。部署所支持的预测时长为 1 和 5 ns。
+
+## 第二阶段实测
+
+[任务充分性诊断](reports/PHASE2_TASK_SUFFICIENCY.md) 记录 Q1 内部质量矩、Q2 精确保留端点、递推历史、原生标量距离基线和空间上下文的验证。运行 `python -m scripts.analyze_phase2` 可重新核对聚类边界及结果哈希并生成蛋白配对汇总。同系统的 8 个新验证蛋白用于方法评估，最终 8 个测试序列组保持冻结。
