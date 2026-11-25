@@ -46,6 +46,15 @@ class LinearDynamics:
         return frames - np.average(frames - self.mean, axis=-2, weights=self.masses)[:, None, :]
 
 
+def _advance(model, queue, steps, rng):
+    result = np.empty((len(queue), steps, *model.mean.shape))
+    for index in range(steps):
+        result[:, index] = model.step(queue, rng)
+        queue[:, :-1] = queue[:, 1:]
+        queue[:, -1] = result[:, index]
+    return result
+
+
 def generate(model, observed_history, steps, samples, seed):
     """Receive exactly H allowed frames, then update the queue from generated frames."""
     observed_history = np.asarray(observed_history)
@@ -55,12 +64,7 @@ def generate(model, observed_history, steps, samples, seed):
         raise ValueError("invalid rollout request")
     rng = np.random.default_rng(seed)
     queue = np.broadcast_to(observed_history, (samples, *observed_history.shape)).copy()
-    result = np.empty((samples, steps, *model.mean.shape))
-    for index in range(steps):
-        result[:, index] = model.step(queue, rng)
-        queue[:, :-1] = queue[:, 1:]
-        queue[:, -1] = result[:, index]
-    return result
+    return _advance(model, queue, steps, rng)
 
 
 def generate_cold(model, anchor, steps, samples, seed):
@@ -76,10 +80,4 @@ def generate_cold(model, anchor, steps, samples, seed):
     warmup = generate(model, repeated, model.history - 1, samples, warm_seed)
     queue = np.concatenate((np.broadcast_to(anchor, (samples, 1, *anchor.shape)), warmup), axis=1)
     queue += anchor - queue[:, -1:]
-    rng = np.random.default_rng(future_seed)
-    result = np.empty((samples, steps, *anchor.shape))
-    for index in range(steps):
-        result[:, index] = model.step(queue, rng)
-        queue[:, :-1] = queue[:, 1:]
-        queue[:, -1] = result[:, index]
-    return result
+    return _advance(model, queue, steps, np.random.default_rng(future_seed))

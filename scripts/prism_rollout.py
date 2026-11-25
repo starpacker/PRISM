@@ -24,7 +24,9 @@ def main():
     parser.add_argument("--checkpoint", type=Path, required=True, help="trusted local joblib checkpoint")
     parser.add_argument("--pdb", type=Path, required=True)
     parser.add_argument("--initial-nm", type=Path, required=True, help="NPY in matching atom order, last frame is time zero")
-    parser.add_argument("--task", required=True, help="Q1, Q2.0, Q2.1, Q3.0 or Q3.1")
+    query = parser.add_mutually_exclusive_group(required=True)
+    query.add_argument("--task", help="Q1, Q2.0, Q2.1, Q3.0 or Q3.1")
+    query.add_argument("--task-spec", type=Path, help="JSON with operator and zero-based residue index pairs")
     parser.add_argument("--horizon-ns", type=float, required=True)
     parser.add_argument("--budget", type=int, required=True, help="hard coordinate-history scalar cap")
     parser.add_argument("--protocol", choices=("observed", "cold"), default="observed")
@@ -47,7 +49,19 @@ def main():
     residue_masses = np.bincount(residues, weights=atom_masses)
     reference = residue_centers(positions, atom_masses, residues)
     tasks = reference_tasks(reference, args.horizon_ns, .8, 4)
-    task = next((q for q in tasks if q.name == args.task), None)
+    if args.task_spec:
+        raw = json.loads(args.task_spec.read_text())
+        pairs = tuple(tuple(map(int, pair)) for pair in raw.get("pairs", ()))
+        op = raw["operator"]
+        lengths_ok = (op == "radius_of_gyration" and not pairs
+                      or op in ("pair_distance", "contact") and len(pairs) == 1
+                      or op == "contact_fraction" and pairs)
+        if not lengths_ok or any(not (0 <= a < b < len(reference)) for a, b in pairs):
+            raise ValueError("task-spec has an unsupported operator or residue pairs")
+        task = TaskSpec(raw.get("name", op), op, pairs, args.horizon_ns, .8)
+        tasks.append(task)
+    else:
+        task = next((q for q in tasks if q.name == args.task), None)
     if task is None:
         raise ValueError("query is absent in the registered static task registry for this structure")
     budget = Budget(max(cfg["beads"]), max(cfg["histories"]), args.budget)
@@ -73,7 +87,7 @@ def main():
         frames = generate_cold(model, observed[0], steps, args.samples, args.seed)
     else:
         frames = generate(model, observed, steps, args.samples, args.seed)
-    slope, _ = ckpt["slopes"][task.operator]
+    slope, _ = ckpt["slopes"].get(task.operator, (1., 0.))
     y0 = observe(task, positions, atom_masses, reference)
     g0 = geometry_readout(task, graph.reference, mapping)
     predicted = y0 + slope * (geometry_readout(task, frames, mapping) - g0)
@@ -84,7 +98,7 @@ def main():
     np.savez_compressed(out, time_ns=np.arange(1, steps + 1) * dt_ns, initial_observed_nm=observed,
                         bead_positions_nm=frames, task_path=predicted, finite=finite)
     dump(args.out.with_suffix(".json"), {
-        "task": task.name, "operator": task.operator, "horizon_ns": task.horizon_ns,
+        "task": task.name, "operator": task.operator, "pairs": task.pairs, "horizon_ns": task.horizon_ns,
         "history": selected.history, "observed_frames": required, "budget": args.budget, "beads": mapping.K,
         "mapping_hash": mapping.mapping_hash, "membership": mapping.membership,
         "protocol": args.protocol, "seed": args.seed, "samples": args.samples, "sample_dt_ns": dt_ns,
