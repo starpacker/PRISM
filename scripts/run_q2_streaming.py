@@ -1,4 +1,5 @@
 """Compare validation-selected streaming memory with exact endpoint baselines."""
+import argparse
 from collections import defaultdict
 from hashlib import sha256
 import json
@@ -62,14 +63,19 @@ def evaluate(task, mapping, models, reference, starts, scale, cfg, seed):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--manifest", type=Path, default=Path("data/manifests/smoke.jsonl"))
+    parser.add_argument("--tasks", type=Path, default=Path("results/M0_reference_samples.json"))
+    parser.add_argument("--out", type=Path, default=Path("results/Q2_streaming_diagnosis.json"))
+    args = parser.parse_args()
     cfg = tomllib.loads(Path("configs/q2_streaming.toml").read_text())
     local = tomllib.loads(Path("configs/local.toml").read_text())
-    src = Path("data/manifests/smoke.jsonl")
+    src = args.manifest
     grouped = defaultdict(dict)
     for row in map(json.loads, src.read_text().splitlines()):
         if row["dataset"] == "ATLAS":
             grouped[row["system"]][row["replicate"]] = row
-    labels = json.loads(Path("results/M0_reference_samples.json").read_text())
+    labels = json.loads(args.tasks.read_text())
     stride = local["smoke"]["atlas_stride"]
     h = cfg["observed_frames"]
     block = h + max(cfg["horizons_steps"])
@@ -114,9 +120,10 @@ def main():
                                     chosen_ema=choices[horizon], test_seed=seed+200_000,
                                     validation={arm: m[horizon] for arm, m in val_scores.items()},
                                     diagnosis_R3={arm: m[horizon] for arm, m in scores.items()}))
-    dump(Path("results/Q2_streaming_diagnosis.json"), dict(
+    dump(args.out, dict(
         config=cfg, git_commit=commit, manifest_sha256=sha256(src.read_bytes()).hexdigest(),
-        protocol="R1/R2 fit, purged R1 decay choice, previously opened R3 diagnosis",
+        protocol="R1/R2 fit, purged R1 decay choice, independent R3",
+        tasks_sha256=sha256(args.tasks.read_bytes()).hexdigest(),
         contemporaneous_state_only=True, results=results))
 
 

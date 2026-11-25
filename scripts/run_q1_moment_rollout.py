@@ -1,4 +1,5 @@
 """Test an extra physical mass moment with matched generated centroid paths."""
+import argparse
 from collections import defaultdict
 from hashlib import sha256
 import json
@@ -83,9 +84,13 @@ def run_system(system, rows, cfg, stride, seed):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--manifest", type=Path, default=Path("data/manifests/smoke.jsonl"))
+    parser.add_argument("--out", type=Path, default=Path("results/Q1_moment_rollout_diagnosis.json"))
+    args = parser.parse_args()
     cfg = tomllib.loads(Path("configs/q2_diagnostic.toml").read_text())
     local = tomllib.loads(Path("configs/local.toml").read_text())
-    src = Path("data/manifests/smoke.jsonl")
+    src = args.manifest
     roots = defaultdict(dict)
     for row in map(json.loads, src.read_text().splitlines()):
         if row["dataset"] == "ATLAS":
@@ -95,7 +100,7 @@ def main():
     for i, (system, rows) in enumerate(sorted(roots.items())):
         print(system, flush=True)
         result.extend(run_system(system, rows, cfg, local["smoke"]["atlas_stride"], cfg["seed"] + 100*i))
-    dump(Path("results/Q1_moment_rollout_diagnosis.json"), dict(
+    dump(args.out, dict(
         git_commit=commit, config=cfg, manifest_sha256=sha256(src.read_bytes()).hexdigest(),
         protocol="Paired R3 diagnostic. The dynamic moment rollout only sees generated coarse geometry and initialized past moment.",
         rows=result))
