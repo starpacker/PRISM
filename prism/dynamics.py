@@ -61,3 +61,25 @@ def generate(model, observed_history, steps, samples, seed):
         queue[:, :-1] = queue[:, 1:]
         queue[:, -1] = result[:, index]
     return result
+
+
+def generate_cold(model, anchor, steps, samples, seed):
+    """Generate a warm-up history and reanchor its endpoint to the observed frame."""
+    anchor = np.asarray(anchor)
+    if anchor.shape != model.mean.shape or steps < 1 or samples < 1 or not np.isfinite(anchor).all():
+        raise ValueError("cold start requires one finite frame of the selected coordinates")
+    if model.history == 1:
+        return generate(model, anchor[None], steps, samples, seed)
+    rng_seed = np.random.SeedSequence(seed)
+    warm_seed, future_seed = [int(s.generate_state(1)[0]) for s in rng_seed.spawn(2)]
+    repeated = np.broadcast_to(anchor, (model.history, *anchor.shape))
+    warmup = generate(model, repeated, model.history - 1, samples, warm_seed)
+    queue = np.concatenate((np.broadcast_to(anchor, (samples, 1, *anchor.shape)), warmup), axis=1)
+    queue += anchor - queue[:, -1:]
+    rng = np.random.default_rng(future_seed)
+    result = np.empty((samples, steps, *anchor.shape))
+    for index in range(steps):
+        result[:, index] = model.step(queue, rng)
+        queue[:, :-1] = queue[:, 1:]
+        queue[:, -1] = result[:, index]
+    return result
