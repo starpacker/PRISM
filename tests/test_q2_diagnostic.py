@@ -51,3 +51,17 @@ def test_partial_correlation_removes_endpoint_history():
     nuisance = control + rng.normal(size=len(y)) * .1
     scores = partial_scores(control[:, None], np.column_stack((nuisance, signal)), y)
     assert scores[1] > .98 and scores[0] < .15
+
+
+def test_exponential_memory_is_causal_and_fixed_size():
+    from prism.memory import ExponentialMemory
+
+    r = np.random.default_rng(2)
+    path = r.normal(size=(40, 3, 3))
+    model = ExponentialMemory.fit([path], 8, .6, 0.001, np.ones(3))
+    a = model.generate(path[:8], 4, 2, 3)
+    b = model.generate(path[:8], 7, 2, 3)
+    np.testing.assert_allclose(a, b[:, :4])
+    assert model.cached_scalars == 18
+    with pytest.raises(ValueError, match="exactly"):
+        model.generate(path[:9], 4, 2, 3)

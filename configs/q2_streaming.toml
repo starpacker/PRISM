@@ -1,0 +1,11 @@
+seed = 481271
+beads = [8, 16]
+observed_frames = 8
+decays = [0.25, 0.5, 0.75, 0.9]
+horizons_steps = [10, 50]
+fit_frames_per_replica = 250
+validation_starts = 3
+diagnostic_starts = 4
+rollouts = 16
+ridge = 0.0001
+acf_lags = [1, 2, 5, 8]
