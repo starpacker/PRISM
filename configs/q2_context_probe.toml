@@ -1,0 +1,8 @@
+history = 8
+horizons_steps = [10, 50]
+fit_frames_per_replica = 250
+max_protocol_history = 16
+max_protocol_horizon = 100
+selected_residues = 6
+ridge = 0.1
+partitions_selector = ["train"]
