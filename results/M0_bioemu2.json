@@ -1,0 +1,34 @@
+{
+  "status": "generated",
+  "dataset": "mdCATH",
+  "scope": "local compatibility smoke",
+  "protein": "1c7sA02",
+  "anchor_frame": 152,
+  "anchor_sha256": "acf22548fcf6ea798a98fde7a97ff4b1afe723cf92857e30fa6c2598d6537121",
+  "mapped_anchor_sha256": "cb1a64ed82ee4064a7d50df3850bca83e5e87709029417e06fbcee0688321fdd",
+  "msa_sha256": "2c0089d1150ad7a7a6c016966d06ab41a829d5d35905535e96a0206d20c49a54",
+  "checkpoint_sha256": "3b4ba9236b7b458f47b40b694847b6bb4110c744becd6d2c53de7b1d04c07a81",
+  "config_sha256": "90326e3b77e524420f5aad68a777355ecbbbe07bc006ddf88f7ee921b0f772e3",
+  "upstream_commit": "6d1ca744fa8ed285edafae7b98da65205bf00fd3",
+  "prism_commit": "5b6376714d944ac84c8b4908c2009ef8ff7d880a",
+  "torch": "2.13.0+cu126",
+  "precision": "bf16-mixed",
+  "device": "NVIDIA A800-SXM4-80GB",
+  "sampler": "edm equilibrium",
+  "dt_ns": 1.0,
+  "n_steps": 2,
+  "n_atoms": 926,
+  "seeds": [
+    20261125,
+    20261126
+  ],
+  "init_seconds": 55.039620836265385,
+  "step_seconds": [
+    29.990299044176936,
+    28.787427213974297
+  ],
+  "peak_allocated_bytes": 2277886464,
+  "raw_output_sha256": "a50179bd74ca8e96b67987bec6c0919f8f979f4bc2e60e919c607ec09358c09b",
+  "training_overlap": "unknown",
+  "network": "denied in Python process"
+}

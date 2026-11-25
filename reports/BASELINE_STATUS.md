@@ -3,10 +3,10 @@
 | 方法 | 来源与本地版本 | 原生设置和当前证据 |
 | --- | --- | --- |
 | MDGen | bjing2016/mdgen，Aevum 版本 `81482a403b91c5a8437046da1d8d321ba97089cc`，MIT。ATLAS 权重 SHA-256 `bc90c66e7539f52c9d0514aeddd96c552061150a1eef3b10c120bc3aaff08015` | 单帧条件、重原子、0.4 ns。PRISM 已实际生成 3 帧。官方训练 split 已定位，PRISM 同源和共同初态审计待完成。 |
-| BioEmu2 | microsoft/bioemu2 本地源码 `6d1ca744fa8ed285edafae7b98da65205bf00fd3`，2.05 GB 本地 cache，独立 Python 环境，已有本地 MSA。 | 运行两步 1 ns 传播的本地 smoke，首次尝试发现归档 MSA 路径依赖原项目根目录，已显式传入根目录重试。 |
+| BioEmu2 | microsoft/bioemu2 本地源码 `6d1ca744fa8ed285edafae7b98da65205bf00fd3`，MIT，2.05 GB 本地 cache，独立 Python 环境，已有本地 MSA。实际 checkpoint SHA-256 为 `3b4ba9236b7b458f47b40b694847b6bb4110c744becd6d2c53de7b1d04c07a81`。 | 本地 mdCATH 1c7sA02 单帧连续传播两步，1 ns/步，每帧 926 个原子，均有限。训练重叠未知，ATLAS 共同初态和 observable 仍待核验。 |
 | ConfRover | ByteDance-Seed/ConfRover `30af5c3bfaee8497f8dfdf7f1c16097e843a0246`，Apache-2.0，本地 Aevum Python 3.10 环境。权重 SHA-256 `4ba22c4a83c21fc139b689cfb63ff48bbf451346ff3995d658cf158907f4c4c6`。 | 本地 Aevum 有原生 forward 示例及结果，PRISM 的 ATLAS matched 输入与推理未运行。需审计 native stride、原子映射和已知几何质控失败。 |
-| SPIB | tiwarylab/State-Predictive-Information-Bottleneck。相邻项目的 `baselines/spib.py` 实现 VAMP-2 加熵正则。 | 原生 SPIB 安装 BLOCKED，检查过的主环境与 MDGen 环境均无官方包。已有代理不得作为原生复现；离线可实现并评估明确标注的适配方法。 |
-| VAMP / TICA / PCA | PRISM 本地线性实现。 | M1 已用独立训练轨迹拟合投影，在 Gaussian oracle 解码协议下测评。deeptime 原生环境仍待定位。 |
+| SPIB | tiwarylab/State-Predictive-Information-Bottleneck。相邻项目的 `baselines/spib.py` 实现 VAMP-2 加熵正则。 | 原生 SPIB 安装 BLOCKED，检查过的主环境与 MDGen 环境均无官方包。本地重实现和 Task-SPIB 适配已在 4 系统独立 rollout。官方代码复现、原生 state/MSM kinetics 与训练 lag 网格仍缺证据。 |
+| VAMP / TICA / PCA | PRISM 本地线性实现。 | M1 已用独立训练轨迹拟合投影，在 Gaussian oracle 解码协议下测评。M2 已在 4 个 ATLAS 系统实际运行 latent rollout。deeptime 原生环境仍待定位。 |
 | VAMP-CG | ClementiGroup/cg-mapping 论文与代码入口见计划。 | M2 同合法候选池的 VAMP-2 适配在实测。作者小体系复现仍缺本地源码与示例证据。 |
 | ASCG | pak-group/ascg_m01。 | 作者示例 BLOCKED，已检查的目录中无可识别源码。可复用 mdCATH 的已核对力标签。 |
 | AA reference、固定 CG、persistence | 原始 ATLAS、PRISM 固定映射与冻结读出。 | E0 已在 8 个蛋白实测。AA–AA 误差基线尚待补充。 |

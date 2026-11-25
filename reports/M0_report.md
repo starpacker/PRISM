@@ -12,6 +12,8 @@
 - 40 个系统—任务对上，固定粗粒化模型的中位数归一化 W1 为 0.76090，归一化路径 energy score 为 0.98207。Persistence 分别为 0.76687 和 1.08840。固定粗粒化模型的 36 个可定义 ACF 比较中，ACF RMSE 中位数 0.17501。Persistence 全部 ACF 不可定义。以上为工程运行证据。
 - MDGen 复用 Aevum 的隔离环境与经哈希核验的本地 ATLAS checkpoint，在 1btk_A 单帧输入上生成 3 帧、1,400 个重原子的输出。原生网格间隔 0.4 ns，A800 上实测约 74.7 秒。第一个生成帧的 Cα 刚体配准 RMSD 约 0.046 nm。共享初态匹配尚须在外部对照中审计。
 
+- BioEmu2 复用本地权重和 MSA。在已有映射审计的 mdCATH 初态上以 1 ns 步长连续生成两帧，926 个原子的输出均有限。A800 bf16-mixed 上加载和 embedding 约 55.0 秒，两步分别约 30.0 秒和 28.8 秒。该配置为技术 smoke，训练重叠和 ATLAS 共同协议待核验。
+
 ## 证据与限制
 
 - 机器可读 manifest 为 `data/manifests/smoke.jsonl`，与 `data/manifests/data_manifest.parquet` 的 96 行 roundtrip 已核对。文件标识使用大小和三个 64 KiB 样本块的 SHA-256。该指纹覆盖抽样范围。原始数据存储仍为只读。

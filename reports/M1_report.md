@@ -17,4 +17,12 @@
 
 PCA、TICA、VAMP 的投影由每个种子的独立训练路径拟合，随机和固定映射同样纳入比较。所有投影风险使用各自的精确条件解码器，因而隔离了表示信息与拟合误差。输入标量数 KH 是成本代理。解析结果支持 H1/H2 的条件性机制，真实计算的 Pareto 优势仍待评估。
 
-结果文件为 `results/M1_gaussian_candidates.csv` 和 `results/M1_gaussian_summary.json`。非线性模型、SPIB 和 joint-selector 的实测状态见项目状态。
+结果文件为 `results/M1_gaussian_candidates.csv` 和 `results/M1_gaussian_summary.json`。
+
+## 非线性自主 rollout
+
+两个 8 维过阻尼系统为耦合双稳态与含独立噪声的隐藏驱动。每种机制使用三次独立种子、三个 K、五个 H。细化 Euler–Maruyama 步长从 0.01 到 0.005 并耦合 Brownian 增量，单位时间末状态 RMS 差分别约 0.00224 和 0.00673。测试结果含 2,880 个带四个任务的评分行，所有生成路径均数值有限。评分行共享轨迹和种子。
+
+对于固定 {0,7} 和任务 0，双稳态系统中 H=1→16 的归一化 W1 中位数从 0.2239 上升至 0.2372，归一化路径 energy score 从 0.5225 降至 0.5130。以共同初态符号定义的首达生存平均误差从 0.0875 降至 0.0721。隐藏驱动系统中相同变化使路径 energy score 从 0.6455 上升至 0.6607。两套结果与“记忆收益依赖机制和评价量”一致。CPU rollout 耗时在这一双坐标对照中随 H 增加。
+
+完整结果为 `results/M1_nonlinear.json`，包含分离的拟合/验证/测试种子、逐候选实际 rollout 和成本。`results/M1_nonlinear_choices.json` 汇总验证集选择、测试交叉评估及固定历史、固定映射和串行对照。三个种子不足以支持稳健泛化推断。
