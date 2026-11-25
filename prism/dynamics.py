@@ -5,6 +5,13 @@ import numpy as np
 from scipy.linalg import solve
 
 
+def shuffled_past(windows, rng):
+    """Permute past frames independently in each window and retain its anchor."""
+    indices = np.argsort(rng.random(windows.shape[:2])[:, :-1], axis=1)
+    order = np.column_stack((indices, np.full(len(windows), windows.shape[1] - 1)))
+    return windows[np.arange(len(windows))[:, None], order]
+
+
 @dataclass(frozen=True)
 class LinearDynamics:
     mean: np.ndarray
@@ -14,18 +21,21 @@ class LinearDynamics:
     masses: np.ndarray
 
     @classmethod
-    def fit(cls, trajectories, history, ridge=1e-4, masses=None):
+    def fit(cls, trajectories, history, ridge=1e-4, masses=None, *, shuffle_seed=None):
         trajectories = tuple(np.asarray(x, dtype=np.float64) for x in trajectories)
         mean = np.concatenate(trajectories).mean(axis=0)
         beads = len(mean)
         masses = np.ones(beads) if masses is None else np.asarray(masses)
         inputs, targets = [], []
+        shuffler = None if shuffle_seed is None else np.random.default_rng(shuffle_seed)
         for xyz in trajectories:
             if len(xyz) <= history:
                 raise ValueError("training segment is too short for requested history")
             xyz = xyz - mean
             n = len(xyz) - history
             x = np.stack([xyz[i:i + n] for i in range(history)], axis=1)
+            if shuffler is not None:
+                x = shuffled_past(x, shuffler)
             inputs.append(x.transpose(0, 3, 1, 2).reshape(n * 3, history * beads))
             targets.append(xyz[history:].transpose(0, 2, 1).reshape(n * 3, beads))
         x, y = np.concatenate(inputs), np.concatenate(targets)
@@ -46,16 +56,17 @@ class LinearDynamics:
         return frames - np.average(frames - self.mean, axis=-2, weights=self.masses)[:, None, :]
 
 
-def _advance(model, queue, steps, rng):
+def _advance(model, queue, steps, rng, shuffler=None):
     result = np.empty((len(queue), steps, *model.mean.shape))
     for index in range(steps):
-        result[:, index] = model.step(queue, rng)
+        window = queue if shuffler is None else shuffled_past(queue, shuffler)
+        result[:, index] = model.step(window, rng)
         queue[:, :-1] = queue[:, 1:]
         queue[:, -1] = result[:, index]
     return result
 
 
-def generate(model, observed_history, steps, samples, seed):
+def generate(model, observed_history, steps, samples, seed, *, shuffle_seed=None):
     """Receive exactly H allowed frames, then update the queue from generated frames."""
     observed_history = np.asarray(observed_history)
     if observed_history.shape != (model.history, *model.mean.shape):
@@ -64,7 +75,8 @@ def generate(model, observed_history, steps, samples, seed):
         raise ValueError("invalid rollout request")
     rng = np.random.default_rng(seed)
     queue = np.broadcast_to(observed_history, (samples, *observed_history.shape)).copy()
-    return _advance(model, queue, steps, rng)
+    shuffler = None if shuffle_seed is None else np.random.default_rng(shuffle_seed)
+    return _advance(model, queue, steps, rng, shuffler)
 
 
 def generate_cold(model, anchor, steps, samples, seed):
