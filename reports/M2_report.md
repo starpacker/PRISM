@@ -27,3 +27,10 @@ Q2 相对固定 CG 的误差差值为 −0.0744，探索性区间 [−0.1234, �
 - M2 使用 within-protein replica 协议，12 个系统的结果属于工程和科学信号先导。完整 AA–AA 噪声底、全原子解析度、成本纳入、事件支持、多个训练种子及新蛋白范围仍待扩展。
 
 结果和配对分析分别位于 `results/M2_atlas_pilot.json`、`results/M2_latent_pilot.json`、`results/ATLAS_paired_analysis.json`。候选列表、闭合值、读出误差和支持计数随结果保存。
+
+## 后续基线补齐
+
+- 作者 SPIB 1.1.0 在相同四个系统的 R1/R2 拟合数据及独立 R1 验证段上运行。一个系统保留两个状态并完成共同 latent rollout。三个系统在原生 refinement 中只剩一个状态，作者实现停止。这些失败保留在 `results/M2_native_spib.json`。
+- 四系统完成同合法候选池的 CG-AE 映射适配，以 R1 尾段的线性重建误差选择映射，随后冻结映射并用相同的随机骨干测 R3。该实验覆盖坐标重建目标。结果为 `results/M2_cg_ae_mapping.json`。
+- 两个最小系统在相同有限历史及局部随机框架下实际运行全原子与全残基解析度对照。全原子 1,248/1,568 个节点，所有测试路径数值有限。单次 CPU 全原子 rollout 耗时约 1.14–1.16 s，全残基约 0.10 s。该耗时仅为对应 rollout 函数调用。结果为 `results/M2_full_atom_smoke.json`。
+- 同物理时间的 R2/R3 5 ns 独立参考窗口中，Q1/Q2 原单位 W1 中位数为 0.0152/0.0342 nm，Q3 为 0.0202 接触比例单位。ACF RMSE 中位数分别为 0.1465、0.1221、0.1257。原单位参考误差不能直接与归一化主误差比较。结果为 `results/M2_reference_replica_floor.json`。

@@ -1,0 +1,48 @@
+[X1_MDGen]
+source = "https://github.com/bjing2016/mdgen"
+source_commit = "81482a403b91c5a8437046da1d8d321ba97089cc"
+license = "MIT"
+checkpoint_sha256 = "bc90c66e7539f52c9d0514aeddd96c552061150a1eef3b10c120bc3aaff08015"
+native_dt_ns = 0.4
+observed_history = 1
+output = "heavy atoms"
+training = "published ATLAS split available locally; project overlap unaudited"
+result = "results/M0_mdgen.json"
+
+[X2_BioEmu2]
+source = "https://github.com/microsoft/bioemu2"
+source_commit = "6d1ca744fa8ed285edafae7b98da65205bf00fd3"
+license = "MIT"
+checkpoint_sha256 = "3b4ba9236b7b458f47b40b694847b6bb4110c744becd6d2c53de7b1d04c07a81"
+smoke_dt_ns = 1.0
+observed_history = 1
+output = "model-native protein topology"
+training = "overlap unknown"
+result = "results/M0_bioemu2.json"
+
+[X3_ConfRover]
+source = "https://github.com/ByteDance-Seed/ConfRover"
+source_commit = "30af5c3bfaee8497f8dfdf7f1c16097e843a0246"
+license = "Apache-2.0"
+checkpoint_sha256 = "4ba22c4a83c21fc139b689cfb63ff48bbf451346ff3995d658cf158907f4c4c6"
+smoke_dt_ns = 1.2
+native_dt_quantum_ns = 0.01
+observed_history = 1
+output = "heavy atoms"
+training = "overlap unknown"
+result = "results/M0_confrover.json"
+
+[B4_VAMP_CG]
+source = "https://github.com/ClementiGroup/cg-mapping"
+scope = "local same-candidate-bank VAMP-2 mapping adaptation"
+native_example_status = "blocked: source archive response lacks a verified download size"
+result = "results/M2_atlas_pilot.json"
+
+[B9_SPIB]
+source = "https://pypi.org/project/spib/1.1.0/"
+license = "MIT"
+release = "1.1.0"
+distribution_sha256 = "23c2d65b040e5f8890b36fc9696c7f972292cd1ca050f2c3927d4c4df2f1e0b9"
+native_synthetic_result = "results/M1_native_spib.json"
+native_atlas_latent_result = "results/M2_native_spib.json"
+local_task_adaptation_result = "results/M2_latent_pilot.json"

@@ -1,0 +1,20 @@
+{
+  "status": "generated",
+  "scope": "native example technical smoke",
+  "model_commit": "30af5c3bfaee8497f8dfdf7f1c16097e843a0246",
+  "prism_commit": "6383eb26f17ea40e303c5050f75583fc516b2385",
+  "checkpoint_sha256": "4ba22c4a83c21fc139b689cfb63ff48bbf451346ff3995d658cf158907f4c4c6",
+  "openfold_sha256": "1a179937a6f61143c41f8b6a0b763ac1f4762c9dc63d2fb151240930c110bee1",
+  "source_sha256": "69401616998f9f135415db3e8d938d113387ef71de7df7b0b1d8322950b646b4",
+  "output_sha256": "83c771eeee4adf56b0ddbefe2c3f55c2972b63f357b3c0472d7504e3331bf79d",
+  "n_frames": 2,
+  "n_atoms": 1079,
+  "dt_ns": 1.2,
+  "wall_seconds": 143.47687026951462,
+  "gpu": "NVIDIA A800-SXM4-80GB",
+  "torch": "2.1.2+cu121",
+  "network": "denied in Python process",
+  "initial_wrapper_seed": 20261125,
+  "native_seed": 42,
+  "seed_provenance": "Native deployment reset to seed 42 in the recorded forward run."
+}

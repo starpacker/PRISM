@@ -11,3 +11,5 @@
 | 2026-11-25 | PyPI `spib-1.1.0-py2.py3-none-any.whl` | 12,112（PyPI metadata） | 12,112 | 作者发布版基线。SHA-256 `23c2d65b040e5f8890b36fc9696c7f972292cd1ca050f2c3927d4c4df2f1e0b9` |
 
 累计下载内容 21,068 字节，约 0.021 MB。估计含 HTTP/TLS 开销低于 0.1 MB。wheel 保存在本地 `runs/offline_assets/`，安装使用 `--no-index --no-deps --target`。无权重或数据下载。
+
+对 VAMP-CG 作者代码归档发起一次 HEAD。响应未提供明确内容长度。未执行 GET，归档下载内容为 0 字节。

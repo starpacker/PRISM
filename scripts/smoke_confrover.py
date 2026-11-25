@@ -61,7 +61,7 @@ def main():
              model_commit=version, prism_commit=commit, checkpoint_sha256=expected[first],
              openfold_sha256=expected[openfold], source_sha256=checksum(source),
              output_sha256=checksum(raw), n_frames=trajectory.n_frames, n_atoms=trajectory.n_atoms,
-             dt_ns=dt, seed=20261125, wall_seconds=wall, gpu=torch.cuda.get_device_name(),
+             dt_ns=dt, initial_wrapper_seed=20261125, native_seed=42, wall_seconds=wall, gpu=torch.cuda.get_device_name(),
              torch=str(torch.__version__), network="denied in Python process"), indent=2) + "\n")
 
 

@@ -1,0 +1,517 @@
+{
+  "git_commit": "8b43bdf7574b4787685e466e9b3f45f9d47f4620",
+  "config": {
+    "seed": 24380,
+    "systems": 4,
+    "latent_dimension": 4,
+    "histories": [
+      1,
+      8
+    ],
+    "lag_frames": 10,
+    "spi_batch": 128,
+    "spi_updates": 180,
+    "spi_beta": 0.02,
+    "spi_states": 4,
+    "spi_hidden": 32
+  },
+  "pilot_config": {
+    "seed": 147007,
+    "beads": [
+      8,
+      16
+    ],
+    "histories": [
+      1,
+      8
+    ],
+    "horizons_steps": [
+      10,
+      50
+    ],
+    "fit_frames_per_replica": 250,
+    "starts": 4,
+    "validation_starts": 3,
+    "rollouts": 4,
+    "ridge": 0.0001,
+    "vamp_lag": 2,
+    "acf_lags": [
+      1,
+      2,
+      5,
+      8
+    ],
+    "candidate_seed": 2982
+  },
+  "device": "CPU",
+  "torch": "2.8.0+cu129",
+  "systems": [
+    "4iaj_B",
+    "2cwy_A",
+    "2aib_A",
+    "1lr0_A"
+  ],
+  "fit_diagnostics": [
+    {
+      "system": "4iaj_B",
+      "status": "failed",
+      "native_version": "1.1.0",
+      "message": "Native SPIB raised an empty error. See the fit log.",
+      "fit_seconds": 1.7545986594632268
+    },
+    {
+      "system": "2cwy_A",
+      "status": "failed",
+      "native_version": "1.1.0",
+      "message": "Native SPIB raised an empty error. See the fit log.",
+      "fit_seconds": 0.1556909903883934
+    },
+    {
+      "system": "2aib_A",
+      "status": "fit",
+      "native_version": "1.1.0",
+      "fit_seconds": 0.6095577040687203,
+      "convergences": [
+        [
+          1,
+          7,
+          2
+        ],
+        [
+          2,
+          17,
+          2
+        ]
+      ]
+    },
+    {
+      "system": "1lr0_A",
+      "status": "failed",
+      "native_version": "1.1.0",
+      "message": "Native SPIB raised an empty error. See the fit log.",
+      "fit_seconds": 0.5002550464123487
+    }
+  ],
+  "results": [
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q1",
+      "learned_for_task": null,
+      "H": 1,
+      "latent_dim": 4,
+      "horizon_steps": 10,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.002006692811846733,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 4.018241740342995,
+      "acf_rmse": 0.33448870904799044,
+      "path_energy_normalized": 4.0332896057457335
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q1",
+      "learned_for_task": null,
+      "H": 1,
+      "latent_dim": 4,
+      "horizon_steps": 50,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.002006692811846733,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 4.337969132420752,
+      "acf_rmse": 0.11390024297413746,
+      "path_energy_normalized": 4.433802335441963
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q2.0",
+      "learned_for_task": null,
+      "H": 1,
+      "latent_dim": 4,
+      "horizon_steps": 10,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.002006692811846733,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 1.2295291584186043,
+      "acf_rmse": 0.31239260252414786,
+      "path_energy_normalized": 1.3847994047435674
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q2.0",
+      "learned_for_task": null,
+      "H": 1,
+      "latent_dim": 4,
+      "horizon_steps": 50,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.002006692811846733,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 1.132491301498433,
+      "acf_rmse": 0.3895595022299816,
+      "path_energy_normalized": 1.3356864447105634
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q3.0",
+      "learned_for_task": null,
+      "H": 1,
+      "latent_dim": 4,
+      "horizon_steps": 10,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.002006692811846733,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 0.6061909091357819,
+      "acf_rmse": 0.4346358002366867,
+      "path_energy_normalized": 0.6974757082945283
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q3.0",
+      "learned_for_task": null,
+      "H": 1,
+      "latent_dim": 4,
+      "horizon_steps": 50,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.002006692811846733,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 0.3166928694431762,
+      "acf_rmse": 0.3614624808056153,
+      "path_energy_normalized": 0.6034302765733219
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q2.1",
+      "learned_for_task": null,
+      "H": 1,
+      "latent_dim": 4,
+      "horizon_steps": 10,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.002006692811846733,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 0.9440704774783438,
+      "acf_rmse": 0.17079496112809434,
+      "path_energy_normalized": 1.1518761509511501
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q2.1",
+      "learned_for_task": null,
+      "H": 1,
+      "latent_dim": 4,
+      "horizon_steps": 50,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.002006692811846733,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 0.8225940831346531,
+      "acf_rmse": 0.21924048645943706,
+      "path_energy_normalized": 1.0780798645419434
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q3.1",
+      "learned_for_task": null,
+      "H": 1,
+      "latent_dim": 4,
+      "horizon_steps": 10,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.002006692811846733,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 2.2706903658737234,
+      "acf_rmse": 0.2417761549127521,
+      "path_energy_normalized": 2.367727645203461
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q3.1",
+      "learned_for_task": null,
+      "H": 1,
+      "latent_dim": 4,
+      "horizon_steps": 50,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.002006692811846733,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 2.654195417530075,
+      "acf_rmse": 0.18382878112586007,
+      "path_energy_normalized": 2.706908099768703
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q1",
+      "learned_for_task": null,
+      "H": 8,
+      "latent_dim": 4,
+      "horizon_steps": 10,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.0019408594816923141,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 3.9481667127747055,
+      "acf_rmse": 0.23273964150542195,
+      "path_energy_normalized": 3.9755350615291425
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q1",
+      "learned_for_task": null,
+      "H": 8,
+      "latent_dim": 4,
+      "horizon_steps": 50,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.0019408594816923141,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 4.293121934389961,
+      "acf_rmse": 0.13037695654117193,
+      "path_energy_normalized": 4.397351833463098
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q2.0",
+      "learned_for_task": null,
+      "H": 8,
+      "latent_dim": 4,
+      "horizon_steps": 10,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.0019408594816923141,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 1.1878562698810626,
+      "acf_rmse": 0.24486374346482578,
+      "path_energy_normalized": 1.356201513374779
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q2.0",
+      "learned_for_task": null,
+      "H": 8,
+      "latent_dim": 4,
+      "horizon_steps": 50,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.0019408594816923141,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 1.1354157440224968,
+      "acf_rmse": 0.27138761976790776,
+      "path_energy_normalized": 1.351037094825873
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q3.0",
+      "learned_for_task": null,
+      "H": 8,
+      "latent_dim": 4,
+      "horizon_steps": 10,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.0019408594816923141,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 0.8562312290697608,
+      "acf_rmse": 0.2558054598747379,
+      "path_energy_normalized": 0.9130164631620191
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q3.0",
+      "learned_for_task": null,
+      "H": 8,
+      "latent_dim": 4,
+      "horizon_steps": 50,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.0019408594816923141,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 0.5385218240751609,
+      "acf_rmse": 0.2524652415491282,
+      "path_energy_normalized": 0.7228926889289558
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q2.1",
+      "learned_for_task": null,
+      "H": 8,
+      "latent_dim": 4,
+      "horizon_steps": 10,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.0019408594816923141,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 0.9766839167728166,
+      "acf_rmse": 0.3288680384240851,
+      "path_energy_normalized": 1.1996178392397965
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q2.1",
+      "learned_for_task": null,
+      "H": 8,
+      "latent_dim": 4,
+      "horizon_steps": 50,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.0019408594816923141,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 0.8644700651099468,
+      "acf_rmse": 0.19612540905604545,
+      "path_energy_normalized": 1.1189593727071725
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q3.1",
+      "learned_for_task": null,
+      "H": 8,
+      "latent_dim": 4,
+      "horizon_steps": 10,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.0019408594816923141,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 2.1509812292389627,
+      "acf_rmse": 0.1661319121366634,
+      "path_energy_normalized": 2.1259482803042378
+    },
+    {
+      "system": "2aib_A",
+      "method": "native_spib_latent_adapter",
+      "evaluation_task": "Q3.1",
+      "learned_for_task": null,
+      "H": 8,
+      "latent_dim": 4,
+      "horizon_steps": 50,
+      "start_frame_ids": [
+        70,
+        650,
+        1230,
+        1810
+      ],
+      "rollout_seconds": 0.0019408594816923141,
+      "failed_paths": 0,
+      "total_paths": 16,
+      "w1_normalized": 2.446266699564737,
+      "acf_rmse": 0.11179453982756685,
+      "path_energy_normalized": 2.462422010508207
+    }
+  ]
+}
