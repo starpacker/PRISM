@@ -76,22 +76,16 @@ def vamp2(paths, lag, rank=4):
     return float((singular[:rank] ** 2).sum())
 
 
-def fit_trial(mapping, history, train, tasks, ridge):
+def fit_trial(mapping, history, train, masses, tasks, ridge):
     z = [mapping.apply(res) for _, res in train]
     model = LinearDynamics.fit(z, history, ridge, mapping.masses)
     readouts = {}
     for task in tasks:
-        observed = np.concatenate([observe(task, a, masses, r) for (a, r), masses in train.references])
+        observed = np.concatenate([observe(task, a, masses, r) for a, r in train])
         geometric = np.concatenate([geometry_readout(task, x, mapping) for x in z])
         coef = np.linalg.lstsq(np.column_stack((np.ones(len(geometric)), geometric)), observed, rcond=1e-10)[0]
         readouts[task.name] = (coef, float(observed.std()))
     return model, readouts
-
-
-class TrainTrajectories(list):
-    def __init__(self, trajectories, masses):
-        super().__init__(trajectories)
-        self.references = [(trajectory, masses) for trajectory in trajectories]
 
 
 def score(model, mapping, readouts, tasks, holdout, masses, history, cfg, starts, seed):
@@ -133,6 +127,7 @@ def closure(model_short, model_long, coords):
 
 
 def main():
+    commit = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
     local = tomllib.loads(Path("configs/local.toml").read_text())
     cfg = tomllib.loads(Path("configs/m2_atlas.toml").read_text())
     stride = local["smoke"]["atlas_stride"]
@@ -154,13 +149,15 @@ def main():
         fit_range, select_range = rows[1]["fit_select_ranges"]
         block = max(cfg["histories"]) + max(cfg["horizons_steps"])
         used = block * cfg["starts"]
-        if train_count > fit_range[1] or select_range[0] + used > select_range[1]:
+        val_used = block * cfg["validation_starts"]
+        if train_count > fit_range[1] or select_range[0] + val_used > select_range[1]:
             raise ValueError("registered train and validation ranges do not support candidate grid")
         starts = (np.arange(cfg["starts"]) * block + max(cfg["histories"]) - 1).tolist()
         train_frame_ids = np.arange(train_count) * stride
-        val_frame_ids = (np.arange(used) + select_range[0]) * stride
+        val_frame_ids = (np.arange(val_used) + select_range[0]) * stride
+        val_starts = starts[:cfg["validation_starts"]]
         test_frame_ids = np.arange(used) * stride
-        train = TrainTrajectories([load(replicas[i], train_frame_ids, masses, units) for i in (1, 2)], masses)
+        train = [load(replicas[i], train_frame_ids, masses, units) for i in (1, 2)]
         validation = load(replicas[1], val_frame_ids, masses, units)
         candidates_by_k = {k: list(candidates(res_mass, k, tasks, cfg["candidate_seed"] + system_index))
                            for k in cfg["beads"]}
@@ -173,12 +170,12 @@ def main():
                 models = {}
                 for h in cfg["histories"]:
                     before = time.perf_counter()
-                    models[h] = (fit_trial(mapping, h, train, tasks, cfg["ridge"]), time.perf_counter() - before)
+                    models[h] = (fit_trial(mapping, h, train, masses, tasks, cfg["ridge"]), time.perf_counter() - before)
                 short, long = cfg["histories"]
                 gap = closure(models[short][0][0], models[long][0][0], mapping.apply(validation[1]))
                 for h, ((model, readouts), train_seconds) in models.items():
                     val, _, val_seconds = score(model, mapping, readouts, tasks, validation, masses, h,
-                                               cfg, starts, seed)
+                                               cfg, val_starts, seed)
                     trained.append(dict(mapping=mapping, kind=kind, H=h, model=model, readouts=readouts,
                                         validation=val, vamp2=vscore, closure_state_gap=gap if h == short else 0.,
                                         train_seconds=train_seconds, validation_seconds=val_seconds))
@@ -231,7 +228,7 @@ def main():
                                 test_rollout_and_eval_seconds=seconds,
                                 test_cross_task={t.name: measurements[t.name][horizon] for t in tasks}))
     dump(Path("results/M2_atlas_pilot.json"), {
-        "config": cfg, "git_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
+        "config": cfg, "git_commit": commit,
         "manifest_sha256": sha256(manifest.read_bytes()).hexdigest(),
         "protocol": "observed-history within-protein replica split",
         "results": results, "first_system_task_paths": path_examples,

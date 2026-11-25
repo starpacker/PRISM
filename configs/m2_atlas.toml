@@ -4,6 +4,7 @@ histories = [1, 8]
 horizons_steps = [10, 50]
 fit_frames_per_replica = 250
 starts = 4
+validation_starts = 3
 rollouts = 4
 ridge = 0.0001
 vamp_lag = 2
