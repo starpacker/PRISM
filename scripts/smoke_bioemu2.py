@@ -1,6 +1,6 @@
 """Run two ordered transitions using one local mapped validation anchor and MSA."""
 import argparse
-from hashlib import file_digest
+from hashlib import sha256
 import json
 from pathlib import Path
 import socket
@@ -10,8 +10,11 @@ import time
 
 
 def checksum(path):
+    digest = sha256()
     with path.open("rb") as handle:
-        return file_digest(handle, "sha256").hexdigest()
+        for block in iter(lambda: handle.read(1024 * 1024), b""):
+            digest.update(block)
+    return digest.hexdigest()
 
 
 def deny_network(event, args):

@@ -39,3 +39,18 @@ def test_reject_unsorted_frames():
         pytest.skip("local ATLAS unavailable")
     with pytest.raises(ValueError, match="strictly increasing"):
         read_sample(inspect_atlas(pdb, 1), [3, 1])
+
+
+def test_mdcath_insertion_codes_preserve_residue_and_psf_identity():
+    from prism.data import atom_metadata
+    from prism.geometry import maximum_bond_nm
+
+    path = BASE / "mdCATH/repo/data/mdcath_dataset_1hpgA02.h5"
+    if not path.is_file():
+        pytest.skip("local mdCATH unavailable")
+    replica = inspect_mdcath(path, 320, 0)
+    mass, residue_ids, pairs = atom_metadata(replica)
+    assert replica.n_residues == 99
+    assert residue_ids[-1] == 98
+    assert len(mass) == replica.n_atoms
+    assert maximum_bond_nm(read_sample(replica, [0]).xyz_nm, pairs) < .30

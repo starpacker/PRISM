@@ -72,13 +72,27 @@ def md_group(handle):
     return handle[next(iter(handle))]
 
 
+def mdcath_pdb_records(group):
+    records = [line for line in group["pdbProteinAtoms"][()].decode().splitlines()
+               if line.startswith(("ATOM  ", "HETATM"))]
+    if len(records) != group.attrs["numProteinAtoms"]:
+        raise ValueError(f"protein PDB atom rows disagree with mdCATH metadata: {group.name}")
+    return records
+
+
+def md_residue_keys(records):
+    return [(line[72:76].strip(), line[21:22], line[22:27].strip()) for line in records]
+
+
 def md_sequence(group):
-    ids, chains, names = (group[k][:] for k in ("resid", "chain", "resname"))
-    keys = list(zip(chains, ids, strict=True))
-    residues = [names[i].decode() for i, key in enumerate(keys) if i == 0 or key != keys[i - 1]]
+    records = mdcath_pdb_records(group)
+    keys = md_residue_keys(records)
+    residues = [line[17:20].strip() for i, line in enumerate(records)
+                if i == 0 or keys[i] != keys[i - 1]]
     if len(residues) != group.attrs["numResidues"]:
         raise ValueError(f"residue ordering disagrees with mdCATH metadata: {group.name}")
-    return "".join(map(seq1, residues))
+    aliases = {"HSD": "H", "HSE": "H", "HSP": "H"}
+    return "".join(seq1(residue, custom_map=aliases) for residue in residues)
 
 
 def inspect_mdcath(path, temperature_k, replicate):
@@ -144,19 +158,17 @@ def atom_metadata(replica):
     else:
         with h5py.File(replica.path) as handle:
             group = handle[replica.system]
-            ids = group["resid"][:]
-            chains = group["chain"][:]
-            residues = np.r_[0, np.cumsum((ids[1:] != ids[:-1]) | (chains[1:] != chains[:-1]))]
             psf = group["psf"][()].decode()
-            records = [line for line in group["pdbProteinAtoms"][()].decode().splitlines()
-                       if line.startswith(("ATOM  ", "HETATM"))]
+            records = mdcath_pdb_records(group)
+        keys = md_residue_keys(records)
+        residues = np.r_[0, np.cumsum([a != b for a, b in zip(keys[1:], keys[:-1], strict=True)])]
         atom_table = re.search(r"^\s*(\d+)\s+!NATOM[^\n]*\n", psf, re.MULTILINE)
         if atom_table is None:
             raise ValueError(f"PSF has no atom table: {replica.system}")
         rows = [line.split() for line in psf[atom_table.end():].splitlines()[:int(atom_table[1])]]
-        protein_ids = [(int(line[72:76].strip()[1:]), int(line[22:26]), line[12:16].strip())
+        protein_ids = [(int(line[72:76].strip()[1:]), line[22:27].strip(), line[12:16].strip())
                        for line in records]
-        psf_ids = {(int(row[1][1:]), int(row[2]), row[4]): (int(row[0]) - 1, float(row[7]))
+        psf_ids = {(int(row[1][1:]), row[2], row[4]): (int(row[0]) - 1, float(row[7]))
                    for row in rows if re.fullmatch(r"P\d+", row[1])}
         ordered = [psf_ids[key] for key in protein_ids]
         atom_index = {i: j for j, (i, _) in enumerate(ordered)}
