@@ -1,0 +1,495 @@
+{
+  "definition": "One ATLAS system per cluster, excluding every M0\u2013M3 smoke cluster",
+  "evidence": "Only saved topologies and file existence checked. Trajectories closed.",
+  "git_commit": "a329d94a1dc38b5e4ca6c1e206391488868c2434",
+  "global_split_sha256": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+  "excluded_smoke_split_sha256": "ef301f6d04b0ccf78205fd9c38437a051c04aa7b722b413173a935c33d826ef5",
+  "seed": 2915448,
+  "per_stratum": {
+    "train": 6,
+    "validation": 2,
+    "test": 2
+  },
+  "cohort": [
+    {
+      "dataset": "ATLAS",
+      "system": "1t8k_A",
+      "n_residues": 77,
+      "seq_hash": "985351cbeb7795d012151d1b7eb21b9240d6860fbe4c7632385b052146110634",
+      "cluster": "ATLAS:1t8k_A",
+      "split": "train",
+      "length_stratum": [
+        50,
+        89
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "5nir_A",
+      "n_residues": 74,
+      "seq_hash": "08978a255e8953a1c30474b64b7e7a92a7046e194a247ff306a51d2cb50b0394",
+      "cluster": "ATLAS:5nir_A",
+      "split": "train",
+      "length_stratum": [
+        50,
+        89
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "1zt5_A",
+      "n_residues": 80,
+      "seq_hash": "4b8d0c89babb94d4578821e4540da0f774413702e1f6ccde7557624e322f7b54",
+      "cluster": "ATLAS:1zt5_A",
+      "split": "train",
+      "length_stratum": [
+        50,
+        89
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "2zfz_D",
+      "n_residues": 79,
+      "seq_hash": "76d6abd78757f3730e1aec1039b645da1d417dc5628c31e7a31958f25510a893",
+      "cluster": "ATLAS:2zfz_D",
+      "split": "train",
+      "length_stratum": [
+        50,
+        89
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "2b97_A",
+      "n_residues": 71,
+      "seq_hash": "22919395d1f1dbbb14480e252dc9cc43e0a43a142f5f7f831feb0f2a3311e8c9",
+      "cluster": "ATLAS:2b97_A",
+      "split": "train",
+      "length_stratum": [
+        50,
+        89
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "3ipf_A",
+      "n_residues": 71,
+      "seq_hash": "127a8b98671731b46b3368701bb1b6b05af27c1c962c8db6b632751d8a389d9c",
+      "cluster": "ATLAS:3ipf_A",
+      "split": "train",
+      "length_stratum": [
+        50,
+        89
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "1xmk_A",
+      "n_residues": 79,
+      "seq_hash": "b335fe0c574aeabecd7eb1a0fb95b01931f95ff12d067bc4f19e520de69e99ad",
+      "cluster": "ATLAS:1xmk_A",
+      "split": "validation",
+      "length_stratum": [
+        50,
+        89
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "6dlm_A",
+      "n_residues": 75,
+      "seq_hash": "2a160c6e816a89ca9b7dc0ab5f491db11080b10560994c473098a2aa56cf11fe",
+      "cluster": "ATLAS:6dlm_A",
+      "split": "validation",
+      "length_stratum": [
+        50,
+        89
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "1ojh_C",
+      "n_residues": 65,
+      "seq_hash": "4d2b2c4aeefd60d48e08964a46ca77b5e9a2fa8fe6fc1a7a756b8d632dccb455",
+      "cluster": "ATLAS:1ojh_C",
+      "split": "test",
+      "length_stratum": [
+        50,
+        89
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "4ytw_C",
+      "n_residues": 81,
+      "seq_hash": "919c063d5dd8f0a5fe58f7bbc3e4bfda22ee67df6ae741e48be56af07fea0dd5",
+      "cluster": "ATLAS:4ytw_C",
+      "split": "test",
+      "length_stratum": [
+        50,
+        89
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "2pu9_A",
+      "n_residues": 110,
+      "seq_hash": "d804549142eaca56954ec2d35cd7e4e3c1210a8076fa13cb685cd83fcd65185b",
+      "cluster": "ATLAS:2pu9_A",
+      "split": "train",
+      "length_stratum": [
+        90,
+        129
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "1uz3_A",
+      "n_residues": 102,
+      "seq_hash": "ccc6a1711827adc0b6d89489dc8e5355bb990606421f469a9e605435fad61424",
+      "cluster": "ATLAS:1uz3_A",
+      "split": "train",
+      "length_stratum": [
+        90,
+        129
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "5v03_B",
+      "n_residues": 102,
+      "seq_hash": "2e938254667ffc061a76345e736930169b181208b8c07c2e752a71717557c4d3",
+      "cluster": "ATLAS:5v03_B",
+      "split": "train",
+      "length_stratum": [
+        90,
+        129
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "3a7l_A",
+      "n_residues": 128,
+      "seq_hash": "874ab243d1d3fc2b824adcf67d2b7a725164e078f4a3ad0d3b4b9bcd0fea1cd2",
+      "cluster": "ATLAS:3a7l_A",
+      "split": "train",
+      "length_stratum": [
+        90,
+        129
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "3bn0_A",
+      "n_residues": 112,
+      "seq_hash": "a9bd8e045ed96b0debb464bc8536a1bc5394d570a13f24a4fe11e2bc42b11ae6",
+      "cluster": "ATLAS:3bn0_A",
+      "split": "train",
+      "length_stratum": [
+        90,
+        129
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "2nwv_A",
+      "n_residues": 114,
+      "seq_hash": "e1b18c16d31137276f456f4e04d9f40765209d67099140c1869baddfca792173",
+      "cluster": "ATLAS:2nwv_A",
+      "split": "train",
+      "length_stratum": [
+        90,
+        129
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "3fp5_A",
+      "n_residues": 106,
+      "seq_hash": "e7beb9c0851e4b2676c8ac4b802c4dd5a932f435be89d408aac730ba22f17e8a",
+      "cluster": "ATLAS:3fp5_A",
+      "split": "validation",
+      "length_stratum": [
+        90,
+        129
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "3pkz_A",
+      "n_residues": 124,
+      "seq_hash": "4348858dbb971a505754069ebddc22b60b434742563b1a4512d3679111eabb5c",
+      "cluster": "ATLAS:3pkz_A",
+      "split": "validation",
+      "length_stratum": [
+        90,
+        129
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "2qjz_A",
+      "n_residues": 123,
+      "seq_hash": "4ef307544ecda30c676f285aa16fe5ffc8e375abda5f4de5ea78a9f1f57a86bc",
+      "cluster": "ATLAS:2qjz_A",
+      "split": "test",
+      "length_stratum": [
+        90,
+        129
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "6yhu_B",
+      "n_residues": 117,
+      "seq_hash": "c26df6dd0f9d06c13f9ee45e5118e486fc5786cd4363712ffba44afc29d88d2f",
+      "cluster": "ATLAS:6yhu_B",
+      "split": "test",
+      "length_stratum": [
+        90,
+        129
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "5dje_B",
+      "n_residues": 140,
+      "seq_hash": "93f6eeecc2662994c568569db8488b8106b7ad35448e95e9cf2b40aaf856f131",
+      "cluster": "ATLAS:5dje_B",
+      "split": "train",
+      "length_stratum": [
+        130,
+        179
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "2ims_A",
+      "n_residues": 171,
+      "seq_hash": "405ecc727e491523e2e83343023fec867da99b52fb3dbfc5c7cd78b6b9a9bf8b",
+      "cluster": "ATLAS:2ims_A",
+      "split": "train",
+      "length_stratum": [
+        130,
+        179
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "2dt4_A",
+      "n_residues": 143,
+      "seq_hash": "acff25a75cf5e438573a64ede610435802847a327c98d63a32605a5fdf7e8218",
+      "cluster": "ATLAS:2dt4_A",
+      "split": "train",
+      "length_stratum": [
+        130,
+        179
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "3lq9_A",
+      "n_residues": 134,
+      "seq_hash": "287e29b2d1b7ce3c19cd372f000068c5d87f142dcd8eccbc0af1f20484fd1d78",
+      "cluster": "ATLAS:3lq9_A",
+      "split": "train",
+      "length_stratum": [
+        130,
+        179
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "3h2d_B",
+      "n_residues": 155,
+      "seq_hash": "141f29ac10fe6e14a2e1f385553dc7d07227b60a6762ed331368f6fedd667ff4",
+      "cluster": "ATLAS:3h2d_B",
+      "split": "train",
+      "length_stratum": [
+        130,
+        179
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "1rk8_B",
+      "n_residues": 147,
+      "seq_hash": "20f7ccec3003138a00b65b8e60035f5ff9c4edd5abbef264092e5f6a5567c26a",
+      "cluster": "ATLAS:1rk8_B",
+      "split": "train",
+      "length_stratum": [
+        130,
+        179
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "5wfy_A",
+      "n_residues": 136,
+      "seq_hash": "bd410ba265c65c23832017640aa5c29c98ba6f5b44da083e7b299b9d14b1be71",
+      "cluster": "ATLAS:5wfy_A",
+      "split": "validation",
+      "length_stratum": [
+        130,
+        179
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "2pag_A",
+      "n_residues": 135,
+      "seq_hash": "93372dd8deff4d9dbeb8445c03ce601524b2f7ae6877590c0afb8bd5fe02fbcf",
+      "cluster": "ATLAS:2pag_A",
+      "split": "validation",
+      "length_stratum": [
+        130,
+        179
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "6q9c_A",
+      "n_residues": 155,
+      "seq_hash": "932115d7dbb43f02f53bcc6cbcf60d4e54ddcb8fc215d1f56ffb3d1a8a9288dd",
+      "cluster": "ATLAS:6q9c_A",
+      "split": "test",
+      "length_stratum": [
+        130,
+        179
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "4xb6_E",
+      "n_residues": 150,
+      "seq_hash": "d646f7b19527e83478a6640ad13dfd9e51b78996ea8b2a8e5451915c3188c090",
+      "cluster": "ATLAS:4xb6_E",
+      "split": "test",
+      "length_stratum": [
+        130,
+        179
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "2ov9_C",
+      "n_residues": 216,
+      "seq_hash": "6e4f08c969b732841fb24567a41efc7b5c9705c90db5a16a0ad401e7541f3afb",
+      "cluster": "ATLAS:2ov9_C",
+      "split": "train",
+      "length_stratum": [
+        180,
+        259
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "3vor_A",
+      "n_residues": 182,
+      "seq_hash": "fea96637ca6893ee3a93cb083cd92b3efd1b050ccdb6f915d417d8bff1b00cb6",
+      "cluster": "ATLAS:3vor_A",
+      "split": "train",
+      "length_stratum": [
+        180,
+        259
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "4qtq_A",
+      "n_residues": 214,
+      "seq_hash": "2ae19dd598a17495b9f462a5602e8262951be5254b5af59614523a67315e4c71",
+      "cluster": "ATLAS:4qtq_A",
+      "split": "train",
+      "length_stratum": [
+        180,
+        259
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "3kvd_D",
+      "n_residues": 242,
+      "seq_hash": "e52e74453df4b3472be2e1766fac9b3a85f79b3e1192d56732d5fde4b5508a84",
+      "cluster": "ATLAS:3kvd_D",
+      "split": "train",
+      "length_stratum": [
+        180,
+        259
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "3lvu_D",
+      "n_residues": 258,
+      "seq_hash": "fd159771fb0df43617870984ab7479764b33601f957fe154ba5f9757205a5fec",
+      "cluster": "ATLAS:3lvu_D",
+      "split": "train",
+      "length_stratum": [
+        180,
+        259
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "7e2s_A",
+      "n_residues": 233,
+      "seq_hash": "44ea7120066ea96c86b98c82ed571fec3b0b599af91fd8015f387c90cbf6d39c",
+      "cluster": "ATLAS:1y6i_A",
+      "split": "train",
+      "length_stratum": [
+        180,
+        259
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "1fx4_A",
+      "n_residues": 231,
+      "seq_hash": "4e8c435ed859f3153223b3c0ffc768cbfe0b531a815dbd98cea03654b0df8f9c",
+      "cluster": "ATLAS:1fx4_A",
+      "split": "validation",
+      "length_stratum": [
+        180,
+        259
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "2bmo_B",
+      "n_residues": 194,
+      "seq_hash": "71377389be8d404e88927b393aee4760970fa35506f67622411b07de822b7c3f",
+      "cluster": "ATLAS:2bmo_B",
+      "split": "validation",
+      "length_stratum": [
+        180,
+        259
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "2f5t_X",
+      "n_residues": 233,
+      "seq_hash": "765fb764abd5e316cab153072b5cd0b29af6ad9c2e601e9d188d40fd2c205cff",
+      "cluster": "ATLAS:2f5t_X",
+      "split": "test",
+      "length_stratum": [
+        180,
+        259
+      ]
+    },
+    {
+      "dataset": "ATLAS",
+      "system": "4erv_A",
+      "n_residues": 207,
+      "seq_hash": "d9921a38e33b6020cfc6c49ff0e00567d695312b6fdfdb279bba309d434a068c",
+      "cluster": "ATLAS:4erv_A",
+      "split": "test",
+      "length_stratum": [
+        180,
+        259
+      ]
+    }
+  ]
+}
