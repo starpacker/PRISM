@@ -15,3 +15,14 @@ max_horizon_frames = 100
 [groups]
 identity = 0.30
 coverage = 0.75
+
+[e0]
+atlas_systems = 8
+history = 1
+beads = 8
+fit_frames_per_replica = 160
+starts = 4
+steps = 50
+rollouts = 4
+ridge = 0.0001
+acf_lags = [1, 2, 5, 10, 20]

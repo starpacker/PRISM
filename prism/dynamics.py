@@ -1,0 +1,63 @@
+"""Fixed finite-history stochastic baseline and autonomous rollout interface."""
+from dataclasses import dataclass
+
+import numpy as np
+from scipy.linalg import solve
+
+
+@dataclass(frozen=True)
+class LinearDynamics:
+    mean: np.ndarray
+    coefficients: np.ndarray
+    noise_factor: np.ndarray
+    history: int
+    masses: np.ndarray
+
+    @classmethod
+    def fit(cls, trajectories, history, ridge=1e-4, masses=None):
+        trajectories = tuple(np.asarray(x, dtype=np.float64) for x in trajectories)
+        mean = np.concatenate(trajectories).mean(axis=0)
+        beads = len(mean)
+        masses = np.ones(beads) if masses is None else np.asarray(masses)
+        inputs, targets = [], []
+        for xyz in trajectories:
+            if len(xyz) <= history:
+                raise ValueError("training segment is too short for requested history")
+            xyz = xyz - mean
+            n = len(xyz) - history
+            x = np.stack([xyz[i:i + n] for i in range(history)], axis=1)
+            inputs.append(x.transpose(0, 3, 1, 2).reshape(n * 3, history * beads))
+            targets.append(xyz[history:].transpose(0, 2, 1).reshape(n * 3, beads))
+        x, y = np.concatenate(inputs), np.concatenate(targets)
+        gram = x.T @ x / len(x)
+        coeff = solve(gram + ridge * np.eye(len(gram)), x.T @ y / len(x), assume_a="pos")
+        residual = y - x @ coeff
+        cov = residual.T @ residual / len(residual)
+        values, vectors = np.linalg.eigh(cov)
+        factor = vectors * np.sqrt(np.maximum(values, 1e-12))
+        return cls(mean, coeff, factor, history, masses)
+
+    def step(self, queue, rng):
+        shape = queue.shape
+        centered = (queue - self.mean).transpose(0, 3, 1, 2).reshape(shape[0], 3, -1)
+        mean = (centered @ self.coefficients).transpose(0, 2, 1) + self.mean
+        noise = (rng.normal(size=(shape[0], 3, shape[2])) @ self.noise_factor.T).transpose(0, 2, 1)
+        frames = mean + noise
+        return frames - np.average(frames - self.mean, axis=-2, weights=self.masses)[:, None, :]
+
+
+def generate(model, observed_history, steps, samples, seed):
+    """Receive exactly H allowed frames, then update the queue from generated frames."""
+    observed_history = np.asarray(observed_history)
+    if observed_history.shape != (model.history, *model.mean.shape):
+        raise ValueError("rollout requires exactly the declared observed history")
+    if steps < 1 or samples < 1 or not np.isfinite(observed_history).all():
+        raise ValueError("invalid rollout request")
+    rng = np.random.default_rng(seed)
+    queue = np.broadcast_to(observed_history, (samples, *observed_history.shape)).copy()
+    result = np.empty((samples, steps, *model.mean.shape))
+    for index in range(steps):
+        result[:, index] = model.step(queue, rng)
+        queue[:, :-1] = queue[:, 1:]
+        queue[:, -1] = result[:, index]
+    return result
