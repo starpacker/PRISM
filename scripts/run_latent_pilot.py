@@ -1,4 +1,5 @@
 """Run dense latent projections and predictive bottlenecks on common ATLAS windows."""
+import argparse
 from collections import defaultdict
 from pathlib import Path
 import json
@@ -31,7 +32,22 @@ def to_replica(row):
                        for key in Replica.__dataclass_fields__})
 
 
+class NativeProjection:
+    def __init__(self, model):
+        self.model = model
+
+    def project(self, x):
+        _, _, latent, _ = self.model.transform(x.reshape(-1, x.shape[-1]), to_numpy=True)
+        return latent.reshape(*x.shape[:-1], -1)
+
+
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--native-spib", action="store_true", help="use the separately installed author SPIB wheel")
+    args = parser.parse_args()
+    if args.native_spib:
+        from scripts.smoke_spib import fit_native
+        from spib import __version__
     commit = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
     cfg = tomllib.loads(Path("configs/m2_latent.toml").read_text())
     pilot = tomllib.loads(Path("configs/m2_atlas.toml").read_text())
@@ -67,17 +83,39 @@ def main():
                       for atom, res in train])
         scale = y.std(axis=(0, 1))
         dimension = cfg["latent_dimension"]
-        learned = learning_projections(x, cfg["lag_frames"])
-        models = [(method, None, x @ p[:dimension].T, p[:dimension]) for method, p in learned.items()]
-        for j in [None, *range(len(tasks))]:
-            method = "local_spib_reconstruction" if j is None else "task_spib_adaptation"
+        if args.native_spib:
+            bounds = systems[name][1]["fit_select_ranges"][1]
+            frames = np.arange(bounds[0], bounds[1]) * stride
+            _, val_residue = load(r[1], frames, masses, units)
+            val_x = (pick_features(val_residue) - mean) / std
+            out_dir = Path("runs/M2_native_spib") / name
+            out_dir.mkdir(exist_ok=True, parents=True)
+            torch.manual_seed(seed)
             before = time.perf_counter()
-            fitted = fit_bottleneck(x, None if j is None else y[..., j], dimension, cfg,
-                                     seed + (0 if j is None else j + 1), refinement=j is None)
-            models.append((method, j, fitted.project(x), fitted))
-            diagnostics.append(dict(system=name, method=method, task=None if j is None else tasks[j].name,
-                                    active_states=fitted.active_states, training_loss=fitted.training_loss,
-                                    fit_seconds=time.perf_counter() - before))
+            try:
+                model = fit_native(x, val_x[None], seed, out_dir / "model", cfg["lag_frames"])
+                native = NativeProjection(model)
+                models = [("native_spib_latent_adapter", None, native.project(x), native)]
+                diagnostics.append(dict(system=name, status="fit", native_version=__version__,
+                                        fit_seconds=time.perf_counter() - before,
+                                        convergences=model.convergence_history))
+            except (ValueError, RuntimeError) as exc:
+                diagnostics.append(dict(system=name, status="failed", native_version=__version__,
+                                        message=str(exc) or "Native SPIB raised an empty error. See the fit log.",
+                                        fit_seconds=time.perf_counter() - before))
+                continue
+        else:
+            learned = learning_projections(x, cfg["lag_frames"])
+            models = [(method, None, x @ p[:dimension].T, p[:dimension]) for method, p in learned.items()]
+            for j in [None, *range(len(tasks))]:
+                method = "local_spib_reconstruction" if j is None else "task_spib_adaptation"
+                before = time.perf_counter()
+                fitted = fit_bottleneck(x, None if j is None else y[..., j], dimension, cfg,
+                                         seed + (0 if j is None else j + 1), refinement=j is None)
+                models.append((method, j, fitted.project(x), fitted))
+                diagnostics.append(dict(system=name, method=method, task=None if j is None else tasks[j].name,
+                                        active_states=fitted.active_states, training_loss=fitted.training_loss,
+                                        fit_seconds=time.perf_counter() - before))
         trained = [(method, j, projector, [(h, *fit(z, y, h, pilot["ridge"])) for h in cfg["histories"]])
                    for method, j, z, projector in models]
         raw_test = np.arange(pilot["starts"] * block) * stride
@@ -101,7 +139,8 @@ def main():
                                             H=h, latent_dim=dimension, horizon_steps=horizon,
                                             start_frame_ids=raw_test[starts].tolist(), rollout_seconds=runtime,
                                             **values))
-    dump(Path("results/M2_latent_pilot.json"), {"git_commit": commit, "config": cfg, "pilot_config": pilot,
+    output = "results/M2_native_spib.json" if args.native_spib else "results/M2_latent_pilot.json"
+    dump(Path(output), {"git_commit": commit, "config": cfg, "pilot_config": pilot,
          "device": "CPU", "torch": str(torch.__version__), "systems": cohort,
          "fit_diagnostics": diagnostics, "results": results})
 
