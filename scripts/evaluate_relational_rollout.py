@@ -59,6 +59,7 @@ def evaluate(name, seed, cfg, device, rows):
     rng = torch.Generator(device=device).manual_seed(seed + 17)
     grouped = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))
     start=time.monotonic()
+    examples = {}
     path = RESULT / f"hard_{name}_{seed}.jsonl.gz"
     with gzip.open(path,"wt") as out:
         for pos in range(0,len(rows),cfg["batch_size"]):
@@ -74,6 +75,16 @@ def evaluate(name, seed, cfg, device, rows):
                 origin=z[:,None,-1:].expand(-1,paths.shape[1],-1,-1)
                 read=net.read(torch.cat((origin,paths),2),task)*stats[task,None,None,1]+stats[task,None,None,0]
                 predictions=hard_readout(read,task).cpu().numpy()
+                if m == "coupled":
+                    for i, (trace, query, t, _) in enumerate(part):
+                        if query.task not in examples:
+                            index_ids = index[i].tolist()
+                            examples[query.task] = dict(protein=trace.protein, replica=trace.replica, temp=trace.temp,
+                                query=query.key, origin=t, atom_indices=index_ids,
+                                atom_labels=[[trace.atom_labels[a] if a >= 0 else None for a in slot]
+                                             for slot in index_ids],
+                                latent_history=z[i].tolist(), emitted_latent=paths[i, :4].tolist(),
+                                emitted_observable=read[i, :4].tolist())
                 score=ex.score(predictions,np.asarray([r[3] for r in part]),task.cpu().numpy())
                 error=((paths[:,:,shifts-1].mean(1)-future)/scale).abs().mean(-1).cpu().numpy()
                 for i,(tr,q,t,y) in enumerate(part):
@@ -86,6 +97,9 @@ def evaluate(name, seed, cfg, device, rows):
                 for t,group in tasks.items()} for m,tasks in grouped.items()}
     ex.save(RESULT/f"hard_{name}_{seed}.json",dict(seed=seed,support=name,raw_sha256=ex.sha(path),
             seconds=time.monotonic()-start,metrics_by_protein=metrics))
+    with gzip.open(RESULT / f"paths_{name}_{seed}.json.gz", "wt") as out:
+        json.dump(dict(seed=seed, support=name, history_ns=2, dt_ns=1,
+                       examples=examples), out, allow_nan=False)
     print(f"hard {name} {seed}: {len(rows)} cases",flush=True)
 
 
