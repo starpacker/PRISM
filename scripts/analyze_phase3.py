@@ -10,14 +10,19 @@ from scripts.audit_data import dump
 
 def locked_runs(paths):
     cohort_file = Path("data/splits/atlas_phase2_cohort.json")
-    cohort = json.loads(cohort_file.read_text())["cohort"]
+    cohort_bytes = cohort_file.read_bytes()
+    cohort = json.loads(cohort_bytes)["cohort"]
+    manifest = Path("data/manifests/phase3_validation.jsonl").read_bytes()
+    labels = Path("data/splits/atlas_phase2_tasks.json").read_bytes()
     split = defaultdict(set)
     for row in cohort:
         split[row["split"]].add(row["system"])
     results = {}
     for name, path in paths.items():
         run = json.loads(path.read_bytes())
-        if (run["cohort_sha256"] != sha256(cohort_file.read_bytes()).hexdigest()
+        if (run["cohort_sha256"] != sha256(cohort_bytes).hexdigest()
+                or run["manifest_sha256"] != sha256(manifest).hexdigest()
+                or run["label_sha256"] != sha256(labels).hexdigest()
                 or set(run["train_order"]) != split["train"]
                 or set(run["validation_keys"]) != split["validation"]):
             raise ValueError(f"split mismatch: {path}")
@@ -32,8 +37,21 @@ def score_groups(run):
     groups = defaultdict(dict)
     for r in run["rows"]:
         key = (r["system"], r["task"], r["cap"])
-        groups[r["horizon_steps"], r["transition_systems"], r["ranking_systems"], r["method"]][key] = r["primary"]
+        group = groups[r["horizon_steps"], r["transition_systems"], r["ranking_systems"], r["method"]]
+        if key in group:
+            raise ValueError(f"duplicate score: {key}")
+        group[key] = r["primary"]
     return groups
+
+
+def by_task(left, right):
+    return {
+        family: paired_effect(
+            {k: v for k, v in left.items() if k[1].startswith(family)},
+            {k: v for k, v in right.items() if k[1].startswith(family)},
+        )
+        for family in ("Q1", "Q2", "Q3")
+    }
 
 
 def main():
@@ -45,6 +63,9 @@ def main():
     expected = [(4,4), (12,12), (24,4), (24,12), (24,24)]
     if sorted({k[1:3] for k in baseline}) != expected:
         raise ValueError("scale experiment is incomplete")
+    for name, groups in all_scores.items():
+        if any(len(scores) != 80 for scores in groups.values()):
+            raise ValueError(f"incomplete score block: {name}")
     response = {}
     for step in (10, 50):
         sections = {}
@@ -72,6 +93,12 @@ def main():
                                                                         baseline[step,24,24,"joint"])
                     arms["relative_vs_r1_search"] = paired_effect(groups[(*prefix,"relative_rank")],
                                                                   groups[(*prefix,"r1_search")])
+                    if name == "rollout_relative":
+                        relative = groups[(*prefix, "relative_rank")]
+                        arms["relative_vs_rollout_absolute_joint"] = paired_effect(relative, current)
+                        arms["relative_vs_universal_by_task"] = by_task(relative, groups[(*prefix, "universal")])
+                        arms["relative_vs_rank_only"] = paired_effect(
+                            relative, all_scores["relative_rank"][(*prefix, "relative_rank")])
                 comparisons[f"{transition}_{rank}"] = arms
             sections[name] = comparisons
         response[step] = sections

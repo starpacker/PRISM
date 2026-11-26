@@ -1,0 +1,2138 @@
+{
+  "commit": "68a3026da51fb17cab51ec54ce8acc0a05b49796",
+  "configuration": {
+    "aevum_root": "/liuyutian/Aevum",
+    "cypa_source": "results/reference/cypa_V1_V2_verified_v1/branches.csv",
+    "cypa_event": "systems/cypa_wt_apo_2n0t_A_model15_v1/events/phe113_out_to_in.yaml",
+    "cypa_primary_horizon_ns": 10.0,
+    "cypa_audit_horizon_ns": 5.0,
+    "cypa_dwell_ns": 0.1,
+    "cypa_grid_ns": 0.01,
+    "cypa_open_core_deg": [
+      -90,
+      -30
+    ],
+    "cypa_inward_core_deg": [
+      30,
+      90
+    ],
+    "cypa_resseq": 113,
+    "adk_source": "results/reference/adk_anton_equilibrium_dev_v1/coordinates.csv",
+    "adk_metadata": "results/reference/adk_anton_equilibrium_dev_v1/analysis.json",
+    "adk_dwell_ns": 2.0,
+    "exposure_stride": 10,
+    "exposure_probe_nm": 0.14,
+    "exposure_sphere_points": 240,
+    "cypa_sampling_strides": [
+      1,
+      2,
+      5,
+      10
+    ]
+  },
+  "cypa": {
+    "source_sha256": "3b0f1ec55d763f85e0f72ff769f73a47467185c6b80c715bb3e106ec721bb7cc",
+    "event_sha256": "6d13d428d430de98919eb659d41fc819f03ed9516d4cd9d962a18baede26ef26",
+    "branches": [
+      {
+        "branch": "x0_07d7897216c4de371122__seed4005",
+        "start": "x0_07d7897216c4de371122",
+        "environment": "openmm:dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7:4005",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "6f91f6b4427d58103163d5e40a27f9193c025bf582526a88c8615ec55ff57e1c",
+        "trajectory_sha256": "08e0c87d5500cfe2c78f85b9bf626ab0452ffaf593d68d9ec5d81ad74336049b",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 494,
+          "I": 7
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_07d7897216c4de371122__seed4006",
+        "start": "x0_07d7897216c4de371122",
+        "environment": "openmm:dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7:4006",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "d68415585b11f2a467f73931d94d4865e6a9b30c6a46a287212045375b134f1b",
+        "trajectory_sha256": "68c873e30619e47b50010746161609017e6fa12734f2953d5ab9aa6ea5d5ae2b",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 11,
+          "I": 432,
+          "B": 58
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "10": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_3333a8ba23ee3be1a53b__seed4007",
+        "start": "x0_3333a8ba23ee3be1a53b",
+        "environment": "openmm:ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201:4007",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "01249e94b81f74ed01aacc0da387f91afd3814b008c8f4da1ed523aba43314e8",
+        "trajectory_sha256": "3b0350e05b95f9a0ea10d36c45233fd4796b4ed304ead9946847ffa074e1586c",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": true,
+        "upstream_hit": true,
+        "end_ns": 5.0,
+        "first_entry_ns": 1.9,
+        "frames": {
+          "A": 183,
+          "I": 201,
+          "B": 117
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            true
+          ],
+          "2": [
+            true,
+            true
+          ],
+          "5": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "10": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_3333a8ba23ee3be1a53b__seed4008",
+        "start": "x0_3333a8ba23ee3be1a53b",
+        "environment": "openmm:ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201:4008",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "1ab9b0b7c6cab473a4be2482a659699311519c0a84577dc2f5e26b3d77e0c351",
+        "trajectory_sha256": "da05bbc0fd5518f1fcd0e1daaa2f5b5d4ee892e4c2dee3aa6fba01050773422e",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 486,
+          "I": 15
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_9a6c330614acb186ca55__seed4001",
+        "start": "x0_9a6c330614acb186ca55",
+        "environment": "openmm:efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901:4001",
+        "protonation": "f52b140ebd1b5becb804a6315d85ccd050bf83bc066202bdf41986d01fbf40cf",
+        "topology_sha256": "cd73be71769a297e6d4e6dcbf8cb9166e8453890c9ec882613d483c897ca047d",
+        "trajectory_sha256": "aee18dd1f96eb9582bc7c21a8bab5ff893215466bb50474213ad0fa313965815",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 500,
+          "I": 1
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_9a6c330614acb186ca55__seed4002",
+        "start": "x0_9a6c330614acb186ca55",
+        "environment": "openmm:efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901:4002",
+        "protonation": "f52b140ebd1b5becb804a6315d85ccd050bf83bc066202bdf41986d01fbf40cf",
+        "topology_sha256": "2d7d3dbcaac902a5a6e9157318d210a94ddf3e27e6c66c591945d72f16eb88c6",
+        "trajectory_sha256": "a4b90e8cf892d7f50aeb36915d4e70630256df121941c9b57c97ef122e5221ac",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 318,
+          "I": 160,
+          "B": 23
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            true,
+            false
+          ],
+          "5": [
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "10": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_b8a775805742531bf256__seed4003",
+        "start": "x0_b8a775805742531bf256",
+        "environment": "openmm:a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f:4003",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "c8507163aab9e7be4393daf4b5f01dca8557ac1debe8b2fb141bc8be24c0609b",
+        "trajectory_sha256": "3e245f3823b54a1bde62373ec097b03ee03d295cfbf2b51b32cbf287b05a8ca7",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 500,
+          "I": 1
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_b8a775805742531bf256__seed4004",
+        "start": "x0_b8a775805742531bf256",
+        "environment": "openmm:a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f:4004",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "ffbcb76d746b973617cb0624683379fcc80aae15a5b3cf5006792332819b4ec9",
+        "trajectory_sha256": "0e8bcf82f2547a103ae714a824a21febb83ee28d95fd9997e0fd38f0540d20f1",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": true,
+        "upstream_hit": true,
+        "end_ns": 5.0,
+        "first_entry_ns": 4.6,
+        "frames": {
+          "A": 457,
+          "I": 3,
+          "B": 41
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            true
+          ],
+          "2": [
+            true,
+            true
+          ],
+          "5": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "10": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_07d7897216c4de371122__seed5001",
+        "start": "x0_07d7897216c4de371122",
+        "environment": "openmm:dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7:5001",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "7a1574e78f822c87a0b27f4975bddbeb1dd22a2aa2da5a3439f2ff58ca2ace92",
+        "trajectory_sha256": "b77bfa2e4c42acbb26c93f098bedd73e4414b6fd83fa9e0fbe605dc9702550e0",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 500,
+          "I": 1
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_07d7897216c4de371122__seed5002",
+        "start": "x0_07d7897216c4de371122",
+        "environment": "openmm:dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7:5002",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "d903d9ef196465ed43f6d47fbe1eac60cba59c0928fae5e8ab36fb40f813a1fa",
+        "trajectory_sha256": "626c041cfd604d60750dee1547b40613f1683c40523c384882383c09bf800620",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 495,
+          "I": 6
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_07d7897216c4de371122__seed5003",
+        "start": "x0_07d7897216c4de371122",
+        "environment": "openmm:dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7:5003",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "28158e4d5920854671c091da141ab0f16dfcd2fda20015e6a4de4499b255e5e4",
+        "trajectory_sha256": "7cd0fe1d6b6d2aaabdee63a78b2c8658ecb130fe7763eb2683c3a3eb5e602251",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 30,
+          "I": 470,
+          "B": 1
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_07d7897216c4de371122__seed5004",
+        "start": "x0_07d7897216c4de371122",
+        "environment": "openmm:dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7:5004",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "6071b81550d39bf86ed1c8212dfc841feb850ef3127273160deea6623525a292",
+        "trajectory_sha256": "af8b5b71b7f74db19830058d75f3fe18cc56aee68658eebacf30ed071075203b",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": true,
+        "upstream_hit": true,
+        "end_ns": 5.0,
+        "first_entry_ns": 1.56,
+        "frames": {
+          "A": 146,
+          "B": 326,
+          "I": 29
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            true
+          ],
+          "2": [
+            true,
+            true
+          ],
+          "5": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "10": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_07d7897216c4de371122__seed5005",
+        "start": "x0_07d7897216c4de371122",
+        "environment": "openmm:dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7:5005",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "bf7b1b33ead3dcefe76a40ff64589b524ffae4c70eadf590030f1c841c53dc59",
+        "trajectory_sha256": "c3249660292a826dddc9a6d088af4d498e6e9d3c853be672b39cc776dadad5b3",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 496,
+          "I": 5
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_07d7897216c4de371122__seed5006",
+        "start": "x0_07d7897216c4de371122",
+        "environment": "openmm:dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7:5006",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "43cef805b51773a0916b24930d65b1c09640aa74d5c252f227ed45441027decb",
+        "trajectory_sha256": "e62b08ddd0bbc81475440691f88c2d5fd0b19ba147d2558e9304568d103dc0e4",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": true,
+        "upstream_hit": true,
+        "end_ns": 5.0,
+        "first_entry_ns": 1.62,
+        "frames": {
+          "A": 159,
+          "I": 7,
+          "B": 335
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            true
+          ],
+          "2": [
+            true,
+            true
+          ],
+          "5": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "10": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_3333a8ba23ee3be1a53b__seed5101",
+        "start": "x0_3333a8ba23ee3be1a53b",
+        "environment": "openmm:ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201:5101",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "c45a44a1c730a3235a6f3ead6b7f847113cff20b950cc510aef83749781dc22e",
+        "trajectory_sha256": "52d3101f9fa2aff6f68378bd82ecfe1c4bd927522d304a2c15ae636dc85b85d3",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 233,
+          "I": 220,
+          "B": 48
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "10": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            false,
+            true,
+            true
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_3333a8ba23ee3be1a53b__seed5102",
+        "start": "x0_3333a8ba23ee3be1a53b",
+        "environment": "openmm:ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201:5102",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "0eb40a7169a78f916e0e92ebb4b1f5227f876865da064ab197f3844c5dea5777",
+        "trajectory_sha256": "e41bd099b4fc37dcd79d868ba203d1a2df4f6997af6f3eab55bdf5928a8fefbc",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": true,
+        "upstream_hit": true,
+        "end_ns": 5.0,
+        "first_entry_ns": 2.01,
+        "frames": {
+          "A": 70,
+          "I": 106,
+          "B": 325
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            true
+          ],
+          "2": [
+            true,
+            true
+          ],
+          "5": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "10": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_3333a8ba23ee3be1a53b__seed5103",
+        "start": "x0_3333a8ba23ee3be1a53b",
+        "environment": "openmm:ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201:5103",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "2e740688f4df51767e95c8356a38f6744e6af695aa22f1b35dd128b30ae57f38",
+        "trajectory_sha256": "d07942073152fdef1ef13ac70f6eb30c49c46342c8dd5fe9ddd7e34dbba92fc1",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 294,
+          "I": 207
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_3333a8ba23ee3be1a53b__seed5104",
+        "start": "x0_3333a8ba23ee3be1a53b",
+        "environment": "openmm:ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201:5104",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "eb51a2269d5dad01da8be46bbbcfda9c9753ba67ea3827b888be30a59c097a6e",
+        "trajectory_sha256": "86ca0714e97a98b2cded93041326e0579d9ce9a99d4440683eb57ec3c9781900",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 410,
+          "I": 91
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_3333a8ba23ee3be1a53b__seed5105",
+        "start": "x0_3333a8ba23ee3be1a53b",
+        "environment": "openmm:ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201:5105",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "694a10b6d30064d0b39806aaf013944cc63525e5dcce680f152edad2ba78d0ec",
+        "trajectory_sha256": "4dec70a4a44b201357c2f83b9e10eefd9bd94c6ae3ce7a801f0fa045f6582300",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 33,
+          "I": 468
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_3333a8ba23ee3be1a53b__seed5106",
+        "start": "x0_3333a8ba23ee3be1a53b",
+        "environment": "openmm:ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201:5106",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "56ba9a602a7af01f725c4156ae36d76a36bbdc7b7ca0ad0c25dfb676fae79c6e",
+        "trajectory_sha256": "f97e4a8fab4f087a82399e70b42691fd0eea6f9544972f4bad20c07bd6a59eaf",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": true,
+        "upstream_hit": true,
+        "end_ns": 5.0,
+        "first_entry_ns": 3.41,
+        "frames": {
+          "A": 131,
+          "I": 211,
+          "B": 159
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            true
+          ],
+          "2": [
+            true,
+            true
+          ],
+          "5": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "10": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_9a6c330614acb186ca55__seed5201",
+        "start": "x0_9a6c330614acb186ca55",
+        "environment": "openmm:efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901:5201",
+        "protonation": "f52b140ebd1b5becb804a6315d85ccd050bf83bc066202bdf41986d01fbf40cf",
+        "topology_sha256": "183e5c3821c7f84a10ff8a76aa6308b3031450cea3ee719821d9d7bcd792c688",
+        "trajectory_sha256": "e53ab51ad2eed6aa1e35fa0d693850439e458f95aa199ab991481ab9e59102fa",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 495,
+          "I": 6
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_9a6c330614acb186ca55__seed5202",
+        "start": "x0_9a6c330614acb186ca55",
+        "environment": "openmm:efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901:5202",
+        "protonation": "f52b140ebd1b5becb804a6315d85ccd050bf83bc066202bdf41986d01fbf40cf",
+        "topology_sha256": "63fda31f568260248fcd82c14838773f0dc784b4876604e5e8d3dc0f516296ba",
+        "trajectory_sha256": "274920ec1ae6a2d871db81d4517e2f6136591fa93f1ffc04229025e8acb80209",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": true,
+        "upstream_hit": true,
+        "end_ns": 5.0,
+        "first_entry_ns": 2.2,
+        "frames": {
+          "A": 104,
+          "I": 118,
+          "B": 279
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            true
+          ],
+          "2": [
+            true,
+            true
+          ],
+          "5": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "10": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_9a6c330614acb186ca55__seed5203",
+        "start": "x0_9a6c330614acb186ca55",
+        "environment": "openmm:efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901:5203",
+        "protonation": "f52b140ebd1b5becb804a6315d85ccd050bf83bc066202bdf41986d01fbf40cf",
+        "topology_sha256": "20c2f2e9a1348ca916dc32ad399f333806b3c33b904901e380a93945bd8170fe",
+        "trajectory_sha256": "8695a3ce580004f179bd0f722123585eef6e1491d30748643dfff756614f7884",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 495,
+          "I": 6
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_9a6c330614acb186ca55__seed5204",
+        "start": "x0_9a6c330614acb186ca55",
+        "environment": "openmm:efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901:5204",
+        "protonation": "f52b140ebd1b5becb804a6315d85ccd050bf83bc066202bdf41986d01fbf40cf",
+        "topology_sha256": "1be2b0bd2b34a3493d6ba47a5c2df8407a6326e223096b21b84e35dfe3c05cea",
+        "trajectory_sha256": "8899f37397dff6e38c8c06a97f121338a3b17e90ad8d498c5eafd72425224ef2",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": true,
+        "upstream_hit": true,
+        "end_ns": 5.0,
+        "first_entry_ns": 2.83,
+        "frames": {
+          "A": 446,
+          "I": 6,
+          "B": 49
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            true
+          ],
+          "2": [
+            true,
+            true
+          ],
+          "5": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "10": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_9a6c330614acb186ca55__seed5205",
+        "start": "x0_9a6c330614acb186ca55",
+        "environment": "openmm:efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901:5205",
+        "protonation": "f52b140ebd1b5becb804a6315d85ccd050bf83bc066202bdf41986d01fbf40cf",
+        "topology_sha256": "3ebb2a187bbd61a5a141039cc11c63b59c6f47fd4c3a7dd274ee608f91c579a1",
+        "trajectory_sha256": "423924652604f08e3440504e70aaeb36635cb0aa5dd49cf0dbca1bbfd1d5e3b8",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 500,
+          "I": 1
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_9a6c330614acb186ca55__seed5206",
+        "start": "x0_9a6c330614acb186ca55",
+        "environment": "openmm:efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901:5206",
+        "protonation": "f52b140ebd1b5becb804a6315d85ccd050bf83bc066202bdf41986d01fbf40cf",
+        "topology_sha256": "34a7692d203d44f9dc275185001cd407b61b8110b4478e0420ec07546ae8d2b6",
+        "trajectory_sha256": "0cb3a585edbb03fcbd64dad925273c61773fb239093cbad0440d7247c692fbb9",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 487,
+          "I": 14
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_b8a775805742531bf256__seed5301",
+        "start": "x0_b8a775805742531bf256",
+        "environment": "openmm:a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f:5301",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "2f22a4685d7e70579a20a1c361bcc6442fafe711d7bdb99f41e54678875ecfd0",
+        "trajectory_sha256": "eb48932f16d5bf1c18bb394483a6ded6c4d31dadc4369b48f8a96f101a7ccd6e",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 498,
+          "I": 3
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_b8a775805742531bf256__seed5302",
+        "start": "x0_b8a775805742531bf256",
+        "environment": "openmm:a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f:5302",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "01f65a44aaa0fc41cf4387728765b9d5d483137c4693e55b3dc34cd45759eaef",
+        "trajectory_sha256": "624d4794d9ac3bfced151189d6839462d989c48e8520d5cdaa49b0e2b172a457",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 500,
+          "I": 1
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_b8a775805742531bf256__seed5303",
+        "start": "x0_b8a775805742531bf256",
+        "environment": "openmm:a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f:5303",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "c93774e013b494b51aa05d10f5ce32b5ba09451ecc886e4cd92152097789e12b",
+        "trajectory_sha256": "faeb505f4ac15137c8a81fe13e6a57a7b3b8c77db3305b23f4bd53f760596f83",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 500,
+          "I": 1
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_b8a775805742531bf256__seed5304",
+        "start": "x0_b8a775805742531bf256",
+        "environment": "openmm:a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f:5304",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "80a04a805e8294e011aac1afa3b2e2c6eb01f4fb3b0fe3c65cb0902e8d7f4001",
+        "trajectory_sha256": "25b6737fc7d91dfceafb05b80dd46fe1c4038c25c1d8e5d073856122f3e02cd1",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 495,
+          "I": 6
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_b8a775805742531bf256__seed5305",
+        "start": "x0_b8a775805742531bf256",
+        "environment": "openmm:a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f:5305",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "4d14c709757860cfeefb94eee4afc49d140c1eb0c7bc039b889dffd658d3b676",
+        "trajectory_sha256": "83ef2d814e07e4050359cbedc760d61a2bc4da9835ccb6cd3df40c3f35937b6c",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": false,
+        "upstream_hit": false,
+        "end_ns": 5.0,
+        "first_entry_ns": null,
+        "frames": {
+          "A": 498,
+          "I": 3
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            false
+          ],
+          "2": [
+            false,
+            false
+          ],
+          "5": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "10": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      },
+      {
+        "branch": "x0_b8a775805742531bf256__seed5306",
+        "start": "x0_b8a775805742531bf256",
+        "environment": "openmm:a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f:5306",
+        "protonation": "15a65a2def69a080550b3f3bc40f053a683d550c84e9153c58f3239615be69c2",
+        "topology_sha256": "a916774b2a0afca5d6fcc8b42aaf0e2c50ca014bace36f3c82591bfc0637a18a",
+        "trajectory_sha256": "03a089e8bece4603378b347041732d0422c39a2ca35630e45fca99381fc95950",
+        "timestamps_sha256": "0d1236e928f4efb708eb1c9c51dc57061766ec4556499746fd70750ecb02ef83",
+        "initial_state": "A",
+        "hit": true,
+        "upstream_hit": true,
+        "end_ns": 5.0,
+        "first_entry_ns": 2.09,
+        "frames": {
+          "A": 183,
+          "I": 23,
+          "B": 295
+        },
+        "native_frame_stride_hits": {
+          "1": [
+            true
+          ],
+          "2": [
+            true,
+            true
+          ],
+          "5": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "10": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "atom_names": [
+          "N",
+          "CA",
+          "CB",
+          "CG"
+        ]
+      }
+    ],
+    "upstream_primary_status": {
+      "right_censored": 23,
+      "hit": 9
+    },
+    "geometric_scope": "side-chain rotamer gate, not a cavity volume measurement"
+  },
+  "adk": {
+    "source_sha256": "9a18f1fb25d514079a146f2037427b103f8103ad5c436afcdeef981439902512",
+    "native_grid_ns": 0.2400000000000091,
+    "parent_trajectories": 1,
+    "opening": [
+      {
+        "enter_ns": 19.439999999999998,
+        "last_observed_ns": 22.8,
+        "duration_ns": 3.360000000000003,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 28.799999999999997,
+        "last_observed_ns": 33.36,
+        "duration_ns": 4.560000000000002,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 47.76,
+        "last_observed_ns": 53.04,
+        "duration_ns": 5.280000000000001,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 53.519999999999996,
+        "last_observed_ns": 74.16,
+        "duration_ns": 20.64,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 86.64,
+        "last_observed_ns": 89.28,
+        "duration_ns": 2.6400000000000006,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 89.75999999999999,
+        "last_observed_ns": 112.08,
+        "duration_ns": 22.320000000000007,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 112.56,
+        "last_observed_ns": 115.92,
+        "duration_ns": 3.3599999999999994,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 117.83999999999999,
+        "last_observed_ns": 125.03999999999999,
+        "duration_ns": 7.200000000000003,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 125.52,
+        "last_observed_ns": 141.35999999999999,
+        "duration_ns": 15.83999999999999,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 142.07999999999998,
+        "last_observed_ns": 159.6,
+        "duration_ns": 17.52000000000001,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 162.48,
+        "last_observed_ns": 165.35999999999999,
+        "duration_ns": 2.8799999999999955,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 225.6,
+        "last_observed_ns": 227.76,
+        "duration_ns": 2.1599999999999966,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 228.23999999999998,
+        "last_observed_ns": 230.64,
+        "duration_ns": 2.4000000000000057,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 232.79999999999998,
+        "last_observed_ns": 245.28,
+        "duration_ns": 12.480000000000018,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 246.48,
+        "last_observed_ns": 249.6,
+        "duration_ns": 3.1200000000000045,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 258.96,
+        "last_observed_ns": 261.36,
+        "duration_ns": 2.400000000000034,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 266.88,
+        "last_observed_ns": 273.59999999999997,
+        "duration_ns": 6.71999999999997,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 274.08,
+        "last_observed_ns": 280.08,
+        "duration_ns": 6.0,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 282.47999999999996,
+        "last_observed_ns": 326.15999999999997,
+        "duration_ns": 43.68000000000001,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 329.28,
+        "last_observed_ns": 332.15999999999997,
+        "duration_ns": 2.8799999999999955,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 343.2,
+        "last_observed_ns": 347.76,
+        "duration_ns": 4.560000000000002,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 351.12,
+        "last_observed_ns": 353.28,
+        "duration_ns": 2.159999999999968,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 358.56,
+        "last_observed_ns": 366.47999999999996,
+        "duration_ns": 7.919999999999959,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 366.96,
+        "last_observed_ns": 369.12,
+        "duration_ns": 2.160000000000025,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 379.91999999999996,
+        "last_observed_ns": 383.52,
+        "duration_ns": 3.6000000000000227,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 388.8,
+        "last_observed_ns": 396.0,
+        "duration_ns": 7.199999999999989,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 422.15999999999997,
+        "last_observed_ns": 424.32,
+        "duration_ns": 2.160000000000025,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 485.03999999999996,
+        "last_observed_ns": 488.4,
+        "duration_ns": 3.3600000000000136,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 567.36,
+        "last_observed_ns": 571.4399999999999,
+        "duration_ns": 4.079999999999927,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 582.48,
+        "last_observed_ns": 588.9599999999999,
+        "duration_ns": 6.4799999999999045,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 591.6,
+        "last_observed_ns": 593.76,
+        "duration_ns": 2.159999999999968,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 594.24,
+        "last_observed_ns": 596.4,
+        "duration_ns": 2.159999999999968,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 599.04,
+        "last_observed_ns": 601.1999999999999,
+        "duration_ns": 2.159999999999968,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 631.68,
+        "last_observed_ns": 634.8,
+        "duration_ns": 3.1200000000000045,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 649.4399999999999,
+        "last_observed_ns": 654.9599999999999,
+        "duration_ns": 5.519999999999982,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 693.8399999999999,
+        "last_observed_ns": 700.8,
+        "duration_ns": 6.960000000000036,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 707.04,
+        "last_observed_ns": 711.36,
+        "duration_ns": 4.32000000000005,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 730.3199999999999,
+        "last_observed_ns": 732.9599999999999,
+        "duration_ns": 2.6399999999999864,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 746.16,
+        "last_observed_ns": 748.56,
+        "duration_ns": 2.3999999999999773,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 771.12,
+        "last_observed_ns": 779.04,
+        "duration_ns": 7.919999999999959,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 780.0,
+        "last_observed_ns": 785.28,
+        "duration_ns": 5.279999999999973,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 786.0,
+        "last_observed_ns": 789.6,
+        "duration_ns": 3.6000000000000227,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 792.24,
+        "last_observed_ns": 796.3199999999999,
+        "duration_ns": 4.079999999999927,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 817.68,
+        "last_observed_ns": 821.04,
+        "duration_ns": 3.3600000000000136,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 824.4,
+        "last_observed_ns": 827.28,
+        "duration_ns": 2.8799999999999955,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 827.76,
+        "last_observed_ns": 830.64,
+        "duration_ns": 2.8799999999999955,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 854.4,
+        "last_observed_ns": 858.9599999999999,
+        "duration_ns": 4.559999999999945,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 859.4399999999999,
+        "last_observed_ns": 862.3199999999999,
+        "duration_ns": 2.8799999999999955,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 872.88,
+        "last_observed_ns": 879.8399999999999,
+        "duration_ns": 6.959999999999923,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 891.36,
+        "last_observed_ns": 893.76,
+        "duration_ns": 2.3999999999999773,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 909.8399999999999,
+        "last_observed_ns": 913.68,
+        "duration_ns": 3.840000000000032,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 925.4399999999999,
+        "last_observed_ns": 933.5999999999999,
+        "duration_ns": 8.159999999999968,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 934.0799999999999,
+        "last_observed_ns": 936.24,
+        "duration_ns": 2.160000000000082,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 971.76,
+        "last_observed_ns": 979.92,
+        "duration_ns": 8.159999999999968,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 981.12,
+        "last_observed_ns": 983.28,
+        "duration_ns": 2.159999999999968,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 986.88,
+        "last_observed_ns": 989.52,
+        "duration_ns": 2.6399999999999864,
+        "right_censored": false,
+        "left_censored": false
+      },
+      {
+        "enter_ns": 990.9599999999999,
+        "last_observed_ns": 994.56,
+        "duration_ns": 3.6000000000000227,
+        "right_censored": false,
+        "left_censored": false
+      }
+    ],
+    "closing": [
+      {
+        "enter_ns": 0.0,
+        "last_observed_ns": 2.16,
+        "duration_ns": 2.16,
+        "right_censored": false,
+        "left_censored": true
+      }
+    ],
+    "elapsed_ns": 1004.64,
+    "geometric_scope": "ligand cleft aperture proxy from the existing annotated trace"
+  }
+}
