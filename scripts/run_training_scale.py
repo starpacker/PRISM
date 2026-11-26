@@ -9,6 +9,7 @@ import time
 import tomllib
 
 import numpy as np
+from scipy.stats import rankdata
 from sklearn.ensemble import RandomForestRegressor
 
 from prism.data import inspect_atlas
@@ -21,8 +22,8 @@ from scripts.run_atlas_pilot import geometry_readout, load, score
 from scripts.run_prism_pilot import fit_target_probe, load_systems, static_calibration, train_shared
 
 
-def register(cohort, registry, local):
-    path = Path("runs/training_scale/manifest.jsonl")
+def register(cohort, registry, local, run_name):
+    path = Path("runs/training_scale") / f"{run_name}_manifest.jsonl"
     path.parent.mkdir(exist_ok=True, parents=True)
     rows, labels, ranges = [], {}, {}
     for entry in cohort:
@@ -78,15 +79,30 @@ def rank_labels(system, samples, results, dt, cfg, slopes):
                 if risk is not None:
                     feature = features(c, replace(task, horizon_ns=horizon * dt), system.reference, dt)
                     records.append((feature, risk, identity, c.history))
-    return [(x, y, max(0., probe[key][h] - probe[key][history])) for x, y, key, h in records]
+    return [(x, y, max(0., probe[key][h] - probe[key][history]), (system.key, *key[1:]))
+            for x, y, key, h in records]
 
 
-def fit_rank(labels, cfg):
-    x, risk, closure = zip(*labels, strict=True)
+def relative_targets(risk, groups):
+    groups_to_index = {}
+    for index, key in enumerate(groups):
+        groups_to_index.setdefault(key, []).append(index)
+    target = np.empty(len(risk))
+    for idx in groups_to_index.values():
+        ranks = rankdata(np.array(risk)[idx], method="average")
+        target[idx] = (ranks - .5) / len(ranks)
+    return target
+
+
+def fit_rank(labels, cfg, *, relative=False):
+    x, risk, closure, groups = zip(*labels, strict=True)
+    targets = [risk, closure]
+    if relative:
+        targets.append(relative_targets(risk, groups))
     models = [RandomForestRegressor(n_estimators=cfg["num_trees"], min_samples_leaf=cfg["min_leaf"],
                                     random_state=cfg["rank_seed"], n_jobs=1)
-              for _ in range(2)]
-    for model, target in zip(models, (risk, closure), strict=True):
+              for _ in targets]
+    for model, target in zip(models, targets, strict=True):
         model.fit(x, target)
     return models
 
@@ -96,19 +112,25 @@ def decisions(system, models, val, cfg, scale, dt):
     for horizon in cfg["horizons_steps"]:
         x = [[features(c, replace(t, horizon_ns=horizon * dt), system.reference, dt) for c in bank]
              for t in system.tasks]
-        risk, closure = (np.array([model.predict(row) for row in x]) for model in models)
+        risk, closure = (np.array([model.predict(row) for row in x]) for model in models[:2])
+        relative = np.array([models[2].predict(row) for row in x]) if len(models) == 3 else None
         for cap in scale["budgets"]:
             budget = Budget(max(cfg["beads"]), max(cfg["histories"]), cap)
             for j, task in enumerate(system.tasks):
                 base = risk.mean(axis=0)
                 selected = risk[j] + scale["closure_weight"] * closure[j]
-                for arm in ("joint", "universal", "fixed", "space_only", "time_only", "no_closure", "r1_search"):
+                arms = ["joint", "universal", "fixed", "space_only", "time_only", "no_closure", "r1_search"]
+                if relative is not None:
+                    arms.append("relative_rank")
+                for arm in arms:
                     if arm == "r1_search":
                         values = [m[task.name][horizon]["primary"] for m in val]
                         if not any(v is not None and budget.allows(c.mapping.K, c.history)
                                    for c, v in zip(bank, values, strict=True)):
                             continue
                         choice = choose(bank, [np.inf if v is None else v for v in values], budget, "joint")
+                    elif arm == "relative_rank":
+                        choice = choose(bank, relative[j], budget, "joint")
                     elif arm == "no_closure":
                         choice = choose(bank, risk[j], budget, "joint")
                     else:
@@ -119,14 +141,16 @@ def decisions(system, models, val, cfg, scale, dt):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--expanded", action="store_true")
+    parser.add_argument("--relative-rank", action="store_true")
     args = parser.parse_args()
+    run_name = "relative_rank" if args.relative_rank else ("expanded_basis" if args.expanded else "training_scale")
     cfg = tomllib.loads(Path("configs/m2_atlas.toml").read_text())
     scale = tomllib.loads(Path("configs/phase3_scaling.toml").read_text())
     local = tomllib.loads(Path("configs/local.toml").read_text())
     cohort_path = Path("data/splits/atlas_phase2_cohort.json")
     registry = Path("data/splits/atlas_phase2_tasks.json")
     cohort = json.loads(cohort_path.read_bytes())["cohort"]
-    systems, ranges, manifest = register(cohort, json.loads(registry.read_bytes())["systems"], local)
+    systems, ranges, manifest = register(cohort, json.loads(registry.read_bytes())["systems"], local, run_name)
     train = sorted((s for s in systems if s.split == "train"), key=lambda s: stable_rank(scale["seed"], s.key))
     validation = [s for s in systems if s.split == "validation"]
     stride = local["smoke"]["atlas_stride"]
@@ -153,8 +177,8 @@ def main():
                manifest_sha256=sha256(manifest.read_bytes()).hexdigest(), label_sha256=sha256(registry.read_bytes()).hexdigest(),
                train_order=[s.key for s in train], validation_keys=[s.key for s in validation],
                arms=[], rows=[])
-    output = Path("results/phase3_expanded_basis.json" if args.expanded else "results/phase3_training_scale.json")
-    for n in ([max(scale["sizes"])] if args.expanded else scale["sizes"]):
+    output = Path(f"results/phase3_{run_name}.json")
+    for n in ([max(scale["sizes"])] if args.expanded or args.relative_rank else scale["sizes"]):
         print("scale", n, flush=True)
         begin = time.perf_counter()
         weights, noise, slopes = train_shared(train[:n], cfg, {"transition_ridge":scale["ridge"]}, stride, dt, expanded=args.expanded)
@@ -170,7 +194,7 @@ def main():
         for m in ranks:
             samples = [item for s in train[:m] for item in teach[s.key]]
             begin = time.perf_counter()
-            fits[m] = fit_rank(samples, scale)
+            fits[m] = fit_rank(samples, scale, relative=args.relative_rank)
             out["arms"].append(dict(metadata, ranking_systems=m, labels=len(samples),
                                     ranking_seconds=time.perf_counter()-begin))
         for s in validation:
