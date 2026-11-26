@@ -11,13 +11,17 @@ from prism.relational_rollout import CoupledGLE
 CONTINUOUS = (0, 1, 2, 4)
 
 
-def first_dwell(path, task):
-    """First of three future matching frames, or zero where the event is absent."""
+def active_frames(path, task):
     value = path[:, 1:, 0]
     crossed = value >= .25
     changed_contact = (path[:, :1, 0] < .8) != (value < .8)
     active = torch.where((task == 5)[:, None], changed_contact, crossed)
-    active = torch.where((task == 9)[:, None], ~active, active)
+    return torch.where((task == 9)[:, None], ~active, active)
+
+
+def first_dwell(path, task):
+    """First of three future matching frames, or zero where the event is absent."""
+    active = active_frames(path, task)
     started = active.unfold(-1, 3, 1).all(-1)
     count = started.shape[-1]
     lead = torch.arange(1, count + 1, device=path.device)
@@ -26,6 +30,15 @@ def first_dwell(path, task):
     onset_second = torch.where(second, lead, count + 1).amin(-1)
     success = (onset <= count) & ((task != 8) | (onset < onset_second))
     return torch.where(success, onset, 0)
+
+
+def longest_dwell(path, task):
+    """Record the longest threshold run for paths with a matching first-passage event."""
+    active = active_frames(path, task)
+    ticks = torch.arange(1, active.shape[-1] + 1, device=path.device)
+    last_false = torch.where(active, 0, ticks).cummax(-1).values
+    length = (ticks - last_false).amax(-1)
+    return torch.where(first_dwell(path, task) > 0, length, 0)
 
 
 def regime_labels(path, task, scale):

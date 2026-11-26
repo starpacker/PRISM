@@ -3,6 +3,7 @@
 from collections import defaultdict
 import gzip
 import json
+from pathlib import Path
 
 import numpy as np
 
@@ -36,7 +37,7 @@ def main():
     clusters={r["system"]:r["cluster"] for r in ex.REG["folds"]["validation"]}
     identities=[(k[0],clusters[k[0]],k[1],experts[k]["target"]) for k in keys]
     reference=[experts[k]["score"] for k in keys]
-    previous=json.loads(open("results/relational_rollout/summary.json").read())["results"]["free"]
+    previous=json.loads(Path("results/relational_rollout/summary.json").read_text())["results"]["free"]
     outputs={}
     for arm in protocol["arms"]:
         forecast=[read(RESULT/f"{arm}_{seed}.jsonl.gz") for seed in seeds]
@@ -48,13 +49,11 @@ def main():
         averages=np.mean([[v[k]["score"] for k in keys] for v in forecast],axis=0)
         comparison=paired_tasks(identities,averages,reference,draws_seed=26112819)
         per_task=defaultdict(lambda:defaultdict(list))
-        timing=defaultdict(lambda:defaultdict(list))
         for k in keys:
             row=experts[k]
             if k[1] not in ex.CONT:
                 rates = [v[k]["event_rate"] for v in forecast]
                 per_task[k[1]][k[0]].append([np.mean(rates),row["target"]])
-                timing[k[1]][k[0]].append([v[k]["truth_onset"] for v in forecast])
         geometry=[json.loads((RESULT/f"geometry_{arm}_{seed}.json").read_text()) for seed in seeds]
         for q, name in enumerate(TASKS):
             item=comparison[name]
