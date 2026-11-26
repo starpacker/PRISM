@@ -1,0 +1,240 @@
+{
+  "protocol_sha256": "c7116209f61bb027f9dd8185a2570f4b51538c5f8ab8d2d48de4ed3a087eb518",
+  "split_sha256": "de270ffe4fc995a2eda0da192bb4b81774ad2bbe5af6a12529f2d02dd97c5678",
+  "atom_freeze_sha256": "62070ec37fc0f20dbdabed953b4d09dc2254414d1155019a50460b3628d8450e",
+  "checkpoints": {
+    "aligned_26112631": {
+      "family": "original",
+      "sha256": "5aea78610eb3f6eae3845396adf4c70875d8267e9834e7be8221094cc18eb48f",
+      "checkpoint_step": 1200
+    },
+    "aligned_26112632": {
+      "family": "original",
+      "sha256": "114521cee1af32af63289ba16d0c3cc61289987efebb8f68d88e41d9b616d498",
+      "checkpoint_step": 1200
+    },
+    "universal_26112631": {
+      "family": "original",
+      "sha256": "e0e97a96269402b611a1f62933b2000ec2cb0fc5211d1fc69f572d9d7fa3ccd8",
+      "checkpoint_step": 1200
+    },
+    "universal_26112632": {
+      "family": "original",
+      "sha256": "957ad9f43e71cacdf9161b535e194e04f13457d675649584d6c2612d6eca103e",
+      "checkpoint_step": 1200
+    },
+    "wide_26112631": {
+      "family": "original",
+      "sha256": "f4e1ee2334aae6ebc7c60f20355671a63391e10e4488b28a330560db257592cc",
+      "checkpoint_step": 1200
+    },
+    "wide_26112632": {
+      "family": "original",
+      "sha256": "fb67232f6356dae697bfcd07ce5a819f14afc71e186d4f9647cf3afd187d5321",
+      "checkpoint_step": 1200
+    }
+  },
+  "seconds": 152.58172141946852,
+  "fit_rows_sha256": "be3db221aa17a8ab4db6df72b7c40de774d1cb31bc08875cd0d1c17a93d2cdb6",
+  "heads_sha256": "8cacc06a452c5c575b4b0d49f0357762e4c55a73e64d30b04f0b5e2cad3c9795",
+  "config": {
+    "version": 1,
+    "seed": 26112643,
+    "horizon": 16,
+    "dwell": 3,
+    "threshold": 0.25,
+    "classes": [
+      "A_first",
+      "B_first",
+      "tie",
+      "neither"
+    ],
+    "modes": [
+      "aligned",
+      "universal",
+      "wide"
+    ],
+    "frozen_model_seeds": [
+      26112631,
+      26112632
+    ],
+    "features_draws": 8,
+    "max_train_per_endpoint": 5000,
+    "train_origin_stride": 4,
+    "eval_starts": [
+      2,
+      36,
+      68
+    ],
+    "fit_iterations": 60,
+    "max_leaf_nodes": 9,
+    "l2_regularization": 2.0,
+    "secondary_e3": "Four-class unscaled categorical Brier. At least 3 future samples confirm loss. A/B/tie observed before right censoring are usable; unknown class is tallied separately.",
+    "secondary_e4": "Recovery confirmation time is the third consecutive future frame below 0.25 loss. Eligibility requires current loss >=0.25. Estimate discrete hazard on known at-risk person-time and report train-only reverse-KM IPCW Brier at 1..16 ns and their unweighted mean.",
+    "input": "Four four-frame means of generated latent positions, averaged across eight draws, with static temperature, decision time, operand sizes and reference H/E classes. No observed task-label history in latent heads. Observable control sees three task histories and shared static inputs.",
+    "fit": "No backbone retraining. For each endpoint, cycle through shuffled proteins and draw one random eligible query-window per protein each round until the cap. No outcome-based oversampling. HistGradientBoosting, no early stopping; shared hyperparameters for all heads. Training frequencies and pooled discrete hazard form the prior.",
+    "uncertainty": "Average scores across seeds, then matched cases within protein then within sequence cluster. Paired 10000-draw percentile bootstrap; single cluster has no interval. Controls are prior, observable-history, universal and wide."
+  },
+  "coverage": {
+    "8": {
+      "all_eligible": {
+        "classes": {
+          "A_first": 2412,
+          "B_first": 2110,
+          "tie": 82,
+          "neither": 10448
+        },
+        "right_censored": 0
+      },
+      "selected": {
+        "classes": {
+          "A_first": 915,
+          "B_first": 860,
+          "tie": 38,
+          "neither": 3187
+        },
+        "right_censored": 0
+      }
+    },
+    "9": {
+      "all_eligible": {
+        "n": 11081,
+        "events": 3011,
+        "right_censored_before_16": 0,
+        "confirmed_at": [
+          0,
+          0,
+          962,
+          272,
+          270,
+          270,
+          202,
+          165,
+          144,
+          128,
+          138,
+          118,
+          97,
+          95,
+          81,
+          69
+        ],
+        "observed_at_risk": [
+          11081,
+          11081,
+          11081,
+          10119,
+          9847,
+          9577,
+          9307,
+          9105,
+          8940,
+          8796,
+          8668,
+          8530,
+          8412,
+          8315,
+          8220,
+          8139
+        ],
+        "known_state": [
+          11081,
+          11081,
+          11081,
+          11081,
+          11081,
+          11081,
+          11081,
+          11081,
+          11081,
+          11081,
+          11081,
+          11081,
+          11081,
+          11081,
+          11081,
+          11081
+        ]
+      },
+      "selected": {
+        "n": 5000,
+        "events": 1746,
+        "right_censored_before_16": 0,
+        "confirmed_at": [
+          0,
+          0,
+          612,
+          162,
+          139,
+          163,
+          105,
+          88,
+          79,
+          77,
+          87,
+          59,
+          44,
+          53,
+          41,
+          37
+        ],
+        "observed_at_risk": [
+          5000,
+          5000,
+          5000,
+          4388,
+          4226,
+          4087,
+          3924,
+          3819,
+          3731,
+          3652,
+          3575,
+          3488,
+          3429,
+          3385,
+          3332,
+          3291
+        ],
+        "known_state": [
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000
+        ]
+      }
+    }
+  },
+  "train_G": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "device": "cuda:1"
+}
