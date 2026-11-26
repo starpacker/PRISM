@@ -43,10 +43,10 @@ def draw_batch(dataset,cfg,steps,rng):
             torch.tensor(starts,dtype=torch.float32))
 
 
-def objective(model, example, cfg, *, projection_noise=0., generator=None, overlap_weight=0.):
+def objective(model, example, cfg, *, projection_noise=0., generator=None, overlap_weight=0., teacher_weight=0.):
     x,static,temp,task,y,origin = example
     h,dwell = cfg["history_frames"],cfg["dwell_frames"]
-    attention,context,query = model.setup(static,temp,task)
+    attention,context,query = model.setup_history(x[:,:h],static,temp,task)
     route = perturb_projection(attention,projection_noise,generator)
     z = model.encode(x,static,route)
     z_init = z[:,:h]
@@ -71,6 +71,12 @@ def objective(model, example, cfg, *, projection_noise=0., generator=None, overl
     loss = .6*geo + 1.1*endpoint + .02*one + .45*risk - .016*locality
     if overlap_weight:
         loss = loss + overlap_weight*projection_overlap(attention)
+    if teacher_weight:
+        cost = model.local_forecast_loss(x[:,:h],static,temp,task,reference,cfg["threshold"],dwell,y[:,h-1])
+        scale = cost.detach().mean(1,keepdim=True)+.025
+        target_weights = (-cost.detach()/(.25*scale)).softmax(dim=1)
+        pooled = attention.mean(2).clamp_min(1e-8)
+        loss = loss + teacher_weight*(cost.mean()-(target_weights*pooled.log()).sum(1).mean())
     return loss
 
 

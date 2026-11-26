@@ -41,6 +41,9 @@ class InstabilityModel(nn.Module):
         context = torch.cat((static.mean(1), temperature[:,None]), -1)
         return perturb_projection(attention,gumbel_scale,generator), context, query
 
+    def setup_history(self, history, static, temperature, task, **kwargs):
+        return self.setup(static,temperature,task,**kwargs)
+
     def encode(self, frames, static, attention):
         x = torch.cat((frames, static[:,None].expand(-1, frames.shape[1], -1, -1)), -1)
         tokens = 2 * self.values(x).tanh()
@@ -77,7 +80,7 @@ class InstabilityModel(nn.Module):
         return torch.stack(states,1), torch.stack(scales,1)
 
     def predict(self, history, static, temperature, task, noise, *, memory_off=False):
-        attention, context, query = self.setup(static, temperature, task)
+        attention, context, query = self.setup_history(history,static,temperature,task)
         z = self.encode(history, static, attention)
         states, _ = self.evolve(z, context, noise.shape[1], noise, memory_off=memory_off)
         return self.decode(states, query, task), attention
@@ -109,7 +112,7 @@ class RiskModel(InstabilityModel):
     def predict_risk(self, history, static, temp, task, noise, origin, dwell, *, memory_off=False, freeze_event_path=False,
                      mask_task=False, swap_task=False):
         wrong = (task+1)%len(TASKS) if swap_task else None
-        attention, context, query = self.setup(static,temp,task,mask_task=mask_task,selector_task=wrong)
+        attention, context, query = self.setup_history(history,static,temp,task,mask_task=mask_task,selector_task=wrong)
         z = self.encode(history,static,attention)
         states,_ = self.evolve(z,context,noise.shape[1],noise,memory_off=memory_off)
         event_states = z[:,-1:].expand_as(states) if freeze_event_path else states
