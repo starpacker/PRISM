@@ -34,14 +34,15 @@ def dihedral(x,ids):
     return sine,cosine
 
 
-def extract(trace,query,origin,picked,top):
+def extract(trace,query,origin,picked,top,*,history=True):
     slots,known,adjacent,ox,nitrogen=top
     n=len(slots)
     present=np.ones(len(trace.elem),dtype=bool)
     if picked is not None:
         present.fill(False)
         present[picked]=True
-    local=trace.xyz[origin-2:origin+1]
+    local=(trace.xyz[origin-2:origin+1] if history else
+           np.broadcast_to(trace.xyz[origin:origin+1], (3,*trace.xyz.shape[1:])))
     static=STATIC[trace.protein][0][None]
     resid_phi=np.flatnonzero(adjacent&known[1:,:3].all(1))+1
     resid_psi=np.flatnonzero(adjacent&known[:-1,:3].all(1))
