@@ -30,9 +30,11 @@ class InstabilityModel(nn.Module):
     def task_input(self, task, dtype):
         return torch.nn.functional.one_hot(task, len(TASKS)).to(dtype)
 
-    def setup(self, static, temperature, task, *, gumbel_scale=0., generator=None, mask_task=False):
+    def setup(self, static, temperature, task, *, gumbel_scale=0., generator=None, mask_task=False, selector_task=None):
         query = self.task_input(task, static.dtype)
-        selector_query = torch.full_like(query,1/len(TASKS)) if mask_task else query
+        selector_query = query if selector_task is None else self.task_input(selector_task,static.dtype)
+        if mask_task:
+            selector_query = torch.full_like(query,1/len(TASKS))
         scorer_input = static if self.mode=="universal" else torch.cat(
             (static, selector_query[:,None].expand(-1, self.groups, -1)), -1)
         attention = (self.scorer(scorer_input)/.45).softmax(1)
@@ -105,8 +107,9 @@ class RiskModel(InstabilityModel):
         return self.hazard(traits).squeeze(-1)
 
     def predict_risk(self, history, static, temp, task, noise, origin, dwell, *, memory_off=False, freeze_event_path=False,
-                     mask_task=False):
-        attention, context, query = self.setup(static,temp,task,mask_task=mask_task)
+                     mask_task=False, swap_task=False):
+        wrong = (task+1)%len(TASKS) if swap_task else None
+        attention, context, query = self.setup(static,temp,task,mask_task=mask_task,selector_task=wrong)
         z = self.encode(history,static,attention)
         states,_ = self.evolve(z,context,noise.shape[1],noise,memory_off=memory_off)
         event_states = z[:,-1:].expand_as(states) if freeze_event_path else states

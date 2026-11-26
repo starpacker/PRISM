@@ -62,7 +62,8 @@ def crps(samples, target):
 
 
 @torch.no_grad()
-def forecast(model,cases,query,cfg,*,memory_off=False,freeze_event_path=False):
+def forecast(model,cases,query,cfg,*,memory_off=False,freeze_event_path=False,
+             mask_task=False,swap_task=False):
     want = max(cfg["horizons_ns"])
     h,draws,slots = cfg["history_frames"],cfg["draws"],cfg["slots"]
     rng = torch.Generator().manual_seed(cfg["seed"]+query+709)
@@ -75,7 +76,8 @@ def forecast(model,cases,query,cfg,*,memory_off=False,freeze_event_path=False):
         if isinstance(model,RiskModel) and query==3:
             origin = torch.tensor([end for _,end in batch],dtype=x.dtype).repeat_interleave(draws)
             pred,attention,p = model.predict_risk(*base,noise,origin,cfg["dwell_frames"],
-                                                   memory_off=memory_off,freeze_event_path=freeze_event_path)
+                                                   memory_off=memory_off,freeze_event_path=freeze_event_path,
+                                                   mask_task=mask_task,swap_task=swap_task)
             risks.extend(p.numpy().reshape(len(batch),draws,want))
         else:
             pred,attention = model.predict(*base,noise,memory_off=memory_off)
