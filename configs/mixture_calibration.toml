@@ -1,0 +1,13 @@
+seeds = [26112631, 26112632]
+train_per_task = 1400
+projection_batch = 30
+batch_size = 64
+evaluation_batch = 64
+updates = 1500
+checks = [300, 750, 1500]
+draws_per_regime = 2
+scoring_draws = 64
+lr = 0.00065
+temperature = [0.055, 0.016]
+weights = [0.48, 0.60, 2.0, 0.4, 0.38, 0.38]
+class_weight = 0.08
