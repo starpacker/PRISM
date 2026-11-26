@@ -111,10 +111,10 @@ def args_for_intervention(name, rows, inputs, device):
         # Change only router instruction. Prefer same operator on a different region.
         other = [next((p for p in tr.queries if p.task==q.task and p.key!=q.key),
                       next(p for p in tr.queries if p.task!=q.task)) for tr,q,_,_ in rows]
-        role = torch.zeros_like(inputs[3])
+        role = np.zeros(tuple(inputs[3].shape), dtype=np.int64)
         for i,q in enumerate(other):
-            role[i,:len(q.mask)] = torch.as_tensor(q.mask, device=device)
-        return dict(route_task=inputs[4].new_tensor([q.task for q in other]),route_role=role)
+            role[i,:len(q.mask)] = q.mask
+        return dict(route_task=inputs[4].new_tensor([q.task for q in other]),route_role=torch.from_numpy(role).to(device))
     if name in ("replace","slot0"):
         return dict(intervention="remove_distal" if name=="replace" else "remove_slot")
     return {}
@@ -340,10 +340,12 @@ def evaluate():
                     writer.writerow(dict(zip(fields,(fold,tr.protein,clusters[tr.protein],tr.replica,tr.temp,
                                          t,q.task,q.key,seed,method,s,y,m),strict=True)))
             for method in ("persistence","observable","direct"):
+                print(fold,method,flush=True)
                 start=time.monotonic()
                 scores,means=baseline_predict(rows,models,method)
                 for seed in CFG["seeds"]:
                     write(seed,method,scores,means)
+                f.flush()
                 costs[fold+"."+method]=time.monotonic()-start
             for seed in CFG["seeds"]:
                 for mode in CFG["modes"]:
@@ -354,6 +356,7 @@ def evaluate():
                     net.load_state_dict(state["model"])
                     methods=[mode,"swapped","replace","slot0","snapshot"] if mode=="aligned" else [mode]
                     for method in methods:
+                        print(fold,seed,method,flush=True)
                         start=time.monotonic()
                         torch.manual_seed(seed+765)
                         scores,means,idx=predict(net,rows,device,state["mean"],state["scale"],CFG["draws"],method,rich=rich)

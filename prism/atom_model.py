@@ -7,6 +7,8 @@ No task observable or future frame enters generation.
 
 import math
 
+import numpy as np
+from scipy.spatial import cKDTree
 import torch
 from torch import nn
 
@@ -262,32 +264,38 @@ class AtomModel(nn.Module):
         outside the union of selected atoms. Distal means >=0.8 nm from both
         operands. Leave slots with no valid match intact.
         """
-        replacement = index.clone()
-        for b in range(len(index)):
-            valid = elem[b] >= 0
-            operand = valid & (role[b] > 0)
-            if not operand.any() or not (role[b, index[b].clamp_min(0)] == 0).any():
+        # Routing IDs are discrete. Compute nearest-neighbour lookup on the host
+        # in one transfer per array, avoiding a device barrier for each slot.
+        ids = index.detach().cpu().numpy()
+        result = ids.copy()
+        points = xyz[:, -1].detach().cpu().numpy()
+        elements = elem.detach().cpu().numpy()
+        roles = role.detach().cpu().numpy()
+        for b, slots in enumerate(ids):
+            valid = elements[b] >= 0
+            operand = valid & (roles[b] > 0)
+            chosen = slots[slots >= 0]
+            if not operand.any() or not (roles[b, chosen] == 0).any():
                 continue
-            points = xyz[b, -1]
-            distance = torch.cdist(points, points[operand]).amin(-1)
-            unused = valid & (role[b] == 0)
-            unused[index[b][index[b] >= 0]] = False
-            for s, ids in enumerate(index[b]):
-                current = ids.clamp_min(0)
-                distal = (ids >= 0) & (role[b, current] == 0) & (distance[current] >= .8)
-                if not distal.any():
+            distances = cKDTree(points[b, operand]).query(points[b])[0]
+            available = valid & (roles[b] == 0) & (distances >= .8)
+            available[chosen] = False
+            for k, members in enumerate(slots):
+                eligible = (members >= 0) & (roles[b,members] == 0) & (distances[members] >= .8)
+                if not eligible.any():
                     continue
-                i = distance[current].masked_fill(~distal, -torch.inf).argmax()
-                choices = unused & (elem[b] == elem[b, current[i]]) & (distance >= .8)
-                if choices.any():
-                    delta = torch.linalg.vector_norm(points - points[current[i]], dim=-1)
-                    chosen = delta.masked_fill(~choices, torch.inf).argmin()
-                    replacement[b, s, i] = chosen
-                    unused[chosen] = False
-        # Canonical support ordering also applies after replacement.
-        n = elem.shape[-1]
-        ordered = replacement.masked_fill(replacement < 0, n).sort(-1).values
-        return ordered.masked_fill(ordered == n, -1)
+                pos = np.argmax(np.where(eligible, distances[members], -np.inf))
+                old = members[pos]
+                pool = np.flatnonzero(available & (elements[b] == elements[b,old]))
+                if len(pool):
+                    displacement = points[b,pool] - points[b,old]
+                    new = pool[np.square(displacement).sum(-1).argmin()]
+                    result[b,k,pos] = new
+                    available[new] = False
+        result[result < 0] = elem.shape[-1]
+        result.sort(axis=-1)
+        result[result == elem.shape[-1]] = -1
+        return torch.as_tensor(result, device=index.device)
 
     def decode(self, generated, task, temp):
         """Only future generated coordinates and static task/temperature inputs."""
