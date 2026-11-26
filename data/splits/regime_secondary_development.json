@@ -1,0 +1,363 @@
+{
+  "status": "reserved_development_sequences_only",
+  "selection_seed": 26112970,
+  "sources": {
+    "data/splits/global_canonical.json": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+    "data/splits/mdcath_instability_cohort.json": "f9d3aef6d494037f5ef44855f169cafcfbcc2534eb26e4ea0c58e0749dfabeb1",
+    "data/splits/atom_alignment.json": "de270ffe4fc995a2eda0da192bb4b81774ad2bbe5af6a12529f2d02dd97c5678",
+    "data/splits/relational_confirmation.json": "570bc82f72ac17e97e38334c96975a575b7dbeadc98de492470eea4f34f1d38f"
+  },
+  "evaluation": {
+    "replica": 3,
+    "temperatures": [
+      320,
+      413,
+      450
+    ],
+    "history_ns": 2,
+    "horizon_ns": 16,
+    "origins_ns": [
+      2,
+      36,
+      68
+    ]
+  },
+  "validation": [
+    {
+      "system": "2dyiA01",
+      "cluster": "mdCATH:2dyiA01",
+      "seq_hash": "8ee58b4730e6034b7065f9dc0812072c8255ae212413ddb9c5405c30a974867d",
+      "file": "mdcath_dataset_2dyiA01.h5",
+      "n_residues": 84
+    },
+    {
+      "system": "3hrzA04",
+      "cluster": "mdCATH:3hrzA04",
+      "seq_hash": "f8078a551ac97460252e9e878aa9c42e5e2fa49ab09f7bb099e690815e079087",
+      "file": "mdcath_dataset_3hrzA04.h5",
+      "n_residues": 101
+    },
+    {
+      "system": "3hwcA01",
+      "cluster": "mdCATH:3hwcA01",
+      "seq_hash": "291a587837eb242a71d7edcd45cb59966716f01812904cfecaa95e2078ac47aa",
+      "file": "mdcath_dataset_3hwcA01.h5",
+      "n_residues": 147
+    },
+    {
+      "system": "3eb7A03",
+      "cluster": "mdCATH:3eb7A03",
+      "seq_hash": "80d14e59ff1db0565ef96ba9817d2235cae8fa65de1c53b54ce80f5c9a5fb394",
+      "file": "mdcath_dataset_3eb7A03.h5",
+      "n_residues": 197
+    },
+    {
+      "system": "2o8xA00",
+      "cluster": "mdCATH:2o8xA00",
+      "seq_hash": "8a78fd7d16b411436459c39f3d05524140bde065986c8006c70f9512fe3f4158",
+      "file": "mdcath_dataset_2o8xA00.h5",
+      "n_residues": 61
+    },
+    {
+      "system": "1vp2A00",
+      "cluster": "ATLAS:1v7r_A",
+      "seq_hash": "729edc89e9341acd0b6582969c93e9dc2be3d9402a5881c80c9d1bf033851e86",
+      "file": "mdcath_dataset_1vp2A00.h5",
+      "n_residues": 189
+    },
+    {
+      "system": "2ol8O01",
+      "cluster": "mdCATH:2ol8O01",
+      "seq_hash": "3a1c39b42a243f12cc31a52825dd1f0cf849a1c2567429ce8fbb01333d68d9dc",
+      "file": "mdcath_dataset_2ol8O01.h5",
+      "n_residues": 99
+    },
+    {
+      "system": "2j9lA02",
+      "cluster": "mdCATH:2j9lA02",
+      "seq_hash": "e257d19dc930a71b8c15a87a252917a1c563aa1024fbee0e1edbebb81e78ac86",
+      "file": "mdcath_dataset_2j9lA02.h5",
+      "n_residues": 92
+    },
+    {
+      "system": "2c0fB01",
+      "cluster": "mdCATH:2c0fB01",
+      "seq_hash": "ff9211434760366d37a6356b7d44c04eaa26e17878c8a79d52421e677fdc8335",
+      "file": "mdcath_dataset_2c0fB01.h5",
+      "n_residues": 123
+    },
+    {
+      "system": "1n08A00",
+      "cluster": "mdCATH:1n08A00",
+      "seq_hash": "4d715cf545a6af5b40c3a105274494a94247789eaf7b3b3cf93d1de0626a1967",
+      "file": "mdcath_dataset_1n08A00.h5",
+      "n_residues": 154
+    },
+    {
+      "system": "2mlgA00",
+      "cluster": "mdCATH:2mlgA00",
+      "seq_hash": "7167e2a9fd356c1c5bcdf9605ac501a4d89707d4f5b9c19cfdddcdefd43424f4",
+      "file": "mdcath_dataset_2mlgA00.h5",
+      "n_residues": 77
+    },
+    {
+      "system": "3b7nA02",
+      "cluster": "mdCATH:3b7nA02",
+      "seq_hash": "c2448db7cb9e95f0a022155c7cedd872e7281477cc34daed7b80da8bd8aac8c5",
+      "file": "mdcath_dataset_3b7nA02.h5",
+      "n_residues": 228
+    },
+    {
+      "system": "4aidA02",
+      "cluster": "mdCATH:4aidA02",
+      "seq_hash": "0f04bf8f66d19f73b4090b4741b288d0dffe2d3c02f1c07f3fbb0c6f36c8d820",
+      "file": "mdcath_dataset_4aidA02.h5",
+      "n_residues": 82
+    },
+    {
+      "system": "2x3mA00",
+      "cluster": "mdCATH:2x3mA00",
+      "seq_hash": "7bb88b4ecf71da6c42026f3570dc3fe0857bf7f75461529a8be2064b0b43bd5e",
+      "file": "mdcath_dataset_2x3mA00.h5",
+      "n_residues": 166
+    },
+    {
+      "system": "1knyA02",
+      "cluster": "mdCATH:1knyA01",
+      "seq_hash": "3c6081f277d295565e464d200efad4ba32db198d5c217c97c8e5a5b0d3f9840f",
+      "file": "mdcath_dataset_1knyA02.h5",
+      "n_residues": 128
+    },
+    {
+      "system": "3b5kB00",
+      "cluster": "mdCATH:3b5kB00",
+      "seq_hash": "12e5f1ba0b7ed3c5634a84e36ffb508477b349d5877502df1f90150ff2c47e1c",
+      "file": "mdcath_dataset_3b5kB00.h5",
+      "n_residues": 106
+    },
+    {
+      "system": "1ussA00",
+      "cluster": "mdCATH:1ussA00",
+      "seq_hash": "852dffd4c2e57682239f99bd2c0782d4e021ee3bc3694c2a8f69209cfd39fc33",
+      "file": "mdcath_dataset_1ussA00.h5",
+      "n_residues": 88
+    },
+    {
+      "system": "1vx7H02",
+      "cluster": "ATLAS:2bo1_A",
+      "seq_hash": "7ce87acbec406e030ca2d61861aa3bdfefba5e7708d17d1e75147463755695ba",
+      "file": "mdcath_dataset_1vx7H02.h5",
+      "n_residues": 100
+    },
+    {
+      "system": "4bcuA00",
+      "cluster": "mdCATH:4bcuA00",
+      "seq_hash": "2197a135e3cce659e3194843eac30aed341a7a1a5084e2ad66adede01f64f382",
+      "file": "mdcath_dataset_4bcuA00.h5",
+      "n_residues": 188
+    },
+    {
+      "system": "1pxyA04",
+      "cluster": "mdCATH:1pxyA04",
+      "seq_hash": "8a7f4238f1eb233f7a018fc3bc190f571bdd09d966e2e17c01c27f1d0656156d",
+      "file": "mdcath_dataset_1pxyA04.h5",
+      "n_residues": 111
+    },
+    {
+      "system": "5joqA01",
+      "cluster": "mdCATH:5joqA01",
+      "seq_hash": "ca4ddc1c56c621ff3cfb8aa99a88a08b7b5a6fc4c4c93250792d917f225cc2e9",
+      "file": "mdcath_dataset_5joqA01.h5",
+      "n_residues": 86
+    },
+    {
+      "system": "4amwA04",
+      "cluster": "mdCATH:4amwA01",
+      "seq_hash": "a3894037d2a39e6b49adcfc235327f5133294a27d9dfd2e69139ec99f3151861",
+      "file": "mdcath_dataset_4amwA04.h5",
+      "n_residues": 148
+    },
+    {
+      "system": "1nj8A03",
+      "cluster": "mdCATH:1nj8A03",
+      "seq_hash": "e7587789564372c9c0af3adabe8c8f28fd0d128d8281bb753f9303625ce58a1b",
+      "file": "mdcath_dataset_1nj8A03.h5",
+      "n_residues": 61
+    },
+    {
+      "system": "1ej6A05",
+      "cluster": "mdCATH:1ej6A01",
+      "seq_hash": "2052c8c3cc7430eb38a2a1f11bd1a8134e17016e2929f20ec7ac981a906d7387",
+      "file": "mdcath_dataset_1ej6A05.h5",
+      "n_residues": 95
+    },
+    {
+      "system": "1dqgA00",
+      "cluster": "mdCATH:1dqgA00",
+      "seq_hash": "36c478b54f67657f0edb8968bea6a26503877ddefae60986fd24372628fbf7a7",
+      "file": "mdcath_dataset_1dqgA00.h5",
+      "n_residues": 134
+    },
+    {
+      "system": "1w99A01",
+      "cluster": "mdCATH:1w99A01",
+      "seq_hash": "68fd3ee2f9b9e29fe6b2bfa74185bbeecb2779cee0f80d602b417820244f51cd",
+      "file": "mdcath_dataset_1w99A01.h5",
+      "n_residues": 173
+    },
+    {
+      "system": "4jqfA02",
+      "cluster": "mdCATH:4jqfA02",
+      "seq_hash": "09de71ecab8ceb3eab820ad88c1d69cebec73a6e849efc9d3c514a180c1f5439",
+      "file": "mdcath_dataset_4jqfA02.h5",
+      "n_residues": 73
+    },
+    {
+      "system": "2z5eA00",
+      "cluster": "ATLAS:6jpt_A",
+      "seq_hash": "79d2463c8acf45633d510db5e7e97e62956456a45077c80daec252c1dd5b3e37",
+      "file": "mdcath_dataset_2z5eA00.h5",
+      "n_residues": 122
+    },
+    {
+      "system": "2ja4A00",
+      "cluster": "mdCATH:2ja4A00",
+      "seq_hash": "3234fde992b92bc143a581f6668fa7001b1d71eed4c0950af09dac8c80df7ed4",
+      "file": "mdcath_dataset_2ja4A00.h5",
+      "n_residues": 101
+    },
+    {
+      "system": "3cx5B02",
+      "cluster": "mdCATH:3cx5A01",
+      "seq_hash": "05e9dec1a47f8afd4729a0b0f78c271c7d5eb127afdae8eaa0b982959235075b",
+      "file": "mdcath_dataset_3cx5B02.h5",
+      "n_residues": 135
+    },
+    {
+      "system": "4iv9A03",
+      "cluster": "mdCATH:4iv9A03",
+      "seq_hash": "ccf0bbc7651ac10e5798c9298c28706430750b00728bd945005c88e236af9cb2",
+      "file": "mdcath_dataset_4iv9A03.h5",
+      "n_residues": 149
+    },
+    {
+      "system": "1t10A02",
+      "cluster": "mdCATH:1t10A02",
+      "seq_hash": "ab12169ef8e1fd92d6e07aa4d087f1ef0c47f6a11001dbeb53d55a97c1f4422e",
+      "file": "mdcath_dataset_1t10A02.h5",
+      "n_residues": 134
+    },
+    {
+      "system": "2nmsA00",
+      "cluster": "mdCATH:2nmsA00",
+      "seq_hash": "b542b8c0d30d4733dbcce9b5f64dad921392f9868bacf91379cb37116297aff5",
+      "file": "mdcath_dataset_2nmsA00.h5",
+      "n_residues": 112
+    },
+    {
+      "system": "2ksdA00",
+      "cluster": "mdCATH:2ksdA00",
+      "seq_hash": "8962c04d07c26c116298b9df674ed645a34e3ca4169e281a100575045819cfb1",
+      "file": "mdcath_dataset_2ksdA00.h5",
+      "n_residues": 75
+    },
+    {
+      "system": "4ncbA05",
+      "cluster": "mdCATH:4ncbA02",
+      "seq_hash": "260e1f989cf04932e94ade4acd52e27e6b2f4189a8619d81ddafbd587854f421",
+      "file": "mdcath_dataset_4ncbA05.h5",
+      "n_residues": 147
+    },
+    {
+      "system": "2jmcA00",
+      "cluster": "mdCATH:2jmcA00",
+      "seq_hash": "55366bfc87818294bacd4151a0dd667be5951ff2e4a5301dbe3d271818eba990",
+      "file": "mdcath_dataset_2jmcA00.h5",
+      "n_residues": 77
+    },
+    {
+      "system": "1n81A00",
+      "cluster": "mdCATH:1n81A00",
+      "seq_hash": "a0c9deb194795d71ef17ef72d64ef251be16953aaee2420e9a97d00e679e431f",
+      "file": "mdcath_dataset_1n81A00.h5",
+      "n_residues": 186
+    },
+    {
+      "system": "2yqrA01",
+      "cluster": "mdCATH:2yqrA01",
+      "seq_hash": "58b121ee26aafae0bf59fd55b48ff570e6d4d106fc7cee81e5e631d3bfb4803d",
+      "file": "mdcath_dataset_2yqrA01.h5",
+      "n_residues": 103
+    },
+    {
+      "system": "4m6gA00",
+      "cluster": "mdCATH:4m6gA00",
+      "seq_hash": "8a7828f2e42be1598ac71e332f7068126fe5d053e7d55e24d7bcf2b1ea426706",
+      "file": "mdcath_dataset_4m6gA00.h5",
+      "n_residues": 214
+    },
+    {
+      "system": "4f9zA01",
+      "cluster": "mdCATH:4f9zA01",
+      "seq_hash": "07210b5eff08e9a61ee62c550b26c13498a797af9f89f5ff52b2b78ec6113dcc",
+      "file": "mdcath_dataset_4f9zA01.h5",
+      "n_residues": 103
+    },
+    {
+      "system": "3vzbB01",
+      "cluster": "mdCATH:3vzbB01",
+      "seq_hash": "5cea35ba64890ebe127a678aa40ebdfba3c17dc8e0051ed2e80bdc1949d8aa5a",
+      "file": "mdcath_dataset_3vzbB01.h5",
+      "n_residues": 143
+    },
+    {
+      "system": "3cwzB03",
+      "cluster": "mdCATH:3cwzB03",
+      "seq_hash": "0d7ef359ff8a4175716fe1e8c4fe5036e887e1ade8070c36962d8633412d38b1",
+      "file": "mdcath_dataset_3cwzB03.h5",
+      "n_residues": 121
+    },
+    {
+      "system": "1q7lA00",
+      "cluster": "mdCATH:1q7lA00",
+      "seq_hash": "20938b18770e15222588776315d70e9617e95ea14b5274b9b5a532327ace2c05",
+      "file": "mdcath_dataset_1q7lA00.h5",
+      "n_residues": 192
+    },
+    {
+      "system": "1zoyD00",
+      "cluster": "mdCATH:1zoyD00",
+      "seq_hash": "a353dc60295bff503e991b096dd60810782985636fd689a64a613193455de977",
+      "file": "mdcath_dataset_1zoyD00.h5",
+      "n_residues": 102
+    },
+    {
+      "system": "4mo0A00",
+      "cluster": "mdCATH:4mo0A00",
+      "seq_hash": "a74b3938159872743f02f53e19ea2891eaa090566221798462541e4b57bf500b",
+      "file": "mdcath_dataset_4mo0A00.h5",
+      "n_residues": 79
+    },
+    {
+      "system": "1s2oA02",
+      "cluster": "mdCATH:1s2oA02",
+      "seq_hash": "acdeb29bb8a3e1ede7500050dcaef630c5f5e5e87758a0f8d569d577ba033036",
+      "file": "mdcath_dataset_1s2oA02.h5",
+      "n_residues": 71
+    },
+    {
+      "system": "2ra1A02",
+      "cluster": "mdCATH:2ra1A02",
+      "seq_hash": "cf18269c5462a76c5b4b0fe7cb8362fdc5d11394ee87d1dbb6ece93bd43e26b4",
+      "file": "mdcath_dataset_2ra1A02.h5",
+      "n_residues": 68
+    },
+    {
+      "system": "1i5gA00",
+      "cluster": "mdCATH:1i5gA00",
+      "seq_hash": "7f2532518eb661f1a6d7631f564766c5585f786b1863c951078ddf650ecd26c6",
+      "file": "mdcath_dataset_1i5gA00.h5",
+      "n_residues": 144
+    }
+  ]
+}
