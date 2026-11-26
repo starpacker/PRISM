@@ -1,0 +1,13 @@
+aevum_root = "/liuyutian/Aevum"
+cypa_source = "results/reference/cypa_V1_V2_verified_v1/branches.csv"
+cypa_event = "systems/cypa_wt_apo_2n0t_A_model15_v1/events/phe113_out_to_in.yaml"
+cypa_primary_horizon_ns = 10.0
+cypa_audit_horizon_ns = 5.0
+cypa_dwell_ns = 0.10
+cypa_grid_ns = 0.01
+cypa_open_core_deg = [-90, -30]
+cypa_inward_core_deg = [30, 90]
+cypa_resseq = 113
+adk_source = "results/reference/adk_anton_equilibrium_dev_v1/coordinates.csv"
+adk_metadata = "results/reference/adk_anton_equilibrium_dev_v1/analysis.json"
+adk_dwell_ns = 2.0
