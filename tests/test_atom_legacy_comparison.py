@@ -29,3 +29,16 @@ def test_legacy_target_uses_complete_future_and_excludes_prevalent_instability()
     y[2,3]=.25
     with pytest.raises(ValueError,match="eligible"):
         verified_target(y,2,3,1.)
+
+
+def test_training_cost_tracks_selected_rich_fit(tmp_path):
+    import json
+    from scripts.atom_legacy_comparison import aligned_cost
+    (tmp_path/"rich").mkdir()
+    (tmp_path/"selection.json").write_text(json.dumps({"aligned":{"chosen":"rich"}}))
+    for folder,seconds,steps in [(tmp_path,1.5,1200),(tmp_path/"rich",4.5,1800)]:
+        (folder/"aligned_44.json").write_text(json.dumps({"seconds":seconds,"updates":steps}))
+    result = aligned_cost(tmp_path,[44])
+    assert result["selected_family"] == "rich"
+    assert result["family_by_seed"]["rich"][44] == {"seconds":4.5,"updates":1800}
+    assert result["all_aligned_candidates_seconds"] == 6.0

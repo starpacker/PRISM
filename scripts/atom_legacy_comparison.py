@@ -187,6 +187,19 @@ def summarize(raw):
             for (f,t,m,o), rows in sorted(by_method.items())]
 
 
+def aligned_cost(folder, seeds):
+    chosen = json.loads((folder/"selection.json").read_bytes())["aligned"]["chosen"]
+    costs = {}
+    for family in ("original","rich"):
+        root = folder/"rich" if family == "rich" else folder
+        costs[family] = {}
+        for seed in seeds:
+            fit = json.loads((root/f"aligned_{seed}.json").read_bytes())
+            costs[family][seed] = {"seconds":fit["seconds"], "updates":fit["updates"]}
+    return {"selected_family":chosen, "family_by_seed":costs,
+            "all_aligned_candidates_seconds":sum(v["seconds"] for fits in costs.values() for v in fits.values())}
+
+
 def main():
     validate_atom_run(ART, RESULT)
     cohort, cfg, _, train_hash = protocol()
@@ -217,7 +230,6 @@ def main():
     old_domains = {r["system"] for r in old_train}
     model_provenance = {name: {"sha256": item["sha256"], "fit_seconds": item["seconds"]}
                         for name,item in fit["arms"].items() if name.startswith("context_")}
-    new_seconds = {seed: json.loads((ART / f"aligned_{seed}.json").read_bytes())["seconds"] for seed in CFG["seeds"]}
     save(destination, {
         "status": "scored", "scores_sha256": sha(raw_file), "atom_scores_sha256": sha(RESULT / "scores.csv.gz"),
         "atom_split_sha256": sha(MANIFEST), "legacy_split_sha256": train_hash,
@@ -237,7 +249,7 @@ def main():
                      "historical_direct_fit_seconds_all_horizons": info["direct_fit_seconds"],
                      "historical_direct_train_windows_16ns": int(baselines[HORIZON]["train_windows"]),
                      "historical_context_updates_per_seed": fit["config"]["epochs"]*fit["config"]["updates_per_epoch"],
-                     "aligned_planned_updates_per_seed": CFG["updates"], "aligned_fit_seconds": new_seconds},
+                     "aligned_candidate_costs": aligned_cost(ART,CFG["seeds"])},
         "protocol_overlap": {fold: {"domains": len(REG["folds"][fold]),
                                     "historical_training_domains": sum(r["system"] in old_domains for r in REG["folds"][fold])}
                              for fold in FOLDS},
