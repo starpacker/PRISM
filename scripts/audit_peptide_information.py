@@ -27,12 +27,19 @@ from scripts.train_peptide_neighborhoods import MIXTURE_SOURCE, RESULT, RUN
 from scripts.train_sparse_anchor_capacity import gather_support, project
 
 
-def load_protocol():
+def load_protocol(cohort="secondary"):
     protocol = json.loads((RUN/"protocol.json").read_text())
     if protocol["secondary_sha256"] != ex.sha(REGISTRY):
         raise ValueError("Changed development registry")
-    registry = json.loads(REGISTRY.read_text())
-    rows = ex.cases(read_development(registry))
+    if cohort == "primary":
+        if protocol["split_sha256"] != ex.sha(ex.MANIFEST):
+            raise ValueError("Changed primary development registry")
+        registry = ex.REG["folds"]
+        traces = ex.read("validation", [ex.CFG["validation_replica"]])
+    else:
+        registry = json.loads(REGISTRY.read_text())
+        traces = read_development(registry)
+    rows = ex.cases(traces)
     static_metadata(rows)
     return protocol, registry, rows
 
@@ -48,7 +55,7 @@ def as_features(model, rows, study, tables):
     return {"selected_raw": np.stack(physical), "compressed": features(coded)}
 
 
-def readouts(protocol, reg, dev):
+def readouts(protocol, reg, dev, *, cohort="secondary"):
     start = time.monotonic()
     dev = [row for row in dev if row[1].task in STRUCTURE_TASKS]
     frozen = MIXTURE_SOURCE / "protocol.json"
@@ -62,9 +69,16 @@ def readouts(protocol, reg, dev):
     train_q, dev_q = [np.asarray([q.task for _, q, _, _ in partition]) for partition in (train, dev)]
     train_y, dev_y = [np.asarray([label for _, _, _, label in partition]) for partition in (train, dev)]
     cluster = {s["system"]: s["cluster"] for s in reg["validation"]}
-    locked = read(Path("results/regime_rollout/secondary_development/matched_scores.jsonl.gz"))
+    root = Path("results/regime_rollout")
+    if cohort == "primary":
+        reference, field = root/"locked_specialists_dev.jsonl.gz", "score"
+        filename = "information_probe_primary"
+    else:
+        reference, field = root/"secondary_development/matched_scores.jsonl.gz", "comparator"
+        filename = "information_probe"
+    locked = read(reference)
     tables = {}
-    out = RESULT / "information_probe.jsonl.gz"
+    out = RESULT / f"{filename}.jsonl.gz"
     values = defaultdict(lambda: defaultdict(lambda: defaultdict(lambda: defaultdict(list))))
     with gzip.open(out, "wt") as stream:
         for seed in protocol["cfg"]["seeds"]:
@@ -72,7 +86,7 @@ def readouts(protocol, reg, dev):
                 model, _ = restore_bundle(RUN / f"{arm}_{seed}.pt", "cuda:0")
                 trn = as_features(model, train, protocol["study"], tables)
                 tst = as_features(model, dev, protocol["study"], tables)
-                rollout = read(RESULT / f"secondary_{arm}_{seed}.jsonl.gz")
+                rollout = read(RESULT / f"{cohort}_{arm}_{seed}.jsonl.gz")
                 for e, train_x in trn.items():
                     for q in STRUCTURE_TASKS:
                         relevant = train_q == q
@@ -89,10 +103,10 @@ def readouts(protocol, reg, dev):
                             if abs(reference["target"] - target) > 1e-12:
                                 raise ValueError("Probe target does not match locked target")
                             values[q][e][cluster[tr.protein]][tr.protein].append(
-                                (arm, float(score), rollout[identity]["score"], reference["comparator"]))
+                                (arm, float(score), rollout[identity]["score"], reference[field]))
                             stream.write(json.dumps(dict(**row, seed=seed, arm=arm, evidence=e,
                                 score=float(score), free=rollout[identity]["score"],
-                                locked=reference["comparator"]), allow_nan=False) + "\n")
+                                locked=reference[field]), allow_nan=False) + "\n")
                 print(seed, arm, "information probe", round(time.monotonic()-start, 1), flush=True)
     result = {}
     for q, measurements in values.items():
@@ -105,7 +119,7 @@ def readouts(protocol, reg, dev):
             delta = arms["atom"][:, 0] - arms["group"][:, 0]
             result[q][evidence] = dict(atom=arms["atom"].mean(0).tolist(),
                 group=arms["group"].mean(0).tolist(), paired_ci95=bootstrap_ci(delta, 26121168 + q))
-    ex.save(RESULT/"information_probe.json", dict(scope="48-domain diagnostic", rows=len(dev),
+    ex.save(RESULT/f"{filename}.json", dict(scope=f"{cohort} development diagnostic", rows=len(dev),
         train_rows=len(train), columns=["direct", "free", "locked"], scores=result,
         raw_sha256=ex.sha(out), seconds=time.monotonic()-start))
 
@@ -211,11 +225,16 @@ def interventions(protocol, reg, rows):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--interventions", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--interventions", action="store_true")
+    mode.add_argument("--primary", action="store_true")
     args = parser.parse_args()
     torch.set_num_threads(1)
-    run = interventions if args.interventions else readouts
-    run(*load_protocol())
+    if args.interventions:
+        interventions(*load_protocol())
+    else:
+        cohort = "primary" if args.primary else "secondary"
+        readouts(*load_protocol(cohort), cohort=cohort)
 
 
 if __name__ == "__main__":
