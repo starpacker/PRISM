@@ -1,0 +1,125 @@
+{
+  "code": "4ca96f8c412a2260c162567f494ca1a31b98d5c0",
+  "config": {
+    "seeds": [
+      26112631,
+      26112632
+    ],
+    "batch_size": 20,
+    "atoms_per_slot": 16,
+    "coordinates": 32,
+    "width": 32,
+    "projection_steps": 1400,
+    "dynamics_steps": 800,
+    "projection_checkpoints": [
+      350,
+      700,
+      1400
+    ],
+    "dynamics_checkpoints": [
+      200,
+      400,
+      800
+    ],
+    "latent_leads": [
+      1,
+      4,
+      8,
+      16
+    ],
+    "validation_per_task": 80,
+    "val_draws": 24,
+    "fit_draws": 3
+  },
+  "config_sha256": "84764d74b8ba079821da4e617b2a6b98a142561ccf052bdb96fda758190aaf70",
+  "split_sha256": "de270ffe4fc995a2eda0da192bb4b81774ad2bbe5af6a12529f2d02dd97c5678",
+  "seconds": 17.427689117379487,
+  "train": {
+    "0": {
+      "n": 12096,
+      "positive": null
+    },
+    "1": {
+      "n": 12096,
+      "positive": null
+    },
+    "2": {
+      "n": 12096,
+      "positive": null
+    },
+    "3": {
+      "n": 7620,
+      "positive": 1167
+    },
+    "4": {
+      "n": 36288,
+      "positive": null
+    },
+    "5": {
+      "n": 36288,
+      "positive": 6707
+    },
+    "6": {
+      "n": 25326,
+      "positive": 3005
+    },
+    "7": {
+      "n": 21596,
+      "positive": 4448
+    },
+    "8": {
+      "n": 15052,
+      "positive": 2412
+    },
+    "9": {
+      "n": 11081,
+      "positive": 3011
+    }
+  },
+  "development": {
+    "0": {
+      "n": 144,
+      "positive": null
+    },
+    "1": {
+      "n": 144,
+      "positive": null
+    },
+    "2": {
+      "n": 144,
+      "positive": null
+    },
+    "3": {
+      "n": 97,
+      "positive": 16
+    },
+    "4": {
+      "n": 432,
+      "positive": null
+    },
+    "5": {
+      "n": 432,
+      "positive": 77
+    },
+    "6": {
+      "n": 320,
+      "positive": 50
+    },
+    "7": {
+      "n": 244,
+      "positive": 60
+    },
+    "8": {
+      "n": 155,
+      "positive": 29
+    },
+    "9": {
+      "n": 150,
+      "positive": 30
+    }
+  },
+  "supports": [
+    "fixed",
+    "free"
+  ]
+}

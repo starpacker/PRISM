@@ -1,0 +1,82 @@
+{
+  "scores": {
+    "0": 0.02749464467088329,
+    "1": 0.04179778919560481,
+    "2": 0.024277004510100186,
+    "3": 0.12316328733472236,
+    "4": 0.10651702258784021,
+    "5": 0.10889335684199215,
+    "6": 0.12701277213241316,
+    "7": 0.1919395868710486,
+    "8": 0.1721513857810909,
+    "9": 0.1297724680395795
+  },
+  "cost": {
+    "0": {
+      "train": 12000,
+      "validation": 144,
+      "fit_seconds": 29.54650881048292
+    },
+    "1": {
+      "train": 12000,
+      "validation": 144,
+      "fit_seconds": 27.054183636792004
+    },
+    "2": {
+      "train": 12000,
+      "validation": 144,
+      "fit_seconds": 41.606156655587256
+    },
+    "3": {
+      "train": 7620,
+      "validation": 97,
+      "fit_seconds": 13.806720339693129
+    },
+    "4": {
+      "train": 12000,
+      "validation": 432,
+      "fit_seconds": 5.9894556337967515
+    },
+    "5": {
+      "train": 12000,
+      "validation": 432,
+      "fit_seconds": 0.8216389091685414
+    },
+    "6": {
+      "train": 12000,
+      "validation": 320,
+      "fit_seconds": 12.468958935700357
+    },
+    "7": {
+      "train": 12000,
+      "validation": 244,
+      "fit_seconds": 12.393257676623762
+    },
+    "8": {
+      "train": 12000,
+      "validation": 155,
+      "fit_seconds": 17.218081769533455
+    },
+    "9": {
+      "train": 11081,
+      "validation": 150,
+      "fit_seconds": 19.56235314067453
+    }
+  },
+  "fit": {
+    "max_iter": 135,
+    "max_leaf_nodes": 19,
+    "l2_regularization": 2.0,
+    "early_stopping": false,
+    "random_state": 26112669
+  },
+  "config_sha256": "0beff30ae1d31bb555db7dc8659b96e3b33ab01007587a89a290ab453d29e3bb",
+  "data_split_sha256": "de270ffe4fc995a2eda0da192bb4b81774ad2bbe5af6a12529f2d02dd97c5678",
+  "raw_sha256": "744941cce933327632f0b72b664e9d4df78af1d921f48db15de0b0571f9594d2",
+  "checkpoint_sha256": "4986ed0bd22d5c70766f672fb7e42bba7e89498f531475dc57a316ea662cddf1",
+  "seconds": 203.55903001315892,
+  "history_ns": 2,
+  "lead_ns": 16,
+  "eval_protocol": "existing development only",
+  "code": "1555608f61d505bdb15922ca49e4a2cf9ffc0b12"
+}
