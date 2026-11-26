@@ -69,3 +69,11 @@ def test_hard_readout_matches_event_dwell_and_order():
     values[3, 0, 4:7, 0] = 0.
     values[3, 1, 4:6, 0] = 0.
     torch.testing.assert_close(hard_readout(values,tasks),torch.tensor([[1.,0.]]).expand(4,2))
+
+
+def test_rollout_rejects_frames_beyond_licensed_history():
+    import pytest
+
+    q = torch.zeros((2, 4, 8))
+    with pytest.raises(ValueError, match="three"):
+        CoupledGLE(8)(q, torch.tensor([0, 1]), torch.tensor([320., 320.]), 16, 2)

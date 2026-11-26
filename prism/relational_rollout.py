@@ -136,6 +136,8 @@ class RelationalProjection(nn.Module):
         return (self.values(point) * weights[..., None]).sum(-2).flatten(2)
 
     def forward(self, xyz, elem, resid, role, task, temp, *, reference, names, fixed=None, exploration=0.):
+        if xyz.ndim != 4 or xyz.shape[1] != 3 or xyz.shape[-1] != 3:
+            raise ValueError("Expected exactly three observed xyz frames")
         role = canonical_roles(role, task)
         if fixed is None:
             index, gate = self._select(xyz, elem, resid, role, task, reference, names,
@@ -174,6 +176,12 @@ class CoupledGLE(nn.Module):
         return torch.linalg.solve(self.identity + skew, self.identity - skew)
 
     def forward(self, history, task, temp, steps, draws, *, noise=None, zero_aux=False):
+        if history.ndim != 3 or history.shape[1] != 3 or history.shape[-1] != len(self.identity):
+            raise ValueError("Expected exactly three projected history frames")
+        if steps < 1 or draws < 1:
+            raise ValueError("Rollout requires at least one step and draw")
+        if noise is not None and noise.shape != (len(history), draws, steps, history.shape[-1], 2):
+            raise ValueError("Noise must cover each batch, draw, step and bath")
         basis = self.basis()
         original = history @ basis
         equilibrium = self.offset(task) + ((temp[:, None] - 400.) / 100.) * self.temperature
