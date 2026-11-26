@@ -1,0 +1,8 @@
+seeds = [26112631, 26112632]
+anchor_arm = "a128_z32"
+teacher_folds = 4
+updates = 1050
+checks = [300, 650, 1050]
+lr = 0.00048
+draws_per_regime = 4
+teacher_weights = [0.95, 2.25]

@@ -1,0 +1,27 @@
+"""Train a path mixture against cross-fitted endpoint distributions."""
+
+import torch
+
+from prism.mixture_calibration import event_probability, expected, hard_event
+from prism.regime_rollout import CONTINUOUS
+
+
+def hard_forward_event(path, task, temperature):
+    """Use the scored dwell indicator in the forward pass and local smooth gradients."""
+    smooth = event_probability(path, task, temperature)
+    return hard_event(path, task).to(path.dtype) + (smooth - smooth.detach())
+
+
+def teacher_loss(path, task, weights, scale_by_task, target, temperature):
+    """Energy distance for a continuous endpoint and squared soft-label error for an event."""
+    continuous = torch.isin(task, task.new_tensor(CONTINUOUS))
+    scale = scale_by_task[task].clamp_min(.025)
+    samples = path[:, :, -1, 0]
+    naive = expected((samples[:, :, None] - target[:, None]).abs().mean(-1), weights)
+    dispersion = ((samples[:, None] - samples[:, :, None]).abs() * weights[:, None] * weights[:, :, None]).sum((1,2))
+    teacher_dispersion = (target[:, None] - target[:, :, None]).abs().mean((1,2))
+    energy = (naive - .5 * (dispersion + teacher_dispersion)) / scale
+
+    probability = expected(hard_forward_event(path, task, temperature), weights)
+    brier = (probability - target[:, 0]).square()
+    return torch.where(continuous, energy, brier)
