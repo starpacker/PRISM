@@ -40,3 +40,22 @@ def test_entry_exit_are_independent_quantities():
     entered, exited = transitions(y, torch.tensor([3]), None)
     assert entered[0, 0, :, 0].nonzero().flatten().tolist() == [3]
     assert exited[0, 0, :, 0].nonzero().flatten().tolist() == [6]
+
+
+def test_free_mixture_draws_are_independent_of_supervision_targets():
+    from prism.regime_rollout import RegimeRollout
+    from scripts.train_mixture_calibration import Encoded, weights_and_paths
+
+    model = RegimeRollout(4).eval()
+    history = torch.randn(2, 3, 4)
+    task = torch.tensor([3, 5])
+    temp = torch.tensor([300., 400.])
+    origin = torch.tensor([2., 36.])
+    data = Encoded(history, task, temp, origin, torch.randn(2, 17, 2))
+    rearranged = Encoded(history, task, temp, origin, -data.truth.flip(0))
+    torch.manual_seed(18)
+    a = weights_and_paths(model, data, 2)
+    torch.manual_seed(18)
+    b = weights_and_paths(model, rearranged, 2)
+    for before, after in zip(a, b, strict=True):
+        torch.testing.assert_close(before, after)
