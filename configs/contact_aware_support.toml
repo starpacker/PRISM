@@ -1,0 +1,14 @@
+route_updates = 550
+route_batch = 36
+route_lr = 0.002
+route_checks = [250, 550]
+edge_width = 48
+reuse_penalty = 0.8
+geometry_updates = 900
+geometry_checks = [300, 600, 900]
+geometry_lr = 0.0009
+updates = 800
+checks = [250, 500, 800]
+lr = 0.00038
+draws_per_regime = 3
+teacher_exclude_tasks = [1, 6]

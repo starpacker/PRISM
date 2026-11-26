@@ -117,6 +117,8 @@ class AnchorGeometry(nn.Module):
 
 def select_support(selector, xyz, elem, resid, role, task, reference, names, capacity):
     """Compute the nested support from past atom coordinates and the DSL query."""
+    if hasattr(selector,"select_atoms"):
+        return selector.select_atoms(xyz,elem,resid,role,task,reference,names,capacity)
     index, _ = selector._select(xyz, elem, resid, role, task, reference, names, 0.)
     if capacity == selector.k:
         return index

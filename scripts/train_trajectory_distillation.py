@@ -112,6 +112,9 @@ def refit(model, train, latent, preview, preview_rows, stats, teachers, cfg, stu
         mode_loss = F.cross_entropy(logits,labels[idx])
         extra = teacher_loss(paths,batch.task,probability,stats[:,1,0],teachers[idx],temperature)
         continuous = torch.isin(batch.task,batch.task.new_tensor(ex.CONT))
+        if cfg.get("teacher_exclude_tasks"):
+            excluded = torch.isin(batch.task,batch.task.new_tensor(cfg["teacher_exclude_tasks"]))
+            extra = extra.masked_fill(excluded,0.)
         distill = (extra*torch.where(continuous,*cfg["teacher_weights"])).mean()
         loss = (weights*base).sum() + study["latent_loss_weight"]*latent_score + cfg["class_weight"]*mode_loss
         if arm == "distilled":
