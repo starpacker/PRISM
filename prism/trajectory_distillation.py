@@ -25,3 +25,10 @@ def teacher_loss(path, task, weights, scale_by_task, target, temperature):
     probability = expected(hard_forward_event(path, task, temperature), weights)
     brier = (probability - target[:, 0]).square()
     return torch.where(continuous, energy, brier)
+
+
+def endpoint_draws(path, task, lead):
+    """Read a physical endpoint or a confirmed event within the generated prefix."""
+    continuous = torch.isin(task, task.new_tensor(CONTINUOUS))
+    event = hard_event(path[:, :, :lead+1], task)
+    return torch.where(continuous[:, None],path[:, :, lead, 0],event.to(path.dtype))

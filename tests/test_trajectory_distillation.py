@@ -53,3 +53,16 @@ def test_distribution_distillation_zero_for_identical_empirical_distributions():
     torch.testing.assert_close(estimate, torch.zeros(1))
     other = teacher_loss(path, task, weight, torch.ones(10), torch.tensor([[0., 0.]]), .015)
     torch.testing.assert_close(other, torch.tensor([.5]))
+
+
+def test_prefix_readout_has_no_access_to_later_crossings():
+    from prism.trajectory_distillation import endpoint_draws
+
+    path = torch.zeros(3,1,17,2)
+    path[0,0,5:8,0] = .3
+    path[1,0,4,0] = 1.2
+    path[1,0,10:,0] = torch.arange(7.)
+    path[2,0,2:5] = .3  # simultaneous regional passages are never A-first
+    task = torch.tensor([3,4,8])
+    torch.testing.assert_close(endpoint_draws(path,task,4)[:,0],torch.tensor([0.,1.2,0.]))
+    torch.testing.assert_close(endpoint_draws(path,task,7)[:,0],torch.tensor([1.,0.,0.]))

@@ -104,6 +104,17 @@ def fit(model, data, preview, preview_rows, stats, seed, cfg, arm):
     return dict(seconds=time.monotonic()-start,losses=loss_trace,curve=curve)
 
 
+def sample_paths(model, history, task, temp, time, draws, rng):
+    """Draw from the complete mixture using only the initial conditions."""
+    logits,_,_=model.components(history,task,temp,time)
+    n,_,coordinates = history.shape
+    uniform = torch.rand(n,draws,device=history.device,generator=rng)
+    mode = (uniform[...,None] > logits.softmax(-1).cumsum(-1)[:,None]).sum(-1).clamp_max(3)
+    noise = torch.randn((n,draws,16,coordinates,2),device=history.device,generator=rng)
+    future = model(history,task,temp,16,draws,regime=mode,noise=noise,origin=time)
+    return future,mode
+
+
 @torch.inference_mode()
 def evaluate(model, data, rows, stats, seed, cfg, out=None):
     model.eval()
@@ -115,11 +126,7 @@ def evaluate(model, data, rows, stats, seed, cfg, out=None):
         for offset in range(0,len(rows),cfg["evaluation_batch"]):
             part=rows[offset:offset+cfg["evaluation_batch"]]
             d=data.select(slice(offset,offset+len(part)))
-            logits,_,_=model.components(d.history,d.task,d.temp,d.time)
-            uniform=torch.rand(len(part),draws,device=d.history.device,generator=rng)
-            mode=(uniform[...,None] > logits.softmax(-1).cumsum(-1)[:,None]).sum(-1).clamp_max(3)
-            noise=torch.randn((len(part),draws,16,d.history.shape[-1],2),device=d.history.device,generator=rng)
-            future=model(d.history,d.task,d.temp,16,draws,regime=mode,noise=noise,origin=d.time)
+            future,mode=sample_paths(model,d.history,d.task,d.temp,d.time,draws,rng)
             origin=d.history[:,None,-1:].expand(-1,draws,-1,-1)
             physical=decode(torch.cat((origin,future),2),stats,d.task)
             event=hard_event(physical,d.task)
