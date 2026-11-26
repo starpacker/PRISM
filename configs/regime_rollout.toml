@@ -1,0 +1,11 @@
+seeds = [26112631,26112632]
+batch_size = 20
+projection_updates = 1400
+dynamics_updates = 1900
+projection_checks = [400,900,1400]
+dynamics_checks = [500,1200,1900]
+validation_per_task = 72
+fit_draws = 3
+validation_draws = 64
+history_ns = 2
+horizon_ns = 16
