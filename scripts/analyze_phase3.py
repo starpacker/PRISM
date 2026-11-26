@@ -37,7 +37,7 @@ def score_groups(run):
 
 
 def main():
-    names = ("training_scale", "expanded_basis", "relative_rank", "rollout_fit")
+    names = ("training_scale", "expanded_basis", "relative_rank", "rollout_fit", "rollout_relative")
     paths = {n: Path("results") / f"phase3_{n}.json" for n in names}
     runs = locked_runs(paths)
     all_scores = {n: score_groups(run) for n, run in runs.items()}
@@ -63,11 +63,15 @@ def main():
                     arms["vs_4_4"] = paired_effect(current, baseline[step,4,4,"joint"])
                     if transition == 24:
                         arms["vs_24_4"] = paired_effect(current, baseline[step,24,4,"joint"])
-                if name == "relative_rank":
+                if name in ("relative_rank", "rollout_relative"):
                     arms["relative_vs_no_closure"] = paired_effect(groups[(*prefix,"relative_rank")],
                                                                      groups[(*prefix,"no_closure")])
                     arms["relative_vs_universal"] = paired_effect(groups[(*prefix,"relative_rank")],
                                                                   groups[(*prefix,"universal")])
+                    arms["relative_vs_original_joint"] = paired_effect(groups[(*prefix,"relative_rank")],
+                                                                        baseline[step,24,24,"joint"])
+                    arms["relative_vs_r1_search"] = paired_effect(groups[(*prefix,"relative_rank")],
+                                                                  groups[(*prefix,"r1_search")])
                 comparisons[f"{transition}_{rank}"] = arms
             sections[name] = comparisons
         response[step] = sections

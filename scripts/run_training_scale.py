@@ -145,11 +145,11 @@ def main():
     parser.add_argument("--relative-rank", action="store_true")
     parser.add_argument("--rollout-fit", action="store_true")
     args = parser.parse_args()
-    if sum([args.relative_rank, args.expanded, args.rollout_fit]) > 1:
-        parser.error("select one experimental variation per run")
+    if args.expanded and (args.relative_rank or args.rollout_fit):
+        parser.error("--expanded runs as a separate experimental variation")
     run_name = "relative_rank" if args.relative_rank else ("expanded_basis" if args.expanded else "training_scale")
     if args.rollout_fit:
-        run_name = "rollout_fit"
+        run_name = "rollout_relative" if args.relative_rank else "rollout_fit"
     cfg = tomllib.loads(Path("configs/m2_atlas.toml").read_text())
     scale = tomllib.loads(Path("configs/phase3_scaling.toml").read_text())
     local = tomllib.loads(Path("configs/local.toml").read_text())
