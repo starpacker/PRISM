@@ -42,3 +42,19 @@ def test_edge_geometry_uses_coordinates_and_preserves_inactive_anchor_path():
     task=torch.tensor([2])
     torch.testing.assert_close(model(points,ref,*meta,task),anchor(points,ref,*meta,task))
     assert torch.isfinite(model(points,ref,*meta[:-1],torch.full_like(meta[-1],-1),task)).all()
+
+
+def test_prefix_loss_uses_hard_dwell_and_preserves_smooth_gradient():
+    from prism.trajectory_distillation import event_prefix_loss
+
+    path = torch.full((2, 1, 17, 2),.23)
+    truth = torch.full((2, 17, 2),.23)
+    truth[:,1:4,0] = .35
+    path.requires_grad_()
+    # The second row is a continuous task and cannot enter the event loss.
+    task = torch.tensor([6, 1])
+    value = event_prefix_loss(path,truth,task,torch.ones(2,1),[4,8,12],.035)
+    torch.testing.assert_close(value,torch.tensor(.5))
+    value.backward()
+    assert path.grad[0].abs().sum() > 0
+    assert path.grad[1].abs().sum() == 0
