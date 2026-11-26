@@ -7,7 +7,7 @@ from torch import nn
 import torch.nn.functional as F
 
 from prism.atom_model import TASK_EXPRESSIONS, _atom_static, _mlp
-from prism.relational_rollout import _choose
+from prism.relational_rollout import _choose, canonical_roles
 
 
 def expand_slots(index, scores, capacity):
@@ -113,3 +113,49 @@ class AnchorGeometry(nn.Module):
         if describe:
             return embedding, weights, centers
         return embedding
+
+
+def select_support(selector, xyz, elem, resid, role, task, reference, names, capacity):
+    """Compute the nested support from past atom coordinates and the DSL query."""
+    index, _ = selector._select(xyz, elem, resid, role, task, reference, names, 0.)
+    if capacity == selector.k:
+        return index
+    scores = selector.router(xyz, elem, resid, role, selector.prompt(task), reference, names)
+    return expand_slots(index, scores, capacity)
+
+
+def standardized_state(observed, latent, mean, scale):
+    """Lift measured coordinates and standardized learned variables into GLE state."""
+    return torch.cat((observed, (latent - mean) / scale), -1)
+
+
+class SparseAnchorForecaster(nn.Module):
+    """Compose a fitted hard selector, geometry encoder, and free stochastic GLE."""
+
+    def __init__(self, selector, geometry, dynamics, mean, scale, capacity):
+        super().__init__()
+        self.selector = selector
+        self.geometry = geometry
+        self.dynamics = dynamics
+        self.register_buffer("latent_mean", mean)
+        self.register_buffer("latent_scale", scale)
+        self.capacity = capacity
+
+    def project(self, xyz, elem, resid, role, task, reference, names):
+        if xyz.ndim != 4 or xyz.shape[1] != 3 or xyz.shape[-1] != 3:
+            raise ValueError("Expected exactly three observed xyz frames")
+        role = canonical_roles(role, task)
+        index = select_support(self.selector, xyz, elem, resid, role, task, reference, names, self.capacity)
+        safe = index.clamp_min(0)
+        b = torch.arange(len(elem), device=elem.device)[:, None, None]
+        exact = xyz.transpose(1, 2)[b, safe].permute(0, 3, 1, 2, 4)
+        z = self.geometry(exact, reference[b, safe], elem[b, safe], names[b, safe],
+                          resid[b, safe], role[b, safe], index, task)
+        return standardized_state(self.geometry.read(z, task), z[..., 2:],
+                                  self.latent_mean, self.latent_scale), index
+
+    def forward(self, xyz, elem, resid, role, task, temp, *, reference, names, origin,
+                steps=16, draws=1, noise=None, regime=None):
+        history, support = self.project(xyz, elem, resid, role, task, reference, names)
+        path = self.dynamics(history, task, temp, steps, draws, noise=noise, regime=regime, origin=origin)
+        return history, support, path

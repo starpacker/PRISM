@@ -46,3 +46,32 @@ def test_pooling_handles_slots_with_only_repeated_atom():
     index = torch.zeros(2, 4, 2, dtype=torch.long)
     z = net(xyz, xyz[:,0], index, index, index, index, index, torch.tensor([1, 3]))
     assert torch.isfinite(z).all()
+
+
+def test_forecaster_accepts_only_legal_history_and_replays_same_noisy_prefix():
+    from prism.regime_rollout import RegimeRollout
+    from prism.relational_rollout import RelationalProjection
+    from prism.sparse_anchors import SparseAnchorForecaster
+
+    gen = torch.Generator().manual_seed(46)
+    history = torch.randn(2, 3, 14, 3, generator=gen)
+    data = (history, torch.ones(2, 14, dtype=torch.long),
+            torch.arange(14).expand(2, -1), torch.zeros(2, 14, dtype=torch.long),
+            torch.tensor([2, 4]), torch.tensor([400., 460.]))
+    meta = dict(reference=torch.randn(2, 14, 3, generator=gen), names=data[1],
+                origin=torch.tensor([2., 36.]))
+    model = SparseAnchorForecaster(RelationalProjection(32, 4), AnchorGeometry(8),
+                                   RegimeRollout(8), torch.zeros(6), torch.ones(6), 7).eval()
+    regime = torch.tensor([[1, 2], [0, 1]])
+    noise = torch.randn(2, 2, 16, 8, 2, generator=gen)
+    z, ids, path = model(*data, **meta, steps=16, draws=2, regime=regime, noise=noise)
+    z2, ids2, prefix = model(*data, **meta, steps=4, draws=2, regime=regime, noise=noise[:, :, :4])
+    assert ids.shape == (2, 4, 7)
+    assert path.shape == (2, 2, 16, 8)
+    torch.testing.assert_close(z, z2)
+    torch.testing.assert_close(ids, ids2)
+    torch.testing.assert_close(prefix, path[:, :, :4])
+
+    import pytest
+    with pytest.raises(ValueError, match="three"):
+        model(torch.cat((history, history[:, :1]), 1), *data[1:], **meta, steps=4, draws=2)

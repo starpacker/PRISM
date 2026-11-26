@@ -18,7 +18,7 @@ import torch.nn.functional as F
 from prism.mixture_calibration import calibration_terms, mixture_crps
 from prism.regime_rollout import RegimeRollout, regime_labels
 from prism.relational_rollout import canonical_roles
-from prism.sparse_anchors import AnchorGeometry, expand_slots
+from prism.sparse_anchors import AnchorGeometry, select_support, standardized_state
 from scripts import run_atom_alignment as ex
 from scripts.evaluate_regime_secondary import REGISTRY, load_weights, read_development
 from scripts.refine_atom_alignment import extras, static_metadata
@@ -67,9 +67,7 @@ def gather_support(router, rows, device, cfg, *, training):
         xyz, elem, resid, role, task, temp = ex.batch(part, device)
         meta = extras(part, device)
         role = canonical_roles(role, task)
-        index, _ = router._select(xyz, elem, resid, role, task, meta["reference"], meta["names"], 0.)
-        scores = router.router(xyz, elem, resid, role, router.prompt(task), meta["reference"], meta["names"])
-        index = expand_slots(index, scores, 32)
+        index = select_support(router, xyz, elem, resid, role, task, meta["reference"], meta["names"], 32)
         b = torch.arange(len(part), device=device)[:, None, None]
         safe = index.clamp_min(0)
         ids = safe.cpu().numpy()
@@ -163,7 +161,7 @@ def project(net, data, capacity, cfg, *, training, moments=None):
     if moments is None:
         history = latent[:, :3]
         moments = (history.mean((0, 1)), history.std((0, 1)).clamp_min(.005))
-    state = torch.cat((measured, (latent - moments[0]) / moments[1]), -1)
+    state = standardized_state(measured, latent, *moments)
     encoded = Encoded(state[:, :3], data.task, data.temp, data.origin, data.truth)
     future = state[:, 3:, 2:] if training else None
     return encoded, future, moments
@@ -312,17 +310,31 @@ def main():
 
 
 def summarize_saved():
+    from scripts.regime_confirmation import paired_tasks
     from scripts.summarize_mixture_calibration import summarize
+    from scripts.summarize_regime_rollout import read
     protocol = json.loads((RUN / "protocol.json").read_text())
     lock = Path("results/regime_rollout")
     specs = json.loads(REGISTRY.read_text())["validation"]
-    report = {}
+    report, contrasts = {}, {}
+    pairs = (("a64_z32","a128_z32"),("a64_z64","a128_z64"),
+             ("a64_z32","a64_z64"),("a128_z32","a128_z64"))
     for name, rows, comparator, field in (
         ("primary",ex.REG["folds"]["validation"],lock/"locked_specialists_dev.jsonl.gz","score"),
         ("secondary",specs,lock/"secondary_development/matched_scores.jsonl.gz","comparator"),
     ):
         report[name] = summarize(name, protocol, rows, comparator, field, result_dir=RESULT)
-    ex.save(RESULT / "summary.json", dict(scope="development", result=report))
+        locked = read(comparator)
+        keys = sorted(locked)
+        cluster = {r["system"]:r["cluster"] for r in rows}
+        identifiers = [(k[0],cluster[k[0]],k[1],locked[k]["target"]) for k in keys]
+        arms = {}
+        for arm in protocol["arms"]:
+            raw = [read(RESULT / f"{name}_{arm}_{seed}.jsonl.gz") for seed in protocol["seeds"]]
+            arms[arm] = np.mean([[records[k]["score"] for k in keys] for records in raw], axis=0)
+        contrasts[name] = {f"{new}_over_{old}": paired_tasks(identifiers, arms[new], arms[old],
+                           draws_seed=26114721) for old,new in pairs if {old,new}.issubset(arms)}
+    ex.save(RESULT / "summary.json", dict(scope="development", result=report, capacity_contrasts=contrasts))
 
 
 if __name__ == "__main__":
