@@ -1,5 +1,6 @@
 """Measure information available in the selected atoms before lossy projection."""
 
+import argparse
 from collections import defaultdict
 import gzip
 import json
@@ -15,9 +16,9 @@ from scripts import run_atom_alignment as ex
 from scripts.analyze_atom_alignment import bootstrap_ci
 from scripts.audit_anchor_contact_coverage import carbon_alpha, edges
 from scripts.audit_contact_selector import restore_selector
-from scripts.audit_mixture_bottleneck import fit, predict
-from scripts.audit_sparse_anchor_forecaster import from_saved
-from scripts.evaluate_regime_secondary import REGISTRY, read_development
+from scripts.audit_mixture_bottleneck import features, fit, predict
+from scripts.audit_sparse_anchor_forecaster import from_saved, project_development
+from scripts.evaluate_regime_secondary import REGISTRY, load_weights, read_development
 from scripts.refine_atom_alignment import STATIC, extras, static_metadata
 from scripts.summarize_regime_rollout import key, read
 from scripts.train_contact_aware_support import MIXTURE_SOURCE, RESULT, RUN
@@ -55,7 +56,28 @@ def collect(rows,base,learned,capacity,device):
     return {k:np.stack(v) for k,v in values.items()}
 
 
+def compressed_features(rows, models, device):
+    return {arm:features(project_development(model,rows,device,48)[0]) for arm,model in models.items()}
+
+
+def restore_projectors(seed, cfg, device):
+    models = {}
+    for arm in ("matched","relations"):
+        model,_ = from_saved(cfg["anchor_arm"],seed,device)
+        if arm=="relations":
+            model.selector=restore_selector(model.selector,seed,cfg,device)
+        fitted=load_weights(RUN/f"{arm}_{seed}.pt",device)
+        model.geometry.load_state_dict(fitted["geometry"])
+        model.latent_mean.copy_(fitted["moments"][0])
+        model.latent_scale.copy_(fitted["moments"][1])
+        models[arm]=model
+    return models
+
+
 def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--projected",action="store_true")
+    projected=parser.parse_args().projected
     started=time.monotonic()
     torch.set_num_threads(1)
     device="cuda:0"
@@ -77,13 +99,19 @@ def main():
     q_dev=np.asarray([r[1].task for r in dev])
     a=Path("results/regime_rollout/secondary_development/matched_scores.jsonl.gz")
     baseline=read(a)
-    raw=RESULT/"support_readout.jsonl.gz"
+    output=RESULT/("projected_readout" if projected else "support_readout")
+    comparison="matched" if projected else "source"
+    raw=output.with_suffix(".jsonl.gz")
     collected=[]
     with gzip.open(raw,"wt") as out:
         for seed in cfg["seeds"]:
-            parent,_=from_saved(cfg["anchor_arm"],seed,device)
-            real=restore_selector(parent.selector,seed,cfg,device)
-            train_x,dev_x=(collect(r,parent.selector,real,parent.capacity,device) for r in (train,dev))
+            if projected:
+                models=restore_projectors(seed,cfg,device)
+                train_x,dev_x=(compressed_features(r,models,device) for r in (train,dev))
+            else:
+                parent,_=from_saved(cfg["anchor_arm"],seed,device)
+                real=restore_selector(parent.selector,seed,cfg,device)
+                train_x,dev_x=(collect(r,parent.selector,real,parent.capacity,device) for r in (train,dev))
             for name,x in train_x.items():
                 for q in (1,6):
                     keep=q_train==q
@@ -112,13 +140,15 @@ def main():
         for arm,groups in grouping.items():
             scores[arm]={k:np.mean([np.mean(v,axis=0) for v in per_protein.values()],axis=0)
                          for k,per_protein in groups.items()}
-        ordered=sorted(scores["source"])
-        delta=np.array([scores["source"][k][0]-scores["relations"][k][0] for k in ordered])
-        result[q]=dict(source=float(np.mean([scores["source"][k][0] for k in ordered])),
-            relations=float(np.mean([scores["relations"][k][0] for k in ordered])),
-            specialist=float(np.mean([scores["source"][k][1] for k in ordered])),
-            paired_ci95=bootstrap_ci(delta,26116992+q))
-    ex.save(RESULT/"support_readout.json",dict(scope="48-domain direct-readout diagnostic",
+        ordered=sorted(scores[comparison])
+        delta=np.array([scores[comparison][k][0]-scores["relations"][k][0] for k in ordered])
+        against_specialist=np.array([scores[comparison][k][1]-scores["relations"][k][0] for k in ordered])
+        result[q]={comparison:float(np.mean([scores[comparison][k][0] for k in ordered])),
+            "relations":float(np.mean([scores["relations"][k][0] for k in ordered])),
+            "specialist":float(np.mean([scores[comparison][k][1] for k in ordered])),
+            "paired_ci95":bootstrap_ci(delta,26116992+q),
+            "against_specialist_ci95":bootstrap_ci(against_specialist,26117092+q)}
+    ex.save(output.with_suffix(".json"),dict(scope="48-domain direct-readout diagnostic",
         history_ns=2,horizon_ns=16,train_rows=len(train),development_rows=len(dev),
         seconds=time.monotonic()-started,raw_sha256=ex.sha(raw),results=result))
 
