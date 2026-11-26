@@ -1,0 +1,14 @@
+seeds = [26112631,26112632]
+updates = 1000
+batch_size = 24
+checkpoints = [250,500,1000]
+validation_cases_per_task = 64
+learning_rate = 0.0015
+settings = [
+  {id="a32_z8", atoms_per_slot=8, coordinates=8},
+  {id="a64_z8", atoms_per_slot=16, coordinates=8},
+  {id="a128_z8", atoms_per_slot=32, coordinates=8},
+  {id="a64_z16", atoms_per_slot=16, coordinates=16},
+  {id="a64_z32", atoms_per_slot=16, coordinates=32},
+  {id="wide_z32", atoms_per_slot=0, coordinates=32},
+]
