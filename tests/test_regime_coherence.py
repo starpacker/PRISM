@@ -37,3 +37,14 @@ def test_longest_dwell_counts_one_run_and_has_gradient():
     assert z[0].tolist()==[[1,1,0],[1,0,0]]
     z.sum().backward()
     assert path.grad.abs().sum()>0
+
+
+def test_confirmation_is_exactly_the_registered_readout_at_each_prefix():
+    from prism.mixture_calibration import hard_event
+
+    path=torch.rand(6,7,17,2,generator=torch.Generator().manual_seed(77))
+    task=torch.tensor([3,5,6,7,8,9])
+    leads=[3,4,7,10,12,16]
+    got=confirmation_cdf(path,task,leads,.03)
+    expected=torch.stack([hard_event(path[:,:,:t+1],task) for t in leads],dim=-1)
+    assert torch.equal(got.bool(),expected)
