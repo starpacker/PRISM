@@ -39,6 +39,13 @@ def reach(model, stats, data, seed):
         free[...,0]=future[...,0]+adjustment
         physical=decode(torch.cat((origin,free),dim=2),stats,data.task)
         forecasts.append(hard_event(physical,data.task).float().mean(1))
+    regime=torch.arange(4,device=device).repeat_interleave(16)[None].expand(batch,-1)
+    counterfactual=model(data.history,data.task,data.temp,16,64,regime=regime,noise=noise,origin=data.time)
+    physical=decode(torch.cat((origin,counterfactual),dim=2),stats,data.task)
+    conditional=hard_event(physical,data.task).float().reshape(batch,4,16).mean(-1)
+    weight=logits.softmax(-1)
+    mixture=(conditional*weight).sum(-1)
+    forecasts.extend((1.-weight[:,0],mixture,*conditional.unbind(-1)))
     return torch.stack(forecasts,dim=1).cpu().numpy()
 
 
@@ -54,7 +61,9 @@ def main():
     rows=[r for r in ex.cases(read_development(json.loads(REGISTRY.read_text()))) if r[1].task==6]
     static_metadata(rows)
     y=np.array([r[-1] for r in rows])
-    fields=("original","drift_x1p5","drift_x2","upper_envelope")
+    fields=("original","drift_x1p5","drift_x2","upper_envelope",
+            "declared_event","stratified_event","realized_given_mode0","realized_given_mode1",
+            "realized_given_mode2","realized_given_mode3")
     all_rates=[]
     targets=[]
     path=RESULT/f"reachability_{arm}.jsonl.gz"
@@ -78,10 +87,11 @@ def main():
     def average(x):
         return np.stack([x[:,i].mean(axis=(0,1)) for i in groups.values()]).mean(axis=0).tolist()
     evidence=dict(scope="48-domain counterfactual diagnostic for network loss",arm=arm,rows=len(rows),
-        score_names=fields,probability=average(rates),brier=average((rates-y[None,:,None])**2),
+        score_names=fields,probability=average(rates),
+        brier=average((rates[:,:,:6]-y[None,:,None])**2),
         observed=float(average(y[None,:])),threshold_in_training_scales=targets,
-        positive_with_at_least_one_reachable_draw=float(np.mean(rates[:,y==1,-1]>0)),
-        mean_upper_probability_at_positive=float(rates[:,y==1,-1].mean()),
+        positive_with_at_least_one_reachable_draw=float(np.mean(rates[:,y==1,3]>0)),
+        mean_upper_probability_at_positive=float(rates[:,y==1,3].mean()),
         sha256=ex.sha(path),seconds=time.monotonic()-start)
     ex.save(RESULT/f"reachability_{arm}.json",evidence)
     print(evidence,flush=True)
