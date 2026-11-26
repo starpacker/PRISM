@@ -27,16 +27,10 @@ def _geometry(xyz, reference, valid, role):
     local = _distances(all_xyz,local_xyz,(local_ids < n)[:,:,None,None])
     flat = all_xyz.transpose(1,2).flatten(2,3)
     flat_valid = valid.flatten(1)
-    flat_roles = role.flatten(1)
+    # Generic landmarks depend only on the enumerable support. No operand is
+    # granted an atom, an anchor, or a slot. Query roles are learned features.
     total = slots * n
-    # Two shared topology anchors plus one landmark from each declared operand,
-    # if that operand is present in the hard support.
-    anchors = [_anchor_ids(flat_valid,2)]
-    identity = torch.arange(total,device=xyz.device).expand(b,-1)
-    for tag in (1,2):
-        eligible = flat_valid & (flat_roles == tag)
-        anchors.append(identity.masked_fill(~eligible,total).amin(-1,keepdim=True))
-    shared_ids = torch.cat(anchors,dim=-1)
+    shared_ids = _anchor_ids(flat_valid,4)
     shared_xyz = flat.gather(2,shared_ids.clamp_max(total-1)[:,None,:,None].expand(-1,time+1,-1,3))
     shared = _distances(all_xyz,shared_xyz[:,None],(shared_ids < total)[:,None,None,None])
     distances = torch.cat([local,shared],-1)
