@@ -4,6 +4,7 @@ from copy import deepcopy
 from hashlib import sha256
 import json
 from pathlib import Path
+import subprocess
 import time
 
 import numpy as np
@@ -95,8 +96,9 @@ def evaluate(system, fit, models):
             elapsed = time.perf_counter()-timer
             metrics = summarize_paths(expected, gen, fit["fit_scales"][op], op == "torsion")
             if task.threshold is not None:
-                event_gen = task.event(gen[..., 0]/10 + system.origins[j]) >= 0
-                event_real = task.event(expected[..., 0]/10 + system.origins[j]) >= 0
+                unit_scale = 3 if op == "contact_fraction" else 10
+                event_gen = task.event(gen[..., 0]/unit_scale + system.origins[j]) >= 0
+                event_real = task.event(expected[..., 0]/unit_scale + system.origins[j]) >= 0
                 p = event_gen.mean(axis=1)
                 metrics.update(event_brier=float(np.mean((p-event_real)**2)),
                                event_reference=event_real.tolist(), event_probability=p.tolist())
@@ -132,12 +134,13 @@ def main():
         names = names[:cfg["validation"]]
     offset = cfg["start_test"] if args.fold == "test" else cfg["start_validation"]
     data = load_group(atlas, registry["systems"], names, [(3, offset)], cfg["frames_evaluation"], cfg["stride"])
+    code = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
     for folder, (fit, models) in zip(folders, fitted, strict=True):
         rows = []
         for p in data:
             rows.extend(evaluate(p, fit, models))
             print(args.fold, fit["seed"], p.name, flush=True)
-        dump(folder / f"{args.fold}.json", {"fold": args.fold, "fit": fit, "raw_start": offset, "rows": rows})
+        dump(folder / f"{args.fold}.json", {"fold": args.fold, "fit": fit, "raw_start": offset, "evaluation_commit": code, "rows": rows})
 
 
 if __name__ == "__main__":

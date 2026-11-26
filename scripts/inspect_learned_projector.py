@@ -1,5 +1,6 @@
 """Apply a fitted PRISM checkpoint to a PDB and JSON task specification."""
 import argparse
+from hashlib import sha256
 import json
 from pathlib import Path
 
@@ -8,7 +9,8 @@ import numpy as np
 import torch
 
 from prism.learned_data import describe_all, geometry_pool
-from prism.learned_geometry import Task, resolve_atoms
+from prism.learned_geometry import Geometry, Task, resolve_atoms
+from prism.splits import stable_rank
 from scripts.evaluate_learned_projector import load_fitted
 from scripts.train_learned_projector import protocol
 
@@ -21,7 +23,7 @@ def main():
     parser.add_argument("task", type=Path, help="JSON task with chain:resSeq:atom or zero-based atom indices")
     parser.add_argument("--history-xtc", type=Path, help="optional initial trajectory; reads only the allowed history")
     args = parser.parse_args()
-    _, _, _, digest = protocol()
+    registry, _, _, digest = protocol()
     fit, models = load_fitted(args.checkpoint, digest)
     model, cfg = models["projector"], fit["config"]
     structure = md.load_pdb(str(args.pdb))
@@ -31,9 +33,14 @@ def main():
     pool = []
     limit = cfg["channels"]
     counts = (limit//3, limit//3, limit//6, limit-2*(limit//3)-limit//6)
-    random = np.random.default_rng(cfg["seed"])
-    for group, count in zip(geometry_pool(structure), counts, strict=True):
-        pool.extend(group[i] for i in random.permutation(len(group))[:count])
+    registered = registry["systems"].get(args.pdb.stem)
+    if registered and sha256(args.pdb.read_bytes()).hexdigest() == registered["pdb_sha256"]:
+        pool = [Geometry(item["op"], tuple(item["atoms"])) for item in registered["channels"]]
+    else:
+        seed = int(stable_rank(cfg["seed"], args.pdb.stem)[:16], 16)
+        random = np.random.default_rng(seed)
+        for group, count in zip(geometry_pool(structure), counts, strict=True):
+            pool.extend(group[i] for i in random.permutation(len(group))[:count])
     if len(pool) < cfg["slots"]:
         raise ValueError("structure supplies fewer supported coordinates than the trained budget")
     atom_residues = np.array([a.residue.index for a in structure.topology.atoms])
