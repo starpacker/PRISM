@@ -237,7 +237,7 @@ def main():
         "selection": "Historical context arm fixed from MDCATH_PROJECTION_EXPLORATION.md before comparison.",
         "contrast": "Historical score minus aligned score. Positive values favor aligned. Seed scores averaged before cluster pairing.",
         "interval": "10,000 cluster bootstrap draws, 95% percentile interval, equal protein and cluster weights.",
-        "history": "Both see observations at t-2,t-1,t ns. Legacy uses frame-zero reference, 12 geometry groups and 6 latent slots. Legacy E1 direct receives geometry history or privileged DSSP history plus temperature and time.",
+        "history": "Both see observations at t-2,t-1,t ns. Legacy uses frame-zero reference, 12 geometry groups and 6 latent slots. Its archived E1 hazard readout also conditions on initial latent position/motion, context, origin and lead. Legacy E1 direct receives geometry history or privileged DSSP history plus temperature and time.",
         "starts": CFG["eval_starts"], "registered_prior_routing_start_ns": 2, "horizon_ns": HORIZON,
         "draws": {"historical_context": cfg["draws"], "aligned": CFG["draws"]},
         "training": {"historical_domains": len(old_train), "aligned_domains": len(atom_train),
