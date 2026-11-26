@@ -1,0 +1,127 @@
+{
+  "metrics": {
+    "1": {
+      "windows": 432,
+      "domains": 48,
+      "average_ca": 89.59722222222223,
+      "average_total_ca": 122.27083333333333,
+      "average_distinct_residues": 89.80555555555554,
+      "average_distinct_atoms": 92.59953703703702,
+      "graphs": {
+        "static_reference": {
+          "average_edges": 258.5416666666667,
+          "visible_edges": 198.35648148148152,
+          "exact_coverage": 0.8244060372826066,
+          "residue_coverage": 0.8257724128901552,
+          "any_exact_edge": 1.0,
+          "history_mae_with_a_visible_edge": 0.02575336183963704,
+          "future_mae_with_a_visible_edge": 0.02718664028839059
+        },
+        "registered_label_graph": {
+          "average_edges": 249.5,
+          "visible_edges": 188.18055555555557,
+          "exact_coverage": 0.8075457450240237,
+          "residue_coverage": 0.8089766253215621,
+          "any_exact_edge": 1.0,
+          "history_mae_with_a_visible_edge": 0.030523627701480458,
+          "future_mae_with_a_visible_edge": 0.03560902468006985
+        }
+      },
+      "static_edge_control": {
+        "edges": 46.04398148148148,
+        "history_mae": 0.06961712309126718,
+        "future_mae": 0.055631830688548455,
+        "eligible_windows": 432
+      }
+    },
+    "6": {
+      "windows": 994,
+      "domains": 48,
+      "average_ca": 16.89845610067466,
+      "average_total_ca": 122.27083333333333,
+      "average_distinct_residues": 16.95489873235879,
+      "average_distinct_atoms": 49.117155936682444,
+      "graphs": {
+        "static_reference": {
+          "average_edges": 18.314386740799762,
+          "visible_edges": 18.314386740799762,
+          "exact_coverage": 1.0,
+          "residue_coverage": 1.0,
+          "any_exact_edge": 1.0,
+          "history_mae_with_a_visible_edge": 0.0,
+          "future_mae_with_a_visible_edge": 0.0
+        },
+        "registered_label_graph": {
+          "average_edges": 17.328548426456603,
+          "visible_edges": 17.295571393050647,
+          "exact_coverage": 0.9947047433321944,
+          "residue_coverage": 0.9947047433321944,
+          "any_exact_edge": 1.0,
+          "history_mae_with_a_visible_edge": 0.00034080747108916105,
+          "future_mae_with_a_visible_edge": 0.00041363803310483384
+        }
+      },
+      "static_edge_control": {
+        "edges": 18.987927565392354,
+        "history_mae": 0.06080307380661676,
+        "future_mae": 0.051508456468674926,
+        "eligible_windows": 994
+      }
+    }
+  },
+  "all_tasks": {
+    "0": [
+      92.63425925925924,
+      0.0,
+      0.0
+    ],
+    "1": [
+      92.59953703703702,
+      0.0,
+      0.0
+    ],
+    "2": [
+      74.20370370370371,
+      0.0,
+      0.0
+    ],
+    "3": [
+      71.59632725430596,
+      0.0,
+      0.0
+    ],
+    "4": [
+      34.77546296296296,
+      1.0,
+      1.0
+    ],
+    "5": [
+      35.28086419753087,
+      1.0,
+      1.0
+    ],
+    "6": [
+      49.11715593668245,
+      1.0,
+      1.0
+    ],
+    "7": [
+      48.42832842271659,
+      0.0,
+      0.0
+    ],
+    "8": [
+      54.34042828729773,
+      0.839204583338698,
+      0.6463123932682922
+    ],
+    "9": [
+      40.80146852421362,
+      0.0,
+      0.0
+    ]
+  },
+  "rows": 1426,
+  "sha256": "2bda99bd5c1ae3f4b65cff7058b7321ede1d3269d1bb0d97c7fc6dd5f1a72420",
+  "encoding_seconds": 45.96513830218464
+}

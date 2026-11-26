@@ -1,0 +1,107 @@
+{
+  "cfg": {
+    "seeds": [
+      26112631,
+      26112632
+    ],
+    "train_per_task": 1400,
+    "projection_batch": 30,
+    "batch_size": 64,
+    "evaluation_batch": 64,
+    "updates": 800,
+    "checks": [
+      250,
+      500,
+      800
+    ],
+    "draws_per_regime": 3,
+    "scoring_draws": 64,
+    "lr": 0.00038,
+    "temperature": [
+      0.055,
+      0.016
+    ],
+    "weights": [
+      0.48,
+      0.6,
+      2.0,
+      0.4,
+      0.38,
+      0.38
+    ],
+    "class_weight": 0.08,
+    "anchor_arm": "a128_z32",
+    "teacher_folds": 4,
+    "teacher_weights": [
+      0.95,
+      2.25
+    ],
+    "route_updates": 550,
+    "route_batch": 36,
+    "route_lr": 0.002,
+    "route_checks": [
+      250,
+      550
+    ],
+    "edge_width": 48,
+    "reuse_penalty": 0.8,
+    "geometry_updates": 900,
+    "geometry_checks": [
+      300,
+      600,
+      900
+    ],
+    "geometry_lr": 0.0009,
+    "teacher_exclude_tasks": [
+      1,
+      6
+    ]
+  },
+  "study": {
+    "seeds": [
+      26112631,
+      26112632
+    ],
+    "arms": [
+      "a64_z32",
+      "a128_z32",
+      "a128_z64",
+      "a64_z64"
+    ],
+    "width": 48,
+    "anchors_per_slot": 3,
+    "projection_batch": 48,
+    "geometry_batch": 24,
+    "geometry_updates": 900,
+    "geometry_checks": [
+      300,
+      600,
+      900
+    ],
+    "geometry_lr": 0.0009,
+    "geometry_leads": [
+      1,
+      4,
+      8,
+      16
+    ],
+    "latent_loss_weight": 0.14
+  },
+  "arms": [
+    "source",
+    "matched",
+    "relations"
+  ],
+  "config_sha256": "139526abb1429a957a6666e701f1d4af9cda20c6bc63e3cd3898ebc8d1bdb973",
+  "code": "2a5c937865d539b8c7dc1f487cdcad6104e7245d",
+  "source_sha256": "ad04c32fffe39f164fd76d44d33170acefdecf8ccdd20a46fbd57c191169b60c",
+  "secondary_sha256": "0437cc70dea0f17aa9b71234744e1b82f7589629d55022a7c88db2055dc8c285",
+  "rows": {
+    "train": 14000,
+    "primary": 2262,
+    "secondary": 6981,
+    "preview": 720
+  },
+  "history_ns": 2,
+  "horizon_ns": 16
+}

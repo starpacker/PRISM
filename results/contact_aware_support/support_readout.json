@@ -1,0 +1,29 @@
+{
+  "scope": "48-domain direct-readout diagnostic",
+  "history_ns": 2,
+  "horizon_ns": 16,
+  "train_rows": 2800,
+  "development_rows": 1426,
+  "seconds": 86.09495320916176,
+  "raw_sha256": "89d8fc39c20bceb089908b62bdf133e9e2307655e80036a4da3541a48af1e8b0",
+  "results": {
+    "1": {
+      "source": 0.07244292893255434,
+      "relations": 0.04266886740752133,
+      "specialist": 0.03933801363236935,
+      "paired_ci95": [
+        0.019767387148365817,
+        0.040847595558042
+      ]
+    },
+    "6": {
+      "source": 0.11108735236982588,
+      "relations": 0.09073992015064296,
+      "specialist": 0.09667820545347987,
+      "paired_ci95": [
+        0.005925022978521907,
+        0.04044122143602742
+      ]
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "scope": "48-domain development, route interventions only",
+  "secondary_sha256": "0437cc70dea0f17aa9b71234744e1b82f7589629d55022a7c88db2055dc8c285",
+  "results": {
+    "26112631": {
+      "rows": 1426,
+      "sha256": "f576fe07724638f9eb5963cc74aff02bcb6d9178fe8b1658829d79ad63296211",
+      "diagnostics": {
+        "1": {
+          "source_coverage": {
+            "mean": 0.0760497758609695,
+            "domains": 48
+          },
+          "coverage": {
+            "mean": 0.8244060372826066,
+            "domains": 48
+          },
+          "collapse_history_coverage": {
+            "mean": 0.8249514834783422,
+            "domains": 48
+          },
+          "collapse_history_jaccard": {
+            "mean": 0.9475816767481157,
+            "domains": 48
+          },
+          "swap_coverage": {
+            "mean": null,
+            "domains": 0
+          },
+          "swap_jaccard": {
+            "mean": null,
+            "domains": 0
+          }
+        },
+        "6": {
+          "source_coverage": {
+            "mean": 0.6795821897384174,
+            "domains": 48
+          },
+          "coverage": {
+            "mean": 1.0,
+            "domains": 48
+          },
+          "collapse_history_coverage": {
+            "mean": 1.0,
+            "domains": 48
+          },
+          "collapse_history_jaccard": {
+            "mean": 0.7245174928948531,
+            "domains": 48
+          },
+          "swap_coverage": {
+            "mean": 0.09380180923522884,
+            "domains": 48
+          },
+          "swap_jaccard": {
+            "mean": 0.08851853158241217,
+            "domains": 48
+          }
+        }
+      }
+    },
+    "26112632": {
+      "rows": 1426,
+      "sha256": "e47fbca06862fec2d74ec86a9feccbaeab519f1617d88be2f9cae66b8aa842fc",
+      "diagnostics": {
+        "1": {
+          "source_coverage": {
+            "mean": 0.005057717699800083,
+            "domains": 48
+          },
+          "coverage": {
+            "mean": 0.822342167734301,
+            "domains": 48
+          },
+          "collapse_history_coverage": {
+            "mean": 0.8218387041043934,
+            "domains": 48
+          },
+          "collapse_history_jaccard": {
+            "mean": 0.9406917970487757,
+            "domains": 48
+          },
+          "swap_coverage": {
+            "mean": null,
+            "domains": 0
+          },
+          "swap_jaccard": {
+            "mean": null,
+            "domains": 0
+          }
+        },
+        "6": {
+          "source_coverage": {
+            "mean": 0.20210974919881367,
+            "domains": 48
+          },
+          "coverage": {
+            "mean": 1.0,
+            "domains": 48
+          },
+          "collapse_history_coverage": {
+            "mean": 1.0,
+            "domains": 48
+          },
+          "collapse_history_jaccard": {
+            "mean": 0.7779752860100283,
+            "domains": 48
+          },
+          "swap_coverage": {
+            "mean": 0.045843748543722175,
+            "domains": 48
+          },
+          "swap_jaccard": {
+            "mean": 0.15148212875120073,
+            "domains": 48
+          }
+        }
+      }
+    }
+  },
+  "seconds": 39.03889690618962
+}
