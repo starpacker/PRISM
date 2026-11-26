@@ -4,7 +4,6 @@ from collections import defaultdict
 from functools import lru_cache
 import gzip
 import json
-from pathlib import Path
 import time
 
 import numpy as np
@@ -34,7 +33,7 @@ def edges(reference, ca, role, directed):
     return start[native],end[native]
 
 
-def measure_case(row, ids):
+def measure_case(row, ids, rng):
     tr,q,origin,_ = row
     ca = carbon_alpha(tr.atom_labels)
     unique = np.unique(ids[ids>=0])
@@ -43,12 +42,14 @@ def measure_case(row, ids):
     frames = tr.xyz[origin-2:origin+17]
     reference = STATIC[tr.protein][0]
     graphs = {}
+    contact_matrices = {}
     for name,ref in (("static_reference",reference),("registered_label_graph",tr.xyz[0])):
         a,b = edges(ref,ca,q.mask,q.task==6)
         visible = np.isin(a,unique) & np.isin(b,unique)
         residues_visible = np.isin(tr.resid[a],residues) & np.isin(tr.resid[b],residues)
         contact = np.linalg.norm(frames[:,a]-frames[:,b],axis=-1) < .8
         true_retained = contact.mean(-1) if len(a) else None
+        contact_matrices[name] = contact
         if name == "registered_label_graph":
             expected = q.y[origin-2:origin+17] if q.task==1 else 1-q.y[origin-2:origin+17]
             np.testing.assert_allclose(true_retained,expected,atol=1e-7)
@@ -57,15 +58,27 @@ def measure_case(row, ids):
             both_residues_visible=int(residues_visible.sum()),
             history_mae=float(error[:3].mean()) if error is not None else None,
             future_mae=float(error[3:].mean()) if error is not None else None)
+    # Observation control. Drawing E static edges uses at most 2E atoms and
+    # depends on neither observed nor future coordinates of this trajectory.
+    static = contact_matrices["static_reference"]
+    actual = contact_matrices["registered_label_graph"].mean(-1)
+    edge_budget = min(len(unique)//2,static.shape[1])
+    unbiased = None
+    if edge_budget:
+        sample = np.stack([rng.choice(static.shape[1],edge_budget,replace=False) for _ in range(16)])
+        error = np.abs(static[:,sample].mean(-1) - actual[:,None])
+        unbiased = dict(edges=edge_budget,history_mae=float(error[:3].mean()),
+                        future_mae=float(error[3:].mean()))
     return dict(protein=tr.protein,task=q.task,temperature=tr.temp,replica=tr.replica,origin=origin,
         query=q.key,distinct_atoms=len(unique),distinct_residues=len(residues),
-        exact_ca=int(retained),all_ca=len(ca),graphs=graphs)
+        exact_ca=int(retained),all_ca=len(ca),graphs=graphs,static_edge_control=unbiased)
 
 
 @torch.inference_mode()
 def audit_seed(rows,seed,device,out):
     model,_ = from_saved("a128_z32",seed,device)
     metrics = []
+    rng = np.random.default_rng(26116291)
     with gzip.open(out,"wt") as stream:
         for i in range(0,len(rows),48):
             part = rows[i:i+48]
@@ -74,7 +87,7 @@ def audit_seed(rows,seed,device,out):
             index = select_support(model.selector,xyz,elem,resid,canonical_roles(role,task),task,
                                    meta["reference"],meta["names"],model.capacity).cpu().numpy()
             for row,ids in zip(part,index,strict=True):
-                record = measure_case(row,ids)
+                record = measure_case(row,ids,rng)
                 metrics.append(record)
                 stream.write(json.dumps(record,allow_nan=False)+"\n")
     return metrics
@@ -101,9 +114,12 @@ def aggregate(records):
                 any_exact_edge=avg(lambda r:r["graphs"][k]["exact_visible"]>0),
                 history_mae_with_a_visible_edge=float(np.mean([r["history_mae"] for r in eligible])) if eligible else None,
                 future_mae_with_a_visible_edge=float(np.mean([r["future_mae"] for r in eligible])) if eligible else None)
+        controls = [row["static_edge_control"] for row in rows if row["static_edge_control"] is not None]
+        control_summary = {k:float(np.mean([r[k] for r in controls])) for k in ("edges","history_mae","future_mae")}
+        control_summary["eligible_windows"] = len(controls)
         summary[task]=dict(windows=len(rows),domains=len(domains),average_ca=avg(lambda r:r["exact_ca"]),
             average_total_ca=avg(lambda r:r["all_ca"]),average_distinct_residues=avg(lambda r:r["distinct_residues"]),
-            average_distinct_atoms=avg(lambda r:r["distinct_atoms"]),graphs=graphs)
+            average_distinct_atoms=avg(lambda r:r["distinct_atoms"]),graphs=graphs,static_edge_control=control_summary)
     return summary
 
 
