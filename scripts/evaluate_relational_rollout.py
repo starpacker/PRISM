@@ -1,5 +1,6 @@
 """Hard-event replay of a locked relational checkpoint on development trajectories."""
 
+import argparse
 from collections import defaultdict
 import gzip
 import json
@@ -104,13 +105,17 @@ def evaluate(name, seed, cfg, device, rows):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--supports", nargs="+", choices=("fixed", "free"))
+    parser.add_argument("--device")
+    args = parser.parse_args()
     torch.set_num_threads(2)
     protocol=json.loads((STORE/"protocol.json").read_text())
     if protocol["split_sha256"]!=ex.sha(ex.MANIFEST):
         raise ValueError("Data split has changed")
-    device="cuda:0" if torch.cuda.is_available() else "cpu"
+    device = args.device or ("cuda:0" if torch.cuda.is_available() else "cpu")
     rows=ex.cases(ex.read("validation",[ex.CFG["validation_replica"]]))
-    for name in protocol["supports"]:
+    for name in args.supports or protocol["supports"]:
         for seed in protocol["config"]["seeds"]:
             evaluate(name,seed,protocol["config"],device,rows)
 
