@@ -6,6 +6,7 @@ import time
 import torch
 
 from prism.contact_aware_support import ContactAwareSelector
+from prism.calibrated_modes import AdjustedRegimeRollout
 from prism.edge_projection import SelectedEdgeGeometry
 from prism.pair_measurement import SelectedPairGeometry
 from prism.peptide_neighborhoods import PeptideSelector, SelectedPeptideGeometry
@@ -54,7 +55,8 @@ def assemble_bundle(bundle, device):
         geometry=RelationBottleneck(geometry,c["dimension"],prior_mean,prior_scale)
     if pair:
         geometry=SelectedPairGeometry(geometry,bundle["stats"])
-    dynamics=RegimeRollout(c["dimension"])
+    roll=AdjustedRegimeRollout if c.get("regime_adjustment") else RegimeRollout
+    dynamics=roll(c["dimension"])
     dim=c["dimension"]-2
     model=SparseAnchorForecaster(selector,geometry,dynamics,torch.zeros(dim),torch.ones(dim),c["capacity"]).to(device)
     model.load_state_dict(bundle["model"])
