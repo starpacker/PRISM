@@ -1,5 +1,7 @@
 """Paired, protein-weighted estimates for the relational development run."""
 
+from collections import defaultdict
+import gzip
 import json
 
 import numpy as np
@@ -24,6 +26,12 @@ def main():
     registry = ex.REG["folds"]["validation"]
     if len({r["cluster"] for r in registry}) != len(registry):
         raise ValueError("This paired summary requires one domain per sequence cluster")
+    specialists = defaultdict(lambda: defaultdict(list))
+    with gzip.open(RESULT / "specialist_scores.jsonl.gz", "rt") as stream:
+        for line in stream:
+            row = json.loads(line)
+            specialists[str(row["task"])][row["protein"]].append(row["score"])
+    archived = json.loads((RESULT / "archived_baselines_validation.json").read_text())["score"]
     out = {}
     for support in p["supports"]:
         fits = [json.loads((RESULT/f"hard_{support}_{s}.json").read_text()) for s in seeds]
@@ -40,6 +48,10 @@ def main():
             }
             tasks[t] = {
                 "proteins":len(proteins),
+                "specialist":float(np.mean([np.mean(specialists[key][protein]) for protein in proteins])),
+                "specialist_gain":mean_ci(np.asarray([np.mean(specialists[key][protein]) for protein in proteins])
+                                          - scores["coupled"][:,0],26112687+index),
+                "observable_history":archived["observable"][key],
                 "geometry":{k:float(np.mean([g[key][k] for g in physical])) for k in physical[0][key]},
                 "rollout":{m:values.mean(0).tolist() for m,values in scores.items()},
                 "coupled_gain":{m:mean_ci(values-scores["coupled"],26112669+index)
