@@ -1,4 +1,5 @@
 """Nested development exposure and ranking diagnostics, with the final split closed."""
+import argparse
 from dataclasses import asdict, replace
 from hashlib import sha256
 import json
@@ -47,11 +48,11 @@ def register(cohort, registry, local):
                              {r["system"]: r["split"] for r in cohort if r["split"] != "test"})), ranges, path
 
 
-def forecast(system, sample, starts, cfg, dt, weights, noise, slopes, seed):
+def forecast(system, sample, starts, cfg, dt, weights, noise, slopes, seed, *, expanded=False):
     bank = system.candidates
     arms, seconds = [], []
     for c, graph in zip(bank, system.graphs, strict=True):
-        model = SharedTransition(graph, c.history, dt, weights, noise)
+        model = SharedTransition(graph, c.history, dt, weights, noise, expanded=expanded)
         metrics, _, seconds_used = score(model, c.mapping, static_calibration(system, c, system.tasks, slopes),
                                           system.tasks, sample, system.masses, c.history, cfg, starts, seed)
         arms.append(metrics)
@@ -116,6 +117,9 @@ def decisions(system, models, val, cfg, scale, dt):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--expanded", action="store_true")
+    args = parser.parse_args()
     cfg = tomllib.loads(Path("configs/m2_atlas.toml").read_text())
     scale = tomllib.loads(Path("configs/phase3_scaling.toml").read_text())
     local = tomllib.loads(Path("configs/local.toml").read_text())
@@ -149,16 +153,17 @@ def main():
                manifest_sha256=sha256(manifest.read_bytes()).hexdigest(), label_sha256=sha256(registry.read_bytes()).hexdigest(),
                train_order=[s.key for s in train], validation_keys=[s.key for s in validation],
                arms=[], rows=[])
-    for n in scale["sizes"]:
+    output = Path("results/phase3_expanded_basis.json" if args.expanded else "results/phase3_training_scale.json")
+    for n in ([max(scale["sizes"])] if args.expanded else scale["sizes"]):
         print("scale", n, flush=True)
         begin = time.perf_counter()
-        weights, noise, slopes = train_shared(train[:n], cfg, {"transition_ridge":scale["ridge"]}, stride, dt)
-        metadata = dict(transition_systems=n, transition_seconds=time.perf_counter()-begin,
+        weights, noise, slopes = train_shared(train[:n], cfg, {"transition_ridge":scale["ridge"]}, stride, dt, expanded=args.expanded)
+        metadata = dict(transition_systems=n, expanded_basis=args.expanded, transition_seconds=time.perf_counter()-begin,
                         weights=weights.tolist(), noise=noise, slopes=slopes)
         teach = {}
         for s in train[:n]:
             t, v, _ = data[s.key]
-            stats, _ = forecast(s, v, start_val, cfg, dt, weights, noise, slopes, scale["seed"])
+            stats, _ = forecast(s, v, start_val, cfg, dt, weights, noise, slopes, scale["seed"], expanded=args.expanded)
             teach[s.key] = rank_labels(s, (t, v), stats, dt, cfg, slopes)
         ranks = [m for m in scale["sizes"] if m <= n] if n == max(scale["sizes"]) else [n]
         fits = {}
@@ -170,17 +175,17 @@ def main():
                                     ranking_seconds=time.perf_counter()-begin))
         for s in validation:
             _, v, r3 = data[s.key]
-            val, _ = forecast(s, v, start_val, cfg, dt, weights, noise, slopes, scale["seed"])
+            val, _ = forecast(s, v, start_val, cfg, dt, weights, noise, slopes, scale["seed"], expanded=args.expanded)
             choices = [(m, *r) for m, model in fits.items() for r in decisions(s, model, val, cfg, scale, dt)]
             # No R3 scores enter any choice.
-            final, cost = forecast(s, r3, start_r3, cfg, dt, weights, noise, slopes, scale["seed"]+43)
+            final, cost = forecast(s, r3, start_r3, cfg, dt, weights, noise, slopes, scale["seed"]+43, expanded=args.expanded)
             for m, task, horizon, cap, method, i in choices:
                 c = s.candidates[i]
                 out["rows"].append(dict(system=s.key, transition_systems=n, ranking_systems=m, task=task,
                                         horizon_steps=horizon, cap=cap, method=method, K=c.mapping.K, H=c.history,
                                         mapping_hash=c.mapping.mapping_hash, score_seconds=cost[i],
                                         r1=val[i][task][horizon]["primary"], **final[i][task][horizon]))
-        dump(Path("results/phase3_training_scale.json"), out)
+        dump(output, out)
 
 
 if __name__ == "__main__":

@@ -69,8 +69,8 @@ def model_reference(c, reference):
     return c.mapping.apply(reference)
 
 
-def train_shared(systems, cfg, m3, stride, dt):
-    fit = TransitionFit()
+def train_shared(systems, cfg, m3, stride, dt, *, expanded=False):
+    fit = TransitionFit(expanded=expanded)
     accumulators = defaultdict(lambda: np.zeros(4))
     fit_frames = np.arange(cfg["fit_frames_per_replica"]) * stride
     for system in systems:
