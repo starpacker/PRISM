@@ -1,0 +1,222 @@
+{
+  "observation": "measured and generated sampled trajectories",
+  "count_order": [
+    "event_mode",
+    "event_mode_reaches_event",
+    "none_mode",
+    "none_mode_reaches_event"
+  ],
+  "horizons_ns": [
+    1,
+    16
+  ],
+  "results": {
+    "utility_26112631": {
+      "3": {
+        "windows": 72,
+        "counts": [
+          609,
+          608,
+          3999,
+          0
+        ],
+        "observed_events": 10,
+        "generated_events": 608,
+        "generated_start_mean": 5.279605263157895,
+        "mean_observed_duration": 5.7,
+        "mean_generated_duration": 11.518092105263158
+      },
+      "5": {
+        "windows": 72,
+        "counts": [
+          771,
+          677,
+          3837,
+          2176
+        ],
+        "observed_events": 16,
+        "generated_events": 2853,
+        "generated_start_mean": 4.770417104801963,
+        "mean_observed_duration": 6.625,
+        "mean_generated_duration": 7.170697511391518
+      },
+      "6": {
+        "windows": 72,
+        "counts": [
+          501,
+          256,
+          4107,
+          0
+        ],
+        "observed_events": 10,
+        "generated_events": 256,
+        "generated_start_mean": 7.54296875,
+        "mean_observed_duration": 7.3,
+        "mean_generated_duration": 5.58203125
+      },
+      "7": {
+        "windows": 72,
+        "counts": [
+          870,
+          845,
+          3738,
+          0
+        ],
+        "observed_events": 15,
+        "generated_events": 845,
+        "generated_start_mean": 5.627218934911243,
+        "mean_observed_duration": 7.0,
+        "mean_generated_duration": 10.177514792899409
+      },
+      "8": {
+        "windows": 72,
+        "counts": [
+          691,
+          441,
+          3917,
+          0
+        ],
+        "observed_events": 15,
+        "generated_events": 441,
+        "generated_start_mean": 6.6145124716553285,
+        "mean_observed_duration": 5.666666666666667,
+        "mean_generated_duration": 6.401360544217687
+      },
+      "9": {
+        "windows": 72,
+        "counts": [
+          1194,
+          1119,
+          3414,
+          3
+        ],
+        "observed_events": 16,
+        "generated_events": 1122,
+        "generated_start_mean": 3.909090909090909,
+        "mean_observed_duration": 6.625,
+        "mean_generated_duration": 9.106951871657754
+      },
+      "contact_origin_diagnostic": {
+        "order": [
+          "wrong_t0_fraction",
+          "forecast_event_rate",
+          "diagnostic_event_rate",
+          "forecast_brier",
+          "diagnostic_brier"
+        ],
+        "values": [
+          0.28556547619047623,
+          0.5847098214285714,
+          0.6232398623511904,
+          0.32234468005952377,
+          0.374659438360305
+        ],
+        "scope": "retrospective diagnostic substituting measured t0 only during readout"
+      }
+    },
+    "utility_26112632": {
+      "3": {
+        "windows": 72,
+        "counts": [
+          686,
+          684,
+          3922,
+          1
+        ],
+        "observed_events": 10,
+        "generated_events": 685,
+        "generated_start_mean": 5.6744525547445255,
+        "mean_observed_duration": 5.7,
+        "mean_generated_duration": 11.013138686131386
+      },
+      "5": {
+        "windows": 72,
+        "counts": [
+          950,
+          825,
+          3658,
+          1514
+        ],
+        "observed_events": 16,
+        "generated_events": 2339,
+        "generated_start_mean": 5.113723813595554,
+        "mean_observed_duration": 6.625,
+        "mean_generated_duration": 6.980761008978196
+      },
+      "6": {
+        "windows": 72,
+        "counts": [
+          589,
+          293,
+          4019,
+          0
+        ],
+        "observed_events": 10,
+        "generated_events": 293,
+        "generated_start_mean": 7.587030716723549,
+        "mean_observed_duration": 7.3,
+        "mean_generated_duration": 5.477815699658703
+      },
+      "7": {
+        "windows": 72,
+        "counts": [
+          916,
+          904,
+          3692,
+          0
+        ],
+        "observed_events": 15,
+        "generated_events": 904,
+        "generated_start_mean": 5.727876106194691,
+        "mean_observed_duration": 7.0,
+        "mean_generated_duration": 10.366150442477876
+      },
+      "8": {
+        "windows": 72,
+        "counts": [
+          691,
+          317,
+          3917,
+          0
+        ],
+        "observed_events": 15,
+        "generated_events": 317,
+        "generated_start_mean": 7.782334384858044,
+        "mean_observed_duration": 5.666666666666667,
+        "mean_generated_duration": 5.05993690851735
+      },
+      "9": {
+        "windows": 72,
+        "counts": [
+          1111,
+          1061,
+          3497,
+          1
+        ],
+        "observed_events": 16,
+        "generated_events": 1062,
+        "generated_start_mean": 3.9482109227871938,
+        "mean_observed_duration": 6.625,
+        "mean_generated_duration": 9.995291902071562
+      },
+      "contact_origin_diagnostic": {
+        "order": [
+          "wrong_t0_fraction",
+          "forecast_event_rate",
+          "diagnostic_event_rate",
+          "forecast_brier",
+          "diagnostic_brier"
+        ],
+        "values": [
+          0.29791666666666666,
+          0.4811941964285715,
+          0.5452985491071428,
+          0.25408059983026415,
+          0.30638652983165926
+        ],
+        "scope": "retrospective diagnostic substituting measured t0 only during readout"
+      }
+    }
+  },
+  "seconds": 45.88626946043223
+}

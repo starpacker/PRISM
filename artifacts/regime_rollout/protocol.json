@@ -1,0 +1,36 @@
+{
+  "code": "4473637c6940aa240b1ca1817376c988d1ed0025",
+  "train_split": "de270ffe4fc995a2eda0da192bb4b81774ad2bbe5af6a12529f2d02dd97c5678",
+  "config": {
+    "seeds": [
+      26112631,
+      26112632
+    ],
+    "batch_size": 20,
+    "projection_updates": 1400,
+    "dynamics_updates": 1900,
+    "projection_checks": [
+      400,
+      900,
+      1400
+    ],
+    "dynamics_checks": [
+      500,
+      1200,
+      1900
+    ],
+    "validation_per_task": 72,
+    "fit_draws": 3,
+    "validation_draws": 64,
+    "history_ns": 2,
+    "horizon_ns": 16
+  },
+  "config_sha256": "3b7c1acfca3e2dab4943449a3c2179128cedc94cbba5e16a33c53cd0e34e34c4",
+  "previous": "24350091750fc24fa5170f53a1db3c07ec4c6fd4fcba1d7cff85ae3a9cc9d233",
+  "arms": [
+    "utility",
+    "incumbent"
+  ],
+  "train": 189539,
+  "development": 2262
+}

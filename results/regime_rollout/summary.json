@@ -1,0 +1,484 @@
+{
+  "scope": "development; familywise values are diagnostic",
+  "seeds": [
+    26112631,
+    26112632
+  ],
+  "history_ns": 2,
+  "lead_ns": 16,
+  "windows": 2262,
+  "results": {
+    "utility": {
+      "radius": {
+        "gain": -0.0028237066936543684,
+        "contender": 0.030318351364537657,
+        "comparator": 0.027494644670883285,
+        "ci95": [
+          -0.013356280322102638,
+          0.005341002278326429
+        ],
+        "one_sided_p": 0.6842193603515625,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.03888105924945479,
+        "geometry": {
+          "current_mae": 0.036193368150432226,
+          "direct": 0.04256934932911666,
+          "distinct": 51.63194444444444,
+          "both_regions": 0.0,
+          "both_ca": 0.0
+        }
+      },
+      "native_contact": {
+        "gain": -0.05968433356736588,
+        "contender": 0.1014821227629707,
+        "comparator": 0.04179778919560481,
+        "ci95": [
+          -0.08071467459030547,
+          -0.040938039493004626
+        ],
+        "one_sided_p": 0.9999847412109375,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.1639335302827897,
+        "geometry": {
+          "current_mae": 0.14234651123277015,
+          "direct": 0.13732956406763858,
+          "distinct": 28.427083333333336,
+          "both_regions": 0.0,
+          "both_ca": 0.0
+        }
+      },
+      "block_distance": {
+        "gain": -0.0020432499037714366,
+        "contender": 0.02632025441387162,
+        "comparator": 0.024277004510100182,
+        "ci95": [
+          -0.004388162635707196,
+          0.0006250700273385399
+        ],
+        "one_sided_p": 0.927093505859375,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.03315411968446121,
+        "geometry": {
+          "current_mae": 0.03607803374325158,
+          "direct": 0.03569566853790699,
+          "distinct": 47.357638888888886,
+          "both_regions": 0.0,
+          "both_ca": 0.0
+        }
+      },
+      "instability": {
+        "gain": -0.02285069007936339,
+        "contender": 0.14601397741408575,
+        "comparator": 0.12316328733472237,
+        "ci95": [
+          -0.05286262052128909,
+          0.0041848776712987345
+        ],
+        "one_sided_p": 0.9194793701171875,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.20034722222222223,
+        "geometry": {
+          "current_mae": 0.05410772896150953,
+          "direct": 0.12757695672304872,
+          "distinct": 35.922680412371136,
+          "both_regions": 0.0,
+          "both_ca": 0.0
+        },
+        "generated_and_observed_event_rates": [
+          0.136822025359623,
+          0.20034722222222223
+        ]
+      },
+      "pair_distance": {
+        "gain": -0.04765420444697099,
+        "contender": 0.15417122703481123,
+        "comparator": 0.10651702258784021,
+        "ci95": [
+          -0.06733705904746211,
+          -0.03028814758039017
+        ],
+        "one_sided_p": 0.9999847412109375,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.23367828038703642,
+        "geometry": {
+          "current_mae": 0.1291288232292842,
+          "direct": 0.19978857688881732,
+          "distinct": 17.54398148148148,
+          "both_regions": 0.8576388888888888,
+          "both_ca": 0.6481481481481481
+        }
+      },
+      "pair_change": {
+        "gain": -0.21967722583946198,
+        "contender": 0.32113788746021416,
+        "comparator": 0.10146066162075215,
+        "ci95": [
+          -0.2601025272945655,
+          -0.17284891677773487
+        ],
+        "one_sided_p": 0.9999847412109375,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.2225758744721826,
+        "geometry": {
+          "current_mae": 0.13174791271901792,
+          "direct": 0.1429886041812331,
+          "distinct": 17.568287037037038,
+          "both_regions": 0.8472222222222222,
+          "both_ca": 0.6134259259259259
+        },
+        "generated_and_observed_event_rates": [
+          0.5498589409722222,
+          0.17824074074074073
+        ]
+      },
+      "network_loss": {
+        "gain": -0.06736941845548879,
+        "contender": 0.1943821905879019,
+        "comparator": 0.1270127721324132,
+        "ci95": [
+          -0.12531372983135095,
+          -0.020239079308497845
+        ],
+        "one_sided_p": 0.9945526123046875,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.21936708118773332,
+        "geometry": {
+          "current_mae": 0.05381896450708154,
+          "direct": 0.13138689845223497,
+          "distinct": 31.962500000000002,
+          "both_regions": 0.7796875,
+          "both_ca": 0.7203124999999999
+        },
+        "generated_and_observed_event_rates": [
+          0.06125980031646218,
+          0.21936708118773332
+        ]
+      },
+      "regional_instability": {
+        "gain": -0.01776358892079217,
+        "contender": 0.18537042076338642,
+        "comparator": 0.16760683184259428,
+        "ci95": [
+          -0.04176797236814851,
+          0.004632481166071497
+        ],
+        "one_sided_p": 0.9155731201171875,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.2638605831788797,
+        "geometry": {
+          "current_mae": 0.07060094763234746,
+          "direct": 0.16972535073632072,
+          "distinct": 26.71516393442623,
+          "both_regions": 0.0,
+          "both_ca": 0.0
+        },
+        "generated_and_observed_event_rates": [
+          0.1914313643433343,
+          0.2638605831788797
+        ]
+      },
+      "A_first": {
+        "gain": -0.0719071302933837,
+        "contender": 0.2374999462735811,
+        "comparator": 0.16559281598019743,
+        "ci95": [
+          -0.18150473202921702,
+          -0.0038209897150722942
+        ],
+        "one_sided_p": 0.967193603515625,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.2739074930057902,
+        "geometry": {
+          "current_mae": 0.06849713943778507,
+          "direct": 0.14843191689232788,
+          "distinct": 36.461290322580645,
+          "both_regions": 0.8774193548387097,
+          "both_ca": 0.7806451612903226
+        },
+        "generated_and_observed_event_rates": [
+          0.07842092018567141,
+          0.2739074930057902
+        ]
+      },
+      "recovery": {
+        "gain": -0.043811928380834655,
+        "contender": 0.1614588763422992,
+        "comparator": 0.11764694796146453,
+        "ci95": [
+          -0.08563390740297867,
+          -0.0014098552862995778
+        ],
+        "one_sided_p": 0.9657745361328125,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.24404415029415027,
+        "geometry": {
+          "current_mae": 0.29154812385638557,
+          "direct": 0.15212832986730726,
+          "distinct": 20.656666666666666,
+          "both_regions": 0.0,
+          "both_ca": 0.0
+        },
+        "generated_and_observed_event_rates": [
+          0.29105705380837504,
+          0.24404415029415027
+        ]
+      }
+    },
+    "incumbent": {
+      "radius": {
+        "gain": -0.004152194392111292,
+        "contender": 0.031646839062994585,
+        "comparator": 0.027494644670883285,
+        "ci95": [
+          -0.016579931546918385,
+          0.0051611718054014495
+        ],
+        "one_sided_p": 0.718353271484375,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.03888105924945479,
+        "geometry": {
+          "current_mae": 0.03405011310820151,
+          "direct": 0.0463677110544975,
+          "distinct": 30.42361111111111,
+          "both_regions": 0.0,
+          "both_ca": 0.0
+        }
+      },
+      "native_contact": {
+        "gain": -0.05642141996376895,
+        "contender": 0.09821920915937375,
+        "comparator": 0.04179778919560481,
+        "ci95": [
+          -0.08003910403855871,
+          -0.03651467379455993
+        ],
+        "one_sided_p": 0.999969482421875,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.1639335302827897,
+        "geometry": {
+          "current_mae": 0.15361354955368572,
+          "direct": 0.14059069768215218,
+          "distinct": 25.37152777777778,
+          "both_regions": 0.0,
+          "both_ca": 0.0
+        }
+      },
+      "block_distance": {
+        "gain": -0.0012699758573511285,
+        "contender": 0.02554698036745131,
+        "comparator": 0.024277004510100182,
+        "ci95": [
+          -0.003495180128884489,
+          0.001072566130880964
+        ],
+        "one_sided_p": 0.8479156494140625,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.03315411968446121,
+        "geometry": {
+          "current_mae": 0.03153690555013276,
+          "direct": 0.03353450500192896,
+          "distinct": 32.54861111111111,
+          "both_regions": 0.0,
+          "both_ca": 0.0
+        }
+      },
+      "instability": {
+        "gain": -0.021212604577828788,
+        "contender": 0.14437589191255112,
+        "comparator": 0.12316328733472237,
+        "ci95": [
+          -0.05435605920558186,
+          0.008346643262801672
+        ],
+        "one_sided_p": 0.885589599609375,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.20034722222222223,
+        "geometry": {
+          "current_mae": 0.05156855655776471,
+          "direct": 0.12902756943329807,
+          "distinct": 26.097938144329895,
+          "both_regions": 0.0,
+          "both_ca": 0.0
+        },
+        "generated_and_observed_event_rates": [
+          0.13809155660962302,
+          0.20034722222222223
+        ]
+      },
+      "pair_distance": {
+        "gain": -0.07512434413597821,
+        "contender": 0.18164136672381845,
+        "comparator": 0.10651702258784021,
+        "ci95": [
+          -0.1150919871687718,
+          -0.04358627965406719
+        ],
+        "one_sided_p": 0.9999847412109375,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.23367828038703642,
+        "geometry": {
+          "current_mae": 0.20274153137924494,
+          "direct": 0.23441676174600917,
+          "distinct": 20.322916666666664,
+          "both_regions": 0.28587962962962965,
+          "both_ca": 0.057870370370370364
+        }
+      },
+      "pair_change": {
+        "gain": -0.1948028565360766,
+        "contender": 0.29626351815682866,
+        "comparator": 0.10146066162075215,
+        "ci95": [
+          -0.2226211062880165,
+          -0.16691260510587497
+        ],
+        "one_sided_p": 1.0,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.2225758744721826,
+        "geometry": {
+          "current_mae": 0.19225945782468273,
+          "direct": 0.145374392816262,
+          "distinct": 19.49074074074074,
+          "both_regions": 0.3310185185185185,
+          "both_ca": 0.059027777777777776
+        },
+        "generated_and_observed_event_rates": [
+          0.47457320601851855,
+          0.17824074074074073
+        ]
+      },
+      "network_loss": {
+        "gain": -0.0680983306449706,
+        "contender": 0.19511110277738378,
+        "comparator": 0.1270127721324132,
+        "ci95": [
+          -0.12802584271725578,
+          -0.019234990916597198
+        ],
+        "one_sided_p": 0.9933929443359375,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.21936708118773332,
+        "geometry": {
+          "current_mae": 0.053955032245721665,
+          "direct": 0.13308591901743558,
+          "distinct": 26.378124999999997,
+          "both_regions": 0.3125,
+          "both_ca": 0.0359375
+        },
+        "generated_and_observed_event_rates": [
+          0.061042066460926844,
+          0.21936708118773332
+        ]
+      },
+      "regional_instability": {
+        "gain": -0.02055664033399903,
+        "contender": 0.18816347217659332,
+        "comparator": 0.16760683184259428,
+        "ci95": [
+          -0.04683021489652907,
+          0.003989451590709624
+        ],
+        "one_sided_p": 0.9292144775390625,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.2638605831788797,
+        "geometry": {
+          "current_mae": 0.06963513357961765,
+          "direct": 0.17844591090410206,
+          "distinct": 21.475409836065573,
+          "both_regions": 0.0,
+          "both_ca": 0.0
+        },
+        "generated_and_observed_event_rates": [
+          0.19360122974950603,
+          0.2638605831788797
+        ]
+      },
+      "A_first": {
+        "gain": -0.07915979743749754,
+        "contender": 0.24475261341769497,
+        "comparator": 0.16559281598019743,
+        "ci95": [
+          -0.19289339206560585,
+          -0.007161391548638147
+        ],
+        "one_sided_p": 0.9774169921875,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.2739074930057902,
+        "geometry": {
+          "current_mae": 0.06714269198597439,
+          "direct": 0.14847047917026948,
+          "distinct": 25.76451612903226,
+          "both_regions": 0.2935483870967742,
+          "both_ca": 0.03225806451612903
+        },
+        "generated_and_observed_event_rates": [
+          0.0676117635941764,
+          0.2739074930057902
+        ]
+      },
+      "recovery": {
+        "gain": -0.058235202502337054,
+        "contender": 0.17588215046380157,
+        "comparator": 0.11764694796146453,
+        "ci95": [
+          -0.11364490329960647,
+          -0.0024623029574936603
+        ],
+        "one_sided_p": 0.9678497314453125,
+        "clusters": 16,
+        "holm": 1.0,
+        "win": false,
+        "previous_free_coupled_gle": 0.24404415029415027,
+        "geometry": {
+          "current_mae": 0.29060034637649856,
+          "direct": 0.1639577416058947,
+          "distinct": 19.803333333333335,
+          "both_regions": 0.0,
+          "both_ca": 0.0
+        },
+        "generated_and_observed_event_rates": [
+          0.2893185961078597,
+          0.24404415029415027
+        ]
+      }
+    }
+  }
+}
