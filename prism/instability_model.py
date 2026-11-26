@@ -70,3 +70,34 @@ class InstabilityModel(nn.Module):
         z = self.encode(history, static, attention)
         states, _ = self.evolve(z, context, noise.shape[1], noise, memory_off=memory_off)
         return self.decode(states, query, task), attention
+
+
+def cumulative_incidence(logits, dwell):
+    rate = logits.sigmoid()
+    rate = torch.cat((torch.zeros_like(rate[:,:dwell-1]), rate[:,dwell-1:]),dim=1)
+    return 1-torch.cumprod(1-rate,dim=1)
+
+
+class RiskModel(InstabilityModel):
+    """First-passage readout evaluated along autonomously generated latent states."""
+
+    def __init__(self, groups, slots, mode):
+        super().__init__(groups,slots,"universal" if mode=="risk_universal" else "conditioned")
+        self.hazard = nn.Sequential(nn.Linear(3*slots+7,48),nn.SiLU(),nn.Linear(48,1))
+        nn.init.constant_(self.hazard[-1].bias,-3.8)
+
+    def event_logits(self, generated, z_history, context, origin):
+        length = generated.shape[1]
+        initial = z_history[:,-1]
+        motion = z_history[:,-1]-z_history[:,0]
+        initial_info = torch.cat((initial,motion,context,origin[:,None]/100),dim=-1)
+        steps = torch.arange(1,length+1,device=generated.device,dtype=generated.dtype)[None,:,None]/32
+        traits = torch.cat((generated,initial_info[:,None].expand(-1,length,-1),steps.expand(len(generated),-1,-1)),dim=-1)
+        return self.hazard(traits).squeeze(-1)
+
+    def predict_risk(self, history, static, temp, task, noise, origin, dwell, *, memory_off=False):
+        attention, context, query = self.setup(static,temp,task)
+        z = self.encode(history,static,attention)
+        states,_ = self.evolve(z,context,noise.shape[1],noise,memory_off=memory_off)
+        risk = cumulative_incidence(self.event_logits(states,z,context,origin),dwell)
+        return self.decode(states,query,task),attention,risk
