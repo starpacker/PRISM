@@ -91,17 +91,27 @@ def make_registry(atlas, cohort, channels, seed):
     return output
 
 
+def describe_all(sources, target, reference, residues, horizon):
+    query = np.asarray(target.atoms)
+    q = reference[query]
+    spatial = np.linalg.norm(reference[:, None] - q[None], axis=-1)
+    seq = np.abs(residues[:, None] - residues[query])
+    return [_describe(source, target, reference, horizon, query, q, spatial, seq) for source in sources]
+
+
 def describe(source, target, reference, residues, horizon):
-    atoms, query = np.array(source.atoms), np.array(target.atoms)
-    p, q = reference[atoms], reference[query]
-    sep = np.abs(residues[atoms, None] - residues[query])
-    spatial = np.linalg.norm(p[:, None] - q[None], axis=-1)
+    return describe_all([source], target, reference, residues, horizon)[0]
+
+
+def _describe(source, target, reference, horizon, query, q, spatial, seq):
+    atoms = np.asarray(source.atoms)
+    p = reference[atoms]
     origin = source.evaluate(reference)
     base = [*(source.op == op for op in OPS), float(origin[0]), float(origin[1]),
             np.log1p(len(atoms))/4, float(np.linalg.norm(p-p.mean(0), axis=-1).mean())]
-    common = np.isin(atoms, query).mean()
-    return [*base, *(target.op == op for op in OPS), common, np.isin(query, atoms).mean(),
-            np.exp(-spatial.min(axis=1)*4).mean(), np.exp(-sep.min(axis=1)/4).mean(),
+    common = np.isin(atoms, query).sum()
+    return [*base, *(target.op == op for op in OPS), common/len(atoms), common/len(query),
+            np.exp(-spatial[atoms].min(axis=1)*4).mean(), np.exp(-seq[atoms].min(axis=1)/4).mean(),
             np.linalg.norm(p.mean(0)-q.mean(0)), horizon / 50]
 
 
@@ -128,7 +138,7 @@ def load_protein(atlas, name, row, replicas, frames, stride):
     labels = [f"{a.residue}:{a.name}" for a in sample.topology.atoms]
     sources = [Geometry(x["op"], tuple(x["atoms"])) for x in row["channels"]]
     tasks = [Task.parse(x, len(ref)) for x in row["tasks"]]
-    traits = np.array([[describe(source, t.geometry, ref, atom_ids, t.steps) for source in sources] for t in tasks],
+    traits = np.array([describe_all(sources, t.geometry, ref, atom_ids, t.steps) for t in tasks],
                       dtype=np.float32)
     origins = np.array([t.geometry.evaluate(ref)[0] for t in tasks], dtype=np.float32)
     geometries, targets, time_steps = [], [], set()

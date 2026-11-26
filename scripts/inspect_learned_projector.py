@@ -7,8 +7,8 @@ import mdtraj as md
 import numpy as np
 import torch
 
-from prism.learned_data import describe, geometry_pool
-from prism.learned_geometry import Task
+from prism.learned_data import describe_all, geometry_pool
+from prism.learned_geometry import Task, resolve_atoms
 from scripts.evaluate_learned_projector import load_fitted
 from scripts.train_learned_projector import protocol
 
@@ -18,15 +18,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("checkpoint", type=Path)
     parser.add_argument("pdb", type=Path, help="reference topology, in the same atom order as optional XTC")
-    parser.add_argument("task", type=Path, help="JSON task; use zero-based PDB atom indices")
+    parser.add_argument("task", type=Path, help="JSON task with chain:resSeq:atom or zero-based atom indices")
     parser.add_argument("--history-xtc", type=Path, help="optional initial trajectory; reads only the allowed history")
     args = parser.parse_args()
-    registry, _, _, digest = protocol()
+    _, _, _, digest = protocol()
     fit, models = load_fitted(args.checkpoint, digest)
     model, cfg = models["projector"], fit["config"]
     structure = md.load_pdb(str(args.pdb))
     reference = structure.xyz[0]
-    task = Task.parse(json.loads(args.task.read_bytes()), len(reference))
+    requested = json.loads(args.task.read_bytes())
+    task = Task.parse(resolve_atoms(requested, structure.topology), len(reference))
     pool = []
     limit = cfg["channels"]
     counts = (limit//3, limit//3, limit//6, limit-2*(limit//3)-limit//6)
@@ -36,8 +37,7 @@ def main():
     if len(pool) < cfg["slots"]:
         raise ValueError("structure supplies fewer supported coordinates than the trained budget")
     atom_residues = np.array([a.residue.index for a in structure.topology.atoms])
-    traits = torch.tensor([[describe(source, task.geometry, reference, atom_residues, task.steps)
-                            for source in pool]], dtype=torch.float32)
+    traits = torch.tensor([describe_all(pool, task.geometry, reference, atom_residues, task.steps)], dtype=torch.float32)
     selected = model.projector.select(traits)[1][0].tolist()
     result = {"task": task.to_dict(), "selected": [
         {"op": pool[i].op, "indices": list(pool[i].atoms),

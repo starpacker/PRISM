@@ -96,3 +96,24 @@ class Task:
         state = trajectory < self.threshold if self.below else trajectory > self.threshold
         visits = np.lib.stride_tricks.sliding_window_view(state, self.dwell, axis=-1).all(axis=-1)
         return np.where(visits.any(axis=-1), visits.argmax(axis=-1), -1)
+
+
+def resolve_atoms(spec, topology):
+    """Resolve a DSL atom selector with syntax chain:resSeq:atom."""
+    if not isinstance(spec, dict) or not isinstance(spec.get("atoms"), list):
+        raise ValueError("expected a task with an atoms list")
+    labels = {}
+    for atom in topology.atoms:
+        residue = atom.residue
+        chain = residue.chain
+        name = f"{chain.chain_id or chain.index}:{residue.resSeq}:{atom.name}"
+        labels.setdefault(name, []).append(atom.index)
+    atoms = []
+    for key in spec["atoms"]:
+        if isinstance(key, str):
+            indices = labels.get(key, [])
+            if len(indices) != 1:
+                raise ValueError(f"expected exactly one atom for {key!r}, got {len(indices)}")
+            key = indices[0]
+        atoms.append(key)
+    return {**spec, "atoms": atoms}

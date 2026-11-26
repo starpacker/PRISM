@@ -58,3 +58,18 @@ def test_cohort_obeys_frozen_clusters_and_exclusions():
     result = split_cohort(rows, {"old"}, {"train": 1, "test": 1}, 34)
     assert result["train"][0]["cluster"] == "A"
     assert result["test"][0]["cluster"] == "B"
+
+
+def test_named_dsl_atom_resolves_unambiguously():
+    import mdtraj as md
+    from prism.learned_geometry import resolve_atoms
+
+    topology = md.Topology()
+    chain = topology.add_chain("A")
+    residue = topology.add_residue("GLY", chain, resSeq=35)
+    topology.add_atom("N", md.element.nitrogen, residue)
+    topology.add_atom("CA", md.element.carbon, residue)
+    query = {"op": "distance", "atoms": ["A:35:N", "A:35:CA"], "steps": 10}
+    assert resolve_atoms(query, topology)["atoms"] == [0, 1]
+    with pytest.raises(ValueError):
+        resolve_atoms({**query, "atoms": ["A:35:CB", 1]}, topology)

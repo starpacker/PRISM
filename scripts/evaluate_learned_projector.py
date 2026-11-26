@@ -119,22 +119,25 @@ def evaluate(system, fit, models):
 def main():
     arguments = argparse.ArgumentParser(description=__doc__)
     arguments.add_argument("checkpoint", type=Path)
+    arguments.add_argument("--also-checkpoint", type=Path, action="append", default=[])
     arguments.add_argument("--fold", choices=("validation", "test", "replica"), required=True)
     args = arguments.parse_args()
     registry, cfg, atlas, digest = protocol()
     torch.set_num_threads(cfg["threads"])
-    fit, models = load_fitted(args.checkpoint, digest)
+    folders = [args.checkpoint, *args.also_checkpoint]
+    fitted = [load_fitted(folder, digest) for folder in folders]
     fold = "train" if args.fold == "replica" else args.fold
     names = [r["system"] for r in registry["cohort"][fold]]
     if args.fold == "replica":
         names = names[:cfg["validation"]]
     offset = cfg["start_test"] if args.fold == "test" else cfg["start_validation"]
     data = load_group(atlas, registry["systems"], names, [(3, offset)], cfg["frames_evaluation"], cfg["stride"])
-    rows = []
-    for p in data:
-        rows.extend(evaluate(p, fit, models))
-        print(args.fold, p.name, flush=True)
-    dump(args.checkpoint / f"{args.fold}.json", {"fold": args.fold, "fit": fit, "raw_start": offset, "rows": rows})
+    for folder, (fit, models) in zip(folders, fitted, strict=True):
+        rows = []
+        for p in data:
+            rows.extend(evaluate(p, fit, models))
+            print(args.fold, fit["seed"], p.name, flush=True)
+        dump(folder / f"{args.fold}.json", {"fold": args.fold, "fit": fit, "raw_start": offset, "rows": rows})
 
 
 if __name__ == "__main__":
