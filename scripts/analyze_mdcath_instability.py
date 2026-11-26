@@ -75,7 +75,8 @@ def main():
     for fold in ("validation","test","replica"):
         p = json.loads((folder/f"{fold}.json").read_bytes())
         cfg = p["fit"]["config"]
-        primary = f"conditioned_{cfg['seed']}"
+        prefix = "risk_conditioned" if p["fit"].get("event_readout") else "conditioned"
+        primary = f"{prefix}_{cfg['seed']}"
         index = defaultdict(list)
         for r in p["metrics"]:
             index[(r["task"],r["horizon_ns"],r["start_ns"])].append(r)

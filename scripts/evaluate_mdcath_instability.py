@@ -11,7 +11,7 @@ import numpy as np
 import torch
 
 from prism.instability_data import TASKS, event_outcome, load_dataset
-from prism.instability_model import InstabilityModel
+from prism.instability_model import InstabilityModel, RiskModel
 from scripts.audit_data import dump
 from scripts.train_mdcath_instability import baseline_features, protocol
 
@@ -26,7 +26,8 @@ def load_fitted(folder, cfg, registry):
         if sha256(path.read_bytes()).hexdigest()!=meta["sha256"]:
             raise ValueError(f"checkpoint hash mismatch: {name}")
         mode,_ = name.rsplit("_",1)
-        mdl = InstabilityModel(cfg["groups"],cfg["slots"],mode)
+        model_class = RiskModel if mode.startswith("risk_") else InstabilityModel
+        mdl = model_class(cfg["groups"],cfg["slots"],mode)
         mdl.load_state_dict(torch.load(path,map_location="cpu",weights_only=True))
         models[name] = mdl.eval()
     path = folder/"direct.joblib"
@@ -61,20 +62,26 @@ def crps(samples, target):
 
 
 @torch.no_grad()
-def forecast(model,cases,query,cfg,*,memory_off=False):
+def forecast(model,cases,query,cfg,*,memory_off=False,freeze_event_path=False):
     want = max(cfg["horizons_ns"])
     h,draws,slots = cfg["history_frames"],cfg["draws"],cfg["slots"]
     rng = torch.Generator().manual_seed(cfg["seed"]+query+709)
-    outputs, supports = [], []
+    outputs, supports, risks = [], [], []
     for offset in range(0,len(cases),12):
         batch = cases[offset:offset+12]
         x,ref,temp,tasks = inputs(batch,h,query)
         base = [v.repeat_interleave(draws,0) for v in (x,ref,temp,tasks)]
         noise = torch.randn((len(batch)*draws,want,slots),generator=rng)
-        pred,attention = model.predict(*base,noise,memory_off=memory_off)
+        if isinstance(model,RiskModel) and query==3:
+            origin = torch.tensor([end for _,end in batch],dtype=x.dtype).repeat_interleave(draws)
+            pred,attention,p = model.predict_risk(*base,noise,origin,cfg["dwell_frames"],
+                                                   memory_off=memory_off,freeze_event_path=freeze_event_path)
+            risks.extend(p.numpy().reshape(len(batch),draws,want))
+        else:
+            pred,attention = model.predict(*base,noise,memory_off=memory_off)
         outputs.extend(pred.numpy().reshape(len(batch),draws,want))
         supports.extend(attention[::draws].numpy())
-    return outputs,supports
+    return outputs,supports,risks
 
 
 def direct_predictions(baselines,cases,cfg):
@@ -103,14 +110,22 @@ def main():
     direct = direct_predictions(baselines,cases,cfg)
     metrics, interpret = [], []
     costs = {}
-    model_definitions = [(name,model,False) for name,model in models.items()]
-    primary = f"conditioned_{cfg['seed']}"
-    model_definitions.append(("memory_disabled", models[primary],True))
+    model_definitions = [(name,model,False,False) for name,model in models.items()]
+    first_model = f"conditioned_{cfg['seed']}"
+    primary = f"risk_conditioned_{cfg['seed']}" if fit.get("event_readout") else first_model
+    model_definitions.append(("memory_disabled", models[first_model],True,False))
+    if primary != first_model:
+        model_definitions.extend([
+            ("risk_memory_disabled",models[primary],True,False),
+            ("risk_frozen_path",models[primary],False,True),
+        ])
     for query, task in enumerate(TASKS):
-        estimates = {}
-        for name,model,off in model_definitions:
+        estimates, risks = {}, {}
+        for name,model,off,frozen in model_definitions:
+            if frozen and query!=3:
+                continue
             start = time.perf_counter()
-            estimates[name],attention = forecast(model,cases,query,cfg,memory_off=off)
+            estimates[name],attention,risks[name] = forecast(model,cases,query,cfg,memory_off=off,freeze_event_path=frozen)
             costs[f"{task}:{name}"] = time.perf_counter()-start
             if name==primary:
                 for (trace,end),weight in zip(cases,attention,strict=True):
@@ -143,7 +158,8 @@ def main():
                     if query==3:
                         visits = np.lib.stride_tricks.sliding_window_view(
                             paths>=cfg["threshold"],cfg["dwell_frames"],axis=-1).all(-1)
-                        row["event_probability"] = float(visits.any(-1).mean())
+                        row["event_probability"] = (float(risks[name][index][:,h-1].mean())
+                                                    if risks[name] else float(visits.any(-1).mean()))
                     metrics.append(row)
                 metrics.append({**base,"model":"persistence","failed":False,
                                 "event_probability":0. if query==3 else None,
@@ -161,6 +177,7 @@ def main():
         "fold":args.fold,"code_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),
         "reference_availability":availability,"fit":fit,"metrics":metrics,"projection":interpret,"seconds":costs,
         "state_cost":{"GLE_coordinate_scalars":cfg["slots"],"GLE_auxiliary_scalars":2*cfg["slots"],
+                      "risk_readout_origin_and_motion_scalars":2*cfg["slots"],
                       "Markov_scalars":cfg["slots"],"history_frames":cfg["history_frames"]}})
 
 

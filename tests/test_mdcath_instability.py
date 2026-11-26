@@ -35,8 +35,8 @@ def test_autonomous_rollout_ignores_replaced_future_frames():
     altered.features[3:] = 25
     altered.labels[3:] = -25
     config = {"horizons_ns":[8], "history_frames":3, "draws":2, "slots":6, "seed":11}
-    (a,), (p,) = forecast(model, [(trace,2)], 3, config)
-    (b,), _ = forecast(model, [(altered,2)], 3, config)
+    (a,), (p,), _ = forecast(model, [(trace,2)], 3, config)
+    (b,), _, _ = forecast(model, [(altered,2)], 3, config)
     np.testing.assert_array_equal(a, b)
     assert a.shape == (2, 8)
     assert p.shape == (12, 6)

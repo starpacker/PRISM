@@ -95,9 +95,10 @@ class RiskModel(InstabilityModel):
         traits = torch.cat((generated,initial_info[:,None].expand(-1,length,-1),steps.expand(len(generated),-1,-1)),dim=-1)
         return self.hazard(traits).squeeze(-1)
 
-    def predict_risk(self, history, static, temp, task, noise, origin, dwell, *, memory_off=False):
+    def predict_risk(self, history, static, temp, task, noise, origin, dwell, *, memory_off=False, freeze_event_path=False):
         attention, context, query = self.setup(static,temp,task)
         z = self.encode(history,static,attention)
         states,_ = self.evolve(z,context,noise.shape[1],noise,memory_off=memory_off)
-        risk = cumulative_incidence(self.event_logits(states,z,context,origin),dwell)
+        event_states = z[:,-1:].expand_as(states) if freeze_event_path else states
+        risk = cumulative_incidence(self.event_logits(event_states,z,context,origin),dwell)
         return self.decode(states,query,task),attention,risk
