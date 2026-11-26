@@ -1,4 +1,4 @@
-"""Task-conditioned hard atom projection from three raw heavy-atom frames.
+"""Task-conditioned hard atom projection from three raw protein-atom frames.
 
 Inputs use nanometres and kelvin. Atom and residue indices are zero based, and
 -1 denotes padding. Roles 0, 1 and 2 mean background, operand A and operand B.
@@ -266,7 +266,7 @@ class AtomModel(nn.Module):
         for b in range(len(index)):
             valid = elem[b] >= 0
             operand = valid & (role[b] > 0)
-            if not operand.any():
+            if not operand.any() or not (role[b, index[b].clamp_min(0)] == 0).any():
                 continue
             points = xyz[b, -1]
             distance = torch.cdist(points, points[operand]).amin(-1)

@@ -121,14 +121,21 @@ def args_for_intervention(name, rows, inputs, device):
 
 
 @torch.no_grad()
-def predict(model, rows, device, mean, scale, draws, method):
+def predict(model, rows, device, mean, scale, draws, method, *, rich=False):
+    from scripts.refine_atom_alignment import extras
     all_scores, all_means, indices = [], [], []
     model.eval()
     for p in range(0,len(rows),CFG["batch_size"]):
         part = rows[p:p+CFG["batch_size"]]
         inputs = batch(part,device)
-        pred, idx, _ = model(*inputs, horizon=CFG["horizon_ns"], draws=draws,
-                             **args_for_intervention(method,part,inputs,device))
+        meta=extras(part,device) if rich else {}
+        options=args_for_intervention(method,part,inputs,device)
+        if method=="snapshot":
+            still=(inputs[0][:,-1:].expand_as(inputs[0]),*inputs[1:])
+            with torch.random.fork_rng(devices=[device.index or 0] if device.type=="cuda" else []):
+                _,fixed,_=model(*still,**meta,horizon=1,draws=1)
+            options=dict(intervention=fixed)
+        pred, idx, _ = model(*inputs, horizon=CFG["horizon_ns"], draws=draws, **options, **meta)
         sample = decode(pred,inputs[4],mean,scale).cpu().numpy()
         all_scores.extend(score(sample,np.array([r[3] for r in part]),inputs[4].cpu().numpy()))
         all_means.extend(sample.mean(1))
@@ -302,6 +309,9 @@ def train():
 
 def evaluate():
     from prism.atom_model import AtomModel
+    from scripts.refine_atom_alignment import RICH, static_metadata
+    from prism.atom_rich import AtomRichModel
+    choices=json.loads((ART/"selection.json").read_text())
     lock=json.loads((ART/"frozen.json").read_text())
     for name,digest in lock.items():
         if sha(ART/name)!=digest:
@@ -320,6 +330,7 @@ def evaluate():
             ("unseen_composition","replica",3,"composition"),("unseen_protein","unseen_protein",4,"seen")]:
             traces=read(source,[rep])
             rows=cases(traces,protocol=kind)
+            static_metadata(rows)
             counts[fold]=coverage(rows)
             print(fold,len(rows),flush=True)
             if not rows:
@@ -336,14 +347,16 @@ def evaluate():
                 costs[fold+"."+method]=time.monotonic()-start
             for seed in CFG["seeds"]:
                 for mode in CFG["modes"]:
-                    state=torch.load(ART/f"{mode}_{seed}.pt",map_location=device,weights_only=True)
-                    net=AtomModel(mode=mode).to(device)
+                    rich=choices[mode]["chosen"]=="rich"
+                    folder=RICH if rich else ART
+                    state=torch.load(folder/f"{mode}_{seed}.pt",map_location=device,weights_only=True)
+                    net=(AtomRichModel if rich else AtomModel)(mode=mode).to(device)
                     net.load_state_dict(state["model"])
-                    methods=[mode,"swapped","replace","slot0"] if mode=="aligned" else [mode]
+                    methods=[mode,"swapped","replace","slot0","snapshot"] if mode=="aligned" else [mode]
                     for method in methods:
                         start=time.monotonic()
                         torch.manual_seed(seed+765)
-                        scores,means,idx=predict(net,rows,device,state["mean"],state["scale"],CFG["draws"],method)
+                        scores,means,idx=predict(net,rows,device,state["mean"],state["scale"],CFG["draws"],method,rich=rich)
                         write(seed,method,scores,means)
                         costs[f"{fold}.{seed}.{method}"]=time.monotonic()-start
                         if method=="aligned":
