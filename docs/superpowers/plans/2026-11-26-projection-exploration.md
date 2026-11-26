@@ -1,0 +1,3 @@
+# Early projection exploration on mdCATH
+
+Freeze 48 previously unevaluated clusters from the global mdCATH test split. Keep the last-round validation and seen-protein R4 sets as development comparisons. Reuse the 160-domain fit set, tasks, 2 ns history, 4–64 ns leads, GLE, optimizer and losses. Use a separate RNG for exploration and two matched seeds. Fit deterministic, annealed Gumbel, and annealed Gumbel with a normalized cross-slot overlap penalty. Keep all outcomes. Measure weight changes, slot coverage, and frozen-weight removal of task information from the projector only. Use the existing first-passage Brier, endpoint CRPS and direct predictor controls. Run final test once the evaluation protocol and checkpoint hashes are frozen.

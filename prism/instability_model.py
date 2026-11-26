@@ -5,6 +5,14 @@ from torch import nn
 from prism.instability_data import TASKS
 
 
+def perturb_projection(attention, gumbel_scale, generator):
+    if not gumbel_scale:
+        return attention
+    uniform = torch.rand(attention.shape,dtype=attention.dtype,device=attention.device,generator=generator)
+    gumbel = -(-uniform.clamp(1e-6,1-1e-6).log()).log()
+    return (attention.clamp_min(1e-30).log()+gumbel_scale*gumbel).softmax(1)
+
+
 class InstabilityModel(nn.Module):
     def __init__(self, groups=12, slots=6, mode="conditioned"):
         super().__init__()
@@ -22,13 +30,14 @@ class InstabilityModel(nn.Module):
     def task_input(self, task, dtype):
         return torch.nn.functional.one_hot(task, len(TASKS)).to(dtype)
 
-    def setup(self, static, temperature, task):
+    def setup(self, static, temperature, task, *, gumbel_scale=0., generator=None, mask_task=False):
         query = self.task_input(task, static.dtype)
+        selector_query = torch.full_like(query,1/len(TASKS)) if mask_task else query
         scorer_input = static if self.mode=="universal" else torch.cat(
-            (static, query[:,None].expand(-1, self.groups, -1)), -1)
+            (static, selector_query[:,None].expand(-1, self.groups, -1)), -1)
         attention = (self.scorer(scorer_input)/.45).softmax(1)
         context = torch.cat((static.mean(1), temperature[:,None]), -1)
-        return attention, context, query
+        return perturb_projection(attention,gumbel_scale,generator), context, query
 
     def encode(self, frames, static, attention):
         x = torch.cat((frames, static[:,None].expand(-1, frames.shape[1], -1, -1)), -1)
@@ -95,8 +104,9 @@ class RiskModel(InstabilityModel):
         traits = torch.cat((generated,initial_info[:,None].expand(-1,length,-1),steps.expand(len(generated),-1,-1)),dim=-1)
         return self.hazard(traits).squeeze(-1)
 
-    def predict_risk(self, history, static, temp, task, noise, origin, dwell, *, memory_off=False, freeze_event_path=False):
-        attention, context, query = self.setup(static,temp,task)
+    def predict_risk(self, history, static, temp, task, noise, origin, dwell, *, memory_off=False, freeze_event_path=False,
+                     mask_task=False):
+        attention, context, query = self.setup(static,temp,task,mask_task=mask_task)
         z = self.encode(history,static,attention)
         states,_ = self.evolve(z,context,noise.shape[1],noise,memory_off=memory_off)
         event_states = z[:,-1:].expand_as(states) if freeze_event_path else states

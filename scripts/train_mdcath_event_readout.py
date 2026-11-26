@@ -9,7 +9,7 @@ import numpy as np
 import torch
 
 from prism.instability_data import load_dataset
-from prism.instability_model import RiskModel
+from prism.instability_model import RiskModel, perturb_projection
 from scripts.audit_data import dump
 from scripts.train_mdcath_instability import protocol
 
@@ -43,11 +43,12 @@ def draw_batch(dataset,cfg,steps,rng):
             torch.tensor(starts,dtype=torch.float32))
 
 
-def objective(model, example, cfg):
+def objective(model, example, cfg, *, projection_noise=0., generator=None, overlap_weight=0.):
     x,static,temp,task,y,origin = example
     h,dwell = cfg["history_frames"],cfg["dwell_frames"]
     attention,context,query = model.setup(static,temp,task)
-    z = model.encode(x,static,attention)
+    route = perturb_projection(attention,projection_noise,generator)
+    z = model.encode(x,static,route)
     z_init = z[:,:h]
     latent,scales = model.evolve(z_init, context, x.shape[1]-h)
     noisy,_ = model.evolve(z_init,context,x.shape[1]-h,torch.randn_like(latent))
@@ -67,7 +68,17 @@ def objective(model, example, cfg):
         risk = (loss*at_risk).sum(1).mean()
     # Penalize broadly diffuse supports without tying a latent to preset residues.
     locality = (attention.clamp_min(1e-7)*attention.clamp_min(1e-7).log()).sum(1).mean()+np.log(cfg["groups"])
-    return .6*geo + 1.1*endpoint + .02*one + .45*risk - .016*locality
+    loss = .6*geo + 1.1*endpoint + .02*one + .45*risk - .016*locality
+    if overlap_weight:
+        loss = loss + overlap_weight*projection_overlap(attention)
+    return loss
+
+
+def projection_overlap(attention):
+    normalized = torch.nn.functional.normalize(attention,dim=1)
+    pairs = normalized.transpose(1,2)@normalized
+    i,j = torch.triu_indices(pairs.shape[1],pairs.shape[1],offset=1,device=pairs.device)
+    return pairs[:,i,j].mean()
 
 
 def main():
