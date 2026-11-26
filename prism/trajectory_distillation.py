@@ -32,3 +32,15 @@ def endpoint_draws(path, task, lead):
     continuous = torch.isin(task, task.new_tensor(CONTINUOUS))
     event = hard_event(path[:, :, :lead+1], task)
     return torch.where(continuous[:, None],path[:, :, lead, 0],event.to(path.dtype))
+
+
+def event_prefix_loss(path,truth,task,weights,leads,temperature):
+    """Match hard cumulative event counts before the endpoint using smooth gradients."""
+    continuous=torch.isin(task,task.new_tensor(CONTINUOUS))
+    losses=[]
+    for lead in leads:
+        sample=hard_forward_event(path[:,:,:lead+1],task,temperature)
+        value=hard_event(truth[:,None,:lead+1],task)[:,0].to(path.dtype)
+        loss=(expected(sample,weights)-value).square().masked_fill(continuous,0.)
+        losses.append(loss)
+    return torch.stack(losses,dim=1).mean()

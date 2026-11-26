@@ -16,7 +16,7 @@ from torch.nn import functional as F
 
 from prism.mixture_calibration import calibration_terms, mixture_crps
 from prism.regime_rollout import regime_labels
-from prism.trajectory_distillation import teacher_loss
+from prism.trajectory_distillation import event_prefix_loss, teacher_loss
 from scripts import run_atom_alignment as ex
 from scripts.audit_mixture_bottleneck import features, fit, predict
 from scripts.audit_sparse_anchor_forecaster import from_saved, project_development
@@ -119,9 +119,15 @@ def refit(model, train, latent, preview, preview_rows, stats, teachers, cfg, stu
         loss = (weights*base).sum() + study["latent_loss_weight"]*latent_score + cfg["class_weight"]*mode_loss
         if arm == "distilled":
             loss = loss + distill
+        prefix = None
+        if cfg.get("prefix_leads"):
+            prefix=event_prefix_loss(paths,batch.truth,batch.task,probability,cfg["prefix_leads"],temperature)
+            loss=loss+cfg["prefix_weight"]*prefix
         optimize(loss,model,opt,schedule)
         trace.append([float(loss.detach()),*base.detach().tolist(),float(latent_score.detach()),
                       float(mode_loss.detach()),float(distill.detach())])
+        if prefix is not None:
+            trace[-1].append(float(prefix.detach()))
         if step in cfg["checks"]:
             score,_ = evaluate(model,preview,preview_rows,stats,seed,cfg)
             curve.append(dict(step=step,metrics=score))

@@ -1,0 +1,11 @@
+geometry_updates = 600
+geometry_checks = [200, 400, 600]
+geometry_lr = 0.00078
+updates = 850
+checks = [250, 500, 850]
+lr = 0.00038
+draws_per_regime = 3
+teacher_exclude_tasks = []
+prefix_leads = [4, 8, 12]
+prefix_weight = 1.0
+edge_channels = 8

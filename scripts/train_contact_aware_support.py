@@ -100,20 +100,20 @@ def contacts_for_support(name,seed,rows,selected):
                 rows=len(result),sha256=ex.sha(path))
 
 
-def score_saved(name,seed,holder,sets,cohorts,stats,cfg,study,moments):
+def score_saved(name,seed,holder,sets,cohorts,stats,cfg,study,moments,*,result_dir=RESULT):
     model = holder.dynamics
     for cohort in ("primary","secondary"):
         start = time.monotonic()
         encoded,_,_ = project(holder.geometry,sets[cohort],holder.capacity,study,
                               training=False,moments=moments)
-        tag = RESULT/f"{cohort}_{name}_{seed}"
+        tag = result_dir/f"{cohort}_{name}_{seed}"
         raw = tag.with_suffix(".jsonl.gz")
         scores,paths = evaluate(model,encoded,cohorts[cohort],stats,seed,cfg,raw)
         ex.save(tag.with_suffix(".json"),dict(scores=scores,rows=len(cohorts[cohort]),
             seconds=time.monotonic()-start,sha256=ex.sha(raw)))
         if cohort=="primary":
             examples = support_examples(holder.geometry,sets[cohort],cohorts[cohort],holder.capacity)
-            with gzip.open(RESULT/f"paths_{name}_{seed}.json.gz","wt") as out:
+            with gzip.open(result_dir/f"paths_{name}_{seed}.json.gz","wt") as out:
                 json.dump({q:dict(**record,support=examples[q]) for q,record in paths.items()},
                           out,allow_nan=False)
         print(seed,cohort,name,"native, pair, contact, network",
