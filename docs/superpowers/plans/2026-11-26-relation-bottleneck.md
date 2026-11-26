@@ -1,0 +1,7 @@
+# Preserve selected relations in the coarse state
+
+Fixed acquisitions recovered most local backbone signal in both development cohorts. Relative geometry from these atoms is a practical target for improving compression. The comparison keeps the original hard support, frozen parent projector and legal three frames. A learnable relation branch aggregates exact selected dihedral and O–N pair tokens. The coarse-state output includes a two-dimensional physical readout and an explicitly bounded latent width.
+
+- [ ] Verify rigid-motion invariance, deduplication and visibility masks for pair tokens. Verify the zero-initialized 32-dimensional codec reproduces the parent state, and that a single packed model restores the complete projector.
+- [ ] In both seeds fit physical-only and relation-supervised 32-dimensional projectors from the same initialization. In the second condition, learn masked geometry reconstruction, temporal differences and out-of-fold selected-geometry preferences as projector supervision. The predictive auxiliary head is used during training. Fit 8, 16 and 64 dimensions with the same relation-supervised fitting recipe and compare the direct predictions on frozen development cohorts.
+- [ ] Fit separate matched 32-dimensional free GLE candidates from the same parent GLE, with the same standard forecasting losses and training rows. Preserve the two frozen cohorts, ten tasks, shared weights, locked specialist predictions and 2 to 16 ns limits. Record paths, losses, costs and runtime replay. Keep the 120-domain confirmation trajectories sealed.

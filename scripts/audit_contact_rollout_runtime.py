@@ -9,6 +9,7 @@ from prism.contact_aware_support import ContactAwareSelector
 from prism.edge_projection import SelectedEdgeGeometry
 from prism.peptide_neighborhoods import PeptideSelector, SelectedPeptideGeometry
 from prism.regime_rollout import RegimeRollout
+from prism.relation_bottleneck import RelationBottleneck
 from prism.relational_rollout import RelationalProjection
 from prism.sparse_anchors import AnchorGeometry, SparseAnchorForecaster
 from scripts import run_atom_alignment as ex
@@ -35,13 +36,19 @@ def assemble_bundle(bundle, device):
     geometry=AnchorGeometry(c["dimension"],c["geometry_width"],c["anchors_per_slot"])
     state=bundle["model"]
     peptide=c.get("peptide")
+    relation=c.get("relation_bottleneck")
+    key="geometry.base" if relation else "geometry"
+    prior_mean=state["geometry.prior_mean" if relation else "latent_mean"]
+    prior_scale=state["geometry.prior_scale" if relation else "latent_scale"]
     if c.get("edge_channels"):
-        edge_gate="geometry.base.active" if peptide else "geometry.active"
-        geometry=SelectedEdgeGeometry(geometry,state[edge_gate],bundle["stats"],
-                                      state["latent_mean"],state["latent_scale"],c["edge_channels"])
+        edge_key=f"{key}.base" if peptide else key
+        geometry=SelectedEdgeGeometry(geometry,state[f"{edge_key}.active"],bundle["stats"],
+                                      prior_mean,prior_scale,c["edge_channels"])
     if peptide:
         selector=PeptideSelector(selector,c["base_width"],peptide["per_slot"],peptide["use_groups"])
-        geometry=SelectedPeptideGeometry(geometry,state["geometry.active"],peptide["channels"])
+        geometry=SelectedPeptideGeometry(geometry,state[f"{key}.active"],peptide["channels"])
+    if relation:
+        geometry=RelationBottleneck(geometry,c["dimension"],prior_mean,prior_scale)
     dynamics=RegimeRollout(c["dimension"])
     dim=c["dimension"]-2
     model=SparseAnchorForecaster(selector,geometry,dynamics,torch.zeros(dim),torch.ones(dim),c["capacity"]).to(device)

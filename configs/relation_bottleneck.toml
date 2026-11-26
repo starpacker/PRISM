@@ -1,0 +1,11 @@
+representation_updates = 640
+representation_batch = 40
+representation_checks = [160, 320, 640]
+representation_lr = 0.0012
+reconstruction_weight = 0.85
+temporal_weight = 1.75
+predictive_weight = 1.20
+supervised_widths = [32, 8, 16, 64]
+updates = 540
+checks = [180, 360, 540]
+lr = 0.00033
