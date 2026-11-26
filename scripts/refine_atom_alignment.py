@@ -35,6 +35,7 @@ def static_metadata(rows):
 
 
 def extras(rows,device):
+    static_metadata(rows)
     n=max(len(tr.elem) for tr,*_ in rows)
     reference=np.zeros((len(rows),n,3),np.float32)
     names=np.zeros((len(rows),n),np.int64)
