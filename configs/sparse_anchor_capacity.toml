@@ -1,0 +1,12 @@
+[study]
+seeds = [26112631, 26112632]
+arms = ["a64_z32", "a128_z32", "a128_z64", "a64_z64"]
+width = 48
+anchors_per_slot = 3
+projection_batch = 48
+geometry_batch = 24
+geometry_updates = 1000
+geometry_checks = [250, 500, 1000]
+geometry_lr = 0.0015
+geometry_leads = [1, 4, 8, 16]
+latent_loss_weight = 0.14

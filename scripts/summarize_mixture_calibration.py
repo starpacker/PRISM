@@ -34,7 +34,7 @@ def mean_events(predictions, keys, expert):
     return metrics
 
 
-def summarize(cohort, protocol, specs, comparator_path, score_key):
+def summarize(cohort, protocol, specs, comparator_path, score_key, *, result_dir=RESULT):
     raw=read(comparator_path)
     cases=sorted(raw)
     clusters={r["system"]:r["cluster"] for r in specs}
@@ -45,7 +45,7 @@ def summarize(cohort, protocol, specs, comparator_path, score_key):
     for a in protocol["arms"]:
         paths=[]
         for seed in protocol["cfg"]["seeds"]:
-            root=RESULT/f"{cohort}_{a}_{seed}"
+            root=result_dir/f"{cohort}_{a}_{seed}"
             rows=root.with_suffix(".jsonl.gz")
             meta=json.loads(root.with_suffix(".json").read_text())
             if meta["sha256"]!=ex.sha(rows):
