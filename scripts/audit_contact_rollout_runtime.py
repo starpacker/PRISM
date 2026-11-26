@@ -6,6 +6,7 @@ import time
 import torch
 
 from prism.contact_aware_support import ContactAwareSelector
+from prism.edge_projection import SelectedEdgeGeometry
 from prism.regime_rollout import RegimeRollout
 from prism.relational_rollout import RelationalProjection
 from prism.sparse_anchors import AnchorGeometry, SparseAnchorForecaster
@@ -22,12 +23,19 @@ from scripts.train_relational_rollout import STORE
 
 def restore_bundle(path, device):
     """Load one shared task-conditioned model and its training-set physical scales."""
-    bundle=load_weights(path,device)
+    return assemble_bundle(load_weights(path,device),device)
+
+
+def assemble_bundle(bundle, device):
     c=bundle["architecture"]
     base=RelationalProjection(c["base_coordinates"],c["base_atoms"],c["base_width"])
     selector=ContactAwareSelector(base,c["base_width"],edge_width=c["edge_width"],
                                   reuse_penalty=c["reuse_penalty"])
     geometry=AnchorGeometry(c["dimension"],c["geometry_width"],c["anchors_per_slot"])
+    if c.get("edge_channels"):
+        state=bundle["model"]
+        geometry=SelectedEdgeGeometry(geometry,state["geometry.active"],bundle["stats"],
+                                      state["latent_mean"],state["latent_scale"],c["edge_channels"])
     dynamics=RegimeRollout(c["dimension"])
     dim=c["dimension"]-2
     model=SparseAnchorForecaster(selector,geometry,dynamics,torch.zeros(dim),torch.ones(dim),c["capacity"]).to(device)
