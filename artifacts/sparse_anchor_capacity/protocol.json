@@ -1,0 +1,85 @@
+{
+  "code": "a0e3adf21c23d3c28d4fc81b4e836dbe3b238e79",
+  "cfg": {
+    "seeds": [
+      26112631,
+      26112632
+    ],
+    "train_per_task": 1400,
+    "projection_batch": 30,
+    "batch_size": 64,
+    "evaluation_batch": 64,
+    "updates": 800,
+    "checks": [
+      200,
+      400,
+      800
+    ],
+    "draws_per_regime": 2,
+    "scoring_draws": 64,
+    "lr": 0.00065,
+    "temperature": [
+      0.055,
+      0.016
+    ],
+    "weights": [
+      0.48,
+      0.6,
+      2.0,
+      0.4,
+      0.38,
+      0.38
+    ],
+    "class_weight": 0.08
+  },
+  "study": {
+    "seeds": [
+      26112631,
+      26112632
+    ],
+    "arms": [
+      "a64_z32",
+      "a128_z32",
+      "a128_z64",
+      "a64_z64"
+    ],
+    "width": 48,
+    "anchors_per_slot": 3,
+    "projection_batch": 48,
+    "geometry_batch": 24,
+    "geometry_updates": 1000,
+    "geometry_checks": [
+      250,
+      500,
+      1000
+    ],
+    "geometry_lr": 0.0015,
+    "geometry_leads": [
+      1,
+      4,
+      8,
+      16
+    ],
+    "latent_loss_weight": 0.14
+  },
+  "arms": [
+    "a64_z32",
+    "a128_z32",
+    "a128_z64",
+    "a64_z64"
+  ],
+  "parent_sha256": "11f7b6d00d6e44c85176bc617b41ee2c0e25d06ec1e4824b4fd75226c9c1e05b",
+  "config_sha256": "f8d070d3738f189e7fef9c04e31230abbe10caffdbf5f6b26290dc1cbe481015",
+  "split_sha256": "de270ffe4fc995a2eda0da192bb4b81774ad2bbe5af6a12529f2d02dd97c5678",
+  "secondary_sha256": "0437cc70dea0f17aa9b71234744e1b82f7589629d55022a7c88db2055dc8c285",
+  "seeds": [
+    26112631,
+    26112632
+  ],
+  "train_rows": 14000,
+  "cohorts": {
+    "primary": 2262,
+    "preview": 720,
+    "secondary": 6981
+  }
+}

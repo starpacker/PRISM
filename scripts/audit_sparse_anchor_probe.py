@@ -7,7 +7,6 @@ from pathlib import Path
 import time
 
 import numpy as np
-import torch
 
 from scripts import run_atom_alignment as ex
 from scripts.audit_mixture_bottleneck import features, fit, predict, score
