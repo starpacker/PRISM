@@ -28,10 +28,13 @@ def main():
         previous = sha256(prior_raw).hexdigest()
     test = freeze_cohort(json.loads(raw)["systems"], excluded, dataset,
                          {"test":config["test_domains"]}, config["test_seed"])["test"]
-    dump(root/f"{name}_test.json",{
+    payload = {
         "test":test, "config":config, "global_sha256":sha256(raw).hexdigest(), "parent_sha256":digest,
-        "scope":"static backbone metadata only; no trajectories opened", "excluded_search_test_sha256":previous,
-    })
+        "scope":"static backbone metadata only; no trajectories opened",
+    }
+    if args.predictive:
+        payload["excluded_search_test_sha256"] = previous
+    dump(root/f"{name}_test.json",payload)
     print("Frozen",len(test),"fresh test groups.")
 
 
