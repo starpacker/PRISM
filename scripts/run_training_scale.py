@@ -13,6 +13,7 @@ from scipy.stats import rankdata
 from sklearn.ensemble import RandomForestRegressor
 
 from prism.data import inspect_atlas
+from prism.rollout_fit import refit_mean
 from prism.selection import choose, features
 from prism.shared import SharedTransition
 from prism.splits import purged_ranges, stable_rank
@@ -142,8 +143,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--expanded", action="store_true")
     parser.add_argument("--relative-rank", action="store_true")
+    parser.add_argument("--rollout-fit", action="store_true")
     args = parser.parse_args()
+    if sum([args.relative_rank, args.expanded, args.rollout_fit]) > 1:
+        parser.error("select one experimental variation per run")
     run_name = "relative_rank" if args.relative_rank else ("expanded_basis" if args.expanded else "training_scale")
+    if args.rollout_fit:
+        run_name = "rollout_fit"
     cfg = tomllib.loads(Path("configs/m2_atlas.toml").read_text())
     scale = tomllib.loads(Path("configs/phase3_scaling.toml").read_text())
     local = tomllib.loads(Path("configs/local.toml").read_text())
@@ -178,11 +184,15 @@ def main():
                train_order=[s.key for s in train], validation_keys=[s.key for s in validation],
                arms=[], rows=[])
     output = Path(f"results/phase3_{run_name}.json")
-    for n in ([max(scale["sizes"])] if args.expanded or args.relative_rank else scale["sizes"]):
+    for n in ([max(scale["sizes"])] if args.expanded or args.relative_rank or args.rollout_fit else scale["sizes"]):
         print("scale", n, flush=True)
         begin = time.perf_counter()
         weights, noise, slopes = train_shared(train[:n], cfg, {"transition_ridge":scale["ridge"]}, stride, dt, expanded=args.expanded)
-        metadata = dict(transition_systems=n, expanded_basis=args.expanded, transition_seconds=time.perf_counter()-begin,
+        refit = None
+        if args.rollout_fit:
+            weights, refit = refit_mean(weights, train[:n], data, dt, steps=4, examples=12, max_nfev=24,
+                                       seed=scale["seed"] + 509)
+        metadata = dict(transition_systems=n, rollout_refit=refit, expanded_basis=args.expanded, transition_seconds=time.perf_counter()-begin,
                         weights=weights.tolist(), noise=noise, slopes=slopes)
         teach = {}
         for s in train[:n]:
