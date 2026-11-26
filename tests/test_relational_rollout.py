@@ -52,3 +52,20 @@ def test_coupled_rollout_keeps_same_prefix_and_allows_memory_ablation():
     equivalent = model(erased, task, temperature, 16, 4, noise=noise)
     torch.testing.assert_close(ablated, equivalent)
     assert not torch.allclose(long, ablated)
+
+
+def test_hard_readout_matches_event_dwell_and_order():
+    from scripts.evaluate_relational_rollout import hard_readout
+    values = torch.zeros((4, 2, 17, 2))
+    tasks = torch.tensor([5, 7, 8, 9])
+    values[0, 0, 4:7, 0] = .9
+    values[0, 1, 4:6, 0] = .9
+    values[1, 0, 1:4, 0] = .5
+    values[1, 1, 1:3, 0] = .5
+    values[2, 0, 2:7, 0] = .5
+    values[2, 0, 3:7, 1] = .5
+    values[2, 1, 2:7, :] = .5
+    values[3] = .5
+    values[3, 0, 4:7, 0] = 0.
+    values[3, 1, 4:6, 0] = 0.
+    torch.testing.assert_close(hard_readout(values,tasks),torch.tensor([[1.,0.]]).expand(4,2))
