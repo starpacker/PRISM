@@ -50,6 +50,20 @@ def compare(result, cfg):
         history_ns=2,horizon_ns=16,cohorts=output))
 
 
+def export_pair_bundle(origin, destination, seed, device):
+    note = json.loads(origin.with_suffix(".json").read_text())
+    if note["sha256"] != ex.sha(origin):
+        raise ValueError("Changed relation checkpoint")
+    metadata = torch.load(origin,map_location="cpu",weights_only=True)["architecture"]
+    model,stats = restore_bundle(origin,device)
+    model.geometry = SelectedPairGeometry(model.geometry,stats).to(device)
+    torch.save(dict(model=model.state_dict(),architecture=metadata|dict(measured_pair=True),
+                    stats=stats.cpu()),destination)
+    ex.save(destination.with_suffix(".json"),dict(seed=seed,source_sha256=note["sha256"],
+        sha256=ex.sha(destination),parameters=sum(m.numel() for m in model.parameters())))
+    return restore_bundle(destination,device)
+
+
 def main():
     torch.set_num_threads(1)
     protocol = read_protocol()
@@ -64,21 +78,14 @@ def main():
     for seed in cfg["seeds"]:
         start = time.monotonic()
         origin = RUN/f"relation32_{seed}.pt"
-        note = json.loads(origin.with_suffix(".json").read_text())
-        if note["sha256"] != ex.sha(origin):
-            raise ValueError("Changed relation checkpoint")
-        metadata = torch.load(origin,map_location="cpu",weights_only=True)["architecture"]
-        model,stats = restore_bundle(origin,"cuda:0")
-        model.geometry = SelectedPairGeometry(model.geometry,stats).to("cuda:0")
         path = RUN/f"measured_{seed}.pt"
-        torch.save(dict(model=model.state_dict(),architecture=metadata|dict(measured_pair=True),stats=stats.cpu()),path)
-        model,stats = restore_bundle(path,"cuda:0")
+        model,stats = export_pair_bundle(origin,path,seed,"cuda:0")
         selected = {name:gather_support(model.selector,rows,"cuda:0",study,training=False)
                     for name,rows in dev.items()}
         score_saved("measured",seed,model,selected,dev,stats,cfg,study,(model.latent_mean,model.latent_scale),
                     result_dir=result)
-        ex.save(path.with_suffix(".json"),dict(seed=seed,source_sha256=note["sha256"],sha256=ex.sha(path),
-            seconds=time.monotonic()-start,parameters=sum(m.numel() for m in model.parameters())))
+        manifest = path.with_suffix(".json")
+        ex.save(manifest,json.loads(manifest.read_text())|dict(seconds=time.monotonic()-start))
     compare(result,cfg)
 
 
