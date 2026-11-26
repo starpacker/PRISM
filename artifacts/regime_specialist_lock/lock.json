@@ -1,0 +1,133 @@
+{
+  "scope": "primary independent, legal-history specialists within the registered pool",
+  "dev_split_sha256": "de270ffe4fc995a2eda0da192bb4b81774ad2bbe5af6a12529f2d02dd97c5678",
+  "fresh_split_sha256": "570bc82f72ac17e97e38334c96975a575b7dbeadc98de492470eea4f34f1d38f",
+  "history_ns": 2,
+  "horizon_ns": 16,
+  "select": "minimum per-protein mean development score, lexicographic tie break",
+  "task_comparators": {
+    "radius": {
+      "task": 0,
+      "winner": "specialist",
+      "dev_score": 0.02749464467088329,
+      "dev_candidates": {
+        "specialist": 0.02749464467088329,
+        "direct": 0.04175635299657225
+      },
+      "metric": "CRPS"
+    },
+    "native_contact": {
+      "task": 1,
+      "winner": "specialist",
+      "dev_score": 0.04179778919560481,
+      "dev_candidates": {
+        "specialist": 0.04179778919560481,
+        "direct": 0.10811694421331026
+      },
+      "metric": "CRPS"
+    },
+    "block_distance": {
+      "task": 2,
+      "winner": "specialist",
+      "dev_score": 0.024277004510100186,
+      "dev_candidates": {
+        "specialist": 0.024277004510100186,
+        "direct": 0.034311542407326284
+      },
+      "metric": "CRPS"
+    },
+    "instability": {
+      "task": 3,
+      "winner": "specialist",
+      "dev_score": 0.12316328733472236,
+      "dev_candidates": {
+        "specialist": 0.12316328733472236,
+        "direct": 0.15245093690977013
+      },
+      "metric": "Brier"
+    },
+    "pair_distance": {
+      "task": 4,
+      "winner": "specialist",
+      "dev_score": 0.10651702258784021,
+      "dev_candidates": {
+        "specialist": 0.10651702258784021,
+        "direct": 0.12806095090743158,
+        "observable": 0.10930824387853247
+      },
+      "metric": "CRPS"
+    },
+    "pair_change": {
+      "task": 5,
+      "winner": "two_ca",
+      "dev_score": 0.10146066162075214,
+      "dev_candidates": {
+        "specialist": 0.10889335684199215,
+        "direct": 0.15195585855217125,
+        "observable": 0.11358872365467539,
+        "two_ca": 0.10146066162075214
+      },
+      "metric": "Brier"
+    },
+    "network_loss": {
+      "task": 6,
+      "winner": "specialist",
+      "dev_score": 0.12701277213241316,
+      "dev_candidates": {
+        "specialist": 0.12701277213241316,
+        "direct": 0.1601857102595955
+      },
+      "metric": "Brier"
+    },
+    "regional_instability": {
+      "task": 7,
+      "winner": "observable",
+      "dev_score": 0.16760683184259428,
+      "dev_candidates": {
+        "specialist": 0.1919395868710486,
+        "direct": 0.17410693678801478,
+        "observable": 0.16760683184259428
+      },
+      "metric": "Brier"
+    },
+    "A_first": {
+      "task": 8,
+      "winner": "observable",
+      "dev_score": 0.1655928159801974,
+      "dev_candidates": {
+        "specialist": 0.1721513857810909,
+        "direct": 0.18801237974930157,
+        "observable": 0.1655928159801974
+      },
+      "metric": "Brier"
+    },
+    "recovery": {
+      "task": 9,
+      "winner": "observable",
+      "dev_score": 0.11764694796146453,
+      "dev_candidates": {
+        "specialist": 0.1297724680395795,
+        "direct": 0.18296427203923726,
+        "observable": 0.11764694796146453
+      },
+      "metric": "Brier"
+    }
+  },
+  "checkpoints": {
+    "artifacts/regime_specialist_lock/two_ca.joblib": "15991f7ed70938068b51594027b2e5ce0b26052c51d635e6ec3f419009e9c788",
+    "artifacts/relational_specialists/specialists.joblib": "4986ed0bd22d5c70766f672fb7e42bba7e89498f531475dc57a316ea662cddf1",
+    "artifacts/atom_alignment/baselines.joblib": "81a30c287769014f02dce1723b492bda9d30b0d62c00d11c214d31faafa15f32"
+  },
+  "pair_fit": {
+    "rows": 36288,
+    "fit_including_load_seconds": 18.633635240606964
+  },
+  "extra_history_controls": [
+    "radius",
+    "native_contact",
+    "block_distance",
+    "instability",
+    "network_loss"
+  ],
+  "inference_info": "task, three observed frames, declared static reference, temperature and origin; deterministic observable computations from these inputs allowed"
+}
