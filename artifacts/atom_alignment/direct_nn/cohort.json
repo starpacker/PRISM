@@ -1,0 +1,105 @@
+{
+  "train_cases": {
+    "0": {
+      "n": 12096,
+      "positive": null
+    },
+    "1": {
+      "n": 12096,
+      "positive": null
+    },
+    "2": {
+      "n": 12096,
+      "positive": null
+    },
+    "3": {
+      "n": 7620,
+      "positive": 1167
+    },
+    "4": {
+      "n": 36288,
+      "positive": null
+    },
+    "5": {
+      "n": 36288,
+      "positive": 6707
+    },
+    "6": {
+      "n": 25326,
+      "positive": 3005
+    },
+    "7": {
+      "n": 21596,
+      "positive": 4448
+    },
+    "8": {
+      "n": 15052,
+      "positive": 2412
+    },
+    "9": {
+      "n": 11081,
+      "positive": 3011
+    }
+  },
+  "validation_cases": {
+    "0": {
+      "n": 36,
+      "positive": null
+    },
+    "1": {
+      "n": 36,
+      "positive": null
+    },
+    "2": {
+      "n": 36,
+      "positive": null
+    },
+    "3": {
+      "n": 36,
+      "positive": 6
+    },
+    "4": {
+      "n": 36,
+      "positive": null
+    },
+    "5": {
+      "n": 36,
+      "positive": 5
+    },
+    "6": {
+      "n": 36,
+      "positive": 6
+    },
+    "7": {
+      "n": 36,
+      "positive": 8
+    },
+    "8": {
+      "n": 36,
+      "positive": 7
+    },
+    "9": {
+      "n": 36,
+      "positive": 7
+    }
+  },
+  "ordered_train_sha256": "0ad437a3c2725a53bf5565d4d76bfa7e079b89cdd403cc99334c4f73d3fd63b2",
+  "ordered_validation_sha256": "4bc7a92dbdd154004597d240ecbbf61c16bc730416e6e391add1886bbeda9c4a",
+  "load_seconds": 18.452755199745297,
+  "split_sha256": "de270ffe4fc995a2eda0da192bb4b81774ad2bbe5af6a12529f2d02dd97c5678",
+  "updates": 1800,
+  "checkpoints": [
+    600,
+    1200,
+    1800
+  ],
+  "seeds": [
+    26112631,
+    26112632
+  ],
+  "batch_size": 24,
+  "horizon_ns": 16,
+  "quantiles": 24,
+  "optimizer": "AdamW lr=.0015 decay=.0002; cosine to .00015; clip=2",
+  "code": "12decf1c46eea2e4b09087ca04fe53c787f8c19f"
+}
