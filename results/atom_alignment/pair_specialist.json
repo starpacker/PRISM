@@ -1,0 +1,69 @@
+{
+  "code_base": "b4514af5a3adfb0fe791b0e2a7076304b8c17ab3",
+  "script_sha256": "c09f965fff0f4e0d087d4b9059ba08b437a734a630cd4fef4472b6d3657f9c69",
+  "split_sha256": "de270ffe4fc995a2eda0da192bb4b81774ad2bbe5af6a12529f2d02dd97c5678",
+  "frozen_scores_sha256": "23ec738eb3db3c62a0413ee9390327d0903c3aafd37e8fae46834a4c95ceb255",
+  "raw_sha256": "225c03b82ee83ccfd8b395796f00b663fb268f76a9d819b710f57aa574daf12f",
+  "fit_seconds_including_io": 25.26360979117453,
+  "score_seconds_including_io": 6.016656590625644,
+  "estimand": "Post-hoc, pointwise paired 95% bootstrap by protein on a split with one protein per sequence cluster.",
+  "fit_examples_each_task": [
+    36288,
+    36288
+  ],
+  "model_options": {
+    "max_iter": 90,
+    "max_leaf_nodes": 15,
+    "l2_regularization": 2.0,
+    "random_state": 97,
+    "early_stopping": false
+  },
+  "comparisons": {
+    "validation.4": {
+      "case_mean": 0.10840927542621893
+    },
+    "validation.5": {
+      "case_mean": 0.10146066162075212
+    },
+    "unseen_protein.4": {
+      "aligned": {
+        "specialist": 0.12394214792733076,
+        "baseline": 0.2384912759539993,
+        "gain_specialist_minus_baseline": -0.11454912802666851,
+        "ci95": [
+          -0.14173467225587197,
+          -0.08920532101648224
+        ]
+      },
+      "observable": {
+        "specialist": 0.12394214792733076,
+        "baseline": 0.12552642277128845,
+        "gain_specialist_minus_baseline": -0.0015842748439577152,
+        "ci95": [
+          -0.003771254541749991,
+          0.00035857706674659865
+        ]
+      }
+    },
+    "unseen_protein.5": {
+      "aligned": {
+        "specialist": 0.12614922481640597,
+        "baseline": 0.16921333868749222,
+        "gain_specialist_minus_baseline": -0.04306411387108625,
+        "ci95": [
+          -0.055216192894572066,
+          -0.031643557706640235
+        ]
+      },
+      "observable": {
+        "specialist": 0.12614922481640597,
+        "baseline": 0.1342965795673262,
+        "gain_specialist_minus_baseline": -0.008147354750920242,
+        "ci95": [
+          -0.01386916715358024,
+          -0.002660440007481831
+        ]
+      }
+    }
+  }
+}
