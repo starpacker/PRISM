@@ -2,6 +2,7 @@
 
 import argparse
 from collections import defaultdict
+from dataclasses import replace
 import gzip
 import json
 from pathlib import Path
@@ -22,6 +23,7 @@ from scripts.refine_atom_alignment import static_metadata
 from scripts.regime_confirmation import paired_tasks
 from scripts.summarize_regime_rollout import key, read
 from scripts.train_edge_projection import ARMS, MIXTURE_SOURCE, PRIOR, RESULT, RUN
+from scripts.train_mixture_calibration import evaluate
 
 
 def restore(arm,seed,device,*,export=False):
@@ -135,9 +137,48 @@ def pair_probe(protocol,reg,rows,device):
         train_rows=len(train),sha256=ex.sha(raw),scores=evidence,seconds=time.monotonic()-start))
 
 
+def memory_study(protocol,reg,rows,device):
+    cfg,study=protocol["cfg"],protocol["study"]
+    cluster={r["system"]:r["cluster"] for r in reg["validation"]}
+    directory=RESULT/"history_audit"
+    directory.mkdir(exist_ok=True)
+    seeds=cfg["seeds"]
+    values=defaultdict(list)
+    evidence=[]
+    for seed in seeds:
+        model,stats=restore("edges",seed,device)
+        coded=encode(model,rows,device,study)
+        earlier=coded.history.clone()
+        earlier[:,0]=earlier[:,1]
+        current=coded.history[:,-1:].expand_as(coded.history).contiguous()
+        raw=read(RESULT/f"secondary_edges_{seed}.jsonl.gz")
+        keys=sorted(raw)
+        values["observed"].append(np.asarray([raw[k]["score"] for k in keys]))
+        for name,history in (("without_oldest_motion",earlier),("position_only",current)):
+            start=time.monotonic()
+            path=directory/f"{name}_{seed}.jsonl.gz"
+            altered=replace(coded,history=history)
+            evaluate(model.dynamics,altered,rows,stats,seed,cfg,path)
+            records=read(path)
+            if records.keys()!=raw.keys():
+                raise ValueError("History ablation changed the development cases")
+            values[name].append(np.asarray([records[k]["score"] for k in keys]))
+            evidence.append(dict(seed=seed,arm=name,rows=len(rows),sha256=ex.sha(path),
+                                 seconds=time.monotonic()-start))
+            print("history audit",seed,name,flush=True)
+    average={arm:np.mean(seq,axis=0) for arm,seq in values.items()}
+    ids=[(k[0],cluster[k[0]],k[1],raw[k]["target"]) for k in keys]
+    out={a:paired_tasks(ids,average["observed"],average[a],draws_seed=26117582)
+         for a in ("without_oldest_motion","position_only")}
+    ex.save(directory/"summary.json",dict(scope="48-domain development projected history interventions",
+        arms=out,records=evidence))
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--probe",action="store_true")
+    mode=parser.add_mutually_exclusive_group()
+    mode.add_argument("--probe",action="store_true")
+    mode.add_argument("--memory",action="store_true")
     args=parser.parse_args()
     torch.set_num_threads(1)
     protocol=json.loads((RUN/"protocol.json").read_text())
@@ -146,7 +187,7 @@ def main():
     conf=json.loads(REGISTRY.read_text())
     rows=ex.cases(read_development(conf))
     static_metadata(rows)
-    action=pair_probe if args.probe else audit_paths_study
+    action=pair_probe if args.probe else memory_study if args.memory else audit_paths_study
     action(protocol,conf,rows,"cuda:0")
 
 
