@@ -15,7 +15,7 @@
 
 每个槽最多选 8 个原子，四槽允许重叠。每槽生成两个标量，每条 GLE 样本在每步拥有 8 个位置、8 个速度样变量、8 个辅助记忆变量。槽支持在本次历史和生成过程中固定。槽间共享原子与交叉参照允许描述相对位置。映射的一般几何运算使用支持内部确定的原子参照和可学习点网络。任务 token 与操作区域由 DSL 给出，算子在此轮覆盖注册的十种查询类型。静态原子编号、四组硬选择、随机样本和建立选择时扫描的全蛋白成本均属于推理开销。生成阶段只访问保留状态、静态条件和新噪声。
 
-首版只读取精确原子历史、元素、残基索引、操作区域及温度。第二版还读取 PDB 静态参考和原子名嵌入，在训练集使用固定原子选择的未来几何作为辅助标签，并用成对的等预算选择估计未来预测价值。两版各拟合 aligned、universal、markov、wide 两个种子。后两版的差异涉及多个组件，整版的收益不宜单独归给某一组件。各方法以相同验证指标选架构并封存权重。wide 是全原子几何编码加同类动力学。direct 是同坐标历史的梯度提升树，observable 则使用真实任务量历史。二者都拥有温度、决策时刻和长度，observable 的额外任务观测在报告中单列。连续量的树基线返回八个条件分位点。persistence 用最近观测预测连续量，对“是否发生变化”的事件给零概率。
+首版只读取精确原子历史、元素、残基索引、操作区域及温度。第二版还读取 PDB 静态参考和原子名嵌入，在训练集使用固定原子选择的未来几何作为辅助标签，并用成对的等预算选择估计未来预测价值。两版各拟合 aligned、universal、markov、wide 两个种子。两版的差异涉及多个组件，整版的收益不宜单独归给某一组件。各方法以相同验证指标选架构并封存权重。wide 是全原子几何编码加同类动力学。direct 是同坐标历史的梯度提升树，observable 则使用真实任务量历史。二者都拥有温度、决策时刻和长度，observable 的额外任务观测在报告中单列。连续量的树基线返回八个条件分位点。persistence 用最近观测预测连续量，对“是否发生变化”的事件给零概率。
 
 ## 复现
 
@@ -26,12 +26,14 @@ python -m scripts.freeze_atom_alignment
 python -m scripts.run_atom_alignment train
 python -m scripts.refine_atom_alignment train
 python -m scripts.refine_atom_alignment select
+python -m scripts.atom_direct_nn train
 python -m scripts.atom_secondary train
 python -m scripts.run_atom_alignment evaluate
 python -m scripts.analyze_atom_alignment
 python -m scripts.interpret_atom_alignment
 python -m scripts.export_atom_paths
 python -m scripts.audit_atom_dynamics
+python -m scripts.atom_direct_nn evaluate
 python -m scripts.atom_secondary evaluate
 python -m scripts.atom_legacy_comparison
 ```
