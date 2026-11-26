@@ -1,0 +1,13 @@
+seeds = [26112631,26112632]
+batch_size = 20
+atoms_per_slot = 16
+coordinates = 32
+width = 32
+projection_steps = 1400
+dynamics_steps = 800
+projection_checkpoints = [350,700,1400]
+dynamics_checkpoints = [200,400,800]
+latent_leads = [1,4,8,16]
+validation_per_task = 80
+val_draws = 24
+fit_draws = 3
