@@ -1,5 +1,6 @@
 """Check that emitted states realize draws from the inferred initial-state mixture."""
 
+import argparse
 from collections import defaultdict
 import json
 import time
@@ -19,6 +20,7 @@ from scripts.train_relational_rollout import STORE
 def inspect(model, net, stats, cases, device, seed, cfg):
     rng = torch.Generator(device=device).manual_seed(seed+279)
     metrics=defaultdict(list)
+    contact = defaultdict(list)
     for step in range(0,len(cases),cfg["batch_size"]):
         selected=cases[step:step+cfg["batch_size"]]
         hist,task,temp,t,_,_=rollout_batch(net,selected,device,with_target=False)
@@ -36,7 +38,17 @@ def inspect(model, net, stats, cases, device, seed, cfg):
         truth=state_truth(selected,(0,*ALL),device)
         true_start=first_dwell(truth,task)
         true_duration=longest_dwell(truth,task)
+        anchored = paths.clone()
+        anchored[:, :, 0, 0] = truth[:, 0, 0, None]
+        anchored_events = first_dwell(anchored.flatten(0,1),repeat).reshape_as(regime) > 0
         for k,q in enumerate(task.tolist()):
+            if q == 5:
+                target = float(true_start[k] > 0)
+                origin_diff = float((paths[k,0,0,0] < .8) != (truth[k,0,0] < .8))
+                predicted = float((starts[k] > 0).float().mean())
+                oracle = float(anchored_events[k].float().mean())
+                contact[selected[k][0].protein].append([origin_diff,predicted,oracle,
+                                                        (predicted-target)**2,(oracle-target)**2])
             if q not in ex.CONT:
                 metrics[q].append(dict(counts=[int(assigned[k].sum()),int(((starts[k]>0)&assigned[k]).sum()),
                     int((~assigned[k]).sum()),int(((starts[k]>0)&~assigned[k]).sum())],
@@ -52,22 +64,32 @@ def inspect(model, net, stats, cases, device, seed, cfg):
            generated_events=int((starts>0).sum()), generated_start_mean=float(starts[starts>0].mean()) if (starts>0).any() else None,
            mean_observed_duration=float(gold[gold[:,0]>0,1].mean()) if (gold[:,0]>0).any() else None,
            mean_generated_duration=float(d[d>0].mean()) if (d>0).any() else None)
+    result["contact_origin_diagnostic"] = {
+        "order":["wrong_t0_fraction","forecast_event_rate","diagnostic_event_rate",
+                 "forecast_brier","diagnostic_brier"],
+        "values":np.mean([np.mean(values,axis=0) for values in contact.values()],axis=0).tolist(),
+        "scope":"retrospective diagnostic substituting measured t0 only during readout"
+    }
     return result
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--arms",nargs="+",choices=("utility","incumbent"))
+    parser.add_argument("--device",default="cuda:0")
+    args=parser.parse_args()
     torch.set_num_threads(2)
     p=json.loads((RUN/"protocol.json").read_text())
     old=json.loads((STORE/"protocol.json").read_text())
     if p["train_split"]!=ex.sha(ex.MANIFEST):
         raise ValueError("Expected frozen development split")
     cfg=p["config"]
-    device="cuda:0"
+    device=args.device
     rows=matched_preview(ex.cases(ex.read("validation",[ex.CFG["validation_replica"]])),cfg["validation_per_task"])
     static_metadata(rows)
     out={}
     start=time.monotonic()
-    for arm in p["arms"]:
+    for arm in args.arms or p["arms"]:
         for seed in cfg["seeds"]:
             if arm=="incumbent":
                 net,stats=fitted_geometry(seed,"free",old["config"],device)
@@ -83,7 +105,8 @@ def main():
             key=f"{arm}_{seed}"
             out[key]=inspect(model.eval(),net.eval(),stats,rows,device,seed,cfg)
             print(key,flush=True)
-    ex.save(RESULT/"dwell_audit.json",dict(observation="measured and generated sampled trajectories",
+    suffix = "_" + "_".join(args.arms) if args.arms else ""
+    ex.save(RESULT/f"dwell_audit{suffix}.json",dict(observation="measured and generated sampled trajectories",
                  count_order=["event_mode","event_mode_reaches_event","none_mode","none_mode_reaches_event"],
                  horizons_ns=[1,16],results=out,seconds=time.monotonic()-start))
 

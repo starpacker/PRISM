@@ -37,3 +37,13 @@ def test_generated_prefix_uses_only_the_observed_input_and_explicit_noise():
     torch.testing.assert_close(a[:, :, :6], b)
     assert torch.isfinite(a).all()
     assert a.shape == (2, 5, 16, 8)
+
+
+def test_dwell_duration_counts_only_paths_matching_the_registered_event():
+    from prism.regime_rollout import longest_dwell
+    y = torch.zeros((3,17,2))
+    y[0,5:10,0] = .6
+    y[1,5:7,0] = .6
+    y[2,2:10,1] = .6
+    y[2,3:12,0] = .6
+    assert longest_dwell(y,torch.tensor([3,3,8])).tolist() == [5,0,0]
