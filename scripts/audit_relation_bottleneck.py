@@ -115,23 +115,25 @@ def probes(protocol):
         history_ns=2, horizon_ns=16, reference="frozen parent probe", cohorts=evidence))
 
 
-def replay(protocol, history_only):
+def replay(protocol, history_only, *, calibrated=False):
     start = time.monotonic()
     cfg, study = protocol["cfg"], protocol["study"]
     spec = json.loads(REGISTRY.read_text())
     rows = ex.cases(read_development(spec))
     static_metadata(rows)
-    out = RESULT/("memory" if history_only else "replay")
+    root = RESULT/"adjusted" if calibrated else RESULT
+    out = root/("memory" if history_only else "replay")
     out.mkdir(exist_ok=True)
     records = []
     by_model = defaultdict(list)
+    arms = ("adjusted",) if calibrated else ("physical32","relation32")
     for seed in cfg["seeds"]:
-        for arm in ("physical32","relation32"):
+        for arm in arms:
             init = time.monotonic()
             checkpoint = RUN/f"{arm}_{seed}.pt"
             net, stats = restore_bundle(checkpoint, "cuda:0")
             coded = encode(net,rows,"cuda:0",study)
-            raw = read(RESULT/f"secondary_{arm}_{seed}.jsonl.gz")
+            raw = read(root/f"secondary_{arm}_{seed}.jsonl.gz")
             path = out/f"{arm}_{seed}.jsonl.gz"
             data = coded
             if history_only:
@@ -159,7 +161,7 @@ def replay(protocol, history_only):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("operation",choices=("forecast","probe","replay","memory"))
+    parser.add_argument("operation",choices=("forecast","probe","replay","memory","replay_adjusted","memory_adjusted"))
     args = parser.parse_args()
     torch.set_num_threads(1)
     protocol = read_protocol()
@@ -168,7 +170,7 @@ def main():
     elif args.operation == "probe":
         probes(protocol)
     else:
-        replay(protocol,args.operation == "memory")
+        replay(protocol,args.operation.startswith("memory"),calibrated=args.operation.endswith("_adjusted"))
 
 
 if __name__ == "__main__":
