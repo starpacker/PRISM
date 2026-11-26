@@ -1,0 +1,252 @@
+{
+  "counts": {
+    "replica": {
+      "0": {
+        "n": 216,
+        "positive": null
+      },
+      "1": {
+        "n": 216,
+        "positive": null
+      },
+      "2": {
+        "n": 216,
+        "positive": null
+      },
+      "3": {
+        "n": 161,
+        "positive": 27
+      },
+      "4": {
+        "n": 648,
+        "positive": null
+      },
+      "5": {
+        "n": 648,
+        "positive": 117
+      },
+      "6": {
+        "n": 471,
+        "positive": 64
+      },
+      "7": {
+        "n": 450,
+        "positive": 93
+      },
+      "8": {
+        "n": 349,
+        "positive": 56
+      },
+      "9": {
+        "n": 167,
+        "positive": 60
+      }
+    },
+    "unseen_query": {
+      "0": {
+        "n": 0,
+        "positive": null
+      },
+      "1": {
+        "n": 0,
+        "positive": null
+      },
+      "2": {
+        "n": 0,
+        "positive": null
+      },
+      "3": {
+        "n": 0,
+        "positive": 0
+      },
+      "4": {
+        "n": 216,
+        "positive": null
+      },
+      "5": {
+        "n": 216,
+        "positive": 19
+      },
+      "6": {
+        "n": 149,
+        "positive": 30
+      },
+      "7": {
+        "n": 159,
+        "positive": 26
+      },
+      "8": {
+        "n": 123,
+        "positive": 20
+      },
+      "9": {
+        "n": 35,
+        "positive": 9
+      }
+    },
+    "unseen_composition": {
+      "0": {
+        "n": 0,
+        "positive": null
+      },
+      "1": {
+        "n": 0,
+        "positive": null
+      },
+      "2": {
+        "n": 0,
+        "positive": null
+      },
+      "3": {
+        "n": 0,
+        "positive": 0
+      },
+      "4": {
+        "n": 0,
+        "positive": null
+      },
+      "5": {
+        "n": 0,
+        "positive": 0
+      },
+      "6": {
+        "n": 0,
+        "positive": 0
+      },
+      "7": {
+        "n": 0,
+        "positive": 0
+      },
+      "8": {
+        "n": 0,
+        "positive": 0
+      },
+      "9": {
+        "n": 50,
+        "positive": 29
+      }
+    },
+    "unseen_protein": {
+      "0": {
+        "n": 432,
+        "positive": null
+      },
+      "1": {
+        "n": 432,
+        "positive": null
+      },
+      "2": {
+        "n": 432,
+        "positive": null
+      },
+      "3": {
+        "n": 300,
+        "positive": 41
+      },
+      "4": {
+        "n": 1296,
+        "positive": null
+      },
+      "5": {
+        "n": 1296,
+        "positive": 280
+      },
+      "6": {
+        "n": 915,
+        "positive": 144
+      },
+      "7": {
+        "n": 774,
+        "positive": 170
+      },
+      "8": {
+        "n": 556,
+        "positive": 81
+      },
+      "9": {
+        "n": 340,
+        "positive": 107
+      }
+    }
+  },
+  "seconds": {
+    "replica.persistence": 0.08385475445538759,
+    "replica.observable": 0.20860888715833426,
+    "replica.direct": 1.6643643537536263,
+    "replica.26112631.aligned": 6.883473577909172,
+    "replica.26112631.swapped": 7.480071009136736,
+    "replica.26112631.replace": 11.573003581725061,
+    "replica.26112631.slot0": 6.729976275935769,
+    "replica.26112631.snapshot": 9.331355256959796,
+    "replica.26112631.universal": 6.835592758841813,
+    "replica.26112631.markov": 6.798476301133633,
+    "replica.26112631.wide": 5.5521255331113935,
+    "replica.26112632.aligned": 5.924734720028937,
+    "replica.26112632.swapped": 7.30775595176965,
+    "replica.26112632.replace": 11.705382684245706,
+    "replica.26112632.slot0": 6.798645024187863,
+    "replica.26112632.snapshot": 9.322211318649352,
+    "replica.26112632.universal": 6.626773285679519,
+    "replica.26112632.markov": 6.781320836395025,
+    "replica.26112632.wide": 5.719452140852809,
+    "unseen_query.persistence": 0.04705654550343752,
+    "unseen_query.observable": 0.0679936595261097,
+    "unseen_query.direct": 0.37537322472780943,
+    "unseen_query.26112631.aligned": 1.7350255297496915,
+    "unseen_query.26112631.swapped": 2.0057853842154145,
+    "unseen_query.26112631.replace": 3.1346281357109547,
+    "unseen_query.26112631.slot0": 1.379527384415269,
+    "unseen_query.26112631.snapshot": 1.9526228699833155,
+    "unseen_query.26112631.universal": 1.7049783235415816,
+    "unseen_query.26112631.markov": 1.7572152186185122,
+    "unseen_query.26112631.wide": 1.461047145538032,
+    "unseen_query.26112632.aligned": 1.763448717072606,
+    "unseen_query.26112632.swapped": 2.0286817522719502,
+    "unseen_query.26112632.replace": 3.1265612384304404,
+    "unseen_query.26112632.slot0": 1.7324932292103767,
+    "unseen_query.26112632.snapshot": 2.60947282332927,
+    "unseen_query.26112632.universal": 1.740642094053328,
+    "unseen_query.26112632.markov": 1.7046069353818893,
+    "unseen_query.26112632.wide": 1.230775793083012,
+    "unseen_composition.persistence": 0.01170283928513527,
+    "unseen_composition.observable": 0.011053119786083698,
+    "unseen_composition.direct": 0.04213395342230797,
+    "unseen_composition.26112631.aligned": 0.10594422649592161,
+    "unseen_composition.26112631.swapped": 0.15223626885563135,
+    "unseen_composition.26112631.replace": 0.21213452704250813,
+    "unseen_composition.26112631.slot0": 0.10749770235270262,
+    "unseen_composition.26112631.snapshot": 0.17704000789672136,
+    "unseen_composition.26112631.universal": 0.12709496542811394,
+    "unseen_composition.26112631.markov": 0.17024590261280537,
+    "unseen_composition.26112631.wide": 0.15695644170045853,
+    "unseen_composition.26112632.aligned": 0.17445005662739277,
+    "unseen_composition.26112632.swapped": 0.1759322751313448,
+    "unseen_composition.26112632.replace": 0.2851038044318557,
+    "unseen_composition.26112632.slot0": 0.16586293000727892,
+    "unseen_composition.26112632.snapshot": 0.20261355116963387,
+    "unseen_composition.26112632.universal": 0.15889325458556414,
+    "unseen_composition.26112632.markov": 0.16760250367224216,
+    "unseen_composition.26112632.wide": 0.11090492364019156,
+    "unseen_protein.persistence": 0.1575569724664092,
+    "unseen_protein.observable": 0.3912102747708559,
+    "unseen_protein.direct": 3.237638601101935,
+    "unseen_protein.26112631.aligned": 12.40591939818114,
+    "unseen_protein.26112631.swapped": 14.351900690235198,
+    "unseen_protein.26112631.replace": 21.564450724981725,
+    "unseen_protein.26112631.slot0": 12.964481106959283,
+    "unseen_protein.26112631.snapshot": 17.781205130741,
+    "unseen_protein.26112631.universal": 12.985498944297433,
+    "unseen_protein.26112631.markov": 12.687557040713727,
+    "unseen_protein.26112631.wide": 9.905140173621476,
+    "unseen_protein.26112632.aligned": 12.965598100796342,
+    "unseen_protein.26112632.swapped": 14.106157853268087,
+    "unseen_protein.26112632.replace": 21.913429368287325,
+    "unseen_protein.26112632.slot0": 11.419721715152264,
+    "unseen_protein.26112632.snapshot": 19.198367373086512,
+    "unseen_protein.26112632.universal": 11.893205566331744,
+    "unseen_protein.26112632.markov": 12.956996969878674,
+    "unseen_protein.26112632.wide": 10.793651313520968
+  },
+  "draws": 24,
+  "split": "de270ffe4fc995a2eda0da192bb4b81774ad2bbe5af6a12529f2d02dd97c5678"
+}

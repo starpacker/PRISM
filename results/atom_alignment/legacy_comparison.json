@@ -1,0 +1,530 @@
+{
+  "status": "scored",
+  "scores_sha256": "bca7af3a943b380dbd4e349dc770f729c40fec603c5bf6f69923f3153d3be13e",
+  "atom_scores_sha256": "23ec738eb3db3c62a0413ee9390327d0903c3aafd37e8fae46834a4c95ceb255",
+  "atom_split_sha256": "de270ffe4fc995a2eda0da192bb4b81774ad2bbe5af6a12529f2d02dd97c5678",
+  "legacy_split_sha256": "f9d3aef6d494037f5ef44855f169cafcfbcc2534eb26e4ea0c58e0749dfabeb1",
+  "metrics": {
+    "0/1/2": "endpoint CRPS",
+    "3": "16ns first-passage Brier"
+  },
+  "selection": "Historical context arm fixed from MDCATH_PROJECTION_EXPLORATION.md before comparison.",
+  "contrast": "Historical score minus aligned score. Positive values favor aligned. Seed scores averaged before cluster pairing.",
+  "interval": "10,000 cluster bootstrap draws, 95% percentile interval, equal protein and cluster weights.",
+  "history": "Both see observations at t-2,t-1,t ns. Legacy uses frame-zero reference, 12 geometry groups and 6 latent slots. Its archived E1 hazard readout also conditions on initial latent position/motion, context, origin and lead. Legacy E1 direct receives geometry history or privileged DSSP history plus temperature and time.",
+  "starts": [
+    2,
+    36,
+    68
+  ],
+  "registered_prior_routing_start_ns": 2,
+  "horizon_ns": 16,
+  "draws": {
+    "historical_context": 48,
+    "aligned": 24
+  },
+  "training": {
+    "historical_domains": 160,
+    "aligned_domains": 96,
+    "overlap_domains": 96,
+    "historical_replicas": [
+      0,
+      1,
+      2
+    ],
+    "aligned_replicas": [
+      0,
+      1
+    ],
+    "temperatures_K": [
+      320,
+      413,
+      450
+    ],
+    "frames_per_trace_cap": 101,
+    "historical_train_traces": 1440,
+    "historical_router": {
+      "context_26112706": {
+        "sha256": "0f901a6d345faf379a55526fe3d84137a2593903701b8b76d146ef9888ee26ac",
+        "fit_seconds": 16.068066861480474
+      },
+      "context_26112707": {
+        "sha256": "0e13dd75426613be13f39b45ea4a01d2e1e55f9fab83022e219f41663cbc9b1b",
+        "fit_seconds": 14.719065033830702
+      }
+    },
+    "historical_router_data_seconds": 38.118088013492525,
+    "historical_direct_sha256": "cc19858c3df70873f8728300551afb80ae7f1aea1a28daf66a5f41f904ee2257",
+    "historical_direct_fit_seconds_all_horizons": 25.236243886873126,
+    "historical_direct_train_windows_16ns": 8607,
+    "historical_context_updates_per_seed": 720,
+    "aligned_candidate_costs": {
+      "selected_family": "original",
+      "family_by_seed": {
+        "original": {
+          "26112631": {
+            "seconds": 89.79183516092598,
+            "updates": 1200
+          },
+          "26112632": {
+            "seconds": 110.1844197018072,
+            "updates": 1200
+          }
+        },
+        "rich": {
+          "26112631": {
+            "seconds": 192.3862694343552,
+            "updates": 1800
+          },
+          "26112632": {
+            "seconds": 227.56652924697846,
+            "updates": 1800
+          }
+        }
+      },
+      "all_aligned_candidates_seconds": 619.9290535440668
+    }
+  },
+  "protocol_overlap": {
+    "unseen_protein": {
+      "domains": 48,
+      "historical_training_domains": 0
+    },
+    "replica": {
+      "domains": 24,
+      "historical_training_domains": 24
+    }
+  },
+  "cost_seconds_cpu": {
+    "unseen_protein.load_geometry": 3.5584985110908747,
+    "unseen_protein.0.context_26112706": 0.3325233142822981,
+    "unseen_protein.0.context_26112707": 0.2607680819928646,
+    "unseen_protein.1.context_26112706": 0.2547913584858179,
+    "unseen_protein.1.context_26112707": 0.28102839924395084,
+    "unseen_protein.2.context_26112706": 0.2657377142459154,
+    "unseen_protein.2.context_26112707": 0.2534842072054744,
+    "unseen_protein.3.context_26112706": 0.19935352075845003,
+    "unseen_protein.3.context_26112707": 0.19713906291872263,
+    "unseen_protein.3.directs": 0.019757932983338833,
+    "replica.load_geometry": 1.648030262440443,
+    "replica.0.context_26112706": 0.16849754750728607,
+    "replica.0.context_26112707": 0.12526144180446863,
+    "replica.1.context_26112706": 0.1249116100370884,
+    "replica.1.context_26112707": 0.12455729395151138,
+    "replica.2.context_26112706": 0.1270450120791793,
+    "replica.2.context_26112707": 0.12532708887010813,
+    "replica.3.context_26112706": 0.10536553524434566,
+    "replica.3.context_26112707": 0.10509952530264854,
+    "replica.3.directs": 0.007128368131816387
+  },
+  "comparisons": [
+    {
+      "fold": "replica",
+      "task": 0,
+      "method": "context",
+      "starts": "2ns",
+      "cases": 72,
+      "failed_cases": 0,
+      "proteins": 24,
+      "clusters": 24,
+      "aligned": 0.033454041471537084,
+      "legacy": 0.03507215614728112,
+      "legacy_minus_aligned": 0.0016181146757440316,
+      "ci95": [
+        -0.0015876485144774044,
+        0.004336108541827871
+      ]
+    },
+    {
+      "fold": "replica",
+      "task": 0,
+      "method": "context",
+      "starts": "all",
+      "cases": 216,
+      "failed_cases": 0,
+      "proteins": 24,
+      "clusters": 24,
+      "aligned": 0.04913982682500292,
+      "legacy": 0.04950496029320035,
+      "legacy_minus_aligned": 0.00036513346819742936,
+      "ci95": [
+        -0.0018281687685450477,
+        0.002411856396907637
+      ]
+    },
+    {
+      "fold": "replica",
+      "task": 1,
+      "method": "context",
+      "starts": "2ns",
+      "cases": 72,
+      "failed_cases": 0,
+      "proteins": 24,
+      "clusters": 24,
+      "aligned": 0.10498971717265422,
+      "legacy": 0.12463285906091592,
+      "legacy_minus_aligned": 0.01964314188826168,
+      "ci95": [
+        0.0004729277603024566,
+        0.03959084781744433
+      ]
+    },
+    {
+      "fold": "replica",
+      "task": 1,
+      "method": "context",
+      "starts": "all",
+      "cases": 216,
+      "failed_cases": 0,
+      "proteins": 24,
+      "clusters": 24,
+      "aligned": 0.12460893503408937,
+      "legacy": 0.1569024238191627,
+      "legacy_minus_aligned": 0.03229348878507332,
+      "ci95": [
+        0.012740025235738646,
+        0.05207331411608638
+      ]
+    },
+    {
+      "fold": "replica",
+      "task": 2,
+      "method": "context",
+      "starts": "2ns",
+      "cases": 72,
+      "failed_cases": 0,
+      "proteins": 24,
+      "clusters": 24,
+      "aligned": 0.024742204109428217,
+      "legacy": 0.02696237581807913,
+      "legacy_minus_aligned": 0.0022201717086509118,
+      "ci95": [
+        -0.0018273722671666806,
+        0.005831215323046112
+      ]
+    },
+    {
+      "fold": "replica",
+      "task": 2,
+      "method": "context",
+      "starts": "all",
+      "cases": 216,
+      "failed_cases": 0,
+      "proteins": 24,
+      "clusters": 24,
+      "aligned": 0.032911764687965174,
+      "legacy": 0.03239626220655972,
+      "legacy_minus_aligned": -0.000515502481405451,
+      "ci95": [
+        -0.0035932987498358566,
+        0.002372340561863371
+      ]
+    },
+    {
+      "fold": "replica",
+      "task": 3,
+      "method": "context",
+      "starts": "2ns",
+      "cases": 69,
+      "failed_cases": 0,
+      "proteins": 24,
+      "clusters": 24,
+      "aligned": 0.1295608635897291,
+      "legacy": 0.11466507545611622,
+      "legacy_minus_aligned": -0.014895788133612885,
+      "ci95": [
+        -0.02941073500809141,
+        -0.000824991065662052
+      ]
+    },
+    {
+      "fold": "replica",
+      "task": 3,
+      "method": "context",
+      "starts": "all",
+      "cases": 161,
+      "failed_cases": 0,
+      "proteins": 24,
+      "clusters": 24,
+      "aligned": 0.1438511384535708,
+      "legacy": 0.13477733568174532,
+      "legacy_minus_aligned": -0.009073802771825479,
+      "ci95": [
+        -0.01814094388471059,
+        -0.0004698111658293436
+      ]
+    },
+    {
+      "fold": "replica",
+      "task": 3,
+      "method": "coordinate_direct",
+      "starts": "2ns",
+      "cases": 69,
+      "failed_cases": 0,
+      "proteins": 24,
+      "clusters": 24,
+      "aligned": 0.1295608635897291,
+      "legacy": 0.09456641458505281,
+      "legacy_minus_aligned": -0.03499444900467628,
+      "ci95": [
+        -0.06882048173217953,
+        -0.0020231009208245493
+      ]
+    },
+    {
+      "fold": "replica",
+      "task": 3,
+      "method": "coordinate_direct",
+      "starts": "all",
+      "cases": 161,
+      "failed_cases": 0,
+      "proteins": 24,
+      "clusters": 24,
+      "aligned": 0.1438511384535708,
+      "legacy": 0.10866546724763726,
+      "legacy_minus_aligned": -0.03518567120593356,
+      "ci95": [
+        -0.06400319705636875,
+        -0.008676268214776876
+      ]
+    },
+    {
+      "fold": "replica",
+      "task": 3,
+      "method": "observable_direct",
+      "starts": "2ns",
+      "cases": 69,
+      "failed_cases": 0,
+      "proteins": 24,
+      "clusters": 24,
+      "aligned": 0.1295608635897291,
+      "legacy": 0.10470895911757556,
+      "legacy_minus_aligned": -0.024851904472153546,
+      "ci95": [
+        -0.06190233172400384,
+        0.012011132719248554
+      ]
+    },
+    {
+      "fold": "replica",
+      "task": 3,
+      "method": "observable_direct",
+      "starts": "all",
+      "cases": 161,
+      "failed_cases": 0,
+      "proteins": 24,
+      "clusters": 24,
+      "aligned": 0.1438511384535708,
+      "legacy": 0.10544713768265214,
+      "legacy_minus_aligned": -0.03840400077091868,
+      "ci95": [
+        -0.07376515651402768,
+        -0.0067988316175978305
+      ]
+    },
+    {
+      "fold": "unseen_protein",
+      "task": 0,
+      "method": "context",
+      "starts": "2ns",
+      "cases": 144,
+      "failed_cases": 0,
+      "proteins": 48,
+      "clusters": 48,
+      "aligned": 0.041809655287298804,
+      "legacy": 0.04217137260194351,
+      "legacy_minus_aligned": 0.0003617173146446949,
+      "ci95": [
+        -0.0021607888452253115,
+        0.002822303010402493
+      ]
+    },
+    {
+      "fold": "unseen_protein",
+      "task": 0,
+      "method": "context",
+      "starts": "all",
+      "cases": 432,
+      "failed_cases": 0,
+      "proteins": 48,
+      "clusters": 48,
+      "aligned": 0.056162124161398985,
+      "legacy": 0.05495245321448979,
+      "legacy_minus_aligned": -0.0012096709469091972,
+      "ci95": [
+        -0.003092991455748393,
+        0.0006994002667878963
+      ]
+    },
+    {
+      "fold": "unseen_protein",
+      "task": 1,
+      "method": "context",
+      "starts": "2ns",
+      "cases": 144,
+      "failed_cases": 0,
+      "proteins": 48,
+      "clusters": 48,
+      "aligned": 0.1011967139080006,
+      "legacy": 0.11486518215274877,
+      "legacy_minus_aligned": 0.013668468244748197,
+      "ci95": [
+        0.00048196889809018674,
+        0.027576408405483005
+      ]
+    },
+    {
+      "fold": "unseen_protein",
+      "task": 1,
+      "method": "context",
+      "starts": "all",
+      "cases": 432,
+      "failed_cases": 0,
+      "proteins": 48,
+      "clusters": 48,
+      "aligned": 0.12016054152298113,
+      "legacy": 0.1567503183396184,
+      "legacy_minus_aligned": 0.03658977681663727,
+      "ci95": [
+        0.024618063931583164,
+        0.048887720413692354
+      ]
+    },
+    {
+      "fold": "unseen_protein",
+      "task": 2,
+      "method": "context",
+      "starts": "2ns",
+      "cases": 144,
+      "failed_cases": 0,
+      "proteins": 48,
+      "clusters": 48,
+      "aligned": 0.03411795510248653,
+      "legacy": 0.03576066038739453,
+      "legacy_minus_aligned": 0.0016427052849079993,
+      "ci95": [
+        -0.0012317387326205593,
+        0.004333248898062873
+      ]
+    },
+    {
+      "fold": "unseen_protein",
+      "task": 2,
+      "method": "context",
+      "starts": "all",
+      "cases": 432,
+      "failed_cases": 0,
+      "proteins": 48,
+      "clusters": 48,
+      "aligned": 0.03809628253105359,
+      "legacy": 0.03823107582003878,
+      "legacy_minus_aligned": 0.00013479328898519365,
+      "ci95": [
+        -0.00222014417738896,
+        0.0022977234778604988
+      ]
+    },
+    {
+      "fold": "unseen_protein",
+      "task": 3,
+      "method": "context",
+      "starts": "2ns",
+      "cases": 129,
+      "failed_cases": 0,
+      "proteins": 48,
+      "clusters": 48,
+      "aligned": 0.13045960012050553,
+      "legacy": 0.12485850917550677,
+      "legacy_minus_aligned": -0.005601090944998779,
+      "ci95": [
+        -0.017283664953372597,
+        0.005387683638846403
+      ]
+    },
+    {
+      "fold": "unseen_protein",
+      "task": 3,
+      "method": "context",
+      "starts": "all",
+      "cases": 300,
+      "failed_cases": 0,
+      "proteins": 48,
+      "clusters": 48,
+      "aligned": 0.13695970282273873,
+      "legacy": 0.13370082714791384,
+      "legacy_minus_aligned": -0.0032588756748248974,
+      "ci95": [
+        -0.010169850026408918,
+        0.003418718005015497
+      ]
+    },
+    {
+      "fold": "unseen_protein",
+      "task": 3,
+      "method": "coordinate_direct",
+      "starts": "2ns",
+      "cases": 129,
+      "failed_cases": 0,
+      "proteins": 48,
+      "clusters": 48,
+      "aligned": 0.13045960012050553,
+      "legacy": 0.09344458365037385,
+      "legacy_minus_aligned": -0.0370150164701317,
+      "ci95": [
+        -0.06721167222100716,
+        -0.01366665407250974
+      ]
+    },
+    {
+      "fold": "unseen_protein",
+      "task": 3,
+      "method": "coordinate_direct",
+      "starts": "all",
+      "cases": 300,
+      "failed_cases": 0,
+      "proteins": 48,
+      "clusters": 48,
+      "aligned": 0.13695970282273873,
+      "legacy": 0.12029769639754,
+      "legacy_minus_aligned": -0.016662006425198744,
+      "ci95": [
+        -0.040714962329986476,
+        0.006280186598171826
+      ]
+    },
+    {
+      "fold": "unseen_protein",
+      "task": 3,
+      "method": "observable_direct",
+      "starts": "2ns",
+      "cases": 129,
+      "failed_cases": 0,
+      "proteins": 48,
+      "clusters": 48,
+      "aligned": 0.13045960012050553,
+      "legacy": 0.1217733951949415,
+      "legacy_minus_aligned": -0.00868620492556404,
+      "ci95": [
+        -0.046325135385591534,
+        0.022540139795770856
+      ]
+    },
+    {
+      "fold": "unseen_protein",
+      "task": 3,
+      "method": "observable_direct",
+      "starts": "all",
+      "cases": 300,
+      "failed_cases": 0,
+      "proteins": 48,
+      "clusters": 48,
+      "aligned": 0.13695970282273873,
+      "legacy": 0.10132431526077772,
+      "legacy_minus_aligned": -0.035635387561961,
+      "ci95": [
+        -0.07278443721525919,
+        -0.009100604758494564
+      ]
+    }
+  ]
+}

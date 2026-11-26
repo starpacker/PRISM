@@ -1,5 +1,7 @@
 """Build the per-task Chinese handoff from already evaluated artifacts."""
+import csv
 import json
+import numpy as np
 from pathlib import Path
 
 from scripts import run_atom_alignment as ex
@@ -81,6 +83,55 @@ def main():
            "- [未来 16 步原始粗粒轨迹示例](../results/atom_alignment/example_rollouts.json.gz)",
            "- [逐窗口预测与分数](../results/atom_alignment/scores.csv.gz)",
            "- [开发集表示容量检查](../results/atom_alignment/capacity_probe.json)"]
+    supports=read(res/"support.json")
+    def both_endpoints(task):
+        rows=[r for r in supports if r["task"]==task]
+        both=sum(1 in np.asarray(r["role"]) and 2 in np.asarray(r["role"]) for r in rows)
+        return f"{both}/{len(rows)}"
+    neural={int(row["task"]):row for row in csv.DictReader((res/"direct_nn/per_task.csv").read_text().splitlines())
+            if row["fold"]=="unseen_protein"}
+    secondary=[r for r in read(res/"secondary.json")["comparisons"] if r.get("temperature")==None and
+               r["fold"]=="unseen_protein" and r.get("methods")]
+    audit=read(res/"dynamics_diagnostic.json")["folds"]["unseen_protein"]["tasks"]
+    ratios=[r["full_relative_persistence"] for r in audit if r["horizon_ns"]==16]
+    win_note=["","## 原子选择与动力学的瓶颈","",
+        f"逐一核对两个端点，距离任务仅 {both_endpoints(4)} 个查询同时选到 A、B 两侧任一原子，接触变化任务为 {both_endpoints(5)}。"
+        "这项检查按预测起点 2 ns、413 K、首个种子统计。同一蛋白换局部查询算子时 99.86% 的原子集合会变化，"
+        "同一算子换目标区域时为 85.56%。对于距离任务，仅交换选择器的任务，未来 CRPS 的变化约为 0.000002。"
+        "远端原子的替换测试未显示稳健增益。单看权重变化容易高估模型真正用到的信息。","",
+        "举例而言，2oudA00 的 19–23 残基对距离查询（拓扑零基索引）在槽 0 选择了 PRO359 的 HD1、HA 和 HB1。"
+        "同一蛋白多个问题中反复出现 ARG372 的 HH21、HH22。解释报告逐槽保存了原子名、坐标扰动方向和导数。"
+        "这些数值能够解释模型对哪些局部运动敏感，尚不能把某个槽解释为可迁移的物理反应坐标。","",
+        "开发集固定同一映射后，直接从压缩历史、或从 GLE 生成路径预测，四个连续任务的分差都小于 0.001。绕过 encoder，"
+        "直接用同一批原子的精确距离训练探针，十项任务中五项改善、五项变差，全部落后于任务量历史。"
+        "单纯增加末端读出容量难以补足目前选中的原子遗漏的几何信息。","",
+        f"动力学另在预先指定的前 12 个未见蛋白上进行审计。相对保持初态粗粒坐标，16 ns GLE 条件均值的潜坐标 MAE "
+        f"为其 {min(ratios):.1f}–{max(ratios):.1f} 倍（任务间范围，各任务的实际可用域数有差别）。"
+        "分母是同一固定映射下的真实潜坐标变化，缓慢变化的潜坐标可放大比值。保留或清零初始辅助记忆的影响依任务而异。"
+        "终点任务的预测损失并没有保证中途生成的坐标跟得上真实的粗粒动力学。","",
+        "## 补充强对照与复杂事件","",
+        "| 未见蛋白任务 | PRISM | 全原子直接神经预测 | 直接预测减 PRISM 的配对 95% 区间 |",
+        "|---|---:|---:|---:|"]
+    for t,name in enumerate(NAMES):
+        r=neural[t]
+        win_note.append(f"| {name} | {float(r['aligned']):.4f} | {float(r['direct']):.4f} | "
+                        f"[{float(r['ci_low']):.4f}, {float(r['ci_high']):.4f}] |")
+    win_note.extend(["","该直接模型使用相同训练域、物理历史和查询，可访问全部原子、原子名和静态 PDB。"
+                     "区间是补充比较的点态区间。原始评分与注册的 60 项主检验分别存档。","",
+                     "| 次要任务 | 窗口数 | PRISM | 任务量历史 |","|---|---:|---:|---:|"])
+    for r in secondary:
+        label="A 先／B 先／并列／两者均未发生，四分类 Brier" if r["task"]==8 else "恢复首达时间，1–16 ns 积分 Brier"
+        win_note.append(f"| {label} | {r['rows']} | {r['methods']['aligned']['score']:.4f} | "
+                        f"{r['methods']['observable']['score']:.4f} |")
+    previous=[r for r in read(res/"legacy_comparison.json")["comparisons"] if r["fold"]=="unseen_protein" and
+              r["starts"]=="all" and r["method"]=="context"]
+    win_note+=["","项目历史报告中的片段模型也在本轮相同窗口重评。其训练使用 160 个域、1,440 条轨迹。"
+               "本轮原子模型使用 96 个域、576 条轨迹。旧模型对全局任务拥有首帧几何参考。","",
+               "| 同窗口任务 | 原子模型 | 既有片段模型 |","|---|---:|---:|"]
+    for r in previous:
+        win_note.append(f"| {NAMES[r['task']]} | {r['aligned']:.4f} | {r['legacy']:.4f} |")
+    at=text.index("## 可追溯材料")
+    text[at:at]=win_note+[""]
     Path("reports/ATOM_ALIGNMENT.md").write_text("\n".join(text)+"\n")
 
 if __name__=="__main__":

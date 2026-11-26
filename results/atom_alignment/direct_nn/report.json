@@ -1,0 +1,553 @@
+{
+  "method": "Direct all-atom reference/name/role model with 24 conditional midpoint quantiles; binary sigmoid. Three observed frame encodings feed a nonlinear head, without a rollout.",
+  "evaluation": "Supplementary paired differences, outside the locked 60 primary comparisons. Positive gain favors the aligned rollout; mean difference direct minus aligned, 95% bootstrap CI over equal-weight sequence clusters. Seeds and windows are paired within proteins.",
+  "seeds": [
+    26112631,
+    26112632
+  ],
+  "timing_seconds": {
+    "replica.26112631": 5.97954916395247,
+    "replica.26112632": 5.790959703736007,
+    "unseen_query.26112631": 1.5331295924261212,
+    "unseen_query.26112632": 1.5327265607193112,
+    "unseen_composition.26112631": 0.1523512853309512,
+    "unseen_composition.26112632": 0.23909849487245083,
+    "unseen_protein.26112631": 10.745483441278338,
+    "unseen_protein.26112632": 10.239324170164764
+  },
+  "raw_sha256": "0b5ba12fd48ba8519fc7cc9cdc8e63c4fa7b75bee6249381b071b884b15ab1c0",
+  "table_sha256": "5b991eb12e6185ea3ab233d4332501e10a762d19a8f0973573acf4d4d9d6e52b",
+  "primary_sha256": "23ec738eb3db3c62a0413ee9390327d0903c3aafd37e8fae46834a4c95ceb255",
+  "checkpoint_lock_sha256": "792817498c4fa69d8a4c297af15abf6b83849fbcec295d31586de2b48f9101d8",
+  "folds": {
+    "replica": {
+      "0": {
+        "cases": 216,
+        "paired_rows": 432,
+        "proteins": 24,
+        "clusters": 24,
+        "events": null,
+        "direct": 0.04077201952703657,
+        "aligned": 0.04913982682500292,
+        "gain": -0.008367807297966354,
+        "gain_ci95": [
+          -0.015673008524069106,
+          -0.0021938166570901296
+        ]
+      },
+      "1": {
+        "cases": 216,
+        "paired_rows": 432,
+        "proteins": 24,
+        "clusters": 24,
+        "events": null,
+        "direct": 0.06505650906105441,
+        "aligned": 0.12460893503408937,
+        "gain": -0.05955242597303495,
+        "gain_ci95": [
+          -0.07843910058780486,
+          -0.04283241942619708
+        ]
+      },
+      "2": {
+        "cases": 216,
+        "paired_rows": 432,
+        "proteins": 24,
+        "clusters": 24,
+        "events": null,
+        "direct": 0.023643057748014507,
+        "aligned": 0.032911764687965174,
+        "gain": -0.009268706939950667,
+        "gain_ci95": [
+          -0.013551271023910507,
+          -0.005551904725683628
+        ]
+      },
+      "3": {
+        "cases": 161,
+        "paired_rows": 322,
+        "proteins": 24,
+        "clusters": 24,
+        "events": 27,
+        "direct": 0.11725632763546634,
+        "aligned": 0.1438511384535708,
+        "gain": -0.026594810818104483,
+        "gain_ci95": [
+          -0.05400684151994712,
+          -0.007161918117077924
+        ]
+      },
+      "4": {
+        "cases": 648,
+        "paired_rows": 1296,
+        "proteins": 24,
+        "clusters": 24,
+        "events": null,
+        "direct": 0.1602144991425751,
+        "aligned": 0.20538313581267453,
+        "gain": -0.04516863667009948,
+        "gain_ci95": [
+          -0.0579607159249142,
+          -0.03264564638095146
+        ]
+      },
+      "5": {
+        "cases": 648,
+        "paired_rows": 1296,
+        "proteins": 24,
+        "clusters": 24,
+        "events": 117,
+        "direct": 0.14681297646265437,
+        "aligned": 0.14663018602144184,
+        "gain": 0.00018279044121250325,
+        "gain_ci95": [
+          -0.0013422713634337479,
+          0.0017178170481762457
+        ]
+      },
+      "6": {
+        "cases": 471,
+        "paired_rows": 942,
+        "proteins": 24,
+        "clusters": 24,
+        "events": 64,
+        "direct": 0.1483396537076756,
+        "aligned": 0.15022020179202966,
+        "gain": -0.0018805480843540822,
+        "gain_ci95": [
+          -0.007100812975742765,
+          0.0027528260448379193
+        ]
+      },
+      "7": {
+        "cases": 450,
+        "paired_rows": 900,
+        "proteins": 24,
+        "clusters": 24,
+        "events": 93,
+        "direct": 0.1628300093399431,
+        "aligned": 0.16183874350542132,
+        "gain": 0.0009912658345217855,
+        "gain_ci95": [
+          -0.003843474367786034,
+          0.005844131733751016
+        ]
+      },
+      "8": {
+        "cases": 349,
+        "paired_rows": 698,
+        "proteins": 24,
+        "clusters": 24,
+        "events": 56,
+        "direct": 0.12218460745626843,
+        "aligned": 0.12030146780263773,
+        "gain": 0.001883139653630704,
+        "gain_ci95": [
+          -0.0015632127493006153,
+          0.005818886002325192
+        ]
+      },
+      "9": {
+        "cases": 167,
+        "paired_rows": 334,
+        "proteins": 22,
+        "clusters": 22,
+        "events": 60,
+        "direct": 0.2062424731289025,
+        "aligned": 0.2604703533868817,
+        "gain": -0.05422788025797917,
+        "gain_ci95": [
+          -0.09045992553806599,
+          -0.01983523567914619
+        ]
+      }
+    },
+    "unseen_query": {
+      "0": {
+        "cases": 0,
+        "paired_rows": 0,
+        "proteins": 0,
+        "clusters": 0,
+        "events": null,
+        "direct": null,
+        "aligned": null,
+        "gain": null,
+        "gain_ci95": null
+      },
+      "1": {
+        "cases": 0,
+        "paired_rows": 0,
+        "proteins": 0,
+        "clusters": 0,
+        "events": null,
+        "direct": null,
+        "aligned": null,
+        "gain": null,
+        "gain_ci95": null
+      },
+      "2": {
+        "cases": 0,
+        "paired_rows": 0,
+        "proteins": 0,
+        "clusters": 0,
+        "events": null,
+        "direct": null,
+        "aligned": null,
+        "gain": null,
+        "gain_ci95": null
+      },
+      "3": {
+        "cases": 0,
+        "paired_rows": 0,
+        "proteins": 0,
+        "clusters": 0,
+        "events": null,
+        "direct": null,
+        "aligned": null,
+        "gain": null,
+        "gain_ci95": null
+      },
+      "4": {
+        "cases": 216,
+        "paired_rows": 432,
+        "proteins": 24,
+        "clusters": 24,
+        "events": null,
+        "direct": 0.1649740909266002,
+        "aligned": 0.20994946579669252,
+        "gain": -0.04497537487009234,
+        "gain_ci95": [
+          -0.06393630234719233,
+          -0.027259637043898086
+        ]
+      },
+      "5": {
+        "cases": 216,
+        "paired_rows": 432,
+        "proteins": 24,
+        "clusters": 24,
+        "events": 19,
+        "direct": 0.08732695401075789,
+        "aligned": 0.09067137559515959,
+        "gain": -0.0033444215844017095,
+        "gain_ci95": [
+          -0.005863491015699701,
+          -0.00031404966200477375
+        ]
+      },
+      "6": {
+        "cases": 149,
+        "paired_rows": 298,
+        "proteins": 24,
+        "clusters": 24,
+        "events": 30,
+        "direct": 0.23309805780344017,
+        "aligned": 0.23311650256860084,
+        "gain": -1.844476516065704e-05,
+        "gain_ci95": [
+          -0.016388065564332907,
+          0.011470435633673188
+        ]
+      },
+      "7": {
+        "cases": 159,
+        "paired_rows": 318,
+        "proteins": 24,
+        "clusters": 24,
+        "events": 26,
+        "direct": 0.16865873525510724,
+        "aligned": 0.17538493223898058,
+        "gain": -0.006726196983873314,
+        "gain_ci95": [
+          -0.01565167520874299,
+          0.0016823892606478298
+        ]
+      },
+      "8": {
+        "cases": 123,
+        "paired_rows": 246,
+        "proteins": 24,
+        "clusters": 24,
+        "events": 20,
+        "direct": 0.18219123945702184,
+        "aligned": 0.17900574467017827,
+        "gain": 0.0031854947868435284,
+        "gain_ci95": [
+          -0.0023741924248000313,
+          0.009407447801602454
+        ]
+      },
+      "9": {
+        "cases": 35,
+        "paired_rows": 70,
+        "proteins": 7,
+        "clusters": 7,
+        "events": 9,
+        "direct": 0.15024823152082542,
+        "aligned": 0.18456402114985634,
+        "gain": -0.03431578962903089,
+        "gain_ci95": [
+          -0.08613453910796962,
+          0.017001389247600147
+        ]
+      }
+    },
+    "unseen_composition": {
+      "0": {
+        "cases": 0,
+        "paired_rows": 0,
+        "proteins": 0,
+        "clusters": 0,
+        "events": null,
+        "direct": null,
+        "aligned": null,
+        "gain": null,
+        "gain_ci95": null
+      },
+      "1": {
+        "cases": 0,
+        "paired_rows": 0,
+        "proteins": 0,
+        "clusters": 0,
+        "events": null,
+        "direct": null,
+        "aligned": null,
+        "gain": null,
+        "gain_ci95": null
+      },
+      "2": {
+        "cases": 0,
+        "paired_rows": 0,
+        "proteins": 0,
+        "clusters": 0,
+        "events": null,
+        "direct": null,
+        "aligned": null,
+        "gain": null,
+        "gain_ci95": null
+      },
+      "3": {
+        "cases": 0,
+        "paired_rows": 0,
+        "proteins": 0,
+        "clusters": 0,
+        "events": null,
+        "direct": null,
+        "aligned": null,
+        "gain": null,
+        "gain_ci95": null
+      },
+      "4": {
+        "cases": 0,
+        "paired_rows": 0,
+        "proteins": 0,
+        "clusters": 0,
+        "events": null,
+        "direct": null,
+        "aligned": null,
+        "gain": null,
+        "gain_ci95": null
+      },
+      "5": {
+        "cases": 0,
+        "paired_rows": 0,
+        "proteins": 0,
+        "clusters": 0,
+        "events": null,
+        "direct": null,
+        "aligned": null,
+        "gain": null,
+        "gain_ci95": null
+      },
+      "6": {
+        "cases": 0,
+        "paired_rows": 0,
+        "proteins": 0,
+        "clusters": 0,
+        "events": null,
+        "direct": null,
+        "aligned": null,
+        "gain": null,
+        "gain_ci95": null
+      },
+      "7": {
+        "cases": 0,
+        "paired_rows": 0,
+        "proteins": 0,
+        "clusters": 0,
+        "events": null,
+        "direct": null,
+        "aligned": null,
+        "gain": null,
+        "gain_ci95": null
+      },
+      "8": {
+        "cases": 0,
+        "paired_rows": 0,
+        "proteins": 0,
+        "clusters": 0,
+        "events": null,
+        "direct": null,
+        "aligned": null,
+        "gain": null,
+        "gain_ci95": null
+      },
+      "9": {
+        "cases": 50,
+        "paired_rows": 100,
+        "proteins": 13,
+        "clusters": 13,
+        "events": 29,
+        "direct": 0.31903542638540405,
+        "aligned": 0.4232355894382379,
+        "gain": -0.10420016305283397,
+        "gain_ci95": [
+          -0.17592833535402588,
+          -0.03278194698946081
+        ]
+      }
+    },
+    "unseen_protein": {
+      "0": {
+        "cases": 432,
+        "paired_rows": 864,
+        "proteins": 48,
+        "clusters": 48,
+        "events": null,
+        "direct": 0.041444609778641416,
+        "aligned": 0.056162124161398985,
+        "gain": -0.014717514382757571,
+        "gain_ci95": [
+          -0.0221857066384244,
+          -0.008283473468052244
+        ]
+      },
+      "1": {
+        "cases": 432,
+        "paired_rows": 864,
+        "proteins": 48,
+        "clusters": 48,
+        "events": null,
+        "direct": 0.06628962885510559,
+        "aligned": 0.12016054152298113,
+        "gain": -0.05387091266787553,
+        "gain_ci95": [
+          -0.06665132268428331,
+          -0.043051401550228595
+        ]
+      },
+      "2": {
+        "cases": 432,
+        "paired_rows": 864,
+        "proteins": 48,
+        "clusters": 48,
+        "events": null,
+        "direct": 0.0284941496524833,
+        "aligned": 0.03809628253105359,
+        "gain": -0.009602132878570292,
+        "gain_ci95": [
+          -0.013219932871659035,
+          -0.007025856392803915
+        ]
+      },
+      "3": {
+        "cases": 300,
+        "paired_rows": 600,
+        "proteins": 48,
+        "clusters": 48,
+        "events": 41,
+        "direct": 0.12751195744881494,
+        "aligned": 0.13695970282273873,
+        "gain": -0.009447745373923781,
+        "gain_ci95": [
+          -0.021816313653219337,
+          0.004351190462988757
+        ]
+      },
+      "4": {
+        "cases": 1296,
+        "paired_rows": 2592,
+        "proteins": 48,
+        "clusters": 48,
+        "events": null,
+        "direct": 0.1836869334537542,
+        "aligned": 0.23849127595399924,
+        "gain": -0.05480434250024508,
+        "gain_ci95": [
+          -0.07037416611964908,
+          -0.03989964756495825
+        ]
+      },
+      "5": {
+        "cases": 1296,
+        "paired_rows": 2592,
+        "proteins": 48,
+        "clusters": 48,
+        "events": 280,
+        "direct": 0.17064906108587716,
+        "aligned": 0.16921333868749222,
+        "gain": 0.0014357223983849287,
+        "gain_ci95": [
+          0.00023595982927047347,
+          0.0027076146905146543
+        ]
+      },
+      "6": {
+        "cases": 915,
+        "paired_rows": 1830,
+        "proteins": 48,
+        "clusters": 48,
+        "events": 144,
+        "direct": 0.17305651596243712,
+        "aligned": 0.17288404714880204,
+        "gain": 0.00017246881363507568,
+        "gain_ci95": [
+          -0.0040374289363626775,
+          0.003631022225420181
+        ]
+      },
+      "7": {
+        "cases": 774,
+        "paired_rows": 1548,
+        "proteins": 48,
+        "clusters": 48,
+        "events": 170,
+        "direct": 0.1955538299110098,
+        "aligned": 0.19862312837078067,
+        "gain": -0.0030692984597708154,
+        "gain_ci95": [
+          -0.007921755226724142,
+          0.0016035423261758352
+        ]
+      },
+      "8": {
+        "cases": 556,
+        "paired_rows": 1112,
+        "proteins": 45,
+        "clusters": 45,
+        "events": 81,
+        "direct": 0.15365766440757364,
+        "aligned": 0.15446403399554406,
+        "gain": -0.0008063695879704279,
+        "gain_ci95": [
+          -0.004478418295482595,
+          0.0022631650285815613
+        ]
+      },
+      "9": {
+        "cases": 340,
+        "paired_rows": 680,
+        "proteins": 43,
+        "clusters": 43,
+        "events": 107,
+        "direct": 0.21528691623122082,
+        "aligned": 0.23997751013643004,
+        "gain": -0.02469059390520925,
+        "gain_ci95": [
+          -0.04744026462531273,
+          -0.002773801603209715
+        ]
+      }
+    }
+  }
+}
