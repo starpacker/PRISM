@@ -40,6 +40,14 @@ def read_artifacts(root, records, cfg):
             defined[(angle >= bounds[0]) & (angle <= bounds[1])] = s
         mask = ts <= cfg["cypa_audit_horizon_ns"] + 1e-8
         passages = sustained_visits(defined[mask], ts[mask], "B", cfg["cypa_dwell_ns"])
+        sampling = {}
+        for stride in cfg["cypa_sampling_strides"]:
+            counts = []
+            for offset in range(stride):
+                sample = np.flatnonzero(mask)[offset::stride]
+                visits = sustained_visits(defined[sample], ts[sample], "B", cfg["cypa_dwell_ns"])
+                counts.append(bool(visits) and defined[0] == "A")
+            sampling[stride] = counts
         ref_hit = item["status"] == "hit"
         hit = defined[0] == "A" and bool(passages)
         summary.append(dict(branch=item["branch_id"], start=item["start_id"], environment=item["environment_id"],
@@ -47,7 +55,7 @@ def read_artifacts(root, records, cfg):
                             trajectory_sha256=digest(source), timestamps_sha256=digest(timing),
                             initial_state=defined[0], hit=hit, upstream_hit=ref_hit, end_ns=float(ts[mask][-1]),
                             first_entry_ns=passages[0]["enter_ns"] if hit else None,
-                            frames=Counter(defined[mask]), atom_names=["N", "CA", "CB", "CG"]))
+                            frames=Counter(defined[mask]), native_frame_stride_hits=sampling, atom_names=["N", "CA", "CB", "CG"]))
     return summary
 
 
