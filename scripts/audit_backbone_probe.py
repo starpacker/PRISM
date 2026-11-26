@@ -125,8 +125,10 @@ def main():
                 for q in TASKS:
                     tr=qt==q
                     dv=qd==q
-                    fitted=fit(w[tr],yt[tr],q)
-                    score=ex.score(predict(fitted,v[arm][dv],q),yd[dv],qd[dv])
+                    # A task may have no observed motif for some columns.
+                    observed=np.isfinite(w[tr]).any(axis=0)
+                    fitted=fit(w[tr][:,observed],yt[tr],q)
+                    score=ex.score(predict(fitted,v[arm][dv][:,observed],q),yd[dv],qd[dv])
                     ordered=[r for r,j in zip(dev,dv,strict=True) if j]
                     for (trace,task,origin,target),value in zip(ordered,score,strict=True):
                         row=dict(seed=seed,arm=arm,protein=trace.protein,temp=trace.temp,replica=trace.replica,
