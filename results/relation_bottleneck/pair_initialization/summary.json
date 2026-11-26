@@ -1,0 +1,256 @@
+{
+  "history_ns": 2,
+  "horizon_ns": 16,
+  "scope": "selected two-atom initialization diagnosis",
+  "cohorts": {
+    "primary": {
+      "scores": {
+        "4": {
+          "groups": 16,
+          "mean": {
+            "estimated": 0.11634576590076735,
+            "exact_present": 0.1129952201501628,
+            "exact_history": 0.11292759978218107,
+            "specialist": 0.10651702258784021
+          },
+          "gain_ci95": {
+            "exact_present": [
+              0.0017388715582580198,
+              0.0051179000562790915
+            ],
+            "exact_history": [
+              0.001643364743103948,
+              0.005337467783276766
+            ],
+            "specialist": [
+              0.00535889424871631,
+              0.015788026852168388
+            ]
+          }
+        },
+        "5": {
+          "groups": 16,
+          "mean": {
+            "estimated": 0.14918433295355904,
+            "exact_present": 0.11788318775318288,
+            "exact_history": 0.11647203233506945,
+            "specialist": 0.10146066162075215
+          },
+          "gain_ci95": {
+            "exact_present": [
+              0.018731986151801213,
+              0.04513253106011284
+            ],
+            "exact_history": [
+              0.019585828427915227,
+              0.0473944204824942
+            ],
+            "specialist": [
+              0.033739324852781354,
+              0.06398019773472738
+            ]
+          }
+        }
+      },
+      "measurement": [
+        {
+          "seed": 26112631,
+          "sha256": "06d315cdf8c914684729716ce8ad33c40c05beb12c940196584a8c36059ec7f9",
+          "rows": 864,
+          "task": {
+            "4": {
+              "coverage": 1.0,
+              "mean_error_nm": 0.02831195294857025,
+              "estimated_other_side": 0.05324074074074074
+            },
+            "5": {
+              "coverage": 1.0,
+              "mean_error_nm": 0.03491590544581413,
+              "estimated_other_side": 0.06481481481481481
+            }
+          }
+        },
+        {
+          "seed": 26112632,
+          "sha256": "8b4d5db178214b37da724b393058be71e752cae41999799c6ee2f01da9445bdb",
+          "rows": 864,
+          "task": {
+            "4": {
+              "coverage": 1.0,
+              "mean_error_nm": 0.02962103672325611,
+              "estimated_other_side": 0.05787037037037037
+            },
+            "5": {
+              "coverage": 1.0,
+              "mean_error_nm": 0.0269912201911211,
+              "estimated_other_side": 0.05092592592592592
+            }
+          }
+        }
+      ],
+      "records": [
+        {
+          "seed": 26112631,
+          "arm": "estimated",
+          "rows": 864,
+          "sha256": "cd64a90e8ac50cf22170db3d20109dbc20d2420b0f37924f9d32ee1d92c5ec4d"
+        },
+        {
+          "seed": 26112631,
+          "arm": "exact_present",
+          "rows": 864,
+          "sha256": "344f1b2ca25202c08c6c3e49a1c3655cee6f3536663b30f5c1546a52094ff3d6"
+        },
+        {
+          "seed": 26112631,
+          "arm": "exact_history",
+          "rows": 864,
+          "sha256": "e7cd7baa036d4c9212cce3bd04635e88c7e70063127eb9155c1b0abc3802dd41"
+        },
+        {
+          "seed": 26112632,
+          "arm": "estimated",
+          "rows": 864,
+          "sha256": "fa8751c4ead32ee9e82bf40ff7a968df3bd73ee3a6cca907be629923add7aed9"
+        },
+        {
+          "seed": 26112632,
+          "arm": "exact_present",
+          "rows": 864,
+          "sha256": "feb1ceae021084a2609ceaf58ba0315769123f7eaef3a806944644b229e3eb02"
+        },
+        {
+          "seed": 26112632,
+          "arm": "exact_history",
+          "rows": 864,
+          "sha256": "1ed0b93161a30ade22140cba0ff01fb039715073b4eaf77b93038851af7fbd6a"
+        }
+      ]
+    },
+    "secondary": {
+      "scores": {
+        "4": {
+          "groups": 48,
+          "mean": {
+            "estimated": 0.10366490542917933,
+            "exact_present": 0.10086773256592906,
+            "exact_history": 0.10086028331611935,
+            "specialist": 0.09605706456178703
+          },
+          "gain_ci95": {
+            "exact_present": [
+              0.0019011788632505376,
+              0.0037080058271855678
+            ],
+            "exact_history": [
+              0.0017978204755810024,
+              0.003822524134523204
+            ],
+            "specialist": [
+              0.003435278733344164,
+              0.012965841440113602
+            ]
+          }
+        },
+        "5": {
+          "groups": 48,
+          "mean": {
+            "estimated": 0.16542006127628284,
+            "exact_present": 0.13719139570071373,
+            "exact_history": 0.13568783983772187,
+            "specialist": 0.12548487538173322
+          },
+          "gain_ci95": {
+            "exact_present": [
+              0.019743730992446713,
+              0.03706941486876688
+            ],
+            "exact_history": [
+              0.020692514490198204,
+              0.03907740557635272
+            ],
+            "specialist": [
+              0.030095082964870394,
+              0.05015424874548584
+            ]
+          }
+        }
+      },
+      "measurement": [
+        {
+          "seed": 26112631,
+          "sha256": "741c25bb32ba8ed7510a05b1a7cbdbe3774042fe8054bd5a9687b48fc9aa9a3e",
+          "rows": 2592,
+          "task": {
+            "4": {
+              "coverage": 1.0,
+              "mean_error_nm": 0.028912898153066635,
+              "estimated_other_side": 0.07253086419753087
+            },
+            "5": {
+              "coverage": 1.0,
+              "mean_error_nm": 0.0300607793033123,
+              "estimated_other_side": 0.06790123456790123
+            }
+          }
+        },
+        {
+          "seed": 26112632,
+          "sha256": "501288643d87d7ff6a729a36237361ed44cfab5604387f218ae9e90340aa004f",
+          "rows": 2592,
+          "task": {
+            "4": {
+              "coverage": 1.0,
+              "mean_error_nm": 0.02891373075544834,
+              "estimated_other_side": 0.06327160493827161
+            },
+            "5": {
+              "coverage": 1.0,
+              "mean_error_nm": 0.0259164460003376,
+              "estimated_other_side": 0.05787037037037037
+            }
+          }
+        }
+      ],
+      "records": [
+        {
+          "seed": 26112631,
+          "arm": "estimated",
+          "rows": 2592,
+          "sha256": "cc0019d56c0c58c45185261d88e49c2fea1d88f01d5214498c6042dd94440e29"
+        },
+        {
+          "seed": 26112631,
+          "arm": "exact_present",
+          "rows": 2592,
+          "sha256": "35695b767984f743d29e2f3d3da6dbaf236271dd8910b6eceb9c184913778572"
+        },
+        {
+          "seed": 26112631,
+          "arm": "exact_history",
+          "rows": 2592,
+          "sha256": "5c18790d4e91edd5b7f260c8b706ef8131a508aa815eff8b120e31301d2de9ad"
+        },
+        {
+          "seed": 26112632,
+          "arm": "estimated",
+          "rows": 2592,
+          "sha256": "519ac515769dd4456c5932dcd79f18f40b076d3cf543fa4497d0eb74d27b53db"
+        },
+        {
+          "seed": 26112632,
+          "arm": "exact_present",
+          "rows": 2592,
+          "sha256": "ed51de5e189dea790001e276eaf72aa8d2a06d811e758efd1fa4d93ac9250ce5"
+        },
+        {
+          "seed": 26112632,
+          "arm": "exact_history",
+          "rows": 2592,
+          "sha256": "6f1a06ff8884c16408d14b77787efc4b1ef7529ad30c2c3f5398048957e55464"
+        }
+      ]
+    }
+  },
+  "seconds": 54.65989173576236
+}
