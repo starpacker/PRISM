@@ -1,0 +1,1962 @@
+{
+  "status": "frozen topology-metadata pool; file existence only; no trajectories opened, no event labels",
+  "seed": 26112705,
+  "registry_sha256": {
+    "global_canonical.json": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+    "atlas_phase2_cohort.json": "fe9411aa11c7e0f3a776523000b0867d4aaedeae4c5053e994d0a07363c53dd0",
+    "atlas_phase4_registry.json": "6a54109ca367f8d7dc044868188508ab8206010e0f76d72b20e3b7987ebda520",
+    "smoke.json": "ef301f6d04b0ccf78205fd9c38437a051c04aa7b722b413173a935c33d826ef5"
+  },
+  "nested_train_sizes": [
+    80,
+    160,
+    192
+  ],
+  "length_bands": [
+    [
+      60,
+      89
+    ],
+    [
+      90,
+      129
+    ],
+    [
+      130,
+      189
+    ],
+    [
+      190,
+      300
+    ]
+  ],
+  "local_path_key": "paths.atlas in configs/local.toml",
+  "cohort": {
+    "train": [
+      {
+        "dataset": "ATLAS",
+        "system": "1hw1_B",
+        "n_residues": 239,
+        "seq_hash": "b2b863f0e4031b6e1e52a4f310efd18c09b543dfa1103f46a8683212250fdf6b",
+        "cluster": "ATLAS:1hw1_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5b1n_A",
+        "n_residues": 69,
+        "seq_hash": "a80463f529955dc80afa23067f01f7e49571e0f5a6ef6475692faf692407954d",
+        "cluster": "ATLAS:5b1n_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2j6b_A",
+        "n_residues": 109,
+        "seq_hash": "c0e920ef41c503d750bcfb82e5ae212173fe05bbc298d2cce7ca3afe1973966d",
+        "cluster": "ATLAS:2j6b_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "7rm7_A",
+        "n_residues": 228,
+        "seq_hash": "34c10d608834e796a0d705c11e73e966e6ae6262e208ab563f26097e5b235ce5",
+        "cluster": "ATLAS:7rm7_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3f7w_A",
+        "n_residues": 288,
+        "seq_hash": "7192d88a3f594ef319be4fba8a7a59a34c83cbf367b18dc09c4e701bdb3cdfa9",
+        "cluster": "ATLAS:3f7w_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1md6_A",
+        "n_residues": 154,
+        "seq_hash": "14091e80916984c97cb28911a4ecdacae72a3604e2465bba74076c1747389aa5",
+        "cluster": "ATLAS:1md6_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2i5u_A",
+        "n_residues": 83,
+        "seq_hash": "530c6a1e51123f8b977cf98d6d5191b812a37cb13db9fb117b5b5e4d077b90c8",
+        "cluster": "ATLAS:2i5u_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3fo8_D",
+        "n_residues": 283,
+        "seq_hash": "ce621a074b7ef645c0de81603d82d03eef6783c417d9514c0e56303bcec58962",
+        "cluster": "ATLAS:3fo8_D",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6tgk_C",
+        "n_residues": 105,
+        "seq_hash": "f010d9b0c539a1e28bc7c81c2c88c0185d6e273fa97f11ef34aec59eb2a85c9a",
+        "cluster": "ATLAS:6tgk_C",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2i7c_C",
+        "n_residues": 283,
+        "seq_hash": "66823a1c137951bec9586afd27b8e3ca668f92482abe5330cf7afbcb9a5b1072",
+        "cluster": "ATLAS:2i7c_C",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1zn6_A",
+        "n_residues": 227,
+        "seq_hash": "730b6d1614828f46c4c9d12ff69aed357db6cd76d695c1aee424905673b88220",
+        "cluster": "ATLAS:1zn6_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3bzl_D",
+        "n_residues": 83,
+        "seq_hash": "bca09f86d1f3af7ed3d7398f841aa55fbb5b7595a2b2c61c9e71cbdbd2cb09ec",
+        "cluster": "ATLAS:3bzl_D",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3dso_A",
+        "n_residues": 74,
+        "seq_hash": "f4821d81b5fe046e5c0a58adec6c171d5e1781782d0c315b3c795ec87415b7e5",
+        "cluster": "ATLAS:3dso_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3gwi_A",
+        "n_residues": 170,
+        "seq_hash": "377f60815c7dca3f91f695e2c8290a8d4c54179613eb97490475e597a3642ac9",
+        "cluster": "ATLAS:3gwi_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1o1x_A",
+        "n_residues": 155,
+        "seq_hash": "68839821caab372484c87cb5d54835f233068bff94c97a6aa55f7e765145402c",
+        "cluster": "ATLAS:1o1x_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1aol_A",
+        "n_residues": 228,
+        "seq_hash": "73df2250f47e8e9e232ae1de844b5874b919bb0c49b8b04bf62c17ad6cf6c43a",
+        "cluster": "ATLAS:1aol_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4rgi_A",
+        "n_residues": 73,
+        "seq_hash": "b863952bb7b0d274839efbb67b63d60efd026171928a76056d759aa607969d46",
+        "cluster": "ATLAS:4rgi_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3lkt_Q",
+        "n_residues": 238,
+        "seq_hash": "494a554d63261fb7569a9ede1653164391a3792ea9962fb8286fcde215979df8",
+        "cluster": "ATLAS:3lkt_Q",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3lae_A",
+        "n_residues": 81,
+        "seq_hash": "e5134ffbc418d625de0820091513d67820ed76bacc9a98effd49a690bfbfb2fc",
+        "cluster": "ATLAS:3lae_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3imk_A",
+        "n_residues": 158,
+        "seq_hash": "1ba09fd5a7ef06f31153b0541e4a4b3f55a268873fe6e8881957911f13477735",
+        "cluster": "ATLAS:3imk_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4gip_A",
+        "n_residues": 81,
+        "seq_hash": "28c2d24a2c8fafa4e2b250251664e8f1eb34ec635ba6e25a4694bc3db890ab8e",
+        "cluster": "ATLAS:4gip_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5btz_A",
+        "n_residues": 139,
+        "seq_hash": "5950c4b94f4ee4a6a68acaae4dd04e722048f11426701c96668ff451d86c8fbd",
+        "cluster": "ATLAS:5btz_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2igp_A",
+        "n_residues": 120,
+        "seq_hash": "bc2595ae85f55da4121fef3ca7c447bfbcfb81f9c1393c4c6eada8e08016718b",
+        "cluster": "ATLAS:2igp_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2qev_A",
+        "n_residues": 145,
+        "seq_hash": "a1bde92d78d3c489c25ffece9c5a653c4be42ef881c4031e006d05e8c78f768c",
+        "cluster": "ATLAS:2qev_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2bbr_A",
+        "n_residues": 195,
+        "seq_hash": "1c72bcab08f09708063fe66cb2271384e77052598506a4bacc96c5f2a26cfe2d",
+        "cluster": "ATLAS:2bbr_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6kty_A",
+        "n_residues": 196,
+        "seq_hash": "c38bc4a0c2d0fe22cd311a92d20b256c844246241a5316c2bd77684a9a943b13",
+        "cluster": "ATLAS:6kty_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2g64_A",
+        "n_residues": 140,
+        "seq_hash": "490752c47f00cdc9f066932d0332b099fa9aa57ad138eb06dab04bf9136ba2ee",
+        "cluster": "ATLAS:2g64_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1ctf_A",
+        "n_residues": 74,
+        "seq_hash": "068338b1883385d54fba253debf64270d25d45e2802add7af2c1430f95203dcb",
+        "cluster": "ATLAS:1ctf_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2wpq_C",
+        "n_residues": 99,
+        "seq_hash": "18d598ab1992fa975689095aac74c6260fe9ef0d6352173a2c1cc3872664cbc1",
+        "cluster": "ATLAS:2wpq_C",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3ti2_A",
+        "n_residues": 228,
+        "seq_hash": "f2cb08b0cd2c05b1661a28aa02f503c4f60b59b04dd8b8a872b08ea09b6aae0a",
+        "cluster": "ATLAS:3ti2_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4dlh_B",
+        "n_residues": 197,
+        "seq_hash": "5b772abda1fbdd9bcf4e97cd2e9a36fd7a17fcad6d81a8335e9d4af42971e155",
+        "cluster": "ATLAS:4dlh_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1nf8_A",
+        "n_residues": 207,
+        "seq_hash": "33a0c3e376bbeb2eb85eea9a5b582fcbfb1d6dc99cf4d9c65b04ced6b6affe91",
+        "cluster": "ATLAS:1nf8_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4o66_D",
+        "n_residues": 76,
+        "seq_hash": "520f2a03635119a334960a555286f350e820714c3e7b25396818d80a003bdc97",
+        "cluster": "ATLAS:4o66_D",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1vbw_A",
+        "n_residues": 68,
+        "seq_hash": "fa73ae1233d7c0a3c5d916325e045f7094a3ce115ff374492c1732b1fd07ecbb",
+        "cluster": "ATLAS:1vbw_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3pes_A",
+        "n_residues": 85,
+        "seq_hash": "83826899ca9d32ee3d64a2e35c84b991ab8996515d2bd5a389201c989a91dc4d",
+        "cluster": "ATLAS:3pes_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2hu9_A",
+        "n_residues": 130,
+        "seq_hash": "2163e8813cc37936bee9786f80ed0e58097d68b44cf6f882e8d498a32c37fcdd",
+        "cluster": "ATLAS:2hu9_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4exo_A",
+        "n_residues": 146,
+        "seq_hash": "a14ec9ac9bf2a845a0841fb5f6a599cf5b099374f41d46ad9873d664fb5f4fe1",
+        "cluster": "ATLAS:4exo_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2vmc_A",
+        "n_residues": 257,
+        "seq_hash": "5314d61b9780e160e14c9dad7aef7ce73ce8007a87daccaf956d827a4338ab97",
+        "cluster": "ATLAS:2vmc_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2z0x_A",
+        "n_residues": 158,
+        "seq_hash": "182b4c3702b748ee5b9a3e073232737f1e83f5ce36afd927d0abfe9bb9b606a7",
+        "cluster": "ATLAS:2z0x_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5el3_B",
+        "n_residues": 113,
+        "seq_hash": "257cdb8e47fe40ed8df2d22a94bf688eb529cc47f855d48d9f762c83bd0c6583",
+        "cluster": "ATLAS:5el3_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6lus_A",
+        "n_residues": 133,
+        "seq_hash": "8ca66df75c8ad42d6e7d22ef01710c1322a2217041cf6a5bccf831604670abbc",
+        "cluster": "ATLAS:5vap_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4jmu_A",
+        "n_residues": 112,
+        "seq_hash": "acb5f2e681bceef272e1041268116a2b65c55a0080fb21c5791545c3d01f6368",
+        "cluster": "ATLAS:4jmu_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1ryl_A",
+        "n_residues": 167,
+        "seq_hash": "bc71cacb047f61b12f80a9a7cfde24031f3003c78fc2438880f2b6f3edf4a862",
+        "cluster": "ATLAS:1ryl_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3ijw_A",
+        "n_residues": 268,
+        "seq_hash": "4ca6e00e46a274b9cfde4c6e36484ff8f4807700ce965bb1b99ce0a2dc475f70",
+        "cluster": "ATLAS:3ijw_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3fh2_A",
+        "n_residues": 146,
+        "seq_hash": "2dd52a0346fcb7c909ed6ea504702157c5a35b394901f763bbacc0a16042d714",
+        "cluster": "ATLAS:2y1q_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2it2_B",
+        "n_residues": 200,
+        "seq_hash": "70c566ad0794957914a24ef97eede41a5e0bb80dd2e5d8733e91f7a0311514d3",
+        "cluster": "ATLAS:2it2_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1by2_A",
+        "n_residues": 119,
+        "seq_hash": "3a964ff8df32950f3e9f55d4e9a037eb87fb092a1fcb8059644c15a83ead0a9a",
+        "cluster": "ATLAS:1by2_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3l51_B",
+        "n_residues": 166,
+        "seq_hash": "565ea2dd8f94565eda46ccb5e58622bece3cd72c3d79b0b051d028d4988eab59",
+        "cluster": "ATLAS:3l51_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2j6a_A",
+        "n_residues": 141,
+        "seq_hash": "af4319e235d16723ca329bd8c22635072e28f5541d0b1f15d6214c5a33bd348b",
+        "cluster": "ATLAS:2j6a_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1f9p_A",
+        "n_residues": 85,
+        "seq_hash": "6d3b6be45a552dfded7a1cedd5a145e551ce0022fef0209391ebbcfc9ee8d78a",
+        "cluster": "ATLAS:1f9p_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5klh_A",
+        "n_residues": 231,
+        "seq_hash": "f4509d336f3c5f8cc86f5823955a2a892dc1ac2fe6d885f5c16bce0a6d35ff29",
+        "cluster": "ATLAS:5klh_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3on9_A",
+        "n_residues": 163,
+        "seq_hash": "021c6ac40875107f6acc652f6d6bb7c3151a9f13dfa51805cf20a0c68152afa1",
+        "cluster": "ATLAS:3on9_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5w2f_A",
+        "n_residues": 206,
+        "seq_hash": "23af3502f33aab33093a6868ec31b16635f9aa769d874de0cd502a3e70847e15",
+        "cluster": "ATLAS:5w2f_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2oxl_B",
+        "n_residues": 64,
+        "seq_hash": "0190a0180195f34e77178257783f00ab2832bcde69533e0184190ce9eb79bf37",
+        "cluster": "ATLAS:2oxl_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3agn_A",
+        "n_residues": 114,
+        "seq_hash": "232a426522f9aa088fb87524cffabbe71ed523f8c346ea91750b737cb945afaf",
+        "cluster": "ATLAS:3agn_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2b0a_A",
+        "n_residues": 186,
+        "seq_hash": "e62f176cf206ad6a1033639b760476f79b86864012b6e55255302f637c7e4f65",
+        "cluster": "ATLAS:2b0a_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1kpt_A",
+        "n_residues": 105,
+        "seq_hash": "db7a9b0ed0ffb38df26c44be2c813d910f8fdbb752cbf1b9c11aab4628c5bbb9",
+        "cluster": "ATLAS:1kpt_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1xta_A",
+        "n_residues": 221,
+        "seq_hash": "6e8da6b2af474a5b00a0e4920b1bbafa97778172ca585c7cf7712a4b2f47e701",
+        "cluster": "ATLAS:1xta_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5uc0_A",
+        "n_residues": 163,
+        "seq_hash": "4891928403fd2c6aed708a48ed45959d14b4057b9eb79fdba67ba20da931d31c",
+        "cluster": "ATLAS:5uc0_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "7p46_A",
+        "n_residues": 282,
+        "seq_hash": "da64a49b9729a424e75b5a4ed48ba34794c443367a71f50bb87295462eb85e04",
+        "cluster": "ATLAS:7p46_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1wui_S",
+        "n_residues": 267,
+        "seq_hash": "d604ed3fae4302604003e3b8fff2dca59af3495f24859a66060e0ae83ed0df90",
+        "cluster": "ATLAS:1wui_L",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2cfe_A",
+        "n_residues": 162,
+        "seq_hash": "b8a214617f073680261b82d72ca532423c5a76c143c4f1143d45f3f9616f9ee8",
+        "cluster": "ATLAS:1xo7_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3nis_B",
+        "n_residues": 82,
+        "seq_hash": "24d592f94dacd6ffc39e4316e0b47980e69f3e9f29449b46f07ce9da85b86269",
+        "cluster": "ATLAS:3nis_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2onf_B",
+        "n_residues": 140,
+        "seq_hash": "562d8f07768a31db5cb2b5dfa7a8bfac827a82ef7efbb3ed68c82c4c568c88ce",
+        "cluster": "ATLAS:2onf_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3emi_A",
+        "n_residues": 116,
+        "seq_hash": "62bf246d89dc01a36ba8f9953aa52903340bf815275aa73e91e8a21329ab158e",
+        "cluster": "ATLAS:3emi_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1kop_A",
+        "n_residues": 223,
+        "seq_hash": "dd44b3a666abfe1a1dfc3c4df1129128abcdee025054ba99396a9bbc5003be3e",
+        "cluster": "ATLAS:1kop_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4ct7_A",
+        "n_residues": 243,
+        "seq_hash": "399e06b3e3eb249643d817464d3119a52f14a59eaf94c56d66dfbafc2e09c73d",
+        "cluster": "ATLAS:4ct7_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2gg2_A",
+        "n_residues": 263,
+        "seq_hash": "78d2ee0cbd06bad59e9a07aaffbc960469ec24a8779e38cb93fda4eb0765b28a",
+        "cluster": "ATLAS:2gg2_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1j2l_A",
+        "n_residues": 70,
+        "seq_hash": "0d1ab7c8ca4c545d1393a73bcaec9ce6504e0b0a626df91e27790c0fb3470019",
+        "cluster": "ATLAS:1j2l_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4q7o_B",
+        "n_residues": 146,
+        "seq_hash": "c69e21369525382eeedecb83340635f77c2bbcba6a2662fd7ff2adbe309f7ee9",
+        "cluster": "ATLAS:4q7o_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5hqh_A",
+        "n_residues": 109,
+        "seq_hash": "1f14fb0a017c5d0794cea572b8fc1ae84878c6e0cfb6be2da15fb83032e4df8f",
+        "cluster": "ATLAS:5hqh_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2wb6_A",
+        "n_residues": 130,
+        "seq_hash": "da7bd0a6cb055d023f1872b7243e805ca308be5a3603eb5606ebd290fdd7c554",
+        "cluster": "ATLAS:2wb6_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2qdx_A",
+        "n_residues": 257,
+        "seq_hash": "22fe9ca1e482338c176a807bfa82f7d021314c7c1c15df4235fba7f00bc0adb1",
+        "cluster": "ATLAS:2qdx_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2wfr_A",
+        "n_residues": 165,
+        "seq_hash": "2d3ada4ac5cbb7f2429ee8a3b7f78946ca19e4130dddc63529cf1a68287bfa6b",
+        "cluster": "ATLAS:2wfr_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3frr_A",
+        "n_residues": 191,
+        "seq_hash": "54030fc55242349a0bb8f65463df39c0944d67efe683845f63af0f1f24a7a22b",
+        "cluster": "ATLAS:3frr_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4rr9_A",
+        "n_residues": 136,
+        "seq_hash": "1e6713d4e081f4f5db58346884fe0b5fa0d838afd288701974de4daaf9954eeb",
+        "cluster": "ATLAS:4rr9_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6fc0_B",
+        "n_residues": 81,
+        "seq_hash": "6c301e12f560b23fb00f3f12b7513e1ff395858de5197e39dccbd8ac4e9548a3",
+        "cluster": "ATLAS:6fc0_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2jek_A",
+        "n_residues": 145,
+        "seq_hash": "ef02a052fb4ade584cb486b36749c55883d499a9595ba5380a8cf79b0b87dc2b",
+        "cluster": "ATLAS:2jek_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3u9g_A",
+        "n_residues": 229,
+        "seq_hash": "e88a6ce5923a35224ea5f75816377e2890914059365af3b79b8d858d1106d220",
+        "cluster": "ATLAS:3u9g_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3f0o_B",
+        "n_residues": 212,
+        "seq_hash": "bdc2a788c02b3489ff6f18f67e70172dafdaeb6757f209dae0fd813f4c0de75d",
+        "cluster": "ATLAS:3f0o_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6bn0_A",
+        "n_residues": 79,
+        "seq_hash": "64173c95c292f387f1ed9298177ac830e168d22169105be92f5e06e93f2bb675",
+        "cluster": "ATLAS:6bn0_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1msc_A",
+        "n_residues": 129,
+        "seq_hash": "e381ab6a6a3b5f5ce0ffed526f8a6375ec72567fbd0b04bb68763004e91099be",
+        "cluster": "ATLAS:1msc_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3ii2_A",
+        "n_residues": 157,
+        "seq_hash": "defce7cb4a5bbe0c4cef5c72bf695d70ef9ed2b818dbe98078aee94382a0391b",
+        "cluster": "ATLAS:3ii2_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2ahn_A",
+        "n_residues": 222,
+        "seq_hash": "ebae7327d93e19f432cf18bf063ca554fb7168930dc57248552828b934526616",
+        "cluster": "ATLAS:2ahn_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1l9l_A",
+        "n_residues": 74,
+        "seq_hash": "bf9d4881a77eb209d6d776498136cbddf7d5c352f27f9da8b93873ec00c5ccfe",
+        "cluster": "ATLAS:1l9l_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2y4x_B",
+        "n_residues": 93,
+        "seq_hash": "ccc1cc8b0e612478b2228254444dd4cf63891ee668cda51ec72023da32227ea6",
+        "cluster": "ATLAS:2y4x_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5xct_B",
+        "n_residues": 163,
+        "seq_hash": "4402dfbe12e048c5a4e9cd43f8d1e52f70cc64fbdb4729ab952c0dd8df23d295",
+        "cluster": "ATLAS:5xct_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5imu_A",
+        "n_residues": 227,
+        "seq_hash": "f82a7fe15dd3f2fa2412efd79e459d0ef59366c85a94b20627f0ac69297fddc2",
+        "cluster": "ATLAS:5imu_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6pce_B",
+        "n_residues": 70,
+        "seq_hash": "8dc884e0f5d15796499473ca0f5b8e2badb04c4d4eb7bd34ee8d297e07645bcd",
+        "cluster": "ATLAS:6pce_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5pal_A",
+        "n_residues": 109,
+        "seq_hash": "9c2677fd4acba44236585efa20a9441affdff40159a3cbc2a8e79e5cc7f8553d",
+        "cluster": "ATLAS:5pal_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1xhk_B",
+        "n_residues": 187,
+        "seq_hash": "0f10073a4a0a134b68c2a4136a5679e0ce5cf9383c4d6f0bb2e81275effcc089",
+        "cluster": "ATLAS:1xhk_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2wnp_F",
+        "n_residues": 217,
+        "seq_hash": "fac33fe63a05d985131ab3230c67d6878ba00107fbf0af5098c41153e8c88f7c",
+        "cluster": "ATLAS:2wnp_F",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1uoy_A",
+        "n_residues": 64,
+        "seq_hash": "309d5c60726d55764696ba16fcee26fc79d17267e84ebda2c30f10a6e706a500",
+        "cluster": "ATLAS:1uoy_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1dpt_A",
+        "n_residues": 117,
+        "seq_hash": "67941bb6e7393180b44a645ed852f2f137d4517f7215c11e9f67d8fe5f56caf6",
+        "cluster": "ATLAS:1dpt_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6ndw_B",
+        "n_residues": 178,
+        "seq_hash": "48ba442276440bd817d16fc3b92d9432c89f2a44fc2f09c39d8f5adec593cfee",
+        "cluster": "ATLAS:6ndw_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3dnh_B",
+        "n_residues": 258,
+        "seq_hash": "ee09f7638fdec917da611e2faf4037abd520bc97395e2ec8ab3db3715402911d",
+        "cluster": "ATLAS:3dnh_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4zya_A",
+        "n_residues": 77,
+        "seq_hash": "a21dd60f0373973cdb955e3a234f4ac6cf507e0a59c33f0ee4b3155dc144c051",
+        "cluster": "ATLAS:4zya_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6rrv_A",
+        "n_residues": 127,
+        "seq_hash": "9410189af00e982b834fc0f2bb97c87d62aa29b2e30b91db3d322ad77d5c42e0",
+        "cluster": "ATLAS:6rrv_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3pvh_A",
+        "n_residues": 153,
+        "seq_hash": "849aab34e5f6b924022c0861ef7755c89cd9961b25f6afe2101825dbcf5ff97b",
+        "cluster": "ATLAS:3pvh_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1vkm_C",
+        "n_residues": 297,
+        "seq_hash": "519e5c2bc8121b98f296ec41030743e84ce24f405700eff1fbc333bcc4f97d31",
+        "cluster": "ATLAS:1vkm_C",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "7a66_B",
+        "n_residues": 86,
+        "seq_hash": "b54208c5ec889de034557fb0a799c052c4b8f58038ecdf30d10e961045bf67dd",
+        "cluster": "ATLAS:7a66_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4ftf_A",
+        "n_residues": 112,
+        "seq_hash": "84755bea092b85c9b06551651adf991d3c1f0afd72318ed3cc1f5636ed1c8a72",
+        "cluster": "ATLAS:4ftf_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1r9f_A",
+        "n_residues": 136,
+        "seq_hash": "d73d1815da0783eb3109197bf0c6cc9121b619a7bc1781e81e661e854454755d",
+        "cluster": "ATLAS:1r9f_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1wbe_A",
+        "n_residues": 209,
+        "seq_hash": "a4ab930ae88c45ce275ce8c0804825d1234e11e2a18d70079e31928ae45911df",
+        "cluster": "ATLAS:1wbe_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2e6x_A",
+        "n_residues": 69,
+        "seq_hash": "e02c717f44db1e0827920d6b3e2b4f241236f9d62e71e988ddc1fcefedb0143f",
+        "cluster": "ATLAS:2e6x_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3ueb_E",
+        "n_residues": 110,
+        "seq_hash": "d06b88fca6d66d0b8b2bf9ddc5ff25ab5baa8e69b98230cab219796f3ed5537b",
+        "cluster": "ATLAS:3ueb_E",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5zlq_A",
+        "n_residues": 162,
+        "seq_hash": "95aadf27ddf03e523b4099656d1d450355f545a1ebbdcdb35bd8e8c5f0bdcbcf",
+        "cluster": "ATLAS:5zlq_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2qia_A",
+        "n_residues": 262,
+        "seq_hash": "b7a61d92308a19ed6916b1bf1694ef4fdab1776e327c2c61b840a39b2a85fdf9",
+        "cluster": "ATLAS:2qia_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1y0n_A",
+        "n_residues": 78,
+        "seq_hash": "57cddb09d7c5a11e7b4556442f268589669a5574050212e1c71a08c51078d687",
+        "cluster": "ATLAS:1y0n_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3cw3_A",
+        "n_residues": 96,
+        "seq_hash": "cbe3b3e4b67e4620fa26019ccfc9f97b78f4efa9cac792410b15ef96a731d090",
+        "cluster": "ATLAS:3cw3_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2v0u_A",
+        "n_residues": 146,
+        "seq_hash": "4a6ddb6feb45d4f878f6452df1e11bed600d81f74096f5ab64ba8e92251302ef",
+        "cluster": "ATLAS:2v0u_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3ooi_A",
+        "n_residues": 232,
+        "seq_hash": "749a9ffa2e7ce0fc6a6ab1c752249e25492ed09d46c9586580b3f1646d96214d",
+        "cluster": "ATLAS:3ooi_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6c62_C",
+        "n_residues": 68,
+        "seq_hash": "1fb93952b38ec8acfbde539f288a509c6420caea6f0e4b389daa33017f2a08c1",
+        "cluster": "ATLAS:6c62_C",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2fip_A",
+        "n_residues": 115,
+        "seq_hash": "ac4e6d1fb0a98dbad72a9663287334f0b2b7b05400f6c09b4e4f1ba3e29b782f",
+        "cluster": "ATLAS:2fip_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3h0n_A",
+        "n_residues": 188,
+        "seq_hash": "0e4f1effc2b3b8e88fa0cfd83ca3ed509e983133b69c9f0f32ada7bf143e7929",
+        "cluster": "ATLAS:3h0n_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6l4l_A",
+        "n_residues": 281,
+        "seq_hash": "284fafb38a21c6b2e262ab1168f4d24a626ef54bcb6c9f11901c06b2936e9463",
+        "cluster": "ATLAS:6l4l_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2xeu_A",
+        "n_residues": 64,
+        "seq_hash": "b0a8ab71e5ad9342e090f4ff238368b20a76915079cfd84bc47ad871f8f7b8ea",
+        "cluster": "ATLAS:2xeu_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3fpu_A",
+        "n_residues": 100,
+        "seq_hash": "94560268b7ef644f7bb5c1e0621e3bc3f124c071fd118857fbaaebe5a20ca56d",
+        "cluster": "ATLAS:3fpu_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4qn8_B",
+        "n_residues": 155,
+        "seq_hash": "e4722b10c4ff9cbda7f397a52280d3bd911a573f236244a8a0e21ab1c3f9f0c3",
+        "cluster": "ATLAS:4qn8_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1qcs_A",
+        "n_residues": 211,
+        "seq_hash": "338a2d5ad2dae5d889a620c7c4d68cbdb8b6f789e59590b0608c92b4d5acc364",
+        "cluster": "ATLAS:1qcs_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3bpj_B",
+        "n_residues": 80,
+        "seq_hash": "c07215c53a19a7a52b0ab1930ed191c7742b2b5bb9e417fd389aa39080b896a8",
+        "cluster": "ATLAS:3bpj_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3c0f_B",
+        "n_residues": 91,
+        "seq_hash": "51e17236957efd2c2b0570f6fe82b12a0b4954bdf339ee320c4e7997f4fb65a1",
+        "cluster": "ATLAS:3c0f_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1jyo_B",
+        "n_residues": 130,
+        "seq_hash": "7bcebaf4ed4d3c578fbb78724b409b58db353f3b9b38600f81f6243cd0da4864",
+        "cluster": "ATLAS:1jyo_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2hqk_A",
+        "n_residues": 221,
+        "seq_hash": "f080aaaf65ddcd836c343b7f505e41c4c31b59813dd51c119440df5b201f1590",
+        "cluster": "ATLAS:2c9i_D",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4v1g_B",
+        "n_residues": 86,
+        "seq_hash": "e3b62420ee545e682c005a870667ad8b4d9c0b435f1998743f91804b8eb30f1b",
+        "cluster": "ATLAS:4v1g_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4obi_A",
+        "n_residues": 106,
+        "seq_hash": "7a0d89ba7e6c8f435e343f9e2c4dcc1b39e2c424182babe71074c6312315e110",
+        "cluster": "ATLAS:4obi_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2ysk_A",
+        "n_residues": 145,
+        "seq_hash": "cb28b20d77c74d8ac86ba983f7ef881db83f034dc12456f2c31740e9d06539bc",
+        "cluster": "ATLAS:2ysk_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2gke_A",
+        "n_residues": 274,
+        "seq_hash": "aa5f7c14804803146b638c1c9124a0987eeb992d07661d42d2a5d390b5d8669d",
+        "cluster": "ATLAS:2gke_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2p58_A",
+        "n_residues": 65,
+        "seq_hash": "30d0055913a87c5efa8b871c577d7a7f343966b59afda15ffbeea66b733bb02e",
+        "cluster": "ATLAS:2p58_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3nrw_A",
+        "n_residues": 117,
+        "seq_hash": "a276d7f1c067cc4c3c04644b406582f183e0818a2204d76a9b3e6ae098b39441",
+        "cluster": "ATLAS:3nrw_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1n2m_A",
+        "n_residues": 165,
+        "seq_hash": "c4ab641d4fd8935e209a2fff12a283c2d65dda0eb596d57ffba090653c28f312",
+        "cluster": "ATLAS:1n2m_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1h99_A",
+        "n_residues": 224,
+        "seq_hash": "645eb8ddce6c99734b72f9cd56ff8b9bdd599cb38f1c2806ccdfaf0137664856",
+        "cluster": "ATLAS:1h99_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6ono_C",
+        "n_residues": 76,
+        "seq_hash": "b25b03cd04078da6dc319ca2f6bd5009e6e384860ee1e3e3ffadb799e237c302",
+        "cluster": "ATLAS:6ono_C",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1puc_A",
+        "n_residues": 105,
+        "seq_hash": "ce4d87b8173abe18ea3547502e2d486a8a461e6454b3fc975e6df033f4dd5213",
+        "cluster": "ATLAS:1puc_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1btk_A",
+        "n_residues": 169,
+        "seq_hash": "809edf8f0f18c9d816c5e436a1534e8449636d2b7d7d0811f8306274fd6071ab",
+        "cluster": "ATLAS:1btk_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2w39_A",
+        "n_residues": 298,
+        "seq_hash": "77f9ae693f861ea029ba68730c90c69eab73d3a85f1271f17358bdd96d6364f6",
+        "cluster": "ATLAS:2w39_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2a6s_B",
+        "n_residues": 84,
+        "seq_hash": "f880ead32a24d0051d455f9f3e1294d3f9c5d93b631190da42d3515d337fcc4f",
+        "cluster": "ATLAS:2a6s_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3ju3_A",
+        "n_residues": 118,
+        "seq_hash": "50c75404feb51fb3f02b707a0a77251bc43b56ef67845625c96252bd9f9689a0",
+        "cluster": "ATLAS:3ju3_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4whe_A",
+        "n_residues": 150,
+        "seq_hash": "c3af74f721490949c79d5f96e30fd9767110a3e7aa1c112d5ec8f2a0e29c0494",
+        "cluster": "ATLAS:4whe_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3dd6_A",
+        "n_residues": 255,
+        "seq_hash": "a3fdb47a3653a316e2376f964c59c39ba551631461ffb5e831c6ca4708b1156f",
+        "cluster": "ATLAS:3dd6_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3dgp_B",
+        "n_residues": 71,
+        "seq_hash": "6182dbc1811c743c267bb8f2861004584aa0d0d4ddb40222d4080d142153aa9c",
+        "cluster": "ATLAS:3dgp_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3po8_A",
+        "n_residues": 100,
+        "seq_hash": "14f989630e222d2e212ac65f0b8ff5205d5aa01085118b2dfc13412cbb04bcb5",
+        "cluster": "ATLAS:3po8_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3qc7_A",
+        "n_residues": 179,
+        "seq_hash": "da71d416d2c70b5aa82fd53d311e07756206ef91b0a43519f49cbe01aa7726cb",
+        "cluster": "ATLAS:3qc7_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3nke_B",
+        "n_residues": 200,
+        "seq_hash": "06583bf01de5c23f0f541f07cddb4bfae975bcd50bdbb7c227143bbc4ea7af36",
+        "cluster": "ATLAS:3nke_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1bxy_A",
+        "n_residues": 60,
+        "seq_hash": "d8cbedf3ef2adc843d9e0f7c0c161efe24d6094a99ad9fa316383f7eebded20d",
+        "cluster": "ATLAS:1bxy_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1z21_A",
+        "n_residues": 112,
+        "seq_hash": "8f8402abf6a6b1a9493d4fa15df4aac4a06b2c15439f5aa26d29aff6cbe7c211",
+        "cluster": "ATLAS:1z21_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1ear_A",
+        "n_residues": 147,
+        "seq_hash": "80861e1ae4df0be876d1637becd1a378ef58bdfe2fd18efdfd018d0f265b0b32",
+        "cluster": "ATLAS:1ear_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4bgp_A",
+        "n_residues": 236,
+        "seq_hash": "f942682ab8b5b0d5e755a368dd0e664e575a9299e111ecf245898e70cfaac80c",
+        "cluster": "ATLAS:4bgp_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1uha_A",
+        "n_residues": 82,
+        "seq_hash": "5cdcb53dbe3289469ccc5afcd1f7caf5fded97cf6c158981cb7d4a0d09ced08b",
+        "cluster": "ATLAS:1uha_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6ypi_A",
+        "n_residues": 97,
+        "seq_hash": "b137104dceac04c52bddd040a23ec174d562230700985b713efeb562326a7fa8",
+        "cluster": "ATLAS:6ypi_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3vgp_A",
+        "n_residues": 164,
+        "seq_hash": "502ab6c4487318ac929e3b2746c7ee1bdd4add108357a8cda237e4887c478f61",
+        "cluster": "ATLAS:3vgp_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1hq0_A",
+        "n_residues": 295,
+        "seq_hash": "ce4740b8faa81bf35366a49a8f87c89cd6006aa4a3581e9e3f89d71bc8ab45d2",
+        "cluster": "ATLAS:1hq0_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3u5v_A",
+        "n_residues": 76,
+        "seq_hash": "fb9971c3a55416f7343ccd8a712a550aac7041c72130dcd2f59419c058377000",
+        "cluster": "ATLAS:3u5v_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1g2r_A",
+        "n_residues": 100,
+        "seq_hash": "75ff2c049c7c1d3eb24648bc7ae6daac0a85f652a44eb8449f120c0cc551b4cd",
+        "cluster": "ATLAS:1g2r_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2pcn_A",
+        "n_residues": 161,
+        "seq_hash": "feb0df15eb90d9e9b4df1b823a20989bbdd3cfddd2b7cdc4632f0a764d0b4539",
+        "cluster": "ATLAS:2pcn_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1qwz_A",
+        "n_residues": 235,
+        "seq_hash": "73aa2038f15f9e9776a6ba5eed81d5d28be5b46902189ae210a4eb3def09b49c",
+        "cluster": "ATLAS:1qwz_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4qx8_B",
+        "n_residues": 68,
+        "seq_hash": "5bd1c30ab2ad7f2fe45d4e2f17baeb0a079dd0cf75832cc71752305e5f01c5c1",
+        "cluster": "ATLAS:4qx8_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1qw2_A",
+        "n_residues": 102,
+        "seq_hash": "a409f6f2663de437e650f2c5d7915645c3199cbe5903f84998fbc44474add3b3",
+        "cluster": "ATLAS:1qw2_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3n4j_A",
+        "n_residues": 165,
+        "seq_hash": "b54a486d66c5a398f7b74067d076ca9f09d2e73be1dbfd2b93ae08f1aa88a4ac",
+        "cluster": "ATLAS:3n4j_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6f45_D",
+        "n_residues": 249,
+        "seq_hash": "ceeb1fa21c2ab28326b742db9ccf40e47a1371db0d2c0b7936e5facda26235cb",
+        "cluster": "ATLAS:6f45_D",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2f60_K",
+        "n_residues": 64,
+        "seq_hash": "1278d1b830dd6d88244b4dd01e682cf73b61be128cec323530c0046b6f1bb6dd",
+        "cluster": "ATLAS:2f60_K",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1cuo_A",
+        "n_residues": 129,
+        "seq_hash": "c992516aecab2b209ae4ac065c735265853d4196f235c9fd74c8e1f728c1edd0",
+        "cluster": "ATLAS:1cuo_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1u7k_D",
+        "n_residues": 131,
+        "seq_hash": "e3137f6b5cee21bbd4ae53134b7155e460e7f6045c0c1665b68d77d16412c65e",
+        "cluster": "ATLAS:1u7k_D",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2xmx_A",
+        "n_residues": 271,
+        "seq_hash": "3e42f44d09fe882c6728ed94406cbee56068e46d4cc528fe761e1ef8c6122361",
+        "cluster": "ATLAS:2xmx_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1dtd_B",
+        "n_residues": 61,
+        "seq_hash": "f6944a96473fcc596396e348494d6401e2a03e800122690c63c24aac9b6a8dcd",
+        "cluster": "ATLAS:1dtd_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1u84_A",
+        "n_residues": 90,
+        "seq_hash": "aebb929cafab6ce31b23e0344d43fef47070f5e1b5cd625c9cf89f6d19cb7638",
+        "cluster": "ATLAS:1u84_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4zi3_D",
+        "n_residues": 133,
+        "seq_hash": "b6b5d660ea6c1357a9bfcf00d718a98e18fbea6d09cc9ce71fb8991b547522cb",
+        "cluster": "ATLAS:4zi3_D",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1ix9_A",
+        "n_residues": 205,
+        "seq_hash": "d7eb06830cce990a3ae437027435fea78d9324cef45b3261c3b915630de2f1b7",
+        "cluster": "ATLAS:1ix9_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5b5i_B",
+        "n_residues": 74,
+        "seq_hash": "c319295731810d1e6180c3c0832545fd9cf64cd94e7306fbf910b77c52c5ee3c",
+        "cluster": "ATLAS:5b5i_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1qau_A",
+        "n_residues": 112,
+        "seq_hash": "ad0d75343f97ae0671ccce189f28581ba8fcd8878876dd36b1c30ddf8a4ba7fb",
+        "cluster": "ATLAS:1qau_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4koq_A",
+        "n_residues": 180,
+        "seq_hash": "08326813c86b8bcdb4943378cc763911b55f568b353ab06e79758290cb80de86",
+        "cluster": "ATLAS:4koq_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1t95_A",
+        "n_residues": 240,
+        "seq_hash": "d71070752526a10486ba41b6acb96c2bdc7c4f12c435f89bfceaeddc87790b54",
+        "cluster": "ATLAS:1t95_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5ygh_A",
+        "n_residues": 76,
+        "seq_hash": "1515a51b12d6e7cb19fbec405ee0ee4c50c64bf1da65ff93399e298fe77831cc",
+        "cluster": "ATLAS:5ygh_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4pz1_A",
+        "n_residues": 98,
+        "seq_hash": "9f4f93c1f509c08fc3927b5540be2ff62a24be86e9bf1ba03ee4f78557db1455",
+        "cluster": "ATLAS:4pz1_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5eqz_A",
+        "n_residues": 146,
+        "seq_hash": "a9dba97a83995c6c4c2886c8070b640b8090f094557c924093e55e2874a86e99",
+        "cluster": "ATLAS:5eqz_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3lyf_D",
+        "n_residues": 245,
+        "seq_hash": "27155f90f7bcaaac7b9a539f98f2101d4152d61c795dbcd7b60bbf3dae9031aa",
+        "cluster": "ATLAS:3lyf_D",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4jo7_A",
+        "n_residues": 89,
+        "seq_hash": "6def68855726394786cca36b530bd1ee75607d2566b99cdb29734c4450b6c8c2",
+        "cluster": "ATLAS:4jo7_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3ic3_B",
+        "n_residues": 101,
+        "seq_hash": "a6abd2dce9fb18fab2d8ccca55b566ffab468257e8bec9106335e7d6138abb0b",
+        "cluster": "ATLAS:3ic3_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2v6a_O",
+        "n_residues": 140,
+        "seq_hash": "05762a86e26a856efba9948d05eeca694a0009f16b1b63c197b317be786881a1",
+        "cluster": "ATLAS:2v6a_O",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4phr_A",
+        "n_residues": 277,
+        "seq_hash": "233378e88d0785735a4cf87d3d4011b9d988698dd0153412145ab4687d06b4d7",
+        "cluster": "ATLAS:4phr_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1hc9_B",
+        "n_residues": 74,
+        "seq_hash": "01c59909cda3dfa2ba40c952a1ca375e8b8d464c7bd62c5abff8a3d9bcab8325",
+        "cluster": "ATLAS:1hc9_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5n6y_C",
+        "n_residues": 113,
+        "seq_hash": "7c7c547316c2db97032b168fbfbc2b9d5c1305fb9d357af4ecaae2ea0d5230a3",
+        "cluster": "ATLAS:5n6y_C",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2ed6_A",
+        "n_residues": 170,
+        "seq_hash": "9a2b657da9f7037dc03b10c58c3a4c7592064680c60d87cd4ea7477767f78591",
+        "cluster": "ATLAS:2ed6_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2rbk_A",
+        "n_residues": 261,
+        "seq_hash": "d4768b439931cddf6c24ccd616f873e94d68b012f093235d3cebc2acebb8f6ee",
+        "cluster": "ATLAS:2rbk_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1ok0_A",
+        "n_residues": 74,
+        "seq_hash": "068c69133abf89adcc78a49049cf7a54e12c0bb503b168527b80ed7f727e13b7",
+        "cluster": "ATLAS:1ok0_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3hms_A",
+        "n_residues": 101,
+        "seq_hash": "fe7c3235d339a00b9a8a820cba9d618a200c0851241c3b6adedf90178e3cacea",
+        "cluster": "ATLAS:3hms_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5ii7_A",
+        "n_residues": 138,
+        "seq_hash": "52d3b842e119c1f53a50e220e54dcb02748d3fbc2687db2caf95d61582c83907",
+        "cluster": "ATLAS:2lis_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5j3t_B",
+        "n_residues": 242,
+        "seq_hash": "8c9f746a067a7631f494854dc5ed83bc902561aaf3c029c5ce97bb4460a9697a",
+        "cluster": "ATLAS:5j3t_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2bw3_B",
+        "n_residues": 84,
+        "seq_hash": "f38c33726556c1a2bf48122647d80228cc5ea84b8eaf735364b66f2cdd15c0f6",
+        "cluster": "ATLAS:2bw3_B",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3zzo_A",
+        "n_residues": 95,
+        "seq_hash": "7f89e855e1d3416823cae9fcd4368f3ccc2ee1991d3894a4f592cfe6de133c6b",
+        "cluster": "ATLAS:3zzo_A",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6gfx_C",
+        "n_residues": 160,
+        "seq_hash": "7f181adf4ae6669fc2426cbffd2e5e2ff3edeb2a98303ae84f8e3161c14db4e6",
+        "cluster": "ATLAS:6gfx_C",
+        "split": "train"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2pmk_A",
+        "n_residues": 243,
+        "seq_hash": "bf54195aeb9c474f046897614968861e1a1cb7c67029dff13a3cc40750fd13b1",
+        "cluster": "ATLAS:2pmk_A",
+        "split": "train"
+      }
+    ],
+    "validation": [
+      {
+        "dataset": "ATLAS",
+        "system": "3ov5_A",
+        "n_residues": 85,
+        "seq_hash": "32bd5d50f0fb797af825907ea24cf0746495fd5e6aa71592d09c93b0c9b0e34d",
+        "cluster": "ATLAS:3ov5_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2y39_A",
+        "n_residues": 118,
+        "seq_hash": "2cde063379d018026fa1c9297d753936d89e8566cfbbb72df27f2eee957d8399",
+        "cluster": "ATLAS:2y39_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1wna_A",
+        "n_residues": 131,
+        "seq_hash": "b96e8d15a545294319ec1c7a7cc6d2edbe7c50f4b0bb9917a12679b98ace5d89",
+        "cluster": "ATLAS:1wna_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4ddp_A",
+        "n_residues": 210,
+        "seq_hash": "2ee710f4103b96b70f577e04d99a42e8c7d20564cd875daf9ba35e5d92f364ef",
+        "cluster": "ATLAS:4ddp_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1krn_A",
+        "n_residues": 88,
+        "seq_hash": "8e5835dbfd4013b10ce32c6986bab26f41c04a2261393c6728545c119e51bab1",
+        "cluster": "ATLAS:1krn_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2x5h_B",
+        "n_residues": 97,
+        "seq_hash": "71e65dbd132913341dda9d47408e7f44e1b5278109f88308369813a01df068a0",
+        "cluster": "ATLAS:2x5g_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5wx9_A",
+        "n_residues": 131,
+        "seq_hash": "12b8230e800b153232cfe2a63ac0876f8a7f920656f6325f5333dfb7eb012dde",
+        "cluster": "ATLAS:5wx9_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4ea9_A",
+        "n_residues": 220,
+        "seq_hash": "8b197cee9540575a92c9fe4b6457151b54653a0d47dc3040ad57545a7f05b0a3",
+        "cluster": "ATLAS:4ea9_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "5by8_B",
+        "n_residues": 85,
+        "seq_hash": "467a0c2d19e18bb50b168df2848c9d2f730319b17dd6edc68c0306c978cff73e",
+        "cluster": "ATLAS:5by8_B",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2p9x_D",
+        "n_residues": 99,
+        "seq_hash": "76c2db5f68eac07e71a042961cbd5c13c860b7c20557ba07f05402e79664b7db",
+        "cluster": "ATLAS:2p9x_D",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3d7a_B",
+        "n_residues": 138,
+        "seq_hash": "25ddc9aa559bc0456ac5c56b82d44b35b9b93b3506afe77a3205de627fe4db8c",
+        "cluster": "ATLAS:3d7a_B",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2p3p_B",
+        "n_residues": 207,
+        "seq_hash": "210aa85554ede0b596c3574acf9a9af8baa88276388a24701631b0055e55a566",
+        "cluster": "ATLAS:2p3p_B",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1wq6_A",
+        "n_residues": 72,
+        "seq_hash": "fd3f0b207f8daf146f5432a370a412eb7ebf318fd6f95223446e62d4ae7bd1c3",
+        "cluster": "ATLAS:1wq6_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1rlk_A",
+        "n_residues": 117,
+        "seq_hash": "9a5c5ce708b47aef475baee6364e851c8b0ffe22e8ac686501d7009eae818b5b",
+        "cluster": "ATLAS:1rlk_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1nl1_A",
+        "n_residues": 147,
+        "seq_hash": "1c8cf9067b8505cd108fd683411489575c3983ea4d7fc30195186a066d6940e8",
+        "cluster": "ATLAS:1nl1_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4cbe_A",
+        "n_residues": 218,
+        "seq_hash": "59a2f3c1b89a523cd5b4b0ba5f997df08980943c79a2707e1d59a5ca07b34a42",
+        "cluster": "ATLAS:4cbe_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1vcc_A",
+        "n_residues": 77,
+        "seq_hash": "be5657ba37aa6997b1168f4078028027acabbd12f8f371cc016b8d7b1203447b",
+        "cluster": "ATLAS:1vcc_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4oe9_B",
+        "n_residues": 121,
+        "seq_hash": "ad6311665da12994a6e5e623a6bed93fb9263c17bc14880f2314e7cd0f61eb9e",
+        "cluster": "ATLAS:4oe9_B",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3eye_A",
+        "n_residues": 168,
+        "seq_hash": "01d85581bec41ade691142dfeed05a0513c69cd7c6ada00f6391b3f2d21d61c7",
+        "cluster": "ATLAS:3eye_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2wr8_A",
+        "n_residues": 259,
+        "seq_hash": "8bde280de6a255147cbbb727e0f92569187078511f3dc3d9f29f52bebc150dc3",
+        "cluster": "ATLAS:2wr8_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6odd_B",
+        "n_residues": 74,
+        "seq_hash": "82a6152b43250d28a5f67ebcceb9711378171d1874a3f771a1e37b4139628595",
+        "cluster": "ATLAS:6odd_B",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3nuf_A",
+        "n_residues": 119,
+        "seq_hash": "c8e3091ef77fa6c06635e49282fcaaf0feb12596dc6120724b129cd2e52232c8",
+        "cluster": "ATLAS:3nuf_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4u9b_A",
+        "n_residues": 187,
+        "seq_hash": "38c2f3c2fafe320a19d04f133ec1d5222f06014a1411f29fadfc5600219a0f03",
+        "cluster": "ATLAS:4u9b_A",
+        "split": "validation"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3lwx_A",
+        "n_residues": 199,
+        "seq_hash": "6b04510cf7b665ab7d8ec9b955dd7332f7f5c5c40954f8c5dc92ae131dbf617d",
+        "cluster": "ATLAS:3lwx_A",
+        "split": "validation"
+      }
+    ],
+    "test": [
+      {
+        "dataset": "ATLAS",
+        "system": "5h1n_B",
+        "n_residues": 74,
+        "seq_hash": "a27b76f3acdcc7f4523e4a9bebed635ebefe8b1410a11f411f5f7f9b9349b769",
+        "cluster": "ATLAS:5h1n_B",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3vc8_B",
+        "n_residues": 94,
+        "seq_hash": "d7e743594b0d1dc63fa88c17d4236b4436e76d1efa44e18fb5a5c8ccab49d8f9",
+        "cluster": "ATLAS:3vc8_B",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1fm4_A",
+        "n_residues": 159,
+        "seq_hash": "175e75d86bd2433e82e818660271e762d105f3b6d0aabb7247890c42cc844502",
+        "cluster": "ATLAS:1fm4_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3kbb_A",
+        "n_residues": 216,
+        "seq_hash": "7a3ab6725798904d4c3f156959113acf36dda1e25a28e35e27f77b690248eac3",
+        "cluster": "ATLAS:3kbb_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2bti_A",
+        "n_residues": 63,
+        "seq_hash": "462f2f3c0f21d415161257df6a61aa53052af85b027d5b70f40afa8c5a7094ec",
+        "cluster": "ATLAS:2bti_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6j56_A",
+        "n_residues": 129,
+        "seq_hash": "6ff3116fa1d8d7cea059df90f2f82a3fedd58c2aa240919408a2a5d2c37c418f",
+        "cluster": "ATLAS:6j56_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2w6k_A",
+        "n_residues": 145,
+        "seq_hash": "23d39cb39a2699182d56e004d9d1b235921898f6035abe9986ce5a12fcaa66c6",
+        "cluster": "ATLAS:2w6k_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4geh_A",
+        "n_residues": 207,
+        "seq_hash": "76e2c1408b6f7dcefdb7468ce473ebd48efcb7b2cc20b52e04e42cba4e18f2ed",
+        "cluster": "ATLAS:4geh_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3ghd_A",
+        "n_residues": 70,
+        "seq_hash": "b0641e9b709801b469f059e27b98d922043980bb0eb2aa303b82defbbf92f7ec",
+        "cluster": "ATLAS:3ghd_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1n8u_A",
+        "n_residues": 112,
+        "seq_hash": "bf55b780c3cc0327f50bf92aa7f4ed4a0385fc1bda13e4fd6036cf446243dabc",
+        "cluster": "ATLAS:1n8u_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3vnb_A",
+        "n_residues": 155,
+        "seq_hash": "b36cb880b11f4ba9b900d705b90f7fd20dbc6fd24f8e4a15232973f049468d1b",
+        "cluster": "ATLAS:3vnb_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4fch_B",
+        "n_residues": 221,
+        "seq_hash": "e0e82f55057cacec5f7b5cc8103b27a24f930ec2f93aa8db7aece29cf4f9002b",
+        "cluster": "ATLAS:4fch_B",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2rji_A",
+        "n_residues": 84,
+        "seq_hash": "1f7dc28130548aa2f8144163453906f8b56be5ebb131630aca5697de12f2df38",
+        "cluster": "ATLAS:2rji_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4b6i_D",
+        "n_residues": 102,
+        "seq_hash": "749028b48696248729f99ff9e33a073936d2d169d0423891855da048a9163d4f",
+        "cluster": "ATLAS:4b6i_D",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3g0m_A",
+        "n_residues": 141,
+        "seq_hash": "0df8efa83d5717fa116cfcaeb424f0d5d8f86c91613a49c5e3df714e2a6f34b8",
+        "cluster": "ATLAS:3g0m_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4jgi_A",
+        "n_residues": 211,
+        "seq_hash": "35efb310d50fc1001e55f0c414ad26a09c9766e1dd43656c8b671790dac097d4",
+        "cluster": "ATLAS:4jgi_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "6jv8_A",
+        "n_residues": 76,
+        "seq_hash": "fe82205469d5222acaf2befa8610f50c4d2983ebb7097dd55e365d13f68b0c89",
+        "cluster": "ATLAS:6jv8_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2rff_A",
+        "n_residues": 111,
+        "seq_hash": "a8f9025b3787fdae357838ccb8466dd1b24e0062ddd1ed537297871f666db141",
+        "cluster": "ATLAS:2rff_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3jub_A",
+        "n_residues": 153,
+        "seq_hash": "bc74869aa7550a948d7bf8e05957bf0add8e007805211020fbeaecf2f4cff22c",
+        "cluster": "ATLAS:3jub_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "2xjq_A",
+        "n_residues": 258,
+        "seq_hash": "5c7830899996dcd372c3414fcd3df62b980d261afc95dbdb0f0c3057c1887939",
+        "cluster": "ATLAS:2xjq_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "4xo1_A",
+        "n_residues": 60,
+        "seq_hash": "16582b7b65c82d619e87895ea2801b1e4cf624f9eed7e340c0216f65bd5d6f52",
+        "cluster": "ATLAS:4xo1_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3enu_A",
+        "n_residues": 114,
+        "seq_hash": "62edb9a9318cc776dcec2593cae9e1092e47fb3ba6e1069961f7a8c1e0d37a0e",
+        "cluster": "ATLAS:3enu_A",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "3las_B",
+        "n_residues": 166,
+        "seq_hash": "6d074bc726ec853ddf2dcf219e6c0c2eda2677cc1b3789996bf3db0451aca11d",
+        "cluster": "ATLAS:3las_B",
+        "split": "test"
+      },
+      {
+        "dataset": "ATLAS",
+        "system": "1ocy_A",
+        "n_residues": 198,
+        "seq_hash": "6906ee0f39e6f5d06ac35f9d34ec81b76007eec7224cc89f90d2cb7c190d20d5",
+        "cluster": "ATLAS:1ocy_A",
+        "split": "test"
+      }
+    ]
+  }
+}
