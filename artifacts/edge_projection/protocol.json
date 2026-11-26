@@ -1,0 +1,113 @@
+{
+  "cfg": {
+    "seeds": [
+      26112631,
+      26112632
+    ],
+    "train_per_task": 1400,
+    "projection_batch": 30,
+    "batch_size": 64,
+    "evaluation_batch": 64,
+    "updates": 850,
+    "checks": [
+      250,
+      500,
+      850
+    ],
+    "draws_per_regime": 3,
+    "scoring_draws": 64,
+    "lr": 0.00038,
+    "temperature": [
+      0.055,
+      0.016
+    ],
+    "weights": [
+      0.48,
+      0.6,
+      2.0,
+      0.4,
+      0.38,
+      0.38
+    ],
+    "class_weight": 0.08,
+    "anchor_arm": "a128_z32",
+    "teacher_folds": 4,
+    "teacher_weights": [
+      0.95,
+      2.25
+    ],
+    "route_updates": 550,
+    "route_batch": 36,
+    "route_lr": 0.002,
+    "route_checks": [
+      250,
+      550
+    ],
+    "edge_width": 48,
+    "reuse_penalty": 0.8,
+    "geometry_updates": 600,
+    "geometry_checks": [
+      200,
+      400,
+      600
+    ],
+    "geometry_lr": 0.00078,
+    "teacher_exclude_tasks": [],
+    "prefix_leads": [
+      4,
+      8,
+      12
+    ],
+    "prefix_weight": 1.0,
+    "edge_channels": 8
+  },
+  "study": {
+    "seeds": [
+      26112631,
+      26112632
+    ],
+    "arms": [
+      "a64_z32",
+      "a128_z32",
+      "a128_z64",
+      "a64_z64"
+    ],
+    "width": 48,
+    "anchors_per_slot": 3,
+    "projection_batch": 48,
+    "geometry_batch": 24,
+    "geometry_updates": 600,
+    "geometry_checks": [
+      200,
+      400,
+      600
+    ],
+    "geometry_lr": 0.00078,
+    "geometry_leads": [
+      1,
+      4,
+      8,
+      16
+    ],
+    "latent_loss_weight": 0.14
+  },
+  "arms": [
+    "source",
+    "anchor",
+    "edges"
+  ],
+  "config_sha256": "24b3ad9243a35b23859dfb3d73bb403118996026177a570b1ade2e369f2e8316",
+  "prior_protocol_sha256": "808e586d6dc0a9990a1d36918b499f6edc92176ba3314c1fb43ca767b0e9a43c",
+  "train_protocol_sha256": "11f7b6d00d6e44c85176bc617b41ee2c0e25d06ec1e4824b4fd75226c9c1e05b",
+  "secondary_sha256": "0437cc70dea0f17aa9b71234744e1b82f7589629d55022a7c88db2055dc8c285",
+  "split_sha256": "de270ffe4fc995a2eda0da192bb4b81774ad2bbe5af6a12529f2d02dd97c5678",
+  "code": "7f56715e852bd21bb16dee61ab2900679500255e",
+  "rows": {
+    "train": 14000,
+    "primary": 2262,
+    "secondary": 6981,
+    "preview": 720
+  },
+  "history_ns": 2,
+  "horizon_ns": 16
+}

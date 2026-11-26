@@ -1,0 +1,33 @@
+{
+  "scope": "observed-frame diagnostic",
+  "initial_slope": 120.0,
+  "rows": 1426,
+  "sha256": "62465bff4e6c81c46bf03995dffe3412e653bfcf023d7fd43bec95b750a4769d",
+  "scores": {
+    "source": {
+      "1": {
+        "history_mae": 0.1413179188966751,
+        "current_mae": 0.12456479668617249,
+        "difference_mae": 0.05455635115504265
+      },
+      "6": {
+        "history_mae": 0.06032306328415871,
+        "current_mae": 0.05371979996562004,
+        "difference_mae": 0.055068355053663254
+      }
+    },
+    "before_edge_training": {
+      "1": {
+        "history_mae": 0.052410200238227844,
+        "current_mae": 0.04136406630277634,
+        "difference_mae": 0.03831086680293083
+      },
+      "6": {
+        "history_mae": 0.0799775943160057,
+        "current_mae": 0.07256528735160828,
+        "difference_mae": 0.04603840038180351
+      }
+    }
+  },
+  "seconds": 38.28791758976877
+}

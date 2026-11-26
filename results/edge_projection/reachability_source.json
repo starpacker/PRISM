@@ -1,0 +1,46 @@
+{
+  "scope": "48-domain counterfactual diagnostic for network loss",
+  "arm": "source",
+  "rows": 994,
+  "score_names": [
+    "original",
+    "drift_x1p5",
+    "drift_x2",
+    "upper_envelope",
+    "declared_event",
+    "stratified_event",
+    "realized_given_mode0",
+    "realized_given_mode1",
+    "realized_given_mode2",
+    "realized_given_mode3"
+  ],
+  "probability": [
+    0.006913451943546534,
+    0.4327714145183563,
+    0.6480088829994202,
+    0.672905445098877,
+    0.4814583957195282,
+    0.006886456627398729,
+    0.0037998314946889877,
+    0.010165057145059109,
+    0.018328681588172913,
+    0.005358209367841482
+  ],
+  "brier": [
+    0.15026432688475902,
+    0.23471377395945514,
+    0.41669124869212276,
+    0.4203155865245552,
+    0.2362338827251822,
+    0.14989598666425916
+  ],
+  "observed": 0.15309436000686785,
+  "threshold_in_training_scales": [
+    2.8984622955322266,
+    2.8984622955322266
+  ],
+  "positive_with_at_least_one_reachable_draw": 1.0,
+  "mean_upper_probability_at_positive": 0.7143374085426331,
+  "sha256": "a07f41e81625c74b179c16616377f8386d7345b1a3547702b9cd592786357fa3",
+  "seconds": 17.26226902846247
+}

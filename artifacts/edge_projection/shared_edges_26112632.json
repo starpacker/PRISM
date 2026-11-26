@@ -1,0 +1,21 @@
+{
+  "seed": 26112632,
+  "architecture": {
+    "base_coordinates": 32,
+    "base_atoms": 16,
+    "base_width": 32,
+    "dimension": 32,
+    "geometry_width": 48,
+    "anchors_per_slot": 3,
+    "edge_width": 48,
+    "reuse_penalty": 0.8,
+    "capacity": 32,
+    "projection_batch": 48,
+    "geometry_batch": 24,
+    "evaluation_batch": 64,
+    "edge_channels": 8
+  },
+  "sha256": "27d17ffdee0ea00e5a65cacaa872d46529c64a7aca5a9a5780249e8fd9feefe9",
+  "fit_sha256": "cf0c4088c8435ee732b9fe6d86ff86dec8ccef4993eae91d8232d1e3d5e89ff0",
+  "scope": "development candidate"
+}

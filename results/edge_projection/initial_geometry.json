@@ -1,0 +1,32 @@
+{
+  "scope": "observed-frame diagnostic, not a forecast",
+  "rows": 1426,
+  "sha256": "acd9d18a0df7d3c6e4d0ebc61cec43fd9ce7dadfb3c7a20f948379b4a602b83c",
+  "scores": {
+    "source": {
+      "1": {
+        "history_mae": 0.1413179188966751,
+        "current_mae": 0.12456479668617249,
+        "difference_mae": 0.05455635115504265
+      },
+      "6": {
+        "history_mae": 0.06032306328415871,
+        "current_mae": 0.05371979996562004,
+        "difference_mae": 0.055068355053663254
+      }
+    },
+    "before_edge_training": {
+      "1": {
+        "history_mae": 0.0553329735994339,
+        "current_mae": 0.040916558355093,
+        "difference_mae": 0.03818200156092644
+      },
+      "6": {
+        "history_mae": 0.09486839175224304,
+        "current_mae": 0.08578891307115555,
+        "difference_mae": 0.04914705827832222
+      }
+    }
+  },
+  "seconds": 44.103914556093514
+}
