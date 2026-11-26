@@ -1,0 +1,66 @@
+{
+  "status": "family holdbacks for any transfer claims on the registered event systems",
+  "pool_sha256": "01bd3d12f905131a97310f1247e7535c66e0d0f71f6bb6ead1b00250c90ffdf3",
+  "windows_sha256": "22a818e8c58e9969696f79f71a100724173337af4b0c9440d1aff14462655aab",
+  "search_protocol": {
+    "query_count": 32,
+    "target_count": 240,
+    "min_identity": 0.3,
+    "coverage_each": 0.75,
+    "coverage_mode": 0,
+    "target_db": "phase-five ATLAS static sequences"
+  },
+  "sequence_hits": [
+    {
+      "task_reference": "cypa_wt_apo_2n0t_A_model15_v1",
+      "atlas_system": "2cfe_A",
+      "percent_identity": 70.8,
+      "query_coverage": 0.958,
+      "target_coverage": 0.975,
+      "e_value": 4.665e-74
+    }
+  ],
+  "manual_family_holdbacks": [
+    {
+      "atlas_system": "1qau_A",
+      "task_reference": "ptp1e_pdz2_apo_7qcx_A_model1_v1",
+      "source": "aevum/data/external/reference_inputs/ptp1e_pdz2_candidate_v1/atlas_pdz2_seqsearch.json",
+      "reason": "preexisting PDZ family alignment; conservative holdback despite no current MMseqs hit"
+    }
+  ],
+  "phase4_exposure": {
+    "train": [
+      "2cfe_A"
+    ],
+    "validation": [],
+    "test": []
+  },
+  "withheld_window_rows": [
+    {
+      "system": "2cfe_A",
+      "partition": "train",
+      "replica": 1,
+      "trajectory": "2cfe_A/2cfe_A_prod_R1_fit.xtc"
+    },
+    {
+      "system": "2cfe_A",
+      "partition": "train",
+      "replica": 2,
+      "trajectory": "2cfe_A/2cfe_A_prod_R2_fit.xtc"
+    },
+    {
+      "system": "1qau_A",
+      "partition": "train",
+      "replica": 1,
+      "trajectory": "1qau_A/1qau_A_prod_R1_fit.xtc"
+    },
+    {
+      "system": "1qau_A",
+      "partition": "train",
+      "replica": 2,
+      "trajectory": "1qau_A/1qau_A_prod_R2_fit.xtc"
+    }
+  ],
+  "event_clean_train_proteins": 190,
+  "event_clean_train_trajectories": 380
+}

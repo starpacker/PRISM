@@ -1,0 +1,2452 @@
+{
+  "fit_labels_ready_for_five_tasks": false,
+  "scope": "local data readiness; no model fitting",
+  "fastfolding": [
+    {
+      "directory": "1FME-0-protein",
+      "protein": "1FME",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/1FME-0-protein/1FME-0-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/1FME-0-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 278611,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 557222,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 835833,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1114445,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "1FME-1-protein",
+      "protein": "1FME",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/1FME-1-protein/1FME-1-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/1FME-1-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 127637,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 255275,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 382912,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 510550,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "2F4K-0-protein",
+      "protein": "2F4K",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/2F4K-0-protein/2F4K-0-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/2F4K-0-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 156951,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 313903,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 470855,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 627807,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "2JOF-0-protein",
+      "protein": "2JOF",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/2JOF-0-protein/2JOF-0-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/2JOF-0-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 260975,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 521950,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 782925,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1043900,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "2WAV-0-protein",
+      "protein": "2WAV",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/2WAV-0-protein/2WAV-0-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/2WAV-0-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 340379,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 680759,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1021139,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1361519,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "2WAV-1-protein",
+      "protein": "2WAV",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/2WAV-1-protein/2WAV-1-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/2WAV-1-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 197107,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 394214,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 591321,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 788428,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "A3D-0-protein",
+      "protein": "A3D",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/A3D-0-protein/A3D-0-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/A3D-0-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 433152,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 866305,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1299457,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1732610,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "A3D-1-protein",
+      "protein": "A3D",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/A3D-1-protein/A3D-1-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/A3D-1-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 450659,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 901318,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1351977,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1802637,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "CLN025-0-protein",
+      "protein": "CLN025",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/CLN025-0-protein/CLN025-0-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/CLN025-0-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 133660,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 267321,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 400982,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 534643,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "GTT-0-protein",
+      "protein": "GTT",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/GTT-0-protein/GTT-0-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/GTT-0-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 608121,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1216243,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1824364,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 2432486,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "GTT-1-protein",
+      "protein": "GTT",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/GTT-1-protein/GTT-1-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/GTT-1-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 813506,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1627013,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 2440519,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 3254026,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "NTL9-0-protein",
+      "protein": "NTL9",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/NTL9-0-protein/NTL9-0-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/NTL9-0-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 1390182,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 2780364,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 4170546,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 5560728,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "NTL9-1-protein",
+      "protein": "NTL9",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/NTL9-1-protein/NTL9-1-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/NTL9-1-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 1341419,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 2682838,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 4024257,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 5365677,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "NTL9-2-protein",
+      "protein": "NTL9",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/NTL9-2-protein/NTL9-2-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/NTL9-2-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 486281,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 972563,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1458844,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1945126,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "NTL9-3-protein",
+      "protein": "NTL9",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/NTL9-3-protein/NTL9-3-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/NTL9-3-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 470874,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 941749,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1412624,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1883499,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "NuG2-0-protein",
+      "protein": "NuG2",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/NuG2-0-protein/NuG2-0-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/NuG2-0-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 462287,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 924575,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1386863,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1849151,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "NuG2-1-protein",
+      "protein": "NuG2",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/NuG2-1-protein/NuG2-1-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/NuG2-1-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 553881,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1107762,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 1661643,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 2215525,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "NuG2-2-protein",
+      "protein": "NuG2",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/NuG2-2-protein/NuG2-2-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/NuG2-2-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 211067,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 422134,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 633201,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 844268,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "NuG2-3-protein",
+      "protein": "NuG2",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/NuG2-3-protein/NuG2-3-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/NuG2-3-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 215918,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 431836,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 647754,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 863672,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "PRB-0-protein",
+      "protein": "PRB",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/PRB-0-protein/PRB-0-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/PRB-0-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 130037,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 260075,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 390112,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 520150,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "UVF-0-protein",
+      "protein": "UVF",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/UVF-0-protein/UVF-0-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/UVF-0-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 161426,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 322853,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 484279,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 645706,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "UVF-1-protein",
+      "protein": "UVF",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/UVF-1-protein/UVF-1-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/UVF-1-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 247530,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 495060,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 742590,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 990120,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "lambda-0-protein",
+      "protein": "lambda",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/lambda-0-protein/lambda-0-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/lambda-0-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 201251,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 402503,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 603755,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 805007,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "lambda-1-protein",
+      "protein": "lambda",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/lambda-1-protein/lambda-1-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/lambda-1-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 192352,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 384704,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 577056,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 769409,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "lambda-2-protein",
+      "protein": "lambda",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/lambda-2-protein/lambda-2-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/lambda-2-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 202041,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 404083,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 606125,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 808167,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    },
+    {
+      "directory": "lambda-3-protein",
+      "protein": "lambda",
+      "reference_pdb": "/liuyutian/folddata/FastFolding/lambda-3-protein/lambda-3-protein_ref.pdb",
+      "frame_directory": "/liuyutian/folddata/FastFolding/lambda-3-protein/complex",
+      "file_index_checks": [
+        {
+          "start": 213095,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 426190,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 639285,
+          "endpoint_pdbs_present": true
+        },
+        {
+          "start": 852380,
+          "endpoint_pdbs_present": true
+        }
+      ]
+    }
+  ],
+  "adk": {
+    "coordinate_labels": {
+      "path": "/liuyutian/Aevum/results/reference/adk_anton_equilibrium_dev_v1/coordinates.csv",
+      "sha256": "9a18f1fb25d514079a146f2037427b103f8103ad5c436afcdeef981439902512"
+    },
+    "topology": "/liuyutian/Aevum/data/external/reference_inputs/adk_anton_equilibrium_v1/adk4AKE.psf",
+    "trajectory": "/liuyutian/Aevum/data/external/reference_inputs/adk_anton_equilibrium_v1/1ake_007-nowater-core-dt240ps.dcd",
+    "trajectories": 1,
+    "proteins": 1,
+    "native_dt_ns": 0.24,
+    "elapsed_ns": 1004.64,
+    "role": "development only, one parent",
+    "history_frames": 4,
+    "history_span_ns": 0.72,
+    "horizons": {
+      "4": {
+        "actual_forecast_ns": 4.08,
+        "future_frames": 17,
+        "start_native_frames": [
+          0,
+          21,
+          42,
+          63,
+          84,
+          105,
+          126,
+          147,
+          168,
+          189,
+          210,
+          231,
+          252,
+          273,
+          294,
+          315,
+          336,
+          357,
+          378,
+          399,
+          420,
+          441,
+          462,
+          483,
+          504,
+          525,
+          546,
+          567,
+          588,
+          609,
+          630,
+          651,
+          672,
+          693,
+          714,
+          735,
+          756,
+          777,
+          798,
+          819,
+          840,
+          861,
+          882,
+          903,
+          924,
+          945,
+          966,
+          987,
+          1008,
+          1029,
+          1050,
+          1071,
+          1092,
+          1113,
+          1134,
+          1155,
+          1176,
+          1197,
+          1218,
+          1239,
+          1260,
+          1281,
+          1302,
+          1323,
+          1344,
+          1365,
+          1386,
+          1407,
+          1428,
+          1449,
+          1470,
+          1491,
+          1512,
+          1533,
+          1554,
+          1575,
+          1596,
+          1617,
+          1638,
+          1659,
+          1680,
+          1701,
+          1722,
+          1743,
+          1764,
+          1785,
+          1806,
+          1827,
+          1848,
+          1869,
+          1890,
+          1911,
+          1932,
+          1953,
+          1974,
+          1995,
+          2016,
+          2037,
+          2058,
+          2079,
+          2100,
+          2121,
+          2142,
+          2163,
+          2184,
+          2205,
+          2226,
+          2247,
+          2268,
+          2289,
+          2310,
+          2331,
+          2352,
+          2373,
+          2394,
+          2415,
+          2436,
+          2457,
+          2478,
+          2499,
+          2520,
+          2541,
+          2562,
+          2583,
+          2604,
+          2625,
+          2646,
+          2667,
+          2688,
+          2709,
+          2730,
+          2751,
+          2772,
+          2793,
+          2814,
+          2835,
+          2856,
+          2877,
+          2898,
+          2919,
+          2940,
+          2961,
+          2982,
+          3003,
+          3024,
+          3045,
+          3066,
+          3087,
+          3108,
+          3129,
+          3150,
+          3171,
+          3192,
+          3213,
+          3234,
+          3255,
+          3276,
+          3297,
+          3318,
+          3339,
+          3360,
+          3381,
+          3402,
+          3423,
+          3444,
+          3465,
+          3486,
+          3507,
+          3528,
+          3549,
+          3570,
+          3591,
+          3612,
+          3633,
+          3654,
+          3675,
+          3696,
+          3717,
+          3738,
+          3759,
+          3780,
+          3801,
+          3822,
+          3843,
+          3864,
+          3885,
+          3906,
+          3927,
+          3948,
+          3969,
+          3990,
+          4011,
+          4032,
+          4053,
+          4074,
+          4095,
+          4116,
+          4137,
+          4158
+        ],
+        "events": {
+          "lid_nmp_open_to_closed": {
+            "state_frames": {
+              "I": 125,
+              "B": 1,
+              "A": 4061
+            },
+            "eligible_windows": 189,
+            "hits": 0
+          },
+          "lid_nmp_closed_to_open": {
+            "state_frames": {
+              "I": 125,
+              "A": 1,
+              "B": 4061
+            },
+            "eligible_windows": 0,
+            "hits": 0
+          },
+          "ap5_cleft_opening": {
+            "state_frames": {
+              "A": 66,
+              "I": 1634,
+              "B": 2487
+            },
+            "eligible_windows": 9,
+            "hits": 0
+          }
+        }
+      },
+      "8": {
+        "actual_forecast_ns": 8.16,
+        "future_frames": 34,
+        "start_native_frames": [
+          0,
+          38,
+          76,
+          114,
+          152,
+          190,
+          228,
+          266,
+          304,
+          342,
+          380,
+          418,
+          456,
+          494,
+          532,
+          570,
+          608,
+          646,
+          684,
+          722,
+          760,
+          798,
+          836,
+          874,
+          912,
+          950,
+          988,
+          1026,
+          1064,
+          1102,
+          1140,
+          1178,
+          1216,
+          1254,
+          1292,
+          1330,
+          1368,
+          1406,
+          1444,
+          1482,
+          1520,
+          1558,
+          1596,
+          1634,
+          1672,
+          1710,
+          1748,
+          1786,
+          1824,
+          1862,
+          1900,
+          1938,
+          1976,
+          2014,
+          2052,
+          2090,
+          2128,
+          2166,
+          2204,
+          2242,
+          2280,
+          2318,
+          2356,
+          2394,
+          2432,
+          2470,
+          2508,
+          2546,
+          2584,
+          2622,
+          2660,
+          2698,
+          2736,
+          2774,
+          2812,
+          2850,
+          2888,
+          2926,
+          2964,
+          3002,
+          3040,
+          3078,
+          3116,
+          3154,
+          3192,
+          3230,
+          3268,
+          3306,
+          3344,
+          3382,
+          3420,
+          3458,
+          3496,
+          3534,
+          3572,
+          3610,
+          3648,
+          3686,
+          3724,
+          3762,
+          3800,
+          3838,
+          3876,
+          3914,
+          3952,
+          3990,
+          4028,
+          4066,
+          4104,
+          4142
+        ],
+        "events": {
+          "lid_nmp_open_to_closed": {
+            "state_frames": {
+              "I": 125,
+              "B": 1,
+              "A": 4061
+            },
+            "eligible_windows": 108,
+            "hits": 0
+          },
+          "lid_nmp_closed_to_open": {
+            "state_frames": {
+              "I": 125,
+              "A": 1,
+              "B": 4061
+            },
+            "eligible_windows": 0,
+            "hits": 0
+          },
+          "ap5_cleft_opening": {
+            "state_frames": {
+              "A": 66,
+              "I": 1634,
+              "B": 2487
+            },
+            "eligible_windows": 2,
+            "hits": 1
+          }
+        }
+      },
+      "16": {
+        "actual_forecast_ns": 16.08,
+        "future_frames": 67,
+        "start_native_frames": [
+          0,
+          71,
+          142,
+          213,
+          284,
+          355,
+          426,
+          497,
+          568,
+          639,
+          710,
+          781,
+          852,
+          923,
+          994,
+          1065,
+          1136,
+          1207,
+          1278,
+          1349,
+          1420,
+          1491,
+          1562,
+          1633,
+          1704,
+          1775,
+          1846,
+          1917,
+          1988,
+          2059,
+          2130,
+          2201,
+          2272,
+          2343,
+          2414,
+          2485,
+          2556,
+          2627,
+          2698,
+          2769,
+          2840,
+          2911,
+          2982,
+          3053,
+          3124,
+          3195,
+          3266,
+          3337,
+          3408,
+          3479,
+          3550,
+          3621,
+          3692,
+          3763,
+          3834,
+          3905,
+          3976,
+          4047
+        ],
+        "events": {
+          "lid_nmp_open_to_closed": {
+            "state_frames": {
+              "I": 125,
+              "B": 1,
+              "A": 4061
+            },
+            "eligible_windows": 53,
+            "hits": 0
+          },
+          "lid_nmp_closed_to_open": {
+            "state_frames": {
+              "I": 125,
+              "A": 1,
+              "B": 4061
+            },
+            "eligible_windows": 0,
+            "hits": 0
+          },
+          "ap5_cleft_opening": {
+            "state_frames": {
+              "A": 66,
+              "I": 1634,
+              "B": 2487
+            },
+            "eligible_windows": 3,
+            "hits": 2
+          }
+        }
+      },
+      "32": {
+        "actual_forecast_ns": 32.16,
+        "future_frames": 134,
+        "start_native_frames": [
+          0,
+          138,
+          276,
+          414,
+          552,
+          690,
+          828,
+          966,
+          1104,
+          1242,
+          1380,
+          1518,
+          1656,
+          1794,
+          1932,
+          2070,
+          2208,
+          2346,
+          2484,
+          2622,
+          2760,
+          2898,
+          3036,
+          3174,
+          3312,
+          3450,
+          3588,
+          3726,
+          3864,
+          4002
+        ],
+        "events": {
+          "lid_nmp_open_to_closed": {
+            "state_frames": {
+              "I": 125,
+              "B": 1,
+              "A": 4061
+            },
+            "eligible_windows": 29,
+            "hits": 0
+          },
+          "lid_nmp_closed_to_open": {
+            "state_frames": {
+              "I": 125,
+              "A": 1,
+              "B": 4061
+            },
+            "eligible_windows": 0,
+            "hits": 0
+          },
+          "ap5_cleft_opening": {
+            "state_frames": {
+              "A": 66,
+              "I": 1634,
+              "B": 2487
+            },
+            "eligible_windows": 1,
+            "hits": 1
+          }
+        }
+      },
+      "64": {
+        "actual_forecast_ns": 64.08,
+        "future_frames": 267,
+        "start_native_frames": [
+          0,
+          271,
+          542,
+          813,
+          1084,
+          1355,
+          1626,
+          1897,
+          2168,
+          2439,
+          2710,
+          2981,
+          3252,
+          3523,
+          3794
+        ],
+        "events": {
+          "lid_nmp_open_to_closed": {
+            "state_frames": {
+              "I": 125,
+              "B": 1,
+              "A": 4061
+            },
+            "eligible_windows": 14,
+            "hits": 0
+          },
+          "lid_nmp_closed_to_open": {
+            "state_frames": {
+              "I": 125,
+              "A": 1,
+              "B": 4061
+            },
+            "eligible_windows": 0,
+            "hits": 0
+          },
+          "ap5_cleft_opening": {
+            "state_frames": {
+              "A": 66,
+              "I": 1634,
+              "B": 2487
+            },
+            "eligible_windows": 1,
+            "hits": 1
+          }
+        }
+      },
+      "100": {
+        "actual_forecast_ns": 100.08,
+        "future_frames": 417,
+        "start_native_frames": [
+          0,
+          421,
+          842,
+          1263,
+          1684,
+          2105,
+          2526,
+          2947,
+          3368
+        ],
+        "events": {
+          "lid_nmp_open_to_closed": {
+            "state_frames": {
+              "I": 125,
+              "B": 1,
+              "A": 4061
+            },
+            "eligible_windows": 8,
+            "hits": 0
+          },
+          "lid_nmp_closed_to_open": {
+            "state_frames": {
+              "I": 125,
+              "A": 1,
+              "B": 4061
+            },
+            "eligible_windows": 0,
+            "hits": 0
+          },
+          "ap5_cleft_opening": {
+            "state_frames": {
+              "A": 66,
+              "I": 1634,
+              "B": 2487
+            },
+            "eligible_windows": 1,
+            "hits": 1
+          }
+        }
+      }
+    }
+  },
+  "ubiquitin": {
+    "protein_count": 1,
+    "xtc_branches": [
+      {
+        "trajectory": "/liuyutian/Aevum/data/reference/ubq_type_ii_matched_md_pilot_v1/x0_f9af6fe77a05998c6d2b__seed6401/trajectory.xtc",
+        "start_id": "x0_f9af6fe77a05998c6d2b",
+        "last_time_ns": 70.0,
+        "frozen_prefix_ns": 70,
+        "native_dt_ns": 0.1,
+        "local_state_frames": {
+          "A": 653,
+          "I": 48
+        },
+        "local_only": {
+          "4": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "8": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "12": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "16": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "20": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "32": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "50": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "100": {
+            "complete": false,
+            "eligible": true,
+            "hit": false
+          }
+        }
+      },
+      {
+        "trajectory": "/liuyutian/Aevum/data/reference/ubq_type_ii_matched_md_pilot_v1/x0_f9af6fe77a05998c6d2b__seed6402/trajectory.xtc",
+        "start_id": "x0_f9af6fe77a05998c6d2b",
+        "last_time_ns": 85.0,
+        "frozen_prefix_ns": 85,
+        "native_dt_ns": 0.1,
+        "local_state_frames": {
+          "A": 784,
+          "I": 67
+        },
+        "local_only": {
+          "4": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "8": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "12": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "16": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "20": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "32": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "50": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "100": {
+            "complete": false,
+            "eligible": true,
+            "hit": false
+          }
+        }
+      },
+      {
+        "trajectory": "/liuyutian/Aevum/data/reference/ubq_nmr_selection_matched_dev_v1/x0_50a0703e0a1e6bd74596__seed6811/trajectory.xtc",
+        "start_id": "x0_50a0703e0a1e6bd74596",
+        "last_time_ns": 10.0,
+        "frozen_prefix_ns": 10,
+        "native_dt_ns": 0.1,
+        "local_state_frames": {
+          "A": 91,
+          "I": 10
+        },
+        "local_only": {
+          "4": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "8": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "12": {
+            "complete": false,
+            "eligible": true,
+            "hit": false
+          },
+          "16": {
+            "complete": false,
+            "eligible": true,
+            "hit": false
+          },
+          "20": {
+            "complete": false,
+            "eligible": true,
+            "hit": false
+          },
+          "32": {
+            "complete": false,
+            "eligible": true,
+            "hit": false
+          },
+          "50": {
+            "complete": false,
+            "eligible": true,
+            "hit": false
+          },
+          "100": {
+            "complete": false,
+            "eligible": true,
+            "hit": false
+          }
+        }
+      },
+      {
+        "trajectory": "/liuyutian/Aevum/data/reference/ubq_nmr_selection_matched_dev_v1/x0_50a0703e0a1e6bd74596__seed6812/trajectory.xtc",
+        "start_id": "x0_50a0703e0a1e6bd74596",
+        "last_time_ns": 12.0,
+        "frozen_prefix_ns": 12,
+        "native_dt_ns": 0.1,
+        "local_state_frames": {
+          "A": 117,
+          "I": 4
+        },
+        "local_only": {
+          "4": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "8": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "12": {
+            "complete": false,
+            "eligible": true,
+            "hit": false
+          },
+          "16": {
+            "complete": false,
+            "eligible": true,
+            "hit": false
+          },
+          "20": {
+            "complete": false,
+            "eligible": true,
+            "hit": false
+          },
+          "32": {
+            "complete": false,
+            "eligible": true,
+            "hit": false
+          },
+          "50": {
+            "complete": false,
+            "eligible": true,
+            "hit": false
+          },
+          "100": {
+            "complete": false,
+            "eligible": true,
+            "hit": false
+          }
+        }
+      },
+      {
+        "trajectory": "/liuyutian/Aevum/data/reference/ubq_nmr_selection_matched_dev_v1/x0_aff2296dd269cb5bd7a0__seed6821/trajectory.xtc",
+        "start_id": "x0_aff2296dd269cb5bd7a0",
+        "last_time_ns": 50.0,
+        "frozen_prefix_ns": 50,
+        "native_dt_ns": 0.1,
+        "local_state_frames": {
+          "A": 1,
+          "B": 499,
+          "I": 1
+        },
+        "local_only": {
+          "4": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "8": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "12": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "16": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "20": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "32": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "50": {
+            "complete": false,
+            "eligible": false,
+            "hit": false
+          },
+          "100": {
+            "complete": false,
+            "eligible": false,
+            "hit": false
+          }
+        }
+      },
+      {
+        "trajectory": "/liuyutian/Aevum/data/reference/ubq_nmr_selection_matched_dev_v1/x0_aff2296dd269cb5bd7a0__seed6822/trajectory.xtc",
+        "start_id": "x0_aff2296dd269cb5bd7a0",
+        "last_time_ns": 50.0,
+        "frozen_prefix_ns": 50,
+        "native_dt_ns": 0.1,
+        "local_state_frames": {
+          "A": 464,
+          "I": 37
+        },
+        "local_only": {
+          "4": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "8": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "12": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "16": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "20": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "32": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "50": {
+            "complete": false,
+            "eligible": true,
+            "hit": false
+          },
+          "100": {
+            "complete": false,
+            "eligible": true,
+            "hit": false
+          }
+        }
+      }
+    ],
+    "external_parent_record": {
+      "path": "/liuyutian/Aevum/results/reference/ubq_uq_1d3z_rep3_full_turn_dev_v2/analysis.json",
+      "sha256": "459011cf2626b967c47729dbed7c091780e1c319dba4c67084dda2070d39b984"
+    },
+    "development_local_proxy": {
+      "path": "/liuyutian/Aevum/systems/ubq_wt_apo_1ubq_A_v1/events/asp52_gly53_ii_to_i.yaml",
+      "sha256": "f7d3cf9d419e142fc22978bb932c8f92a1d5ec42ba259afd7042e179344cca04"
+    },
+    "remote_coupled_label": "not defined"
+  },
+  "other_reference": {
+    "cln025": [
+      {
+        "trajectory": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6501/trajectory.xtc",
+        "last_time_ns": 20.0,
+        "events": {
+          "hairpin_folding": {
+            "states": {
+              "B": 1891,
+              "I": 110
+            },
+            "definition": {
+              "path": "/liuyutian/Aevum/systems/cln025_apo_5awl_A_v1/events/hairpin_folding.yaml",
+              "sha256": "d359714ac3acf3b0ddd9f10f038d93c5cc1727c9c87679bec85516504e3cd3af"
+            },
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "hairpin_unfolding": {
+            "states": {
+              "A": 1891,
+              "I": 110
+            },
+            "definition": {
+              "path": "/liuyutian/Aevum/systems/cln025_apo_5awl_A_v1/events/hairpin_unfolding.yaml",
+              "sha256": "08c1053f9d793a68677614c64efb2559088e726c65c71349561b80836a108e08"
+            },
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          }
+        }
+      },
+      {
+        "trajectory": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6502/trajectory.xtc",
+        "last_time_ns": 20.0,
+        "events": {
+          "hairpin_folding": {
+            "states": {
+              "B": 1999,
+              "I": 2
+            },
+            "definition": {
+              "path": "/liuyutian/Aevum/systems/cln025_apo_5awl_A_v1/events/hairpin_folding.yaml",
+              "sha256": "d359714ac3acf3b0ddd9f10f038d93c5cc1727c9c87679bec85516504e3cd3af"
+            },
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "hairpin_unfolding": {
+            "states": {
+              "A": 1999,
+              "I": 2
+            },
+            "definition": {
+              "path": "/liuyutian/Aevum/systems/cln025_apo_5awl_A_v1/events/hairpin_unfolding.yaml",
+              "sha256": "08c1053f9d793a68677614c64efb2559088e726c65c71349561b80836a108e08"
+            },
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          }
+        }
+      }
+    ],
+    "pdz2": [
+      {
+        "trajectory": "/liuyutian/Aevum/data/reference/ptp1e_pdz2_matched_candidate_v1/x0_53b8245effc161e80820__seed6701/trajectory.xtc",
+        "last_time_ns": 20.0,
+        "events": {
+          "groove_compact_to_open": {
+            "states": {
+              "A": 1,
+              "B": 51,
+              "I": 149
+            },
+            "definition": {
+              "path": "/liuyutian/Aevum/systems/ptp1e_pdz2_apo_7qcx_A_model1_v1/events/groove_compact_to_open.yaml",
+              "sha256": "5125de05e6a904cc775be24a69955bbd6c9e02ac8ddbcccb3f5434075af8c395"
+            },
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          }
+        }
+      },
+      {
+        "trajectory": "/liuyutian/Aevum/data/reference/ptp1e_pdz2_matched_candidate_v1/x0_53b8245effc161e80820__seed6702/trajectory.xtc",
+        "last_time_ns": 20.0,
+        "events": {
+          "groove_compact_to_open": {
+            "states": {
+              "A": 1,
+              "B": 74,
+              "I": 126
+            },
+            "definition": {
+              "path": "/liuyutian/Aevum/systems/ptp1e_pdz2_apo_7qcx_A_model1_v1/events/groove_compact_to_open.yaml",
+              "sha256": "5125de05e6a904cc775be24a69955bbd6c9e02ac8ddbcccb3f5434075af8c395"
+            },
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          }
+        }
+      }
+    ],
+    "cypa": {
+      "source": {
+        "path": "/liuyutian/Aevum/results/reference/cypa_V1_V2_verified_v1/branches.csv",
+        "sha256": "3b0f1ec55d763f85e0f72ff769f73a47467185c6b80c715bb3e106ec721bb7cc"
+      },
+      "matched_prehistory": {
+        "path": "/liuyutian/Aevum/data/reference/cypa_history_inputs_dev_v1/inputs.json",
+        "sha256": "e7618e3588dcaf6edd58b9ee0a5cc0913dcf4c24085da614fceccf296707695e"
+      },
+      "branches": [
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V1/x0_07d7897216c4de371122__seed4005",
+          "start_id": "x0_07d7897216c4de371122",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V1/x0_07d7897216c4de371122__seed4006",
+          "start_id": "x0_07d7897216c4de371122",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V1/x0_3333a8ba23ee3be1a53b__seed4007",
+          "start_id": "x0_3333a8ba23ee3be1a53b",
+          "observed_ns": 5.0,
+          "status_5ns": "hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V1/x0_3333a8ba23ee3be1a53b__seed4008",
+          "start_id": "x0_3333a8ba23ee3be1a53b",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V1/x0_9a6c330614acb186ca55__seed4001",
+          "start_id": "x0_9a6c330614acb186ca55",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V1/x0_9a6c330614acb186ca55__seed4002",
+          "start_id": "x0_9a6c330614acb186ca55",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V1/x0_b8a775805742531bf256__seed4003",
+          "start_id": "x0_b8a775805742531bf256",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V1/x0_b8a775805742531bf256__seed4004",
+          "start_id": "x0_b8a775805742531bf256",
+          "observed_ns": 5.0,
+          "status_5ns": "hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_07d7897216c4de371122__seed5001",
+          "start_id": "x0_07d7897216c4de371122",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_07d7897216c4de371122__seed5002",
+          "start_id": "x0_07d7897216c4de371122",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_07d7897216c4de371122__seed5003",
+          "start_id": "x0_07d7897216c4de371122",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_07d7897216c4de371122__seed5004",
+          "start_id": "x0_07d7897216c4de371122",
+          "observed_ns": 5.0,
+          "status_5ns": "hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_07d7897216c4de371122__seed5005",
+          "start_id": "x0_07d7897216c4de371122",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_07d7897216c4de371122__seed5006",
+          "start_id": "x0_07d7897216c4de371122",
+          "observed_ns": 5.0,
+          "status_5ns": "hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_3333a8ba23ee3be1a53b__seed5101",
+          "start_id": "x0_3333a8ba23ee3be1a53b",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_3333a8ba23ee3be1a53b__seed5102",
+          "start_id": "x0_3333a8ba23ee3be1a53b",
+          "observed_ns": 5.0,
+          "status_5ns": "hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_3333a8ba23ee3be1a53b__seed5103",
+          "start_id": "x0_3333a8ba23ee3be1a53b",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_3333a8ba23ee3be1a53b__seed5104",
+          "start_id": "x0_3333a8ba23ee3be1a53b",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_3333a8ba23ee3be1a53b__seed5105",
+          "start_id": "x0_3333a8ba23ee3be1a53b",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_3333a8ba23ee3be1a53b__seed5106",
+          "start_id": "x0_3333a8ba23ee3be1a53b",
+          "observed_ns": 5.0,
+          "status_5ns": "hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_9a6c330614acb186ca55__seed5201",
+          "start_id": "x0_9a6c330614acb186ca55",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_9a6c330614acb186ca55__seed5202",
+          "start_id": "x0_9a6c330614acb186ca55",
+          "observed_ns": 5.0,
+          "status_5ns": "hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_9a6c330614acb186ca55__seed5203",
+          "start_id": "x0_9a6c330614acb186ca55",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_9a6c330614acb186ca55__seed5204",
+          "start_id": "x0_9a6c330614acb186ca55",
+          "observed_ns": 5.0,
+          "status_5ns": "hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_9a6c330614acb186ca55__seed5205",
+          "start_id": "x0_9a6c330614acb186ca55",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_9a6c330614acb186ca55__seed5206",
+          "start_id": "x0_9a6c330614acb186ca55",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_b8a775805742531bf256__seed5301",
+          "start_id": "x0_b8a775805742531bf256",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_b8a775805742531bf256__seed5302",
+          "start_id": "x0_b8a775805742531bf256",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_b8a775805742531bf256__seed5303",
+          "start_id": "x0_b8a775805742531bf256",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_b8a775805742531bf256__seed5304",
+          "start_id": "x0_b8a775805742531bf256",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_b8a775805742531bf256__seed5305",
+          "start_id": "x0_b8a775805742531bf256",
+          "observed_ns": 5.0,
+          "status_5ns": "no_hit"
+        },
+        {
+          "trajectory_root": "/liuyutian/Aevum/data/reference/cypa_V2/x0_b8a775805742531bf256__seed5306",
+          "start_id": "x0_b8a775805742531bf256",
+          "observed_ns": 5.0,
+          "status_5ns": "hit"
+        }
+      ]
+    }
+  },
+  "fip35": {
+    "timing": "provisional 0.2 ns per consecutive filename index; original archive mapping unverified",
+    "protein_count": 1,
+    "history_frames": 4,
+    "future_frames": 80,
+    "runs": [
+      {
+        "directory": "/liuyutian/folddata/AtomicLevelCharacterization/ww_1-protein/complex",
+        "windows": [
+          {
+            "start_filename_index": 6720,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 34104,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 56868,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 77280,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 94920,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 103824,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 111468,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 114240,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 132216,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 154728,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 198996,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 223776,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 227724,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 233268,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 250152,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 267540,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 290892,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 291144,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 300048,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 338856,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 363132,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 368172,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 385728,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 446880,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          }
+        ]
+      },
+      {
+        "directory": "/liuyutian/folddata/AtomicLevelCharacterization/ww_2-protein/complex",
+        "windows": [
+          {
+            "start_filename_index": 2520,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 19320,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 32928,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 43764,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 70392,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 89124,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 162372,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 177576,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 180012,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 244272,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 261912,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 269304,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 275772,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 302904,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 308280,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 309036,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 323652,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 337596,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 349860,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 362292,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 398076,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 413196,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 450156,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 457212,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          }
+        ]
+      },
+      {
+        "directory": "/liuyutian/folddata/AtomicLevelCharacterization/ww_3-protein/complex",
+        "windows": [
+          {
+            "start_filename_index": 7476,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 16380,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 25368,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 34776,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 36288,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 42168,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 53508,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 81900,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 84588,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 92736,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 97272,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 113400,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 141708,
+            "complete": true,
+            "eligible": true,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 159096,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 164472,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 182364,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 205044,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 217728,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 225120,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 230748,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 251748,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 257796,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 261744,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          },
+          {
+            "start_filename_index": 284844,
+            "complete": true,
+            "eligible": false,
+            "route_1_observed": false,
+            "route_2_observed": false
+          }
+        ]
+      }
+    ]
+  }
+}
