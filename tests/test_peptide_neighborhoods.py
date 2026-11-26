@@ -68,3 +68,18 @@ def test_runtime_restores_the_shared_peptide_selector_and_geometry():
     assert copy.selector.use_groups
     assert torch.equal(copy.geometry.active, shape)
     assert torch.equal(copy.selector.rank[0].weight, selector.rank[0].weight)
+
+
+def test_swap_restores_original_roles_on_acquired_indices_only():
+    from types import SimpleNamespace
+    import numpy as np
+
+    from scripts.audit_peptide_information import apply_original_roles
+
+    query = SimpleNamespace(mask=np.array([0, 1, 2]))
+    rows = [(None, query, 2, 0.)] * 2
+    with torch.inference_mode():
+        data = SimpleNamespace(index=torch.tensor([[[2, 1]], [[1, 2]]]),
+                               role=torch.zeros(2, 1, 2, dtype=torch.long))
+    apply_original_roles(data, rows, ("other", None), "cpu")
+    assert data.role.tolist() == [[[2, 1]], [[0, 0]]]

@@ -127,7 +127,9 @@ def apply_original_roles(data, original, donor, device):
     indices = data.index[changed].cpu().numpy()
     roles = np.stack([original[i][1].mask[np.maximum(ids, 0)]
                       for i, ids in zip(changed, indices, strict=True)])
-    data.role[changed] = torch.as_tensor(roles, dtype=torch.long, device=device)
+    restored = data.role.clone()
+    restored[changed] = torch.as_tensor(roles, dtype=torch.long, device=device)
+    data.role = restored
 
 
 def interventions(protocol, reg, rows):
