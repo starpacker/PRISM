@@ -40,3 +40,21 @@ def test_gle_computes_stable_recurrent_memory():
     a, scale = model.rollout(state, ctx, 5)
     assert a.shape == scale.shape == (3, 5, 3, 2)
     assert torch.isfinite(a).all() and (scale > 0).all()
+
+
+def test_dsl_event_requires_contiguous_strict_crossing_and_keeps_censoring():
+    task = Task.parse({"op": "distance", "atoms": [0, 1], "steps": 5, "threshold": 0.8, "dwell": 2})
+    assert task.event(np.array([[0.9, 0.8, 0.9, 0.9, 0.1], [0.9, 0.8, 0.9, 0.7, 0.9]])).tolist() == [2, -1]
+    with pytest.raises(ValueError):
+        Task.parse(task.to_dict(), n_atoms=1)
+
+
+def test_cohort_obeys_frozen_clusters_and_exclusions():
+    from prism.learned_data import split_cohort
+
+    rows = [{"dataset": "ATLAS", "system": str(i), "split": fold,
+             "cluster": cluster, "n_residues": 70} for i, (fold, cluster) in enumerate(
+                 [("train", "old"), ("train", "A"), ("test", "A"), ("test", "B")])]
+    result = split_cohort(rows, {"old"}, {"train": 1, "test": 1}, 34)
+    assert result["train"][0]["cluster"] == "A"
+    assert result["test"][0]["cluster"] == "B"
