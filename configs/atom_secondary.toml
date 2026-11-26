@@ -1,0 +1,20 @@
+version = 1
+seed = 26112643
+horizon = 16
+dwell = 3
+threshold = 0.25
+classes = ["A_first","B_first","tie","neither"]
+modes = ["aligned","universal","wide"]
+frozen_model_seeds = [26112631,26112632]
+features_draws = 8
+max_train_per_endpoint = 5000
+train_origin_stride = 4
+eval_starts = [2,36,68]
+fit_iterations = 60
+max_leaf_nodes = 9
+l2_regularization = 2.0
+secondary_e3 = "Four-class unscaled categorical Brier. At least 3 future samples confirm loss. A/B/tie observed before right censoring are usable; unknown class is tallied separately."
+secondary_e4 = "Recovery confirmation time is the third consecutive future frame below 0.25 loss. Eligibility requires current loss >=0.25. Estimate discrete hazard on known at-risk person-time and report train-only reverse-KM IPCW Brier at 1..16 ns and their unweighted mean."
+input = "Four four-frame means of generated latent positions, averaged across eight draws, with static temperature, decision time, operand sizes and reference H/E classes. No observed task-label history in latent heads. Observable control sees three task histories and shared static inputs."
+fit = "No backbone retraining. For each endpoint, cycle through shuffled proteins and draw one random eligible query-window per protein each round until the cap. No outcome-based oversampling. HistGradientBoosting, no early stopping; shared hyperparameters for all heads. Training frequencies and pooled discrete hazard form the prior."
+uncertainty = "Average scores across seeds, then matched cases within protein then within sequence cluster. Paired 10000-draw percentile bootstrap; single cluster has no interval. Controls are prior, observable-history, universal and wide."
