@@ -47,7 +47,9 @@ def export(seed, cfg, study, device):
     architecture=dict(base_coordinates=base["coordinates"],base_atoms=base["atoms_per_slot"],
         base_width=base["width"],dimension=source.dynamics.dimension,geometry_width=study["width"],
         anchors_per_slot=study["anchors_per_slot"],edge_width=cfg["edge_width"],
-        reuse_penalty=cfg["reuse_penalty"],capacity=source.capacity)
+        reuse_penalty=cfg["reuse_penalty"],capacity=source.capacity,
+        projection_batch=study["projection_batch"],geometry_batch=study["geometry_batch"],
+        evaluation_batch=cfg["evaluation_batch"])
     path=RUN/f"shared_relations_{seed}.pt"
     torch.save(dict(model=source.state_dict(),architecture=architecture,stats=fitting["stats"]),path)
     ex.save(path.with_suffix(".json"),dict(seed=seed,sha256=ex.sha(path),architecture=architecture,
@@ -71,7 +73,8 @@ def main():
         bundle=export(seed,cfg,study,device)
         rebuilt,stats=restore_bundle(bundle,device)
         old=read(RESULT/f"secondary_relations_{seed}.jsonl.gz")
-        encoding,_=project_development(rebuilt,cases,device,study["projection_batch"])
+        encoding,_=project_development(rebuilt,cases,device,study["projection_batch"],
+                                        geometry_batch=study["geometry_batch"])
         path=RESULT/f"bundle_replay_{seed}.jsonl.gz"
         evaluate(rebuilt.dynamics,encoding,cases,stats,seed,cfg,path)
         replay=read(path)

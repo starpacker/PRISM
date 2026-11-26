@@ -143,7 +143,7 @@ class SparseAnchorForecaster(nn.Module):
         self.register_buffer("latent_scale", scale)
         self.capacity = capacity
 
-    def project(self, xyz, elem, resid, role, task, reference, names):
+    def project(self, xyz, elem, resid, role, task, reference, names, *, geometry_batch=None):
         if xyz.ndim != 4 or xyz.shape[1] != 3 or xyz.shape[-1] != 3:
             raise ValueError("Expected exactly three observed xyz frames")
         role = canonical_roles(role, task)
@@ -151,13 +151,20 @@ class SparseAnchorForecaster(nn.Module):
         safe = index.clamp_min(0)
         b = torch.arange(len(elem), device=elem.device)[:, None, None]
         exact = xyz.transpose(1, 2)[b, safe].permute(0, 3, 1, 2, 4)
-        z = self.geometry(exact, reference[b, safe], elem[b, safe], names[b, safe],
-                          resid[b, safe], role[b, safe], index, task)
-        return standardized_state(self.geometry.read(z, task), z[..., 2:],
-                                  self.latent_mean, self.latent_scale), index
+        geometry_inputs = (exact,reference[b,safe],elem[b,safe],names[b,safe],
+                           resid[b,safe],role[b,safe],index,task)
+        width = len(xyz) if geometry_batch is None else geometry_batch
+        states = []
+        for offset in range(0,len(xyz),width):
+            geometry = tuple(value[offset:offset+width] for value in geometry_inputs)
+            z = self.geometry(*geometry)
+            states.append(standardized_state(self.geometry.read(z,geometry[-1]),z[...,2:],
+                                             self.latent_mean,self.latent_scale))
+        return torch.cat(states),index
 
     def forward(self, xyz, elem, resid, role, task, temp, *, reference, names, origin,
-                steps=16, draws=1, noise=None, regime=None):
-        history, support = self.project(xyz, elem, resid, role, task, reference, names)
+                steps=16, draws=1, noise=None, regime=None, geometry_batch=None):
+        history, support = self.project(xyz,elem,resid,role,task,reference,names,
+                                        geometry_batch=geometry_batch)
         path = self.dynamics(history, task, temp, steps, draws, noise=noise, regime=regime, origin=origin)
         return history, support, path

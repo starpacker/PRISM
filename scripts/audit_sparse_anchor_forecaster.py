@@ -42,13 +42,14 @@ def from_saved(arm, seed, device):
 
 
 @torch.inference_mode()
-def project_development(model, rows, device, batch):
+def project_development(model, rows, device, batch, *, geometry_batch=None):
     parts = []
     indices = []
     for start in range(0, len(rows), batch):
         cases = rows[start:start + batch]
         xyz, elem, resid, role, task, temp = ex.batch(cases, device)
-        z, index = model.project(xyz, elem, resid, role, task, **extras(cases, device))
+        z, index = model.project(xyz,elem,resid,role,task,geometry_batch=geometry_batch,
+                                 **extras(cases,device))
         indices.append(index)
         parts.append(Encoded(z, task, temp, torch.tensor([r[2] for r in cases], device=device, dtype=temp.dtype),
                              state_truth(cases, (0, *ALL), device)))

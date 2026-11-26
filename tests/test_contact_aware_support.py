@@ -45,3 +45,27 @@ def test_edge_packing_retains_both_ends_and_falls_back_when_gate_is_off():
     assert set(packed[0,1,:2].tolist())=={9,10}
     torch.testing.assert_close(packed[1],base[1])
     assert len(set(packed[0,0].tolist()))==4
+
+
+def test_sparse_project_can_keep_routing_batch_and_encode_in_registered_chunks():
+    from prism.regime_rollout import RegimeRollout
+    from prism.relational_rollout import RelationalProjection
+    from prism.sparse_anchors import AnchorGeometry, SparseAnchorForecaster
+
+    g=torch.Generator().manual_seed(89)
+    xyz=torch.rand(3,3,8,3,generator=g)
+    elem=torch.ones(3,8,dtype=torch.long)
+    resid=torch.arange(8).expand_as(elem)
+    role=torch.ones_like(elem)
+    task=torch.tensor([1,3,6])
+    ref=xyz[:,0]
+    model=SparseAnchorForecaster(RelationalProjection(8,2),AnchorGeometry(8),
+        RegimeRollout(8),torch.zeros(6),torch.ones(6),2).eval()
+    calls=[]
+    hook=model.geometry.register_forward_pre_hook(lambda module,args: calls.append(len(args[0])))
+    z,idx=model.project(xyz,elem,resid,role,task,ref,elem,geometry_batch=2)
+    hook.remove()
+    assert calls==[2,1]
+    full,whole=model.project(xyz,elem,resid,role,task,ref,elem)
+    torch.testing.assert_close(idx,whole)
+    torch.testing.assert_close(z,full)
