@@ -4,6 +4,7 @@ import argparse
 from collections import defaultdict
 import gzip
 import json
+import math
 import time
 
 import numpy as np
@@ -33,7 +34,10 @@ def metrics(model,stats,rows,protocol,device):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--fitted",action="store_true")
+    parser.add_argument("--slope",type=float)
     args=parser.parse_args()
+    if args.slope is not None and (args.fitted or not 5.<=args.slope<=200.):
+        parser.error("Slope is only available for initialization in the range 5–200")
     started=time.monotonic()
     protocol=json.loads((RUN/"protocol.json").read_text())
     if ex.sha(REGISTRY)!=protocol["secondary_sha256"]:
@@ -43,6 +47,8 @@ def main():
     torch.set_num_threads(1)
     device="cuda:0"
     dest=RESULT/("fitted_geometry" if args.fitted else "initial_geometry")
+    if args.slope is not None:
+        dest=dest.with_name(f"{dest.name}_slope{args.slope:g}")
     raw=dest.with_suffix(".jsonl.gz")
     groups=defaultdict(lambda:defaultdict(lambda:defaultdict(list)))
     names=("history_mae","current_mae","difference_mae")
@@ -58,6 +64,9 @@ def main():
                 active=parent.selector.gate(parent.selector.base.prompt(task)).detach().squeeze(-1)>0.
                 parent.geometry=SelectedEdgeGeometry(parent.geometry,active,stats,parent.latent_mean,
                     parent.latent_scale,protocol["cfg"]["edge_channels"]).to(device).eval()
+                if args.slope is not None:
+                    with torch.no_grad():
+                        parent.geometry.log_slope.fill_(math.log(args.slope))
                 measurements["before_edge_training"]=metrics(parent,stats,rows,protocol,device)
             for arm,value in measurements.items():
                 for (tr,q,t,_),metric in zip(rows,value,strict=True):
@@ -69,7 +78,7 @@ def main():
                               for q in CONTACT_TASKS]) for a,m in measurements.items()],flush=True)
     out={arm:{q:dict(zip(names,np.mean([np.mean(v,axis=0) for v in ps.values()],axis=0).tolist(),strict=True))
               for q,ps in by_task.items()} for arm,by_task in groups.items()}
-    ex.save(dest.with_suffix(".json"),dict(scope="observed-frame diagnostic, not a forecast",
+    ex.save(dest.with_suffix(".json"),dict(scope="observed-frame diagnostic",initial_slope=args.slope,
         rows=len(rows),sha256=ex.sha(raw),scores=out,seconds=time.monotonic()-started))
 
 
