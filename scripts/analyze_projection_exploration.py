@@ -1,4 +1,5 @@
 """Pair projection comparisons across seeds and resample by held-out protein."""
+import argparse
 from collections import Counter, defaultdict
 import json
 from pathlib import Path
@@ -8,7 +9,7 @@ import numpy as np
 from prism.instability_data import TASKS
 from scripts.analyze_mdcath_instability import paired
 from scripts.audit_data import dump
-from scripts.train_projection_exploration import ARMS, experiment
+from scripts.train_projection_exploration import ARMS, PREDICTIVE_ARMS, experiment
 
 
 def selection_metrics(rows):
@@ -39,7 +40,7 @@ def selection_metrics(rows):
     return report
 
 
-def scores(rows,seeds):
+def scores(rows,seeds,arms):
     outcomes, failure=defaultdict(dict),Counter()
     for r in rows:
         model=r["model"]
@@ -52,15 +53,15 @@ def scores(rows,seeds):
     detail={name:float(np.mean([row[name] for row in outcomes.values() if name in row])) for name in names}
     event=bool(rows and rows[0]["task"]=="instability")
     reports={}
-    for arm in ARMS:
+    for arm in arms:
         result={}
-        for comparator in ("deterministic","coordinate_direct","observable_direct","@mask","@swap"):
+        for comparator in ("deterministic","context","coordinate_direct","observable_direct","@mask","@swap"):
             deltas=defaultdict(list)
             for (system,_),values in outcomes.items():
                 for seed in seeds:
                     a=f"{arm}_{seed}"
                     b=(a+comparator if comparator.startswith("@") else
-                       f"deterministic_{seed}" if comparator=="deterministic" else comparator)
+                       f"{comparator}_{seed}" if comparator in ("deterministic","context") else comparator)
                     if a in values and b in values:
                         deltas[system].append(values[a]-values[b])
             if deltas:
@@ -73,8 +74,13 @@ def scores(rows,seeds):
 
 
 def main():
-    _,schedule,_=experiment()
-    folder=Path("runs/mdcath_projection_exploration")
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--predictive",action="store_true")
+    args=parser.parse_args()
+    _,schedule,_=experiment(args.predictive)
+    name="mdcath_predictive_routing" if args.predictive else "mdcath_projection_exploration"
+    folder=Path("runs")/name
+    arms=("deterministic",*PREDICTIVE_ARMS) if args.predictive else ARMS
     report={}
     for fold in ("validation","test","replica"):
         raw=json.loads((folder/f"{fold}.json").read_bytes())
@@ -82,10 +88,10 @@ def main():
         for row in raw["all_rows"]:
             by_task[row["task"],row["forecast_ns"]].append(row)
         report[fold]={"projection":selection_metrics(raw["support"]),
-                      "metrics":{t:{str(h):scores(rows,schedule["seeds"])
+                      "metrics":{t:{str(h):scores(rows,schedule["seeds"],arms)
                                     for (task,h),rows in by_task.items() if task==t} for t in TASKS},
                       "seconds":raw["forecast_seconds"]}
-    dump(Path("results/mdcath_projection_exploration_summary.json"),report)
+    dump(Path("results")/f"{name}_summary.json",report)
 
 
 if __name__=="__main__":

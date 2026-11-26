@@ -12,15 +12,16 @@ import torch
 
 from prism.instability_data import TASKS, event_outcome, load_dataset
 from prism.instability_model import RiskModel
+from prism.predictive_routing import PredictiveRouter
 from scripts.audit_data import dump
 from scripts.evaluate_mdcath_instability import crps, direct_predictions, forecast
 from scripts.train_mdcath_instability import protocol
-from scripts.train_projection_exploration import ARMS, experiment
+from scripts.train_projection_exploration import ARMS, PREDICTIVE_ARMS, experiment
 
 
-def load_models(folder,schedule,train_hash,test_hash,cfg):
+def load_models(folder,schedule,train_hash,test_hash,cfg,*,predictive=False):
     fit = json.loads((folder/"fit.json").read_bytes())
-    expected = {f"{arm}_{seed}" for seed in schedule["seeds"] for arm in ARMS}
+    expected = {f"{arm}_{seed}" for seed in schedule["seeds"] for arm in (PREDICTIVE_ARMS if predictive else ARMS)}
     if (set(fit["arms"])!=expected or fit["train_registry_sha256"]!=train_hash
             or fit["test_registry_sha256"]!=test_hash):
         raise ValueError("missing fit or registry mismatch")
@@ -29,7 +30,8 @@ def load_models(folder,schedule,train_hash,test_hash,cfg):
         path=folder/f"{name}.pt"
         if sha256(path.read_bytes()).hexdigest()!=meta["sha256"]:
             raise ValueError(f"model changed: {name}")
-        model=RiskModel(cfg["groups"],cfg["slots"],"risk_conditioned")
+        model=(PredictiveRouter(cfg["groups"],cfg["slots"]) if predictive else
+               RiskModel(cfg["groups"],cfg["slots"],"risk_conditioned"))
         model.load_state_dict(torch.load(path,map_location="cpu",weights_only=True))
         models[name]=model.eval()
     return fit,models
@@ -38,12 +40,19 @@ def load_models(folder,schedule,train_hash,test_hash,cfg):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--fold",choices=("validation","test","replica"),required=True)
+    parser.add_argument("--predictive",action="store_true")
     args=parser.parse_args()
     torch.set_num_threads(3)
     cohort,cfg,root,train_hash=protocol()
-    frozen,schedule,test_hash=experiment()
-    folder=Path("runs/mdcath_projection_exploration")
-    fit,models=load_models(folder,schedule,train_hash,test_hash,cfg)
+    frozen,schedule,test_hash=experiment(args.predictive)
+    folder=Path("runs/mdcath_predictive_routing" if args.predictive else "runs/mdcath_projection_exploration")
+    fit,models=load_models(folder,schedule,train_hash,test_hash,cfg,predictive=args.predictive)
+    if args.predictive:
+        _,old_schedule,old_hash=experiment()
+        controls_fit,prior=load_models(Path("artifacts/mdcath_projection_exploration"),old_schedule,train_hash,old_hash,cfg)
+        fit["reference_checkpoints"]={name:controls_fit["arms"][name]["sha256"]
+                                      for name in prior if name.startswith("deterministic_")}
+        models.update({name:model for name,model in prior.items() if name in fit["reference_checkpoints"]})
     direct_folder=Path("artifacts/mdcath_instability")
     direct_info=json.loads((direct_folder/"fit.json").read_bytes())
     direct_path=direct_folder/"direct.joblib"

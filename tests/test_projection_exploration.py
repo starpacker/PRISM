@@ -26,3 +26,19 @@ def test_overlap_only_penalizes_duplicate_support():
     assert projection_overlap(same)==1
     assert exploration_strength(20,20,1.25)==0.
     assert exploration_strength(0,20,1.25)==1.25
+
+
+def test_projection_query_ablation_keeps_the_correct_readout_query():
+    from prism.predictive_routing import PredictiveRouter
+
+    torch.manual_seed(31)
+    model=PredictiveRouter(12,6)
+    h=torch.randn(2,3,12,10)
+    s=torch.randn(2,12,4)
+    t=torch.rand(2)
+    q=torch.tensor([1,3])
+    weights,context,query=model.setup_history(h,s,t,q)
+    swapped,kept_context,kept_query=model.setup_history(h,s,t,q,selector_task=(q+1)%4)
+    assert not torch.equal(weights,swapped)
+    torch.testing.assert_close(kept_context,context)
+    torch.testing.assert_close(kept_query,query)
