@@ -1,0 +1,9 @@
+updates = 900
+checks = [250, 550, 900]
+lr = 0.00043
+draws_per_regime = 3
+class_weight = 0.46
+mode_teacher_weight = 0.90
+component_weights = [0.36, 1.25, 0.80]
+component_leads = [4, 7, 10, 12, 16]
+component_dwell = [3, 5, 8, 12]

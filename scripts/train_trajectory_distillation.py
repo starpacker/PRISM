@@ -15,6 +15,7 @@ import torch
 from torch.nn import functional as F
 
 from prism.mixture_calibration import calibration_terms, mixture_crps
+from prism.regime_coherence import component_balance, component_loss
 from prism.regime_rollout import regime_labels
 from prism.trajectory_distillation import event_prefix_loss, teacher_loss
 from scripts import run_atom_alignment as ex
@@ -98,6 +99,9 @@ def refit(model, train, latent, preview, preview_rows, stats, teachers, cfg, stu
     schedule = torch.optim.lr_scheduler.CosineAnnealingLR(opt, cfg["updates"], eta_min=.000085)
     labels = regime_labels(train.truth, train.task, stats[train.task,1,0])
     weights = stats.new_tensor([*cfg["weights"][:4],0.,0.])
+    conditional = cfg.get("component_weights")
+    balance = component_balance(train.task,labels) if conditional else None
+    component_weights = stats.new_tensor(conditional) if conditional else None
     trace, curve = [], []
     for step in range(1,cfg["updates"]+1):
         model.train()
@@ -123,11 +127,23 @@ def refit(model, train, latent, preview, preview_rows, stats, teachers, cfg, stu
         if cfg.get("prefix_leads"):
             prefix=event_prefix_loss(paths,batch.truth,batch.task,probability,cfg["prefix_leads"],temperature)
             loss=loss+cfg["prefix_weight"]*prefix
+        additional=[]
+        if cfg.get("mode_teacher_weight"):
+            modeled=1.-logits.softmax(-1)[:,0]
+            prior=(modeled-teachers[idx,0]).square().masked_fill(continuous,0.).mean()
+            loss=loss+cfg["mode_teacher_weight"]*prior
+            additional.append(float(prior.detach()))
+        if conditional:
+            parts=component_loss(paths,batch.truth,batch.task,labels[idx],stats[batch.task,1,0],
+                                 balance[idx],cfg["component_leads"],cfg["component_dwell"],temperature)
+            loss=loss+(parts*component_weights).sum()
+            additional.extend(parts.detach().tolist())
         optimize(loss,model,opt,schedule)
         trace.append([float(loss.detach()),*base.detach().tolist(),float(latent_score.detach()),
                       float(mode_loss.detach()),float(distill.detach())])
         if prefix is not None:
             trace[-1].append(float(prefix.detach()))
+        trace[-1].extend(additional)
         if step in cfg["checks"]:
             score,_ = evaluate(model,preview,preview_rows,stats,seed,cfg)
             curve.append(dict(step=step,metrics=score))
