@@ -1,0 +1,141 @@
+{
+  "cfg": {
+    "seeds": [
+      26112631,
+      26112632
+    ],
+    "train_per_task": 1400,
+    "projection_batch": 30,
+    "batch_size": 64,
+    "evaluation_batch": 64,
+    "updates": 650,
+    "checks": [
+      220,
+      440,
+      650
+    ],
+    "draws_per_regime": 3,
+    "scoring_draws": 64,
+    "lr": 0.00032,
+    "temperature": [
+      0.055,
+      0.016
+    ],
+    "weights": [
+      0.48,
+      0.6,
+      2.0,
+      0.4,
+      0.38,
+      0.38
+    ],
+    "class_weight": 0.46,
+    "anchor_arm": "a128_z32",
+    "teacher_folds": 4,
+    "teacher_weights": [
+      0.95,
+      2.25
+    ],
+    "route_updates": 420,
+    "route_batch": 32,
+    "route_lr": 0.0015,
+    "route_checks": [
+      140,
+      280,
+      420
+    ],
+    "edge_width": 48,
+    "reuse_penalty": 0.8,
+    "geometry_updates": 480,
+    "geometry_checks": [
+      160,
+      320,
+      480
+    ],
+    "geometry_lr": 0.00065,
+    "teacher_exclude_tasks": [],
+    "prefix_leads": [
+      4,
+      8,
+      12
+    ],
+    "prefix_weight": 1.0,
+    "edge_channels": 8,
+    "mode_teacher_weight": 0.9,
+    "component_weights": [
+      0.36,
+      1.25,
+      0.8
+    ],
+    "component_leads": [
+      4,
+      7,
+      10,
+      12,
+      16
+    ],
+    "component_dwell": [
+      3,
+      5,
+      8,
+      12
+    ],
+    "route_leads": [
+      4,
+      8,
+      12,
+      16
+    ],
+    "groups_per_slot": 4,
+    "peptide_channels": 8
+  },
+  "study": {
+    "seeds": [
+      26112631,
+      26112632
+    ],
+    "arms": [
+      "a64_z32",
+      "a128_z32",
+      "a128_z64",
+      "a64_z64"
+    ],
+    "width": 48,
+    "anchors_per_slot": 3,
+    "projection_batch": 48,
+    "geometry_batch": 24,
+    "geometry_updates": 480,
+    "geometry_checks": [
+      160,
+      320,
+      480
+    ],
+    "geometry_lr": 0.00065,
+    "geometry_leads": [
+      1,
+      4,
+      8,
+      16
+    ],
+    "latent_loss_weight": 0.14
+  },
+  "arms": [
+    "source",
+    "atom",
+    "group"
+  ],
+  "config_sha256": "be61d614da316e830794dd48e17527cf18223d69ab679cb9414224462c8c5aa0",
+  "source_sha256": "9b668c56aac19e8adcc96c5ef86f19953913412ff21ee47027f783586e279ae6",
+  "secondary_sha256": "0437cc70dea0f17aa9b71234744e1b82f7589629d55022a7c88db2055dc8c285",
+  "split_sha256": "de270ffe4fc995a2eda0da192bb4b81774ad2bbe5af6a12529f2d02dd97c5678",
+  "train_protocol_sha256": "11f7b6d00d6e44c85176bc617b41ee2c0e25d06ec1e4824b4fd75226c9c1e05b",
+  "code": "b37cbc02dc1775c61883953e8558b53da6fa340e",
+  "rows": {
+    "train": 14000,
+    "primary": 2262,
+    "secondary": 6981,
+    "preview": 720
+  },
+  "history_ns": 2,
+  "horizon_ns": 16
+}

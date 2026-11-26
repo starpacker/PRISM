@@ -1,0 +1,2147 @@
+{
+  "scope": "development",
+  "cohorts": {
+    "primary": {
+      "scores": {
+        "source": {
+          "against_specialists": {
+            "radius": {
+              "gain": -0.004252766197810443,
+              "contender": 0.031747410868693725,
+              "comparator": 0.027494644670883285,
+              "ci95": [
+                -0.015198501957996895,
+                0.0041738124926776555
+              ],
+              "one_sided_p": 0.7403106689453125,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "native_contact": {
+              "gain": -0.00015921813725900563,
+              "contender": 0.041957007332863824,
+              "comparator": 0.04179778919560481,
+              "ci95": [
+                -0.005160673790302831,
+                0.005863039922670101
+              ],
+              "one_sided_p": 0.519500732421875,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "block_distance": {
+              "gain": -0.0012762173036574838,
+              "contender": 0.02555322181375767,
+              "comparator": 0.024277004510100182,
+              "ci95": [
+                -0.00332335538493256,
+                0.0009946995789388762
+              ],
+              "one_sided_p": 0.854827880859375,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "instability": {
+              "gain": -0.030974817543052313,
+              "contender": 0.15413810487777466,
+              "comparator": 0.12316328733472237,
+              "ci95": [
+                -0.06309932666614532,
+                -0.001677679185412817
+              ],
+              "one_sided_p": 0.963226318359375,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_distance": {
+              "gain": -0.007929435930268748,
+              "contender": 0.11444645851810895,
+              "comparator": 0.10651702258784021,
+              "ci95": [
+                -0.012686613442902814,
+                -0.004081416354174471
+              ],
+              "one_sided_p": 0.99981689453125,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_change": {
+              "gain": -0.031189360532749018,
+              "contender": 0.13265002215350116,
+              "comparator": 0.10146066162075215,
+              "ci95": [
+                -0.04441438985353308,
+                -0.018034902818960606
+              ],
+              "one_sided_p": 0.999847412109375,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "network_loss": {
+              "gain": -0.006253815103117787,
+              "contender": 0.13326658723553098,
+              "comparator": 0.1270127721324132,
+              "ci95": [
+                -0.025988096439802134,
+                0.016687789671042112
+              ],
+              "one_sided_p": 0.6980743408203125,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "regional_instability": {
+              "gain": -0.019840586754492705,
+              "contender": 0.187447418597087,
+              "comparator": 0.16760683184259428,
+              "ci95": [
+                -0.04190196831042251,
+                0.00044876935231378374
+              ],
+              "one_sided_p": 0.9517059326171875,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "A_first": {
+              "gain": -0.050238418213852575,
+              "contender": 0.21583123419404998,
+              "comparator": 0.16559281598019743,
+              "ci95": [
+                -0.13620529145415425,
+                0.00481032396947154
+              ],
+              "one_sided_p": 0.9133148193359375,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "recovery": {
+              "gain": -0.02733542080108746,
+              "contender": 0.14498236876255202,
+              "comparator": 0.11764694796146453,
+              "ci95": [
+                -0.06822346045292409,
+                0.017086681730131368
+              ],
+              "one_sided_p": 0.8762359619140625,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            }
+          },
+          "against_initial": {
+            "radius": {
+              "gain": 0.0,
+              "contender": 0.031747410868693725,
+              "comparator": 0.031747410868693725,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "native_contact": {
+              "gain": 0.0,
+              "contender": 0.041957007332863824,
+              "comparator": 0.041957007332863824,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "block_distance": {
+              "gain": 0.0,
+              "contender": 0.02555322181375767,
+              "comparator": 0.02555322181375767,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "instability": {
+              "gain": 0.0,
+              "contender": 0.15413810487777466,
+              "comparator": 0.15413810487777466,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_distance": {
+              "gain": 0.0,
+              "contender": 0.11444645851810895,
+              "comparator": 0.11444645851810895,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_change": {
+              "gain": 0.0,
+              "contender": 0.13265002215350116,
+              "comparator": 0.13265002215350116,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "network_loss": {
+              "gain": 0.0,
+              "contender": 0.13326658723553098,
+              "comparator": 0.13326658723553098,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "regional_instability": {
+              "gain": 0.0,
+              "contender": 0.187447418597087,
+              "comparator": 0.187447418597087,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "A_first": {
+              "gain": 0.0,
+              "contender": 0.21583123419404998,
+              "comparator": 0.21583123419404998,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "recovery": {
+              "gain": 0.0,
+              "contender": 0.14498236876255202,
+              "comparator": 0.14498236876255202,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            }
+          },
+          "event_diagnostics": {
+            "instability": {
+              "observed_rate": 0.20034722222222223,
+              "generated_rate": 0.16580016121031746,
+              "average_longest_dwell_observed": 6.896013864818024,
+              "average_longest_dwell_generated": 6.271091799814886,
+              "no_event_branch_switch_rate": 0.019152891406846943
+            },
+            "pair_change": {
+              "observed_rate": 0.17824074074074073,
+              "generated_rate": 0.2036494502314815,
+              "average_longest_dwell_observed": 7.064935064935065,
+              "average_longest_dwell_generated": 4.818843797176093,
+              "no_event_branch_switch_rate": 0.08634197373009415
+            },
+            "network_loss": {
+              "observed_rate": 0.21936708118773332,
+              "generated_rate": 0.14848017179453998,
+              "average_longest_dwell_observed": 7.815170626950975,
+              "average_longest_dwell_generated": 9.029274226146631,
+              "no_event_branch_switch_rate": 0.027663162711799694
+            },
+            "regional_instability": {
+              "observed_rate": 0.2638605831788797,
+              "generated_rate": 0.21599362155467436,
+              "average_longest_dwell_observed": 6.440932200802099,
+              "average_longest_dwell_generated": 5.8638807370305726,
+              "no_event_branch_switch_rate": 0.0056591372006172935
+            },
+            "A_first": {
+              "observed_rate": 0.2739074930057902,
+              "generated_rate": 0.14511665527488563,
+              "average_longest_dwell_observed": 8.234122493801385,
+              "average_longest_dwell_generated": 5.507807524658192,
+              "no_event_branch_switch_rate": 0.0004181932364806014
+            },
+            "recovery": {
+              "observed_rate": 0.24404415029415027,
+              "generated_rate": 0.2913567729981161,
+              "average_longest_dwell_observed": 7.037381849193378,
+              "average_longest_dwell_generated": 4.609975124406534,
+              "no_event_branch_switch_rate": 0.028199238420162864
+            }
+          },
+          "rows": 2262
+        },
+        "atom": {
+          "against_specialists": {
+            "radius": {
+              "gain": -0.004111289772759751,
+              "contender": 0.031605934443643034,
+              "comparator": 0.027494644670883285,
+              "ci95": [
+                -0.014972067487727054,
+                0.0042485932292794905
+              ],
+              "one_sided_p": 0.7387542724609375,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "native_contact": {
+              "gain": -0.0003654842437725986,
+              "contender": 0.04216327343937741,
+              "comparator": 0.04179778919560481,
+              "ci95": [
+                -0.005248482266853157,
+                0.005405319327212056
+              ],
+              "one_sided_p": 0.5455322265625,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "block_distance": {
+              "gain": -0.0011970286735552406,
+              "contender": 0.02547403318365542,
+              "comparator": 0.024277004510100182,
+              "ci95": [
+                -0.0031113394481215514,
+                0.0009312284091840825
+              ],
+              "one_sided_p": 0.8595123291015625,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "instability": {
+              "gain": -0.033232694469050576,
+              "contender": 0.1563959818037729,
+              "comparator": 0.12316328733472237,
+              "ci95": [
+                -0.06711439657657739,
+                -0.0019679004603085463
+              ],
+              "one_sided_p": 0.96197509765625,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_distance": {
+              "gain": -0.00972158025834293,
+              "contender": 0.11623860284618316,
+              "comparator": 0.10651702258784021,
+              "ci95": [
+                -0.01492953254458928,
+                -0.005734371196170079
+              ],
+              "one_sided_p": 0.9999847412109375,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_change": {
+              "gain": -0.038877247088738597,
+              "contender": 0.14033790870949076,
+              "comparator": 0.10146066162075215,
+              "ci95": [
+                -0.05604635095129072,
+                -0.023393450607707176
+              ],
+              "one_sided_p": 0.9999542236328125,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "network_loss": {
+              "gain": -0.009222390579924716,
+              "contender": 0.13623516271233788,
+              "comparator": 0.1270127721324132,
+              "ci95": [
+                -0.029867110990743555,
+                0.01322672715613378
+              ],
+              "one_sided_p": 0.780853271484375,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "regional_instability": {
+              "gain": -0.01650118071237827,
+              "contender": 0.18410801255497256,
+              "comparator": 0.16760683184259428,
+              "ci95": [
+                -0.03852900339185457,
+                0.003929775611304412
+              ],
+              "one_sided_p": 0.9175567626953125,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "A_first": {
+              "gain": -0.04651581550706052,
+              "contender": 0.21210863148725792,
+              "comparator": 0.16559281598019743,
+              "ci95": [
+                -0.13428185514472976,
+                0.008454885368362397
+              ],
+              "one_sided_p": 0.8651275634765625,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "recovery": {
+              "gain": -0.02735724659050888,
+              "contender": 0.1450041945519734,
+              "comparator": 0.11764694796146453,
+              "ci95": [
+                -0.07370696497886971,
+                0.021497701654437464
+              ],
+              "one_sided_p": 0.8492584228515625,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            }
+          },
+          "against_initial": {
+            "radius": {
+              "gain": 0.0001414764250506909,
+              "contender": 0.031605934443643034,
+              "comparator": 0.031747410868693725,
+              "ci95": [
+                -0.00010307770425775582,
+                0.0004119820297917337
+              ],
+              "one_sided_p": 0.166168212890625,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "native_contact": {
+              "gain": -0.00020626610651359296,
+              "contender": 0.04216327343937741,
+              "comparator": 0.041957007332863824,
+              "ci95": [
+                -0.0006788586190724456,
+                0.00028926195549716747
+              ],
+              "one_sided_p": 0.7836151123046875,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "block_distance": {
+              "gain": 7.918863010224317e-05,
+              "contender": 0.02547403318365542,
+              "comparator": 0.02555322181375767,
+              "ci95": [
+                -0.0003239137555904366,
+                0.0005307456696974531
+              ],
+              "one_sided_p": 0.3699493408203125,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "instability": {
+              "gain": -0.002257876925998261,
+              "contender": 0.1563959818037729,
+              "comparator": 0.15413810487777466,
+              "ci95": [
+                -0.00841454135047064,
+                0.0029898341496785506
+              ],
+              "one_sided_p": 0.7327880859375,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_distance": {
+              "gain": -0.0017921443280741823,
+              "contender": 0.11623860284618316,
+              "comparator": 0.11444645851810895,
+              "ci95": [
+                -0.0035479626072717316,
+                -0.00021037835631137873
+              ],
+              "one_sided_p": 0.9696197509765625,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_change": {
+              "gain": -0.0076878865559895804,
+              "contender": 0.14033790870949076,
+              "comparator": 0.13265002215350116,
+              "ci95": [
+                -0.016322008768717446,
+                0.00017974288375289732
+              ],
+              "one_sided_p": 0.950286865234375,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "network_loss": {
+              "gain": -0.0029685754768069283,
+              "contender": 0.13623516271233788,
+              "comparator": 0.13326658723553098,
+              "ci95": [
+                -0.007332706255402362,
+                0.0006061751600624832
+              ],
+              "one_sided_p": 0.9056243896484375,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "regional_instability": {
+              "gain": 0.003339406042114435,
+              "contender": 0.18410801255497256,
+              "comparator": 0.187447418597087,
+              "ci95": [
+                -0.0006384372931811927,
+                0.007039498787820095
+              ],
+              "one_sided_p": 0.0593719482421875,
+              "clusters": 16,
+              "holm": 0.593719482421875,
+              "win": false
+            },
+            "A_first": {
+              "gain": 0.0037226027067920487,
+              "contender": 0.21210863148725792,
+              "comparator": 0.21583123419404998,
+              "ci95": [
+                -0.0017425061587995117,
+                0.009696631056330174
+              ],
+              "one_sided_p": 0.1230316162109375,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "recovery": {
+              "gain": -2.182578942141848e-05,
+              "contender": 0.1450041945519734,
+              "comparator": 0.14498236876255202,
+              "ci95": [
+                -0.007897628483935396,
+                0.006344625382227468
+              ],
+              "one_sided_p": 0.50140380859375,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            }
+          },
+          "event_diagnostics": {
+            "instability": {
+              "observed_rate": 0.20034722222222223,
+              "generated_rate": 0.16494915674603175,
+              "average_longest_dwell_observed": 6.896013864818024,
+              "average_longest_dwell_generated": 7.4927616246288,
+              "no_event_branch_switch_rate": 0.011600989790758902
+            },
+            "pair_change": {
+              "observed_rate": 0.17824074074074073,
+              "generated_rate": 0.19813368055555555,
+              "average_longest_dwell_observed": 7.064935064935065,
+              "average_longest_dwell_generated": 4.852135815991237,
+              "no_event_branch_switch_rate": 0.08682020425571156
+            },
+            "network_loss": {
+              "observed_rate": 0.21936708118773332,
+              "generated_rate": 0.14500842587788496,
+              "average_longest_dwell_observed": 7.815170626950975,
+              "average_longest_dwell_generated": 10.560700480965368,
+              "no_event_branch_switch_rate": 0.018919881763711295
+            },
+            "regional_instability": {
+              "observed_rate": 0.2638605831788797,
+              "generated_rate": 0.2107842832377608,
+              "average_longest_dwell_observed": 6.440932200802099,
+              "average_longest_dwell_generated": 7.62065836626876,
+              "no_event_branch_switch_rate": 0.0006110452818956382
+            },
+            "A_first": {
+              "observed_rate": 0.2739074930057902,
+              "generated_rate": 0.15555786001299562,
+              "average_longest_dwell_observed": 8.234122493801385,
+              "average_longest_dwell_generated": 6.397220913066776,
+              "no_event_branch_switch_rate": 4.576783707673324e-05
+            },
+            "recovery": {
+              "observed_rate": 0.24404415029415027,
+              "generated_rate": 0.2757351516054411,
+              "average_longest_dwell_observed": 7.037381849193378,
+              "average_longest_dwell_generated": 5.198293328936247,
+              "no_event_branch_switch_rate": 0.010398693008584096
+            }
+          },
+          "rows": 2262
+        },
+        "group": {
+          "against_specialists": {
+            "radius": {
+              "gain": -0.004020925825780387,
+              "contender": 0.03151557049666366,
+              "comparator": 0.027494644670883285,
+              "ci95": [
+                -0.014510305014102508,
+                0.003940821081344613
+              ],
+              "one_sided_p": 0.737884521484375,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "native_contact": {
+              "gain": -0.00059523716776433,
+              "contender": 0.04239302636336915,
+              "comparator": 0.04179778919560481,
+              "ci95": [
+                -0.00552257535750556,
+                0.0048384886960496035
+              ],
+              "one_sided_p": 0.582244873046875,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "block_distance": {
+              "gain": -0.0014357397724788965,
+              "contender": 0.025712744282579084,
+              "comparator": 0.024277004510100182,
+              "ci95": [
+                -0.0034142639181963482,
+                0.0006633364785680664
+              ],
+              "one_sided_p": 0.8951568603515625,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "instability": {
+              "gain": -0.03173474762388999,
+              "contender": 0.15489803495861235,
+              "comparator": 0.12316328733472237,
+              "ci95": [
+                -0.0628334058581067,
+                -0.004429084403535162
+              ],
+              "one_sided_p": 0.971649169921875,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_distance": {
+              "gain": -0.010729673006328717,
+              "contender": 0.11724669559416892,
+              "comparator": 0.10651702258784021,
+              "ci95": [
+                -0.016112779219185042,
+                -0.006733574167409807
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_change": {
+              "gain": -0.04705850115774901,
+              "contender": 0.14851916277850116,
+              "comparator": 0.10146066162075215,
+              "ci95": [
+                -0.06336265419946302,
+                -0.03292127879033815
+              ],
+              "one_sided_p": 0.9999847412109375,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "network_loss": {
+              "gain": -0.011340372692888012,
+              "contender": 0.13835314482530117,
+              "comparator": 0.1270127721324132,
+              "ci95": [
+                -0.03384429054478589,
+                0.01274690778949625
+              ],
+              "one_sided_p": 0.8131256103515625,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "regional_instability": {
+              "gain": -0.015469509390415888,
+              "contender": 0.18307634123301014,
+              "comparator": 0.16760683184259428,
+              "ci95": [
+                -0.0386079332245949,
+                0.0058855057703871855
+              ],
+              "one_sided_p": 0.895172119140625,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "A_first": {
+              "gain": -0.04656383323845913,
+              "contender": 0.21215664921865654,
+              "comparator": 0.16559281598019743,
+              "ci95": [
+                -0.13575308807391492,
+                0.008159822834141081
+              ],
+              "one_sided_p": 0.8607330322265625,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "recovery": {
+              "gain": -0.04063099063756162,
+              "contender": 0.15827793859902617,
+              "comparator": 0.11764694796146453,
+              "ci95": [
+                -0.09442444304395471,
+                0.01336558543007889
+              ],
+              "one_sided_p": 0.9126739501953125,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            }
+          },
+          "against_initial": {
+            "radius": {
+              "gain": 0.00023184037203005648,
+              "contender": 0.03151557049666366,
+              "comparator": 0.031747410868693725,
+              "ci95": [
+                -0.00035401831554317606,
+                0.0008532129520913943
+              ],
+              "one_sided_p": 0.243682861328125,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "native_contact": {
+              "gain": -0.00043601903050532434,
+              "contender": 0.04239302636336915,
+              "comparator": 0.041957007332863824,
+              "ci95": [
+                -0.0014602925193672614,
+                0.0006439438449041917
+              ],
+              "one_sided_p": 0.7751007080078125,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "block_distance": {
+              "gain": -0.00015952246882141273,
+              "contender": 0.025712744282579084,
+              "comparator": 0.02555322181375767,
+              "ci95": [
+                -0.0005969576795290391,
+                0.0002574939232945166
+              ],
+              "one_sided_p": 0.75390625,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "instability": {
+              "gain": -0.0007599300808376771,
+              "contender": 0.15489803495861235,
+              "comparator": 0.15413810487777466,
+              "ci95": [
+                -0.016329395808870835,
+                0.013455546621292348
+              ],
+              "one_sided_p": 0.53814697265625,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_distance": {
+              "gain": -0.0028002370760599705,
+              "contender": 0.11724669559416892,
+              "comparator": 0.11444645851810895,
+              "ci95": [
+                -0.004801703174541246,
+                -0.0010995295190799378
+              ],
+              "one_sided_p": 0.99810791015625,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_change": {
+              "gain": -0.015869140625,
+              "contender": 0.14851916277850116,
+              "comparator": 0.13265002215350116,
+              "ci95": [
+                -0.028096990232114438,
+                -0.0031476903844762753
+              ],
+              "one_sided_p": 0.9835052490234375,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "network_loss": {
+              "gain": -0.005086557589770225,
+              "contender": 0.13835314482530117,
+              "comparator": 0.13326658723553098,
+              "ci95": [
+                -0.012911963563747502,
+                0.0012683518214592895
+              ],
+              "one_sided_p": 0.88525390625,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "regional_instability": {
+              "gain": 0.004371077364076815,
+              "contender": 0.18307634123301014,
+              "comparator": 0.187447418597087,
+              "ci95": [
+                2.3006349895117457e-05,
+                0.00855374298086931
+              ],
+              "one_sided_p": 0.0363311767578125,
+              "clusters": 16,
+              "holm": 0.363311767578125,
+              "win": false
+            },
+            "A_first": {
+              "gain": 0.0036745849753934386,
+              "contender": 0.21215664921865654,
+              "comparator": 0.21583123419404998,
+              "ci95": [
+                -0.005763379777842584,
+                0.013467952396205242
+              ],
+              "one_sided_p": 0.241424560546875,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            },
+            "recovery": {
+              "gain": -0.013295569836474161,
+              "contender": 0.15827793859902617,
+              "comparator": 0.14498236876255202,
+              "ci95": [
+                -0.034395928982434314,
+                0.005249731130558186
+              ],
+              "one_sided_p": 0.884857177734375,
+              "clusters": 16,
+              "holm": 1.0,
+              "win": false
+            }
+          },
+          "event_diagnostics": {
+            "instability": {
+              "observed_rate": 0.20034722222222223,
+              "generated_rate": 0.14914705791170632,
+              "average_longest_dwell_observed": 6.896013864818024,
+              "average_longest_dwell_generated": 7.344308872323455,
+              "no_event_branch_switch_rate": 0.0003730138276960929
+            },
+            "pair_change": {
+              "observed_rate": 0.17824074074074073,
+              "generated_rate": 0.19344979745370366,
+              "average_longest_dwell_observed": 7.064935064935065,
+              "average_longest_dwell_generated": 4.572123025147238,
+              "no_event_branch_switch_rate": 0.07673616735704535
+            },
+            "network_loss": {
+              "observed_rate": 0.21936708118773332,
+              "generated_rate": 0.14206522469249627,
+              "average_longest_dwell_observed": 7.815170626950975,
+              "average_longest_dwell_generated": 10.755892142373643,
+              "no_event_branch_switch_rate": 0.021204600310206843
+            },
+            "regional_instability": {
+              "observed_rate": 0.2638605831788797,
+              "generated_rate": 0.21686771813463676,
+              "average_longest_dwell_observed": 6.440932200802099,
+              "average_longest_dwell_generated": 7.66700674370873,
+              "no_event_branch_switch_rate": 0.0010873231408592354
+            },
+            "A_first": {
+              "observed_rate": 0.2739074930057902,
+              "generated_rate": 0.15520214965438275,
+              "average_longest_dwell_observed": 8.234122493801385,
+              "average_longest_dwell_generated": 6.652612975643568,
+              "no_event_branch_switch_rate": 0.0
+            },
+            "recovery": {
+              "observed_rate": 0.24404415029415027,
+              "generated_rate": 0.2729310148880174,
+              "average_longest_dwell_observed": 7.037381849193378,
+              "average_longest_dwell_generated": 5.432620072215283,
+              "no_event_branch_switch_rate": 0.023561058576096947
+            }
+          },
+          "rows": 2262
+        }
+      },
+      "group_over_atom": {
+        "radius": {
+          "gain": 9.036394697936557e-05,
+          "contender": 0.03151557049666366,
+          "comparator": 0.031605934443643034,
+          "ci95": [
+            -0.0004425272733583792,
+            0.0006146003310340712
+          ],
+          "one_sided_p": 0.4073638916015625,
+          "clusters": 16,
+          "holm": 1.0,
+          "win": false
+        },
+        "native_contact": {
+          "gain": -0.00022975292399173139,
+          "contender": 0.04239302636336915,
+          "comparator": 0.04216327343937741,
+          "ci95": [
+            -0.0010729309438122282,
+            0.0005595441308274635
+          ],
+          "one_sided_p": 0.6994476318359375,
+          "clusters": 16,
+          "holm": 1.0,
+          "win": false
+        },
+        "block_distance": {
+          "gain": -0.0002387110989236559,
+          "contender": 0.025712744282579084,
+          "comparator": 0.02547403318365542,
+          "ci95": [
+            -0.0008599532402243815,
+            0.00025330875214097455
+          ],
+          "one_sided_p": 0.739501953125,
+          "clusters": 16,
+          "holm": 1.0,
+          "win": false
+        },
+        "instability": {
+          "gain": 0.0014979468451605843,
+          "contender": 0.15489803495861235,
+          "comparator": 0.1563959818037729,
+          "ci95": [
+            -0.01450447173345657,
+            0.01871040253412154
+          ],
+          "one_sided_p": 0.433258056640625,
+          "clusters": 16,
+          "holm": 1.0,
+          "win": false
+        },
+        "pair_distance": {
+          "gain": -0.0010080927479857883,
+          "contender": 0.11724669559416892,
+          "comparator": 0.11623860284618316,
+          "ci95": [
+            -0.0019751069291674846,
+            -0.00010147289493336901
+          ],
+          "one_sided_p": 0.9697265625,
+          "clusters": 16,
+          "holm": 1.0,
+          "win": false
+        },
+        "pair_change": {
+          "gain": -0.008181254069010416,
+          "contender": 0.14851916277850116,
+          "comparator": 0.14033790870949076,
+          "ci95": [
+            -0.019781840289080584,
+            0.004080143681278936
+          ],
+          "one_sided_p": 0.890533447265625,
+          "clusters": 16,
+          "holm": 1.0,
+          "win": false
+        },
+        "network_loss": {
+          "gain": -0.0021179821129632967,
+          "contender": 0.13835314482530117,
+          "comparator": 0.13623516271233788,
+          "ci95": [
+            -0.005781327096225877,
+            0.0011238485141117016
+          ],
+          "one_sided_p": 0.853759765625,
+          "clusters": 16,
+          "holm": 1.0,
+          "win": false
+        },
+        "regional_instability": {
+          "gain": 0.00103167132196238,
+          "contender": 0.18307634123301014,
+          "comparator": 0.18410801255497256,
+          "ci95": [
+            -0.0034890254240845823,
+            0.0058084941203913505
+          ],
+          "one_sided_p": 0.3397369384765625,
+          "clusters": 16,
+          "holm": 1.0,
+          "win": false
+        },
+        "A_first": {
+          "gain": -4.801773139860967e-05,
+          "contender": 0.21215664921865654,
+          "comparator": 0.21210863148725792,
+          "ci95": [
+            -0.005870780773635846,
+            0.005462181525360955
+          ],
+          "one_sided_p": 0.5061492919921875,
+          "clusters": 16,
+          "holm": 1.0,
+          "win": false
+        },
+        "recovery": {
+          "gain": -0.013273744047052744,
+          "contender": 0.15827793859902617,
+          "comparator": 0.1450041945519734,
+          "ci95": [
+            -0.028739448481027705,
+            0.0004835156854284482
+          ],
+          "one_sided_p": 0.9468994140625,
+          "clusters": 16,
+          "holm": 1.0,
+          "win": false
+        }
+      },
+      "source_replay_delta": 0.0
+    },
+    "secondary": {
+      "scores": {
+        "source": {
+          "against_specialists": {
+            "radius": {
+              "gain": -0.0026820374808257477,
+              "contender": 0.03377787356205094,
+              "comparator": 0.031095836081225185,
+              "ci95": [
+                -0.005163334916528215,
+                -0.0005393211863449575
+              ],
+              "one_sided_p": 0.99217,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "native_contact": {
+              "gain": -0.006548428596031264,
+              "contender": 0.04588644222840063,
+              "comparator": 0.03933801363236935,
+              "ci95": [
+                -0.009131193973806264,
+                -0.0039463370072196705
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "block_distance": {
+              "gain": -0.0010462537590616794,
+              "contender": 0.024949285014531575,
+              "comparator": 0.023903031255469904,
+              "ci95": [
+                -0.0026478105896274836,
+                0.00032337392540232715
+              ],
+              "one_sided_p": 0.90671,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "instability": {
+              "gain": -0.027635034846292494,
+              "contender": 0.11193174228842134,
+              "comparator": 0.08429670744212886,
+              "ci95": [
+                -0.04821656852486902,
+                -0.008523657164581176
+              ],
+              "one_sided_p": 0.99623,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_distance": {
+              "gain": -0.007532078174376239,
+              "contender": 0.10358914273616322,
+              "comparator": 0.09605706456178703,
+              "ci95": [
+                -0.012610807292075471,
+                -0.003458280763781818
+              ],
+              "one_sided_p": 0.99992,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_change": {
+              "gain": -0.03801728797547165,
+              "contender": 0.16350216335720483,
+              "comparator": 0.12548487538173322,
+              "ci95": [
+                -0.04698651168791457,
+                -0.029343579486350444
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "network_loss": {
+              "gain": 0.004341012520954236,
+              "contender": 0.09233719293252562,
+              "comparator": 0.09667820545347984,
+              "ci95": [
+                -0.005185078114734567,
+                0.012823817762542988
+              ],
+              "one_sided_p": 0.18071,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "regional_instability": {
+              "gain": -0.03671022532355017,
+              "contender": 0.1915728222285437,
+              "comparator": 0.15486259690499357,
+              "ci95": [
+                -0.05290127469343714,
+                -0.02202119083863393
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "A_first": {
+              "gain": -0.02671587096675838,
+              "contender": 0.15340477421685994,
+              "comparator": 0.12668890325010154,
+              "ci95": [
+                -0.05239744229584784,
+                -0.008992966104850604
+              ],
+              "one_sided_p": 0.99923,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "recovery": {
+              "gain": -0.062017056518847924,
+              "contender": 0.22788180419629797,
+              "comparator": 0.1658647476774501,
+              "ci95": [
+                -0.09302537398297685,
+                -0.03224154499811927
+              ],
+              "one_sided_p": 0.99995,
+              "clusters": 45,
+              "holm": 1.0,
+              "win": false
+            }
+          },
+          "against_initial": {
+            "radius": {
+              "gain": 0.0,
+              "contender": 0.03377787356205094,
+              "comparator": 0.03377787356205094,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "native_contact": {
+              "gain": 0.0,
+              "contender": 0.04588644222840063,
+              "comparator": 0.04588644222840063,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "block_distance": {
+              "gain": 0.0,
+              "contender": 0.024949285014531575,
+              "comparator": 0.024949285014531575,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "instability": {
+              "gain": 0.0,
+              "contender": 0.11193174228842134,
+              "comparator": 0.11193174228842134,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_distance": {
+              "gain": 0.0,
+              "contender": 0.10358914273616322,
+              "comparator": 0.10358914273616322,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_change": {
+              "gain": 0.0,
+              "contender": 0.16350216335720483,
+              "comparator": 0.16350216335720483,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "network_loss": {
+              "gain": 0.0,
+              "contender": 0.09233719293252562,
+              "comparator": 0.09233719293252562,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "regional_instability": {
+              "gain": 0.0,
+              "contender": 0.1915728222285437,
+              "comparator": 0.1915728222285437,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "A_first": {
+              "gain": 0.0,
+              "contender": 0.15340477421685994,
+              "comparator": 0.15340477421685994,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "recovery": {
+              "gain": 0.0,
+              "contender": 0.22788180419629797,
+              "comparator": 0.22788180419629797,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 45,
+              "holm": 1.0,
+              "win": false
+            }
+          },
+          "event_diagnostics": {
+            "instability": {
+              "observed_rate": 0.16728301249577843,
+              "generated_rate": 0.17295241789091523,
+              "average_longest_dwell_observed": 6.356533589057689,
+              "average_longest_dwell_generated": 6.359206320027276,
+              "no_event_branch_switch_rate": 0.014452575685413652
+            },
+            "pair_change": {
+              "observed_rate": 0.21913580246913586,
+              "generated_rate": 0.22291546103395066,
+              "average_longest_dwell_observed": 6.306338028169013,
+              "average_longest_dwell_generated": 4.900457016144297,
+              "no_event_branch_switch_rate": 0.10465737721424864
+            },
+            "network_loss": {
+              "observed_rate": 0.15309436000686788,
+              "generated_rate": 0.12352404803288314,
+              "average_longest_dwell_observed": 7.9013115447362745,
+              "average_longest_dwell_generated": 9.61002165304787,
+              "no_event_branch_switch_rate": 0.026787072389321258
+            },
+            "regional_instability": {
+              "observed_rate": 0.258328337539143,
+              "generated_rate": 0.21668559520668587,
+              "average_longest_dwell_observed": 6.1136270689237895,
+              "average_longest_dwell_generated": 5.913612710977138,
+              "no_event_branch_switch_rate": 0.0030559142829765648
+            },
+            "A_first": {
+              "observed_rate": 0.18242293043524843,
+              "generated_rate": 0.15704858443816164,
+              "average_longest_dwell_observed": 6.020959787333672,
+              "average_longest_dwell_generated": 5.625202857763486,
+              "no_event_branch_switch_rate": 0.0003676407870219576
+            },
+            "recovery": {
+              "observed_rate": 0.3833574849261124,
+              "generated_rate": 0.2929245722222131,
+              "average_longest_dwell_observed": 5.226758911630818,
+              "average_longest_dwell_generated": 4.525673221757175,
+              "no_event_branch_switch_rate": 0.018845235501068258
+            }
+          },
+          "rows": 6981
+        },
+        "atom": {
+          "against_specialists": {
+            "radius": {
+              "gain": -0.0027383577878614894,
+              "contender": 0.03383419386908668,
+              "comparator": 0.031095836081225185,
+              "ci95": [
+                -0.005230862380943794,
+                -0.0006257332366145454
+              ],
+              "one_sided_p": 0.99427,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "native_contact": {
+              "gain": -0.006654957084860735,
+              "contender": 0.045992970717230096,
+              "comparator": 0.03933801363236935,
+              "ci95": [
+                -0.009405680238955737,
+                -0.003886004054591051
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "block_distance": {
+              "gain": -0.001098337480625056,
+              "contender": 0.02500136873609496,
+              "comparator": 0.023903031255469904,
+              "ci95": [
+                -0.0028025034478380874,
+                0.00034693906427402224
+              ],
+              "one_sided_p": 0.90373,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "instability": {
+              "gain": -0.027228802697169,
+              "contender": 0.11152551013929786,
+              "comparator": 0.08429670744212886,
+              "ci95": [
+                -0.04655203592755226,
+                -0.009094543442171504
+              ],
+              "one_sided_p": 0.99703,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_distance": {
+              "gain": -0.006827740999163233,
+              "contender": 0.10288480556095025,
+              "comparator": 0.09605706456178703,
+              "ci95": [
+                -0.011855486907436055,
+                -0.0028604200934595403
+              ],
+              "one_sided_p": 0.99978,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_change": {
+              "gain": -0.03883061910852528,
+              "contender": 0.1643154944902585,
+              "comparator": 0.12548487538173322,
+              "ci95": [
+                -0.047896270781612904,
+                -0.029757942059742703
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "network_loss": {
+              "gain": 0.00485347477960001,
+              "contender": 0.09182473067387982,
+              "comparator": 0.09667820545347984,
+              "ci95": [
+                -0.004796255559008143,
+                0.01333598924798367
+              ],
+              "one_sided_p": 0.15683,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "regional_instability": {
+              "gain": -0.036340419873060026,
+              "contender": 0.1912030167780536,
+              "comparator": 0.15486259690499357,
+              "ci95": [
+                -0.053404481769865675,
+                -0.021015121862482673
+              ],
+              "one_sided_p": 0.99999,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "A_first": {
+              "gain": -0.023708706437224704,
+              "contender": 0.1503976096873262,
+              "comparator": 0.12668890325010154,
+              "ci95": [
+                -0.04709898972494226,
+                -0.007248399165341629
+              ],
+              "one_sided_p": 0.99818,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "recovery": {
+              "gain": -0.057979786064760015,
+              "contender": 0.22384453374221003,
+              "comparator": 0.1658647476774501,
+              "ci95": [
+                -0.09247858735607435,
+                -0.025992194366130962
+              ],
+              "one_sided_p": 0.99957,
+              "clusters": 45,
+              "holm": 1.0,
+              "win": false
+            }
+          },
+          "against_initial": {
+            "radius": {
+              "gain": -5.632030703574143e-05,
+              "contender": 0.03383419386908668,
+              "comparator": 0.03377787356205094,
+              "ci95": [
+                -0.0002804613525975915,
+                0.00017210772905951934
+              ],
+              "one_sided_p": 0.67874,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "native_contact": {
+              "gain": -0.00010652848882946994,
+              "contender": 0.045992970717230096,
+              "comparator": 0.04588644222840063,
+              "ci95": [
+                -0.000764718016751819,
+                0.0005166245928295303
+              ],
+              "one_sided_p": 0.62317,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "block_distance": {
+              "gain": -5.208372156337656e-05,
+              "contender": 0.02500136873609496,
+              "comparator": 0.024949285014531575,
+              "ci95": [
+                -0.0002589255535688746,
+                0.0001481778593750188
+              ],
+              "one_sided_p": 0.6856,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "instability": {
+              "gain": 0.0004062321491234997,
+              "contender": 0.11152551013929786,
+              "comparator": 0.11193174228842134,
+              "ci95": [
+                -0.0028776824446152885,
+                0.0034513400205684933
+              ],
+              "one_sided_p": 0.4024,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_distance": {
+              "gain": 0.0007043371752130066,
+              "contender": 0.10288480556095025,
+              "comparator": 0.10358914273616322,
+              "ci95": [
+                0.0001317291723679577,
+                0.001320968726086161
+              ],
+              "one_sided_p": 0.01379,
+              "clusters": 48,
+              "holm": 0.1379,
+              "win": false
+            },
+            "pair_change": {
+              "gain": -0.0008133311330536256,
+              "contender": 0.1643154944902585,
+              "comparator": 0.16350216335720483,
+              "ci95": [
+                -0.007962876779061776,
+                0.006658547012894239
+              ],
+              "one_sided_p": 0.5866,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "network_loss": {
+              "gain": 0.0005124622586457742,
+              "contender": 0.09182473067387982,
+              "comparator": 0.09233719293252562,
+              "ci95": [
+                -0.001027071791392253,
+                0.0021836038339506842
+              ],
+              "one_sided_p": 0.27289,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "regional_instability": {
+              "gain": 0.00036980545049015545,
+              "contender": 0.1912030167780536,
+              "comparator": 0.1915728222285437,
+              "ci95": [
+                -0.0019323525016058335,
+                0.0026319353823335274
+              ],
+              "one_sided_p": 0.37704,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "A_first": {
+              "gain": 0.0030071645295336813,
+              "contender": 0.1503976096873262,
+              "comparator": 0.15340477421685994,
+              "ci95": [
+                -0.00046131865232540854,
+                0.007058917095414536
+              ],
+              "one_sided_p": 0.06576,
+              "clusters": 47,
+              "holm": 0.59184,
+              "win": false
+            },
+            "recovery": {
+              "gain": 0.004037270454087917,
+              "contender": 0.22384453374221003,
+              "comparator": 0.22788180419629797,
+              "ci95": [
+                -0.0037969513895689407,
+                0.011555761404571341
+              ],
+              "one_sided_p": 0.15959,
+              "clusters": 45,
+              "holm": 1.0,
+              "win": false
+            }
+          },
+          "event_diagnostics": {
+            "instability": {
+              "observed_rate": 0.16728301249577843,
+              "generated_rate": 0.1782324515577508,
+              "average_longest_dwell_observed": 6.356533589057689,
+              "average_longest_dwell_generated": 7.607605453762885,
+              "no_event_branch_switch_rate": 0.006664457223674311
+            },
+            "pair_change": {
+              "observed_rate": 0.21913580246913586,
+              "generated_rate": 0.21222752700617273,
+              "average_longest_dwell_observed": 6.306338028169013,
+              "average_longest_dwell_generated": 4.787791853661311,
+              "no_event_branch_switch_rate": 0.0952047790753996
+            },
+            "network_loss": {
+              "observed_rate": 0.15309436000686788,
+              "generated_rate": 0.12214392171493517,
+              "average_longest_dwell_observed": 7.9013115447362745,
+              "average_longest_dwell_generated": 10.665675964210106,
+              "no_event_branch_switch_rate": 0.021815969516389495
+            },
+            "regional_instability": {
+              "observed_rate": 0.258328337539143,
+              "generated_rate": 0.21665782129908884,
+              "average_longest_dwell_observed": 6.1136270689237895,
+              "average_longest_dwell_generated": 7.645150833185398,
+              "no_event_branch_switch_rate": 0.00015034133569336928
+            },
+            "A_first": {
+              "observed_rate": 0.18242293043524843,
+              "generated_rate": 0.16860380660034754,
+              "average_longest_dwell_observed": 6.020959787333672,
+              "average_longest_dwell_generated": 6.6483794424734075,
+              "no_event_branch_switch_rate": 0.00010267159753498743
+            },
+            "recovery": {
+              "observed_rate": 0.3833574849261124,
+              "generated_rate": 0.2770480812760225,
+              "average_longest_dwell_observed": 5.226758911630818,
+              "average_longest_dwell_generated": 5.05736926827945,
+              "no_event_branch_switch_rate": 0.011848393849532209
+            }
+          },
+          "rows": 6981
+        },
+        "group": {
+          "against_specialists": {
+            "radius": {
+              "gain": -0.002984908507487614,
+              "contender": 0.03408074458871278,
+              "comparator": 0.031095836081225185,
+              "ci95": [
+                -0.005654552378027882,
+                -0.0007434118745953916
+              ],
+              "one_sided_p": 0.99504,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "native_contact": {
+              "gain": -0.006755692462629516,
+              "contender": 0.04609370609499885,
+              "comparator": 0.03933801363236935,
+              "ci95": [
+                -0.009472327493151668,
+                -0.0040193226055152105
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "block_distance": {
+              "gain": -0.0011091112955595062,
+              "contender": 0.025012142551029407,
+              "comparator": 0.023903031255469904,
+              "ci95": [
+                -0.002887874141253619,
+                0.000388063747045058
+              ],
+              "one_sided_p": 0.89665,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "instability": {
+              "gain": -0.026258349896700398,
+              "contender": 0.11055505733882925,
+              "comparator": 0.08429670744212886,
+              "ci95": [
+                -0.04645822054846069,
+                -0.007012215215615193
+              ],
+              "one_sided_p": 0.99442,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_distance": {
+              "gain": -0.007834682376648607,
+              "contender": 0.10389174693843563,
+              "comparator": 0.09605706456178703,
+              "ci95": [
+                -0.013104391358670132,
+                -0.0036907129706652965
+              ],
+              "one_sided_p": 0.99997,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_change": {
+              "gain": -0.039856160437614786,
+              "contender": 0.16534103581934798,
+              "comparator": 0.12548487538173322,
+              "ci95": [
+                -0.05001803593650454,
+                -0.029408646816977444
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "network_loss": {
+              "gain": 0.004531089753261583,
+              "contender": 0.09214711570021826,
+              "comparator": 0.09667820545347984,
+              "ci95": [
+                -0.0052161065939933015,
+                0.013019217313065925
+              ],
+              "one_sided_p": 0.17501,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "regional_instability": {
+              "gain": -0.03537405657022804,
+              "contender": 0.19023665347522162,
+              "comparator": 0.15486259690499357,
+              "ci95": [
+                -0.05303470154786323,
+                -0.019762373858465375
+              ],
+              "one_sided_p": 1.0,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "A_first": {
+              "gain": -0.025677406757626423,
+              "contender": 0.15236631000772793,
+              "comparator": 0.12668890325010154,
+              "ci95": [
+                -0.054868834805991445,
+                -0.006736636375893493
+              ],
+              "one_sided_p": 0.99807,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "recovery": {
+              "gain": -0.03959326984894118,
+              "contender": 0.20545801752639117,
+              "comparator": 0.1658647476774501,
+              "ci95": [
+                -0.07074782627426054,
+                -0.010961369581735141
+              ],
+              "one_sided_p": 0.99433,
+              "clusters": 45,
+              "holm": 1.0,
+              "win": false
+            }
+          },
+          "against_initial": {
+            "radius": {
+              "gain": -0.0003028710266618667,
+              "contender": 0.03408074458871278,
+              "comparator": 0.03377787356205094,
+              "ci95": [
+                -0.000944796508095345,
+                0.0002615083069647379
+              ],
+              "one_sided_p": 0.82302,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "native_contact": {
+              "gain": -0.00020726386659825286,
+              "contender": 0.04609370609499885,
+              "comparator": 0.04588644222840063,
+              "ci95": [
+                -0.0009318998867338788,
+                0.00042923682002727416
+              ],
+              "one_sided_p": 0.70906,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "block_distance": {
+              "gain": -6.285753649782674e-05,
+              "contender": 0.025012142551029407,
+              "comparator": 0.024949285014531575,
+              "ci95": [
+                -0.00039134916266644817,
+                0.0002537238819575239
+              ],
+              "one_sided_p": 0.64334,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "instability": {
+              "gain": 0.0013766849495920927,
+              "contender": 0.11055505733882925,
+              "comparator": 0.11193174228842134,
+              "ci95": [
+                -0.0045134717844016485,
+                0.007664424892375286
+              ],
+              "one_sided_p": 0.32799,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_distance": {
+              "gain": -0.00030260420227236703,
+              "contender": 0.10389174693843563,
+              "comparator": 0.10358914273616322,
+              "ci95": [
+                -0.0010356420690752835,
+                0.0004555566781649696
+              ],
+              "one_sided_p": 0.7795,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "pair_change": {
+              "gain": -0.0018388724621431337,
+              "contender": 0.16534103581934798,
+              "comparator": 0.16350216335720483,
+              "ci95": [
+                -0.012508121537573542,
+                0.0088362799750434
+              ],
+              "one_sided_p": 0.63453,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "network_loss": {
+              "gain": 0.00019007723230734684,
+              "contender": 0.09214711570021826,
+              "comparator": 0.09233719293252562,
+              "ci95": [
+                -0.0017305435945535199,
+                0.002175212920264575
+              ],
+              "one_sided_p": 0.42599,
+              "clusters": 48,
+              "holm": 1.0,
+              "win": false
+            },
+            "regional_instability": {
+              "gain": 0.0013361687533221427,
+              "contender": 0.19023665347522162,
+              "comparator": 0.1915728222285437,
+              "ci95": [
+                -0.002840659158397536,
+                0.005737028229212505
+              ],
+              "one_sided_p": 0.27571,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "A_first": {
+              "gain": 0.001038464209131962,
+              "contender": 0.15236631000772793,
+              "comparator": 0.15340477421685994,
+              "ci95": [
+                -0.0038994398005541813,
+                0.005596547670297202
+              ],
+              "one_sided_p": 0.3386,
+              "clusters": 47,
+              "holm": 1.0,
+              "win": false
+            },
+            "recovery": {
+              "gain": 0.02242378666990675,
+              "contender": 0.20545801752639117,
+              "comparator": 0.22788180419629797,
+              "ci95": [
+                0.009052391150366042,
+                0.03629591477211585
+              ],
+              "one_sided_p": 0.00119,
+              "clusters": 45,
+              "holm": 0.0119,
+              "win": true
+            }
+          },
+          "event_diagnostics": {
+            "instability": {
+              "observed_rate": 0.16728301249577843,
+              "generated_rate": 0.1643311618752111,
+              "average_longest_dwell_observed": 6.356533589057689,
+              "average_longest_dwell_generated": 7.396302271131728,
+              "no_event_branch_switch_rate": 0.0011840863194785627
+            },
+            "pair_change": {
+              "observed_rate": 0.21913580246913586,
+              "generated_rate": 0.2130594135802469,
+              "average_longest_dwell_observed": 6.306338028169013,
+              "average_longest_dwell_generated": 4.66627999094613,
+              "no_event_branch_switch_rate": 0.09348041186110508
+            },
+            "network_loss": {
+              "observed_rate": 0.15309436000686788,
+              "generated_rate": 0.12055827617708016,
+              "average_longest_dwell_observed": 7.9013115447362745,
+              "average_longest_dwell_generated": 10.833139228602118,
+              "no_event_branch_switch_rate": 0.02510033656998829
+            },
+            "regional_instability": {
+              "observed_rate": 0.258328337539143,
+              "generated_rate": 0.22032755857472516,
+              "average_longest_dwell_observed": 6.1136270689237895,
+              "average_longest_dwell_generated": 7.66161187067178,
+              "no_event_branch_switch_rate": 0.001035698602377549
+            },
+            "A_first": {
+              "observed_rate": 0.18242293043524843,
+              "generated_rate": 0.1646287066794776,
+              "average_longest_dwell_observed": 6.020959787333672,
+              "average_longest_dwell_generated": 6.813472021891151,
+              "no_event_branch_switch_rate": 0.0
+            },
+            "recovery": {
+              "observed_rate": 0.3833574849261124,
+              "generated_rate": 0.27526961407782485,
+              "average_longest_dwell_observed": 5.226758911630818,
+              "average_longest_dwell_generated": 5.11960244918529,
+              "no_event_branch_switch_rate": 0.01548928169185284
+            }
+          },
+          "rows": 6981
+        }
+      },
+      "group_over_atom": {
+        "radius": {
+          "gain": -0.00024655071962612524,
+          "contender": 0.03408074458871278,
+          "comparator": 0.03383419386908668,
+          "ci95": [
+            -0.0008236867926810705,
+            0.00026057441186781526
+          ],
+          "one_sided_p": 0.79353,
+          "clusters": 48,
+          "holm": 1.0,
+          "win": false
+        },
+        "native_contact": {
+          "gain": -0.00010073537776878292,
+          "contender": 0.04609370609499885,
+          "comparator": 0.045992970717230096,
+          "ci95": [
+            -0.0005688177867038273,
+            0.00037305287130009204
+          ],
+          "one_sided_p": 0.65783,
+          "clusters": 48,
+          "holm": 1.0,
+          "win": false
+        },
+        "block_distance": {
+          "gain": -1.0773814934450181e-05,
+          "contender": 0.025012142551029407,
+          "comparator": 0.02500136873609496,
+          "ci95": [
+            -0.0002046701950526897,
+            0.00018508570014626793
+          ],
+          "one_sided_p": 0.54133,
+          "clusters": 48,
+          "holm": 1.0,
+          "win": false
+        },
+        "instability": {
+          "gain": 0.0009704528004685932,
+          "contender": 0.11055505733882925,
+          "comparator": 0.11152551013929786,
+          "ci95": [
+            -0.004988676314014147,
+            0.007557937637530078
+          ],
+          "one_sided_p": 0.38971,
+          "clusters": 47,
+          "holm": 1.0,
+          "win": false
+        },
+        "pair_distance": {
+          "gain": -0.0010069413774853736,
+          "contender": 0.10389174693843563,
+          "comparator": 0.10288480556095025,
+          "ci95": [
+            -0.0015961429335838162,
+            -0.00042647921333415536
+          ],
+          "one_sided_p": 0.99924,
+          "clusters": 48,
+          "holm": 1.0,
+          "win": false
+        },
+        "pair_change": {
+          "gain": -0.0010255413290895085,
+          "contender": 0.16534103581934798,
+          "comparator": 0.1643154944902585,
+          "ci95": [
+            -0.0069079575715241615,
+            0.0045207106036904395
+          ],
+          "one_sided_p": 0.63529,
+          "clusters": 48,
+          "holm": 1.0,
+          "win": false
+        },
+        "network_loss": {
+          "gain": -0.0003223850263384274,
+          "contender": 0.09214711570021826,
+          "comparator": 0.09182473067387982,
+          "ci95": [
+            -0.0013475200516343893,
+            0.0006523572986506496
+          ],
+          "one_sided_p": 0.73254,
+          "clusters": 48,
+          "holm": 1.0,
+          "win": false
+        },
+        "regional_instability": {
+          "gain": 0.0009663633028319873,
+          "contender": 0.19023665347522162,
+          "comparator": 0.1912030167780536,
+          "ci95": [
+            -0.0030277283915976015,
+            0.005249006212456444
+          ],
+          "one_sided_p": 0.32943,
+          "clusters": 47,
+          "holm": 1.0,
+          "win": false
+        },
+        "A_first": {
+          "gain": -0.00196870032040172,
+          "contender": 0.15236631000772793,
+          "comparator": 0.1503976096873262,
+          "ci95": [
+            -0.008382631094426878,
+            0.0021974469833043815
+          ],
+          "one_sided_p": 0.60919,
+          "clusters": 47,
+          "holm": 1.0,
+          "win": false
+        },
+        "recovery": {
+          "gain": 0.01838651621581883,
+          "contender": 0.20545801752639117,
+          "comparator": 0.22384453374221003,
+          "ci95": [
+            0.003630773664362747,
+            0.03298282380554988
+          ],
+          "one_sided_p": 0.00906,
+          "clusters": 45,
+          "holm": 0.0906,
+          "win": false
+        }
+      },
+      "source_replay_delta": 0.0
+    }
+  },
+  "history_ns": 2,
+  "horizon_ns": 16
+}
