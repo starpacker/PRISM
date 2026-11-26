@@ -9,7 +9,7 @@ import time
 import numpy as np
 import torch
 
-from prism.regime_rollout import CONTINUOUS, regime_labels
+from prism.regime_rollout import CONTINUOUS, longest_dwell, regime_labels
 from scripts import run_atom_alignment as ex
 from scripts.audit_contact_rollout_runtime import restore_bundle
 from scripts.audit_distilled_trajectories import LEADS, audit_paths, rate_means
@@ -63,9 +63,9 @@ def path_study(protocol,reg,rows,device):
 
 
 @torch.inference_mode()
-def semantics(model,stats,encoded,seed):
+def semantics(model,stats,encoded,seed,lengths):
     logits,_,_=model.components(encoded.history,encoded.task,encoded.temp,encoded.time)
-    b,h,d=encoded.history.shape
+    b,_,d=encoded.history.shape
     device=encoded.history.device
     rng=torch.Generator(device=device).manual_seed(seed)
     regime=torch.arange(4,device=device).repeat_interleave(16)[None].expand(b,-1)
@@ -77,7 +77,13 @@ def semantics(model,stats,encoded,seed):
                            stats[encoded.task,1,0].repeat_interleave(64))
     rates=torch.nn.functional.one_hot(realized,4).float().reshape(b,4,16,4).mean(2)
     truth=regime_labels(encoded.truth,encoded.task,stats[encoded.task,1,0])
-    return logits.softmax(-1).cpu().numpy(),rates.cpu().numpy(),truth.cpu().numpy()
+    ticks=encoded.task.new_tensor(lengths)
+    dwell=longest_dwell(decoded.flatten(0,1),encoded.task.repeat_interleave(64)).reshape(b,4,16)
+    measured=longest_dwell(encoded.truth,encoded.task)
+    per_mode_survival=(dwell[...,None]>=ticks).float().mean(2)
+    predicted=(per_mode_survival*logits.softmax(-1)[...,None]).sum(1)
+    observed=(measured[:,None]>=ticks).float()
+    return tuple(v.cpu().numpy() for v in (logits.softmax(-1),rates,truth,observed,predicted))
 
 
 def semantics_study(protocol,rows,device,arms):
@@ -86,6 +92,7 @@ def semantics_study(protocol,rows,device,arms):
     folder=RESULT/"component_audit"
     folder.mkdir(exist_ok=True)
     result,records={},[]
+    lengths=protocol["cfg"]["component_dwell"]
     for seed in protocol["cfg"]["seeds"]:
         cached=None
         for arm in arms:
@@ -98,16 +105,21 @@ def semantics_study(protocol,rows,device,arms):
             with gzip.open(path,"wt") as stream:
                 for j in range(0,len(rows),64):
                     part=rows[j:j+64]
-                    expected,observed,truth=semantics(model.dynamics,stats,cached.select(slice(j,j+64)),
-                                                     seed+j+26118115)
-                    for (tr,q,t,y),prior,actual,reg in zip(part,expected,observed,truth,strict=True):
+                    batch=cached.select(slice(j,j+64))
+                    expected,observed,truth,survival,prob=semantics(model.dynamics,stats,batch,
+                                                                   seed+j+26118115,lengths)
+                    for (tr,q,t,y),prior,actual,reg,dwell,pred in zip(
+                            part,expected,observed,truth,survival,prob,strict=True):
                         true=np.eye(4)[reg]
                         realized=prior @ actual
-                        measure=np.r_[true,prior,realized,np.diagonal(actual),actual[reg,reg]]
+                        brier=(pred-dwell)**2
+                        measure=np.r_[true,prior,realized,np.diagonal(actual),actual[reg,reg],dwell,pred,brier]
                         by_task[q.task][tr.protein].append(measure)
                         stream.write(json.dumps(dict(protein=tr.protein,task=q.task,query=q.key,origin=t,
                            temp=tr.temp,replica=tr.replica,true_mode=int(reg),prior=prior.tolist(),
-                           realized_mode=realized.tolist(),conditional=actual.tolist()),allow_nan=False)+"\n")
+                           realized_mode=realized.tolist(),conditional=actual.tolist(),
+                           true_dwell_survival=dwell.tolist(),generated_dwell_survival=pred.tolist(),
+                           dwell_brier=brier.tolist()),allow_nan=False)+"\n")
             result[f"{arm}_{seed}"]={q:np.mean([np.mean(x,axis=0) for x in cases.values()],axis=0).tolist()
                                       for q,cases in by_task.items()}
             records.append(dict(arm=arm,seed=seed,rows=len(rows),sha256=ex.sha(path),
@@ -118,8 +130,9 @@ def semantics_study(protocol,rows,device,arms):
     file="summary.json" if tuple(arms)==ARMS else "source.json"
     ex.save(folder/file,dict(scope="48-domain stratified physical mode diagnostic",
         measurement=["actual_mode_fraction[4]","predicted_prior[4]","generated_mode_fraction[4]",
-                     "conditional_match_rate[4]","conditional_match_at_true_mode"],
-        scores=scores,records=records))
+                     "conditional_match_rate[4]","conditional_match_at_true_mode",
+                     "dwell_truth[4]","dwell_generated[4]","dwell_brier[4]"],
+        dwell_lengths_ns=lengths,scores=scores,records=records))
 
 
 def main():
