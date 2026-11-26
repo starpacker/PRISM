@@ -7,6 +7,7 @@ import torch
 
 from prism.contact_aware_support import ContactAwareSelector
 from prism.edge_projection import SelectedEdgeGeometry
+from prism.pair_measurement import SelectedPairGeometry
 from prism.peptide_neighborhoods import PeptideSelector, SelectedPeptideGeometry
 from prism.regime_rollout import RegimeRollout
 from prism.relation_bottleneck import RelationBottleneck
@@ -37,9 +38,11 @@ def assemble_bundle(bundle, device):
     state=bundle["model"]
     peptide=c.get("peptide")
     relation=c.get("relation_bottleneck")
-    key="geometry.base" if relation else "geometry"
-    prior_mean=state["geometry.prior_mean" if relation else "latent_mean"]
-    prior_scale=state["geometry.prior_scale" if relation else "latent_scale"]
+    pair=c.get("measured_pair")
+    outer="geometry.base" if pair else "geometry"
+    key=f"{outer}.base" if relation else outer
+    prior_mean=state[f"{outer}.prior_mean" if relation else "latent_mean"]
+    prior_scale=state[f"{outer}.prior_scale" if relation else "latent_scale"]
     if c.get("edge_channels"):
         edge_key=f"{key}.base" if peptide else key
         geometry=SelectedEdgeGeometry(geometry,state[f"{edge_key}.active"],bundle["stats"],
@@ -49,6 +52,8 @@ def assemble_bundle(bundle, device):
         geometry=SelectedPeptideGeometry(geometry,state[f"{key}.active"],peptide["channels"])
     if relation:
         geometry=RelationBottleneck(geometry,c["dimension"],prior_mean,prior_scale)
+    if pair:
+        geometry=SelectedPairGeometry(geometry,bundle["stats"])
     dynamics=RegimeRollout(c["dimension"])
     dim=c["dimension"]-2
     model=SparseAnchorForecaster(selector,geometry,dynamics,torch.zeros(dim),torch.ones(dim),c["capacity"]).to(device)
