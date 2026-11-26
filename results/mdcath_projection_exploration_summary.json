@@ -1,0 +1,5423 @@
+{
+  "validation": {
+    "projection": {
+      "deterministic_26112706": {
+        "radius": {
+          "overlap": 0.6567662868709747,
+          "distinct_top_groups": 2.0416666666666665,
+          "effective_groups_per_slot": 1.1281545732007001,
+          "tv_vs_instability": 0.0004512282975916736,
+          "switched_vs_instability": 0.0
+        },
+        "native_contact": {
+          "overlap": 0.6567429362509921,
+          "distinct_top_groups": 2.0416666666666665,
+          "effective_groups_per_slot": 1.1281361947990716,
+          "tv_vs_instability": 0.00024397650153701564,
+          "switched_vs_instability": 0.0
+        },
+        "block_distance": {
+          "overlap": 0.6567278822196546,
+          "distinct_top_groups": 2.0416666666666665,
+          "effective_groups_per_slot": 1.1279738970945303,
+          "tv_vs_instability": 0.00024493524960282663,
+          "switched_vs_instability": 0.0
+        },
+        "instability": {
+          "overlap": 0.6566435710746725,
+          "distinct_top_groups": 2.0416666666666665,
+          "effective_groups_per_slot": 1.1282271262768049,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      },
+      "explore_26112706": {
+        "radius": {
+          "overlap": 0.46210037782934815,
+          "distinct_top_groups": 2.0416666666666665,
+          "effective_groups_per_slot": 1.1095327245934425,
+          "tv_vs_instability": 0.0005439985345605408,
+          "switched_vs_instability": 0.0
+        },
+        "native_contact": {
+          "overlap": 0.46205342662528043,
+          "distinct_top_groups": 2.0416666666666665,
+          "effective_groups_per_slot": 1.1095828804192822,
+          "tv_vs_instability": 0.00025418522214155405,
+          "switched_vs_instability": 0.0
+        },
+        "block_distance": {
+          "overlap": 0.4621048005587664,
+          "distinct_top_groups": 2.0416666666666665,
+          "effective_groups_per_slot": 1.108557128906244,
+          "tv_vs_instability": 0.0002933608723579574,
+          "switched_vs_instability": 0.0
+        },
+        "instability": {
+          "overlap": 0.4620371938177477,
+          "distinct_top_groups": 2.0416666666666665,
+          "effective_groups_per_slot": 1.1086836320810447,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      },
+      "explore_overlap_26112706": {
+        "radius": {
+          "overlap": 0.3741867412037605,
+          "distinct_top_groups": 2.3194444444444446,
+          "effective_groups_per_slot": 1.3539154409751903,
+          "tv_vs_instability": 0.0013790428245949106,
+          "switched_vs_instability": 0.0
+        },
+        "native_contact": {
+          "overlap": 0.37410520057364516,
+          "distinct_top_groups": 2.3333333333333335,
+          "effective_groups_per_slot": 1.3538725124476676,
+          "tv_vs_instability": 0.001104490256137463,
+          "switched_vs_instability": 0.0023148148148148147
+        },
+        "block_distance": {
+          "overlap": 0.3744140115539246,
+          "distinct_top_groups": 2.3194444444444446,
+          "effective_groups_per_slot": 1.3513883266609463,
+          "tv_vs_instability": 0.0007725699213377982,
+          "switched_vs_instability": 0.0
+        },
+        "instability": {
+          "overlap": 0.37432545319313354,
+          "distinct_top_groups": 2.3194444444444446,
+          "effective_groups_per_slot": 1.3512740967920176,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      },
+      "deterministic_26112707": {
+        "radius": {
+          "overlap": 0.3998610551100927,
+          "distinct_top_groups": 2.0277777777777777,
+          "effective_groups_per_slot": 1.2549519233501174,
+          "tv_vs_instability": 0.0013994308883967608,
+          "switched_vs_instability": 0.0
+        },
+        "native_contact": {
+          "overlap": 0.3998612398720798,
+          "distinct_top_groups": 2.0277777777777777,
+          "effective_groups_per_slot": 1.2531085952070669,
+          "tv_vs_instability": 0.0006567190770471617,
+          "switched_vs_instability": 0.0
+        },
+        "block_distance": {
+          "overlap": 0.3998625247075168,
+          "distinct_top_groups": 2.0277777777777777,
+          "effective_groups_per_slot": 1.2539958676857788,
+          "tv_vs_instability": 0.0012545425390573903,
+          "switched_vs_instability": 0.0
+        },
+        "instability": {
+          "overlap": 0.39986355391669637,
+          "distinct_top_groups": 2.0277777777777777,
+          "effective_groups_per_slot": 1.2508624622889997,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      },
+      "explore_26112707": {
+        "radius": {
+          "overlap": 0.3999977143826141,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.056567693445683,
+          "tv_vs_instability": 0.00034673510963604566,
+          "switched_vs_instability": 0.0
+        },
+        "native_contact": {
+          "overlap": 0.3999977389426582,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0556444184595948,
+          "tv_vs_instability": 0.00015176807732151238,
+          "switched_vs_instability": 0.0
+        },
+        "block_distance": {
+          "overlap": 0.39999771490174907,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.056246543651125,
+          "tv_vs_instability": 0.0002841894473768028,
+          "switched_vs_instability": 0.0
+        },
+        "instability": {
+          "overlap": 0.3999978389868832,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.054911877662795,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      },
+      "explore_overlap_26112707": {
+        "radius": {
+          "overlap": 0.39754193452365033,
+          "distinct_top_groups": 2.0694444444444446,
+          "effective_groups_per_slot": 1.3940448802722778,
+          "tv_vs_instability": 0.001572703115001566,
+          "switched_vs_instability": 0.0
+        },
+        "native_contact": {
+          "overlap": 0.3975434961892115,
+          "distinct_top_groups": 2.0694444444444446,
+          "effective_groups_per_slot": 1.3915578242576088,
+          "tv_vs_instability": 0.0006056768972534478,
+          "switched_vs_instability": 0.0
+        },
+        "block_distance": {
+          "overlap": 0.39754685142145557,
+          "distinct_top_groups": 2.0694444444444446,
+          "effective_groups_per_slot": 1.3939623478265568,
+          "tv_vs_instability": 0.0014064231269617343,
+          "switched_vs_instability": 0.0
+        },
+        "instability": {
+          "overlap": 0.3975373778328891,
+          "distinct_top_groups": 2.0694444444444446,
+          "effective_groups_per_slot": 1.3906658838187382,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      }
+    },
+    "metrics": {
+      "radius": {
+        "4": {
+          "means": {
+            "deterministic_26112706": 0.028957822819292132,
+            "deterministic_26112707": 0.01559908038082843,
+            "explore_26112706": 0.017612348950933665,
+            "explore_26112707": 0.015162580226185836,
+            "explore_overlap_26112706": 0.01970226739326285,
+            "explore_overlap_26112707": 0.0151133778401547
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.005890987011500531,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.009410495399303425,
+                  -0.002456824260298162
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.004870628983351505,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.008358413157839095,
+                  -0.0016125650611583193
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "8": {
+          "means": {
+            "deterministic_26112706": 0.03421732505861049,
+            "deterministic_26112707": 0.020774240941844054,
+            "explore_26112706": 0.026377020390807755,
+            "explore_26112707": 0.021099312166269455,
+            "explore_overlap_26112706": 0.02742296162371834,
+            "explore_overlap_26112707": 0.021137059291100338
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.003757616721688666,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.006738960606890032,
+                  -0.0011783763086390929
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.003215772542817932,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.006136575087212906,
+                  -0.0006539877875184174
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "16": {
+          "means": {
+            "deterministic_26112706": 0.03504769877892815,
+            "deterministic_26112707": 0.027287755911755893,
+            "explore_26112706": 0.028946433539709285,
+            "explore_26112707": 0.02866486439274417,
+            "explore_overlap_26112706": 0.03126539280896799,
+            "explore_overlap_26112707": 0.02868810173175815
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.002362078379115297,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0055823384955551265,
+                  0.00012502972709221982
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.0011909800749789511,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.003977398014103527,
+                  0.0010804687670315615
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "32": {
+          "means": {
+            "deterministic_26112706": 0.04175055562518537,
+            "deterministic_26112707": 0.04071427291880051,
+            "explore_26112706": 0.05289474281016737,
+            "explore_26112707": 0.040016924923596285,
+            "explore_overlap_26112706": 0.047186846301580467,
+            "explore_overlap_26112707": 0.03924467413324035
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0052234195948888855,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0029645515290515805,
+                  0.0073595281748566775
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.001983345945417467,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  1.6082193501966443e-05,
+                  0.0037755736248477156
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "64": {
+          "means": {
+            "deterministic_26112706": 0.08315397299722666,
+            "deterministic_26112707": 0.04812269211591532,
+            "explore_26112706": 0.20263351316356826,
+            "explore_26112707": 0.04374662490509865,
+            "explore_overlap_26112706": 0.19346982124261558,
+            "explore_overlap_26112707": 0.04261487593046493
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.05755173647776246,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.054048037875812346,
+                  0.0616335299813525
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.05240401602996927,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.04916281680909581,
+                  0.05598086683506457
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        }
+      },
+      "native_contact": {
+        "4": {
+          "means": {
+            "deterministic_26112706": 0.10410749196954486,
+            "deterministic_26112707": 0.1083232281380333,
+            "explore_26112706": 0.10268188274737138,
+            "explore_26112707": 0.10841178214953591,
+            "explore_overlap_26112706": 0.10432568202183272,
+            "explore_overlap_26112707": 0.10846934792870241
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.000668527605335435,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0018867162384898011,
+                  0.0005267118751362439
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.00018215492147848834,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0007170728733197189,
+                  0.001046150258237807
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "8": {
+          "means": {
+            "deterministic_26112706": 0.10941857881132616,
+            "deterministic_26112707": 0.11881690940936096,
+            "explore_26112706": 0.11112111845674615,
+            "explore_26112707": 0.11919738538239875,
+            "explore_overlap_26112706": 0.11244188643306391,
+            "explore_overlap_26112707": 0.11925762828064358
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0010415078092288845,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0004429338721416166,
+                  0.002422259696282304
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0017320132465101779,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0007046531022448714,
+                  0.002729585047442621
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "16": {
+          "means": {
+            "deterministic_26112706": 0.10985828704562867,
+            "deterministic_26112707": 0.1276238202085046,
+            "explore_26112706": 0.11275430489331484,
+            "explore_26112707": 0.12804641613102932,
+            "explore_overlap_26112706": 0.11455537513312367,
+            "explore_overlap_26112707": 0.12809847601844618
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0016593068851054544,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -7.354708003630455e-05,
+                  0.00335550079802892
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0025858719487183,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.001082304727080757,
+                  0.004063320862324973
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "32": {
+          "means": {
+            "deterministic_26112706": 0.11548434233474028,
+            "deterministic_26112707": 0.15353684729456696,
+            "explore_26112706": 0.11724674026481807,
+            "explore_26112707": 0.15352587142519447,
+            "explore_overlap_26112706": 0.11915252857013708,
+            "explore_overlap_26112707": 0.153448000605244
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0008757110303526539,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.000987592478648164,
+                  0.002708463600396903
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0017896697730369244,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.00023377528280737664,
+                  0.0033479442712834708
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "64": {
+          "means": {
+            "deterministic_26112706": 0.1288898880270103,
+            "deterministic_26112707": 0.18649936519149277,
+            "explore_26112706": 0.12812713921044228,
+            "explore_26112707": 0.18552483854000457,
+            "explore_overlap_26112706": 0.1309046445724865,
+            "explore_overlap_26112707": 0.18535118597921812
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.0008686377340280967,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0049429755633253886,
+                  0.0033050121442000906
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.00043328866660077544,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0041374659246583975,
+                  0.005101028526890637
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        }
+      },
+      "block_distance": {
+        "4": {
+          "means": {
+            "deterministic_26112706": 0.03170699031195707,
+            "deterministic_26112707": 0.021125773187830217,
+            "explore_26112706": 0.021933318697847426,
+            "explore_26112707": 0.02085736734119968,
+            "explore_overlap_26112706": 0.02205910319591769,
+            "explore_overlap_26112707": 0.020917827075916447
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.005021038730370088,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.008883136152225133,
+                  -0.0013929072218565525
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.0049279166139765745,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.008496750061426105,
+                  -0.0016161170477668441
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "8": {
+          "means": {
+            "deterministic_26112706": 0.036798979440290064,
+            "deterministic_26112707": 0.02616606538908349,
+            "explore_26112706": 0.03056128894806736,
+            "explore_26112707": 0.026804962363611493,
+            "explore_overlap_26112706": 0.031073051064999566,
+            "explore_overlap_26112707": 0.02687649873809682
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.0027993967588473526,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.005931745840320622,
+                  -0.00019584936946759793
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.002507747513138586,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.005503471687229144,
+                  -5.899644311284562e-05
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "16": {
+          "means": {
+            "deterministic_26112706": 0.042704596649855375,
+            "deterministic_26112707": 0.04183610077274756,
+            "explore_26112706": 0.04201263598062926,
+            "explore_26112707": 0.0433007592930355,
+            "explore_overlap_26112706": 0.041987727835981384,
+            "explore_overlap_26112707": 0.043299975119427674
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0003863489255309105,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0030781491117927036,
+                  0.0030505052337604062
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0003735027664030592,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0026165012984872894,
+                  0.002735157224783002
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "32": {
+          "means": {
+            "deterministic_26112706": 0.03643782332073897,
+            "deterministic_26112707": 0.052599380284340844,
+            "explore_26112706": 0.038687561379952565,
+            "explore_26112707": 0.05163841306542357,
+            "explore_overlap_26112706": 0.03352174569024808,
+            "explore_overlap_26112707": 0.05051437757598857
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0006443854201481574,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.002065887052029009,
+                  0.002988297747409281
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.0025005401694215834,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.004995270126124119,
+                  -0.0006213889947199876
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "64": {
+          "means": {
+            "deterministic_26112706": 0.06348347614726259,
+            "deterministic_26112707": 0.05888483626767993,
+            "explore_26112706": 0.17991899233311415,
+            "explore_26112707": 0.05352718595208393,
+            "explore_overlap_26112706": 0.17059066539837253,
+            "explore_overlap_26112707": 0.05201853422396299
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.05553893293512777,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.052475542133712826,
+                  0.05880371750988868
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.05012044360369652,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0473987425763173,
+                  0.052852295471691624
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        }
+      },
+      "instability": {
+        "4": {
+          "means": {
+            "coordinate_direct": 0.05040849868167573,
+            "deterministic_26112706": 0.058425922703357655,
+            "deterministic_26112706@mask": 0.05842425296293937,
+            "deterministic_26112706@swap": 0.0584244589492984,
+            "deterministic_26112707": 0.05895691126568162,
+            "deterministic_26112707@mask": 0.05895699019521968,
+            "deterministic_26112707@swap": 0.05895702430735527,
+            "explore_26112706": 0.058821701489829965,
+            "explore_26112706@mask": 0.05882116210585978,
+            "explore_26112706@swap": 0.05882126759434239,
+            "explore_26112707": 0.058947288617923484,
+            "explore_26112707@mask": 0.05894729148449665,
+            "explore_26112707@swap": 0.058947302009150916,
+            "explore_overlap_26112706": 0.05901948602843417,
+            "explore_overlap_26112706@mask": 0.059018552958080395,
+            "explore_overlap_26112706@swap": 0.059019759190385615,
+            "explore_overlap_26112707": 0.05896391745381252,
+            "explore_overlap_26112707@mask": 0.058963909830017744,
+            "explore_overlap_26112707@swap": 0.058964011580223144,
+            "fit_prior": 0.06091188846602896,
+            "observable_direct": 0.050010565625782745
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.01231866289777226,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.006578369517317222,
+                  0.0457283671862759
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.011949210707518953,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.010038240522186433,
+                  0.04923571395281086
+                ]
+              },
+              "@mask": {
+                "difference": 9.250609562283069e-07,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -1.9302337975545743e-07,
+                  2.653283009728885e-06
+                ]
+              },
+              "@swap": {
+                "difference": 8.826135929991015e-07,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -9.831095937426312e-07,
+                  3.169980837750981e-06
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.00024507874598386786,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -9.964081792374153e-06,
+                  0.0007222585257150385
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.012563741643756128,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.006551692531130138,
+                  0.046442942041562546
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.012194289453502817,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.010025353750091424,
+                  0.04995593036156615
+                ]
+              },
+              "@mask": {
+                "difference": 2.8873797077747706e-07,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -1.1116392099368315e-07,
+                  7.797111231362556e-07
+                ]
+              },
+              "@swap": {
+                "difference": 2.470547133337359e-07,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -4.378282032808011e-07,
+                  9.240565360824147e-07
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.00034614390131235546,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -1.2383020471940549e-05,
+                  0.0009426511709615297
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.012664806799084613,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.00643208825853287,
+                  0.046599884695330995
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.012295354608831308,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.009972907077770696,
+                  0.050092949832855616
+                ]
+              },
+              "@mask": {
+                "difference": 6.144997771391904e-07,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -3.2058923402358586e-07,
+                  2.0483257927330214e-06
+                ]
+              },
+              "@swap": {
+                "difference": -3.512572978824931e-08,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -1.317571882753756e-06,
+                  1.1148010696303124e-06
+                ]
+              }
+            }
+          },
+          "cases": 62,
+          "hits": 4
+        },
+        "8": {
+          "means": {
+            "coordinate_direct": 0.12182094866393917,
+            "deterministic_26112706": 0.11706560820442255,
+            "deterministic_26112706@mask": 0.1170630230678388,
+            "deterministic_26112706@swap": 0.1170642030084255,
+            "deterministic_26112707": 0.11956989784859053,
+            "deterministic_26112707@mask": 0.11957029924697435,
+            "deterministic_26112707@swap": 0.11957062484527718,
+            "explore_26112706": 0.11823192341268549,
+            "explore_26112706@mask": 0.11823133745294143,
+            "explore_26112706@swap": 0.11823211800628884,
+            "explore_26112707": 0.11961048425904124,
+            "explore_26112707@mask": 0.11961048769533632,
+            "explore_26112707@swap": 0.11961050334264359,
+            "explore_overlap_26112706": 0.117087981020285,
+            "explore_overlap_26112706@mask": 0.11708671825360545,
+            "explore_overlap_26112706@swap": 0.11709073786888823,
+            "explore_overlap_26112707": 0.11970966936029918,
+            "explore_overlap_26112707@mask": 0.11970975450387059,
+            "explore_overlap_26112707@swap": 0.11971031703159767,
+            "fit_prior": 0.14033688504456374,
+            "observable_direct": 0.08631116062016954
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.0014098241989472637,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.02810210812940561,
+                  0.03607405065231703
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.03346062773098256,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.00811990313322479,
+                  0.07864486553541805
+                ]
+              },
+              "@mask": {
+                "difference": 1.4060292197898745e-06,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -1.3249374093367706e-06,
+                  5.14294845657205e-06
+                ]
+              },
+              "@swap": {
+                "difference": 8.98904570105923e-07,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -3.657108357089294e-06,
+                  6.013255449724366e-06
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0006547305686899896,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -9.216624328572986e-05,
+                  0.0018266424866804965
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.002064554767637248,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.027757136379104184,
+                  0.03771368266537088
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.03411535829967255,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.007847057073039551,
+                  0.07966286999952239
+                ]
+              },
+              "@mask": {
+                "difference": 3.6904375209528266e-07,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -7.993015381439352e-07,
+                  1.6226127701651169e-06
+                ]
+              },
+              "@swap": {
+                "difference": 5.6055429794197794e-08,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -1.9531021828502255e-06,
+                  1.9476074900700107e-06
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0001883248244126637,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.001092717357504278,
+                  0.0016369997021750265
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.0015981490233599228,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.028229967886074014,
+                  0.03743974336048343
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.03364895255539522,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.008424835126815177,
+                  0.0794230896071073
+                ]
+              },
+              "@mask": {
+                "difference": 9.532803611965309e-07,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -1.3227245370472255e-06,
+                  4.2653951779482e-06
+                ]
+              },
+              "@swap": {
+                "difference": -1.2244845123581275e-06,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -4.750856482279799e-06,
+                  1.589248143631461e-06
+                ]
+              }
+            }
+          },
+          "cases": 62,
+          "hits": 10
+        },
+        "16": {
+          "means": {
+            "coordinate_direct": 0.1131302411902301,
+            "deterministic_26112706": 0.12544145283398883,
+            "deterministic_26112706@mask": 0.12544127238437947,
+            "deterministic_26112706@swap": 0.1254458416424903,
+            "deterministic_26112707": 0.13393789517610175,
+            "deterministic_26112707@mask": 0.13393847339353865,
+            "deterministic_26112707@swap": 0.13393901731211202,
+            "explore_26112706": 0.1268290079549527,
+            "explore_26112706@mask": 0.12683037922169887,
+            "explore_26112706@swap": 0.12683366467730287,
+            "explore_26112707": 0.13394885094973483,
+            "explore_26112707@mask": 0.13394875164254752,
+            "explore_26112707@swap": 0.13394855971559558,
+            "explore_overlap_26112706": 0.12591436362477612,
+            "explore_overlap_26112706@mask": 0.12591470383132375,
+            "explore_overlap_26112706@swap": 0.12592242445648724,
+            "explore_overlap_26112707": 0.13397325206399627,
+            "explore_overlap_26112707@mask": 0.13397317560990335,
+            "explore_overlap_26112707@swap": 0.13397359692997404,
+            "fit_prior": 0.16772087977821465,
+            "observable_direct": 0.11273174835516134
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.016769455690257673,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.02479106405486305,
+                  0.05406066359721063
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.015221934901548264,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.025899297819340233,
+                  0.052556228869437144
+                ]
+              },
+              "@mask": {
+                "difference": 2.935115675466303e-07,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -4.604439608002076e-06,
+                  5.2453207252539465e-06
+                ]
+              },
+              "@swap": {
+                "difference": -1.7206970213329473e-06,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -9.575966667077174e-06,
+                  5.351048090041599e-06
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0007095103959609783,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.00048592168995240044,
+                  0.002138918081421209
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.017478966086218652,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.023920907722921533,
+                  0.054459387388201615
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.01593144529750924,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.02534179350652678,
+                  0.05343726604833873
+                ]
+              },
+              "@mask": {
+                "difference": -4.123770775534023e-07,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -3.2501902310100078e-06,
+                  2.0039935739985956e-06
+                ]
+              },
+              "@swap": {
+                "difference": -1.688440745204448e-06,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -6.7698340028978256e-06,
+                  2.2871855708167522e-06
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0002714950420837392,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.0015870222901696995,
+                  0.0021583376100461045
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.017040950732341412,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.024944872984423255,
+                  0.05432279747882085
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.015493429943632002,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.02619600557351198,
+                  0.05301592841484303
+                ]
+              },
+              "@mask": {
+                "difference": 4.112516838012557e-07,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -2.9216281948141114e-06,
+                  4.461807000308882e-06
+                ]
+              },
+              "@swap": {
+                "difference": -3.3018067351392305e-06,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -8.844609466227478e-06,
+                  1.006194902190198e-06
+                ]
+              }
+            }
+          },
+          "cases": 62,
+          "hits": 13
+        },
+        "32": {
+          "means": {
+            "coordinate_direct": 0.1112131838664653,
+            "deterministic_26112706": 0.13739455490002422,
+            "deterministic_26112706@mask": 0.13739904739249634,
+            "deterministic_26112706@swap": 0.13740446357371597,
+            "deterministic_26112707": 0.15459406801240075,
+            "deterministic_26112707@mask": 0.15459438064882647,
+            "deterministic_26112707@swap": 0.15459469863131475,
+            "explore_26112706": 0.13945215286312393,
+            "explore_26112706@mask": 0.1394561421673248,
+            "explore_26112706@swap": 0.13946066864706055,
+            "explore_26112707": 0.15456121714275656,
+            "explore_26112707@mask": 0.15456097715495104,
+            "explore_26112707@swap": 0.15456054910034073,
+            "explore_overlap_26112706": 0.13946605526415612,
+            "explore_overlap_26112706@mask": 0.13946537646296797,
+            "explore_overlap_26112706@swap": 0.1394683386717529,
+            "explore_overlap_26112707": 0.1543329726741456,
+            "explore_overlap_26112707@mask": 0.15433286303474453,
+            "explore_overlap_26112707@swap": 0.15433308986455083,
+            "fit_prior": 0.20679203046681238,
+            "observable_direct": 0.156533158210521
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.03392087333487303,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.0049190762043578974,
+                  0.06569155258132066
+                ]
+              },
+              "observable_direct": {
+                "difference": -0.012871467505344791,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.061662224031956536,
+                  0.03224619840079587
+                ]
+              },
+              "@mask": {
+                "difference": -1.971341225049291e-06,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -9.41135803260531e-06,
+                  3.896927718921643e-06
+                ]
+              },
+              "@swap": {
+                "difference": -4.240398626647097e-06,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -1.6253555625957995e-05,
+                  4.471112088287748e-06
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0008452613796886206,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.0006311787390765028,
+                  0.002221752409281104
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.03476613471456164,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.0035594964104259013,
+                  0.06622492824553763
+                ]
+              },
+              "observable_direct": {
+                "difference": -0.012026206125656169,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.060461357513258006,
+                  0.03316393767679863
+                ]
+              },
+              "@mask": {
+                "difference": -1.5974085990268921e-06,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -6.683472986309181e-06,
+                  2.0618600022095027e-06
+                ]
+              },
+              "@swap": {
+                "difference": -3.2973283582293544e-06,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -1.2789503856556239e-05,
+                  2.885768286926489e-06
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0007360040734751758,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.0014302625037620252,
+                  0.002621843305087529
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.0346568774083482,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.0035169615965048033,
+                  0.0659884693007938
+                ]
+              },
+              "observable_direct": {
+                "difference": -0.012135463431869617,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.06078644123784912,
+                  0.0330601934313115
+                ]
+              },
+              "@mask": {
+                "difference": 5.955662800183517e-07,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -2.4588443847060076e-06,
+                  4.054498515858591e-06
+                ]
+              },
+              "@swap": {
+                "difference": -7.683591379077059e-07,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -6.502964952535291e-06,
+                  5.214043216192072e-06
+                ]
+              }
+            }
+          },
+          "cases": 62,
+          "hits": 18
+        },
+        "64": {
+          "means": {
+            "coordinate_direct": 0.12493031718157212,
+            "deterministic_26112706": 0.17162579737153924,
+            "deterministic_26112706@mask": 0.17163227046211907,
+            "deterministic_26112706@swap": 0.1716379374139923,
+            "deterministic_26112707": 0.16438384558362543,
+            "deterministic_26112707@mask": 0.16438398910339078,
+            "deterministic_26112707@swap": 0.16438412698417149,
+            "explore_26112706": 0.16959047482693165,
+            "explore_26112706@mask": 0.16959509623283484,
+            "explore_26112706@swap": 0.1696000630119461,
+            "explore_26112707": 0.16437147905755845,
+            "explore_26112707@mask": 0.16437124386253646,
+            "explore_26112707@swap": 0.1643708320848757,
+            "explore_overlap_26112706": 0.1698967106829804,
+            "explore_overlap_26112706@mask": 0.16989737153603918,
+            "explore_overlap_26112706@swap": 0.16990199892213229,
+            "explore_overlap_26112707": 0.16418213976798351,
+            "explore_overlap_26112707@mask": 0.16418205945349035,
+            "explore_overlap_26112707@swap": 0.1641822643239384,
+            "fit_prior": 0.24986211915012085,
+            "observable_direct": 0.18572520250736319
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.041553137923281795,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  0.007990206470314528,
+                  0.06996681330245448
+                ]
+              },
+              "observable_direct": {
+                "difference": -0.024487310635174536,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.08126975551622649,
+                  0.030213381433480565
+                ]
+              },
+              "@mask": {
+                "difference": -2.7818164730731046e-06,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -1.139167156259885e-05,
+                  4.113631591862566e-06
+                ]
+              },
+              "@swap": {
+                "difference": -5.158029863248347e-06,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -1.873472274775041e-05,
+                  4.8254891639650776e-06
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.001316192964129493,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.0037672945102434343,
+                  0.001379532265780192
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.040236944959152296,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  0.006530527679986181,
+                  0.06908208945001881
+                ]
+              },
+              "observable_direct": {
+                "difference": -0.025803503599304018,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.0813947322480514,
+                  0.028557353152698535
+                ]
+              },
+              "@mask": {
+                "difference": -1.765285080411774e-06,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -7.567323150522377e-06,
+                  2.4347423175708653e-06
+                ]
+              },
+              "@swap": {
+                "difference": -3.6240817521518824e-06,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -1.4377123109967865e-05,
+                  3.4364336586114165e-06
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.0011217584424462477,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.0033348363037288753,
+                  0.000863322408950925
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.04043137948083554,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  0.006999989076630067,
+                  0.06919750393871271
+                ]
+              },
+              "observable_direct": {
+                "difference": -0.025609069077620783,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -0.08181321892641931,
+                  0.029231827059577477
+                ]
+              },
+              "@mask": {
+                "difference": 1.4831366984219115e-07,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -2.832863375185792e-06,
+                  3.529567044236485e-06
+                ]
+              },
+              "@swap": {
+                "difference": -1.981944960040702e-06,
+                "protein_count": 24,
+                "pairs": 124,
+                "interval_95": [
+                  -6.488609655257435e-06,
+                  2.0469213261839877e-06
+                ]
+              }
+            }
+          },
+          "cases": 62,
+          "hits": 28
+        }
+      }
+    },
+    "seconds": {
+      "radius:deterministic_26112706": 0.15038740914314985,
+      "radius:explore_26112706": 0.14062272291630507,
+      "radius:explore_overlap_26112706": 0.14238722901791334,
+      "radius:deterministic_26112707": 0.13412433303892612,
+      "radius:explore_26112707": 0.13676337897777557,
+      "radius:explore_overlap_26112707": 0.1352347582578659,
+      "native_contact:deterministic_26112706": 0.14137226808816195,
+      "native_contact:explore_26112706": 0.1317833550274372,
+      "native_contact:explore_overlap_26112706": 0.13161833211779594,
+      "native_contact:deterministic_26112707": 0.13540996424853802,
+      "native_contact:explore_26112707": 0.2065933458507061,
+      "native_contact:explore_overlap_26112707": 0.14161449763923883,
+      "block_distance:deterministic_26112706": 0.1321401298046112,
+      "block_distance:explore_26112706": 0.129258019849658,
+      "block_distance:explore_overlap_26112706": 0.17077313736081123,
+      "block_distance:deterministic_26112707": 0.1371931629255414,
+      "block_distance:explore_26112707": 0.14493001997470856,
+      "block_distance:explore_overlap_26112707": 0.14265091251581907,
+      "instability:deterministic_26112706": 0.17670167610049248,
+      "instability:explore_26112706": 0.16980708204209805,
+      "instability:explore_overlap_26112706": 0.1687348922714591,
+      "instability:deterministic_26112707": 0.16703356988728046,
+      "instability:explore_26112707": 0.17539782170206308,
+      "instability:explore_overlap_26112707": 0.1670459359884262,
+      "instability:deterministic_26112706@mask": 0.17091420199722052,
+      "instability:deterministic_26112706@swap": 0.17104107234627008,
+      "instability:explore_26112706@mask": 0.17618907522410154,
+      "instability:explore_26112706@swap": 0.14805908873677254,
+      "instability:explore_overlap_26112706@mask": 0.1471073254942894,
+      "instability:explore_overlap_26112706@swap": 0.14377738256007433,
+      "instability:deterministic_26112707@mask": 0.1485539535060525,
+      "instability:deterministic_26112707@swap": 0.1572492364794016,
+      "instability:explore_26112707@mask": 0.16332655120640993,
+      "instability:explore_26112707@swap": 0.14496885798871517,
+      "instability:explore_overlap_26112707@mask": 0.14926120452582836,
+      "instability:explore_overlap_26112707@swap": 0.1428694212809205
+    }
+  },
+  "test": {
+    "projection": {
+      "deterministic_26112706": {
+        "radius": {
+          "overlap": 0.6637118811715428,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.1033241799607727,
+          "tv_vs_instability": 0.00034981776678474474,
+          "switched_vs_instability": 0.0
+        },
+        "native_contact": {
+          "overlap": 0.6637073589758615,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.103008468359529,
+          "tv_vs_instability": 0.00019737873512054655,
+          "switched_vs_instability": 0.0
+        },
+        "block_distance": {
+          "overlap": 0.6636979297066519,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.1030005117268846,
+          "tv_vs_instability": 0.00018141645077279867,
+          "switched_vs_instability": 0.0
+        },
+        "instability": {
+          "overlap": 0.6636626531740311,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.1030094609919887,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      },
+      "explore_26112706": {
+        "radius": {
+          "overlap": 0.4657997133937363,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0848916378484446,
+          "tv_vs_instability": 0.00044508404833209353,
+          "switched_vs_instability": 0.0
+        },
+        "native_contact": {
+          "overlap": 0.46578891425829855,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0847075064284537,
+          "tv_vs_instability": 0.00023451139096026925,
+          "switched_vs_instability": 0.0
+        },
+        "block_distance": {
+          "overlap": 0.46580058911738714,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0838398709954455,
+          "tv_vs_instability": 0.00020181396680026963,
+          "switched_vs_instability": 0.0
+        },
+        "instability": {
+          "overlap": 0.4657852954615571,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0836947271595887,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      },
+      "explore_overlap_26112706": {
+        "radius": {
+          "overlap": 0.38836632790449743,
+          "distinct_top_groups": 2.201388888888889,
+          "effective_groups_per_slot": 1.3571456507139321,
+          "tv_vs_instability": 0.001405071109464023,
+          "switched_vs_instability": 0.0
+        },
+        "native_contact": {
+          "overlap": 0.38842346308867864,
+          "distinct_top_groups": 2.201388888888889,
+          "effective_groups_per_slot": 1.3565542318773898,
+          "tv_vs_instability": 0.000922764344617926,
+          "switched_vs_instability": 0.0
+        },
+        "block_distance": {
+          "overlap": 0.38849355454682866,
+          "distinct_top_groups": 2.201388888888889,
+          "effective_groups_per_slot": 1.3536878516481292,
+          "tv_vs_instability": 0.0008199395236112981,
+          "switched_vs_instability": 0.0011574074074074073
+        },
+        "instability": {
+          "overlap": 0.38848180349803196,
+          "distinct_top_groups": 2.201388888888889,
+          "effective_groups_per_slot": 1.3538897601762525,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      },
+      "deterministic_26112707": {
+        "radius": {
+          "overlap": 0.3998109754121039,
+          "distinct_top_groups": 2.013888888888889,
+          "effective_groups_per_slot": 1.3060099812879544,
+          "tv_vs_instability": 0.0017859758824012861,
+          "switched_vs_instability": 0.0011574074074074073
+        },
+        "native_contact": {
+          "overlap": 0.39981171530680726,
+          "distinct_top_groups": 2.0208333333333335,
+          "effective_groups_per_slot": 1.303788694150267,
+          "tv_vs_instability": 0.000992847764581607,
+          "switched_vs_instability": 0.0
+        },
+        "block_distance": {
+          "overlap": 0.3998127464082573,
+          "distinct_top_groups": 2.013888888888889,
+          "effective_groups_per_slot": 1.3046227506944597,
+          "tv_vs_instability": 0.0016989451626649508,
+          "switched_vs_instability": 0.0011574074074074073
+        },
+        "instability": {
+          "overlap": 0.399814336806944,
+          "distinct_top_groups": 2.0208333333333335,
+          "effective_groups_per_slot": 1.3015252278587677,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      },
+      "explore_26112707": {
+        "radius": {
+          "overlap": 0.39999864569020765,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0534155418096232,
+          "tv_vs_instability": 0.00033986679739422045,
+          "switched_vs_instability": 0.0
+        },
+        "native_contact": {
+          "overlap": 0.39999868264664307,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0524482156216022,
+          "tv_vs_instability": 0.00013218971815766436,
+          "switched_vs_instability": 0.0
+        },
+        "block_distance": {
+          "overlap": 0.39999865815158564,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0530646270047572,
+          "tv_vs_instability": 0.0002709191155615096,
+          "switched_vs_instability": 0.0
+        },
+        "instability": {
+          "overlap": 0.3999987271484747,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.051787902932297,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      },
+      "explore_overlap_26112707": {
+        "radius": {
+          "overlap": 0.3966666179200836,
+          "distinct_top_groups": 2.1319444444444446,
+          "effective_groups_per_slot": 1.3977085804435423,
+          "tv_vs_instability": 0.0018133366181750338,
+          "switched_vs_instability": 0.0
+        },
+        "native_contact": {
+          "overlap": 0.39666965138714555,
+          "distinct_top_groups": 2.1319444444444446,
+          "effective_groups_per_slot": 1.3946596065693464,
+          "tv_vs_instability": 0.0005467169339026174,
+          "switched_vs_instability": 0.0
+        },
+        "block_distance": {
+          "overlap": 0.39666192488189234,
+          "distinct_top_groups": 2.1319444444444446,
+          "effective_groups_per_slot": 1.3976338837746585,
+          "tv_vs_instability": 0.001448143551183715,
+          "switched_vs_instability": 0.0
+        },
+        "instability": {
+          "overlap": 0.3966397861422402,
+          "distinct_top_groups": 2.1319444444444446,
+          "effective_groups_per_slot": 1.394080605069557,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      }
+    },
+    "metrics": {
+      "radius": {
+        "4": {
+          "means": {
+            "deterministic_26112706": 0.036133049589504175,
+            "deterministic_26112707": 0.029196024041286565,
+            "explore_26112706": 0.03014701610017154,
+            "explore_26112707": 0.02862369434377696,
+            "explore_overlap_26112706": 0.030772615120642714,
+            "explore_overlap_26112707": 0.028709986709549815
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.003279181593421122,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  -0.005026238622869843,
+                  -0.0015631927006324983
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.002923235900299106,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  -0.004589530149880577,
+                  -0.0012923067945343459
+                ]
+              }
+            }
+          },
+          "cases": 144,
+          "hits": null
+        },
+        "8": {
+          "means": {
+            "deterministic_26112706": 0.03682647887682025,
+            "deterministic_26112707": 0.02938887316850014,
+            "explore_26112706": 0.03151959378737956,
+            "explore_26112707": 0.029367720203784604,
+            "explore_overlap_26112706": 0.032175586403657995,
+            "explore_overlap_26112707": 0.029418559447448287
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.0026640190270781107,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  -0.003972968097756772,
+                  -0.0014203871178728553
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.0023106030971070547,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  -0.0035967136825396056,
+                  -0.0009583278017493682
+                ]
+              }
+            }
+          },
+          "cases": 144,
+          "hits": null
+        },
+        "16": {
+          "means": {
+            "deterministic_26112706": 0.04709835010322018,
+            "deterministic_26112707": 0.04417083951153068,
+            "explore_26112706": 0.043116487181072846,
+            "explore_26112707": 0.044849229148692556,
+            "explore_overlap_26112706": 0.044246395428975425,
+            "explore_overlap_26112707": 0.04476373352291477
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.001651736642492728,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  -0.0030338001364725643,
+                  -0.00029417392377379444
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.0011295303314303358,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  -0.0026392150345297227,
+                  0.00033422003511481707
+                ]
+              }
+            }
+          },
+          "cases": 144,
+          "hits": null
+        },
+        "32": {
+          "means": {
+            "deterministic_26112706": 0.05755494329949013,
+            "deterministic_26112707": 0.04974159025328441,
+            "explore_26112706": 0.06983271229546517,
+            "explore_26112707": 0.0491707899620653,
+            "explore_overlap_26112706": 0.06253750014325811,
+            "explore_overlap_26112707": 0.04820431146718976
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.005853484352377967,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.004357008370587007,
+                  0.007217521813517021
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0017226390288366626,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.00043306966043827656,
+                  0.0029206926155085156
+                ]
+              }
+            }
+          },
+          "cases": 144,
+          "hits": null
+        },
+        "64": {
+          "means": {
+            "deterministic_26112706": 0.10793261780970163,
+            "deterministic_26112707": 0.06920485301399147,
+            "explore_26112706": 0.2219255732932499,
+            "explore_26112707": 0.06496241362439795,
+            "explore_overlap_26112706": 0.21402569752108383,
+            "explore_overlap_26112707": 0.06396897615851847
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 286,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.05503364943433553,
+                "protein_count": 48,
+                "pairs": 286,
+                "interval_95": [
+                  0.05298125998007082,
+                  0.057090513144875225
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.050561356639567144,
+                "protein_count": 48,
+                "pairs": 286,
+                "interval_95": [
+                  0.04879388917737136,
+                  0.05227684406620231
+                ]
+              }
+            }
+          },
+          "cases": 143,
+          "hits": null
+        }
+      },
+      "native_contact": {
+        "4": {
+          "means": {
+            "deterministic_26112706": 0.10882252827933472,
+            "deterministic_26112707": 0.11293690635163027,
+            "explore_26112706": 0.10769036077464181,
+            "explore_26112707": 0.11293527410452953,
+            "explore_overlap_26112706": 0.10922174951378515,
+            "explore_overlap_26112707": 0.11296439523963879
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.0005668998758968277,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  -0.0011347126968050565,
+                  -2.046937206614533e-05
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.00021335506122947356,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  -0.00020222088899875723,
+                  0.000622456004799056
+                ]
+              }
+            }
+          },
+          "cases": 144,
+          "hits": null
+        },
+        "8": {
+          "means": {
+            "deterministic_26112706": 0.10491230431620756,
+            "deterministic_26112707": 0.11357085432003562,
+            "explore_26112706": 0.1061730615911074,
+            "explore_26112707": 0.11380515737821245,
+            "explore_overlap_26112706": 0.10777124091368427,
+            "explore_overlap_26112707": 0.11385422931440796
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0007475301665383287,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  4.233502992671379e-05,
+                  0.0014742988432367892
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0015711557959245208,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0010212332290393533,
+                  0.002126935718317529
+                ]
+              }
+            }
+          },
+          "cases": 144,
+          "hits": null
+        },
+        "16": {
+          "means": {
+            "deterministic_26112706": 0.10461834619248596,
+            "deterministic_26112707": 0.12263405266276095,
+            "explore_26112706": 0.10785275445474933,
+            "explore_26112707": 0.12310025743499864,
+            "explore_overlap_26112706": 0.10990706604853687,
+            "explore_overlap_26112707": 0.12314971398478115
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0018503065172505255,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0008117634428142789,
+                  0.0029016337472462005
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0029021905890355506,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.002040556086932257,
+                  0.003769769354201141
+                ]
+              }
+            }
+          },
+          "cases": 144,
+          "hits": null
+        },
+        "32": {
+          "means": {
+            "deterministic_26112706": 0.0977300036627437,
+            "deterministic_26112707": 0.13474149725516327,
+            "explore_26112706": 0.09966755599533725,
+            "explore_26112707": 0.1348081637212696,
+            "explore_overlap_26112706": 0.10216491990852067,
+            "explore_overlap_26112707": 0.13472997721530394
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0010021093993499463,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  -0.0002734110224992036,
+                  0.0022788506949533867
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.002211698102958811,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0010433469266798866,
+                  0.003383749627230121
+                ]
+              }
+            }
+          },
+          "cases": 144,
+          "hits": null
+        },
+        "64": {
+          "means": {
+            "deterministic_26112706": 0.11196794970143405,
+            "deterministic_26112707": 0.17119658352820188,
+            "explore_26112706": 0.11098310288035318,
+            "explore_26112707": 0.17021610639937274,
+            "explore_overlap_26112706": 0.11336746275542187,
+            "explore_overlap_26112707": 0.1699987624762124
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 286,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.0010549029935241886,
+                "protein_count": 48,
+                "pairs": 286,
+                "interval_95": [
+                  -0.003242519147978682,
+                  0.0011482232454808488
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 2.412741418488136e-05,
+                "protein_count": 48,
+                "pairs": 286,
+                "interval_95": [
+                  -0.0024170668513963595,
+                  0.002566632824467282
+                ]
+              }
+            }
+          },
+          "cases": 143,
+          "hits": null
+        }
+      },
+      "block_distance": {
+        "4": {
+          "means": {
+            "deterministic_26112706": 0.0292372754516287,
+            "deterministic_26112707": 0.020738356724096876,
+            "explore_26112706": 0.024116503553361528,
+            "explore_26112707": 0.02025324677945011,
+            "explore_overlap_26112706": 0.024745876900851727,
+            "explore_overlap_26112707": 0.020352025341708213
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.0028029409214569666,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  -0.004514318925632526,
+                  -0.0011073715302093961
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.0024388649665828175,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  -0.004028148915919397,
+                  -0.0009131951336409352
+                ]
+              }
+            }
+          },
+          "cases": 144,
+          "hits": null
+        },
+        "8": {
+          "means": {
+            "deterministic_26112706": 0.030713760180838615,
+            "deterministic_26112707": 0.024764573589588206,
+            "explore_26112706": 0.02841511484520096,
+            "explore_26112707": 0.025046570336497907,
+            "explore_overlap_26112706": 0.02878212296248724,
+            "explore_overlap_26112707": 0.02512689501357575
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.0010083242943639762,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  -0.0023246702291847515,
+                  0.0003497798581924553
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.0007846578971819127,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  -0.002022607509813194,
+                  0.0005236772041826045
+                ]
+              }
+            }
+          },
+          "cases": 144,
+          "hits": null
+        },
+        "16": {
+          "means": {
+            "deterministic_26112706": 0.03359896515030414,
+            "deterministic_26112707": 0.03451951563410047,
+            "explore_26112706": 0.035686603656763,
+            "explore_26112707": 0.03571296145673841,
+            "explore_overlap_26112706": 0.03670643248026156,
+            "explore_overlap_26112707": 0.0356463994895522
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0016405421645484036,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0005066088860783363,
+                  0.0027437338440601407
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0021171755927045723,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0010914590031057337,
+                  0.0031361024108062137
+                ]
+              }
+            }
+          },
+          "cases": 144,
+          "hits": null
+        },
+        "32": {
+          "means": {
+            "deterministic_26112706": 0.03226904864034926,
+            "deterministic_26112707": 0.048020992893725634,
+            "explore_26112706": 0.03833788487180653,
+            "explore_26112707": 0.04719552294894432,
+            "explore_overlap_26112706": 0.03419496419115199,
+            "explore_overlap_26112707": 0.04593211012090453
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0026216831433379813,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  0.0014141174815045408,
+                  0.003807360488200276
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -8.148361100918725e-05,
+                "protein_count": 48,
+                "pairs": 288,
+                "interval_95": [
+                  -0.0009909789689926483,
+                  0.0007125129015346629
+                ]
+              }
+            }
+          },
+          "cases": 144,
+          "hits": null
+        },
+        "64": {
+          "means": {
+            "deterministic_26112706": 0.06321921597488901,
+            "deterministic_26112707": 0.05734109168650804,
+            "explore_26112706": 0.17613799860896348,
+            "explore_26112707": 0.05137044511136267,
+            "explore_overlap_26112706": 0.16721926447186436,
+            "explore_overlap_26112707": 0.049775622947910034
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 286,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.053652496872625,
+                "protein_count": 48,
+                "pairs": 286,
+                "interval_95": [
+                  0.05198189675906583,
+                  0.055402442562141614
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.048393760490903846,
+                "protein_count": 48,
+                "pairs": 286,
+                "interval_95": [
+                  0.046716078512448196,
+                  0.050162166245475724
+                ]
+              }
+            }
+          },
+          "cases": 143,
+          "hits": null
+        }
+      },
+      "instability": {
+        "4": {
+          "means": {
+            "coordinate_direct": 0.023305978929146945,
+            "deterministic_26112706": 0.026259473014318115,
+            "deterministic_26112706@mask": 0.0262588240407351,
+            "deterministic_26112706@swap": 0.026259664530159703,
+            "deterministic_26112707": 0.02869608611772195,
+            "deterministic_26112707@mask": 0.02869612019420079,
+            "deterministic_26112707@swap": 0.028696145097462055,
+            "explore_26112706": 0.02681237764102743,
+            "explore_26112706@mask": 0.026812236463678637,
+            "explore_26112706@swap": 0.026812565176438655,
+            "explore_26112707": 0.028701881127539366,
+            "explore_26112707@mask": 0.028701883404667256,
+            "explore_26112707@swap": 0.028701885046120958,
+            "explore_overlap_26112706": 0.02699064436981895,
+            "explore_overlap_26112706@mask": 0.026990397822734595,
+            "explore_overlap_26112706@swap": 0.026991234283690584,
+            "explore_overlap_26112707": 0.028693637686726736,
+            "explore_overlap_26112707@mask": 0.028693676108614317,
+            "explore_overlap_26112707@swap": 0.02869363824593477,
+            "fit_prior": 0.02887856001826234,
+            "observable_direct": 0.02916096581470339
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.005968626373715178,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.0019751212844667802,
+                  0.019566313995582587
+                ]
+              },
+              "observable_direct": {
+                "difference": -0.0019925208013050594,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.006979939355481189,
+                  0.0023808239263719256
+                ]
+              },
+              "@mask": {
+                "difference": 3.0773810042769586e-07,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -1.0901461867824226e-07,
+                  1.0448912963161499e-06
+                ]
+              },
+              "@swap": {
+                "difference": -3.191321409779416e-07,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -1.858197685770563e-06,
+                  9.409079948407191e-07
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0003710136664237267,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -5.3077919684950375e-05,
+                  0.0011000181439093214
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.006339640040138906,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.001816365588487952,
+                  0.020531495352567524
+                ]
+              },
+              "observable_direct": {
+                "difference": -0.001621507134881333,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.006287385568999687,
+                  0.002575793210831471
+                ]
+              },
+              "@mask": {
+                "difference": 5.629872996764413e-08,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -1.0225029215855618e-07,
+                  3.2024020728094116e-07
+                ]
+              },
+              "@swap": {
+                "difference": -1.8653640123492847e-07,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -9.041545995681656e-07,
+                  3.5487667604439064e-07
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0004207749795400619,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -8.143885942949461e-06,
+                  0.00104934669823023
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.0063894013532552404,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.0015366593734175943,
+                  0.02027276530393679
+                ]
+              },
+              "observable_direct": {
+                "difference": -0.001571745821764998,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.006393376001776506,
+                  0.002834682081392257
+                ]
+              },
+              "@mask": {
+                "difference": -6.578989725155107e-08,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -1.5091483537443737e-06,
+                  1.3533080297934374e-06
+                ]
+              },
+              "@swap": {
+                "difference": -7.884104390578315e-07,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -4.601926161469257e-06,
+                  2.1177055693181158e-06
+                ]
+              }
+            }
+          },
+          "cases": 135,
+          "hits": 4
+        },
+        "8": {
+          "means": {
+            "coordinate_direct": 0.057509487705312674,
+            "deterministic_26112706": 0.059678410892962525,
+            "deterministic_26112706@mask": 0.05967730309107845,
+            "deterministic_26112706@swap": 0.0596778379216265,
+            "deterministic_26112707": 0.06551871537430229,
+            "deterministic_26112707@mask": 0.06551880840772148,
+            "deterministic_26112707@swap": 0.0655189251939377,
+            "explore_26112706": 0.06020763227975173,
+            "explore_26112706@mask": 0.06020732161575784,
+            "explore_26112706@swap": 0.06020758486528084,
+            "explore_26112707": 0.0655757275688678,
+            "explore_26112707@mask": 0.06557572486644267,
+            "explore_26112707@swap": 0.06557571638968661,
+            "explore_overlap_26112706": 0.061200855142461236,
+            "explore_overlap_26112706@mask": 0.061199854936101215,
+            "explore_overlap_26112706@swap": 0.06120026872908197,
+            "explore_overlap_26112707": 0.06554712644894352,
+            "explore_overlap_26112707@mask": 0.06554712307868674,
+            "explore_overlap_26112707@swap": 0.06554683914539773,
+            "fit_prior": 0.06277362805931372,
+            "observable_direct": 0.056115675230379365
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.005825501985940953,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.004998726174670496,
+                  0.018616284553098317
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.009145490975557613,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.006932527997039873,
+                  0.026439821386802464
+                ]
+              },
+              "@mask": {
+                "difference": 4.766408394690926e-07,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -6.75537584507915e-07,
+                  2.101823543240146e-06
+                ]
+              },
+              "@swap": {
+                "difference": -1.4250182055601013e-07,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -2.584732814641904e-06,
+                  2.0833757546755776e-06
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0004421131151549466,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.00035286434790985017,
+                  0.0015825955911699225
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.0062676151010959,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.004727655548741276,
+                  0.019702496433587
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.009587604090712557,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.006489573374967182,
+                  0.02708312261439956
+                ]
+              },
+              "@mask": {
+                "difference": 1.2696975878379672e-07,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -3.5727741704838933e-07,
+                  7.884493977845279e-07
+                ]
+              },
+              "@swap": {
+                "difference": -1.3293863911660675e-07,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -1.3989219168714274e-06,
+                  9.333778801035343e-07
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0008508129250111253,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  3.468878515593334e-05,
+                  0.0018798406138133797
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.006676314910952079,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.0039829672694146005,
+                  0.019782058987051206
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.009996303900568741,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.005773819189993731,
+                  0.027290332912734583
+                ]
+              },
+              "@mask": {
+                "difference": 2.1992207827312267e-07,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -2.2492876866488635e-06,
+                  3.0412069982125777e-06
+                ]
+              },
+              "@swap": {
+                "difference": -3.496845437890569e-07,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -6.76317730757816e-06,
+                  4.923811088149122e-06
+                ]
+              }
+            }
+          },
+          "cases": 135,
+          "hits": 9
+        },
+        "16": {
+          "means": {
+            "coordinate_direct": 0.12962552182772122,
+            "deterministic_26112706": 0.12799276494847497,
+            "deterministic_26112706@mask": 0.12798966725280392,
+            "deterministic_26112706@swap": 0.12798909180199725,
+            "deterministic_26112707": 0.13699419056984563,
+            "deterministic_26112707@mask": 0.1369946919390481,
+            "deterministic_26112707@swap": 0.1369952720971313,
+            "explore_26112706": 0.1279418680439161,
+            "explore_26112706@mask": 0.1279401642589482,
+            "explore_26112706@swap": 0.12793980547667697,
+            "explore_26112707": 0.13707515017540003,
+            "explore_26112707@mask": 0.1370751479315268,
+            "explore_26112707@swap": 0.13707512606984393,
+            "explore_overlap_26112706": 0.12955924145168943,
+            "explore_overlap_26112706@mask": 0.12955623229681995,
+            "explore_overlap_26112706@swap": 0.12955831464573278,
+            "explore_overlap_26112707": 0.13703555168070974,
+            "explore_overlap_26112707@mask": 0.13703523736104234,
+            "explore_overlap_26112707@swap": 0.1370341406475566,
+            "fit_prior": 0.14137460748921754,
+            "observable_direct": 0.11655535458472203
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.0018059183122357894,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.020932480150493288,
+                  0.02243100157088293
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.014116743221807853,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.006023867326106876,
+                  0.032865551976929606
+                ]
+              },
+              "@mask": {
+                "difference": 1.1435433708397166e-06,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -1.2989416944548304e-06,
+                  4.0386085510813854e-06
+                ]
+              },
+              "@swap": {
+                "difference": 8.857429829425065e-07,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -2.230252105224059e-06,
+                  4.362728898723339e-06
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.00010194896068309825,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.0010691520514213887,
+                  0.0012442629897873843
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.0019078672729188895,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.02094160703942138,
+                  0.022500301236104896
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.014218692182490951,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.005952704325480137,
+                  0.033274513085079824
+                ]
+              },
+              "@mask": {
+                "difference": 7.606262205702911e-07,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -4.1021238800959085e-07,
+                  2.1320602741401975e-06
+                ]
+              },
+              "@swap": {
+                "difference": 8.219664106901165e-07,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -8.771549699957313e-07,
+                  2.719712429543166e-06
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.000771782378606594,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.0005887566428340359,
+                  0.002124826387235585
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.0025777006908423855,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.02041484487768238,
+                  0.0232651064477217
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.014888525600414447,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.005236378512961481,
+                  0.0337530304983575
+                ]
+              },
+              "@mask": {
+                "difference": 1.3657941492218858e-06,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -1.1250360594998617e-06,
+                  4.588658832986002e-06
+                ]
+              },
+              "@swap": {
+                "difference": 5.676364635928036e-07,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -4.799339878347756e-06,
+                  6.4045312544235016e-06
+                ]
+              }
+            }
+          },
+          "cases": 135,
+          "hits": 23
+        },
+        "32": {
+          "means": {
+            "coordinate_direct": 0.17331995493544852,
+            "deterministic_26112706": 0.1626892330199958,
+            "deterministic_26112706@mask": 0.16268262851197313,
+            "deterministic_26112706@swap": 0.16268498758641944,
+            "deterministic_26112707": 0.17238457367828147,
+            "deterministic_26112707@mask": 0.17238483040645636,
+            "deterministic_26112707@swap": 0.17238533580300527,
+            "explore_26112706": 0.1635025510616042,
+            "explore_26112706@mask": 0.16349929618485157,
+            "explore_26112706@swap": 0.1634999208587169,
+            "explore_26112707": 0.17270258868958271,
+            "explore_26112707@mask": 0.17270258934970922,
+            "explore_26112707@swap": 0.17270257905152597,
+            "explore_overlap_26112706": 0.16549109273747206,
+            "explore_overlap_26112706@mask": 0.16548607564831938,
+            "explore_overlap_26112706@swap": 0.1654911722854252,
+            "explore_overlap_26112707": 0.17270829789943246,
+            "explore_overlap_26112707@mask": 0.17270837760885807,
+            "explore_overlap_26112707@swap": 0.17270813527698534,
+            "fit_prior": 0.22368116822001485,
+            "observable_direct": 0.16537410543453288
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "coordinate_direct": {
+                "difference": -0.004984260783605597,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.042700187904089824,
+                  0.02773544035247192
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.0057170908697798326,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.025659572145610016,
+                  0.038370013389626347
+                ]
+              },
+              "@mask": {
+                "difference": 2.777370560800139e-06,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -3.698811113104848e-07,
+                  6.351145698476256e-06
+                ]
+              },
+              "@swap": {
+                "difference": 1.2770299401819175e-06,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -2.597179634260692e-06,
+                  5.554674121709388e-06
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0005555758632865524,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.000793349575323864,
+                  0.0019559671298265517
+                ]
+              },
+              "coordinate_direct": {
+                "difference": -0.004428684920319041,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.043173214565107976,
+                  0.02958747502206704
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.006272666733066386,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.025451926771235464,
+                  0.03887221410803141
+                ]
+              },
+              "@mask": {
+                "difference": 1.456401782744481e-06,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -1.3353184305220798e-07,
+                  3.2096528869662972e-06
+                ]
+              },
+              "@swap": {
+                "difference": 1.1153643389686003e-06,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -1.0611643312711668e-06,
+                  3.5451998248571336e-06
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0014218162148913048,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.0003213735409944562,
+                  0.0032275795705417453
+                ]
+              },
+              "coordinate_direct": {
+                "difference": -0.003562444568714282,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.04271073819164454,
+                  0.030592576786013344
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.007138907084671137,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -0.02497437848799742,
+                  0.04011366342347502
+                ]
+              },
+              "@mask": {
+                "difference": 2.211061253700388e-06,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -9.68564577321923e-07,
+                  6.902027460219094e-06
+                ]
+              },
+              "@swap": {
+                "difference": -1.0084493852775388e-07,
+                "protein_count": 48,
+                "pairs": 270,
+                "interval_95": [
+                  -4.873524517064952e-06,
+                  6.541404455232723e-06
+                ]
+              }
+            }
+          },
+          "cases": 135,
+          "hits": 44
+        },
+        "64": {
+          "means": {
+            "coordinate_direct": 0.129545113019169,
+            "deterministic_26112706": 0.14823713059441435,
+            "deterministic_26112706@mask": 0.1482317056700474,
+            "deterministic_26112706@swap": 0.14823143411985634,
+            "deterministic_26112707": 0.15342690314746898,
+            "deterministic_26112707@mask": 0.15342726505921847,
+            "deterministic_26112707@swap": 0.1534278193446851,
+            "explore_26112706": 0.14765983765005977,
+            "explore_26112706@mask": 0.14765722143710314,
+            "explore_26112706@swap": 0.14765679221275566,
+            "explore_26112707": 0.1536171381941523,
+            "explore_26112707@mask": 0.15361714871365403,
+            "explore_26112707@swap": 0.1536171582292026,
+            "explore_overlap_26112706": 0.1486900098337275,
+            "explore_overlap_26112706@mask": 0.14868579394591516,
+            "explore_overlap_26112706@swap": 0.1486883904415651,
+            "explore_overlap_26112707": 0.1538252398604534,
+            "explore_overlap_26112707@mask": 0.15382542993833162,
+            "explore_overlap_26112707@swap": 0.15382552811140698,
+            "fit_prior": 0.24770496607697146,
+            "observable_direct": 0.13556509703240713
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 48,
+                "pairs": 268,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.023718282026409885,
+                "protein_count": 48,
+                "pairs": 268,
+                "interval_95": [
+                  -0.0064463751905131025,
+                  0.05115907137375683
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.02121597149321866,
+                "protein_count": 48,
+                "pairs": 268,
+                "interval_95": [
+                  -0.005494739288992265,
+                  0.051086139107279396
+                ]
+              },
+              "@mask": {
+                "difference": 2.0712952154963364e-06,
+                "protein_count": 48,
+                "pairs": 268,
+                "interval_95": [
+                  -1.0578044378967931e-06,
+                  5.332206839035748e-06
+                ]
+              },
+              "@swap": {
+                "difference": 1.8121576903101771e-06,
+                "protein_count": 48,
+                "pairs": 268,
+                "interval_95": [
+                  -1.6507767739765679e-06,
+                  5.567977799480919e-06
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -8.585814178726508e-06,
+                "protein_count": 48,
+                "pairs": 268,
+                "interval_95": [
+                  -0.001810445958036855,
+                  0.0018582281671273141
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.02370969621223115,
+                "protein_count": 48,
+                "pairs": 268,
+                "interval_95": [
+                  -0.007271566336278972,
+                  0.05205114304619183
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.021207385679039934,
+                "protein_count": 48,
+                "pairs": 268,
+                "interval_95": [
+                  -0.004958810102787378,
+                  0.05067805837605643
+                ]
+              },
+              "@mask": {
+                "difference": 1.1203038053614123e-06,
+                "protein_count": 48,
+                "pairs": 268,
+                "interval_95": [
+                  -3.2163684955507384e-07,
+                  2.5959672348957112e-06
+                ]
+              },
+              "@swap": {
+                "difference": 1.2926929455385828e-06,
+                "protein_count": 48,
+                "pairs": 268,
+                "interval_95": [
+                  -5.370739510869914e-07,
+                  3.2056318060933225e-06
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0003743588815363621,
+                "protein_count": 48,
+                "pairs": 268,
+                "interval_95": [
+                  -0.0014948349152302046,
+                  0.0023019455591261296
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.024092640907946244,
+                "protein_count": 48,
+                "pairs": 268,
+                "interval_95": [
+                  -0.006959520913082556,
+                  0.05226695762331087
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.021590330374755023,
+                "protein_count": 48,
+                "pairs": 268,
+                "interval_95": [
+                  -0.004390085644868176,
+                  0.05087861240179907
+                ]
+              },
+              "@mask": {
+                "difference": 1.7902135269919209e-06,
+                "protein_count": 48,
+                "pairs": 268,
+                "interval_95": [
+                  -7.267827840914379e-07,
+                  5.088837651656919e-06
+                ]
+              },
+              "@swap": {
+                "difference": 6.251315115763189e-07,
+                "protein_count": 48,
+                "pairs": 268,
+                "interval_95": [
+                  -2.5748267558805285e-06,
+                  5.127342683887747e-06
+                ]
+              }
+            }
+          },
+          "cases": 134,
+          "hits": 59
+        }
+      }
+    },
+    "seconds": {
+      "radius:deterministic_26112706": 0.24400751944631338,
+      "radius:explore_26112706": 0.25208263006061316,
+      "radius:explore_overlap_26112706": 0.25984741281718016,
+      "radius:deterministic_26112707": 0.26418742164969444,
+      "radius:explore_26112707": 0.26632373686879873,
+      "radius:explore_overlap_26112707": 0.2453147852793336,
+      "native_contact:deterministic_26112706": 0.2461840957403183,
+      "native_contact:explore_26112706": 0.240398982539773,
+      "native_contact:explore_overlap_26112706": 0.2432648204267025,
+      "native_contact:deterministic_26112707": 0.24374455865472555,
+      "native_contact:explore_26112707": 0.24480841495096684,
+      "native_contact:explore_overlap_26112707": 0.2409169701859355,
+      "block_distance:deterministic_26112706": 0.24884525686502457,
+      "block_distance:explore_26112706": 0.2600076422095299,
+      "block_distance:explore_overlap_26112706": 0.2527693761512637,
+      "block_distance:deterministic_26112707": 0.24478616286069155,
+      "block_distance:explore_26112707": 0.23599931225180626,
+      "block_distance:explore_overlap_26112707": 0.22510158456861973,
+      "instability:deterministic_26112706": 0.2608597641810775,
+      "instability:explore_26112706": 0.24792298395186663,
+      "instability:explore_overlap_26112706": 0.24645724799484015,
+      "instability:deterministic_26112707": 0.2548129791393876,
+      "instability:explore_26112707": 0.2487159352749586,
+      "instability:explore_overlap_26112707": 0.24924496747553349,
+      "instability:deterministic_26112706@mask": 0.26056391838938,
+      "instability:deterministic_26112706@swap": 0.2642909847199917,
+      "instability:explore_26112706@mask": 0.24801878072321415,
+      "instability:explore_26112706@swap": 0.24678559973835945,
+      "instability:explore_overlap_26112706@mask": 0.24671719130128622,
+      "instability:explore_overlap_26112706@swap": 0.2371958578005433,
+      "instability:deterministic_26112707@mask": 0.2519926344975829,
+      "instability:deterministic_26112707@swap": 0.2460450641810894,
+      "instability:explore_26112707@mask": 0.23633997794240713,
+      "instability:explore_26112707@swap": 0.2400101236999035,
+      "instability:explore_overlap_26112707@mask": 0.24233222659677267,
+      "instability:explore_overlap_26112707@swap": 0.252069384790957
+    }
+  },
+  "replica": {
+    "projection": {
+      "deterministic_26112706": {
+        "radius": {
+          "overlap": 0.6645178799376708,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0947030319553408,
+          "tv_vs_instability": 0.0002756601437388303,
+          "switched_vs_instability": 0.0
+        },
+        "native_contact": {
+          "overlap": 0.6645195159362235,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0943243247873196,
+          "tv_vs_instability": 0.0001636966555001414,
+          "switched_vs_instability": 0.0
+        },
+        "block_distance": {
+          "overlap": 0.6645113641647461,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0944235551440658,
+          "tv_vs_instability": 0.0001319310572818684,
+          "switched_vs_instability": 0.0
+        },
+        "instability": {
+          "overlap": 0.6644959596954298,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0943354694431422,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      },
+      "explore_26112706": {
+        "radius": {
+          "overlap": 0.466180975874176,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0787895595976063,
+          "tv_vs_instability": 0.0003962180997966645,
+          "switched_vs_instability": 0.0
+        },
+        "native_contact": {
+          "overlap": 0.4661769402878989,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0785214509104943,
+          "tv_vs_instability": 0.00022262833505274122,
+          "switched_vs_instability": 0.0
+        },
+        "block_distance": {
+          "overlap": 0.46618184016936215,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0778136404751377,
+          "tv_vs_instability": 0.00015728421832628237,
+          "switched_vs_instability": 0.0
+        },
+        "instability": {
+          "overlap": 0.46617580650582036,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0775581944038863,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      },
+      "explore_overlap_26112706": {
+        "radius": {
+          "overlap": 0.3728853672372721,
+          "distinct_top_groups": 2.4166666666666665,
+          "effective_groups_per_slot": 1.358826641431432,
+          "tv_vs_instability": 0.0016874034406936704,
+          "switched_vs_instability": 0.006944444444444444
+        },
+        "native_contact": {
+          "overlap": 0.37285043047935384,
+          "distinct_top_groups": 2.4027777777777777,
+          "effective_groups_per_slot": 1.3579148507952925,
+          "tv_vs_instability": 0.0009618406165995311,
+          "switched_vs_instability": 0.0
+        },
+        "block_distance": {
+          "overlap": 0.3731784924280616,
+          "distinct_top_groups": 2.4027777777777777,
+          "effective_groups_per_slot": 1.3557629668854012,
+          "tv_vs_instability": 0.0009186199802216605,
+          "switched_vs_instability": 0.0
+        },
+        "instability": {
+          "overlap": 0.37306341475571125,
+          "distinct_top_groups": 2.4027777777777777,
+          "effective_groups_per_slot": 1.355591385012905,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      },
+      "deterministic_26112707": {
+        "radius": {
+          "overlap": 0.39981283522805416,
+          "distinct_top_groups": 2.0555555555555554,
+          "effective_groups_per_slot": 1.2556579956618805,
+          "tv_vs_instability": 0.001425712513010817,
+          "switched_vs_instability": 0.006944444444444444
+        },
+        "native_contact": {
+          "overlap": 0.3998141536059687,
+          "distinct_top_groups": 2.0416666666666665,
+          "effective_groups_per_slot": 1.2536699599593604,
+          "tv_vs_instability": 0.000717155209317756,
+          "switched_vs_instability": 0.006944444444444444
+        },
+        "block_distance": {
+          "overlap": 0.39981520890882394,
+          "distinct_top_groups": 2.0416666666666665,
+          "effective_groups_per_slot": 1.2541809511019553,
+          "tv_vs_instability": 0.0011790197226198053,
+          "switched_vs_instability": 0.009259259259259259
+        },
+        "instability": {
+          "overlap": 0.39981605457300806,
+          "distinct_top_groups": 2.0694444444444446,
+          "effective_groups_per_slot": 1.2519352992570947,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      },
+      "explore_26112707": {
+        "radius": {
+          "overlap": 0.399998496574846,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0533705203339627,
+          "tv_vs_instability": 0.0003353519068712661,
+          "switched_vs_instability": 0.0
+        },
+        "native_contact": {
+          "overlap": 0.3999985276987535,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.052582905464979,
+          "tv_vs_instability": 0.0001353334427572912,
+          "switched_vs_instability": 0.0
+        },
+        "block_distance": {
+          "overlap": 0.39999850459713565,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0529846283912372,
+          "tv_vs_instability": 0.00026153281356943066,
+          "switched_vs_instability": 0.0
+        },
+        "instability": {
+          "overlap": 0.3999985742914578,
+          "distinct_top_groups": 2.0,
+          "effective_groups_per_slot": 1.0519239815974377,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      },
+      "explore_overlap_26112707": {
+        "radius": {
+          "overlap": 0.39513330136537345,
+          "distinct_top_groups": 2.1527777777777777,
+          "effective_groups_per_slot": 1.4267507564680075,
+          "tv_vs_instability": 0.0015302690495586576,
+          "switched_vs_instability": 0.0023148148148148147
+        },
+        "native_contact": {
+          "overlap": 0.39513066404284697,
+          "distinct_top_groups": 2.1666666666666665,
+          "effective_groups_per_slot": 1.42354251237789,
+          "tv_vs_instability": 0.0005345161412872255,
+          "switched_vs_instability": 0.0
+        },
+        "block_distance": {
+          "overlap": 0.3950558774682596,
+          "distinct_top_groups": 2.1666666666666665,
+          "effective_groups_per_slot": 1.4267796300993996,
+          "tv_vs_instability": 0.0019462739879450956,
+          "switched_vs_instability": 0.0
+        },
+        "instability": {
+          "overlap": 0.3951138022186177,
+          "distinct_top_groups": 2.1666666666666665,
+          "effective_groups_per_slot": 1.422629989131345,
+          "tv_vs_instability": 0.0,
+          "switched_vs_instability": 0.0
+        }
+      }
+    },
+    "metrics": {
+      "radius": {
+        "4": {
+          "means": {
+            "deterministic_26112706": 0.03705011433016302,
+            "deterministic_26112707": 0.026043620206312172,
+            "explore_26112706": 0.03034354680373023,
+            "explore_26112707": 0.025726079856718168,
+            "explore_overlap_26112706": 0.030213272923396692,
+            "explore_overlap_26112707": 0.025901137825308576
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.0035120539380133976,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.006178328538792104,
+                  -0.0008134188339883821
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.003489661893884962,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0063300461954592414,
+                  -0.0007092418602648346
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "8": {
+          "means": {
+            "deterministic_26112706": 0.04161873966869381,
+            "deterministic_26112707": 0.03512481481043829,
+            "explore_26112706": 0.03784982019311024,
+            "explore_26112707": 0.035229426976810724,
+            "explore_overlap_26112706": 0.037745348979822464,
+            "explore_overlap_26112707": 0.03532886224436677
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.001832153654605564,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0036566301184292466,
+                  2.6361348702471748e-05
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.0018346716274714302,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0037449276713434503,
+                  0.0001349021287751393
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "16": {
+          "means": {
+            "deterministic_26112706": 0.048358413908216685,
+            "deterministic_26112707": 0.042228575808823936,
+            "explore_26112706": 0.04453949929059794,
+            "explore_26112707": 0.04376333130575302,
+            "explore_overlap_26112706": 0.04513636990709023,
+            "explore_overlap_26112707": 0.04370378490744366
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.0011420795603448318,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0024746610795975564,
+                  0.00016714932733318875
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.0008734174512533676,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.002495135033839486,
+                  0.0007759171048140476
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "32": {
+          "means": {
+            "deterministic_26112706": 0.060881405771296054,
+            "deterministic_26112707": 0.05441752721607271,
+            "explore_26112706": 0.07270480424631387,
+            "explore_26112707": 0.05411873371081634,
+            "explore_overlap_26112706": 0.06501731012637417,
+            "explore_overlap_26112707": 0.05312650370049394
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0057623024848807184,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0034547984638872245,
+                  0.007977025652265485
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0014224404197496672,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0006003953922320054,
+                  0.0035098073058179593
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "64": {
+          "means": {
+            "deterministic_26112706": 0.11509655315118532,
+            "deterministic_26112707": 0.07980626062231345,
+            "explore_26112706": 0.22631805705734426,
+            "explore_26112707": 0.07575700759318554,
+            "explore_overlap_26112706": 0.21968133631162345,
+            "explore_overlap_26112707": 0.07458067718996769
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.05358612543851551,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.05075441869347641,
+                  0.05632982634286034
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.04967959986404619,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.047288805341587345,
+                  0.051919781798399824
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        }
+      },
+      "native_contact": {
+        "4": {
+          "means": {
+            "deterministic_26112706": 0.11194278885765623,
+            "deterministic_26112707": 0.11570548399726653,
+            "explore_26112706": 0.11192414539982565,
+            "explore_26112707": 0.1157818532826948,
+            "explore_overlap_26112706": 0.11285247344575408,
+            "explore_overlap_26112707": 0.11583346268808883
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 2.88629137988512e-05,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0008237853267524366,
+                  0.0008556308849721164
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0005188316394600809,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -9.183971681826127e-05,
+                  0.0011124756286638633
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "8": {
+          "means": {
+            "deterministic_26112706": 0.1256151347414642,
+            "deterministic_26112707": 0.13342652933271085,
+            "explore_26112706": 0.1276825468068839,
+            "explore_26112707": 0.13367522334253104,
+            "explore_overlap_26112706": 0.128523015197263,
+            "explore_overlap_26112707": 0.13371694251933755
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0011580530376199426,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.00014865498908168078,
+                  0.002119512145105142
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.001599146821212748,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0008641295321366568,
+                  0.002345984669429729
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "16": {
+          "means": {
+            "deterministic_26112706": 0.1272447148932972,
+            "deterministic_26112707": 0.14325539490609016,
+            "explore_26112706": 0.13098129491683924,
+            "explore_26112707": 0.1436277798170017,
+            "explore_overlap_26112706": 0.13204314138015938,
+            "explore_overlap_26112707": 0.14365067249552035
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.002054482467226788,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0007311432310719586,
+                  0.003272134061990073
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0025968520381462034,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0016148835720539662,
+                  0.003580771038670921
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "32": {
+          "means": {
+            "deterministic_26112706": 0.14069683832996008,
+            "deterministic_26112707": 0.17172569461723064,
+            "explore_26112706": 0.14255614193906593,
+            "explore_26112707": 0.1717292879119567,
+            "explore_overlap_26112706": 0.1444324197170014,
+            "explore_overlap_26112707": 0.171651064596113
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.000931448451915963,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0006929960808014987,
+                  0.002533824591025932
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.001830475682961858,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0004122926021712677,
+                  0.0032692524328821393
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "64": {
+          "means": {
+            "deterministic_26112706": 0.14983014421886764,
+            "deterministic_26112707": 0.1982718927320093,
+            "explore_26112706": 0.15516696789806397,
+            "explore_26112707": 0.19748167663864377,
+            "explore_overlap_26112706": 0.1573227548958837,
+            "explore_overlap_26112707": 0.19729171162988576
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.002273303792915411,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0011970989424702969,
+                  0.005369810184614229
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.003256214787446273,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.00087787165373609,
+                  0.006946235188338001
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        }
+      },
+      "block_distance": {
+        "4": {
+          "means": {
+            "deterministic_26112706": 0.03282170281616143,
+            "deterministic_26112707": 0.01865639484539214,
+            "explore_26112706": 0.023229751677718014,
+            "explore_26112707": 0.018358920539160155,
+            "explore_overlap_26112706": 0.023329938128073182,
+            "explore_overlap_26112707": 0.01844606447654466
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.0049447127223377005,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0075529409093885785,
+                  -0.0026606150230994285
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.004851047528467866,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0075468045674723615,
+                  -0.0024430028993972673
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "8": {
+          "means": {
+            "deterministic_26112706": 0.038211256362653025,
+            "deterministic_26112707": 0.026806358377345733,
+            "explore_26112706": 0.0341465473951151,
+            "explore_26112707": 0.027611655234876607,
+            "explore_overlap_26112706": 0.03431176271341327,
+            "explore_overlap_26112707": 0.027776505513530638
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": -0.0016297060550035287,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0032247594405715872,
+                  -0.00019532435576871142
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.0014646732565274255,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.003073730287158267,
+                  7.540129897986675e-05
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "16": {
+          "means": {
+            "deterministic_26112706": 0.03873105752023144,
+            "deterministic_26112707": 0.03561194982224455,
+            "explore_26112706": 0.03985180150872717,
+            "explore_26112707": 0.037219096660717495,
+            "explore_overlap_26112706": 0.041526348989767335,
+            "explore_overlap_26112707": 0.03719647888404628
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0013639454134843417,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.00013853029845955052,
+                  0.0026851742573651594
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0021899102656688127,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0005856435872071114,
+                  0.003684703700936451
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "32": {
+          "means": {
+            "deterministic_26112706": 0.04145147357808633,
+            "deterministic_26112707": 0.05402490063311739,
+            "explore_26112706": 0.04305350796009103,
+            "explore_26112707": 0.05351212525015904,
+            "explore_overlap_26112706": 0.039578342732662954,
+            "explore_overlap_26112707": 0.05246536303052886
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0005446294995231762,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0013405592712741861,
+                  0.002363474290339382
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -0.0017163342240059543,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  -0.0031423665874172006,
+                  -0.000253409214201383
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        },
+        "64": {
+          "means": {
+            "deterministic_26112706": 0.06800000339798215,
+            "deterministic_26112707": 0.055374596436094076,
+            "explore_26112706": 0.17956941129846704,
+            "explore_26112707": 0.05060026450600061,
+            "explore_overlap_26112706": 0.17107896662006775,
+            "explore_overlap_26112707": 0.04924282050018923
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.05339753798519572,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.051280224885461696,
+                  0.0553473465388783
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.048473593643090375,
+                "protein_count": 24,
+                "pairs": 144,
+                "interval_95": [
+                  0.046290004398583225,
+                  0.050620007992741495
+                ]
+              }
+            }
+          },
+          "cases": 72,
+          "hits": null
+        }
+      },
+      "instability": {
+        "4": {
+          "means": {
+            "coordinate_direct": 0.06310318154092331,
+            "deterministic_26112706": 0.061682320515825284,
+            "deterministic_26112706@mask": 0.06168220774764381,
+            "deterministic_26112706@swap": 0.061680862283785665,
+            "deterministic_26112707": 0.061424167627105834,
+            "deterministic_26112707@mask": 0.061423964154304164,
+            "deterministic_26112707@swap": 0.061423821244585834,
+            "explore_26112706": 0.06165281256641978,
+            "explore_26112706@mask": 0.06165284461059415,
+            "explore_26112706@swap": 0.06165242473775222,
+            "explore_26112707": 0.06143791355792429,
+            "explore_26112707@mask": 0.06143788819354877,
+            "explore_26112707@swap": 0.061437848420062294,
+            "explore_overlap_26112706": 0.06119217962203717,
+            "explore_overlap_26112706@mask": 0.06119159994934744,
+            "explore_overlap_26112706@swap": 0.06119260803532265,
+            "explore_overlap_26112707": 0.06143867854969286,
+            "explore_overlap_26112707@mask": 0.06143854469809109,
+            "explore_overlap_26112707@swap": 0.06143835277265955,
+            "fit_prior": 0.061883031367544465,
+            "observable_direct": 0.057465084850259265
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "coordinate_direct": {
+                "difference": -0.002794010113326735,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.007945223974200619,
+                  0.0008263471693523999
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.007395950548508803,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.016870381179767933,
+                  0.04333756687978052
+                ]
+              },
+              "@mask": {
+                "difference": 6.382137745299748e-07,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -2.439299214834269e-06,
+                  4.678804775374183e-06
+                ]
+              },
+              "@swap": {
+                "difference": 1.2821165734016614e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -1.5333981095748838e-06,
+                  5.437682261133951e-06
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 5.999862958253583e-05,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.0004883321372352748,
+                  0.0008393920429369954
+                ]
+              },
+              "coordinate_direct": {
+                "difference": -0.0027340114837442002,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.007320104692783118,
+                  0.0005947759599686013
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.007455949178091338,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.017067299343785147,
+                  0.04398654931322757
+                ]
+              },
+              "@mask": {
+                "difference": 2.28273091513131e-07,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -1.3362762152512914e-06,
+                  2.1422552999580857e-06
+                ]
+              },
+              "@swap": {
+                "difference": 4.7285804497137655e-07,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -1.2723761084191653e-06,
+                  2.7383733464875627e-06
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": -8.427153219624536e-05,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.0013320363404814009,
+                  0.001281234285493643
+                ]
+              },
+              "coordinate_direct": {
+                "difference": -0.002878281645522981,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.007088969268971712,
+                  0.0002560043137381085
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.007311679016312561,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.017060553465886884,
+                  0.044045303838766404
+                ]
+              },
+              "@mask": {
+                "difference": 6.322351319378245e-07,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -1.1818865087092284e-06,
+                  3.171031508063458e-06
+                ]
+              },
+              "@swap": {
+                "difference": 3.608039993812426e-07,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -3.583738973972276e-06,
+                  4.178666304547113e-06
+                ]
+              }
+            }
+          },
+          "cases": 61,
+          "hits": 4
+        },
+        "8": {
+          "means": {
+            "coordinate_direct": 0.09799896163978751,
+            "deterministic_26112706": 0.11354715715838876,
+            "deterministic_26112706@mask": 0.11353551274403467,
+            "deterministic_26112706@swap": 0.11353522443410853,
+            "deterministic_26112707": 0.12562979220725418,
+            "deterministic_26112707@mask": 0.12562914796596927,
+            "deterministic_26112707@swap": 0.12562867075539547,
+            "explore_26112706": 0.11484409976971009,
+            "explore_26112706@mask": 0.11483816418859401,
+            "explore_26112706@swap": 0.11483763441662796,
+            "explore_26112707": 0.1256930178536947,
+            "explore_26112707@mask": 0.12569300844942796,
+            "explore_26112707@swap": 0.1256930272100542,
+            "explore_overlap_26112706": 0.11761690585582432,
+            "explore_overlap_26112706@mask": 0.11759874019313019,
+            "explore_overlap_26112706@swap": 0.11758455301488241,
+            "explore_overlap_26112707": 0.12569108651010177,
+            "explore_overlap_26112707@mask": 0.12569090472572458,
+            "explore_overlap_26112707@swap": 0.12569096550249986,
+            "fit_prior": 0.14250426368610392,
+            "observable_direct": 0.10730084966597082
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.019340601604315572,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.01537197933971183,
+                  0.057928635898205856
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.027031279972009437,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.028595372241449795,
+                  0.09791139191506386
+                ]
+              },
+              "@mask": {
+                "difference": 7.057399784768211e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -1.4697889406256768e-06,
+                  2.1591044539553222e-05
+                ]
+              },
+              "@swap": {
+                "difference": 7.462376287786322e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -1.390765132273527e-06,
+                  2.231120916005735e-05
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.001130922914417341,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.0003266208289776233,
+                  0.003123284641268233
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.020471524518732912,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.014644269975468381,
+                  0.05982879970210241
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.02816220288642678,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.028629320806432275,
+                  0.10115113012632142
+                ]
+              },
+              "@mask": {
+                "difference": 3.4579383144069716e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -9.545786124324781e-07,
+                  1.078593254830216e-05
+                ]
+              },
+              "@swap": {
+                "difference": 3.847426250882309e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -1.3233920777816128e-06,
+                  1.2201493079515063e-05
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.002472047913350717,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.00017084449792967977,
+                  0.005817193196279079
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.021812649517666285,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.014447040665613392,
+                  0.0627764636289549
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.029503327885360153,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.02811281146315953,
+                  0.10329561699673659
+                ]
+              },
+              "@mask": {
+                "difference": 8.912330614312495e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -1.6125824907970496e-06,
+                  2.523719014538877e-05
+                ]
+              },
+              "@swap": {
+                "difference": 1.483254815757827e-05,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -2.990986966283115e-06,
+                  4.438732691740101e-05
+                ]
+              }
+            }
+          },
+          "cases": 61,
+          "hits": 10
+        },
+        "16": {
+          "means": {
+            "coordinate_direct": 0.11670799195004179,
+            "deterministic_26112706": 0.1487353127277553,
+            "deterministic_26112706@mask": 0.14872863725891208,
+            "deterministic_26112706@swap": 0.14872475672619134,
+            "deterministic_26112707": 0.15892011420784471,
+            "deterministic_26112707@mask": 0.15891919389503562,
+            "deterministic_26112707@swap": 0.15891822821133714,
+            "explore_26112706": 0.14931888195645954,
+            "explore_26112706@mask": 0.14931571866994783,
+            "explore_26112706@swap": 0.14931422224640883,
+            "explore_26112707": 0.15877929641971567,
+            "explore_26112707@mask": 0.15877925274691643,
+            "explore_26112707@swap": 0.1587792098261895,
+            "explore_overlap_26112706": 0.15092770446972292,
+            "explore_overlap_26112706@mask": 0.1509112869133267,
+            "explore_overlap_26112706@swap": 0.15089588693780967,
+            "explore_overlap_26112707": 0.15866258162147137,
+            "explore_overlap_26112707@mask": 0.15866215671940434,
+            "explore_overlap_26112707@swap": 0.15866174013490572,
+            "fit_prior": 0.19200082925178089,
+            "observable_direct": 0.13594110908990664
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.04303811568731558,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.005987829202359796,
+                  0.1011473633812915
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.035031682703262755,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.016118657174381296,
+                  0.09319186548232099
+                ]
+              },
+              "@mask": {
+                "difference": 5.198576495140041e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -3.898236753626758e-06,
+                  1.974710040117231e-05
+                ]
+              },
+              "@swap": {
+                "difference": 7.377046365428657e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -2.467340773714959e-06,
+                  2.1832308324484417e-05
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0008467503204657961,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.0016479815778661603,
+                  0.0036456503790680056
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.043884866007781374,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.007006418599683187,
+                  0.10376491337868715
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.035878433023728555,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.01647505061030332,
+                  0.09525596859324124
+                ]
+              },
+              "@mask": {
+                "difference": 2.4381257267191165e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -2.793048111008238e-06,
+                  1.0363900515130953e-05
+                ]
+              },
+              "@swap": {
+                "difference": 3.3008353132328886e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -2.9957323460615045e-06,
+                  1.2323270190501214e-05
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0016988268064449547,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.0016896256608176802,
+                  0.005557668700802593
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.044736942493760534,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.007532359199305655,
+                  0.1054573659290357
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.036730509509707715,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.016324527682824753,
+                  0.09708441297910185
+                ]
+              },
+              "@mask": {
+                "difference": 8.491843326735099e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -2.8331328418265424e-06,
+                  2.3612996587274605e-05
+                ]
+              },
+              "@swap": {
+                "difference": 1.5172662046420786e-05,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -7.39822239898642e-07,
+                  4.065895651007518e-05
+                ]
+              }
+            }
+          },
+          "cases": 61,
+          "hits": 15
+        },
+        "32": {
+          "means": {
+            "coordinate_direct": 0.14407683554709141,
+            "deterministic_26112706": 0.1549453728410692,
+            "deterministic_26112706@mask": 0.15494411437273098,
+            "deterministic_26112706@swap": 0.15494457600394526,
+            "deterministic_26112707": 0.17582079912004,
+            "deterministic_26112707@mask": 0.17581991455113552,
+            "deterministic_26112707@swap": 0.17581910782383095,
+            "explore_26112706": 0.1574163705644606,
+            "explore_26112706@mask": 0.15741608561457548,
+            "explore_26112706@swap": 0.1574172741486397,
+            "explore_26112707": 0.17600232945268712,
+            "explore_26112707@mask": 0.176002301989,
+            "explore_26112707@swap": 0.17600232656117876,
+            "explore_overlap_26112706": 0.1578045221360978,
+            "explore_overlap_26112706@mask": 0.15780225414570667,
+            "explore_overlap_26112706@swap": 0.1578027810638596,
+            "explore_overlap_26112707": 0.17597198993931334,
+            "explore_overlap_26112707@mask": 0.1759716869245313,
+            "explore_overlap_26112707@swap": 0.17597186035681367,
+            "fit_prior": 0.23237938076515077,
+            "observable_direct": 0.15603484965263226
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.02479060143335904,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.020586953619719867,
+                  0.07260583307595397
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.020960599510214475,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.02285797297275121,
+                  0.06477595976811039
+                ]
+              },
+              "@mask": {
+                "difference": 2.062185837441754e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -7.362860831191587e-06,
+                  1.3211621039716536e-05
+                ]
+              },
+              "@swap": {
+                "difference": 2.3196269787220507e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -7.535906803702148e-06,
+                  1.3635084878462985e-05
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0017835855167891844,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.0009112913880791465,
+                  0.0048927233324448614
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.026574186950148227,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.019694218333627136,
+                  0.0757020159625005
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.022744185027003653,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.021639156514670792,
+                  0.0673906248595538
+                ]
+              },
+              "@mask": {
+                "difference": 7.859057906520831e-07,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -5.165892311005361e-06,
+                  7.324621678938384e-06
+                ]
+              },
+              "@swap": {
+                "difference": 4.4482414511028134e-07,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -6.777822829829908e-06,
+                  8.07743882903562e-06
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0021902645058762228,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.0016455585186765335,
+                  0.006197575813292811
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.026980865939235266,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.019505554999146014,
+                  0.0768450746326513
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.023150864016090695,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.021406973519592254,
+                  0.06811558211424815
+                ]
+              },
+              "@mask": {
+                "difference": 1.9579048305224388e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -5.987227326863712e-06,
+                  1.0328058892298317e-05
+                ]
+              },
+              "@swap": {
+                "difference": 1.7497761345727594e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -6.595104830786431e-06,
+                  1.1706101030571387e-05
+                ]
+              }
+            }
+          },
+          "cases": 61,
+          "hits": 21
+        },
+        "64": {
+          "means": {
+            "coordinate_direct": 0.09886433646591693,
+            "deterministic_26112706": 0.15051291129318248,
+            "deterministic_26112706@mask": 0.15050160160866233,
+            "deterministic_26112706@swap": 0.15050064206029592,
+            "deterministic_26112707": 0.17157955208060052,
+            "deterministic_26112707@mask": 0.17157940872958236,
+            "deterministic_26112707@swap": 0.17157952167276078,
+            "explore_26112706": 0.15254675713083166,
+            "explore_26112706@mask": 0.1525408747389859,
+            "explore_26112706@swap": 0.15254036379152458,
+            "explore_26112707": 0.1721775842605443,
+            "explore_26112707@mask": 0.1721775749511219,
+            "explore_26112707@swap": 0.17217755993826583,
+            "explore_overlap_26112706": 0.1527325944128784,
+            "explore_overlap_26112706@mask": 0.1527285276937886,
+            "explore_overlap_26112706@swap": 0.15273595295189418,
+            "explore_overlap_26112707": 0.17223504711498386,
+            "explore_overlap_26112707@mask": 0.1722346292865212,
+            "explore_overlap_26112707@swap": 0.17223466458983483,
+            "fit_prior": 0.2512736361243896,
+            "observable_direct": 0.16691406877220177
+          },
+          "failed": {},
+          "paired": {
+            "deterministic": {
+              "deterministic": {
+                "difference": 0.0,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.06926893430036708,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  0.021374294803975444,
+                  0.12078087583830785
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.005334795917428516,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.03527948367426024,
+                  0.04761888813178205
+                ]
+              },
+              "@mask": {
+                "difference": 5.314200054102811e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -3.890394822232273e-07,
+                  1.1717586339002614e-05
+                ]
+              },
+              "@swap": {
+                "difference": 5.764764123913952e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  8.70488995405313e-09,
+                  1.2246180605096209e-05
+                ]
+              }
+            },
+            "explore": {
+              "deterministic": {
+                "difference": 0.0013774035528618597,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.0013840497779732653,
+                  0.004268232477118406
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.07064633785322894,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  0.022924458886832172,
+                  0.12191208639320779
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.006712199470290368,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.033739131349996926,
+                  0.04909056140344895
+                ]
+              },
+              "@mask": {
+                "difference": 2.767876326522506e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -2.2715476857042142e-07,
+                  6.279740079154759e-06
+                ]
+              },
+              "@swap": {
+                "difference": 3.123460569958267e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -3.772936277917752e-07,
+                  7.162494653352045e-06
+                ]
+              }
+            },
+            "explore_overlap": {
+              "deterministic": {
+                "difference": 0.0013506067761430518,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.0022549610002938897,
+                  0.005309645726018458
+                ]
+              },
+              "coordinate_direct": {
+                "difference": 0.07061954107651014,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  0.022484790039985762,
+                  0.12109718299131429
+                ]
+              },
+              "observable_direct": {
+                "difference": 0.006685402693571562,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -0.033714309565958354,
+                  0.049439657724477455
+                ]
+              },
+              "@mask": {
+                "difference": 2.350906131889833e-06,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  1.924127941175771e-07,
+                  5.165485681814456e-06
+                ]
+              },
+              "@swap": {
+                "difference": -5.172706718783658e-07,
+                "protein_count": 24,
+                "pairs": 122,
+                "interval_95": [
+                  -4.110987086500985e-06,
+                  3.1063444788994092e-06
+                ]
+              }
+            }
+          },
+          "cases": 61,
+          "hits": 28
+        }
+      }
+    },
+    "seconds": {
+      "radius:deterministic_26112706": 0.1602211920544505,
+      "radius:explore_26112706": 0.14347929041832685,
+      "radius:explore_overlap_26112706": 0.13931184262037277,
+      "radius:deterministic_26112707": 0.14302379824221134,
+      "radius:explore_26112707": 0.15176029689610004,
+      "radius:explore_overlap_26112707": 0.15972311422228813,
+      "native_contact:deterministic_26112706": 0.141792812384665,
+      "native_contact:explore_26112706": 0.1444703508168459,
+      "native_contact:explore_overlap_26112706": 0.14128715451806784,
+      "native_contact:deterministic_26112707": 0.13763084635138512,
+      "native_contact:explore_26112707": 0.15320755820721388,
+      "native_contact:explore_overlap_26112707": 0.19611311983317137,
+      "block_distance:deterministic_26112706": 0.12394189462065697,
+      "block_distance:explore_26112706": 0.13451334740966558,
+      "block_distance:explore_overlap_26112706": 0.1705630086362362,
+      "block_distance:deterministic_26112707": 0.13766085263341665,
+      "block_distance:explore_26112707": 0.1465708613395691,
+      "block_distance:explore_overlap_26112707": 0.13775407150387764,
+      "instability:deterministic_26112706": 0.16901524178683758,
+      "instability:explore_26112706": 0.16781085077673197,
+      "instability:explore_overlap_26112706": 0.1571753742173314,
+      "instability:deterministic_26112707": 0.15859096311032772,
+      "instability:explore_26112707": 0.16528115700930357,
+      "instability:explore_overlap_26112707": 0.15467599965631962,
+      "instability:deterministic_26112706@mask": 0.16208701580762863,
+      "instability:deterministic_26112706@swap": 0.15438313502818346,
+      "instability:explore_26112706@mask": 0.16053968761116266,
+      "instability:explore_26112706@swap": 0.15648442972451448,
+      "instability:explore_overlap_26112706@mask": 0.17056523263454437,
+      "instability:explore_overlap_26112706@swap": 0.16158722899854183,
+      "instability:deterministic_26112707@mask": 0.15840502828359604,
+      "instability:deterministic_26112707@swap": 0.15922202449291945,
+      "instability:explore_26112707@mask": 0.16878389939665794,
+      "instability:explore_26112707@swap": 0.17096753232181072,
+      "instability:explore_overlap_26112707@mask": 0.17153060343116522,
+      "instability:explore_overlap_26112707@swap": 0.16984967049211264
+    }
+  }
+}
