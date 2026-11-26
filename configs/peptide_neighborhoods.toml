@@ -1,0 +1,13 @@
+route_updates = 420
+route_batch = 32
+route_checks = [140, 280, 420]
+route_lr = 0.0015
+route_leads = [4, 8, 12, 16]
+groups_per_slot = 4
+peptide_channels = 8
+geometry_updates = 480
+geometry_checks = [160, 320, 480]
+geometry_lr = 0.00065
+updates = 650
+checks = [220, 440, 650]
+lr = 0.00032

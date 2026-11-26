@@ -7,6 +7,7 @@ import torch
 
 from prism.contact_aware_support import ContactAwareSelector
 from prism.edge_projection import SelectedEdgeGeometry
+from prism.peptide_neighborhoods import PeptideSelector, SelectedPeptideGeometry
 from prism.regime_rollout import RegimeRollout
 from prism.relational_rollout import RelationalProjection
 from prism.sparse_anchors import AnchorGeometry, SparseAnchorForecaster
@@ -32,10 +33,15 @@ def assemble_bundle(bundle, device):
     selector=ContactAwareSelector(base,c["base_width"],edge_width=c["edge_width"],
                                   reuse_penalty=c["reuse_penalty"])
     geometry=AnchorGeometry(c["dimension"],c["geometry_width"],c["anchors_per_slot"])
+    state=bundle["model"]
+    peptide=c.get("peptide")
     if c.get("edge_channels"):
-        state=bundle["model"]
-        geometry=SelectedEdgeGeometry(geometry,state["geometry.active"],bundle["stats"],
+        edge_gate="geometry.base.active" if peptide else "geometry.active"
+        geometry=SelectedEdgeGeometry(geometry,state[edge_gate],bundle["stats"],
                                       state["latent_mean"],state["latent_scale"],c["edge_channels"])
+    if peptide:
+        selector=PeptideSelector(selector,c["base_width"],peptide["per_slot"],peptide["use_groups"])
+        geometry=SelectedPeptideGeometry(geometry,state["geometry.active"],peptide["channels"])
     dynamics=RegimeRollout(c["dimension"])
     dim=c["dimension"]-2
     model=SparseAnchorForecaster(selector,geometry,dynamics,torch.zeros(dim),torch.ones(dim),c["capacity"]).to(device)

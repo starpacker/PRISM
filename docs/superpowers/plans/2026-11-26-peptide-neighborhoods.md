@@ -1,0 +1,7 @@
+# Paired peptide neighborhood selection
+
+The current 32-dimensional edge forecaster retrieves far fewer complete backbone neighborhoods than target residues. Compare a task-conditioned selector that spends the same four by 32 atom budget on complete peptide neighborhoods against continued independent-atom routing. Each whole model uses one shared task encoder and GLE. Select neighborhoods from everywhere in the protein using bonded stars, exact legal geometry and query roles. Sequence-neighbor overlaps are allowed. Prediction does not receive future supervision or task measurements.
+
+- [ ] Build peptide neighborhoods from static topology and available atom identities. Check chain breaks, padding, complete-group selection, and overlap at the hard budget.
+- [ ] Fit a DSL gate and ranker on frozen training windows using per-neighborhood future torsion displacement as supervision and task operand coverage. Give both arms the same learned, zero-initialized torsion encoder and matched geometry and dynamics schedules. Continue archived source weights and train only on the registered 14,000 rows.
+- [ ] Record geometric coverage, parameter counts, loss curves, raw paired forecasts, compute, and residue identities. Replay each packaged model from legal 2 ns histories. Score unchanged 16 ns outputs on both development cohorts, with the frozen specialist results and seed pairing. The 120-domain confirmation trajectories remain sealed.
