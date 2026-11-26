@@ -1,0 +1,4205 @@
+{
+  "validation": {
+    "models": {
+      "projector": {
+        "primary": 0.375313554365976,
+        "w1_normalized": 0.36395247622509314,
+        "acf_rmse": 0.38330634530124064,
+        "path_energy_normalized": 0.3814532063381148,
+        "event_brier": 0.1410590277777778,
+        "score_seconds": 0.011853704885156318,
+        "rows": 528,
+        "finite": 519,
+        "event_finite": 16,
+        "exact_eligible": 272,
+        "exact_selected": 250,
+        "state_scalars": 48,
+        "failed_paths": 0
+      },
+      "markov": {
+        "primary": 0.4723297793008571,
+        "w1_normalized": 0.43368147575993815,
+        "acf_rmse": 0.507384906997546,
+        "path_energy_normalized": 0.4012662848968534,
+        "event_brier": 0.17161458333333332,
+        "score_seconds": 0.00885660195843119,
+        "rows": 528,
+        "finite": 520,
+        "event_finite": 16,
+        "exact_eligible": 272,
+        "exact_selected": 248,
+        "state_scalars": 16,
+        "failed_paths": 0
+      },
+      "universal": {
+        "primary": 0.3822026136153096,
+        "w1_normalized": 0.40728199154447164,
+        "acf_rmse": 0.3531121558784525,
+        "path_energy_normalized": 0.44276794412933745,
+        "event_brier": 0.17508680555555556,
+        "score_seconds": 0.01168732265200974,
+        "rows": 528,
+        "finite": 522,
+        "event_finite": 16,
+        "exact_eligible": 272,
+        "exact_selected": 13,
+        "state_scalars": 48,
+        "failed_paths": 0
+      },
+      "direct": {
+        "primary": 0.3656271741544268,
+        "w1_normalized": 0.3528329890126747,
+        "acf_rmse": 0.38233761095630997,
+        "path_energy_normalized": 0.2955858059775427,
+        "event_brier": 0.13307291666666668,
+        "score_seconds": 0.005897583357044355,
+        "rows": 528,
+        "finite": 522,
+        "event_finite": 16,
+        "exact_eligible": 272,
+        "exact_selected": 0,
+        "state_scalars": 6,
+        "failed_paths": 0
+      },
+      "zero_memory": {
+        "primary": 0.4728466447114973,
+        "w1_normalized": 0.4245278054074503,
+        "acf_rmse": 0.5176842954260512,
+        "path_energy_normalized": 0.399215651938933,
+        "event_brier": 0.17222222222222222,
+        "score_seconds": 0.012069167500488798,
+        "rows": 528,
+        "finite": 520,
+        "event_finite": 16,
+        "exact_eligible": 272,
+        "exact_selected": 250,
+        "state_scalars": 16,
+        "failed_paths": 0
+      },
+      "persistence": {
+        "primary": 0.5605450897007477,
+        "w1_normalized": 0.10959756150484289,
+        "acf_rmse": 0.8821752145886421,
+        "path_energy_normalized": 0.3185947240275468,
+        "event_brier": 0.275,
+        "score_seconds": 4.083935037311731e-05,
+        "rows": 528,
+        "finite": 68,
+        "event_finite": 16,
+        "exact_eligible": 272,
+        "exact_selected": 0,
+        "state_scalars": 2,
+        "failed_paths": 0
+      }
+    },
+    "paired": {
+      "markov": {
+        "primary": {
+          "mean": -0.09746168248125656,
+          "interval": [
+            -0.10124394696721904,
+            -0.09361051118905774
+          ],
+          "proteins": 8,
+          "pairs": 519
+        },
+        "w1_normalized": {
+          "mean": -0.069728999534845,
+          "interval": [
+            -0.07610964661218703,
+            -0.06305193604897999
+          ],
+          "proteins": 8,
+          "pairs": 528
+        },
+        "event_brier": {
+          "mean": -0.03055555555555555,
+          "interval": [
+            -0.09973958333333333,
+            0.01050347222222221
+          ],
+          "proteins": 8,
+          "pairs": 16
+        }
+      },
+      "universal": {
+        "primary": {
+          "mean": -0.007284726112425466,
+          "interval": [
+            -0.02297735378988653,
+            0.007210649665944005
+          ],
+          "proteins": 8,
+          "pairs": 519
+        },
+        "w1_normalized": {
+          "mean": -0.04332951531937855,
+          "interval": [
+            -0.0760494770673758,
+            -0.012104479769336204
+          ],
+          "proteins": 8,
+          "pairs": 528
+        },
+        "event_brier": {
+          "mean": -0.034027777777777775,
+          "interval": [
+            -0.11128472222222222,
+            0.011371527777777762
+          ],
+          "proteins": 8,
+          "pairs": 16
+        }
+      },
+      "direct": {
+        "primary": {
+          "mean": 0.0087837364188977,
+          "interval": [
+            -0.016897688055334665,
+            0.03969653765774866
+          ],
+          "proteins": 8,
+          "pairs": 519
+        },
+        "w1_normalized": {
+          "mean": 0.011119487212418405,
+          "interval": [
+            -0.045516466282872016,
+            0.07791252142344132
+          ],
+          "proteins": 8,
+          "pairs": 528
+        },
+        "event_brier": {
+          "mean": 0.007986111111111102,
+          "interval": [
+            -0.016927083333333336,
+            0.04114800347222217
+          ],
+          "proteins": 8,
+          "pairs": 16
+        }
+      },
+      "zero_memory": {
+        "primary": {
+          "mean": -0.0978192624616642,
+          "interval": [
+            -0.10089121209392361,
+            -0.0945293161569909
+          ],
+          "proteins": 8,
+          "pairs": 519
+        },
+        "w1_normalized": {
+          "mean": -0.06057532918235728,
+          "interval": [
+            -0.06575888388701272,
+            -0.0549096100221716
+          ],
+          "proteins": 8,
+          "pairs": 528
+        },
+        "event_brier": {
+          "mean": -0.031163194444444448,
+          "interval": [
+            -0.10008680555555555,
+            0.00946397569444441
+          ],
+          "proteins": 8,
+          "pairs": 16
+        }
+      },
+      "persistence": {
+        "primary": {
+          "mean": -0.06438002279664704,
+          "interval": [
+            -0.2000623495796388,
+            0.11629652912946449
+          ],
+          "proteins": 8,
+          "pairs": 68
+        },
+        "w1_normalized": {
+          "mean": 0.2543549147202502,
+          "interval": [
+            0.20130857230692695,
+            0.31222576452288575
+          ],
+          "proteins": 8,
+          "pairs": 528
+        },
+        "event_brier": {
+          "mean": -0.13394097222222223,
+          "interval": [
+            -0.4260481770833334,
+            0.17821180555555555
+          ],
+          "proteins": 8,
+          "pairs": 16
+        }
+      }
+    },
+    "breakdown": {
+      "distance": {
+        "models": {
+          "projector": {
+            "primary": 0.37412384280215344,
+            "w1_normalized": 0.35399693345867544,
+            "acf_rmse": 0.39425075214563143,
+            "path_energy_normalized": 0.35819038984741525,
+            "event_brier": 0.1410590277777778,
+            "score_seconds": 0.012901920029738298,
+            "rows": 144,
+            "finite": 144,
+            "event_finite": 16,
+            "exact_eligible": 80,
+            "exact_selected": 80,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "markov": {
+            "primary": 0.5210206736644751,
+            "w1_normalized": 0.5186997875757146,
+            "acf_rmse": 0.5233415597532358,
+            "path_energy_normalized": 0.41231265918288684,
+            "event_brier": 0.17161458333333332,
+            "score_seconds": 0.009616292107643353,
+            "rows": 144,
+            "finite": 144,
+            "event_finite": 16,
+            "exact_eligible": 80,
+            "exact_selected": 80,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "universal": {
+            "primary": 0.4139680869315213,
+            "w1_normalized": 0.45655732718954073,
+            "acf_rmse": 0.37137884667350185,
+            "path_energy_normalized": 0.49576961201313186,
+            "event_brier": 0.17508680555555556,
+            "score_seconds": 0.012373924501136772,
+            "rows": 144,
+            "finite": 144,
+            "event_finite": 16,
+            "exact_eligible": 80,
+            "exact_selected": 13,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "direct": {
+            "primary": 0.39315177162808074,
+            "w1_normalized": 0.37855607501767197,
+            "acf_rmse": 0.4077474682384895,
+            "path_energy_normalized": 0.3418379600807068,
+            "event_brier": 0.13307291666666668,
+            "score_seconds": 0.006400990752606756,
+            "rows": 144,
+            "finite": 144,
+            "event_finite": 16,
+            "exact_eligible": 80,
+            "exact_selected": 0,
+            "state_scalars": 6,
+            "failed_paths": 0
+          },
+          "zero_memory": {
+            "primary": 0.5119531244000497,
+            "w1_normalized": 0.4939248684715635,
+            "acf_rmse": 0.529981380328536,
+            "path_energy_normalized": 0.40395396777997616,
+            "event_brier": 0.17222222222222222,
+            "score_seconds": 0.012252236406008402,
+            "rows": 144,
+            "finite": 144,
+            "event_finite": 16,
+            "exact_eligible": 80,
+            "exact_selected": 80,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "persistence": {
+            "primary": 0.5600512399520334,
+            "w1_normalized": 0.14472435992338065,
+            "acf_rmse": 0.879637197806285,
+            "path_energy_normalized": 0.4017511392129547,
+            "event_brier": 0.275,
+            "score_seconds": 4.0142363609953056e-05,
+            "rows": 144,
+            "finite": 52,
+            "event_finite": 16,
+            "exact_eligible": 80,
+            "exact_selected": 0,
+            "state_scalars": 2,
+            "failed_paths": 0
+          }
+        },
+        "paired": {
+          "markov": {
+            "primary": {
+              "mean": -0.14689683086232178,
+              "interval": [
+                -0.15354167485128126,
+                -0.14003045181182916
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "w1_normalized": {
+              "mean": -0.1647028541170391,
+              "interval": [
+                -0.18065929992989088,
+                -0.15159310996928255
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "event_brier": {
+              "mean": -0.03055555555555555,
+              "interval": [
+                -0.09973958333333333,
+                0.01050347222222221
+              ],
+              "proteins": 8,
+              "pairs": 16
+            }
+          },
+          "universal": {
+            "primary": {
+              "mean": -0.039844244129367844,
+              "interval": [
+                -0.09046436914983598,
+                0.006631520696905821
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "w1_normalized": {
+              "mean": -0.10256039373086528,
+              "interval": [
+                -0.20211477006026018,
+                -0.009547932742280633
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "event_brier": {
+              "mean": -0.034027777777777775,
+              "interval": [
+                -0.11128472222222222,
+                0.011371527777777762
+              ],
+              "proteins": 8,
+              "pairs": 16
+            }
+          },
+          "direct": {
+            "primary": {
+              "mean": -0.019027928825927284,
+              "interval": [
+                -0.03755801061262459,
+                -2.6794180455873725e-05
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "w1_normalized": {
+              "mean": -0.02455914155899652,
+              "interval": [
+                -0.06244048135902751,
+                0.014711710033902816
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "event_brier": {
+              "mean": 0.007986111111111102,
+              "interval": [
+                -0.016927083333333336,
+                0.04114800347222217
+              ],
+              "proteins": 8,
+              "pairs": 16
+            }
+          },
+          "zero_memory": {
+            "primary": {
+              "mean": -0.1378292815978963,
+              "interval": [
+                -0.14367002651956537,
+                -0.13193174358443294
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "w1_normalized": {
+              "mean": -0.13992793501288803,
+              "interval": [
+                -0.1551275205049802,
+                -0.12768609013435764
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "event_brier": {
+              "mean": -0.031163194444444448,
+              "interval": [
+                -0.10008680555555555,
+                0.00946397569444441
+              ],
+              "proteins": 8,
+              "pairs": 16
+            }
+          },
+          "persistence": {
+            "primary": {
+              "mean": -0.12504112767959272,
+              "interval": [
+                -0.18243403984599915,
+                -0.0694664721893954
+              ],
+              "proteins": 8,
+              "pairs": 52
+            },
+            "w1_normalized": {
+              "mean": 0.20927257353529477,
+              "interval": [
+                0.16648621276841985,
+                0.2501721011620462
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "event_brier": {
+              "mean": -0.13394097222222223,
+              "interval": [
+                -0.4260481770833334,
+                0.17821180555555555
+              ],
+              "proteins": 8,
+              "pairs": 16
+            }
+          }
+        },
+        "oracle_mae": {
+          "projector": 0.02967206485077946,
+          "universal": 0.0683660073296374,
+          "markov": 0.030253925794062927
+        }
+      },
+      "torsion": {
+        "models": {
+          "projector": {
+            "primary": 0.2562816872159433,
+            "w1_normalized": 0.18207155958487714,
+            "acf_rmse": 0.33448490685224536,
+            "path_energy_normalized": 0.21197134669827905,
+            "event_brier": null,
+            "score_seconds": 0.011922054567548912,
+            "rows": 128,
+            "finite": 125,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "markov": {
+            "primary": 0.32671745766655336,
+            "w1_normalized": 0.21233232026762033,
+            "acf_rmse": 0.44537866784496205,
+            "path_energy_normalized": 0.2246663410639449,
+            "event_brier": null,
+            "score_seconds": 0.008532249281415716,
+            "rows": 128,
+            "finite": 126,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "universal": {
+            "primary": 0.26713292848848824,
+            "w1_normalized": 0.23356835074618634,
+            "acf_rmse": 0.30069750623079017,
+            "path_energy_normalized": 0.2684550968106966,
+            "event_brier": null,
+            "score_seconds": 0.011336996598402038,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "direct": {
+            "primary": 0.23186505753538625,
+            "w1_normalized": 0.13932243810105943,
+            "acf_rmse": 0.32440767696971307,
+            "path_energy_normalized": 0.16080590971427822,
+            "event_brier": null,
+            "score_seconds": 0.006487331527750939,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 6,
+            "failed_paths": 0
+          },
+          "zero_memory": {
+            "primary": 0.33210487612031975,
+            "w1_normalized": 0.20917225301787457,
+            "acf_rmse": 0.4593638219974107,
+            "path_energy_normalized": 0.22297249160292615,
+            "event_brier": null,
+            "score_seconds": 0.012082400295184925,
+            "rows": 128,
+            "finite": 126,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "persistence": {
+            "primary": 0.5573234320902614,
+            "w1_normalized": 0.06884493418294138,
+            "acf_rmse": 0.9875974744558335,
+            "path_energy_normalized": 0.19598235307587694,
+            "event_brier": null,
+            "score_seconds": 4.013589204987511e-05,
+            "rows": 128,
+            "finite": 10,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 2,
+            "failed_paths": 0
+          }
+        },
+        "paired": {
+          "markov": {
+            "primary": {
+              "mean": -0.07109827160336057,
+              "interval": [
+                -0.07670527305531144,
+                -0.06449724671869016
+              ],
+              "proteins": 8,
+              "pairs": 125
+            },
+            "w1_normalized": {
+              "mean": -0.03026076068274315,
+              "interval": [
+                -0.036184709910147154,
+                -0.024040446437094822
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "universal": {
+            "primary": {
+              "mean": -0.00877153663914978,
+              "interval": [
+                -0.02072627171644897,
+                0.0037583819555558847
+              ],
+              "proteins": 8,
+              "pairs": 125
+            },
+            "w1_normalized": {
+              "mean": -0.05149679116130922,
+              "interval": [
+                -0.07614667125354815,
+                -0.025646414842638115
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "direct": {
+            "primary": {
+              "mean": 0.0243616050842596,
+              "interval": [
+                0.006286496470398481,
+                0.04398712181080105
+              ],
+              "proteins": 8,
+              "pairs": 125
+            },
+            "w1_normalized": {
+              "mean": 0.042749121483817744,
+              "interval": [
+                0.005516650877095144,
+                0.08283258068683957
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "zero_memory": {
+            "primary": {
+              "mean": -0.07585400811405285,
+              "interval": [
+                -0.08078638408506177,
+                -0.06941765432350917
+              ],
+              "proteins": 8,
+              "pairs": 125
+            },
+            "w1_normalized": {
+              "mean": -0.027100693432997387,
+              "interval": [
+                -0.0318441899904556,
+                -0.021931383778855725
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "persistence": {
+            "primary": {
+              "mean": -0.32500073912400007,
+              "interval": [
+                -0.38793932161029615,
+                -0.26686964866717855
+              ],
+              "proteins": 4,
+              "pairs": 10
+            },
+            "w1_normalized": {
+              "mean": 0.11322662540193576,
+              "interval": [
+                0.07197271887131224,
+                0.15906449129218947
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          }
+        },
+        "oracle_mae": {
+          "projector": 14.974763789679855,
+          "universal": 23.603494592010975,
+          "markov": 15.086144264874747
+        }
+      },
+      "radius": {
+        "models": {
+          "projector": {
+            "primary": 0.32430056487457226,
+            "w1_normalized": 0.27392658064112263,
+            "acf_rmse": 0.3746745491080219,
+            "path_energy_normalized": 0.26789695007435615,
+            "event_brier": null,
+            "score_seconds": 0.011651624714431819,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "markov": {
+            "primary": 0.42255656016071863,
+            "w1_normalized": 0.34394307218051656,
+            "acf_rmse": 0.5011700481409207,
+            "path_energy_normalized": 0.29128038205702245,
+            "event_brier": null,
+            "score_seconds": 0.008239328468334861,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "universal": {
+            "primary": 0.32532319536804233,
+            "w1_normalized": 0.31067492480434505,
+            "acf_rmse": 0.33997146593173966,
+            "path_energy_normalized": 0.3086722124026687,
+            "event_brier": null,
+            "score_seconds": 0.011661594435281586,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "direct": {
+            "primary": 0.3180044721437835,
+            "w1_normalized": 0.2736531798852576,
+            "acf_rmse": 0.36235576440230943,
+            "path_energy_normalized": 0.21163751590272709,
+            "event_brier": null,
+            "score_seconds": 0.005347046040697023,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 6,
+            "failed_paths": 0
+          },
+          "zero_memory": {
+            "primary": 0.422775397851158,
+            "w1_normalized": 0.33546069355174535,
+            "acf_rmse": 0.5100901021505706,
+            "path_energy_normalized": 0.2894765107613322,
+            "event_brier": null,
+            "score_seconds": 0.011534294702869374,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "persistence": {
+            "primary": 0.5722661862255565,
+            "w1_normalized": 0.07979326175594695,
+            "acf_rmse": 0.6109699457883835,
+            "path_energy_normalized": 0.22433718844723236,
+            "event_brier": null,
+            "score_seconds": 3.990977711509913e-05,
+            "rows": 128,
+            "finite": 4,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 2,
+            "failed_paths": 0
+          }
+        },
+        "paired": {
+          "markov": {
+            "primary": {
+              "mean": -0.09825599528614634,
+              "interval": [
+                -0.10526119161230432,
+                -0.09049510392117316
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "w1_normalized": {
+              "mean": -0.07001649153939388,
+              "interval": [
+                -0.08286725406572251,
+                -0.05336640445329331
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "universal": {
+            "primary": {
+              "mean": -0.001022630493470074,
+              "interval": [
+                -0.017559717661387607,
+                0.023575357483426
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "w1_normalized": {
+              "mean": -0.036748344163222375,
+              "interval": [
+                -0.07570873052569431,
+                0.017055918860546356
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "direct": {
+            "primary": {
+              "mean": 0.006296092730788782,
+              "interval": [
+                -0.03159342487490873,
+                0.06386866029478477
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "w1_normalized": {
+              "mean": 0.0002734007558650997,
+              "interval": [
+                -0.07980286204517598,
+                0.12517757869282325
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "zero_memory": {
+            "primary": {
+              "mean": -0.0984748329765857,
+              "interval": [
+                -0.10431017845596316,
+                -0.09202748885566713
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "w1_normalized": {
+              "mean": -0.06153411291062269,
+              "interval": [
+                -0.07136782652205885,
+                -0.050475254373189275
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "persistence": {
+            "primary": {
+              "mean": 0.45778399682792525,
+              "interval": [
+                0.0171423935036073,
+                0.8984256001522433
+              ],
+              "proteins": 2,
+              "pairs": 4
+            },
+            "w1_normalized": {
+              "mean": 0.19413331888517577,
+              "interval": [
+                0.11934776913381144,
+                0.3101855120055258
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          }
+        },
+        "oracle_mae": {
+          "projector": 0.012275031035642314,
+          "universal": 0.018093758648319636,
+          "markov": 0.012315112408032292
+        }
+      },
+      "contact_fraction": {
+        "models": {
+          "projector": {
+            "primary": 0.5521985093974859,
+            "w1_normalized": 0.6470592740614993,
+            "acf_rmse": 0.42946663327881546,
+            "path_energy_normalized": 0.6906619907937461,
+            "event_brier": null,
+            "score_seconds": 0.010808193335833494,
+            "rows": 128,
+            "finite": 122,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 42,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "markov": {
+            "primary": 0.6174661382147834,
+            "w1_normalized": 0.6491234340389289,
+            "acf_rmse": 0.5591105633094663,
+            "path_energy_normalized": 0.6754249604978052,
+            "event_brier": null,
+            "score_seconds": 0.008943576707679313,
+            "rows": 128,
+            "finite": 122,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 40,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "universal": {
+            "primary": 0.5251145568476772,
+            "w1_normalized": 0.6221679464821808,
+            "acf_rmse": 0.40033084435052557,
+            "path_energy_normalized": 0.6915496468053786,
+            "event_brier": null,
+            "score_seconds": 0.01129094984207768,
+            "rows": 128,
+            "finite": 122,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "direct": {
+            "primary": 0.5234445081576511,
+            "w1_normalized": 0.6165848772960851,
+            "acf_rmse": 0.43408915571502,
+            "path_energy_normalized": 0.4622803189495631,
+            "event_brier": null,
+            "score_seconds": 0.005292039182677399,
+            "rows": 128,
+            "finite": 122,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 6,
+            "failed_paths": 0
+          },
+          "zero_memory": {
+            "primary": 0.6245781968874011,
+            "w1_normalized": 0.6508787737056039,
+            "acf_rmse": 0.5713700016991037,
+            "path_energy_normalized": 0.6798673481313671,
+            "event_brier": null,
+            "score_seconds": 0.012384854984702542,
+            "rows": 128,
+            "finite": 122,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 42,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "persistence": {
+            "primary": 0.5660512781701307,
+            "w1_normalized": 0.14063684035478538,
+            "acf_rmse": 0.9634628891944885,
+            "path_energy_normalized": 0.44191366347594707,
+            "event_brier": null,
+            "score_seconds": 4.325649206293747e-05,
+            "rows": 128,
+            "finite": 2,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 2,
+            "failed_paths": 0
+          }
+        },
+        "paired": {
+          "markov": {
+            "primary": {
+              "mean": -0.06528932280918326,
+              "interval": [
+                -0.06742816167142435,
+                -0.06302353005199018
+              ],
+              "proteins": 8,
+              "pairs": 122
+            },
+            "w1_normalized": {
+              "mean": -0.0020641599774296427,
+              "interval": [
+                -0.00794016025201672,
+                0.0032648010664997
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "universal": {
+            "primary": {
+              "mean": 0.027238013215632635,
+              "interval": [
+                0.014041435954384741,
+                0.0396693069367242
+              ],
+              "proteins": 8,
+              "pairs": 122
+            },
+            "w1_normalized": {
+              "mean": 0.024891327579318525,
+              "interval": [
+                -0.003628670399454871,
+                0.05392836287479213
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "direct": {
+            "primary": {
+              "mean": 0.025719706064352657,
+              "interval": [
+                -0.04559280254913701,
+                0.10262285561032755
+              ],
+              "proteins": 8,
+              "pairs": 122
+            },
+            "w1_normalized": {
+              "mean": 0.030474396765414136,
+              "interval": [
+                -0.11580379114410183,
+                0.1727659924008244
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "zero_memory": {
+            "primary": {
+              "mean": -0.07232567787607137,
+              "interval": [
+                -0.0746104178947164,
+                -0.06990279864677189
+              ],
+              "proteins": 8,
+              "pairs": 122
+            },
+            "w1_normalized": {
+              "mean": -0.003819499644104631,
+              "interval": [
+                -0.008687406877864578,
+                0.0011249386799009884
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "persistence": {
+            "primary": {
+              "mean": 1.4277216071036956,
+              "interval": [
+                1.4277216071036956,
+                1.4277216071036956
+              ],
+              "proteins": 1,
+              "pairs": 2
+            },
+            "w1_normalized": {
+              "mean": 0.5064224337067139,
+              "interval": [
+                0.3700783722687245,
+                0.6404817947660171
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          }
+        },
+        "oracle_mae": {
+          "projector": 0.037367931744910265,
+          "universal": 0.03557289143282105,
+          "markov": 0.037362538693429315
+        }
+      }
+    },
+    "outside_dictionary": {
+      "models": {
+        "projector": {
+          "primary": 0.4074606339854743,
+          "w1_normalized": 0.40344956473703136,
+          "acf_rmse": 0.4053477837468486,
+          "path_energy_normalized": 0.4286011438312875,
+          "event_brier": null,
+          "score_seconds": 0.012303733412409201,
+          "rows": 256,
+          "finite": 249,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 48,
+          "failed_paths": 0
+        },
+        "markov": {
+          "primary": 0.47918322584524015,
+          "w1_normalized": 0.4247417927258697,
+          "acf_rmse": 0.5285011778622866,
+          "path_energy_normalized": 0.42727335430512514,
+          "event_brier": null,
+          "score_seconds": 0.008911765733500943,
+          "rows": 256,
+          "finite": 250,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 16,
+          "failed_paths": 0
+        },
+        "universal": {
+          "primary": 0.39472014376509706,
+          "w1_normalized": 0.41019283397730966,
+          "acf_rmse": 0.37353997995396926,
+          "path_energy_normalized": 0.4396944113014097,
+          "event_brier": null,
+          "score_seconds": 0.012307880762818968,
+          "rows": 256,
+          "finite": 252,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 48,
+          "failed_paths": 0
+        },
+        "direct": {
+          "primary": 0.385867377199824,
+          "w1_normalized": 0.37384303465270324,
+          "acf_rmse": 0.40341345107715043,
+          "path_energy_normalized": 0.29211220354354617,
+          "event_brier": null,
+          "score_seconds": 0.005706801664928207,
+          "rows": 256,
+          "finite": 252,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 6,
+          "failed_paths": 0
+        },
+        "zero_memory": {
+          "primary": 0.48201760173387503,
+          "w1_normalized": 0.4206475927215918,
+          "acf_rmse": 0.5383752723783255,
+          "path_energy_normalized": 0.4275567979880265,
+          "event_brier": null,
+          "score_seconds": 0.012755556046613492,
+          "rows": 256,
+          "finite": 250,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 16,
+          "failed_paths": 0
+        },
+        "persistence": {
+          "primary": 0.5552521036887296,
+          "w1_normalized": 0.09717853542849654,
+          "acf_rmse": 0.8923040541509787,
+          "path_energy_normalized": 0.2923134417690884,
+          "event_brier": null,
+          "score_seconds": 4.039634586661123e-05,
+          "rows": 256,
+          "finite": 24,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 2,
+          "failed_paths": 0
+        }
+      },
+      "paired": {
+        "markov": {
+          "primary": {
+            "mean": -0.07267900633112481,
+            "interval": [
+              -0.07678766423956293,
+              -0.06883035965158826
+            ],
+            "proteins": 8,
+            "pairs": 249
+          },
+          "w1_normalized": {
+            "mean": -0.02129222798883837,
+            "interval": [
+              -0.030316472300812018,
+              -0.012112425367704531
+            ],
+            "proteins": 8,
+            "pairs": 256
+          },
+          "event_brier": {
+            "mean": null,
+            "interval": null,
+            "proteins": 0,
+            "pairs": 0
+          }
+        },
+        "universal": {
+          "primary": {
+            "mean": 0.011800450060364249,
+            "interval": [
+              0.006343495067316648,
+              0.017360781752988528
+            ],
+            "proteins": 8,
+            "pairs": 249
+          },
+          "w1_normalized": {
+            "mean": -0.006743269240278343,
+            "interval": [
+              -0.021549385710594237,
+              0.008531458123063128
+            ],
+            "proteins": 8,
+            "pairs": 256
+          },
+          "event_brier": {
+            "mean": null,
+            "interval": null,
+            "proteins": 0,
+            "pairs": 0
+          }
+        },
+        "direct": {
+          "primary": {
+            "mean": 0.019238087243697577,
+            "interval": [
+              -0.02657818553670279,
+              0.07557865168722855
+            ],
+            "proteins": 8,
+            "pairs": 249
+          },
+          "w1_normalized": {
+            "mean": 0.029606530084328113,
+            "interval": [
+              -0.06962348999850931,
+              0.1525378075352603
+            ],
+            "proteins": 8,
+            "pairs": 256
+          },
+          "event_brier": {
+            "mean": null,
+            "interval": null,
+            "proteins": 0,
+            "pairs": 0
+          }
+        },
+        "zero_memory": {
+          "primary": {
+            "mean": -0.07519607305766837,
+            "interval": [
+              -0.0788850643563994,
+              -0.07183004545505106
+            ],
+            "proteins": 8,
+            "pairs": 249
+          },
+          "w1_normalized": {
+            "mean": -0.01719802798456047,
+            "interval": [
+              -0.02515105825461846,
+              -0.0091907465822569
+            ],
+            "proteins": 8,
+            "pairs": 256
+          },
+          "event_brier": {
+            "mean": null,
+            "interval": null,
+            "proteins": 0,
+            "pairs": 0
+          }
+        },
+        "persistence": {
+          "primary": {
+            "mean": 0.0008256465445993788,
+            "interval": [
+              -0.21794653361994296,
+              0.28094066967638387
+            ],
+            "proteins": 7,
+            "pairs": 24
+          },
+          "w1_normalized": {
+            "mean": 0.3062710293085349,
+            "interval": [
+              0.21325519306423477,
+              0.41674391588962
+            ],
+            "proteins": 8,
+            "pairs": 256
+          },
+          "event_brier": {
+            "mean": null,
+            "interval": null,
+            "proteins": 0,
+            "pairs": 0
+          }
+        }
+      }
+    },
+    "change_query": {
+      "projector": 31.6875,
+      "universal": 1.0
+    }
+  },
+  "test": {
+    "models": {
+      "projector": {
+        "primary": 0.3872051709215474,
+        "w1_normalized": 0.3910496848038299,
+        "acf_rmse": 0.3795022610020815,
+        "path_energy_normalized": 0.4201757112202195,
+        "event_brier": 0.15086805555555555,
+        "score_seconds": 0.010354183887653617,
+        "rows": 528,
+        "finite": 521,
+        "event_finite": 16,
+        "exact_eligible": 272,
+        "exact_selected": 261,
+        "state_scalars": 48,
+        "failed_paths": 0
+      },
+      "markov": {
+        "primary": 0.4776088625443801,
+        "w1_normalized": 0.44751719609829355,
+        "acf_rmse": 0.503170364614998,
+        "path_energy_normalized": 0.43219642529106034,
+        "event_brier": 0.1740451388888889,
+        "score_seconds": 0.008032102113109871,
+        "rows": 528,
+        "finite": 521,
+        "event_finite": 16,
+        "exact_eligible": 272,
+        "exact_selected": 257,
+        "state_scalars": 16,
+        "failed_paths": 0
+      },
+      "universal": {
+        "primary": 0.39675145963321634,
+        "w1_normalized": 0.43168410739628205,
+        "acf_rmse": 0.3589436558789737,
+        "path_energy_normalized": 0.47464442671600243,
+        "event_brier": 0.175,
+        "score_seconds": 0.009689549377512638,
+        "rows": 528,
+        "finite": 524,
+        "event_finite": 16,
+        "exact_eligible": 272,
+        "exact_selected": 6,
+        "state_scalars": 48,
+        "failed_paths": 0
+      },
+      "direct": {
+        "primary": 0.36120688565356085,
+        "w1_normalized": 0.34526911476495736,
+        "acf_rmse": 0.38054112512405025,
+        "path_energy_normalized": 0.3053423106559383,
+        "event_brier": 0.12039930555555556,
+        "score_seconds": 0.005159765222660181,
+        "rows": 528,
+        "finite": 524,
+        "event_finite": 16,
+        "exact_eligible": 272,
+        "exact_selected": 0,
+        "state_scalars": 6,
+        "failed_paths": 0
+      },
+      "zero_memory": {
+        "primary": 0.47965023091297165,
+        "w1_normalized": 0.44212557935018304,
+        "acf_rmse": 0.5127179897792509,
+        "path_energy_normalized": 0.43216196676808916,
+        "event_brier": 0.17265624999999998,
+        "score_seconds": 0.01015858061322378,
+        "rows": 528,
+        "finite": 521,
+        "event_finite": 16,
+        "exact_eligible": 272,
+        "exact_selected": 261,
+        "state_scalars": 16,
+        "failed_paths": 0
+      },
+      "persistence": {
+        "primary": 0.5544591197746898,
+        "w1_normalized": 0.10823914567250005,
+        "acf_rmse": 0.8964964761966612,
+        "path_energy_normalized": 0.3364852363474227,
+        "event_brier": 0.375,
+        "score_seconds": 6.31325705343801e-05,
+        "rows": 528,
+        "finite": 82,
+        "event_finite": 16,
+        "exact_eligible": 272,
+        "exact_selected": 0,
+        "state_scalars": 2,
+        "failed_paths": 0
+      }
+    },
+    "paired": {
+      "markov": {
+        "primary": {
+          "mean": -0.09048381684515401,
+          "interval": [
+            -0.0959542508927202,
+            -0.08403455847626734
+          ],
+          "proteins": 8,
+          "pairs": 521
+        },
+        "w1_normalized": {
+          "mean": -0.05646751129446364,
+          "interval": [
+            -0.06307892556958782,
+            -0.04977997500115284
+          ],
+          "proteins": 8,
+          "pairs": 528
+        },
+        "event_brier": {
+          "mean": -0.023177083333333334,
+          "interval": [
+            -0.09201388888888888,
+            0.021440972222222222
+          ],
+          "proteins": 8,
+          "pairs": 16
+        }
+      },
+      "universal": {
+        "primary": {
+          "mean": -0.010103255917644889,
+          "interval": [
+            -0.02081933695045463,
+            -0.0006656926827952481
+          ],
+          "proteins": 8,
+          "pairs": 521
+        },
+        "w1_normalized": {
+          "mean": -0.040634422592452146,
+          "interval": [
+            -0.061261165604364946,
+            -0.020044558246732708
+          ],
+          "proteins": 8,
+          "pairs": 528
+        },
+        "event_brier": {
+          "mean": -0.024131944444444445,
+          "interval": [
+            -0.09756944444444444,
+            0.0234375
+          ],
+          "proteins": 8,
+          "pairs": 16
+        }
+      },
+      "direct": {
+        "primary": {
+          "mean": 0.02491851395274007,
+          "interval": [
+            -0.014011201380116778,
+            0.07113385023548473
+          ],
+          "proteins": 8,
+          "pairs": 521
+        },
+        "w1_normalized": {
+          "mean": 0.04578057003887257,
+          "interval": [
+            -0.03452527608062049,
+            0.13823464469011715
+          ],
+          "proteins": 8,
+          "pairs": 528
+        },
+        "event_brier": {
+          "mean": 0.030468749999999992,
+          "interval": [
+            -0.003993055555555555,
+            0.08124999999999996
+          ],
+          "proteins": 8,
+          "pairs": 16
+        }
+      },
+      "zero_memory": {
+        "primary": {
+          "mean": -0.09252190307274306,
+          "interval": [
+            -0.09711804422690586,
+            -0.08679172061257395
+          ],
+          "proteins": 8,
+          "pairs": 521
+        },
+        "w1_normalized": {
+          "mean": -0.05107589454635318,
+          "interval": [
+            -0.056213675279020145,
+            -0.045751196515307214
+          ],
+          "proteins": 8,
+          "pairs": 528
+        },
+        "event_brier": {
+          "mean": -0.021788194444444443,
+          "interval": [
+            -0.08628472222222222,
+            0.020141059027777745
+          ],
+          "proteins": 8,
+          "pairs": 16
+        }
+      },
+      "persistence": {
+        "primary": {
+          "mean": -0.1132134462668309,
+          "interval": [
+            -0.17829016615447973,
+            -0.023530912474544086
+          ],
+          "proteins": 8,
+          "pairs": 82
+        },
+        "w1_normalized": {
+          "mean": 0.28281053913132986,
+          "interval": [
+            0.20197028103195147,
+            0.3767808556902152
+          ],
+          "proteins": 8,
+          "pairs": 528
+        },
+        "event_brier": {
+          "mean": -0.22413194444444448,
+          "interval": [
+            -0.3979166666666667,
+            0.0639778645833333
+          ],
+          "proteins": 8,
+          "pairs": 16
+        }
+      }
+    },
+    "breakdown": {
+      "distance": {
+        "models": {
+          "projector": {
+            "primary": 0.37319532145424383,
+            "w1_normalized": 0.38280141556018044,
+            "acf_rmse": 0.36358922734830734,
+            "path_energy_normalized": 0.4118952386545813,
+            "event_brier": 0.15086805555555555,
+            "score_seconds": 0.011009767315246992,
+            "rows": 144,
+            "finite": 144,
+            "event_finite": 16,
+            "exact_eligible": 80,
+            "exact_selected": 80,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "markov": {
+            "primary": 0.4990232496099804,
+            "w1_normalized": 0.5069352910784901,
+            "acf_rmse": 0.49111120814147097,
+            "path_energy_normalized": 0.4419815592252616,
+            "event_brier": 0.1740451388888889,
+            "score_seconds": 0.00882856963047137,
+            "rows": 144,
+            "finite": 144,
+            "event_finite": 16,
+            "exact_eligible": 80,
+            "exact_selected": 80,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "universal": {
+            "primary": 0.4017213041475532,
+            "w1_normalized": 0.44978485713852007,
+            "acf_rmse": 0.3536577511565863,
+            "path_energy_normalized": 0.5019335847191564,
+            "event_brier": 0.175,
+            "score_seconds": 0.010626353633900484,
+            "rows": 144,
+            "finite": 144,
+            "event_finite": 16,
+            "exact_eligible": 80,
+            "exact_selected": 6,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "direct": {
+            "primary": 0.3548524326308933,
+            "w1_normalized": 0.3368052695231909,
+            "acf_rmse": 0.37289959573859555,
+            "path_energy_normalized": 0.35395746385952426,
+            "event_brier": 0.12039930555555556,
+            "score_seconds": 0.00533707536265461,
+            "rows": 144,
+            "finite": 144,
+            "event_finite": 16,
+            "exact_eligible": 80,
+            "exact_selected": 0,
+            "state_scalars": 6,
+            "failed_paths": 0
+          },
+          "zero_memory": {
+            "primary": 0.4965156214423627,
+            "w1_normalized": 0.4947129936802192,
+            "acf_rmse": 0.49831824920450646,
+            "path_energy_normalized": 0.44022057506109635,
+            "event_brier": 0.17265624999999998,
+            "score_seconds": 0.01074321093943177,
+            "rows": 144,
+            "finite": 144,
+            "event_finite": 16,
+            "exact_eligible": 80,
+            "exact_selected": 80,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "persistence": {
+            "primary": 0.5603918357266953,
+            "w1_normalized": 0.15211316834518387,
+            "acf_rmse": 0.8920810407605665,
+            "path_energy_normalized": 0.44271055780771823,
+            "event_brier": 0.375,
+            "score_seconds": 3.957531751236982e-05,
+            "rows": 144,
+            "finite": 58,
+            "event_finite": 16,
+            "exact_eligible": 80,
+            "exact_selected": 0,
+            "state_scalars": 2,
+            "failed_paths": 0
+          }
+        },
+        "paired": {
+          "markov": {
+            "primary": {
+              "mean": -0.12582792815573657,
+              "interval": [
+                -0.13503542007356284,
+                -0.11219605400929492
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "w1_normalized": {
+              "mean": -0.12413387551830958,
+              "interval": [
+                -0.13733008897892476,
+                -0.10620375278306682
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "event_brier": {
+              "mean": -0.023177083333333334,
+              "interval": [
+                -0.09201388888888888,
+                0.021440972222222222
+              ],
+              "proteins": 8,
+              "pairs": 16
+            }
+          },
+          "universal": {
+            "primary": {
+              "mean": -0.028525982693309283,
+              "interval": [
+                -0.05773201074462521,
+                -0.003161162826449072
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "w1_normalized": {
+              "mean": -0.06698344157833962,
+              "interval": [
+                -0.12458502535758983,
+                -0.014564990627681825
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "event_brier": {
+              "mean": -0.024131944444444445,
+              "interval": [
+                -0.09756944444444444,
+                0.0234375
+              ],
+              "proteins": 8,
+              "pairs": 16
+            }
+          },
+          "direct": {
+            "primary": {
+              "mean": 0.018342888823350646,
+              "interval": [
+                -0.007762403777593332,
+                0.04395561491773188
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "w1_normalized": {
+              "mean": 0.045996146036989496,
+              "interval": [
+                -0.005860831420602063,
+                0.09773659021242982
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "event_brier": {
+              "mean": 0.030468749999999992,
+              "interval": [
+                -0.003993055555555555,
+                0.08124999999999996
+              ],
+              "proteins": 8,
+              "pairs": 16
+            }
+          },
+          "zero_memory": {
+            "primary": {
+              "mean": -0.12332029998811893,
+              "interval": [
+                -0.1322444347671739,
+                -0.11047221754962536
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "w1_normalized": {
+              "mean": -0.11191157812003874,
+              "interval": [
+                -0.12405603491401951,
+                -0.0964535439557773
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "event_brier": {
+              "mean": -0.021788194444444443,
+              "interval": [
+                -0.08628472222222222,
+                0.020141059027777745
+              ],
+              "proteins": 8,
+              "pairs": 16
+            }
+          },
+          "persistence": {
+            "primary": {
+              "mean": -0.1765855083531536,
+              "interval": [
+                -0.23958979317629406,
+                -0.1115373239260664
+              ],
+              "proteins": 8,
+              "pairs": 58
+            },
+            "w1_normalized": {
+              "mean": 0.23068824721499653,
+              "interval": [
+                0.17489739120432882,
+                0.2942196066119326
+              ],
+              "proteins": 8,
+              "pairs": 144
+            },
+            "event_brier": {
+              "mean": -0.22413194444444448,
+              "interval": [
+                -0.3979166666666667,
+                0.0639778645833333
+              ],
+              "proteins": 8,
+              "pairs": 16
+            }
+          }
+        },
+        "oracle_mae": {
+          "projector": 0.03959822114039627,
+          "universal": 0.07054646864869735,
+          "markov": 0.039328848592251435
+        }
+      },
+      "torsion": {
+        "models": {
+          "projector": {
+            "primary": 0.2663640877348304,
+            "w1_normalized": 0.20496185936634229,
+            "acf_rmse": 0.32739716562628746,
+            "path_energy_normalized": 0.23113372075916902,
+            "event_brier": null,
+            "score_seconds": 0.009895510840578936,
+            "rows": 128,
+            "finite": 125,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "markov": {
+            "primary": 0.33372925240094775,
+            "w1_normalized": 0.23296389408707882,
+            "acf_rmse": 0.4334532601311803,
+            "path_energy_normalized": 0.24530892037003998,
+            "event_brier": null,
+            "score_seconds": 0.007945565870613791,
+            "rows": 128,
+            "finite": 125,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "universal": {
+            "primary": 0.2832986969548551,
+            "w1_normalized": 0.2671453092400997,
+            "acf_rmse": 0.2994520846696105,
+            "path_energy_normalized": 0.30340613300991226,
+            "event_brier": null,
+            "score_seconds": 0.009590447101800237,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "direct": {
+            "primary": 0.2393225991209721,
+            "w1_normalized": 0.15279226755061823,
+            "acf_rmse": 0.32585293069132604,
+            "path_energy_normalized": 0.16898502039891536,
+            "event_brier": null,
+            "score_seconds": 0.005232749332208186,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 6,
+            "failed_paths": 0
+          },
+          "zero_memory": {
+            "primary": 0.3378432700325047,
+            "w1_normalized": 0.22788018462953746,
+            "acf_rmse": 0.4468870413899422,
+            "path_energy_normalized": 0.24143541672988195,
+            "event_brier": null,
+            "score_seconds": 0.009672580294136424,
+            "rows": 128,
+            "finite": 125,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "persistence": {
+            "primary": 0.5312163989037996,
+            "w1_normalized": 0.06263521096229778,
+            "acf_rmse": 0.896781963961465,
+            "path_energy_normalized": 0.1870685349907575,
+            "event_brier": null,
+            "score_seconds": 0.00013957776536699384,
+            "rows": 128,
+            "finite": 14,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 2,
+            "failed_paths": 0
+          }
+        },
+        "paired": {
+          "markov": {
+            "primary": {
+              "mean": -0.06749241794396475,
+              "interval": [
+                -0.07422648354362658,
+                -0.060536838741392825
+              ],
+              "proteins": 8,
+              "pairs": 125
+            },
+            "w1_normalized": {
+              "mean": -0.02800203472073655,
+              "interval": [
+                -0.033281777384006866,
+                -0.023043379791403067
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "universal": {
+            "primary": {
+              "mean": -0.016891655542884448,
+              "interval": [
+                -0.025529305303540025,
+                -0.008444926030723268
+              ],
+              "proteins": 8,
+              "pairs": 125
+            },
+            "w1_normalized": {
+              "mean": -0.062183449873757415,
+              "interval": [
+                -0.08072930164555946,
+                -0.04420439632190776
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "direct": {
+            "primary": {
+              "mean": 0.028525828948090845,
+              "interval": [
+                0.004156020337812002,
+                0.06142517691699503
+              ],
+              "proteins": 8,
+              "pairs": 125
+            },
+            "w1_normalized": {
+              "mean": 0.05216959181572406,
+              "interval": [
+                0.0004471500042371688,
+                0.12168701463489959
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "zero_memory": {
+            "primary": {
+              "mean": -0.07158934444317148,
+              "interval": [
+                -0.07834950432515907,
+                -0.06544661402451192
+              ],
+              "proteins": 8,
+              "pairs": 125
+            },
+            "w1_normalized": {
+              "mean": -0.02291832526319521,
+              "interval": [
+                -0.027645936134443185,
+                -0.018285034328524106
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "persistence": {
+            "primary": {
+              "mean": -0.1421183624020061,
+              "interval": [
+                -0.34326435093968766,
+                0.05902762613567548
+              ],
+              "proteins": 4,
+              "pairs": 14
+            },
+            "w1_normalized": {
+              "mean": 0.14232664840404452,
+              "interval": [
+                0.07465512229044256,
+                0.2296405531193305
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          }
+        },
+        "oracle_mae": {
+          "projector": 16.89944082382135,
+          "universal": 27.19732666760683,
+          "markov": 17.159842262160964
+        }
+      },
+      "radius": {
+        "models": {
+          "projector": {
+            "primary": 0.3617175298604322,
+            "w1_normalized": 0.33116345428417426,
+            "acf_rmse": 0.39227160543669015,
+            "path_energy_normalized": 0.3278428074776323,
+            "event_brier": null,
+            "score_seconds": 0.010148111410671845,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "markov": {
+            "primary": 0.45985444074394716,
+            "w1_normalized": 0.39960401844727944,
+            "acf_rmse": 0.5201048630406149,
+            "path_energy_normalized": 0.34943644319590417,
+            "event_brier": null,
+            "score_seconds": 0.0074219637681380846,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "universal": {
+            "primary": 0.3973243388144171,
+            "w1_normalized": 0.42585952890815437,
+            "acf_rmse": 0.3687891487206798,
+            "path_energy_normalized": 0.42597248940353993,
+            "event_brier": null,
+            "score_seconds": 0.009419952803000342,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "direct": {
+            "primary": 0.3305627507289589,
+            "w1_normalized": 0.2766595258583215,
+            "acf_rmse": 0.3844659755995963,
+            "path_energy_normalized": 0.22652006670578445,
+            "event_brier": null,
+            "score_seconds": 0.0051662008772837,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 6,
+            "failed_paths": 0
+          },
+          "zero_memory": {
+            "primary": 0.459337154562518,
+            "w1_normalized": 0.39076451919214417,
+            "acf_rmse": 0.5279097899328917,
+            "path_energy_normalized": 0.347705244359958,
+            "event_brier": null,
+            "score_seconds": 0.009600744007911999,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "persistence": {
+            "primary": 0.5525891764723039,
+            "w1_normalized": 0.07456671416434409,
+            "acf_rmse": 0.9217063188552856,
+            "path_energy_normalized": 0.23610836207520036,
+            "event_brier": null,
+            "score_seconds": 3.807114262599498e-05,
+            "rows": 128,
+            "finite": 10,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 2,
+            "failed_paths": 0
+          }
+        },
+        "paired": {
+          "markov": {
+            "primary": {
+              "mean": -0.09813691088351492,
+              "interval": [
+                -0.104502810277977,
+                -0.09087709019646747
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "w1_normalized": {
+              "mean": -0.0684405641631051,
+              "interval": [
+                -0.07651252808389818,
+                -0.060186515483884685
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "universal": {
+            "primary": {
+              "mean": -0.03560680895398487,
+              "interval": [
+                -0.06330156861021738,
+                -0.008671145685370434
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "w1_normalized": {
+              "mean": -0.09469607462398007,
+              "interval": [
+                -0.1549745613411384,
+                -0.037263130649236864
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "direct": {
+            "primary": {
+              "mean": 0.031154779131473354,
+              "interval": [
+                -0.01502296404231006,
+                0.10844758939390459
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "w1_normalized": {
+              "mean": 0.05450392842585284,
+              "interval": [
+                -0.04242244213809176,
+                0.20938579228214343
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "zero_memory": {
+            "primary": {
+              "mean": -0.09761962470208574,
+              "interval": [
+                -0.10324764260349409,
+                -0.09081911668937856
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "w1_normalized": {
+              "mean": -0.05960106490796991,
+              "interval": [
+                -0.06806850691646882,
+                -0.05083629016808767
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "persistence": {
+            "primary": {
+              "mean": 0.3357548932180737,
+              "interval": [
+                -0.37446070931078385,
+                1.3494978299826186
+              ],
+              "proteins": 4,
+              "pairs": 10
+            },
+            "w1_normalized": {
+              "mean": 0.25659674011983025,
+              "interval": [
+                0.1449438101671005,
+                0.4269753468193994
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          }
+        },
+        "oracle_mae": {
+          "projector": 0.01576321620359522,
+          "universal": 0.024502736818249105,
+          "markov": 0.015776241598814522
+        }
+      },
+      "contact_fraction": {
+        "models": {
+          "projector": {
+            "primary": 0.551600104610693,
+            "w1_normalized": 0.6463030436600788,
+            "acf_rmse": 0.43732595197375745,
+            "path_energy_normalized": 0.7108661370602003,
+            "event_brier": null,
+            "score_seconds": 0.010281398055667523,
+            "rows": 128,
+            "finite": 124,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 53,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "markov": {
+            "primary": 0.6161076167454934,
+            "w1_normalized": 0.6431383189078014,
+            "acf_rmse": 0.5699731129552087,
+            "path_energy_normalized": 0.6908356366312605,
+            "event_brier": null,
+            "score_seconds": 0.007832750743546057,
+            "rows": 128,
+            "finite": 124,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 49,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "universal": {
+            "primary": 0.5075011973555716,
+            "w1_normalized": 0.5816841405805744,
+            "acf_rmse": 0.41632969064577935,
+            "path_energy_normalized": 0.663854354981007,
+            "event_brier": null,
+            "score_seconds": 0.00900434343930101,
+            "rows": 128,
+            "finite": 124,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "direct": {
+            "primary": 0.5260349435711782,
+            "w1_normalized": 0.6158773767829195,
+            "acf_rmse": 0.4418160304306976,
+            "path_energy_normalized": 0.4658297975090809,
+            "event_brier": null,
+            "score_seconds": 0.004880871550994925,
+            "rows": 128,
+            "finite": 124,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 6,
+            "failed_paths": 0
+          },
+          "zero_memory": {
+            "primary": 0.6239835183862309,
+            "w1_normalized": 0.6485711931075769,
+            "acf_rmse": 0.580120254067644,
+            "path_energy_normalized": 0.6982793048847944,
+            "event_brier": null,
+            "score_seconds": 0.010544708420638926,
+            "rows": 128,
+            "finite": 124,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 53,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "persistence": {
+            "primary": null,
+            "w1_normalized": 0.13815723638408894,
+            "acf_rmse": null,
+            "path_energy_normalized": 0.4667753253334776,
+            "event_brier": null,
+            "score_seconds": 3.825071325991303e-05,
+            "rows": 128,
+            "finite": 0,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 2,
+            "failed_paths": 0
+          }
+        },
+        "paired": {
+          "markov": {
+            "primary": {
+              "mean": -0.06469958427567851,
+              "interval": [
+                -0.07144397399236782,
+                -0.05577731359073395
+              ],
+              "proteins": 8,
+              "pairs": 124
+            },
+            "w1_normalized": {
+              "mean": 0.0031647247522774355,
+              "interval": [
+                -0.009185551200251118,
+                0.01925755630947164
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "universal": {
+            "primary": {
+              "mean": 0.04347792476469459,
+              "interval": [
+                0.014410512950721203,
+                0.0775006621261085
+              ],
+              "proteins": 8,
+              "pairs": 124
+            },
+            "w1_normalized": {
+              "mean": 0.0646189030795044,
+              "interval": [
+                0.008330885933884568,
+                0.13082979574246495
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "direct": {
+            "primary": {
+              "mean": 0.021987427999067083,
+              "interval": [
+                -0.08495145201474694,
+                0.13233912779132642
+              ],
+              "proteins": 8,
+              "pairs": 124
+            },
+            "w1_normalized": {
+              "mean": 0.0304256668771593,
+              "interval": [
+                -0.19141032626827875,
+                0.26351785429646124
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "zero_memory": {
+            "primary": {
+              "mean": -0.07253820673986716,
+              "interval": [
+                -0.07684666812354479,
+                -0.06715317390450606
+              ],
+              "proteins": 8,
+              "pairs": 124
+            },
+            "w1_normalized": {
+              "mean": -0.002268149447498164,
+              "interval": [
+                -0.00961821862907035,
+                0.00611736204541579
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "persistence": {
+            "primary": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            },
+            "w1_normalized": {
+              "mean": 0.5081458072759899,
+              "interval": [
+                0.29963837213531636,
+                0.7264557065971704
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          }
+        },
+        "oracle_mae": {
+          "projector": 0.03825245595680826,
+          "universal": 0.033507519873410274,
+          "markov": 0.03820299633525792
+        }
+      }
+    },
+    "outside_dictionary": {
+      "models": {
+        "projector": {
+          "primary": 0.44038948670126354,
+          "w1_normalized": 0.4721291357029904,
+          "acf_rmse": 0.4017158710690905,
+          "path_energy_normalized": 0.5103587916582444,
+          "event_brier": null,
+          "score_seconds": 0.010929794851108454,
+          "rows": 256,
+          "finite": 251,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 48,
+          "failed_paths": 0
+        },
+        "markov": {
+          "primary": 0.5065948712351374,
+          "w1_normalized": 0.48268340503255797,
+          "acf_rmse": 0.5233640780011971,
+          "path_energy_normalized": 0.49958663072925763,
+          "event_brier": null,
+          "score_seconds": 0.008317647927469807,
+          "rows": 256,
+          "finite": 251,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 16,
+          "failed_paths": 0
+        },
+        "universal": {
+          "primary": 0.4365333664774246,
+          "w1_normalized": 0.48905065893197563,
+          "acf_rmse": 0.38065525790031146,
+          "path_energy_normalized": 0.5311370942178049,
+          "event_brier": null,
+          "score_seconds": 0.009914880709402496,
+          "rows": 256,
+          "finite": 254,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 48,
+          "failed_paths": 0
+        },
+        "direct": {
+          "primary": 0.37847855024406524,
+          "w1_normalized": 0.3568846334282707,
+          "acf_rmse": 0.4023694565710355,
+          "path_energy_normalized": 0.3214102360061622,
+          "event_brier": null,
+          "score_seconds": 0.005332776083378121,
+          "rows": 256,
+          "finite": 254,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 6,
+          "failed_paths": 0
+        },
+        "zero_memory": {
+          "primary": 0.5125714702012111,
+          "w1_normalized": 0.48485344644173123,
+          "acf_rmse": 0.533142872347656,
+          "path_energy_normalized": 0.5046004572765284,
+          "event_brier": null,
+          "score_seconds": 0.010471302557562012,
+          "rows": 256,
+          "finite": 251,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 16,
+          "failed_paths": 0
+        },
+        "persistence": {
+          "primary": 0.552144733832209,
+          "w1_normalized": 0.11242632597296735,
+          "acf_rmse": 0.904633762439092,
+          "path_energy_normalized": 0.35707060452198824,
+          "event_brier": null,
+          "score_seconds": 3.869621650665067e-05,
+          "rows": 256,
+          "finite": 30,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 2,
+          "failed_paths": 0
+        }
+      },
+      "paired": {
+        "markov": {
+          "primary": {
+            "mean": -0.06630290405375056,
+            "interval": [
+              -0.07263781256554949,
+              -0.0583253136987009
+            ],
+            "proteins": 8,
+            "pairs": 251
+          },
+          "w1_normalized": {
+            "mean": -0.0105542693295675,
+            "interval": [
+              -0.018493103042660428,
+              0.00048112521645723256
+            ],
+            "proteins": 8,
+            "pairs": 256
+          },
+          "event_brier": {
+            "mean": null,
+            "interval": null,
+            "proteins": 0,
+            "pairs": 0
+          }
+        },
+        "universal": {
+          "primary": {
+            "mean": 0.002157061537056364,
+            "interval": [
+              -0.00732407911476199,
+              0.011454000246637923
+            ],
+            "proteins": 8,
+            "pairs": 251
+          },
+          "w1_normalized": {
+            "mean": -0.016921523228985214,
+            "interval": [
+              -0.04179615127308505,
+              0.0021468298629546733
+            ],
+            "proteins": 8,
+            "pairs": 256
+          },
+          "event_brier": {
+            "mean": null,
+            "interval": null,
+            "proteins": 0,
+            "pairs": 0
+          }
+        },
+        "direct": {
+          "primary": {
+            "mean": 0.059040997552111514,
+            "interval": [
+              -0.005591180256755252,
+              0.1386799968730245
+            ],
+            "proteins": 8,
+            "pairs": 251
+          },
+          "w1_normalized": {
+            "mean": 0.11524450227471968,
+            "interval": [
+              -0.016594530368619947,
+              0.27306568277914806
+            ],
+            "proteins": 8,
+            "pairs": 256
+          },
+          "event_brier": {
+            "mean": null,
+            "interval": null,
+            "proteins": 0,
+            "pairs": 0
+          }
+        },
+        "zero_memory": {
+          "primary": {
+            "mean": -0.07228100436199333,
+            "interval": [
+              -0.07648399108765166,
+              -0.06706827709973182
+            ],
+            "proteins": 8,
+            "pairs": 251
+          },
+          "w1_normalized": {
+            "mean": -0.01272431073874083,
+            "interval": [
+              -0.017037448819705432,
+              -0.008558873924058222
+            ],
+            "proteins": 8,
+            "pairs": 256
+          },
+          "event_brier": {
+            "mean": null,
+            "interval": null,
+            "proteins": 0,
+            "pairs": 0
+          }
+        },
+        "persistence": {
+          "primary": {
+            "mean": 0.03471947089980105,
+            "interval": [
+              -0.12612708043695828,
+              0.304317137635998
+            ],
+            "proteins": 7,
+            "pairs": 30
+          },
+          "w1_normalized": {
+            "mean": 0.3597028097300231,
+            "interval": [
+              0.22374509023742845,
+              0.5217205678099596
+            ],
+            "proteins": 8,
+            "pairs": 256
+          },
+          "event_brier": {
+            "mean": null,
+            "interval": null,
+            "proteins": 0,
+            "pairs": 0
+          }
+        }
+      }
+    },
+    "change_query": {
+      "projector": 32.0,
+      "universal": 1.0
+    }
+  },
+  "replica": {
+    "models": {
+      "projector": {
+        "primary": 0.37739157183706223,
+        "w1_normalized": 0.377850437798126,
+        "acf_rmse": 0.36861131266739805,
+        "path_energy_normalized": 0.4037979093352456,
+        "event_brier": null,
+        "score_seconds": 0.01261682062795444,
+        "rows": 512,
+        "finite": 494,
+        "event_finite": 0,
+        "exact_eligible": 256,
+        "exact_selected": 225,
+        "state_scalars": 48,
+        "failed_paths": 0
+      },
+      "markov": {
+        "primary": 0.465786838527917,
+        "w1_normalized": 0.43452050633966954,
+        "acf_rmse": 0.4885748267619753,
+        "path_energy_normalized": 0.42344165259760524,
+        "event_brier": null,
+        "score_seconds": 0.009440037714739447,
+        "rows": 512,
+        "finite": 497,
+        "event_finite": 0,
+        "exact_eligible": 256,
+        "exact_selected": 222,
+        "state_scalars": 16,
+        "failed_paths": 0
+      },
+      "universal": {
+        "primary": 0.39289530240714404,
+        "w1_normalized": 0.43453592864033586,
+        "acf_rmse": 0.34169271137781876,
+        "path_energy_normalized": 0.4778245255161391,
+        "event_brier": null,
+        "score_seconds": 0.012437428931661998,
+        "rows": 512,
+        "finite": 499,
+        "event_finite": 0,
+        "exact_eligible": 256,
+        "exact_selected": 12,
+        "state_scalars": 48,
+        "failed_paths": 0
+      },
+      "direct": {
+        "primary": 0.35125492871001845,
+        "w1_normalized": 0.3488375261459482,
+        "acf_rmse": 0.3660506482636556,
+        "path_energy_normalized": 0.30957438764737194,
+        "event_brier": null,
+        "score_seconds": 0.006123648265202064,
+        "rows": 512,
+        "finite": 500,
+        "event_finite": 0,
+        "exact_eligible": 256,
+        "exact_selected": 0,
+        "state_scalars": 6,
+        "failed_paths": 0
+      },
+      "zero_memory": {
+        "primary": 0.4681022968211352,
+        "w1_normalized": 0.4271454281345427,
+        "acf_rmse": 0.4994591399114767,
+        "path_energy_normalized": 0.4208159072997423,
+        "event_brier": null,
+        "score_seconds": 0.012113608381696395,
+        "rows": 512,
+        "finite": 495,
+        "event_finite": 0,
+        "exact_eligible": 256,
+        "exact_selected": 225,
+        "state_scalars": 16,
+        "failed_paths": 0
+      },
+      "persistence": {
+        "primary": 0.5774406141699406,
+        "w1_normalized": 0.106356222830548,
+        "acf_rmse": 0.909180316275784,
+        "path_energy_normalized": 0.32830095964060396,
+        "event_brier": null,
+        "score_seconds": 3.975593062932603e-05,
+        "rows": 512,
+        "finite": 56,
+        "event_finite": 0,
+        "exact_eligible": 256,
+        "exact_selected": 0,
+        "state_scalars": 2,
+        "failed_paths": 0
+      }
+    },
+    "paired": {
+      "markov": {
+        "primary": {
+          "mean": -0.08937628006510856,
+          "interval": [
+            -0.09491432242881448,
+            -0.08259983471970636
+          ],
+          "proteins": 8,
+          "pairs": 494
+        },
+        "w1_normalized": {
+          "mean": -0.05667006854154357,
+          "interval": [
+            -0.06438446027237242,
+            -0.04890090655078286
+          ],
+          "proteins": 8,
+          "pairs": 512
+        },
+        "event_brier": {
+          "mean": null,
+          "interval": null,
+          "proteins": 0,
+          "pairs": 0
+        }
+      },
+      "universal": {
+        "primary": {
+          "mean": -0.01627434963202066,
+          "interval": [
+            -0.03030367843111241,
+            -0.0017267089812546227
+          ],
+          "proteins": 8,
+          "pairs": 493
+        },
+        "w1_normalized": {
+          "mean": -0.056685490842209904,
+          "interval": [
+            -0.08821657644856104,
+            -0.02716605841275776
+          ],
+          "proteins": 8,
+          "pairs": 512
+        },
+        "event_brier": {
+          "mean": null,
+          "interval": null,
+          "proteins": 0,
+          "pairs": 0
+        }
+      },
+      "direct": {
+        "primary": {
+          "mean": 0.02470601153770089,
+          "interval": [
+            0.0005473599017354407,
+            0.045076827732019355
+          ],
+          "proteins": 8,
+          "pairs": 494
+        },
+        "w1_normalized": {
+          "mean": 0.029012911652177724,
+          "interval": [
+            -0.020242792219533193,
+            0.07010763568170783
+          ],
+          "proteins": 8,
+          "pairs": 512
+        },
+        "event_brier": {
+          "mean": null,
+          "interval": null,
+          "proteins": 0,
+          "pairs": 0
+        }
+      },
+      "zero_memory": {
+        "primary": {
+          "mean": -0.09099497945993382,
+          "interval": [
+            -0.0959294015941427,
+            -0.0845225663234295
+          ],
+          "proteins": 8,
+          "pairs": 494
+        },
+        "w1_normalized": {
+          "mean": -0.04929499033641671,
+          "interval": [
+            -0.05629252419561803,
+            -0.04252404944522409
+          ],
+          "proteins": 8,
+          "pairs": 512
+        },
+        "event_brier": {
+          "mean": null,
+          "interval": null,
+          "proteins": 0,
+          "pairs": 0
+        }
+      },
+      "persistence": {
+        "primary": {
+          "mean": 0.013776870044381977,
+          "interval": [
+            -0.13033776683007453,
+            0.1615963205537548
+          ],
+          "proteins": 7,
+          "pairs": 56
+        },
+        "w1_normalized": {
+          "mean": 0.271494214967578,
+          "interval": [
+            0.2202724244686157,
+            0.3168506477359467
+          ],
+          "proteins": 8,
+          "pairs": 512
+        },
+        "event_brier": {
+          "mean": null,
+          "interval": null,
+          "proteins": 0,
+          "pairs": 0
+        }
+      }
+    },
+    "breakdown": {
+      "distance": {
+        "models": {
+          "projector": {
+            "primary": 0.41318149155301154,
+            "w1_normalized": 0.4408575570712261,
+            "acf_rmse": 0.385505426034797,
+            "path_energy_normalized": 0.4458601696909138,
+            "event_brier": null,
+            "score_seconds": 0.011897220996615943,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "markov": {
+            "primary": 0.5423010299612564,
+            "w1_normalized": 0.5613409263411129,
+            "acf_rmse": 0.5232611335813999,
+            "path_energy_normalized": 0.48799979523626136,
+            "event_brier": null,
+            "score_seconds": 0.008983355342934374,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "universal": {
+            "primary": 0.4452709037755865,
+            "w1_normalized": 0.5191891494679762,
+            "acf_rmse": 0.37135265808319673,
+            "path_energy_normalized": 0.5615979393950375,
+            "event_brier": null,
+            "score_seconds": 0.012363884969090577,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 12,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "direct": {
+            "primary": 0.38453946174764103,
+            "w1_normalized": 0.36471698990909435,
+            "acf_rmse": 0.40436193358618766,
+            "path_energy_normalized": 0.34561962464355556,
+            "event_brier": null,
+            "score_seconds": 0.006706728549033869,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 6,
+            "failed_paths": 0
+          },
+          "zero_memory": {
+            "primary": 0.5363506263923254,
+            "w1_normalized": 0.543253107016977,
+            "acf_rmse": 0.5294481457676739,
+            "path_energy_normalized": 0.4814377880714005,
+            "event_brier": null,
+            "score_seconds": 0.01229321958089713,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "persistence": {
+            "primary": 0.5942457484660381,
+            "w1_normalized": 0.13962536251107838,
+            "acf_rmse": 0.9337583623434368,
+            "path_energy_normalized": 0.3945651081846595,
+            "event_brier": null,
+            "score_seconds": 3.9166014175862074e-05,
+            "rows": 128,
+            "finite": 38,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 2,
+            "failed_paths": 0
+          }
+        },
+        "paired": {
+          "markov": {
+            "primary": {
+              "mean": -0.12911953840824486,
+              "interval": [
+                -0.13613120782082264,
+                -0.12245697830195058
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "w1_normalized": {
+              "mean": -0.12048336926988676,
+              "interval": [
+                -0.13742326333973484,
+                -0.1050501363205744
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "universal": {
+            "primary": {
+              "mean": -0.03208941222257494,
+              "interval": [
+                -0.08245532383050576,
+                0.010138339555754662
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "w1_normalized": {
+              "mean": -0.07833159239675014,
+              "interval": [
+                -0.18370431530157016,
+                0.0071260721690551134
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "direct": {
+            "primary": {
+              "mean": 0.02864202980537055,
+              "interval": [
+                -0.01370150300509188,
+                0.07694366804013501
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "w1_normalized": {
+              "mean": 0.07614056716213177,
+              "interval": [
+                -0.012762348858300555,
+                0.17844618977938964
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "zero_memory": {
+            "primary": {
+              "mean": -0.12316913483931391,
+              "interval": [
+                -0.12906235618535938,
+                -0.11698218040610917
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "w1_normalized": {
+              "mean": -0.10239554994575092,
+              "interval": [
+                -0.11718915197987707,
+                -0.08770580143589934
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "persistence": {
+            "primary": {
+              "mean": -0.08806534584904561,
+              "interval": [
+                -0.23471012296883523,
+                0.10381888050475009
+              ],
+              "proteins": 7,
+              "pairs": 38
+            },
+            "w1_normalized": {
+              "mean": 0.3012321945601477,
+              "interval": [
+                0.20572476471926052,
+                0.4167755810839774
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          }
+        },
+        "oracle_mae": {
+          "projector": 0.04961151502538996,
+          "universal": 0.07648631046458831,
+          "markov": 0.04991774288464512
+        }
+      },
+      "torsion": {
+        "models": {
+          "projector": {
+            "primary": 0.2620398702715192,
+            "w1_normalized": 0.18824920678668172,
+            "acf_rmse": 0.3389151870563138,
+            "path_energy_normalized": 0.20896875431034775,
+            "event_brier": null,
+            "score_seconds": 0.012574979147757404,
+            "rows": 128,
+            "finite": 122,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "markov": {
+            "primary": 0.33066743302862184,
+            "w1_normalized": 0.22535984040503287,
+            "acf_rmse": 0.43652140863984823,
+            "path_energy_normalized": 0.2276337805015589,
+            "event_brier": null,
+            "score_seconds": 0.011118563743366394,
+            "rows": 128,
+            "finite": 125,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "universal": {
+            "primary": 0.27673538343945553,
+            "w1_normalized": 0.2566130156582007,
+            "acf_rmse": 0.2985227649928782,
+            "path_energy_normalized": 0.29186374093361156,
+            "event_brier": null,
+            "score_seconds": 0.012804755810066126,
+            "rows": 128,
+            "finite": 127,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "direct": {
+            "primary": 0.23055030697902262,
+            "w1_normalized": 0.1338695501449577,
+            "acf_rmse": 0.32723106381308753,
+            "path_energy_normalized": 0.1545175088072837,
+            "event_brier": null,
+            "score_seconds": 0.005290345878165681,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 6,
+            "failed_paths": 0
+          },
+          "zero_memory": {
+            "primary": 0.33619647276315257,
+            "w1_normalized": 0.2199735174624812,
+            "acf_rmse": 0.4511566884111522,
+            "path_energy_normalized": 0.22365788638592807,
+            "event_brier": null,
+            "score_seconds": 0.01146111198613653,
+            "rows": 128,
+            "finite": 123,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "persistence": {
+            "primary": 0.45871499273976957,
+            "w1_normalized": 0.0562799977799591,
+            "acf_rmse": 0.7128863446414471,
+            "path_energy_normalized": 0.17968090043676754,
+            "event_brier": null,
+            "score_seconds": 4.124266706639901e-05,
+            "rows": 128,
+            "finite": 4,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 2,
+            "failed_paths": 0
+          }
+        },
+        "paired": {
+          "markov": {
+            "primary": {
+              "mean": -0.06885207042348382,
+              "interval": [
+                -0.0803805168858828,
+                -0.05615041997480482
+              ],
+              "proteins": 8,
+              "pairs": 122
+            },
+            "w1_normalized": {
+              "mean": -0.037110633618351145,
+              "interval": [
+                -0.04232950264927241,
+                -0.03250075509953489
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "universal": {
+            "primary": {
+              "mean": -0.01448539579827436,
+              "interval": [
+                -0.03600371860677105,
+                0.007015370007098942
+              ],
+              "proteins": 8,
+              "pairs": 121
+            },
+            "w1_normalized": {
+              "mean": -0.06836380887151894,
+              "interval": [
+                -0.10309226891476904,
+                -0.03376219319667607
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "direct": {
+            "primary": {
+              "mean": 0.030288049316363114,
+              "interval": [
+                0.0065018680514450115,
+                0.058698882590259745
+              ],
+              "proteins": 8,
+              "pairs": 122
+            },
+            "w1_normalized": {
+              "mean": 0.05437965664172404,
+              "interval": [
+                0.01323714539569053,
+                0.10490659526588225
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "zero_memory": {
+            "primary": {
+              "mean": -0.07402554987995265,
+              "interval": [
+                -0.08648732204864008,
+                -0.059368014345081654
+              ],
+              "proteins": 8,
+              "pairs": 122
+            },
+            "w1_normalized": {
+              "mean": -0.031724310675799464,
+              "interval": [
+                -0.03586257553528681,
+                -0.027589846877565206
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "persistence": {
+            "primary": {
+              "mean": -0.08760285617605403,
+              "interval": [
+                -0.09431322106604323,
+                -0.08089249128606482
+              ],
+              "proteins": 2,
+              "pairs": 4
+            },
+            "w1_normalized": {
+              "mean": 0.13196920900672263,
+              "interval": [
+                0.08291217135296043,
+                0.19120271970991193
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          }
+        },
+        "oracle_mae": {
+          "projector": 13.796897128748242,
+          "universal": 25.74287909269333,
+          "markov": 13.926701090764254
+        }
+      },
+      "radius": {
+        "models": {
+          "projector": {
+            "primary": 0.33989719394638485,
+            "w1_normalized": 0.3143714676561729,
+            "acf_rmse": 0.36542292023659684,
+            "path_energy_normalized": 0.3302174939051685,
+            "event_brier": null,
+            "score_seconds": 0.012647477902646642,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "markov": {
+            "primary": 0.43367147285072416,
+            "w1_normalized": 0.3836474613528756,
+            "acf_rmse": 0.4836954843485728,
+            "path_energy_normalized": 0.3574263966352373,
+            "event_brier": null,
+            "score_seconds": 0.00878643953910796,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "universal": {
+            "primary": 0.37373338727074185,
+            "w1_normalized": 0.4111372100020009,
+            "acf_rmse": 0.3363295645394828,
+            "path_energy_normalized": 0.42923370873157185,
+            "event_brier": null,
+            "score_seconds": 0.0114427990411059,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "direct": {
+            "primary": 0.3306025030884264,
+            "w1_normalized": 0.301489078700935,
+            "acf_rmse": 0.35971592747591785,
+            "path_energy_normalized": 0.2779811165085414,
+            "event_brier": null,
+            "score_seconds": 0.007055864101857878,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 6,
+            "failed_paths": 0
+          },
+          "zero_memory": {
+            "primary": 0.43269627984475156,
+            "w1_normalized": 0.3712089357008561,
+            "acf_rmse": 0.494183623988647,
+            "path_energy_normalized": 0.35236971740427514,
+            "event_brier": null,
+            "score_seconds": 0.01229715216322802,
+            "rows": 128,
+            "finite": 128,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 64,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "persistence": {
+            "primary": 0.5485790211849944,
+            "w1_normalized": 0.09154257273266189,
+            "acf_rmse": 0.8552531997362772,
+            "path_energy_normalized": 0.27349469677265914,
+            "event_brier": null,
+            "score_seconds": 3.914432454621419e-05,
+            "rows": 128,
+            "finite": 12,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 2,
+            "failed_paths": 0
+          }
+        },
+        "paired": {
+          "markov": {
+            "primary": {
+              "mean": -0.09377427890433931,
+              "interval": [
+                -0.10730523689192334,
+                -0.08105937831953858
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "w1_normalized": {
+              "mean": -0.06927599369670268,
+              "interval": [
+                -0.08859259385685851,
+                -0.051797194874247506
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "universal": {
+            "primary": {
+              "mean": -0.03383619332435699,
+              "interval": [
+                -0.058147145220769664,
+                -0.008030057818954935
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "w1_normalized": {
+              "mean": -0.096765742345828,
+              "interval": [
+                -0.15522389087116079,
+                -0.04364980056321583
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "direct": {
+            "primary": {
+              "mean": 0.00929469085795844,
+              "interval": [
+                -0.025349786013121496,
+                0.053631809679768744
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "w1_normalized": {
+              "mean": 0.012882388955237894,
+              "interval": [
+                -0.05541884903634091,
+                0.1015438820853355
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "zero_memory": {
+            "primary": {
+              "mean": -0.09279908589836672,
+              "interval": [
+                -0.10548322086070644,
+                -0.08202906613643289
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "w1_normalized": {
+              "mean": -0.056837468044683245,
+              "interval": [
+                -0.07718602547278774,
+                -0.041303870419417354
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "persistence": {
+            "primary": {
+              "mean": 0.3029127068894306,
+              "interval": [
+                -0.06768222445016521,
+                0.9415344782209123
+              ],
+              "proteins": 5,
+              "pairs": 12
+            },
+            "w1_normalized": {
+              "mean": 0.222828894923511,
+              "interval": [
+                0.1374813766792404,
+                0.32980532434879106
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          }
+        },
+        "oracle_mae": {
+          "projector": 0.014353267745718767,
+          "universal": 0.024383296604355564,
+          "markov": 0.014708289403642993
+        }
+      },
+      "contact_fraction": {
+        "models": {
+          "projector": {
+            "primary": 0.5005905221591439,
+            "w1_normalized": 0.5679235196784231,
+            "acf_rmse": 0.38471989063867207,
+            "path_energy_normalized": 0.6301452194345525,
+            "event_brier": null,
+            "score_seconds": 0.013347604464797769,
+            "rows": 128,
+            "finite": 116,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 33,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "markov": {
+            "primary": 0.5623978384470996,
+            "w1_normalized": 0.5677337972596569,
+            "acf_rmse": 0.5117764286696911,
+            "path_energy_normalized": 0.6207066380173636,
+            "event_brier": null,
+            "score_seconds": 0.008871792233549058,
+            "rows": 128,
+            "finite": 116,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 30,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "universal": {
+            "primary": 0.48342080129675863,
+            "w1_normalized": 0.5512043394331656,
+            "acf_rmse": 0.36214609765287104,
+            "path_energy_normalized": 0.6286027130043353,
+            "event_brier": null,
+            "score_seconds": 0.013138275906385388,
+            "rows": 128,
+            "finite": 116,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 48,
+            "failed_paths": 0
+          },
+          "direct": {
+            "primary": 0.47050735829894574,
+            "w1_normalized": 0.5952744858288059,
+            "acf_rmse": 0.373601566791406,
+            "path_energy_normalized": 0.46017930063010726,
+            "event_brier": null,
+            "score_seconds": 0.005441654531750828,
+            "rows": 128,
+            "finite": 116,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 6,
+            "failed_paths": 0
+          },
+          "zero_memory": {
+            "primary": 0.5717281618814506,
+            "w1_normalized": 0.5741461523578564,
+            "acf_rmse": 0.5234063366620705,
+            "path_energy_normalized": 0.6257982373373656,
+            "event_brier": null,
+            "score_seconds": 0.012402949796523899,
+            "rows": 128,
+            "finite": 116,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 33,
+            "state_scalars": 16,
+            "failed_paths": 0
+          },
+          "persistence": {
+            "primary": 0.6687638633141068,
+            "w1_normalized": 0.1379769582984927,
+            "acf_rmse": 1.1583480834960938,
+            "path_energy_normalized": 0.46546313316832955,
+            "event_brier": null,
+            "score_seconds": 3.947071672882885e-05,
+            "rows": 128,
+            "finite": 2,
+            "event_finite": 0,
+            "exact_eligible": 64,
+            "exact_selected": 0,
+            "state_scalars": 2,
+            "failed_paths": 0
+          }
+        },
+        "paired": {
+          "markov": {
+            "primary": {
+              "mean": -0.06237855936712364,
+              "interval": [
+                -0.06688839340958613,
+                -0.057056319653522515
+              ],
+              "proteins": 8,
+              "pairs": 116
+            },
+            "w1_normalized": {
+              "mean": 0.00018972241876630941,
+              "interval": [
+                -0.007727395147693164,
+                0.009601735339192636
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "universal": {
+            "primary": {
+              "mean": 0.01669712300869021,
+              "interval": [
+                0.008783219493059964,
+                0.027623184743092423
+              ],
+              "proteins": 8,
+              "pairs": 116
+            },
+            "w1_normalized": {
+              "mean": 0.016719180245257467,
+              "interval": [
+                -0.00036486626121492245,
+                0.038355367962225856
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "direct": {
+            "primary": {
+              "mean": 0.03207918720676267,
+              "interval": [
+                -0.023424310054407704,
+                0.09347524340541119
+              ],
+              "proteins": 8,
+              "pairs": 116
+            },
+            "w1_normalized": {
+              "mean": -0.02735096615038282,
+              "interval": [
+                -0.13647696313192959,
+                0.07280645979041588
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "zero_memory": {
+            "primary": {
+              "mean": -0.07134633631038201,
+              "interval": [
+                -0.07313041149765671,
+                -0.06932602788318744
+              ],
+              "proteins": 8,
+              "pairs": 116
+            },
+            "w1_normalized": {
+              "mean": -0.006222632679433224,
+              "interval": [
+                -0.01004119774385186,
+                -0.002511662282639375
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          },
+          "persistence": {
+            "primary": {
+              "mean": 0.5438764441534827,
+              "interval": [
+                0.5438764441534827,
+                0.5438764441534827
+              ],
+              "proteins": 1,
+              "pairs": 2
+            },
+            "w1_normalized": {
+              "mean": 0.4299465613799304,
+              "interval": [
+                0.3394098079229655,
+                0.5041364258632591
+              ],
+              "proteins": 8,
+              "pairs": 128
+            },
+            "event_brier": {
+              "mean": null,
+              "interval": null,
+              "proteins": 0,
+              "pairs": 0
+            }
+          }
+        },
+        "oracle_mae": {
+          "projector": 0.03264791564231473,
+          "universal": 0.03122023620244363,
+          "markov": 0.03229206949822583
+        }
+      }
+    },
+    "outside_dictionary": {
+      "models": {
+        "projector": {
+          "primary": 0.39631749034277997,
+          "w1_normalized": 0.404262004188493,
+          "acf_rmse": 0.3691033275891878,
+          "path_energy_normalized": 0.443539181980433,
+          "event_brier": null,
+          "score_seconds": 0.01303487693076022,
+          "rows": 256,
+          "finite": 238,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 48,
+          "failed_paths": 0
+        },
+        "markov": {
+          "primary": 0.4630227391911321,
+          "w1_normalized": 0.423844775024568,
+          "acf_rmse": 0.48538078229750714,
+          "path_energy_normalized": 0.44373359007062857,
+          "event_brier": null,
+          "score_seconds": 0.009906078274070751,
+          "rows": 256,
+          "finite": 241,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 16,
+          "failed_paths": 0
+        },
+        "universal": {
+          "primary": 0.3997358274916319,
+          "w1_normalized": 0.43744893354628606,
+          "acf_rmse": 0.3421870233704809,
+          "path_energy_normalized": 0.48417853380439235,
+          "event_brier": null,
+          "score_seconds": 0.012636175193620147,
+          "rows": 256,
+          "finite": 244,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 48,
+          "failed_paths": 0
+        },
+        "direct": {
+          "primary": 0.34801396872432855,
+          "w1_normalized": 0.35781012161918746,
+          "acf_rmse": 0.3631419443094065,
+          "path_energy_normalized": 0.31392322752867574,
+          "event_brier": null,
+          "score_seconds": 0.006616867660341086,
+          "rows": 256,
+          "finite": 244,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 6,
+          "failed_paths": 0
+        },
+        "zero_memory": {
+          "primary": 0.46909325515551825,
+          "w1_normalized": 0.4216986455980963,
+          "acf_rmse": 0.49699239455802546,
+          "path_energy_normalized": 0.4447953946181742,
+          "event_brier": null,
+          "score_seconds": 0.012962480726855574,
+          "rows": 256,
+          "finite": 239,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 16,
+          "failed_paths": 0
+        },
+        "persistence": {
+          "primary": 0.5930079632769455,
+          "w1_normalized": 0.11200056252572152,
+          "acf_rmse": 0.8801629597490485,
+          "path_energy_normalized": 0.33500022391089684,
+          "event_brier": null,
+          "score_seconds": 3.9682221540715545e-05,
+          "rows": 256,
+          "finite": 22,
+          "event_finite": 0,
+          "exact_eligible": 0,
+          "exact_selected": 0,
+          "state_scalars": 2,
+          "failed_paths": 0
+        }
+      },
+      "paired": {
+        "markov": {
+          "primary": {
+            "mean": -0.06874693704910044,
+            "interval": [
+              -0.07615523893802452,
+              -0.06044765787575573
+            ],
+            "proteins": 8,
+            "pairs": 238
+          },
+          "w1_normalized": {
+            "mean": -0.019582770836074993,
+            "interval": [
+              -0.029854732171805308,
+              -0.010474162653526308
+            ],
+            "proteins": 8,
+            "pairs": 256
+          },
+          "event_brier": {
+            "mean": null,
+            "interval": null,
+            "proteins": 0,
+            "pairs": 0
+          }
+        },
+        "universal": {
+          "primary": {
+            "mean": -0.006674556313735969,
+            "interval": [
+              -0.025532407284361316,
+              0.009854865643018443
+            ],
+            "proteins": 8,
+            "pairs": 238
+          },
+          "w1_normalized": {
+            "mean": -0.03318692935779308,
+            "interval": [
+              -0.07266418725030865,
+              0.0008795240853903737
+            ],
+            "proteins": 8,
+            "pairs": 256
+          },
+          "event_brier": {
+            "mean": null,
+            "interval": null,
+            "proteins": 0,
+            "pairs": 0
+          }
+        },
+        "direct": {
+          "primary": {
+            "mean": 0.04472544256033269,
+            "interval": [
+              0.0036896090618160748,
+              0.08738656787937872
+            ],
+            "proteins": 8,
+            "pairs": 238
+          },
+          "w1_normalized": {
+            "mean": 0.04645188256930551,
+            "interval": [
+              -0.03563123595912324,
+              0.1350165229739088
+            ],
+            "proteins": 8,
+            "pairs": 256
+          },
+          "event_brier": {
+            "mean": null,
+            "interval": null,
+            "proteins": 0,
+            "pairs": 0
+          }
+        },
+        "zero_memory": {
+          "primary": {
+            "mean": -0.07328623342124779,
+            "interval": [
+              -0.0804198064141538,
+              -0.06503998239942238
+            ],
+            "proteins": 8,
+            "pairs": 238
+          },
+          "w1_normalized": {
+            "mean": -0.0174366414096033,
+            "interval": [
+              -0.028032619425428652,
+              -0.008255842570094752
+            ],
+            "proteins": 8,
+            "pairs": 256
+          },
+          "event_brier": {
+            "mean": null,
+            "interval": null,
+            "proteins": 0,
+            "pairs": 0
+          }
+        },
+        "persistence": {
+          "primary": {
+            "mean": 0.10523964510636194,
+            "interval": [
+              -0.13125203091370563,
+              0.3434198848917142
+            ],
+            "proteins": 5,
+            "pairs": 22
+          },
+          "w1_normalized": {
+            "mean": 0.2922614416627715,
+            "interval": [
+              0.20950490743435263,
+              0.3810768165973155
+            ],
+            "proteins": 8,
+            "pairs": 256
+          },
+          "event_brier": {
+            "mean": null,
+            "interval": null,
+            "proteins": 0,
+            "pairs": 0
+          }
+        }
+      }
+    },
+    "change_query": {
+      "projector": 31.1875,
+      "universal": 1.0
+    }
+  }
+}

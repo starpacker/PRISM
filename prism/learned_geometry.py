@@ -106,7 +106,8 @@ def resolve_atoms(spec, topology):
     for atom in topology.atoms:
         residue = atom.residue
         chain = residue.chain
-        name = f"{chain.chain_id or chain.index}:{residue.resSeq}:{atom.name}"
+        chain_id = (chain.chain_id or "").strip() or chain.index
+        name = f"{chain_id}:{residue.resSeq}:{atom.name}"
         labels.setdefault(name, []).append(atom.index)
     atoms = []
     for key in spec["atoms"]:

@@ -56,7 +56,8 @@ def main():
             raise ValueError("history has too few frames or its atom count differs")
         if not np.allclose(np.diff(times) / 1000, 0.1, rtol=0, atol=1e-5):
             raise ValueError("history does not match the fitted 0.1 ns time step")
-        features = torch.from_numpy(np.stack([s.normalized(frames, reference) for s in pool], axis=1)[None])
+        values = np.stack([s.normalized(frames, reference) for s in pool], axis=1)
+        features = torch.as_tensor(values[None], dtype=traits.dtype)
         history, context, readout, _ = model.encode(traits, features)
         draws = cfg["evaluation_draws"]
         rng = torch.Generator().manual_seed(fit["seed"])
