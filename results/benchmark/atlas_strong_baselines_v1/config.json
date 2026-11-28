@@ -362,7 +362,7 @@
     }
   ],
   "clock_ns": 0.1,
-  "commit": "420409f5fa28415e38abe264ffb045313d6850c5",
+  "commit": "934dd39863fd53f1284b72794563f822feab4b9a",
   "comparison": "fixed score and direct based on target only. Learned spatial STOP/rank and non-target auxiliaries need extra observed channels and a separate Projector package.",
   "deployed_inputs": "static PDB and TaskSpec for named physical support, original observed raw radians or nm; caller may supply explicit independent innovations or seed. No protein ID in predictors.",
   "development": "complete original 962 common origins in each T02/T04/T11 plus 2961 chi1 risk windows; use original MC identities and compare the frozen legacy scores or CDFs. Sample a genuinely new native validation PDB separately. No prospective confirmation trajectories.",
@@ -376,7 +376,7 @@
     "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
     "prism/v2/query_projector.py": "1de9f753369163425cc367443304724cf44664a63d4d95de80f206a18f3ab67a",
     "prism/v2/streaming_memory.py": "953e28596449b88440ecd5f086bf0cd4dd92be0c11b1751e6fbab759b545be09",
-    "prism/v2/strong_baselines.py": "d78bea89a4995bdd7505997117c8f1467f2d7011f2c4f8d7f26a25b59d489017",
+    "prism/v2/strong_baselines.py": "e738bb050478bc447612f775ce97138a0db2408d4202ffb8c8807f02bb358ef6",
     "prism/v2/volatility_memory.py": "e25246e1f0da7df177416a9a2f46e75544d638472892fd211a30333961747089",
     "results/benchmark/atlas_joint_retention_v1/fit.json": "032975f9e72bc4d0f4cce9a0e3971de53f94ceb48ab52d7240f7c0d054a728ce",
     "results/benchmark/atlas_multitask_foldwise_t11_v1.fit.json": "0d2331b730542f7bd953cff758a448666f5a21d51d73d4c709953f40f71ec7a8",

@@ -1,6 +1,7 @@
 {
+  "binding_revision": "Correct complete residue centroids in static T04 task recognition. Original binary SHA retained; no refit.",
   "bytes": 681308,
-  "config_sha256": "33075ba25e1e0dc9db5c27e982419aade1ff5304f941d5ff345e090c01da0df5",
+  "config_sha256": "de227c25666537661bdbff742ecd77303fe2e9fc73b5e15eca6ca6bff6d51a4a",
   "costs": {
     "T02/four_multi_20261231": {
       "direct_feature_count": null,
@@ -223,7 +224,7 @@
     "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
     "prism/v2/query_projector.py": "1de9f753369163425cc367443304724cf44664a63d4d95de80f206a18f3ab67a",
     "prism/v2/streaming_memory.py": "953e28596449b88440ecd5f086bf0cd4dd92be0c11b1751e6fbab759b545be09",
-    "prism/v2/strong_baselines.py": "d78bea89a4995bdd7505997117c8f1467f2d7011f2c4f8d7f26a25b59d489017",
+    "prism/v2/strong_baselines.py": "e738bb050478bc447612f775ce97138a0db2408d4202ffb8c8807f02bb358ef6",
     "prism/v2/volatility_memory.py": "e25246e1f0da7df177416a9a2f46e75544d638472892fd211a30333961747089",
     "results/benchmark/atlas_joint_retention_v1/fit.json": "032975f9e72bc4d0f4cce9a0e3971de53f94ceb48ab52d7240f7c0d054a728ce",
     "results/benchmark/atlas_multitask_foldwise_t11_v1.fit.json": "0d2331b730542f7bd953cff758a448666f5a21d51d73d4c709953f40f71ec7a8",
