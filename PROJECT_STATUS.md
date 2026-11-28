@@ -6,6 +6,8 @@
 
 **v3.0 Task–Protein Alignment。** 双编码器、双向 cross-attention 与具名原子绑定已在 120 个 R1 簇、1,636 个单任务查询上训练，封存模型后评分 1,521 个独立轨迹或未见簇的开发查询。未见 T02/T04 的综合表示诊断优于任务盲。单独的未来预测风险未建立相对于等宽池化融合的优势，直接 AST 的综合诊断区间在 13/15 个轨道–任务组合上更低。原生同前缀复放中，attention 在 111/111 条轨迹随 A/B 改变硬选区，未见蛋白的联合查询在 10/51 条轨迹选出与两个单点皆不同的首个变量。复放仅检验单步条件响应。联合布局、辅助变量实际增益、独立自由 rollout 和确认集均待验证。[表示核分和训练成本](results/v3/atlas_v3_alignment_v1/README.md) · [单点与联合任务同前缀复放](results/v3/atlas_v3_alignment_and_v1/summary.json)
 
+**v3.0 固定目标的 ADD、角度动力学及闭合。** 用 120 个 R1 的 T03/T04 共 836 个任务查询训练条件选择，保持三帧目标并添加一帧辅助。T03 未见蛋白上，ADD 减等存储四帧目标的自由 rollout Brier 为 −0.01348，减三帧目标为 −0.00074，减任务盲、池化和换区的区间均跨零。独立表示探针也未建立对同预算对照的稳定收益。T04 的 4,943 个原注册开发窗中，未见蛋白 ADD 减四帧目标为 +0.02248。两任务族约 99% 的 ADD 选择角度。单扭角新相态核相对三帧 AR/VAR 改善未见 Brier 0.01776，物理核心切换更接近真实，实质排名反转仍超过门槛。多时距闭合在固定配对布局的距离变量检出剩余信息，完整所测布局的闭合尚无验收结论。确认集保持封存。[固定目标 ADD](reports/ATLAS_V3_CONDITIONAL_AUXILIARY_V1.md) · [单扭角相态核](reports/ATLAS_V3_T03_ANGULAR_PHASE_V1.md) · [多时距闭合](results/v3/atlas_v3_t03_multiscale_closure_v1/README.md)
+
 **当前版本的端到端证据。** 单构象 PDB、截断的许可历史和任务 DSL 能直接生成具名物理变量、逐变量记忆及自由路径。ATLAS 的 962 个共同开发起点与两个额外目标区域已完成两类推进器和多种选取策略的同窗比较。40 个未见开发簇上，接触 Brier 从同预算固定 VAR 的 0.25290 降至多步动力学加开放投影的 0.23540；固定同一多步核、只用目标历史为 0.23268。T11 使用投影器的分数比同核纯目标高 0.00105，独立 R3 的多步首达有退化。目前可支持多步训练在接触任务上的改善，任务条件分配的泛化优势仍待确认。[开放 Projector 的真实训练](reports/ATLAS_OPEN_PROGRESSIVE_PROJECTOR_V2.md) · [三种子多步训练](reports/ATLAS_RELATIONAL_MULTISTEP_V2.md) · [完整同窗比较](reports/DEPLOYED_PRISM_ATLAS_V2.md) · [新 PDB 部署](reports/NEW_PDB_FORECAST_CLI_V1.md)
 
 **开发评测与记忆分配。** 三个来源的八条评分协议已整理为可校验的[开发索引](results/benchmark/development_tasks_release_v1/index.json)。在固定空间变量和实际存储的比较中，按前缀学习分配历史仍未在三个未见蛋白任务上取得稳定收益。扭角实际每帧存一个浮点数，原正余弦评测合同按两个标量计量，两种成本均逐窗保存。[固定变量下的记忆分配](reports/ATLAS_CONDITIONAL_HISTORY_V1.md)
