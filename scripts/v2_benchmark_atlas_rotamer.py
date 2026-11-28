@@ -93,7 +93,7 @@ def native_queries(root, case):
     queries=[]
     for i in sorted({len(eligible)//3,2*len(eligible)//3} if eligible else set()):
         residue,atoms=eligible[i]
-        node=dict(op="torsion",**{token:coverage._center(residue,atom.name) for token,atom in zip("abcd",atoms,strict=True)})
+        node=dict(op="torsion",**{token:coverage._center(atom.residue,atom.name) for token,atom in zip("abcd",atoms,strict=True)})
         queries.append(dict(id=f"T03_chi1_{residue}",residue=residue,residue_name=atoms[0].residue.name,
                             atom_indices=[a.index for a in atoms],atom_names=[a.name for a in atoms],observable=node))
     return queries
@@ -356,8 +356,14 @@ def main():
     dest=args.out
     root=Path(tomllib.loads((coverage.ROOT/"configs/local.toml").read_text())["paths"]["atlas"])
     if args.stage=="freeze":
-        dest.mkdir(exist_ok=False,parents=True)
-        coverage._write(dest/"config.json",freeze(root))
+        dest.mkdir(exist_ok=True,parents=True)
+        if (dest/"config.json").exists():
+            raise FileExistsError(dest/"config.json")
+        try:
+            coverage._write(dest/"config.json",freeze(root))
+        except Exception:
+            coverage._write(dest/f"freeze.failure.{time.time_ns()}.json",dict(error=traceback.format_exc()))
+            raise
         print("frozen",coverage._digest(dest/"config.json"),flush=True)
         return
     cfg=json.loads((dest/"config.json").read_bytes())

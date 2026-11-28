@@ -1,0 +1,6 @@
+{
+  "cause": "static chi1 template called the coverage center helper with the numeric residue index instead of its MDTraj residue object",
+  "exception": "AttributeError: 'int' object has no attribute 'index'",
+  "failed_code_commit": "c4c1285",
+  "stage": "static source registration, before any trajectory or training is opened"
+}
