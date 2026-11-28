@@ -260,12 +260,15 @@ def _eval(node: Node, s: Structure) -> np.ndarray:
     if node.op == "torsion":
         a, b, c, d = (_eval(x, s) for x in node.args)
         b0, b1, b2 = b - a, c - b, d - c
-        # signed dihedral, invariant under rotation, sign flips under reflection
-        u = np.cross(b0, b1)
-        v = np.cross(b1, b2)
-        w = np.einsum("td,td->t", u, v) / (np.linalg.norm(u, axis=-1) * np.linalg.norm(v, axis=-1))
-        return np.arctan2(np.einsum("td,td->t", np.cross(u, v), b1 / np.linalg.norm(b1, axis=-1)[:, None]),
-                          np.clip(w, -1, 1))
+        # Both atan2 arguments use unit plane normals and the directed middle bond.
+        u, v = np.cross(b0, b1), np.cross(b1, b2)
+        lengths = np.stack([np.linalg.norm(x, axis=-1) for x in (u, v, b1)])
+        if np.any(lengths == 0):
+            raise ValueError("torsion is undefined for a zero bond or collinear atoms")
+        u, v, axis = u / lengths[0, :, None], v / lengths[1, :, None], b1 / lengths[2, :, None]
+        cosine = np.einsum("td,td->t", u, v)
+        sine = np.einsum("td,td->t", np.cross(u, v), axis)
+        return np.arctan2(sine, cosine)
     if node.op == "gyration":
         mass_weighted = bool(node.args[0])
         if mass_weighted:

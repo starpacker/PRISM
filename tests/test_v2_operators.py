@@ -122,3 +122,20 @@ def test_contact_fraction_bounds():
     near = ops.execute(ops.contact_fraction(a, ops.atom(chain="A", resseq=1), cutoff_nm=0.8),
                        _structure(xyz))
     assert near[0] > 0.0
+
+
+def test_signed_dihedral_matches_mdtraj_and_is_invariant_to_length_units():
+    import mdtraj as md
+    rng = np.random.default_rng(1742)
+    xyz = rng.normal(scale=.15, size=(40, 4, 3))
+    program = ops.torsion(*(ops.atom(chain="A", resseq=i) for i in range(4)))
+    native = md.compute_dihedrals(md.Trajectory(xyz=xyz, topology=None), [[0, 1, 2, 3]], periodic=False)[:, 0]
+    for scale in (.1, 1., 10.):
+        result = ops.execute(program, _structure(xyz * scale))
+        np.testing.assert_allclose(np.angle(np.exp(1j * (result-native))), 0, atol=1e-6)
+
+
+def test_torsion_with_degenerate_plane_raises():
+    program = ops.torsion(*(ops.atom(chain="A", resseq=i) for i in range(4)))
+    with pytest.raises(ValueError, match="torsion"):
+        ops.execute(program, _structure())
