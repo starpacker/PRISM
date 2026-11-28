@@ -1,0 +1,100 @@
+{
+  "W_ns": 2.0,
+  "bootstrap_seed": 20261202,
+  "code_commit": "57ee6ac889e8f824abbdabaf752173d2b900a6d0",
+  "code_sha256": {
+    "prism/data.py": "f17affa26acfe79ae68a7f66c790d7cd83b0f9f283ad918d90dac0da51441faa",
+    "prism/memory.py": "f3408a09eaaadb3613712de8cba3deb688d22afdc3087ffce0949d35c3f874ef",
+    "prism/v2/atlas.py": "1ec210a493f7d62fd8a8ce3e7752f7d06b55fcf22054d7b7bf7f8b2a8a9fa1cb",
+    "prism/v2/context_projector.py": "68d0afdd5b4c3a91caecacb3318b09dbc6e8f09bf3c26651a9f230c3805ec0dc",
+    "prism/v2/dynamics.py": "4df2622139752ef2663de9638089078c150e68c856a6f39a53af6973569ae864",
+    "prism/v2/labels.py": "1e5267abf662c6034bdaa4ee267bcb576e279023d98652e08292406495eaa442",
+    "prism/v2/operators.py": "fb7f607cfdde507f9498e1df826fbe6987c8f2cc15096429c38ad08d464ed955",
+    "prism/v2/query_projector.py": "824f69487932ddaf6cce0eb2f6b0f894d5d653e91f7ed5649d8cb767274b54fe",
+    "prism/v2/streaming_memory.py": "05ec08f9526aa1338b2bc2a3059a8021fc80dc1c1aabe6fe771069fd52ebd109",
+    "prism/v2/taskspec.py": "07084f0d7ca1a8ea4e8f2a99881b43a0b647b9f57bcabf29eb3040502b617f02",
+    "scripts/v2_benchmark_atlas_context.py": "99c8c214fd9fece1936e221b76fbfe32eaf1e9c05e15c5900462246ea2055125",
+    "scripts/v2_benchmark_atlas_controls.py": "a4edd82394dd33489793b569fa62d089531b2d7f00fd4accc2f89cfceba59fbb",
+    "scripts/v2_benchmark_task_coverage.py": "e990382f3e54f1c873854803f335972b7d53a6e8aac6ccc84a7aa47625a109c7",
+    "scripts/v2_benchmark_task_coverage_v2.py": "7ae442151d5afcb3fd83ddb94bbc04445a02df03ff6d85beb979a31a12bccabd"
+  },
+  "dynamics_fit_hop": 5,
+  "dynamics_ridge": 0.0001,
+  "fit_rule": "train cluster crossfit path scores; gain target-only minus auxiliary; cluster \u00d7 family weights",
+  "fold_seed": 20261203,
+  "memory_half_life_ns": 1.0,
+  "metric": {
+    "T02": "time-mean circular energy",
+    "T04": "window Brier for registered first passage"
+  },
+  "paired_control": "same fitted auxiliary dynamics and innovations; one auxiliary scalar unless STOP",
+  "parents": {
+    "results/benchmark/atlas_controls_t02_t04_v1_config.json": "4896363a9ebac48ee562d1ac84ef8d5f1ff3ba863639bec9e4fcc339de69acdf",
+    "results/benchmark/atlas_controls_t02_t04_v1_raw.json": "fb78167c73ba30e2938e6e06186adc33c2f51a149c46457f89a9e994ec7fb305",
+    "results/benchmark/task_coverage_atlas_t02_t04_v2_config.json": "b4f4df9e085c23384f1406dc7136c234b9c16ccae546408b8f5dfaee7722c410",
+    "results/benchmark/task_coverage_atlas_t02_t04_v2_raw.json": "067c2f74ab5bd58f7d41403cb0bec83befb3f5f442abf48466af60e82c38399c"
+  },
+  "persistent_scalars": {
+    "T02_augmented": 6,
+    "T02_target": 4,
+    "T04_augmented": 4,
+    "T04_target": 2
+  },
+  "policies": [
+    "fixed_by_kind",
+    "uniform",
+    "static_rank",
+    "learned_rank",
+    "learned_stop",
+    "task_swap",
+    "oracle"
+  ],
+  "policies_scope": {
+    "oracle": "best auxiliary in hindsight for diagnosis only",
+    "task_swap": "change to another same-kind query with different support, keep original pool and target"
+  },
+  "prediction_ns": 5.0,
+  "rollout_seeds": [
+    20261128,
+    20261129,
+    20261130
+  ],
+  "samples": 32,
+  "schema": "prism-atlas-context-v1",
+  "scope": "frozen training, independent R2, unseen development proteins",
+  "selector_inputs": "static physical query + allowed histories, no query ID or future inputs",
+  "stride_ns": 0.1,
+  "training_cluster_folds": {
+    "ATLAS:1a62_A": 0,
+    "ATLAS:1ail_A": 4,
+    "ATLAS:1b2s_E": 3,
+    "ATLAS:1bxy_A": 4,
+    "ATLAS:1by2_A": 3,
+    "ATLAS:1ctf_A": 1,
+    "ATLAS:1fk5_A": 3,
+    "ATLAS:1g2r_A": 0,
+    "ATLAS:1upt_D": 0,
+    "ATLAS:1vr8_A": 4,
+    "ATLAS:1y0n_A": 1,
+    "ATLAS:2g7o_A": 2,
+    "ATLAS:2i9x_A": 2,
+    "ATLAS:2p6v_A": 1,
+    "ATLAS:2qhq_B": 4,
+    "ATLAS:2qsk_A": 1,
+    "ATLAS:2wzo_A": 2,
+    "ATLAS:2xdg_A": 4,
+    "ATLAS:2zfz_D": 2,
+    "ATLAS:3fn2_B": 3,
+    "ATLAS:3kde_C": 4,
+    "ATLAS:3o0g_D": 2,
+    "ATLAS:3zfn_A": 3,
+    "ATLAS:3zzo_A": 2,
+    "ATLAS:4jmu_A": 0,
+    "ATLAS:4qb0_A": 1,
+    "ATLAS:5dje_B": 1,
+    "ATLAS:6cka_B": 0,
+    "ATLAS:6fub_B": 3,
+    "ATLAS:7bwf_B": 0
+  },
+  "utility_ridge": 0.1
+}

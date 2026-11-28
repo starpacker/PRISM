@@ -1,0 +1,184 @@
+"""Restore saved projector weights and replay single-prefix ATLAS routes."""
+
+from argparse import ArgumentParser
+from collections import Counter, defaultdict
+from dataclasses import replace
+import gzip
+from hashlib import sha256
+import json
+from pathlib import Path
+import subprocess
+import time
+import tomllib
+import traceback
+
+import mdtraj as md
+import numpy as np
+
+from prism import data
+from prism.v2 import atlas
+from prism.v2.context_projector import GainRanker, context_mapping, measure_context, propose_context
+from prism.v2.dynamics import TokenDynamics
+from prism.v2.labels import label_future
+from prism.v2.operators import execute
+from prism.v2.query_projector import project_query
+from prism.v2.streaming_memory import StreamingMemory
+from prism.v2.taskspec import parse_task
+from scripts import v2_benchmark_atlas_context as context_trial
+from scripts import v2_benchmark_atlas_controls as controls
+from scripts import v2_benchmark_task_coverage as coverage
+
+
+MODES = ("target_stream", "fixed_by_kind", "learned_rank", "learned_stop")
+REPLAYS_PER_KIND = 2
+
+
+def restore_model(state, ridge):
+    mean, scale, coef, noise = (np.asarray(state[name], dtype=float) for name in ("mean", "scale", "coef", "noise"))
+    return StreamingMemory(TokenDynamics(2, mean, scale, coef, noise, ridge),
+                           state["observed_frames"], state["decay"])
+
+
+def select_routes(reference, observed, task, kind, ranker, fixed):
+    routes, elapsed = {}, {}
+    for mode in MODES:
+        started = time.perf_counter()
+        if mode.startswith("learned"):
+            routes[mode] = ranker.project(task, reference, observed, allow_stop=mode == "learned_stop")
+        else:
+            bound = project_query(task, observed)
+            if mode == "target_stream":
+                routes[mode] = bound.mapping, bound.values
+            else:
+                candidates = {candidate.name: candidate for candidate in propose_context(reference, bound)}
+                selected = next(candidates[name] for name in fixed[kind] if name in candidates)
+                routes[mode] = (context_mapping(task, bound, selected),
+                                np.column_stack((bound.values, measure_context(observed, (selected,)))))
+        elapsed[mode] = dict(project_s=time.perf_counter() - started)
+    return routes, elapsed
+
+
+def replay_case(atlas_root, case, row, layout, config, models, ranker, fixed):
+    started = time.perf_counter()
+    pdb, xtc = atlas_root / case["pdb"], atlas_root / case["xtc"]
+    if coverage._digest(pdb) != case["pdb_sha256"] or coverage._tag(xtc) != case["xtc_stat"]:
+        raise ValueError("saved rollout source changed")
+    replica = data.inspect_atlas(pdb, case["replica"])
+    if sha256(replica.sequence.encode()).hexdigest() != case["seq_hash"]:
+        raise ValueError("saved rollout topology sequence changed")
+    stride = round(config["stride_ns"] / replica.dt_ns)
+    if stride < 1 or not np.isclose(stride * replica.dt_ns, config["stride_ns"], rtol=0, atol=1e-8):
+        raise ValueError("saved rollout source grid changed")
+    desc = next(q for q in case["queries"] if q["task"]["id"] == row["query"])
+    task, family, origin = parse_task(desc["task"]), desc["family"], row["origin"]
+    width, steps = task.protocol.history_frames, task.horizon_frames
+    obs = atlas.build_structure(replica, np.arange(origin - width + 1, origin + 1) * stride)
+    reference = replace(obs, xyz_nm=md.load_pdb(str(pdb)).xyz.astype(float))
+    load_s = time.perf_counter() - started
+    routes, timings = select_routes(reference, obs, task, desc["kind"], ranker, fixed)
+
+    identity = controls._window_key(row)
+    key = int.from_bytes(sha256(json.dumps(identity).encode()).digest()[:4], "little")
+    group = controls._model_group(desc)
+    d = controls.encode(family, np.zeros(1) if family == "T02" else np.ones(1)).shape[-1]
+    forecasts, evidence = {}, {}
+    for mode, (mapping, values) in routes.items():
+        choice = "stop" if mode == "target_stream" else row["choices"][mode]
+        if choice != "stop":
+            if (tuple(mapping.provenance["context_atoms"]) != tuple(layout["candidate_atoms"][choice])
+                    or mapping.hash != layout["candidate_mapping_sha256"][choice]):
+                raise ValueError("restored query selected different atom support or program")
+        elif mapping.dim != 1:
+            raise ValueError("restored STOP retained a context variable")
+        started = time.perf_counter()
+        encoded = controls.encode(family, values[:, 0])
+        model = models[f"{group}:target" if mapping.dim == 1 else f"{group}:augmented"]
+        if mapping.dim > 1:
+            encoded = np.column_stack((encoded, np.log(values[:, 1])))
+        ensemble = []
+        for seed in config["rollout_seeds"]:
+            rng = np.random.default_rng(np.random.SeedSequence([seed, key]))
+            full_noise = rng.normal(size=(steps, config["samples"], d + 1)).transpose(1, 0, 2)
+            paths = model.generate_batch(encoded[None], full_noise[None, ..., :encoded.shape[1]])
+            ensemble.append(controls.decode(family, paths[0, ..., :d]))
+        forecasts[mode] = np.stack(ensemble)
+        timings[mode]["three_seed_rollout_and_readout_s"] = time.perf_counter() - started
+        evidence[mode] = dict(choice=choice, state_scalars=model.cached_scalars, mapping_sha256=mapping.hash)
+
+    # The evaluator is the first code path that requests post-origin frames.
+    truth = atlas.build_structure(replica, np.arange(origin + 1, origin + steps + 1) * stride)
+    truth_values = execute(task.observable, truth)
+    label = label_future(task, np.r_[routes["target_stream"][1][:, 0], truth_values], width - 1)
+    if coverage._tag(replica.path) != case["xtc_stat"]:
+        raise ValueError("saved rollout source changed during replay")
+    for mode in MODES:
+        scores = context_trial.score_ensembles(task, family, forecasts[mode][None], [label])[0]
+        archived = np.asarray(row["candidate_scores_seeded"][evidence[mode]["choice"]])
+        delta = float(np.max(np.abs(scores - archived)))
+        if delta > 1e-10:
+            raise ValueError(f"restored rollout scores changed: {identity} {mode} delta={delta}")
+        evidence[mode].update(scores=scores.tolist(), max_archived_delta=delta, **timings[mode])
+    return dict(identity=identity, track=row["track"], family=family, kind=desc["kind"],
+                observed_frames=width, future_frames=steps, load_prefix_s=load_s, arms=evidence)
+
+
+def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--artifact", type=Path, required=True, help="frozen context trial prefix")
+    parser.add_argument("--out", type=Path, required=True, help="new replay file name")
+    args = parser.parse_args()
+    config = args.artifact.with_suffix(".config.json")
+    fit = args.artifact.with_suffix(".fit.json")
+    summary = args.artifact.with_suffix(".summary.json")
+    raw = args.artifact.with_suffix(".raw.json.gz")
+    parent, fitted, expected = (json.loads(path.read_bytes()) for path in (config, fit, summary))
+    config_hash = coverage._digest(config)
+    if (fitted["config_sha256"] != config_hash or expected["config_sha256"] != config_hash
+            or expected["fit_sha256"] != coverage._digest(fit)
+            or expected["raw_sha256"] != coverage._digest(raw) or expected["failures"]):
+        raise ValueError("saved projector artifact changed")
+    cohort, _, _, parents = context_trial.load_inputs()
+    if parent["parents"] != parents:
+        raise ValueError("registered cohort changed since fitting")
+    with gzip.open(raw, "rt") as reader:
+        observed = json.load(reader)
+    records = {controls._case_key(r): r for r in cohort["cases"] if r["track"] != "train"}
+    layouts = {(*controls._case_key(r["record"]), r["query"]): r for r in observed["layouts"]}
+    counts = Counter()
+    to_replay = []
+    for row in observed["rows"]:
+        group = row["track"], row["kind"]
+        if counts[group] < REPLAYS_PER_KIND:
+            counts[group] += 1
+            to_replay.append(row)
+    code = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+    contract = dict(code_commit=code, projector_config_sha256=config_hash,
+                    source_sha256=coverage._digest(Path(__file__)),
+                    cases=[controls._window_key(r) for r in to_replay], modes=MODES)
+    locked = args.out.with_suffix(".config.json")
+    if args.out.exists():
+        raise FileExistsError(args.out)
+    coverage._write(locked, contract)
+    atlas_root = Path(tomllib.loads((coverage.ROOT / "configs/local.toml").read_text())["paths"]["atlas"])
+    ranker = GainRanker(**{name: np.asarray(value) if name != "intercept" else value
+                           for name, value in fitted["rankers"]["learned"].items()})
+    models = {name: restore_model(state, parent["dynamics_ridge"]) for name, state in fitted["dynamics"].items()}
+    results, failures = [], []
+    for row in to_replay:
+        key = controls._case_key(row)
+        try:
+            results.append(replay_case(atlas_root, records[key], row, layouts[(*key, row["query"])],
+                                       parent, models, ranker, fitted["fixed"]))
+        except Exception:
+            failures.append(dict(identity=controls._window_key(row), error=traceback.format_exc()))
+    medians = {mode: {name: float(np.median([result["arms"][mode][name] for result in results]))
+                      for name in ("project_s", "three_seed_rollout_and_readout_s")} for mode in MODES} if results else {}
+    coverage._write(args.out, dict(config_sha256=coverage._digest(locked), results=results,
+                                   failures=failures, median_single_query_seconds=medians))
+    print(f"restored cases={len(results)}, failures={len(failures)}")
+    if failures:
+        raise SystemExit(1)
+
+
+if __name__ == "__main__":
+    main()
