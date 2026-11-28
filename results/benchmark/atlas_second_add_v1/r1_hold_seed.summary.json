@@ -1,0 +1,283 @@
+{
+  "by_track": {
+    "train": {
+      "T02": {
+        "all": {
+          "clusters": 22,
+          "mean": {
+            "oracle_greedy": 0.2084787053534691,
+            "oracle_joint": 0.20762851434888285,
+            "oracle_pair_or_target": 0.2508080217963146,
+            "oracle_single": 0.20874597927355534,
+            "target_long": 0.20897325894245558
+          },
+          "paired": {
+            "oracle_joint_minus_oracle_greedy": {
+              "ci95": [
+                -0.0025856554675954516,
+                0.00016676746042483285
+              ],
+              "mean": -0.0008501910045862797
+            },
+            "oracle_joint_minus_oracle_pair_or_target": {
+              "ci95": [
+                -0.06988981482437254,
+                -0.02332339672051114
+              ],
+              "mean": -0.04317950744743179
+            },
+            "oracle_joint_minus_oracle_single": {
+              "ci95": [
+                -0.002897288075170185,
+                -2.105405788586713e-05
+              ],
+              "mean": -0.001117464924672505
+            },
+            "oracle_joint_minus_target_long": {
+              "ci95": [
+                -0.003188222211073231,
+                0.0002648802804991229
+              ],
+              "mean": -0.0013447445935727174
+            }
+          },
+          "unavailable": {
+            "overlapping_auxiliary_atoms": 466
+          },
+          "windows": 229
+        },
+        "has_pair": {
+          "clusters": 18,
+          "mean": {
+            "oracle_greedy": 0.2215981851903406,
+            "oracle_joint": 0.2205590628514018,
+            "oracle_pair_or_target": 0.27363843780808805,
+            "oracle_single": 0.22192485331489042,
+            "target_long": 0.2225070609867047
+          },
+          "paired": {
+            "oracle_joint_minus_oracle_greedy": {
+              "ci95": [
+                -0.0030339923139325775,
+                0.00020863017783152705
+              ],
+              "mean": -0.0010391223389387863
+            },
+            "oracle_joint_minus_oracle_pair_or_target": {
+              "ci95": [
+                -0.08395775836134847,
+                -0.031491930938918375
+              ],
+              "mean": -0.05307937495668621
+            },
+            "oracle_joint_minus_oracle_single": {
+              "ci95": [
+                -0.003386350651191271,
+                -1.279212153155073e-05
+              ],
+              "mean": -0.0013657904634886173
+            },
+            "oracle_joint_minus_target_long": {
+              "ci95": [
+                -0.004071487028719463,
+                -0.00011568435397280243
+              ],
+              "mean": -0.0019479981353029002
+            }
+          },
+          "unavailable": {
+            "overlapping_auxiliary_atoms": 346
+          },
+          "windows": 189
+        }
+      },
+      "T04": {
+        "all": {
+          "clusters": 22,
+          "mean": {
+            "oracle_greedy": 0.20383181170229508,
+            "oracle_joint": 0.20422907374201318,
+            "oracle_pair_or_target": 0.30185550381015475,
+            "oracle_single": 0.2038978071082563,
+            "target_long": 0.21970730024776658
+          },
+          "paired": {
+            "oracle_joint_minus_oracle_greedy": {
+              "ci95": [
+                -0.00015799680869260557,
+                0.0013082517610563213
+              ],
+              "mean": 0.00039726203971809454
+            },
+            "oracle_joint_minus_oracle_pair_or_target": {
+              "ci95": [
+                -0.12913274129231767,
+                -0.06754816636458026
+              ],
+              "mean": -0.09762643006814152
+            },
+            "oracle_joint_minus_oracle_single": {
+              "ci95": [
+                -0.00019826608937937427,
+                0.0010542321498894867
+              ],
+              "mean": 0.0003312666337568625
+            },
+            "oracle_joint_minus_target_long": {
+              "ci95": [
+                -0.02126373343097739,
+                -0.009720155968096026
+              ],
+              "mean": -0.015478226505753357
+            }
+          },
+          "unavailable": {
+            "overlapping_auxiliary_atoms": 466
+          },
+          "windows": 229
+        },
+        "has_pair": {
+          "clusters": 18,
+          "mean": {
+            "oracle_greedy": 0.19943646565655845,
+            "oracle_joint": 0.1999220081495472,
+            "oracle_pair_or_target": 0.3140182035552519,
+            "oracle_single": 0.1995171267082888,
+            "target_long": 0.21361484364566638
+          },
+          "paired": {
+            "oracle_joint_minus_oracle_greedy": {
+              "ci95": [
+                -0.00018309522169995197,
+                0.001596206584304724
+              ],
+              "mean": 0.0004855424929887822
+            },
+            "oracle_joint_minus_oracle_pair_or_target": {
+              "ci95": [
+                -0.14761407276940725,
+                -0.0825727371321396
+              ],
+              "mean": -0.11409619540570468
+            },
+            "oracle_joint_minus_oracle_single": {
+              "ci95": [
+                -0.00024683746226105297,
+                0.0012953997415209467
+              ],
+              "mean": 0.0004048814412583875
+            },
+            "oracle_joint_minus_target_long": {
+              "ci95": [
+                -0.01980450792821094,
+                -0.007537140044731287
+              ],
+              "mean": -0.013692835496119186
+            }
+          },
+          "unavailable": {
+            "overlapping_auxiliary_atoms": 346
+          },
+          "windows": 189
+        }
+      },
+      "T11": {
+        "all": {
+          "clusters": 22,
+          "mean": {
+            "oracle_greedy": 0.07806479383338215,
+            "oracle_joint": 0.07781883870797769,
+            "oracle_pair_or_target": 0.09224192968207788,
+            "oracle_single": 0.07797256612103352,
+            "target_long": 0.0875926901517448
+          },
+          "paired": {
+            "oracle_joint_minus_oracle_greedy": {
+              "ci95": [
+                -0.0008069529846390907,
+                0.0002715313578886285
+              ],
+              "mean": -0.000245955125404464
+            },
+            "oracle_joint_minus_oracle_pair_or_target": {
+              "ci95": [
+                -0.021160940673623216,
+                -0.00787370081962881
+              ],
+              "mean": -0.014423090974100172
+            },
+            "oracle_joint_minus_oracle_single": {
+              "ci95": [
+                -0.001079830645208951,
+                0.0006888529702287732
+              ],
+              "mean": -0.00015372741305582705
+            },
+            "oracle_joint_minus_target_long": {
+              "ci95": [
+                -0.01700053563418348,
+                -0.003807070034225454
+              ],
+              "mean": -0.00977385144376709
+            }
+          },
+          "unavailable": {
+            "overlapping_auxiliary_atoms": 466
+          },
+          "windows": 229
+        },
+        "has_pair": {
+          "clusters": 18,
+          "mean": {
+            "oracle_greedy": 0.07554323422121896,
+            "oracle_joint": 0.07524262240128016,
+            "oracle_pair_or_target": 0.09176351400173546,
+            "oracle_single": 0.07543051146168174,
+            "target_long": 0.08608111013132838
+          },
+          "paired": {
+            "oracle_joint_minus_oracle_greedy": {
+              "ci95": [
+                -0.0009949990295074068,
+                0.0003224554001132913
+              ],
+              "mean": -0.00030061181993878934
+            },
+            "oracle_joint_minus_oracle_pair_or_target": {
+              "ci95": [
+                -0.024345911803607595,
+                -0.00921980115373668
+              ],
+              "mean": -0.016520891600455286
+            },
+            "oracle_joint_minus_oracle_single": {
+              "ci95": [
+                -0.0013418945866106808,
+                0.0008216200007718817
+              ],
+              "mean": -0.00018788906040156637
+            },
+            "oracle_joint_minus_target_long": {
+              "ci95": [
+                -0.01905612554590808,
+                -0.0036315060286859196
+              ],
+              "mean": -0.010838487730048188
+            }
+          },
+          "unavailable": {
+            "overlapping_auxiliary_atoms": 346
+          },
+          "windows": 189
+        }
+      }
+    }
+  },
+  "interpretation": "Exploratory R1 outcome-aware diagnostics. Select spatial programs by the observed future and scores from two registered path seeds, score with the third, rotate all 3. The held-out seed reduces Monte Carlo selection bias; the real future outcome is shared.",
+  "parents": {
+    "results/benchmark/atlas_joint_retention_v1/oof.json.gz": "b42379f3f73d385a5a21fc9d1071a60d7d018fcc3f9fecfb96bce95de2a7a6c6",
+    "results/benchmark/atlas_second_add_v1/oof.json.gz": "f512916bfc035c2be3aa9d4731efeb3ea2ab61808b42865fd8428f644464e1f4",
+    "results/benchmark/atlas_second_add_v1/r1_hold_seed.raw.json.gz": "ec60f91ceca15f7fd53437208f92dfdaddc931e76edd9908ad28afe5a3b446ce"
+  },
+  "source_sha256": "548bfeba814723894194c1dc1ca79756652cb9ec93c0edb0ad45f3da17e290c7"
+}
