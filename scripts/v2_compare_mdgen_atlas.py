@@ -10,6 +10,7 @@ import time
 import tomllib
 import traceback
 
+import mdtraj as md
 import numpy as np
 
 from prism import data
@@ -26,7 +27,7 @@ from scripts.v2_replay_atlas_context import restore_ranker
 
 
 ROOT = coverage.ROOT
-CONFIG = ROOT / "configs/mdgen_atlas_native_comparison_v1.toml"
+CONFIG = ROOT / "configs/mdgen_atlas_native_comparison_v2.toml"
 INPUT = ROOT / "results/benchmark"
 ANCHORS = INPUT / "mdgen_atlas_multitask_anchors_v1"
 DIGEST = coverage._digest
@@ -91,6 +92,8 @@ def read_json(path):
 
 def inputs():
     cfg = tomllib.loads(CONFIG.read_text())
+    if cfg["ranker_checkpoint"] not in cfg["parents"]:
+        raise ValueError("comparison must pin its trained static ranker")
     for name, digest in cfg["parents"].items():
         if DIGEST(ROOT / name) != digest:
             raise ValueError(f"frozen native comparator input changed: {name}")
@@ -238,7 +241,7 @@ def forecast_one(cfg, models, ranker, anchor, task, family, group, seeds):
 
 
 def forecast(cfg, models, evaluation, table, root):
-    ranker = restore_ranker(read_json(INPUT / "atlas_multitask_context_v1.fit.json")["rankers"]["static"])
+    ranker = restore_ranker(read_json(ROOT / cfg["ranker_checkpoint"])["rankers"]["static"])
     rows = []
     with np.load(ANCHORS.with_suffix(".anchors.npz"), allow_pickle=False) as packed:
         for case, entry, schedule in evaluation:
@@ -294,6 +297,21 @@ def load_native(cfg, evaluation):
                         generation_schema=native_cfg.get("schema"))
 
 
+def compare_native_dihedrals(task, structure, measured):
+    # MDTraj evaluates the same four named physical atoms independently.
+    first = replace(structure, xyz_nm=structure.xyz_nm[:1])
+    operands = project_query(task, first).operand_atom_indices
+    if len(operands) != 4 or any(len(atoms) != 1 for atoms in operands):
+        raise ValueError("native torsion requires four unambiguous atom identities")
+    indices = [[atoms[0] for atoms in operands]]
+    native = md.compute_dihedrals(md.Trajectory(structure.xyz_nm, topology=None), indices, periodic=False)[:, 0]
+    difference = np.angle(np.exp(1j * (measured - native)))
+    max_error = float(np.max(np.abs(difference)))
+    if max_error > 2e-5:
+        raise ValueError(f"independent MDTraj/native signed torsion disagreement: {max_error}")
+    return max_error
+
+
 def common_readouts(cfg, evaluation, table, root, predicted, native):
     by_key = {(r["system"], r["origin"], r["family"]):r for r in predicted}
     if len(by_key) != len(predicted):
@@ -317,12 +335,18 @@ def common_readouts(cfg, evaluation, table, root, predicted, native):
                     raise ValueError("forecast and reference task or seed disagree")
                 timed_paths = np.stack([execute(task.observable, path) for path in generated])
                 future = execute(task.observable, truth)
+                reference_errors = []
+                if family == "T02":
+                    reference_errors.append(compare_native_dihedrals(task, truth, future))
+                    reference_errors.extend(compare_native_dihedrals(task, path, values)
+                                            for path, values in zip(generated, timed_paths, strict=True))
                 forecasts = predicted_row["forecasts"] | dict(mdgen=timed_paths[:,1:].tolist())
                 if set(forecasts) != set(cfg["controls"]):
                     raise ValueError("unpaired forecast arms")
                 scores = {arm:path_scores(family, paths, future) for arm, paths in forecasts.items()}
                 rows.append(dict(system=system, cluster=case["cluster"], origin=origin, family=family,
                                  query=name, source_future_frames=frame_ids.tolist(), truth=future.tolist(),
+                                 independent_dihedral_max_abs_rad=reference_errors,
                                  mdgen_path=timed_paths[:,1:].tolist(), mdgen_reconstructed_t0=timed_paths[:,0].tolist(),
                                  scores=scores))
         if coverage._tag(replica.path) != case["xtc_stat"]:
@@ -383,7 +407,9 @@ def main():
                 rows = common_readouts(cfg, evaluation, table, root, record["rows"], native)
                 WRITE(dest / "raw.json", dict(rows=rows, mdgen=sources, forecast_sha256=DIGEST(dest / "forecast.json")))
                 timings = {name:sum(r["costs_s"][name] for r in record["rows"]) for name in record["rows"][0]["costs_s"]}
+                torsion_errors = [error for row in rows for error in row["independent_dihedral_max_abs_rad"]]
                 WRITE(output, dict(scores=aggregate(rows,cfg), windows=len(rows), fit_s=state["fit_s"], timings_s=timings,
+                                   independent_mdtraj_max_abs_rad=max(torsion_errors),
                                    mdgen=sources, raw_sha256=DIGEST(dest / "raw.json"), failures=[]))
             else:
                 saved = read_json(dest / "raw.json")
