@@ -60,7 +60,7 @@ def contact_cases(atlas_root, cohort, archive, *, training, timings):
             yield identity, desc["kind"], task, encoded, risk
 
 
-def fit_models(cases, timings):
+def training_examples(cases):
     blocks, x_direct, y_direct = [], defaultdict(list), defaultdict(list)
     for identity, kind, task, encoded, risk in cases:
         if identity["track"] != "train":
@@ -79,6 +79,11 @@ def fit_models(cases, timings):
             x_direct[kind].append(encoded[indices, 0])
             y_direct[kind].extend(r["event_lead"] is not None for r in risk)
     x, y = (np.concatenate([b[i] for b in blocks]) for i in (0, 1))
+    return x, y, x_direct, y_direct
+
+
+def fit_models(cases, timings):
+    x, y, x_direct, y_direct = training_examples(cases)
     models, diagnostics = {}, {}
     for h in LAG:
         name = f"lag{h}_common"
