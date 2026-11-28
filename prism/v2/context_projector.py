@@ -312,7 +312,12 @@ def context_mapping(task, bound, candidate):
                     "context_name": candidate.name, "context_operator": candidate.node.op,
                     "context_reference_value": candidate.reference_value},
     )
-    if not task.budget.allows(mapping, task.protocol.observed_history_ns):
+    span = task.protocol.observed_history_ns
+    if "retained_frames" in bound.mapping.provenance:
+        span = (bound.retained_frames - 1) * task.protocol.stride_ns
+        mapping = replace(mapping, provenance=dict(mapping.provenance, observed_frames=bound.observed_frames,
+                                                   retained_frames=bound.retained_frames))
+    if not task.budget.allows(mapping, span):
         raise ValueError("context exceeds the task budget")
     return mapping
 
@@ -430,12 +435,12 @@ class GainRanker:
             best = np.where(gains.max(axis=-1) > 0, best, -1)
         return best
 
-    def project(self, task, reference, observed, *, allow_stop=True, bank=None, semantic=False):
-        """Execute the learned selector using a static reference and observed frames only."""
+    def project(self, task, reference, observed, *, allow_stop=True, bank=None, semantic=False, retained_frames=None):
+        """Select using the legal observed history and return only the requested physical coordinate suffix."""
         fields = ("atom_name", "chain_id", "residue_index", "residue_name", "element", "mass")
         if any(not np.array_equal(getattr(reference, name), getattr(observed, name)) for name in fields):
             raise ValueError("reference and observation must share atom order and identities")
-        bound = project_query(task, observed)
+        bound = project_query(task, observed, retained_frames=retained_frames)
         if task.budget.max_dim == 1:
             return bound.mapping, bound.values
         pool = propose_context(reference, bound, expanded=bank is not None)
@@ -446,9 +451,16 @@ class GainRanker:
         if not candidates:
             return bound.mapping, bound.values
         context = measure_context(observed, candidates)
-        static, full = context_features(task, reference, bound, candidates, bound.values, context, semantic=semantic)
+        target = bound.values
+        if bound.retained_frames < observed.n_frames:
+            earlier = replace(observed, xyz_nm=observed.xyz_nm[:-bound.retained_frames])
+            target = np.concatenate((bound.mapping.project(earlier), target))
+        static, full = context_features(task, reference, bound, candidates, target, context, semantic=semantic)
         features = static if static.shape[1] == len(self.coef) else full
         chosen = int(self.choose(features, allow_stop=allow_stop))
         if chosen < 0:
             return bound.mapping, bound.values
-        return context_mapping(task, bound, candidates[chosen]), np.column_stack((bound.values, context[:, chosen]))
+        values = np.column_stack((bound.values, context[-bound.retained_frames:, chosen]))
+        if retained_frames is not None:
+            values.flags.writeable = False
+        return context_mapping(task, bound, candidates[chosen]), values

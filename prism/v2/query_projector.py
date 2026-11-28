@@ -23,6 +23,11 @@ class QueryProjection:
     operand_atom_indices: tuple[tuple[int, ...], ...]
     binding_hash: str
     supplied_coordinate_scalars: int
+    observed_frames: int | None = None
+
+    @property
+    def retained_frames(self):
+        return len(self.values)
 
     @property
     def mapping_hash(self):
@@ -95,21 +100,27 @@ def _binding_hash(mapping, structure, operands):
     return sha256(json.dumps(payload, separators=(",", ":"), allow_nan=False).encode()).hexdigest()
 
 
-def project_query(task: TaskSpec, structure: Structure) -> QueryProjection:
-    """Project exactly one TaskSpec observable over the supplied observed frames.
+def project_query(task: TaskSpec, structure: Structure, *, retained_frames: int | None = None) -> QueryProjection:
+    """Project the observable onto the last retained frames of a legal observation.
 
     The caller is responsible for passing a legal observed prefix. Frame count
     and physical span are checked here. Stored projected history, Cartesian
     coordinate requirements, and the full coordinate array passed by the caller
-    are counted separately. This routine does not open trajectories.
+    are counted separately. Omitting retained_frames keeps all supplied frames.
+    The protocol limits the observed span, and the budget limits the retained span.
     """
     if structure.n_frames < 1 or structure.n_atoms < 1:
         raise ValueError("projection requires nonempty observed frames and topology")
     history_ns = (structure.n_frames - 1) * task.protocol.stride_ns
     if history_ns > task.protocol.observed_history_ns + 1e-12:
         raise ValueError("projected frames exceed the task observation window")
+    frames = structure.n_frames if retained_frames is None else retained_frames
+    if (isinstance(frames, (bool, np.bool_)) or not isinstance(frames, (int, np.integer))
+            or not 1 <= frames <= structure.n_frames):
+        raise ValueError("retained_frames must be an integer between one and the number of observed frames")
+    frames = int(frames)
     mapping = MappingSpec((Variable("target", task.observable),), schema=task.schema)
-    if not task.budget.allows(mapping, history_ns):
+    if not task.budget.allows(mapping, (frames - 1) * task.protocol.stride_ns):
         raise ValueError("projection exceeds the task budget")
 
     operands = tuple(_operand_supports(task.observable, structure))
@@ -117,14 +128,17 @@ def project_query(task: TaskSpec, structure: Structure) -> QueryProjection:
     if not atoms:
         raise ValueError("observable has no resolved atom support")
     binding = _binding_hash(mapping, structure, operands)
-    mapping = replace(mapping, provenance={"task_sha256": task.hash, "binding_sha256": binding,
-                                            "atom_indices": atoms, "operand_atom_indices": operands})
+    provenance = dict(task_sha256=task.hash, binding_sha256=binding, atom_indices=atoms, operand_atom_indices=operands)
+    if retained_frames is not None:
+        provenance.update(observed_frames=structure.n_frames, retained_frames=frames)
+    mapping = replace(mapping, provenance=provenance)
     with np.errstate(divide="ignore", invalid="ignore", over="ignore"):
         try:
-            values = mapping.project(structure)
+            selected = structure if frames == structure.n_frames else replace(structure, xyz_nm=structure.xyz_nm[-frames:])
+            values = mapping.project(selected)
         except ValueError as exc:
             raise ValueError(f"invalid or nonfinite observable geometry on the observed frames: {exc}") from exc
     if not np.isfinite(values).all():
         raise ValueError("observable produced nonfinite geometry on the observed frames")
     values.flags.writeable = False
-    return QueryProjection(mapping, values, atoms, operands, binding, structure.xyz_nm.size)
+    return QueryProjection(mapping, values, atoms, operands, binding, structure.xyz_nm.size, structure.n_frames)

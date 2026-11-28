@@ -110,8 +110,8 @@ class Budget:
     max_program_nodes: int = 32
 
     def __post_init__(self):
-        if self.max_dim < 1 or self.max_history_ns <= 0 or self.max_program_nodes < 1:
-            raise ValueError("budget fields must be positive")
+        if self.max_dim < 1 or self.max_history_ns < 0 or self.max_program_nodes < 1:
+            raise ValueError("dimension and program budgets must be positive and the history limit nonnegative")
 
     def allows(self, mapping: MappingSpec, history_ns: float) -> bool:
         return (mapping.dim <= self.max_dim
