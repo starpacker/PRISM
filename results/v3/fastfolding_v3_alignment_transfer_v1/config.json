@@ -1,0 +1,1971 @@
+{
+  "architecture": "Fixed direct T01 target plus one non-equivalent auxiliary from shared whole-chain bank using frozen singleton attention, pooled or blind rankers. Auxiliary selection is zero-refit use of a singleton ranker.",
+  "archived_control_storage": "An additional native-clock ATLAS VAR11 and both frozen volatility seeds use all eleven observed target samples. They are separately labeled as longer retained target history.",
+  "archived_scores": {
+    "path": "results/benchmark/fastfolding_t01_atlas_volatility_v1.raw.json.gz",
+    "sha256": "932e1d243653bcd8a6618774154bcc242993e6c9dcdc7bb07aa3c703b95df981"
+  },
+  "auxiliary_salt": 7323,
+  "bootstrap_seed": 261201,
+  "confirmation_test": "NOT_RUN",
+  "declared_windows": 48,
+  "draws": 32,
+  "dynamics_sources": [
+    {
+      "cluster": "ATLAS:1a62_A",
+      "pdb_sha256": "895e1b285104395d06bf19261632e8596bfc8faa8784c0208580454677725893",
+      "replica": 1,
+      "seq_hash": "0df3e4f4d4b698b4bd0a36850c5e2a3597670b6fb3e3d26b0a87e151abda9a7d",
+      "system": "1a62_A"
+    },
+    {
+      "cluster": "ATLAS:1ail_A",
+      "pdb_sha256": "e0b53d0c32144c63467387b6e17e5c761569717b7f480a8a5d54d46d0af4affe",
+      "replica": 1,
+      "seq_hash": "151429e00d80012dea492086244fde3a18877175d07a12dc0b3ce913f18d89f5",
+      "system": "1ail_A"
+    },
+    {
+      "cluster": "ATLAS:1b2s_E",
+      "pdb_sha256": "a3c803e91323f1aea81cae80faebfd2539469857bd791d1ff287c74a8eb1b035",
+      "replica": 1,
+      "seq_hash": "a014502804fd3538eb83e2984404e8dae6739cf05a2e774e1427b255076ced93",
+      "system": "1b2s_E"
+    },
+    {
+      "cluster": "ATLAS:1bxy_A",
+      "pdb_sha256": "2beefdd9e8a23d6f07abf0cb5b8a8640570789d9ae1b82a47710f6871601c942",
+      "replica": 1,
+      "seq_hash": "d8cbedf3ef2adc843d9e0f7c0c161efe24d6094a99ad9fa316383f7eebded20d",
+      "system": "1bxy_A"
+    },
+    {
+      "cluster": "ATLAS:1by2_A",
+      "pdb_sha256": "46fc4395c2d35abbc28baf788025da75b4973ecd76a47d84fb973d9de314b13e",
+      "replica": 1,
+      "seq_hash": "3a964ff8df32950f3e9f55d4e9a037eb87fb092a1fcb8059644c15a83ead0a9a",
+      "system": "1by2_A"
+    },
+    {
+      "cluster": "ATLAS:1ctf_A",
+      "pdb_sha256": "fa72232d6aeb913575715e4fa411b5951076eafb6bcc116c96d90c6d01eb1202",
+      "replica": 1,
+      "seq_hash": "068338b1883385d54fba253debf64270d25d45e2802add7af2c1430f95203dcb",
+      "system": "1ctf_A"
+    },
+    {
+      "cluster": "ATLAS:1fk5_A",
+      "pdb_sha256": "ef10ca3cf8dbdb39ebf4f7122045bce7377dfe00b676df0aa76770c6253e51db",
+      "replica": 1,
+      "seq_hash": "36dc9ce6bcb56036b40afbb94b7fda9ca6a7fcd2eafb3478e2c5715b5b682957",
+      "system": "1fk5_A"
+    },
+    {
+      "cluster": "ATLAS:1g2r_A",
+      "pdb_sha256": "869686399cfc93919986d9971927f8ab0fe6572c3846b7a5686fc6c19a7b3be1",
+      "replica": 1,
+      "seq_hash": "75ff2c049c7c1d3eb24648bc7ae6daac0a85f652a44eb8449f120c0cc551b4cd",
+      "system": "1g2r_A"
+    },
+    {
+      "cluster": "ATLAS:1upt_D",
+      "pdb_sha256": "dac56b0ef4fbc24b666661228337f4492b276704d420de9d9af80158b844e920",
+      "replica": 1,
+      "seq_hash": "d9ff7c7584506a5b2baf15b86845c00b198d465869008ede84927f280b95a487",
+      "system": "1upt_D"
+    },
+    {
+      "cluster": "ATLAS:1vr8_A",
+      "pdb_sha256": "7c789f36f95515a78331553ffda0ca74975c8378b8f7d81b5a53cb37d965b24c",
+      "replica": 1,
+      "seq_hash": "ae147c8af3763980bc2c6f22df860a118ac90e48b092568f52c9656c09aec229",
+      "system": "1vr8_A"
+    },
+    {
+      "cluster": "ATLAS:1y0n_A",
+      "pdb_sha256": "5777a389f49ffb0cd08291414c040c7c492a019959f826f6b1f7d228bed7edb8",
+      "replica": 1,
+      "seq_hash": "57cddb09d7c5a11e7b4556442f268589669a5574050212e1c71a08c51078d687",
+      "system": "1y0n_A"
+    },
+    {
+      "cluster": "ATLAS:2g7o_A",
+      "pdb_sha256": "840197c7a91b30c892249abbff3ffd0bc97b4121376d69831dac7901498b17c6",
+      "replica": 1,
+      "seq_hash": "ca87edd40c9a6152b38bca7f4f4d28098918de05a5145d97a59a3d9bc5bdaa95",
+      "system": "2g7o_A"
+    },
+    {
+      "cluster": "ATLAS:2i9x_A",
+      "pdb_sha256": "c8fd00ba8589033484a80a25ab878390128d498ec892ee326f7ed9c28d049b9b",
+      "replica": 1,
+      "seq_hash": "524a1fe5a4fe6e81a90543c4510759fa2f311d161bd02d2985b92c9dd65be15d",
+      "system": "2i9x_A"
+    },
+    {
+      "cluster": "ATLAS:2p6v_A",
+      "pdb_sha256": "1f929aa39892c3e61bc5b020cc747c6f4dec62ad80f4024a2ac331de7423e72a",
+      "replica": 1,
+      "seq_hash": "aa6079a9919245cd5bd682c86d1bb91fcd483a4aa96b22e52b2a6a0d154ab2e9",
+      "system": "2p6v_A"
+    },
+    {
+      "cluster": "ATLAS:2qhq_B",
+      "pdb_sha256": "9332edee74ec3cd18f3fb6ab027ec82553bba042e79095f7faf7b4576d4d4a02",
+      "replica": 1,
+      "seq_hash": "1f834cf74a6615e7f1d4d7776d27be37dee2dcfeb0229e90ee3dbd124d6f0d65",
+      "system": "2qhq_B"
+    },
+    {
+      "cluster": "ATLAS:2qsk_A",
+      "pdb_sha256": "4e74bb98d77766a5e2632892918e1fd49ddb893d54cb34bddfc8fda5afa56c13",
+      "replica": 1,
+      "seq_hash": "ef0e3bb89e4b84dd15a3ac0240869dc24509f81814bde38cb296c872e2712882",
+      "system": "2qsk_A"
+    },
+    {
+      "cluster": "ATLAS:2wzo_A",
+      "pdb_sha256": "d000ec22000a47c42a26171d9575bf52144ae78c29c5c4ce056609a34cc48672",
+      "replica": 1,
+      "seq_hash": "ec7c69e3e6eb9f9011bfba76091c8f358f1982bcf36a3fd3948652913c60a947",
+      "system": "2wzo_A"
+    },
+    {
+      "cluster": "ATLAS:2xdg_A",
+      "pdb_sha256": "3251d5923848b8d36be4941828b97b501629788917f668a0f1de7b75fa8d2c36",
+      "replica": 1,
+      "seq_hash": "bb63220a1a34e56472a764c4ebc9613d41a2d90d56580a47593277385f422df1",
+      "system": "2xdg_A"
+    },
+    {
+      "cluster": "ATLAS:2zfz_D",
+      "pdb_sha256": "86792e94cc07d24f011305092ab8613dbe49c3a437592c159b9907624025a35d",
+      "replica": 1,
+      "seq_hash": "76d6abd78757f3730e1aec1039b645da1d417dc5628c31e7a31958f25510a893",
+      "system": "2zfz_D"
+    },
+    {
+      "cluster": "ATLAS:3fn2_B",
+      "pdb_sha256": "1d5353cd73b1c60515e5bbc1aebdb5bd67d913b4717d8405c80c77876f9dbad9",
+      "replica": 1,
+      "seq_hash": "4978d8a0a1c9400be830fb20a31987c16e4be68d45cf2f1f5e7284aed0aca301",
+      "system": "3fn2_B"
+    },
+    {
+      "cluster": "ATLAS:3kde_C",
+      "pdb_sha256": "3baf8fbae8bb1f1ce186fa6846b566d647010781abfe80318a910dffb04eb762",
+      "replica": 1,
+      "seq_hash": "cab02dc730dfa4d30bb6bad666a0d279e9cf4a3207aaa76029b31d82dbc02fd6",
+      "system": "3kde_C"
+    },
+    {
+      "cluster": "ATLAS:3o0g_D",
+      "pdb_sha256": "288e4d8dad765e52289444244fe38649a7a90e954ae54e61d8311200f5f27aa6",
+      "replica": 1,
+      "seq_hash": "67bc03afb12c26b58794f6a14257080f18fc9da88c613b41e5fe8b8502001cc8",
+      "system": "3o0g_D"
+    },
+    {
+      "cluster": "ATLAS:3zfn_A",
+      "pdb_sha256": "5a82dda3a9fee90e151ba94f10ffa524764b151d8dc8a6d05cd461dbf5b5be2e",
+      "replica": 1,
+      "seq_hash": "9e24545155ab0ceb09f09ce94e091102e740af1670848028c03c72ee6d0170bf",
+      "system": "3zfn_A"
+    },
+    {
+      "cluster": "ATLAS:3zzo_A",
+      "pdb_sha256": "daf15e831cc452a3d9264666679af6114c23d0bbbd44ae0a4303d86d9615255a",
+      "replica": 1,
+      "seq_hash": "7f89e855e1d3416823cae9fcd4368f3ccc2ee1991d3894a4f592cfe6de133c6b",
+      "system": "3zzo_A"
+    },
+    {
+      "cluster": "ATLAS:4jmu_A",
+      "pdb_sha256": "b277e29b78f293430cc1ef0c6d93f01f129be40a5e39231fb68237b672a292e3",
+      "replica": 1,
+      "seq_hash": "acb5f2e681bceef272e1041268116a2b65c55a0080fb21c5791545c3d01f6368",
+      "system": "4jmu_A"
+    },
+    {
+      "cluster": "ATLAS:4qb0_A",
+      "pdb_sha256": "7a8f9a03063fc0327919ab09d513bef46c0fca9e13e4b185e99415094d95e898",
+      "replica": 1,
+      "seq_hash": "6843896743297a1d992b911462a6269b1dfbea5688186d3cbf2e1cbe08a53c58",
+      "system": "4qb0_A"
+    },
+    {
+      "cluster": "ATLAS:5dje_B",
+      "pdb_sha256": "05fab91af75ef3ebf1f7d689eebd4c88f3f4154119ebc09d2debf40e1aec2fba",
+      "replica": 1,
+      "seq_hash": "93f6eeecc2662994c568569db8488b8106b7ad35448e95e9cf2b40aaf856f131",
+      "system": "5dje_B"
+    },
+    {
+      "cluster": "ATLAS:6cka_B",
+      "pdb_sha256": "11820e7c896ec0c01bb6b4626831e116498600127e0579cd33b663239a1d2a4d",
+      "replica": 1,
+      "seq_hash": "999c036686a4b17072f89752b0b9e41f2d0dda7354608ef4ed91645b493cfb77",
+      "system": "6cka_B"
+    },
+    {
+      "cluster": "ATLAS:6fub_B",
+      "pdb_sha256": "48120ff544c0f7ca0e28a1abf34a8954cf6c71a59195ca75613495e2c76dfd9f",
+      "replica": 1,
+      "seq_hash": "5ed580384d69e4afe7be88779dff17f2f0b243aea43eab7736177097fddcc367",
+      "system": "6fub_B"
+    },
+    {
+      "cluster": "ATLAS:7bwf_B",
+      "pdb_sha256": "9bb81e9170242eb74778c449f3790b8e125be7ae8f3729e644e7e6866eee5bb5",
+      "replica": 1,
+      "seq_hash": "149155f6f5c2304d27f08d202efa4d40f834cea07a21ff5343d634cc467bc5df",
+      "system": "7bwf_B"
+    }
+  ],
+  "files": {
+    "/liuyutian/PRISM/scripts/v2_benchmark_fastfolding_transfer.py": "03989b33a5c0f12d42a6c0e590ff03e1702a8422f61550964031f77aef0496d4",
+    "/liuyutian/PRISM/scripts/v2_transfer_neural_fastfolding.py": "d5dbd1463775851b74ce7f89c2fb87969215b7048d7a816b3fb9ef4d69e1f4d2",
+    "/liuyutian/PRISM/scripts/v3_atlas_alignment.py": "d48646cd3d8541b00928ac43ba58cd8dbffb929ffe82b25ccf69a6910bf6df4b",
+    "/liuyutian/PRISM/scripts/v3_fastfolding_alignment_transfer.py": "a4334308b0f5f1029c2ad1836c47546f15c61fd8a0ca5f730ed0c3337965ad28",
+    "data/splits/global_canonical.json": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+    "prism/v2/benchmark_scores.py": "ab802a0cdf2ec25fc00443481f7141bd4f733345e8455de3e0588e71f20d62c2",
+    "prism/v2/fastfolding_audit.py": "20ccb37a81760ef717e5ee43942cbddd3c2be4ae30285d3fe6672966b9b1e721",
+    "prism/v2/fastfolding_clock_link.py": "faad568721ac9b63784535137e1772012fe3491899d867eebc0f63c1986c34fe",
+    "prism/v2/relational_dynamics.py": "78d374c36978ec9b3ba69031772de1b2763db9a336afad97ff70c3489b594fbb",
+    "results/benchmark/atlas_relational_dynamics_v1/config.json": "7b3042970c50a5d7badad300bfd14e1de9be57bfeacabc2d1fa786316a50f051",
+    "results/benchmark/atlas_relational_dynamics_v1/seed_20261231.json": "591b898ea01bdc3c712619ba82b26b6a06989f7684d21fc74e1482157a5940cd",
+    "results/benchmark/atlas_relational_dynamics_v1/seed_20270101.json": "3e8d1fccab9b3a171989a4aade05b69408db17b3ad7013c74f7ddf78ea75f876",
+    "results/benchmark/atlas_relational_dynamics_v1/seed_20270102.json": "7f75d349475d0d0a72867c9cb2f7a617d8c60f0327f5f465d9fd696e6cfc1ed8",
+    "results/benchmark/fastfolding_neural_distance_v1/config.json": "44b5f190b3f13d863824e1b940e55b2d1fca1d6e979ac768d5fe6bf8bfc7402a",
+    "results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.json": "34d94cb0d7ce7b4cf2bdc167bcd894789b8eea60620fd5f0c32a6d6dc7f06382",
+    "results/benchmark/task_coverage_atlas_t02_t04_v2_config.json": "b4f4df9e085c23384f1406dc7136c234b9c16ccae546408b8f5dfaee7722c410",
+    "results/v3/atlas_v3_alignment_v1/attention.pt": "f39e535d3be889c47b53769121686d44c8519c5e7c878ac529dbca8f001c96df",
+    "results/v3/atlas_v3_alignment_v1/blind.pt": "ea1afc76fae0ce95e9ffbfe1b9b2d9a9ac9afa0be711f0bd0cacf73eef15c8ef",
+    "results/v3/atlas_v3_alignment_v1/config.json": "3be0b74dd628c2c1cf82a4f1542212c8c5379dbd31a0b28f2960d791d229aef3",
+    "results/v3/atlas_v3_alignment_v1/fit.json": "05b8be587f9240b3c508944c24518c3b6b9fd940c1635ee9f749ffea0faa148b",
+    "results/v3/atlas_v3_alignment_v1/pooled.pt": "92780176ee00ffb8230f512592d6feec257455c7262378b603f9b211051c5d4b"
+  },
+  "gated_truth": {
+    "path": "results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.truth.json",
+    "sha256": "d05e430d65e5866ae92b00d5a802cbfebf7e63b6e7a36a10d771dfb8bae440f0"
+  },
+  "git_head": "f402053634863db6a6d1cdb93fb1efde92c69449",
+  "innovation_seeds": [
+    20261128,
+    20261129,
+    20261130
+  ],
+  "innovations": "Three original native innovation seeds paired one-to-one with all three frozen ATLAS relational kernel checkpoints. Common target innovations across arms via the existing 0.2->0.1 bridging transform. Auxiliary innovations use a separate salt.",
+  "input": "Eleven real native 0.2 ns prefix frames read with clock sidecars. Zero-order hold on the internal 0.1 ns grid while initializing retained scalar histories only.",
+  "internal_stride_ns": 0.1,
+  "models": [
+    "results/benchmark/atlas_relational_dynamics_v1/seed_20261231.json",
+    "results/benchmark/atlas_relational_dynamics_v1/seed_20270101.json",
+    "results/benchmark/atlas_relational_dynamics_v1/seed_20270102.json"
+  ],
+  "native_history_frames": 11,
+  "native_horizon_frames": 80,
+  "native_horizon_ns": 16,
+  "native_observation_ns": 2,
+  "native_readout": "Advance 160 x 0.1 ns internal free steps; read generated target at steps 2,4,...,160 for original native T01 time-mean empirical CRPS in nm.",
+  "native_stride_ns": 0.2,
+  "permitted_prefix": {
+    "path": "results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.prefix.json",
+    "sha256": "c4da7252f341d6e742ff3aa545820fa9120ec9eb95cd6c33a02857ae777cb398"
+  },
+  "primary": "Mean native time-mean empirical CRPS across the three draw batches, then instances within source, sources within protein, proteins equally. Report per-protein paired differences; no inference from treating windows as independent.",
+  "protocol": {
+    "path": "results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.config.json",
+    "sha256": "15163b2079d7d0e11b19049d60a1ff4de3426d31f84c2a1e5d7f02232155c126"
+  },
+  "registered_windows": [
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/49048",
+      "failures": [],
+      "first_frame": 49038,
+      "first_time_ps": 9807800,
+      "last_frame": 49128,
+      "last_time_ps": 9825800,
+      "max_ca_pair_distance_error_angstrom": 0.0021675670603098496,
+      "origin_frame": 49048,
+      "origin_time_ps": 9809800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein",
+      "sidecar_alias_counts": {
+        "BBA_325K_102ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "dbb266fcbd0c749bd5987b4451529564cdf2d7da1f14b2a3e7473f9e74093b99"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/73373",
+      "failures": [],
+      "first_frame": 73363,
+      "first_time_ps": 14672800,
+      "last_frame": 73453,
+      "last_time_ps": 14690800,
+      "max_ca_pair_distance_error_angstrom": 0.002166167577774658,
+      "origin_frame": 73373,
+      "origin_time_ps": 14674800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein",
+      "sidecar_alias_counts": {
+        "BBA_325K_102ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "793b9a69e07eedd561f8b4d6f0b32ed6b0da1c6d5055337b502e5171b425832d"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/97698",
+      "failures": [],
+      "first_frame": 97688,
+      "first_time_ps": 19537800,
+      "last_frame": 97778,
+      "last_time_ps": 19555800,
+      "max_ca_pair_distance_error_angstrom": 0.002168153118400795,
+      "origin_frame": 97698,
+      "origin_time_ps": 19539800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein",
+      "sidecar_alias_counts": {
+        "BBA_325K_102ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "25a0a56054064a79367a44a4d9bc388ebb3ecfa9a0750a9fdd54758dc4fb403a"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/122023",
+      "failures": [],
+      "first_frame": 122013,
+      "first_time_ps": 24402800,
+      "last_frame": 122103,
+      "last_time_ps": 24420800,
+      "max_ca_pair_distance_error_angstrom": 0.0023737375672503447,
+      "origin_frame": 122023,
+      "origin_time_ps": 24404800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein",
+      "sidecar_alias_counts": {
+        "BBA_325K_102ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "3177296e0b622d86172e569e8b4c5168c95482a9f2a0e0ce316bd12cc742a6e4"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/146348",
+      "failures": [],
+      "first_frame": 146338,
+      "first_time_ps": 29267800,
+      "last_frame": 146428,
+      "last_time_ps": 29285800,
+      "max_ca_pair_distance_error_angstrom": 0.00204438331994794,
+      "origin_frame": 146348,
+      "origin_time_ps": 29269800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein",
+      "sidecar_alias_counts": {
+        "BBA_325K_102ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "048114226ed0d8f59f8dfc2c86ebbd1a01bd0514ca616647c6bc9e35e2f07804"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/170673",
+      "failures": [],
+      "first_frame": 170663,
+      "first_time_ps": 34132800,
+      "last_frame": 170753,
+      "last_time_ps": 34150800,
+      "max_ca_pair_distance_error_angstrom": 0.0021111457026208313,
+      "origin_frame": 170673,
+      "origin_time_ps": 34134800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein",
+      "sidecar_alias_counts": {
+        "BBA_325K_102ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "b161f6486b5e0fea5a4f76967975d12fbc8c41ec42096a86a79483aa1f16ca63"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/194998",
+      "failures": [],
+      "first_frame": 194988,
+      "first_time_ps": 38997800,
+      "last_frame": 195078,
+      "last_time_ps": 39015800,
+      "max_ca_pair_distance_error_angstrom": 0.002192872979259519,
+      "origin_frame": 194998,
+      "origin_time_ps": 38999800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein",
+      "sidecar_alias_counts": {
+        "BBA_325K_102ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "63a468c980cd4da67944b11784321f29ca3a728a34fda6c01e7a8f90b0d524f8"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/219323",
+      "failures": [],
+      "first_frame": 219313,
+      "first_time_ps": 43862800,
+      "last_frame": 219403,
+      "last_time_ps": 43880800,
+      "max_ca_pair_distance_error_angstrom": 0.0021555113394651215,
+      "origin_frame": 219323,
+      "origin_time_ps": 43864800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein",
+      "sidecar_alias_counts": {
+        "BBA_325K_102ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "d3a38b90a313fedf4266a6aeb849ea8be168394c0ccfe51e07d4f9a0029ecc80"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/243648",
+      "failures": [],
+      "first_frame": 243638,
+      "first_time_ps": 48727800,
+      "last_frame": 243728,
+      "last_time_ps": 48745800,
+      "max_ca_pair_distance_error_angstrom": 0.0023520947133808257,
+      "origin_frame": 243648,
+      "origin_time_ps": 48729800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein",
+      "sidecar_alias_counts": {
+        "BBA_325K_102ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "9e138844e003dafcbd22ad8c88f4029026fa0e4e0e2a23e02673f1b72fa641ee"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/267973",
+      "failures": [],
+      "first_frame": 267963,
+      "first_time_ps": 53592800,
+      "last_frame": 268053,
+      "last_time_ps": 53610800,
+      "max_ca_pair_distance_error_angstrom": 0.002166439609002424,
+      "origin_frame": 267973,
+      "origin_time_ps": 53594800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein",
+      "sidecar_alias_counts": {
+        "BBA_325K_102ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "fd40a40e0fa9f7ab0310c7042c6c5c54eac49b88eac70692c9f25bd83d1e728e"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/292298",
+      "failures": [],
+      "first_frame": 292288,
+      "first_time_ps": 58457800,
+      "last_frame": 292378,
+      "last_time_ps": 58475800,
+      "max_ca_pair_distance_error_angstrom": 0.0024149365719559057,
+      "origin_frame": 292298,
+      "origin_time_ps": 58459800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein",
+      "sidecar_alias_counts": {
+        "BBA_325K_102ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "e83d9ed381cffde20af7526408c60df7bf9e803c9ba7f29be4ea7720d5914525"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/316623",
+      "failures": [],
+      "first_frame": 316613,
+      "first_time_ps": 63322800,
+      "last_frame": 316703,
+      "last_time_ps": 63340800,
+      "max_ca_pair_distance_error_angstrom": 0.0022090178503013647,
+      "origin_frame": 316623,
+      "origin_time_ps": 63324800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein",
+      "sidecar_alias_counts": {
+        "BBA_325K_102ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "fd2455e3d3760858a33ba4de96dcbdeb49b4017f0ec577eae9394b2fb985c603"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/53895",
+      "failures": [],
+      "first_frame": 53885,
+      "first_time_ps": 10777200,
+      "last_frame": 53975,
+      "last_time_ps": 10795200,
+      "max_ca_pair_distance_error_angstrom": 0.0024172045604142767,
+      "origin_frame": 53895,
+      "origin_time_ps": 10779200,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_129ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "6109e088e1d7e44f879cd6320490a9465e7c01a741b03ceac2e4748b8e54861f"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/83068",
+      "failures": [],
+      "first_frame": 83058,
+      "first_time_ps": 16611800,
+      "last_frame": 83148,
+      "last_time_ps": 16629800,
+      "max_ca_pair_distance_error_angstrom": 0.0021973927072753696,
+      "origin_frame": 83068,
+      "origin_time_ps": 16613800,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_129ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "19169389fa07c0b0f856dfd5e14ab6e84d2546516f66e7ace3f2c0fb8222bcbc"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/112241",
+      "failures": [],
+      "first_frame": 112231,
+      "first_time_ps": 22446400,
+      "last_frame": 112321,
+      "last_time_ps": 22464400,
+      "max_ca_pair_distance_error_angstrom": 0.002153786892778342,
+      "origin_frame": 112241,
+      "origin_time_ps": 22448400,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_129ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "55d10396375149d7d1da62e713a02c2519794fa56e342dfe276fc997c36dd11a"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/141414",
+      "failures": [],
+      "first_frame": 141404,
+      "first_time_ps": 28281000,
+      "last_frame": 141494,
+      "last_time_ps": 28299000,
+      "max_ca_pair_distance_error_angstrom": 0.0022432463867563257,
+      "origin_frame": 141414,
+      "origin_time_ps": 28283000,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_129ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "e91f2cdcf33005f2eda2fcb94389f41fad05eac7c32d96c8422cd11236b90ca3"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/170586",
+      "failures": [],
+      "first_frame": 170576,
+      "first_time_ps": 34115400,
+      "last_frame": 170666,
+      "last_time_ps": 34133400,
+      "max_ca_pair_distance_error_angstrom": 0.002200036569304231,
+      "origin_frame": 170586,
+      "origin_time_ps": 34117400,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_129ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "46f6dabc9484b9ee8f96ab6023abf4861ee1825e6a51c9854552c56e9e8640f0"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/199759",
+      "failures": [],
+      "first_frame": 199749,
+      "first_time_ps": 39950000,
+      "last_frame": 199839,
+      "last_time_ps": 39968000,
+      "max_ca_pair_distance_error_angstrom": 0.0023273414247242385,
+      "origin_frame": 199759,
+      "origin_time_ps": 39952000,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_129ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "1ea1b42978f5f4e2a1c7719db8b4a2e3c58875b282e592af9734a89aa46676ca"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/228932",
+      "failures": [],
+      "first_frame": 228922,
+      "first_time_ps": 45784600,
+      "last_frame": 229012,
+      "last_time_ps": 45802600,
+      "max_ca_pair_distance_error_angstrom": 0.002139164216780287,
+      "origin_frame": 228932,
+      "origin_time_ps": 45786600,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_129ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "4a1ea0d367aee9e07ef6ef77950b843a6dd7874ab8de2183847a7e15075141ca"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/258105",
+      "failures": [],
+      "first_frame": 258095,
+      "first_time_ps": 51619200,
+      "last_frame": 258185,
+      "last_time_ps": 51637200,
+      "max_ca_pair_distance_error_angstrom": 0.002219984677584108,
+      "origin_frame": 258105,
+      "origin_time_ps": 51621200,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_129ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "e06f53e5e1a9e703b98e7a60f5b537e8e2f4b93d4aea6d91eeac165b134b570b"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/287277",
+      "failures": [],
+      "first_frame": 287267,
+      "first_time_ps": 57453600,
+      "last_frame": 287357,
+      "last_time_ps": 57471600,
+      "max_ca_pair_distance_error_angstrom": 0.002204275142730694,
+      "origin_frame": 287277,
+      "origin_time_ps": 57455600,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_129ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "e87cfaaa0a751ad5654553c6d23bd966650f705e70e1972e9cdaf1eb2f321db2"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/316450",
+      "failures": [],
+      "first_frame": 316440,
+      "first_time_ps": 63288200,
+      "last_frame": 316530,
+      "last_time_ps": 63306200,
+      "max_ca_pair_distance_error_angstrom": 0.002204612202682199,
+      "origin_frame": 316450,
+      "origin_time_ps": 63290200,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_129ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "7f9b89b43edd4ec95dad74f358efee678b5e17010cbde8fc20d7c4d36ff7e417"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/345623",
+      "failures": [],
+      "first_frame": 345613,
+      "first_time_ps": 69122800,
+      "last_frame": 345703,
+      "last_time_ps": 69140800,
+      "max_ca_pair_distance_error_angstrom": 0.0023214295469440316,
+      "origin_frame": 345623,
+      "origin_time_ps": 69124800,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_129ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "d0238537ff298e8dff72f18a45fb4a90cc8c5bf7469137c6f67636f89ecd40ac"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/374796",
+      "failures": [],
+      "first_frame": 374786,
+      "first_time_ps": 74957400,
+      "last_frame": 374876,
+      "last_time_ps": 74975400,
+      "max_ca_pair_distance_error_angstrom": 0.002202057225959564,
+      "origin_frame": 374796,
+      "origin_time_ps": 74959400,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_129ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "4cf7e6adecf335632362f087f5aa7eb481494109b2a127388789b4de64da7033"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/127281",
+      "failures": [],
+      "first_frame": 127271,
+      "first_time_ps": 25454400,
+      "last_frame": 127361,
+      "last_time_ps": 25472400,
+      "max_ca_pair_distance_error_angstrom": 0.00221356923951177,
+      "origin_frame": 127281,
+      "origin_time_ps": 25456400,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-1-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_198ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "9d49c92b6dce084e5aab4b531c38b9190a2e40d3ab82e31aebd84d2d96935ad3"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/193266",
+      "failures": [],
+      "first_frame": 193256,
+      "first_time_ps": 38651400,
+      "last_frame": 193346,
+      "last_time_ps": 38669400,
+      "max_ca_pair_distance_error_angstrom": 0.0022380197865423668,
+      "origin_frame": 193266,
+      "origin_time_ps": 38653400,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-1-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_198ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "d0af58d3706f00dc2a85f92ef1232e8ff0f9318f95144367fe3fdd144997ba9a"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/391220",
+      "failures": [],
+      "first_frame": 391210,
+      "first_time_ps": 78242200,
+      "last_frame": 391300,
+      "last_time_ps": 78260200,
+      "max_ca_pair_distance_error_angstrom": 0.0022367057049716976,
+      "origin_frame": 391220,
+      "origin_time_ps": 78244200,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-1-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_198ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "4b18b1ca038a21abb1f08d054375280cbb1247e007310439c88ef2101d7f5dec"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/457205",
+      "failures": [],
+      "first_frame": 457195,
+      "first_time_ps": 91439200,
+      "last_frame": 457285,
+      "last_time_ps": 91457200,
+      "max_ca_pair_distance_error_angstrom": 0.002302277801662811,
+      "origin_frame": 457205,
+      "origin_time_ps": 91441200,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-1-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_198ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "d95a1043d85bafd679b57508bffbb52fb27ca15ebb50d3a2382aa76ee35f88f1"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/589175",
+      "failures": [],
+      "first_frame": 589165,
+      "first_time_ps": 117833200,
+      "last_frame": 589255,
+      "last_time_ps": 117851200,
+      "max_ca_pair_distance_error_angstrom": 0.002329989810093469,
+      "origin_frame": 589175,
+      "origin_time_ps": 117835200,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-1-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_198ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "d431b9822b69d83580350d3de71f0356a55eff638f164b88ffe4bef54ede9f3f"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/853114",
+      "failures": [],
+      "first_frame": 853104,
+      "first_time_ps": 170621000,
+      "last_frame": 853194,
+      "last_time_ps": 170639000,
+      "max_ca_pair_distance_error_angstrom": 0.002199449848465207,
+      "origin_frame": 853114,
+      "origin_time_ps": 170623000,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-1-protein",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_198ms": 91
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "5deeea50e06fdbed761afdec498a0f6c712611248c93c2e64be01f57fc7b4162"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/48863",
+      "failures": [],
+      "first_frame": 48853,
+      "first_time_ps": 9770800,
+      "last_frame": 48943,
+      "last_time_ps": 9788800,
+      "max_ca_pair_distance_error_angstrom": 0.0022023835037066064,
+      "origin_frame": 48863,
+      "origin_time_ps": 9772800,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein",
+      "sidecar_alias_counts": {
+        "chignolin": 80,
+        "chignolin_340K_106ms": 11
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "5481402211eae86c245db398a0d839e83303c1733ccc1d364a9fc30eaea84eaa"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/80517",
+      "failures": [],
+      "first_frame": 80507,
+      "first_time_ps": 16101600,
+      "last_frame": 80597,
+      "last_time_ps": 16119600,
+      "max_ca_pair_distance_error_angstrom": 0.0020068010265266167,
+      "origin_frame": 80517,
+      "origin_time_ps": 16103600,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein",
+      "sidecar_alias_counts": {
+        "chignolin": 84,
+        "chignolin_340K_106ms": 7
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "dac2a8e333644eb8710deb52680b7ba39bea3340fe03483d24f38bbb8d996134"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/112171",
+      "failures": [],
+      "first_frame": 112161,
+      "first_time_ps": 22432400,
+      "last_frame": 112251,
+      "last_time_ps": 22450400,
+      "max_ca_pair_distance_error_angstrom": 0.002025973220691313,
+      "origin_frame": 112171,
+      "origin_time_ps": 22434400,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein",
+      "sidecar_alias_counts": {
+        "chignolin": 88,
+        "chignolin_340K_106ms": 3
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "04d9f9ca141a333ecc2104beafc16ecb2eb000fbb245601accf3e967d0a71de3"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/143824",
+      "failures": [],
+      "first_frame": 143814,
+      "first_time_ps": 28763000,
+      "last_frame": 143904,
+      "last_time_ps": 28781000,
+      "max_ca_pair_distance_error_angstrom": 0.001968483830919965,
+      "origin_frame": 143824,
+      "origin_time_ps": 28765000,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein",
+      "sidecar_alias_counts": {
+        "chignolin": 85,
+        "chignolin_340K_106ms": 6
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "a5952c76993e1172bd3f573096c30be7b90b4904b0f17de241ba44028297a21d"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/175478",
+      "failures": [],
+      "first_frame": 175468,
+      "first_time_ps": 35093800,
+      "last_frame": 175558,
+      "last_time_ps": 35111800,
+      "max_ca_pair_distance_error_angstrom": 0.0019408204694331133,
+      "origin_frame": 175478,
+      "origin_time_ps": 35095800,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein",
+      "sidecar_alias_counts": {
+        "chignolin": 88,
+        "chignolin_340K_106ms": 3
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "067c30f4b4fa7279400e75ff9408e4d6868ce73ad335abfcf71b7ee3d2bf7b61"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/207132",
+      "failures": [],
+      "first_frame": 207122,
+      "first_time_ps": 41424600,
+      "last_frame": 207212,
+      "last_time_ps": 41442600,
+      "max_ca_pair_distance_error_angstrom": 0.0018670315336848375,
+      "origin_frame": 207132,
+      "origin_time_ps": 41426600,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein",
+      "sidecar_alias_counts": {
+        "chignolin": 84,
+        "chignolin_340K_106ms": 7
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "acecd2eae613adab2aae08ba176e8abc6cc31f0ea04c0a1705bd6ad65dbec29a"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/238785",
+      "failures": [],
+      "first_frame": 238775,
+      "first_time_ps": 47755200,
+      "last_frame": 238865,
+      "last_time_ps": 47773200,
+      "max_ca_pair_distance_error_angstrom": 0.002080682519237431,
+      "origin_frame": 238785,
+      "origin_time_ps": 47757200,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein",
+      "sidecar_alias_counts": {
+        "chignolin": 79,
+        "chignolin_340K_106ms": 12
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "2c679e5dc2cac46d0f2d760372ee0304e69b9f396e3c6f3c9cf66a449b699965"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/270439",
+      "failures": [],
+      "first_frame": 270429,
+      "first_time_ps": 54086000,
+      "last_frame": 270519,
+      "last_time_ps": 54104000,
+      "max_ca_pair_distance_error_angstrom": 0.0022549256736805745,
+      "origin_frame": 270439,
+      "origin_time_ps": 54088000,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein",
+      "sidecar_alias_counts": {
+        "chignolin": 86,
+        "chignolin_340K_106ms": 5
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "e3a54b90ec3524c4ce6859570a28663c7eedfa0b9f37746765c1eb4e0ef8f859"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/302093",
+      "failures": [],
+      "first_frame": 302083,
+      "first_time_ps": 60416800,
+      "last_frame": 302173,
+      "last_time_ps": 60434800,
+      "max_ca_pair_distance_error_angstrom": 0.0019248959841355884,
+      "origin_frame": 302093,
+      "origin_time_ps": 60418800,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein",
+      "sidecar_alias_counts": {
+        "chignolin": 83,
+        "chignolin_340K_106ms": 8
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "032ff1e057d7301e14255bd31cf492d4314d7e6a227d2dec1bcad42b9a2ac252"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/333746",
+      "failures": [],
+      "first_frame": 333736,
+      "first_time_ps": 66747400,
+      "last_frame": 333826,
+      "last_time_ps": 66765400,
+      "max_ca_pair_distance_error_angstrom": 0.002093663418207825,
+      "origin_frame": 333746,
+      "origin_time_ps": 66749400,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein",
+      "sidecar_alias_counts": {
+        "chignolin": 78,
+        "chignolin_340K_106ms": 13
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "3179782567edaf1a5ad59b3622458e4e7b99c49aac68bbcb536fd80328b66c39"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/365400",
+      "failures": [],
+      "first_frame": 365390,
+      "first_time_ps": 73078200,
+      "last_frame": 365480,
+      "last_time_ps": 73096200,
+      "max_ca_pair_distance_error_angstrom": 0.0020239321981012637,
+      "origin_frame": 365400,
+      "origin_time_ps": 73080200,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein",
+      "sidecar_alias_counts": {
+        "chignolin": 88,
+        "chignolin_340K_106ms": 3
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "ed95eef452775443facb7894103131eedb8fb360e5be9282b5344838faef52da"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/397054",
+      "failures": [],
+      "first_frame": 397044,
+      "first_time_ps": 79409000,
+      "last_frame": 397134,
+      "last_time_ps": 79427000,
+      "max_ca_pair_distance_error_angstrom": 0.0020644599049095547,
+      "origin_frame": 397054,
+      "origin_time_ps": 79411000,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein",
+      "sidecar_alias_counts": {
+        "chignolin": 87,
+        "chignolin_340K_106ms": 4
+      },
+      "status": "ready_for_development",
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "af96c3e8c114c45c005fadb603fdbf8166f23a57527c4e23ebc18864b0fb63e3"
+    }
+  ],
+  "schema": "fastfolding-v3-alignment-transfer-v1",
+  "selector_sources": [
+    {
+      "cluster": "ATLAS:1a62_A",
+      "pdb_sha256": "895e1b285104395d06bf19261632e8596bfc8faa8784c0208580454677725893",
+      "replica": 1,
+      "seq_hash": "0df3e4f4d4b698b4bd0a36850c5e2a3597670b6fb3e3d26b0a87e151abda9a7d",
+      "system": "1a62_A"
+    },
+    {
+      "cluster": "ATLAS:1ail_A",
+      "pdb_sha256": "e0b53d0c32144c63467387b6e17e5c761569717b7f480a8a5d54d46d0af4affe",
+      "replica": 1,
+      "seq_hash": "151429e00d80012dea492086244fde3a18877175d07a12dc0b3ce913f18d89f5",
+      "system": "1ail_A"
+    },
+    {
+      "cluster": "ATLAS:1b2s_E",
+      "pdb_sha256": "a3c803e91323f1aea81cae80faebfd2539469857bd791d1ff287c74a8eb1b035",
+      "replica": 1,
+      "seq_hash": "a014502804fd3538eb83e2984404e8dae6739cf05a2e774e1427b255076ced93",
+      "system": "1b2s_E"
+    },
+    {
+      "cluster": "ATLAS:1bxy_A",
+      "pdb_sha256": "2beefdd9e8a23d6f07abf0cb5b8a8640570789d9ae1b82a47710f6871601c942",
+      "replica": 1,
+      "seq_hash": "d8cbedf3ef2adc843d9e0f7c0c161efe24d6094a99ad9fa316383f7eebded20d",
+      "system": "1bxy_A"
+    },
+    {
+      "cluster": "ATLAS:1by2_A",
+      "pdb_sha256": "46fc4395c2d35abbc28baf788025da75b4973ecd76a47d84fb973d9de314b13e",
+      "replica": 1,
+      "seq_hash": "3a964ff8df32950f3e9f55d4e9a037eb87fb092a1fcb8059644c15a83ead0a9a",
+      "system": "1by2_A"
+    },
+    {
+      "cluster": "ATLAS:1ctf_A",
+      "pdb_sha256": "fa72232d6aeb913575715e4fa411b5951076eafb6bcc116c96d90c6d01eb1202",
+      "replica": 1,
+      "seq_hash": "068338b1883385d54fba253debf64270d25d45e2802add7af2c1430f95203dcb",
+      "system": "1ctf_A"
+    },
+    {
+      "cluster": "ATLAS:2xdg_A",
+      "pdb_sha256": "3251d5923848b8d36be4941828b97b501629788917f668a0f1de7b75fa8d2c36",
+      "replica": 1,
+      "seq_hash": "bb63220a1a34e56472a764c4ebc9613d41a2d90d56580a47593277385f422df1",
+      "system": "2xdg_A"
+    },
+    {
+      "cluster": "ATLAS:2p6v_A",
+      "pdb_sha256": "1f929aa39892c3e61bc5b020cc747c6f4dec62ad80f4024a2ac331de7423e72a",
+      "replica": 1,
+      "seq_hash": "aa6079a9919245cd5bd682c86d1bb91fcd483a4aa96b22e52b2a6a0d154ab2e9",
+      "system": "2p6v_A"
+    },
+    {
+      "cluster": "ATLAS:2qhq_B",
+      "pdb_sha256": "9332edee74ec3cd18f3fb6ab027ec82553bba042e79095f7faf7b4576d4d4a02",
+      "replica": 1,
+      "seq_hash": "1f834cf74a6615e7f1d4d7776d27be37dee2dcfeb0229e90ee3dbd124d6f0d65",
+      "system": "2qhq_B"
+    },
+    {
+      "cluster": "ATLAS:2wzo_A",
+      "pdb_sha256": "d000ec22000a47c42a26171d9575bf52144ae78c29c5c4ce056609a34cc48672",
+      "replica": 1,
+      "seq_hash": "ec7c69e3e6eb9f9011bfba76091c8f358f1982bcf36a3fd3948652913c60a947",
+      "system": "2wzo_A"
+    },
+    {
+      "cluster": "ATLAS:2g7o_A",
+      "pdb_sha256": "840197c7a91b30c892249abbff3ffd0bc97b4121376d69831dac7901498b17c6",
+      "replica": 1,
+      "seq_hash": "ca87edd40c9a6152b38bca7f4f4d28098918de05a5145d97a59a3d9bc5bdaa95",
+      "system": "2g7o_A"
+    },
+    {
+      "cluster": "ATLAS:3zfn_A",
+      "pdb_sha256": "5a82dda3a9fee90e151ba94f10ffa524764b151d8dc8a6d05cd461dbf5b5be2e",
+      "replica": 1,
+      "seq_hash": "9e24545155ab0ceb09f09ce94e091102e740af1670848028c03c72ee6d0170bf",
+      "system": "3zfn_A"
+    },
+    {
+      "cluster": "ATLAS:3kde_C",
+      "pdb_sha256": "3baf8fbae8bb1f1ce186fa6846b566d647010781abfe80318a910dffb04eb762",
+      "replica": 1,
+      "seq_hash": "cab02dc730dfa4d30bb6bad666a0d279e9cf4a3207aaa76029b31d82dbc02fd6",
+      "system": "3kde_C"
+    },
+    {
+      "cluster": "ATLAS:4qb0_A",
+      "pdb_sha256": "7a8f9a03063fc0327919ab09d513bef46c0fca9e13e4b185e99415094d95e898",
+      "replica": 1,
+      "seq_hash": "6843896743297a1d992b911462a6269b1dfbea5688186d3cbf2e1cbe08a53c58",
+      "system": "4qb0_A"
+    },
+    {
+      "cluster": "ATLAS:1fk5_A",
+      "pdb_sha256": "ef10ca3cf8dbdb39ebf4f7122045bce7377dfe00b676df0aa76770c6253e51db",
+      "replica": 1,
+      "seq_hash": "36dc9ce6bcb56036b40afbb94b7fda9ca6a7fcd2eafb3478e2c5715b5b682957",
+      "system": "1fk5_A"
+    },
+    {
+      "cluster": "ATLAS:1upt_D",
+      "pdb_sha256": "dac56b0ef4fbc24b666661228337f4492b276704d420de9d9af80158b844e920",
+      "replica": 1,
+      "seq_hash": "d9ff7c7584506a5b2baf15b86845c00b198d465869008ede84927f280b95a487",
+      "system": "1upt_D"
+    },
+    {
+      "cluster": "ATLAS:1g2r_A",
+      "pdb_sha256": "869686399cfc93919986d9971927f8ab0fe6572c3846b7a5686fc6c19a7b3be1",
+      "replica": 1,
+      "seq_hash": "75ff2c049c7c1d3eb24648bc7ae6daac0a85f652a44eb8449f120c0cc551b4cd",
+      "system": "1g2r_A"
+    },
+    {
+      "cluster": "ATLAS:7bwf_B",
+      "pdb_sha256": "9bb81e9170242eb74778c449f3790b8e125be7ae8f3729e644e7e6866eee5bb5",
+      "replica": 1,
+      "seq_hash": "149155f6f5c2304d27f08d202efa4d40f834cea07a21ff5343d634cc467bc5df",
+      "system": "7bwf_B"
+    },
+    {
+      "cluster": "ATLAS:4jmu_A",
+      "pdb_sha256": "b277e29b78f293430cc1ef0c6d93f01f129be40a5e39231fb68237b672a292e3",
+      "replica": 1,
+      "seq_hash": "acb5f2e681bceef272e1041268116a2b65c55a0080fb21c5791545c3d01f6368",
+      "system": "4jmu_A"
+    },
+    {
+      "cluster": "ATLAS:1y0n_A",
+      "pdb_sha256": "5777a389f49ffb0cd08291414c040c7c492a019959f826f6b1f7d228bed7edb8",
+      "replica": 1,
+      "seq_hash": "57cddb09d7c5a11e7b4556442f268589669a5574050212e1c71a08c51078d687",
+      "system": "1y0n_A"
+    },
+    {
+      "cluster": "ATLAS:6cka_B",
+      "pdb_sha256": "11820e7c896ec0c01bb6b4626831e116498600127e0579cd33b663239a1d2a4d",
+      "replica": 1,
+      "seq_hash": "999c036686a4b17072f89752b0b9e41f2d0dda7354608ef4ed91645b493cfb77",
+      "system": "6cka_B"
+    },
+    {
+      "cluster": "ATLAS:2zfz_D",
+      "pdb_sha256": "86792e94cc07d24f011305092ab8613dbe49c3a437592c159b9907624025a35d",
+      "replica": 1,
+      "seq_hash": "76d6abd78757f3730e1aec1039b645da1d417dc5628c31e7a31958f25510a893",
+      "system": "2zfz_D"
+    },
+    {
+      "cluster": "ATLAS:1vr8_A",
+      "pdb_sha256": "7c789f36f95515a78331553ffda0ca74975c8378b8f7d81b5a53cb37d965b24c",
+      "replica": 1,
+      "seq_hash": "ae147c8af3763980bc2c6f22df860a118ac90e48b092568f52c9656c09aec229",
+      "system": "1vr8_A"
+    },
+    {
+      "cluster": "ATLAS:2i9x_A",
+      "pdb_sha256": "c8fd00ba8589033484a80a25ab878390128d498ec892ee326f7ed9c28d049b9b",
+      "replica": 1,
+      "seq_hash": "524a1fe5a4fe6e81a90543c4510759fa2f311d161bd02d2985b92c9dd65be15d",
+      "system": "2i9x_A"
+    },
+    {
+      "cluster": "ATLAS:2qsk_A",
+      "pdb_sha256": "4e74bb98d77766a5e2632892918e1fd49ddb893d54cb34bddfc8fda5afa56c13",
+      "replica": 1,
+      "seq_hash": "ef0e3bb89e4b84dd15a3ac0240869dc24509f81814bde38cb296c872e2712882",
+      "system": "2qsk_A"
+    },
+    {
+      "cluster": "ATLAS:5dje_B",
+      "pdb_sha256": "05fab91af75ef3ebf1f7d689eebd4c88f3f4154119ebc09d2debf40e1aec2fba",
+      "replica": 1,
+      "seq_hash": "93f6eeecc2662994c568569db8488b8106b7ad35448e95e9cf2b40aaf856f131",
+      "system": "5dje_B"
+    },
+    {
+      "cluster": "ATLAS:3fn2_B",
+      "pdb_sha256": "1d5353cd73b1c60515e5bbc1aebdb5bd67d913b4717d8405c80c77876f9dbad9",
+      "replica": 1,
+      "seq_hash": "4978d8a0a1c9400be830fb20a31987c16e4be68d45cf2f1f5e7284aed0aca301",
+      "system": "3fn2_B"
+    },
+    {
+      "cluster": "ATLAS:3zzo_A",
+      "pdb_sha256": "daf15e831cc452a3d9264666679af6114c23d0bbbd44ae0a4303d86d9615255a",
+      "replica": 1,
+      "seq_hash": "7f89e855e1d3416823cae9fcd4368f3ccc2ee1991d3894a4f592cfe6de133c6b",
+      "system": "3zzo_A"
+    },
+    {
+      "cluster": "ATLAS:3o0g_D",
+      "pdb_sha256": "288e4d8dad765e52289444244fe38649a7a90e954ae54e61d8311200f5f27aa6",
+      "replica": 1,
+      "seq_hash": "67bc03afb12c26b58794f6a14257080f18fc9da88c613b41e5fe8b8502001cc8",
+      "system": "3o0g_D"
+    },
+    {
+      "cluster": "ATLAS:6fub_B",
+      "pdb_sha256": "48120ff544c0f7ca0e28a1abf34a8954cf6c71a59195ca75613495e2c76dfd9f",
+      "replica": 1,
+      "seq_hash": "5ed580384d69e4afe7be88779dff17f2f0b243aea43eab7736177097fddcc367",
+      "system": "6fub_B"
+    },
+    {
+      "cluster": "ATLAS:4ksn_C",
+      "pdb_sha256": "c8881b2951104e64d7d370569904c7a74432fa67a14ac8100088a9d7203f1405",
+      "replica": 1,
+      "seq_hash": "33c183bf8214bbd32232a86b3258147307ce87bed2880cedacfe607879a06942",
+      "system": "4ksn_C"
+    },
+    {
+      "cluster": "ATLAS:1yu5_X",
+      "pdb_sha256": "464a78910bc39b04ffca35712dceee047b9ce49589ebff202e46b8e203c488eb",
+      "replica": 1,
+      "seq_hash": "12a2783b246b1abb2e3473b6d7519eb4c88d293fe375d3af2dc1d0e8a9d1b2bb",
+      "system": "2rjw_A"
+    },
+    {
+      "cluster": "ATLAS:1ok0_A",
+      "pdb_sha256": "9bd75bf1ca5be7a20a9dde80ffba2ae4e99a7998533f773bce6d085e969d56db",
+      "replica": 1,
+      "seq_hash": "068c69133abf89adcc78a49049cf7a54e12c0bb503b168527b80ed7f727e13b7",
+      "system": "1ok0_A"
+    },
+    {
+      "cluster": "ATLAS:3g28_A",
+      "pdb_sha256": "2345bb7f2b79c42b400c9113105aa0721746c7aaf77601093fc7ecf3f868143d",
+      "replica": 1,
+      "seq_hash": "e0d89a85c3baec2ffe6062a84f44d6a49e599baae92fdbc15e36f29de7ff1a6c",
+      "system": "3g28_A"
+    },
+    {
+      "cluster": "ATLAS:1z7k_B",
+      "pdb_sha256": "19633a55dd10aee1d3c57771bfcb26f4d1ae7e02ecad0525298a38edbae8a0a3",
+      "replica": 1,
+      "seq_hash": "4eb856acb654d71e9476f316e8f06ce32ab2dd0e622fa7584da421ec995998f7",
+      "system": "1z7k_B"
+    },
+    {
+      "cluster": "ATLAS:1egw_B",
+      "pdb_sha256": "ab154169cdbf8ad71f524da1da13495a7611a9adc2a049599d1f87cdce077b04",
+      "replica": 1,
+      "seq_hash": "0d44d507867adb97eb9f9c782cad5c380502328e48738a2d55a90804fabd8e63",
+      "system": "1egw_B"
+    },
+    {
+      "cluster": "ATLAS:2bw3_B",
+      "pdb_sha256": "1ea2b24539b2b8693084694a55a50662d98701f8e61335992579ea72e30597ca",
+      "replica": 1,
+      "seq_hash": "f38c33726556c1a2bf48122647d80228cc5ea84b8eaf735364b66f2cdd15c0f6",
+      "system": "2bw3_B"
+    },
+    {
+      "cluster": "ATLAS:2ad6_A",
+      "pdb_sha256": "9e5d7292980834f4d2d597c0c1ff85a185121e6231e45c5a92926b0ae0bfc99f",
+      "replica": 1,
+      "seq_hash": "613c94f45ca55321225377321bd28ebb612bb22c4ea8d19c9a804f21b7cd7e8c",
+      "system": "2ad6_D"
+    },
+    {
+      "cluster": "ATLAS:4myy_A",
+      "pdb_sha256": "c6944528c4c583da52d8e10c44cf29e7dfd99db50edeb0f5c5062b3c537185b9",
+      "replica": 1,
+      "seq_hash": "9a23f16aec026e777bc7466cc9d6da514a7d348e953f744dccf905cacbee4797",
+      "system": "4myy_A"
+    },
+    {
+      "cluster": "ATLAS:4jo7_A",
+      "pdb_sha256": "0605f419837cac30859e9530069b0f05e1f4c531082992cefe5d024509d78020",
+      "replica": 1,
+      "seq_hash": "6def68855726394786cca36b530bd1ee75607d2566b99cdb29734c4450b6c8c2",
+      "system": "4jo7_A"
+    },
+    {
+      "cluster": "ATLAS:1u07_A",
+      "pdb_sha256": "c40d38b367374860a6ddf089c3eecdca22bb918e52242632868f85bc1378ddf9",
+      "replica": 1,
+      "seq_hash": "845b7151e1cd70ab51a196d726ba16bb58387812a09406e969421606d05926ba",
+      "system": "1u07_A"
+    },
+    {
+      "cluster": "ATLAS:5cyz_C",
+      "pdb_sha256": "feb2c9281420fb6c984a3b68bdcfe909a2848c5401fc025a7ad348c0d7216dd6",
+      "replica": 1,
+      "seq_hash": "f5a3bbab50e691a58944f287d1ee4d8baf3369d4b6dadb3457156ee5841d72ed",
+      "system": "5cyz_C"
+    },
+    {
+      "cluster": "ATLAS:4u5h_G",
+      "pdb_sha256": "c360ab8c165afd58e3e6e6e404089acabe7e06c1cd9165951698e4690f15f110",
+      "replica": 1,
+      "seq_hash": "e9be95da6abfd31febd4b53f07d8b802236fb3b88aeca292560ef256d9f372ca",
+      "system": "4u5h_G"
+    },
+    {
+      "cluster": "ATLAS:3agn_A",
+      "pdb_sha256": "de4c7955c1f0ccff4d1caa397eb6ef735f71aa63c16c1286181840a84d041a7c",
+      "replica": 1,
+      "seq_hash": "232a426522f9aa088fb87524cffabbe71ed523f8c346ea91750b737cb945afaf",
+      "system": "3agn_A"
+    },
+    {
+      "cluster": "ATLAS:5w82_E",
+      "pdb_sha256": "0cb184c8bfc1b484785860b1fddd9d9e124d42ec252b43f81b017a0d5d34758b",
+      "replica": 1,
+      "seq_hash": "c2af66b2d830c10051a222516ebda67331b54a3c772d8b0f411ac0621ed162f4",
+      "system": "5w82_E"
+    },
+    {
+      "cluster": "ATLAS:1mk0_A",
+      "pdb_sha256": "91050fcd19a5da9e2f6899976c30f0842f70d06c71ea65234865c9052580c481",
+      "replica": 1,
+      "seq_hash": "c0e391821fe68583c654ef2f76b91c6fc77ae95be4facc2a9aa54162be7fb282",
+      "system": "1mk0_A"
+    },
+    {
+      "cluster": "ATLAS:1m9z_A",
+      "pdb_sha256": "291b699e369cb5a636c7db5950a64f3c90f5c16328d36ff63bac11c18f9224e6",
+      "replica": 1,
+      "seq_hash": "41f1c975b8037a0c5fb16def915075f58cf27df2eba5520930ccc6b237311e2b",
+      "system": "1m9z_A"
+    },
+    {
+      "cluster": "ATLAS:1x6i_A",
+      "pdb_sha256": "edce7d1baf73696f2b7ca08f56b07d190734d26bd2d0e56da029a33ad038f057",
+      "replica": 1,
+      "seq_hash": "4e20556655a67d28fcb10c48f19aa9d969bb48220d2fd5592fb04930831999ec",
+      "system": "1x6j_A"
+    },
+    {
+      "cluster": "ATLAS:3ueb_E",
+      "pdb_sha256": "cd477217570baa24caefd99987e5f96f2b10e6f144554fe1f3f8b70422c81e25",
+      "replica": 1,
+      "seq_hash": "d06b88fca6d66d0b8b2bf9ddc5ff25ab5baa8e69b98230cab219796f3ed5537b",
+      "system": "3ueb_E"
+    },
+    {
+      "cluster": "ATLAS:3b4q_B",
+      "pdb_sha256": "93f2b2a49d367c55536dcae821c3b777a7ae60af365a0116a06cb020c7fe0156",
+      "replica": 1,
+      "seq_hash": "5366fd077207b4db2a6767f061e44d4d1468f2cdc97acb1cc12452ed5fe64a51",
+      "system": "3b4q_B"
+    },
+    {
+      "cluster": "ATLAS:3po8_A",
+      "pdb_sha256": "8c4067df5178bc3c6f21e931da4b5acfb3c9da94c0f107469f5e92cf5595aba8",
+      "replica": 1,
+      "seq_hash": "14f989630e222d2e212ac65f0b8ff5205d5aa01085118b2dfc13412cbb04bcb5",
+      "system": "3po8_A"
+    },
+    {
+      "cluster": "ATLAS:2ftx_A",
+      "pdb_sha256": "c3ff0a7f6d5619b6e67cac46d116ac5bf1b7553945468f46dcb0528f2b766e98",
+      "replica": 1,
+      "seq_hash": "ea2774a82b418b4818a2d91c14cef938696631ea86980b207baf379ea5754898",
+      "system": "2ftx_A"
+    },
+    {
+      "cluster": "ATLAS:1njh_A",
+      "pdb_sha256": "73ba632fde63b623d39bafcd224063d8217085d90332a64be4757e40e2748ccc",
+      "replica": 1,
+      "seq_hash": "a6cf08ea63b11358db2fb39f0e8434dbd0df36e357d6b96f308f285e16ea4ce2",
+      "system": "1njh_A"
+    },
+    {
+      "cluster": "ATLAS:3ga3_A",
+      "pdb_sha256": "f18bf8602fbc31d73c92ee6c1c22f35489526208ea01a1644da05f92aa410ff7",
+      "replica": 1,
+      "seq_hash": "07306fda78170cf4bd9189d6dc60fe73095bf27395616b1dfcf4df2ad2aff666",
+      "system": "3ga3_A"
+    },
+    {
+      "cluster": "ATLAS:2y7b_A",
+      "pdb_sha256": "cdb78e945685dd196b46cae612a6a7fb5a5f3e91c7de992229cc39306e0c5048",
+      "replica": 1,
+      "seq_hash": "96a1447f6bbd16d194a747104d36a031fbc5c5d0f9a2bce1246f09019841ec3e",
+      "system": "2y7b_A"
+    },
+    {
+      "cluster": "ATLAS:2fyg_A",
+      "pdb_sha256": "fba7aea8a40b601df8cc3326a94d1c1204209a930ecfa0d5e18bea916250dd08",
+      "replica": 1,
+      "seq_hash": "9d9dd370627322f65a31959973ba1ff4b522bbd33a9abd74e8086cda1445f668",
+      "system": "2fyg_A"
+    },
+    {
+      "cluster": "ATLAS:6c0h_A",
+      "pdb_sha256": "49fa3f3484d0b38a2f96a30c7ea085f9d32a8b716a086078a7d271fe5d5ee48c",
+      "replica": 1,
+      "seq_hash": "2f8f079a04c508cd75c3a1ca4649e8e307e621c0e35196104633152dd9baa42a",
+      "system": "6c0h_A"
+    },
+    {
+      "cluster": "ATLAS:5btz_A",
+      "pdb_sha256": "287b9b1ba661e3d9ef74a087a15be1cb92dddb13bb939b499c7caea6f255bc03",
+      "replica": 1,
+      "seq_hash": "5950c4b94f4ee4a6a68acaae4dd04e722048f11426701c96668ff451d86c8fbd",
+      "system": "5btz_A"
+    },
+    {
+      "cluster": "ATLAS:1ijt_A",
+      "pdb_sha256": "84225d9d6046491c98a4ce8a91d685c917cea45f4391f7ecb48e13ab4730b9af",
+      "replica": 1,
+      "seq_hash": "9950e82248a021d9041e2b11526aeb083bed73c9781ee8ea6c916d141ffcc7b5",
+      "system": "1ijt_A"
+    },
+    {
+      "cluster": "ATLAS:1doi_A",
+      "pdb_sha256": "052cae8b7d0ec0ed20bf1edbdd43ddb140a25b014cbaec9775cb17c741ff2937",
+      "replica": 1,
+      "seq_hash": "7cd88f02e57c312417faefeb4257bf221dfca17acd60a318dea90d3b13fb5e5b",
+      "system": "1doi_A"
+    },
+    {
+      "cluster": "ATLAS:5b1n_A",
+      "pdb_sha256": "ef5a72139aaf3f8895245b3d55814561aeb5fea75c58f6e3252009d1d0b404ee",
+      "replica": 1,
+      "seq_hash": "a80463f529955dc80afa23067f01f7e49571e0f5a6ef6475692faf692407954d",
+      "system": "5b1n_A"
+    },
+    {
+      "cluster": "ATLAS:1j2l_A",
+      "pdb_sha256": "0f69bafff4b40a72d950c619a616c7c98fb86ea5d5d1c0eaeb558c944f571d6b",
+      "replica": 1,
+      "seq_hash": "0d1ab7c8ca4c545d1393a73bcaec9ce6504e0b0a626df91e27790c0fb3470019",
+      "system": "1j2l_A"
+    },
+    {
+      "cluster": "ATLAS:3zrg_B",
+      "pdb_sha256": "825d578ccaa89acb452d41964bfe81fe32b1ee2509d949acae6f954d940125c6",
+      "replica": 1,
+      "seq_hash": "23f72b9794292146587535ba8c6c482e3af5060cd085e6f7a415b025d2f2a402",
+      "system": "3zrg_B"
+    },
+    {
+      "cluster": "ATLAS:2e6x_A",
+      "pdb_sha256": "04d00d34c418b7b28c6e1191d63a9410d7f1171e8b5cffaf5051b6818057c7e6",
+      "replica": 1,
+      "seq_hash": "e02c717f44db1e0827920d6b3e2b4f241236f9d62e71e988ddc1fcefedb0143f",
+      "system": "2e6x_A"
+    },
+    {
+      "cluster": "ATLAS:3bpj_B",
+      "pdb_sha256": "c566bdd7262de45a83bd785590f6effa05bce6f090ed2d213bcaee92d1913c61",
+      "replica": 1,
+      "seq_hash": "c07215c53a19a7a52b0ab1930ed191c7742b2b5bb9e417fd389aa39080b896a8",
+      "system": "3bpj_B"
+    },
+    {
+      "cluster": "ATLAS:1pcf_C",
+      "pdb_sha256": "fc0e764c754045e0517256233e092cf2643f9f0305f7245eb3ba3a2ee517a08c",
+      "replica": 1,
+      "seq_hash": "4cbc14515764f01b46c07e77d406c73300003edb2e3f98e25f8ba75cd5c4ccf3",
+      "system": "1pcf_C"
+    },
+    {
+      "cluster": "ATLAS:3hgl_A",
+      "pdb_sha256": "3215b24aca61d58c6fe4de5b7e0efbcbe29649fa3ba3628feaba0891cd8a5578",
+      "replica": 1,
+      "seq_hash": "364f7e5cd4811f70e3f1752ecb8640a757fe44fe9b4942787ecf53a05f62c8a2",
+      "system": "3hgl_A"
+    },
+    {
+      "cluster": "ATLAS:3bqp_B",
+      "pdb_sha256": "29c2a0fe389814e5cadf5e4115e1d019fd19d53fd5cc0e4b9e7dd5a51bb5f27b",
+      "replica": 1,
+      "seq_hash": "30625cf6e4b7b4bb7d73f6fd19298da124286769d4f03d8dbaa60b4ac522fe87",
+      "system": "3bqp_B"
+    },
+    {
+      "cluster": "ATLAS:1wqj_B",
+      "pdb_sha256": "97195533c6125e81721094a68da7acf48fafda4f4d0517de0bc153e4f14ac3c2",
+      "replica": 1,
+      "seq_hash": "bfa257c3a8f9aa7c5b8586706efa6852165429cdeace90967e2c0883a4b60831",
+      "system": "1wqj_B"
+    },
+    {
+      "cluster": "ATLAS:3tbn_A",
+      "pdb_sha256": "deb8454e89dab149d50e84c8f4123b8c73069b13ab8ac35502ad7d5e7cbf68f9",
+      "replica": 1,
+      "seq_hash": "b41888321479be7a214deb5bfc5ecd34ab317255062e0976a816e2efd326a4fc",
+      "system": "3tbn_A"
+    },
+    {
+      "cluster": "ATLAS:4ftf_A",
+      "pdb_sha256": "34e15f6e61e09cd10cacab2bb6a2a47d2e64e5345d8b05573817c58bd20b9f8f",
+      "replica": 1,
+      "seq_hash": "84755bea092b85c9b06551651adf991d3c1f0afd72318ed3cc1f5636ed1c8a72",
+      "system": "4ftf_A"
+    },
+    {
+      "cluster": "ATLAS:3fpn_A",
+      "pdb_sha256": "b38cb00103a2aca494d86531cb361bf6537655d2f03a1499a8d8a53e6eea7002",
+      "replica": 1,
+      "seq_hash": "e605c8ae8d4773867a1d05aa4bb254f574f64041832b3a387ab32eba23cc7f8e",
+      "system": "3fpn_A"
+    },
+    {
+      "cluster": "ATLAS:5v0m_A",
+      "pdb_sha256": "f46fe4f77bc4c4dfd53ff8b6ad8e429854e06de32abab9213113d5ea5d73c878",
+      "replica": 1,
+      "seq_hash": "26dbff29c07272a9260be745580180b4d442b94795f4109458c26f95a9b81b81",
+      "system": "5v0m_A"
+    },
+    {
+      "cluster": "ATLAS:1f3u_G",
+      "pdb_sha256": "0b9fc99695fdcf14fab48230b5569b544af1ead84d4b5197fc5728dc862ec2a0",
+      "replica": 1,
+      "seq_hash": "9de8e9aa34fb781fd89fd46bf1e722bd0479f79399adfc7a76e74e8276126b2d",
+      "system": "1f3u_G"
+    },
+    {
+      "cluster": "ATLAS:3hms_A",
+      "pdb_sha256": "f5e2723f7e995adf2a6413404aed22e6e7025e0449acd0bc512b326c6efd0892",
+      "replica": 1,
+      "seq_hash": "fe7c3235d339a00b9a8a820cba9d618a200c0851241c3b6adedf90178e3cacea",
+      "system": "3hms_A"
+    },
+    {
+      "cluster": "ATLAS:2qwo_B",
+      "pdb_sha256": "5ada49d0ef0b072e8fb616f54f213e1f4e3976fcafd08d3db196f75c618572e1",
+      "replica": 1,
+      "seq_hash": "21f07d44c759d723604cbded160b805d65db2a9fd432534c68cfbe3b30b392e5",
+      "system": "2qwo_B"
+    },
+    {
+      "cluster": "ATLAS:2gib_B",
+      "pdb_sha256": "006d2f84550399a4412afbd32b3f9e07329322c8ec47124143d857bd06b5574d",
+      "replica": 1,
+      "seq_hash": "dedd23f3148359478734f4befa70ef2543a8cd9e65edad54a75af7d6ecf1680b",
+      "system": "2gib_B"
+    },
+    {
+      "cluster": "ATLAS:2o4t_A",
+      "pdb_sha256": "84b9ea395b5b432deba87b60790ad5110970bc2cade0d83045be5eb3878494a6",
+      "replica": 1,
+      "seq_hash": "0149a8f3e5fd682b8aeaf7541f47c7d77c27b38ab01898550850db69ef04724c",
+      "system": "2o4t_A"
+    },
+    {
+      "cluster": "ATLAS:2b1y_A",
+      "pdb_sha256": "1f91690f6deec878ad10d12062b7f0a9d82fbadec9a47267fba525022dfd6296",
+      "replica": 1,
+      "seq_hash": "9b21327fea5fdcca1944f0a3286448d858906331323a8241d16caa7c60e88197",
+      "system": "2b1y_A"
+    },
+    {
+      "cluster": "ATLAS:1wq8_A",
+      "pdb_sha256": "efc640992244d420070f2509186114c5096b6a290bc24b101fa98e899ea099f9",
+      "replica": 1,
+      "seq_hash": "a6025663da7792e8e6d2256b7f6335d617f7ed3289fc83919e93daebae3036b7",
+      "system": "1wq8_A"
+    },
+    {
+      "cluster": "ATLAS:4ebg_A",
+      "pdb_sha256": "95994bab0d818909226f52f1221dc64f507bd115c2e8be454c85b2f58cfa7c4f",
+      "replica": 1,
+      "seq_hash": "ac44d7dc2cbc8bc46707dae4494cafdca11b933ca36295f41b407fb8b7bbe23b",
+      "system": "4ebg_A"
+    },
+    {
+      "cluster": "ATLAS:5n6y_C",
+      "pdb_sha256": "a897c8571ebd4b6ae03f3eda4892a9889b72a3ccb3dfce357eeb8430a73122ff",
+      "replica": 1,
+      "seq_hash": "7c7c547316c2db97032b168fbfbc2b9d5c1305fb9d357af4ecaae2ea0d5230a3",
+      "system": "5n6y_C"
+    },
+    {
+      "cluster": "ATLAS:2cwy_A",
+      "pdb_sha256": "f00b211d1da63dbd406cf738b94b57896840d5e335222fc13cbeccf61d573de4",
+      "replica": 1,
+      "seq_hash": "9210613c612d6e10f2188a2ab5f977c519a32a3f54bcfc2670c3447531ff55cd",
+      "system": "2cwy_A"
+    },
+    {
+      "cluster": "ATLAS:3omd_B",
+      "pdb_sha256": "24fa5696e041e86ad25f4966b57fcd7c9c10eac93f71dd8d5ac3f8d46302267b",
+      "replica": 1,
+      "seq_hash": "49a458cd6b003b74d39a8da27b729daaaf5d378fd9c171f6dd59034ab8d9af69",
+      "system": "3omd_B"
+    },
+    {
+      "cluster": "ATLAS:1g6g_A",
+      "pdb_sha256": "96bf5e88e38f686aee7fde631ee6ff8dc2bdfdf489f86dd4c269efcc7ad68c2c",
+      "replica": 1,
+      "seq_hash": "1f03cf481496fb9831470630d0cfdf5a132865505eeecdf6c5c6b2df8bb42af6",
+      "system": "1g6g_A"
+    },
+    {
+      "cluster": "ATLAS:4cv4_A",
+      "pdb_sha256": "46c71a206ceaffb9f19d41de73e76c58c8fb1d6d9efeae8b5dc8ece7bf488978",
+      "replica": 1,
+      "seq_hash": "f72db8ec80460fa570187fc743fa439ae65eaa4dbebf784a40c46f0225ff889d",
+      "system": "4cv4_A"
+    },
+    {
+      "cluster": "ATLAS:4wrp_A",
+      "pdb_sha256": "783776ea230bfd44f5915584429df44ad9d2ab43dc15cc563195f0ee4a892e59",
+      "replica": 1,
+      "seq_hash": "51766daa21d9a47abd71792f6b7daf740a2b33c6ce7ba871ecf341fbed4f0ea6",
+      "system": "4wrp_A"
+    },
+    {
+      "cluster": "ATLAS:3a7l_A",
+      "pdb_sha256": "d840cc57fb01d3099a0b699509ed33a755183a8fb735bf4e35ee9de246c8a82c",
+      "replica": 1,
+      "seq_hash": "9e49cb15b913100ccdad800efa464bebf4eea4f2fb0099fc3db0f49303e1010f",
+      "system": "3klr_A"
+    },
+    {
+      "cluster": "ATLAS:6l4p_B",
+      "pdb_sha256": "13d4010b3a105210fec27318cf71a9262b9fa043a3174e199b3ddcf27a922eae",
+      "replica": 1,
+      "seq_hash": "d1826971b6df4af23e011fe204268ecd5341b4aef0207ce8b1b7456f1519a2c8",
+      "system": "6l4p_B"
+    },
+    {
+      "cluster": "ATLAS:2lis_A",
+      "pdb_sha256": "bde16b0a8485bf62e4ec9dc76a1cb3cf37ba3ee7c365e78173d7b5de70c98844",
+      "replica": 1,
+      "seq_hash": "930837192e13cf6ca6a4b4f016339c8bfd32bcb609a7d18457a9e20c8846a184",
+      "system": "2lis_A"
+    },
+    {
+      "cluster": "ATLAS:1vbw_A",
+      "pdb_sha256": "356df69ab56993401e65cb9e8136a92a68af6bbc79538755bcbfc953772c0d6b",
+      "replica": 1,
+      "seq_hash": "fa73ae1233d7c0a3c5d916325e045f7094a3ce115ff374492c1732b1fd07ecbb",
+      "system": "1vbw_A"
+    },
+    {
+      "cluster": "ATLAS:1dtd_B",
+      "pdb_sha256": "62ad26808d5c3acd326e1a52a087a0dbf666527fcb2c3439cfc0d773cdc48699",
+      "replica": 1,
+      "seq_hash": "f6944a96473fcc596396e348494d6401e2a03e800122690c63c24aac9b6a8dcd",
+      "system": "1dtd_B"
+    },
+    {
+      "cluster": "ATLAS:2oxl_B",
+      "pdb_sha256": "9e9c5c586e9ea6eb2430199303f532082c017febaf01622e653364dbe5c65556",
+      "replica": 1,
+      "seq_hash": "0190a0180195f34e77178257783f00ab2832bcde69533e0184190ce9eb79bf37",
+      "system": "2oxl_B"
+    },
+    {
+      "cluster": "ATLAS:3l9a_X",
+      "pdb_sha256": "a427f1a228937c00c62ff5121300df97282ad1aabfba2be24cc5dca12199536c",
+      "replica": 1,
+      "seq_hash": "eb7fbb80a5e4a47f6852ab049a4aabf4cfca6d0a5fce6e77508ba7f214aaa508",
+      "system": "3l9a_X"
+    },
+    {
+      "cluster": "ATLAS:3ipf_A",
+      "pdb_sha256": "fcac358db11231fb47bdd6d0ef305c71e44f96bd3fa1b1051ed3c7fa23c1a73f",
+      "replica": 1,
+      "seq_hash": "127a8b98671731b46b3368701bb1b6b05af27c1c962c8db6b632751d8a389d9c",
+      "system": "3ipf_A"
+    },
+    {
+      "cluster": "ATLAS:1l2p_A",
+      "pdb_sha256": "eaf7db93a402b50893e6a3c85c212b295d1e8478cda95fe8b03c99abcca2911f",
+      "replica": 1,
+      "seq_hash": "21da8dd388bb47b15b3643b64d537a4a57b8fbbfdb7197e804d7ce1ff1de646d",
+      "system": "1l2p_A"
+    },
+    {
+      "cluster": "ATLAS:2xeu_A",
+      "pdb_sha256": "1c9e8a0c4456f228b1176480c1c8295b41e10be602ef89144e1f70acf9327fdd",
+      "replica": 1,
+      "seq_hash": "b0a8ab71e5ad9342e090f4ff238368b20a76915079cfd84bc47ad871f8f7b8ea",
+      "system": "2xeu_A"
+    },
+    {
+      "cluster": "ATLAS:2i5u_A",
+      "pdb_sha256": "ec40ba5f930daab6bf7b6a8ef9b7f2508265532f1462f97b7e67d1ba058e494e",
+      "replica": 1,
+      "seq_hash": "530c6a1e51123f8b977cf98d6d5191b812a37cb13db9fb117b5b5e4d077b90c8",
+      "system": "2i5u_A"
+    },
+    {
+      "cluster": "ATLAS:1utg_A",
+      "pdb_sha256": "853ae00a6b520781eb05dd65f470fda5637da6ba5e33c12bd531d13cb68cdcbd",
+      "replica": 1,
+      "seq_hash": "816b4dd2abb80dfe6f492a91c1cb018d19eb581fe74c1773b6a91fdf2d38ba7e",
+      "system": "1utg_A"
+    },
+    {
+      "cluster": "ATLAS:5b5i_B",
+      "pdb_sha256": "632c97c7c7efba668ecc3fe4a2f0edd334865760b4cde2c5b907c6c1c2f2582d",
+      "replica": 1,
+      "seq_hash": "c319295731810d1e6180c3c0832545fd9cf64cd94e7306fbf910b77c52c5ee3c",
+      "system": "5b5i_B"
+    },
+    {
+      "cluster": "ATLAS:1tov_A",
+      "pdb_sha256": "ee8bbaab7cb9189eb30b25c0febabc6e9b42f0eb027288966cfafd3c37a31b17",
+      "replica": 1,
+      "seq_hash": "80ebb9d15c927f14f0838b220c9ef3e80b2dbe3c3710128d6a2a2698fa53a680",
+      "system": "1tov_A"
+    },
+    {
+      "cluster": "ATLAS:2nqw_A",
+      "pdb_sha256": "4b7334333ee2fed7fc0dcd28d2c3de2f95d9dc78e49c8577bf88b1959e2e721b",
+      "replica": 1,
+      "seq_hash": "a340012c339a8a154ae6a6a3fc0222b8262db5e72c84c0e74edd7a59eae38e68",
+      "system": "2nqw_A"
+    },
+    {
+      "cluster": "ATLAS:2oy9_B",
+      "pdb_sha256": "12c9e84ef9141f90ed9c791e8729ff5f5a12a786948a4a6d49c6409c92f303fa",
+      "replica": 1,
+      "seq_hash": "3b553b62b57854f3f4563a4ad6f4a2531016f12b0fb4e183f88794937f70309e",
+      "system": "2oy9_B"
+    },
+    {
+      "cluster": "ATLAS:3emi_A",
+      "pdb_sha256": "525810bd8ee86c80249c5b1c7c74f84c65c4ba9b9bb6b0d8c6abcc75a5b5949d",
+      "replica": 1,
+      "seq_hash": "62bf246d89dc01a36ba8f9953aa52903340bf815275aa73e91e8a21329ab158e",
+      "system": "3emi_A"
+    },
+    {
+      "cluster": "ATLAS:3c0f_B",
+      "pdb_sha256": "e56cc9930ea26cbb5a7dfdc8d724c8ee550efe98d1c3c716f7fc7331928b81cb",
+      "replica": 1,
+      "seq_hash": "51e17236957efd2c2b0570f6fe82b12a0b4954bdf339ee320c4e7997f4fb65a1",
+      "system": "3c0f_B"
+    },
+    {
+      "cluster": "ATLAS:3wx4_A",
+      "pdb_sha256": "5f7cf1408ff7ff7a4d8033b94eba4c38ed8ed78fca2e85b91b966b2e5bae474e",
+      "replica": 1,
+      "seq_hash": "f45728898ce2d8c415b5dd473247eeea52f8fd78bb304573757d75fd69dafb1a",
+      "system": "3wx4_A"
+    },
+    {
+      "cluster": "ATLAS:1i4m_A",
+      "pdb_sha256": "08bb06aed2aeda821842a80b0d2fd02605257f708c336354a60c1d6c049b5bc3",
+      "replica": 1,
+      "seq_hash": "137af62c399f6084934bed848b284c5d49dcf880a0e7aee7b004a6f856ab93a2",
+      "system": "3o79_A"
+    },
+    {
+      "cluster": "ATLAS:1z21_A",
+      "pdb_sha256": "b3c41f6d60792453e9469d60a7eff06fd54ec398b3f8d1b51108ccf1a4b72add",
+      "replica": 1,
+      "seq_hash": "8f8402abf6a6b1a9493d4fa15df4aac4a06b2c15439f5aa26d29aff6cbe7c211",
+      "system": "1z21_A"
+    },
+    {
+      "cluster": "ATLAS:1qau_A",
+      "pdb_sha256": "3db821ba857a0308b9e63ab7a60240f1df64c4b72eb295736a8cd2d1c62db324",
+      "replica": 1,
+      "seq_hash": "ad0d75343f97ae0671ccce189f28581ba8fcd8878876dd36b1c30ddf8a4ba7fb",
+      "system": "1qau_A"
+    },
+    {
+      "cluster": "ATLAS:4xqm_A",
+      "pdb_sha256": "d6b2143e3a092b1a5cafc60d78a27066bf5fca068cb3f4c1db3bb7fc881595e7",
+      "replica": 1,
+      "seq_hash": "4e55fff0bedc181f78bb85865a7108e9758ec634e8af4318f498d4b74ae4511e",
+      "system": "4xqm_A"
+    },
+    {
+      "cluster": "ATLAS:4gn0_A",
+      "pdb_sha256": "713aa66e069906e6289972399fdf424fbdfb931e810401b013cf0dde8cc68513",
+      "replica": 1,
+      "seq_hash": "aff73123ed9316c4c75b0af8d7afae71191ee2a8f8e9ff1a084bc7dc3ce69ff7",
+      "system": "4gn0_A"
+    },
+    {
+      "cluster": "ATLAS:1kpt_A",
+      "pdb_sha256": "24606ba930afc07e9a0714b1640790b63274da8610cfad75d45a44cef65d76da",
+      "replica": 1,
+      "seq_hash": "db7a9b0ed0ffb38df26c44be2c813d910f8fdbb752cbf1b9c11aab4628c5bbb9",
+      "system": "1kpt_A"
+    },
+    {
+      "cluster": "ATLAS:3onj_A",
+      "pdb_sha256": "2324db17e2a4924c48d18ef0293d692636c746b4fc1f3b86f62326b10ae634a0",
+      "replica": 1,
+      "seq_hash": "58ec407fdcd362f3ed1548292d9a34b80b418acbe0624f3323da710e682a48f0",
+      "system": "3onj_A"
+    },
+    {
+      "cluster": "ATLAS:2d28_C",
+      "pdb_sha256": "51268c72dcf9a9f5a4b97f4b79ceb05689dac58d8e84b7008a5d6f941c6a35a3",
+      "replica": 1,
+      "seq_hash": "f55cf9c5fe937b801fe36153c6fa3385646586132badff6f6433bd6d06f0df4c",
+      "system": "2d28_C"
+    },
+    {
+      "cluster": "ATLAS:6o2v_A",
+      "pdb_sha256": "0a38c6dfb267bca532fd35f972ad72df86ec364a8586b3af8d7c776935b32b26",
+      "replica": 1,
+      "seq_hash": "2493cd9616022a7870648525d810035d02bd296eb801505ad2b9db800ff10a01",
+      "system": "6o2v_A"
+    },
+    {
+      "cluster": "ATLAS:4rr9_A",
+      "pdb_sha256": "4c0cc81f5c011c822a490f90bd4d85a51e55fec44a9720d07d7ded0e468a0be6",
+      "replica": 1,
+      "seq_hash": "1e6713d4e081f4f5db58346884fe0b5fa0d838afd288701974de4daaf9954eeb",
+      "system": "4rr9_A"
+    },
+    {
+      "cluster": "ATLAS:3ino_A",
+      "pdb_sha256": "5daae2de89c43464a5a92bf5fb11633d49fb114598d023fb80225af592434404",
+      "replica": 1,
+      "seq_hash": "99fed4d06c940f05eef669fb165e04c4b327b17af6698198daccfa84c96c5bd3",
+      "system": "3ino_A"
+    },
+    {
+      "cluster": "ATLAS:1m8s_A",
+      "pdb_sha256": "45014b31a0c9d6ee06c3a46766b43faa5f4345bd7cb4811f19554729796d1faa",
+      "replica": 1,
+      "seq_hash": "332674f0ca0e2d315154b4195f2c9a7bd5cd76b4d98d89e1e71bcfa58a52564d",
+      "system": "1m8s_A"
+    },
+    {
+      "cluster": "ATLAS:3e9v_A",
+      "pdb_sha256": "142bb4fdc8370553a200d566e7a224c63e7f5d36086f305c22900cb5b15da8f7",
+      "replica": 1,
+      "seq_hash": "bd2c07f7df65cf17adcc14c7cfb428da30a7dd1166b160ab4eaf6536af001a75",
+      "system": "3e9v_A"
+    },
+    {
+      "cluster": "ATLAS:1jif_A",
+      "pdb_sha256": "aae3b1a32fa1eb4f5bb202ad0cf150e0dbef01f4b81a319657cfb0cbbb283982",
+      "replica": 1,
+      "seq_hash": "f80221359f18b12a4f22954f3f42fae8338096fbf105449923b3f839a80159b1",
+      "system": "1jif_A"
+    }
+  ],
+  "sequence_screen": {
+    "exact_substring_or_pdb_matches": [],
+    "excluded": [],
+    "folding_sequence_sha256": {
+      "1FME": "17351d8ebdffb260a6cc5eb8320603b850eee8847bc73e92dc5a8d02a13aa60b",
+      "CLN025": "f609fa0969c762f6dcfca00a744c3418b8e343e8e0ce4bc7915f65a412ac877f",
+      "UVF": "db9eafb50d67dfee2fdc62cca0623f20d560e2eb9e28b3f01b754fcc6dddfcea"
+    },
+    "hits_tsv": "",
+    "mmseqs_version": "0a0e39f2ea281ada5688b14943b1030a4d780213",
+    "options": [
+      "--cov-mode",
+      "0",
+      "-c",
+      "0.75",
+      "--min-seq-id",
+      "0.3",
+      "--max-seqs",
+      "123",
+      "-s",
+      "7.0",
+      "--threads",
+      "1",
+      "--format-output",
+      "query,target,pident,qcov,tcov,evalue"
+    ]
+  },
+  "storage": "Target H3 + auxiliary H1 uses four internal slots with two unique native target timestamps and one unique native auxiliary timestamp. Independent direct controls use H3 and equal-cost H4 (three distinct native target samples for H4).",
+  "temperature_by_run": {
+    "1FME-1-protein": 325,
+    "CLN025-0-protein": 340,
+    "UVF-0-protein": 360,
+    "UVF-1-protein": 360
+  },
+  "transfer_status": "Development, four source runs nested in three protein groups. No target fit, tuning or calibration."
+}
