@@ -1,0 +1,364 @@
+{
+  "code_sha256": {
+    "prism/v2/benchmark.py": "8f1016d24dee83f8c7b970700322d59996efeb26f1e9c580792c4faf53a01b4d",
+    "prism/v2/benchmark_scores.py": "ab802a0cdf2ec25fc00443481f7141bd4f733345e8455de3e0588e71f20d62c2",
+    "prism/v2/dynamics.py": "397711356e94592062f481b2565300feeaf418eb62a1c52d11fd6c9dfd26d46a",
+    "prism/v2/labels.py": "c6c437af344342a21260d7aff0032f8f4bd492d8a769fc8e6564756072f3bce8",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "prism/v2/taskspec.py": "b4df9c58e764dc4a742992471181e72adc303a526368821738383db131f4b6c8",
+    "scripts/v2_benchmark_atlas_controls.py": "4a00ae7866438d1e1d650acccdcae8d03708909bfc0dae3bde14f9c7d0255673",
+    "scripts/v2_replay_t03_taskspec.py": "989668ff3c813221f0e3e913c40fc7f33de274f2640ec65d7bdeac19333fc951"
+  },
+  "costs": {
+    "forecast_replay_s": 14.359989198856056,
+    "reference_and_scores_s": 4.500507772900164,
+    "training_s": 0,
+    "workers": 4
+  },
+  "counters": {
+    "native_angles": 222222,
+    "partial_future_tails": 0,
+    "partial_prefix_tails": 222,
+    "probabilities": 1741068,
+    "seeded_ensembles": 26649,
+    "window_metrics": 35532
+  },
+  "exact_probabilities": 1741068,
+  "failures": [],
+  "generated_angular_paths": 852768,
+  "input_output_sha256": {
+    "config.json": "2812cf8e45c8b79c85548dd16bd1a314af70f0e803d2f3c26c2d266940bbb18d",
+    "forecasts.json.gz": "10757333289a8908153fa6b00574f9d560daf3876a5a6eb3162378ca670f717d",
+    "scores.json.gz": "e9fc4a508db8d4d818cc6558562ef8d80d9d39aa8cf360e94ae766c7baf6b1c8"
+  },
+  "max_abs_summary": 2.7755575615628914e-17,
+  "max_abs_window_brier": 1.1102230246251565e-16,
+  "schema": "prism-atlas-T03-circular-TaskSpec-replay-v1",
+  "source_archives": {
+    "results/benchmark/atlas_t03_rotamer_v1/config.json": "d19def0b017c9719ddeabf902998a96dedd34af69b01490b5cb7b64e70522947",
+    "results/benchmark/atlas_t03_rotamer_v1/direct.joblib": "1ffc1b1374dbd2f494b074f7479afa3de7c75f727a23fef59a0b96ab32f0e270",
+    "results/benchmark/atlas_t03_rotamer_v1/fit.json": "10fdff3014b7887c7a008ccaadd9a6b5890493585bcb1c80d9d7eb8b48a9de0e",
+    "results/benchmark/atlas_t03_rotamer_v1/forecast.json.gz": "3f9e7d4dfbef54d74935df4871dab86690e8a78b1187fd94f91de56eff977a4f",
+    "results/benchmark/atlas_t03_rotamer_v1/native_independent_audit.json": "020dbd4d1cf755fd13bad041182c0fb35b45ea02421c8e064901316ef001af56",
+    "results/benchmark/atlas_t03_rotamer_v1/raw.json.gz": "4c7effbe8037ec298e2dfc5c71f250b78b43e94de32f7b4218a476ce519902ad",
+    "results/benchmark/atlas_t03_rotamer_v1/replay.json": "0d3c3e4e8fe7b180b7357387826750fca6cf01c371ac79bebd0dcc666430f4e8",
+    "results/benchmark/atlas_t03_rotamer_v1/summary.json": "389954673e5de9b9beae4b6b99a25085b164f2ae1134dd09a2d4004ada65f7d9",
+    "scripts/v2_audit_atlas_rotamer_native.py": "d935ee418e6d53d13733f4e2628508d99ae9d7ac10162fdacf2604be96873da4",
+    "scripts/v2_benchmark_atlas_rotamer.py": "75b3de12555426e638199920fe0ab2ae3277bed440478069f287b979c9271e8b"
+  },
+  "source_commit": "ba3082740d04757ac2e2a0ae5c694888497bae00",
+  "tracks": {
+    "validation_protein": {
+      "clusters": 51,
+      "eligible": 1347,
+      "events": 422,
+      "gate": true,
+      "positive_clusters": 49,
+      "registered": 1428,
+      "scores": {
+        "onset_brier": {
+          "macro": {
+            "angular_duration": 0.16443746177667648,
+            "angular_markov": 0.2333179298749367,
+            "climatology": 0.15698995370700444,
+            "direct_hgb": 0.14847148922189293,
+            "persistence": 0.21184260902670005,
+            "var21": 0.14526945413393716
+          },
+          "paired": {
+            "angular_duration-angular_markov": {
+              "ci95": [
+                -0.08090093011650663,
+                -0.056852715016793544
+              ],
+              "mean": -0.06888046809826022
+            },
+            "angular_duration-direct_hgb": {
+              "ci95": [
+                0.004115295780932626,
+                0.028220583401018063
+              ],
+              "mean": 0.015965972554783582
+            },
+            "angular_duration-var21": {
+              "ci95": [
+                0.006445650944244815,
+                0.03230296985607561
+              ],
+              "mean": 0.019168007642739366
+            },
+            "angular_markov-var21": {
+              "ci95": [
+                0.06463980929018437,
+                0.11128079168115278
+              ],
+              "mean": 0.08804847574099958
+            },
+            "var21-climatology": {
+              "ci95": [
+                -0.017287385505545174,
+                -0.006462553813252672
+              ],
+              "mean": -0.011720499573067287
+            }
+          }
+        },
+        "terminal_brier": {
+          "macro": {
+            "angular_duration": 0.24908312290149612,
+            "angular_markov": 0.37826705073441824,
+            "climatology": 0.2104652565013973,
+            "direct_hgb": 0.20016334741566205,
+            "persistence": 0.31978154111998947,
+            "var21": 0.20312436751579072
+          },
+          "paired": {
+            "angular_duration-angular_markov": {
+              "ci95": [
+                -0.15026855386927168,
+                -0.10709444657790948
+              ],
+              "mean": -0.12918392783292204
+            },
+            "angular_duration-direct_hgb": {
+              "ci95": [
+                0.024889695610738623,
+                0.07282921881399125
+              ],
+              "mean": 0.0489197754858341
+            },
+            "angular_duration-var21": {
+              "ci95": [
+                0.029945325912171486,
+                0.06299659732932722
+              ],
+              "mean": 0.045958755385705506
+            },
+            "angular_markov-var21": {
+              "ci95": [
+                0.14011804683916296,
+                0.2096803997776784
+              ],
+              "mean": 0.17514268321862755
+            },
+            "var21-climatology": {
+              "ci95": [
+                -0.01818305247739103,
+                0.0027463367009640054
+              ],
+              "mean": -0.007340888985606638
+            }
+          }
+        }
+      }
+    },
+    "validation_replica": {
+      "clusters": 30,
+      "eligible": 815,
+      "events": 287,
+      "gate": true,
+      "positive_clusters": 28,
+      "registered": 840,
+      "scores": {
+        "onset_brier": {
+          "macro": {
+            "angular_duration": 0.1741450192207615,
+            "angular_markov": 0.23224686912316012,
+            "climatology": 0.16614622779411395,
+            "direct_hgb": 0.1556439174632797,
+            "persistence": 0.23391082814892342,
+            "var21": 0.1591926205115025
+          },
+          "paired": {
+            "angular_duration-angular_markov": {
+              "ci95": [
+                -0.07454521323225156,
+                -0.040905032273553965
+              ],
+              "mean": -0.05810184990239863
+            },
+            "angular_duration-direct_hgb": {
+              "ci95": [
+                0.0050312966611832256,
+                0.03165056582383672
+              ],
+              "mean": 0.01850110175748176
+            },
+            "angular_duration-var21": {
+              "ci95": [
+                0.003283109326896362,
+                0.027737735053541285
+              ],
+              "mean": 0.014952398709259
+            },
+            "angular_markov-var21": {
+              "ci95": [
+                0.04625392800177003,
+                0.1008232673310077
+              ],
+              "mean": 0.07305424861165764
+            },
+            "var21-climatology": {
+              "ci95": [
+                -0.01210719446847791,
+                -0.001954533829619818
+              ],
+              "mean": -0.00695360728261145
+            }
+          }
+        },
+        "terminal_brier": {
+          "macro": {
+            "angular_duration": 0.253076600691618,
+            "angular_markov": 0.36611420207958834,
+            "climatology": 0.22120692764954583,
+            "direct_hgb": 0.203853820501056,
+            "persistence": 0.354017501017501,
+            "var21": 0.21353308786121286
+          },
+          "paired": {
+            "angular_duration-angular_markov": {
+              "ci95": [
+                -0.14255431846046265,
+                -0.08399675322667946
+              ],
+              "mean": -0.1130376013879703
+            },
+            "angular_duration-direct_hgb": {
+              "ci95": [
+                0.022994274412626296,
+                0.07745265529839654
+              ],
+              "mean": 0.04922278019056205
+            },
+            "angular_duration-var21": {
+              "ci95": [
+                0.02404161611620922,
+                0.05759090101371182
+              ],
+              "mean": 0.03954351283040518
+            },
+            "angular_markov-var21": {
+              "ci95": [
+                0.1121234228126996,
+                0.19590892308425403
+              ],
+              "mean": 0.15258111421837547
+            },
+            "var21-climatology": {
+              "ci95": [
+                -0.02056019526585271,
+                0.004296986650444175
+              ],
+              "mean": -0.0076738397883329606
+            }
+          }
+        }
+      }
+    },
+    "validation_replica_3": {
+      "clusters": 30,
+      "eligible": 799,
+      "events": 324,
+      "gate": true,
+      "positive_clusters": 27,
+      "registered": 840,
+      "scores": {
+        "onset_brier": {
+          "macro": {
+            "angular_duration": 0.17521503237380065,
+            "angular_markov": 0.22594332281194857,
+            "climatology": 0.1775746635867965,
+            "direct_hgb": 0.15465642004458596,
+            "persistence": 0.26736692136174534,
+            "var21": 0.16548374012309328
+          },
+          "paired": {
+            "angular_duration-angular_markov": {
+              "ci95": [
+                -0.06752631872964719,
+                -0.03386996283983851
+              ],
+              "mean": -0.05072829043814787
+            },
+            "angular_duration-direct_hgb": {
+              "ci95": [
+                0.00901811883948528,
+                0.032097818205909054
+              ],
+              "mean": 0.020558612329214705
+            },
+            "angular_duration-var21": {
+              "ci95": [
+                -0.0021537818340428235,
+                0.021205869447233176
+              ],
+              "mean": 0.009731292250707404
+            },
+            "angular_markov-var21": {
+              "ci95": [
+                0.032294671738688156,
+                0.08813709099934743
+              ],
+              "mean": 0.06045958268885527
+            },
+            "var21-climatology": {
+              "ci95": [
+                -0.019914326567100064,
+                -0.0044252394654294425
+              ],
+              "mean": -0.01209092346370324
+            }
+          }
+        },
+        "terminal_brier": {
+          "macro": {
+            "angular_duration": 0.24071081113618437,
+            "angular_markov": 0.3349598562301777,
+            "climatology": 0.22885227768578612,
+            "direct_hgb": 0.20234537981817607,
+            "persistence": 0.4094573075877424,
+            "var21": 0.21067018871687265
+          },
+          "paired": {
+            "angular_duration-angular_markov": {
+              "ci95": [
+                -0.12544502244066869,
+                -0.06349215548750052
+              ],
+              "mean": -0.09424904509399339
+            },
+            "angular_duration-direct_hgb": {
+              "ci95": [
+                0.010404693148691559,
+                0.06649710976742916
+              ],
+              "mean": 0.03836543131800824
+            },
+            "angular_duration-var21": {
+              "ci95": [
+                0.013561719375399385,
+                0.04692121790036011
+              ],
+              "mean": 0.030040622419311658
+            },
+            "angular_markov-var21": {
+              "ci95": [
+                0.07765590383116816,
+                0.17147902115406008
+              ],
+              "mean": 0.12428966751330507
+            },
+            "var21-climatology": {
+              "ci95": [
+                -0.03176589797574039,
+                -0.0055287952759855655
+              ],
+              "mean": -0.018182088968913466
+            }
+          }
+        }
+      }
+    }
+  }
+}
