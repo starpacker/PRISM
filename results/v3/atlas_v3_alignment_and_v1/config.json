@@ -1,0 +1,23 @@
+{
+  "checkpoint_training": "120 R1, scalar tasks only",
+  "commit": "64afdf885cb3c0a5741278128161a0b1fda832f2",
+  "comparison": "Same 2 ns native prefix and same fixed candidate bank. Normalize layout budget across the three queries. Record one legal executable hard action per query. No compound utility, dynamics, or held outcomes are used.",
+  "observed_frames": 21,
+  "retained_frames": 3,
+  "scope": "Same-prefix compound conditioning diagnostic on the existing 111 development trajectories.",
+  "sources": {
+    "results/benchmark/atlas_region_proposer_v1/config.json": "cb6a2e68c6412516f98fc3237818d3b18b82153bd401295bee98fa0e49f01ef6",
+    "results/benchmark/atlas_v3_joint_ast_v1/config.json": "25696b0f87df454fcb5ead048758d956d5f00295ec1454bd0de426cf1fe531d4",
+    "results/v3/atlas_v3_alignment_v1/attention.pt": "f39e535d3be889c47b53769121686d44c8519c5e7c878ac529dbca8f001c96df",
+    "results/v3/atlas_v3_alignment_v1/blind.pt": "ea1afc76fae0ce95e9ffbfe1b9b2d9a9ac9afa0be711f0bd0cacf73eef15c8ef",
+    "results/v3/atlas_v3_alignment_v1/config.json": "3be0b74dd628c2c1cf82a4f1542212c8c5379dbd31a0b28f2960d791d229aef3",
+    "results/v3/atlas_v3_alignment_v1/fit.json": "05b8be587f9240b3c508944c24518c3b6b9fd940c1635ee9f749ffea0faa148b",
+    "results/v3/atlas_v3_alignment_v1/pooled.pt": "92780176ee00ffb8230f512592d6feec257455c7262378b603f9b211051c5d4b",
+    "scripts/v3_replay_atlas_alignment_and.py": "0a15aeb847120ebb83a6fdb57619209675a4a1006bbd19b9086df3e90c8ea01d"
+  },
+  "task_variants": [
+    "A",
+    "B",
+    "A AND B"
+  ]
+}
