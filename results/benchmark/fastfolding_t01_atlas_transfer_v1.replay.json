@@ -1,0 +1,32 @@
+{
+  "artifact_sha256": {
+    "config": "27a47afc289f2015ca7ac310dca1ac67f89d70f02020e3f1c937abc895283256",
+    "fit": "bd7fabeaae38bf076246caef271da4c8f887258f26799a09d4cb6659aaf0579f",
+    "raw": "3bb5fa6979528aa54e77bef7e928e257b46dfb7667aa5bf31d05dd26f261fc70",
+    "summary": "7450b90a87a98d2d8f982a6523c4ffedd563d98275e98524db1d03cc25812bf8"
+  },
+  "inference_s_by_arm": {
+    "persistence": 0.001070345751941204,
+    "stream2": 0.34374353662133217,
+    "stream2_refined": 0.33981169667094946,
+    "var1": 0.25836677476763725,
+    "var11": 0.29083497636020184
+  },
+  "max_score_delta_by_arm": {
+    "persistence": 0.0,
+    "stream2": 0.0,
+    "stream2_refined": 0.0,
+    "var1": 0.0,
+    "var11": 0.0
+  },
+  "score_count_by_arm": {
+    "persistence": 84,
+    "stream2": 252,
+    "stream2_refined": 252,
+    "var1": 252,
+    "var11": 252
+  },
+  "tasks": 84,
+  "timing_scope": "all held prefixes for one method at a time including prefix encoding, innovations and decoding; file reads excluded",
+  "windows": 42
+}

@@ -33,6 +33,8 @@ FastFolding **T01 连续 Cα 距离**另接入 1FME-1、UVF-0 与 UVF-1 的三�
 
 在四个已建立时钟链接的来源内部固定均匀抽取 48 个新起点。**42 个新窗、84 个距离任务实例**完整通过准入，分别来自 1FME 12 窗、CLN025 12 窗、UVF 18 窗。UVF-1 的六个排除窗保存了缺失时钟文件的帧号。两个 UVF 来源按同一蛋白组报告。按蛋白组等权汇总的持久性 CRPS 为 **0.15319 nm**，0.2 ns 网格、2 ns 许可历史和 16 ns 评测都复用 T01 协议。[扩展配置](../results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.config.json) · [按来源准入](../results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.json) · [按蛋白分数](../results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.summary.json)
 
+同窗评测只用 ATLAS R1 拟合的目标量推进器。11 帧 VAR 和两标量一步模型的等蛋白组 CRPS 分别为 **0.11634 nm、0.11724 nm**，两者在 1FME、CLN025、UVF 各组均改善持久性。该跨来源轨道已可运行冻结的距离推进对照。[迁移报告](FASTFOLDING_T01_TRANSFER_V1.md)
+
 ## 复现入口
 
 ```bash

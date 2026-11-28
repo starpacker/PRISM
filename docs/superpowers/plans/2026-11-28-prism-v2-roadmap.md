@@ -8,7 +8,7 @@
 
 当前可用 ATLAS T02/T04 启动模型迭代，保留已重放的 ATLAS/mdCATH T01/T11 做迁移检查。mdCATH T07 已具备冻结开发覆盖及同窗历史与直接事件对照，按温度做记忆验证。FastFolding 先保留时钟已核验的距离开发窗和折叠事件覆盖记录。见 [测评开发版](../../../reports/BENCHMARK_V1.md)。
 
-近期的模型交付是固定映射的动力学对照。T04 的同窗状态噪声和等参数漂移比较支持保留两标量线性推进作为候选变量筛选参照。T07 紧凑记忆在独立 replica 的 320 K 轨和未见蛋白的 450 K 轨有开发收益，各轨仍与直接对照单独比较。用固定物理模板检验新增变量的价值，并以 FastFolding 的 0.2 ns 距离轨道补充跨源推进对照。收益学习和更大的候选库按候选上限及匹配对照表现排期。见 [ATLAS 消融](../../../reports/CONTACT_NOISE_V1.md)、[T07 复验](../../../reports/MDCATH_T07_CONTROLS_V1.md) 和 [Projector 复测](../../../reports/CONTEXT_PROJECTOR_V2_REFINED.md)。
+近期的模型交付是固定映射的动力学对照。T04 的同窗状态噪声和等参数漂移比较支持保留两标量线性推进作为候选变量筛选参照。T07 紧凑记忆在独立 replica 的 320 K 轨和未见蛋白的 450 K 轨有开发收益，各轨仍与直接对照单独比较。FastFolding 的 0.2 ns 距离轨道已有 ATLAS 训练的跨源推进对照。下一轮用固定物理模板测新增变量的同预算边际价值，再按候选上限及匹配对照表现排期收益学习和候选库扩展。见 [ATLAS 消融](../../../reports/CONTACT_NOISE_V1.md)、[T07 复验](../../../reports/MDCATH_T07_CONTROLS_V1.md)、[T01 迁移](../../../reports/FASTFOLDING_T01_TRANSFER_V1.md) 和 [Projector 复测](../../../reports/CONTEXT_PROJECTOR_V2_REFINED.md)。
 
 ## 与现有实现的关系
 

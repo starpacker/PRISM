@@ -51,6 +51,8 @@ FastFolding 原始 CLN025 的 8 个开发窗已扩至 100 ns，逐帧核验 4,08
 
 FastFolding T01 新准入 42 个距离窗和 84 个任务实例，覆盖 1FME、CLN025 与 UVF 三个蛋白组，持久性对照已评分。
 
+FastFolding 新 T01 窗的跨来源推进对照已跑通。只用 30 个 ATLAS R1 簇拟合的 11 帧 VAR 和两标量一步模型，等蛋白组 CRPS 分别为 0.11634、0.11724 nm，持久性为 0.15319 nm。各臂 1,092 个评分均从合法前缀精确重放。见 [ATLAS 到 FastFolding 距离迁移](reports/FASTFOLDING_T01_TRANSFER_V1.md)。
+
 固定目标映射的开发实验中，2 个标量的流式状态达到接近 16 或 21 个 lag 标量的分数。固定状态大小做多步训练后，7 个开发比较的点估计同向改善，配对区间均跨零。确认集保持封存。见 [记忆开发实验](reports/MEMORY_DEVELOPMENT_V1.md)。
 
 精确查询 Projector 在 111 条 ATLAS 轨迹的许可前缀上完成 1,332 个查询的原子支持核验，全部与冻结登记一致。学习式候选排序随后在 8,156 个开发窗上与固定模板、查询错配和既有 VAR 对照。换查询会改变选择，当前版本未稳定改善预测。T04 的事后候选上限仍落后于目标历史 VAR。见 [查询投影对照](reports/QUERY_PROJECTOR_V1.md) 和 [学习式 Projector](reports/CONTEXT_PROJECTOR_V1.md)。
