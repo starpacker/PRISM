@@ -21,6 +21,8 @@
 
 mdCATH **T07 区域二级结构持续失稳**沿用原子级分支的冻结事件定义和 2 ns 观察、16 ns 预测。修正 HDF5 可变长 ASCII DSSP 解码后，624 条轨迹完成只读覆盖审计，抽查与既有实现的 432 个标签完全一致。训练组有 **21,596 个合格窗和 2,353 个去重事件**。未见蛋白开发组在 320、413、450 K 分别有 **12、20、28** 个去重事件，各温度保持开发证据状态。首次读取失败和修复后的结果均保留。[冻结定义](../results/benchmark/mdcath_t07_coverage_v2_config.json) · [覆盖结果](../results/benchmark/mdcath_t07_coverage_v2_raw.json)
 
+T07 的 **244 个未见蛋白风险窗**已运行同窗对照。三帧目标历史的生成 VAR 在三个温度都改善末帧 VAR。轨道还提供同源合法目标历史的直接 HGB，以及按温度和静态区域类别拟合的训练发生率。[T07 同窗开发对照](MDCATH_T07_CONTROLS_V1.md)
+
 FastFolding 的 12 个蛋白名、26 个编号目录实读 1,040 个快照，覆盖每目录五段八帧抽样。2JOF 的派生 XTC 有 8,363 帧，全程时间和步号相同，编号索引有 77 处非相邻跳变。两个独立赋速的 CLN025 另行开发分支各有可核实的 20 ns 时钟，共享一个起始构象。它们提供两条 16 ns 开发窗，展开 0/2，折叠方向无合格起点。[FastFolding 初次审计](../results/benchmark/fastfolding_readiness.json)
 
 随后将原始 CLN025 快照与本地带时钟的派生文件按原子身份和构象逐帧对应。冻结的 8 个窗共 **728/728 帧**通过核验，采样间隔为 **0.2 ns**，可见前史 2 ns，未来 16 ns，均来自同一母轨迹。现有候选二态事件在该协议中折叠 **0/1**、展开 **0/6**，另一个窗对两个方向均无合格起点。该结果给出一条明确的原始 FastFolding 开发轨，正式长时 T17/T18 及其他原始运行时钟仍待核实。[时钟链接配置](../results/benchmark/fastfolding_cln025_native_v1.config.json) · [逐窗核验](../results/benchmark/fastfolding_cln025_native_v1.json)
