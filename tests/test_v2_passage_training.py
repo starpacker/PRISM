@@ -141,3 +141,23 @@ def test_coupled_volatility_rescales_only_the_target_innovation_after_unit_conve
     assert model.cached_scalars == 5
     assert model.reference_power == reference
     np.testing.assert_allclose(model.generate_batch(history, draws)[0, 0], expected, rtol=0., atol=1e-14)
+
+
+def test_volatility_fit_can_use_path_crps_without_event_labels():
+    from prism.v2.dynamics import TokenDynamics
+    from prism.v2.streaming_memory import StreamingMemory
+    from prism.v2.volatility_memory import fit_volatility_noise
+
+    transition = TokenDynamics(2, np.array([0.]), np.array([1.]), np.array([[.1], [.5], [0.]]), np.array([[.3]]))
+    base = StreamingMemory(transition, 3, .5)
+    rng = np.random.default_rng(1023)
+    history = rng.normal(size=(8, 3, 1))
+    future = base.generate_batch(history, rng.normal(size=(8, 1, 4, 1)))[:, 0]
+
+    models, trace = fit_volatility_noise(base, history, future, path_leads=(1, 4), pairs=4, seed=20, maxiter=8)
+
+    assert trace["initial_soft_brier"] is None
+    assert trace["event_multiplier"] == 0
+    assert trace["rolling_volatility"]["final_soft_brier"] is None
+    assert trace["rolling_volatility"]["final_log_crps"] <= trace["refit_constant"]["final_log_crps"] + 1e-12
+    assert models["rolling_volatility"].cached_scalars == 3

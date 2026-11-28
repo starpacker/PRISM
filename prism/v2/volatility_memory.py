@@ -1,6 +1,7 @@
 """Use an observed or recursively updated increment power in target rollouts."""
 
 from dataclasses import dataclass, replace
+from numbers import Integral
 
 import numpy as np
 from scipy.optimize import minimize
@@ -111,46 +112,74 @@ def constant_scaled(base, coefficient):
     return replace(base, transition=replace(transition, noise=noise))
 
 
-def fit_volatility_noise(base, observed, future, confirmations, directions, *, log_threshold, path_leads,
-                         event_leads, temperature, pairs, seed, maxiter):
-    """Compare a refitted constant, a frozen prefix power and generated-path power."""
-    validate_scalar_base(base)
-    observed, future, directions = (np.asarray(a) for a in (observed, future, directions))
-    n, horizon = future.shape[:2]
-    path_leads, event_leads = _checked_leads(path_leads, horizon), _checked_leads(event_leads, horizon)
-    if (event_leads[0] < 2 or len(observed) != n or n < 1 or temperature <= 0 or pairs < 1
-            or not np.isin(directions, (-1, 1)).all() or len(directions) != n):
-        raise ValueError("invalid volatility training window or passage specification")
-    loc, scale = base.transition.mean[0], base.transition.scale[0]
-    reference = float(max(np.median(_power((observed - loc) / scale)), 1e-12))
-    truth = np.asarray(confirmations)[:, None] <= np.asarray(event_leads)
+def _passage_loss(confirmations, directions, log_threshold, event_leads, temperature, dwell, n, horizon):
+    leads = _checked_leads(event_leads, horizon)
+    confirmations, directions = (np.asarray(a) for a in (confirmations, directions))
+    threshold = np.broadcast_to(np.asarray(log_threshold, dtype=float), (n,))
+    if (not isinstance(dwell, Integral) or not 1 <= dwell <= leads[0]
+            or not np.isfinite(temperature) or temperature <= 0 or not np.isfinite(threshold).all()
+            or directions.shape != (n,) or not np.isin(directions, (-1, 1)).all()
+            or confirmations.shape != (n,) or confirmations.dtype.kind not in "iu"
+            or not np.all((dwell <= confirmations) & (confirmations <= horizon + 1))):
+        raise ValueError("invalid volatility training passage specification")
+    truth = confirmations[:, None] <= np.asarray(leads)
     counts = {direction: (directions == direction).sum() for direction in np.unique(directions)}
     weights = 1. / (len(counts) * np.array([counts[d] for d in directions]))
-    lead_weights = np.full(len(event_leads), .5 / max(1, len(event_leads) - 1))
+    lead_weights = np.full(len(leads), .5 / max(1, len(leads) - 1))
     lead_weights[-1] = 1. - lead_weights[:-1].sum()
+    indices = np.asarray(leads) - dwell
+    onsets = leads[-1] - dwell + 1
+
+    def loss(paths):
+        signed = (paths[..., :leads[-1]] - threshold[:, None, None]) * directions[:, None, None]
+        margin = signed[..., :onsets]
+        for offset in range(1, dwell):
+            margin = np.minimum(margin, signed[..., offset:offset + onsets])
+        best = np.maximum.accumulate(margin, axis=-1)
+        smoothed = expit(best[..., indices] / temperature)
+        left = smoothed[:, ::2].mean(axis=1) - truth
+        right = smoothed[:, 1::2].mean(axis=1) - truth
+        return float(weights @ ((left * right) @ lead_weights))
+
+    return loss
+
+
+def fit_volatility_noise(base, observed, future, confirmations=None, directions=None, *, log_threshold=None,
+                         path_leads, event_leads=(), temperature=.01, dwell=2, pairs, seed, maxiter):
+    """Compare a refitted constant, a frozen prefix power and generated-path power."""
+    validate_scalar_base(base)
+    observed, future = (np.asarray(a, dtype=float) for a in (observed, future))
+    if (future.ndim != 3 or future.shape[2] != 1 or observed.shape != (len(future), base.observed_frames, 1)
+            or len(future) < 1 or not np.isfinite(future).all() or not np.isfinite(observed).all()
+            or not isinstance(pairs, Integral) or pairs < 1 or not isinstance(maxiter, Integral) or maxiter < 1):
+        raise ValueError("volatility training requires complete scalar path windows and positive fit budgets")
+    n, horizon, _ = future.shape
+    path_leads = _checked_leads(path_leads, horizon)
+    if len(event_leads):
+        passage = _passage_loss(confirmations, directions, log_threshold, event_leads, temperature, dwell, n, horizon)
+    else:
+        if any(a is not None for a in (confirmations, directions, log_threshold)):
+            raise ValueError("event labels require event leads")
+        passage = None
+    loc, scale = base.transition.mean[0], base.transition.scale[0]
+    reference = float(max(np.median(_power((observed - loc) / scale)), 1e-12))
     noise = np.random.default_rng(seed).normal(size=(n, 2 * pairs, horizon, 1))
     path_indices = np.asarray(path_leads) - 1
-    event_indices = np.asarray(event_leads) - 2
     targets = future[:, None, path_indices, 0]
 
     def losses(model):
         paths = model.generate_batch(observed, noise)[..., 0]
         selected = paths[..., path_indices]
         distance = np.abs(selected - targets).mean() - .5 * np.abs(selected[:, ::2] - selected[:, 1::2]).mean()
-        signed = (paths - log_threshold) * directions[:, None, None]
-        best = np.maximum.accumulate(np.minimum(signed[..., :-1], signed[..., 1:]), axis=-1)
-        smoothed = expit(best[..., event_indices] / temperature)
-        left = smoothed[:, ::2].mean(axis=1) - truth
-        right = smoothed[:, 1::2].mean(axis=1) - truth
-        return float(distance), float(weights @ ((left * right) @ lead_weights))
+        return float(distance), None if passage is None else passage(paths)
 
     initial_distance, initial_event = losses(base)
-    multiplier = initial_distance / max(initial_event, 1e-12)
+    multiplier = initial_distance / max(initial_event, 1e-12) if passage is not None else 0.
 
     def optimize(make, start):
         def objective(coefficients):
-            distance, passage = losses(make(coefficients))
-            return distance + multiplier * passage
+            distance, event = losses(make(coefficients))
+            return distance if event is None else distance + multiplier * event
 
         initial_score = objective(start)
         result = minimize(objective, start, method="L-BFGS-B", bounds=[(-2., 2.)] * len(start),

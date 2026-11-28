@@ -22,6 +22,7 @@ from prism.v2.dynamics import TokenDynamics, generate_batch
 from prism.v2.fastfolding_audit import _pdb_atom_keys
 from prism.v2.multistep_memory import refine_streaming
 from prism.v2.streaming_memory import StreamingMemory
+from prism.v2.volatility_memory import VolatilityMemory, fit_volatility_noise
 from scripts import v2_benchmark_atlas_contact_memory as memory
 from scripts import v2_benchmark_atlas_controls as controls
 from scripts import v2_benchmark_task_coverage as coverage
@@ -35,6 +36,10 @@ COVERAGE_SHA = "34d94cb0d7ce7b4cf2bdc167bcd894789b8eea60620fd5f0c32a6d6dc7f06382
 PERSISTENCE_SHA = "6173f27246886e25cc285d07d7b9dcdc8e3761f610f8bfd9deadc8f2a5974041"
 LEADS = (1, 2, 4, 8, 16, 40, 80)
 HALF_LIFE_NS = 1.0
+VOLATILITY_SEEDS = (20261212, 20261213)
+VOLATILITY_PAIRS = 16
+VOLATILITY_ITERATIONS = 32
+TRANSFER_CHECKPOINT = coverage.DEST / "fastfolding_t01_atlas_transfer_v1"
 
 
 def load_protocol():
@@ -107,7 +112,7 @@ def screen_training(training, atlas_root, runs, groups):
     return accepted, report
 
 
-def fit_models(training, atlas_root, fractions, width, horizon, stride, timings):
+def fit_models(training, atlas_root, fractions, width, horizon, stride, timings, *, volatility=False):
     blocks = []
     for row in training:
         start = perf_counter()
@@ -141,7 +146,17 @@ def fit_models(training, atlas_root, fractions, width, horizon, stride, timings)
         stream = StreamingMemory.fit(history, future, half_life_ns=HALF_LIFE_NS, stride_ns=stride, ridge=controls.RIDGE)
         refined, info = refine_streaming(stream, history, future, leads=LEADS, maxiter=70)
         timings["fit_dynamics_s"] += perf_counter() - start
-        models.append(dict(var1=lag1, var11=lag_full, stream2=stream, stream2_refined=refined))
+        arms = dict(var1=lag1, var11=lag_full, stream2=stream, stream2_refined=refined)
+        if volatility:
+            info["volatility"] = {}
+            for seed in VOLATILITY_SEEDS:
+                start = perf_counter()
+                result, trace = fit_volatility_noise(stream, history, future, path_leads=LEADS,
+                    pairs=VOLATILITY_PAIRS, seed=seed, maxiter=VOLATILITY_ITERATIONS)
+                arms.update({f"{name}_{seed}": model for name, model in result.items()})
+                info["volatility"][str(seed)] = trace
+                timings[f"fit_volatility_{seed}_s"] += perf_counter() - start
+        models.append(arms)
         diagnostics.append(info)
     return models, diagnostics, len(series)
 
@@ -228,12 +243,51 @@ def summarize(rows):
     return dict(per_source=source_scores, per_protein=group_scores, equal_protein_mean=overall)
 
 
+def archive_state(model):
+    if not isinstance(model, VolatilityMemory):
+        return memory.serialized_state(model)
+    return dict(memory.serialized_state(model.base), persistent_scalars=model.cached_scalars,
+                volatility=dict(coefficients=model.coefficients, reference_power=model.reference_power, rolling=model.rolling))
+
+
+def restore_state(state):
+    arrays = {name: np.asarray(state[name]) for name in ("mean", "scale", "coef", "noise")}
+    transition = TokenDynamics(state["history"], **arrays, ridge=state["ridge"])
+    if "decays" not in state:
+        return transition
+    model = StreamingMemory(transition, state["observed_frames"], state["decays"][0])
+    return VolatilityMemory(model, **state["volatility"]) if "volatility" in state else model
+
+
+def verify_scores(actual, expected):
+    by_window = {(row["case_id"], row["target"]): row for row in expected}
+    if len(by_window) != len(expected) or len(actual) != len(expected):
+        raise ValueError("transfer results do not cover unique registered distance queries")
+    count, delta = 0, 0.
+    for row in actual:
+        prior = by_window.pop((row["case_id"], row["target"]))
+        if (row["source"], row["group"]) != (prior["source"], prior["group"]):
+            raise ValueError("transfer score belongs to a different source or protein group")
+        for name, scores in prior["scores_nm"].items():
+            replay = np.asarray(row["scores_nm"][name])
+            if replay.shape != np.shape(scores):
+                raise ValueError("replay changed the registered seed budget")
+            delta = max(delta, float(np.max(np.abs(replay - scores))))
+            count += len(scores)
+    if by_window or delta > 1e-12:
+        raise ValueError("distance comparison changed an archived baseline score")
+    return dict(scores=count, max_delta=delta)
+
+
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--volatility", action="store_true", help="fit path-only volatility on the same ATLAS R1 windows")
     args = parser.parse_args()
     paths = {name: args.out.with_suffix(ext) for name, ext in (("config", ".config.json"),
         ("fit", ".fit.json"), ("raw", ".raw.json.gz"), ("summary", ".summary.json"), ("failure", ".failure.json"))}
+    if args.volatility:
+        paths["replay"] = args.out.with_suffix(".replay.json")
     if any(path.exists() for path in paths.values()):
         raise FileExistsError(args.out)
     training, ff, target, width, horizon, stride, parents = load_protocol()
@@ -244,6 +298,21 @@ def main():
              "scripts/v2_benchmark_atlas_controls.py", "scripts/v2_benchmark_atlas_contact_memory.py",
              "prism/v2/atlas.py", "prism/v2/benchmark_scores.py", "prism/v2/dynamics.py", "prism/v2/multistep_memory.py",
              "prism/v2/streaming_memory.py", "prism/v2/fastfolding_audit.py", "prism/memory.py", "prism/data.py")
+    if args.volatility:
+        names += ("prism/v2/volatility_memory.py", "prism/v2/state_dependent_noise.py", "prism/v2/rollout_training.py")
+        old_config, old_summary, old_raw = (TRANSFER_CHECKPOINT.with_suffix(suffix) for suffix in
+                                           (".config.json", ".summary.json", ".raw.json.gz"))
+        files = (old_config, old_summary, old_raw)
+        hashes = {p: coverage._digest(p) for p in files}
+        reference = json.loads(old_summary.read_bytes())
+        previous = json.loads(old_config.read_bytes())
+        if (reference["config_sha256"] != hashes[old_config] or reference["raw_sha256"] != hashes[old_raw]
+                or reference["failures"] or training != previous["training"]
+                or previous["prefixes"] != target["prefix"] or previous["evaluator"] != target["truth"]):
+            raise ValueError("the original ATLAS transfer comparison has changed")
+        with gzip.open(old_raw, "rt") as stream:
+            old_rows = json.load(stream)
+        parents.update({str(p.relative_to(coverage.ROOT)): h for p, h in hashes.items()})
     config = dict(schema="prism-fastfolding-atlas-distance-transfer-v1", parents=parents,
         code_commit=subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
         source_sha256={name: coverage._digest(coverage.ROOT / name) for name in names},
@@ -253,18 +322,33 @@ def main():
         target_fractions=ff["target_pair_fractions"], training_hop=controls.FIT_HOP, ridge=controls.RIDGE,
         half_life_ns=HALF_LIFE_NS, refine_leads=LEADS, refine_maxiter=70, seeds=controls.SEEDS,
         samples_per_seed=controls.ROLLOUT_SAMPLES, state_scalars=dict(persistence=1,var1=1,var11=11,stream2=2,stream2_refined=2))
+    if args.volatility:
+        config["schema"] = "prism-fastfolding-atlas-volatility-transfer-v1"
+        config["volatility"] = dict(warm_start="stream2 fitted one step only", training_seeds=VOLATILITY_SEEDS,
+            pairs=VOLATILITY_PAIRS, maxiter=VOLATILITY_ITERATIONS, objective="paired log-distance CRPS at the frozen leads",
+            persistent_scalars=dict(refit_constant=2, prefix_volatility=3, rolling_volatility=3))
     coverage._write(paths["config"], config)
     digest = coverage._digest(paths["config"])
     print(paths["config"], digest, "ATLAS training sources", len(training), flush=True)
     timings = defaultdict(float)
     started = perf_counter()
     try:
-        models, diagnostics, origins = fit_models(training, atlas_root, config["target_fractions"], width, horizon, stride, timings)
+        models, diagnostics, origins = fit_models(training, atlas_root, config["target_fractions"], width, horizon, stride,
+                                                 timings, volatility=args.volatility)
         rows = evaluate(target, ff, models, width, horizon, timings)
         summary = summarize(rows)
         coverage._write(paths["fit"], dict(config_sha256=digest, training_origins=origins,
-            per_target=[{name: memory.serialized_state(model) for name, model in arms.items()} for arms in models],
+            per_target=[{name: archive_state(model) for name, model in arms.items()} for arms in models],
             refinements=diagnostics))
+        if args.volatility:
+            parity = verify_scores(rows, old_rows)
+            saved = json.loads(paths["fit"].read_bytes())
+            restored = [{name: restore_state(state) for name, state in arms.items()} for arms in saved["per_target"]]
+            replay_timing = defaultdict(float)
+            rechecked = evaluate(target, ff, restored, width, horizon, replay_timing)
+            coverage._write(paths["replay"], dict(config_sha256=digest, fit_sha256=coverage._digest(paths["fit"]),
+                failures=[], previous_transfer=parity, restored=verify_scores(rechecked, rows), timings_s=dict(replay_timing)))
+            summary["replay_sha256"] = coverage._digest(paths["replay"])
         with paths["raw"].open("xb") as stream:
             with gzip.GzipFile(fileobj=stream, mode="wb", mtime=0) as writer:
                 writer.write(json.dumps(rows, allow_nan=False, separators=(",", ":")).encode())
