@@ -1,0 +1,120 @@
+{
+  "arms": [
+    "target3",
+    "target4",
+    "attention",
+    "pooled",
+    "blind",
+    "finite_search",
+    "swapped_region",
+    "nearest"
+  ],
+  "commit": "d6992d9adad0f0eb1aeb1a7bcc9e58625c767342",
+  "crossover": "Known AST target and alias/reversal excluded from every ADD list. Layout trial budget permits two scalar variables; label TaskSpec not altered. Each nonbaseline carries four float64 values. Known initial basin is readout metadata common across arms.",
+  "draws": 32,
+  "dynamics": "Fit one task-independent set model on R1 fixed and random legal one-/two-variable layouts, with prescribed H3, H4 and H3+H1. All measured arms use this exact model.",
+  "evaluation": "Separate untouched future scoring after physical forecasts are sealed. Development reused; R1 unseen/R2/R3 reported separately, confirmation/test sealed.",
+  "finite_search_rules": [
+    [
+      "torsion",
+      "near"
+    ],
+    [
+      "torsion",
+      "far"
+    ],
+    [
+      "distance",
+      "near"
+    ],
+    [
+      "distance",
+      "far"
+    ],
+    [
+      "angle",
+      "near"
+    ],
+    [
+      "angle",
+      "far"
+    ],
+    [
+      "soft_contact",
+      "near"
+    ],
+    [
+      "soft_contact",
+      "far"
+    ]
+  ],
+  "horizon_frames": 50,
+  "independent_development_trajectories": 111,
+  "labels_sha256": "4c7effbe8037ec298e2dfc5c71f250b78b43e94de32f7b4218a476ce519902ad",
+  "layout_budget": {
+    "max_dim": 2,
+    "max_history_ns": 2.0,
+    "max_program_nodes": 32
+  },
+  "minimum_effect_brier": 0.01,
+  "near_nm": 0.8,
+  "observed_frames": 21,
+  "ranks": "Train with within-R1 chronological conditional Brier. Keep the three target samples and compare exactly one additional physical measurement with a fourth target sample. Three models use frozen static v3 scorer plus the separately fitted conditional head. Task-blind only sees candidate geometry, motion and its frozen blind score; all use ridge.",
+  "representation_blocks": {
+    "fit": [
+      80,
+      426,
+      5
+    ],
+    "score": [
+      570,
+      946,
+      5
+    ]
+  },
+  "representation_families": [
+    "T03",
+    "T04"
+  ],
+  "ridge": 0.05,
+  "rollout_family": "T03",
+  "seed": 20261203,
+  "seeds": [
+    20261127,
+    20261128,
+    20261129
+  ],
+  "selectors": [
+    "explicit conditional ranker",
+    "matched pooled",
+    "matched task-blind",
+    "best training-only typed local/nonlocal rule",
+    "same-protein alternate-query selector",
+    "nearest physical candidate"
+  ],
+  "semantics": "Same 2 ns observation, 0.1 ns grid, registered T03 risk set, 5 ns paths and 49-lead Brier. For T04 train only, retain original contact eligibility and terminal risk.",
+  "sources": {
+    "prism/v2/labels.py": "aafb4c1c8122ed4bbbb719a49106a07202850d9018fd1750afb943fd9be5ae41",
+    "prism/v2/region_proposer.py": "31c134080e7b5f83aa41fb1c82bf56b4cd6d096ca599ca1537f870055dca59d1",
+    "prism/v2/relational_dynamics.py": "78d374c36978ec9b3ba69031772de1b2763db9a336afad97ff70c3489b594fbb",
+    "prism/v2/sidechain_proposer.py": "4932c71807964471a7326c505f8539964a6879d1f529e9877ef7754fa335223f",
+    "prism/v2/taskspec.py": "a43a50053debefb7f5ee1c29b7ccb949b5279df9a7e7d68ea047d52315d40caa",
+    "prism/v3/alignment.py": "a52e7d340924cc731c69ff7d6f2a4c3ab708d00ed4c7f913a4f5cee16e7070be",
+    "prism/v3/alignment_inputs.py": "b711a77ae98719091f60bdeff095e75c19053873222433402f1a358bafafc6b3",
+    "prism/v3/conditional_auxiliary.py": "59004ec0c340f7fdca5049a42019e20a07e26f57d8590985db7d58a6db141361",
+    "results/benchmark/atlas_proposed_t03_rollout_v1/config.json": "5c82e9073d801590cc818d4cc099ebc4cb896dab98f9f1ffe51c90927053a362",
+    "results/benchmark/atlas_region_proposer_v1/config.json": "cb6a2e68c6412516f98fc3237818d3b18b82153bd401295bee98fa0e49f01ef6",
+    "results/benchmark/atlas_t03_rotamer_v1/config.json": "d19def0b017c9719ddeabf902998a96dedd34af69b01490b5cb7b64e70522947",
+    "results/v3/atlas_v3_alignment_v1/attention.pt": "f39e535d3be889c47b53769121686d44c8519c5e7c878ac529dbca8f001c96df",
+    "results/v3/atlas_v3_alignment_v1/blind.pt": "ea1afc76fae0ce95e9ffbfe1b9b2d9a9ac9afa0be711f0bd0cacf73eef15c8ef",
+    "results/v3/atlas_v3_alignment_v1/config.json": "3be0b74dd628c2c1cf82a4f1542212c8c5379dbd31a0b28f2960d791d229aef3",
+    "results/v3/atlas_v3_alignment_v1/fit.json": "05b8be587f9240b3c508944c24518c3b6b9fd940c1635ee9f749ffea0faa148b",
+    "results/v3/atlas_v3_alignment_v1/pooled.pt": "92780176ee00ffb8230f512592d6feec257455c7262378b603f9b211051c5d4b",
+    "scripts/v2_benchmark_task_coverage.py": "e990382f3e54f1c873854803f335972b7d53a6e8aac6ccc84a7aa47625a109c7",
+    "scripts/v2_train_region_proposer.py": "952e5d55924b4937f6424d8742d21beb459eefbf065b9158f5a79ef65c137e2a",
+    "scripts/v2_train_relational_dynamics.py": "c745a9ceddee36e79502d989540952cb661e7f451fbe02fc204756658a9dd821",
+    "scripts/v3_atlas_conditional_auxiliary.py": "ca8d8f741ed2a822d60ac9ba163883c543048deb75cd73219db127b8ad368b86"
+  },
+  "stride_ns": 0.1,
+  "training_trajectories": 120
+}
