@@ -1,0 +1,89 @@
+{
+  "arms": [
+    "one",
+    "noise",
+    "message",
+    "multi"
+  ],
+  "bootstrap": "5000 paired canonical cluster resamples, separately by replica and unseen track, average all three train and three MC seed scores before inference; no development stage model selection.",
+  "commit": "068e6d60f0fca37f75cd1cde13ebf5c30040d81b",
+  "counts": {
+    "validation_protein": 496,
+    "validation_replica": 226,
+    "validation_replica_3": 240
+  },
+  "draws": {
+    "T02": 32,
+    "T04": 32,
+    "T11": 64
+  },
+  "functions": {
+    "compare_group": "71f1b2b095e1d49eebab20de355f6c3bf8a65a5cdf21ef94749f3d0fb86ad119",
+    "innovations": "e4998249c000bbd81c230f7dd9069b467189924a6245d8d0d6ff8cc8ccb43e50",
+    "raw_window": "1459d05cd3302bfff3076ca26df166f7de91574626dc1407c8d54279b4ffe08b",
+    "reference_case": "b5dea2eeb04bd13743ea4ebe66332a7d292bea160cb956ef0068887f5d54319d",
+    "static_data": "882c16cee40617f06e91ad16e8561f92743fd2f228ee1048e5bac911a4e0b654",
+    "translate": "50cebb1cb73f88e7663e9836b48b564869182989db329c8ee37bd882746cf1e6"
+  },
+  "horizon_ns": 5.0,
+  "layouts": [
+    "single",
+    "mixed"
+  ],
+  "mc_seeds": {
+    "T02": [
+      20261128,
+      20261129,
+      20261130
+    ],
+    "T04": [
+      20261128,
+      20261129,
+      20261130
+    ],
+    "T11": [
+      20261127,
+      20261128,
+      20261129
+    ]
+  },
+  "observation_ns": 2.0,
+  "physical_step_ns": 0.1,
+  "readout": "strict original directed T04 terminal Brier and T11 CDF Brier; T02 circular chord energy on all leads from draws using sorted pair term",
+  "references": [
+    "persistence",
+    "target_history_var",
+    "space_rolling_fixed",
+    "rolling_target",
+    "four_multi"
+  ],
+  "replay": "regenerate one original source per track from raw W21, all three families, both layouts, three training seeds; verify all generated physical path hashes at first MC seed for one/multi.",
+  "schema": "prism-relational-multistep-native-evaluation-v2",
+  "sources": {
+    "/liuyutian/PRISM/scripts/v2_evaluate_relational_multistep.py": "ff0798a7bdc2ff5114dd889077260f1d9009f629fbace5f843ebbb671797a0ea",
+    "/liuyutian/PRISM/scripts/v2_train_relational_multistep.py": "d5f3e5a4f8a1a8be96ea424ff7ab26f85f58446c3fb75584a50aada36b11a999",
+    "prism/v2/relational_dynamics.py": "78d374c36978ec9b3ba69031772de1b2763db9a336afad97ff70c3489b594fbb",
+    "results/benchmark/atlas_relational_multistep_v2/config.json": "575a8b09ff884625f1ddb85d094473736a842c6b12314bcbced9f76bd6a94158",
+    "results/benchmark/atlas_relational_multistep_v2/message_20261231.json": "a60939939221ea576bf73898565a0f740ea9cab201d9faaa2553cf3a6d2f6930",
+    "results/benchmark/atlas_relational_multistep_v2/message_20270101.json": "120b53677a23e4333d8b568f1903db845c583d87609976355b88f05fca79787d",
+    "results/benchmark/atlas_relational_multistep_v2/message_20270102.json": "3d3afc02d845b4b81e2928d6b368ffc26f39adcd60e1bbb23a1cab95d073b7e0",
+    "results/benchmark/atlas_relational_multistep_v2/noise_20261231.json": "1ac4183811773297fcb1a5df78ec2721e588f7b3bedffff05df38947b74c5fba",
+    "results/benchmark/atlas_relational_multistep_v2/noise_20270101.json": "f3993294026816c75af6aa1dcd3454dc0ec5a39d18da1abc5e810b497bb2da31",
+    "results/benchmark/atlas_relational_multistep_v2/noise_20270102.json": "2adbfbe40645038650d142b6d161a529f68e912163eddd839a48cc662a24e518",
+    "results/benchmark/atlas_relational_multistep_v2/one_20261231.json": "f4fd92e6e1f3291f69e8ac4945332095e0327ed63415d7ec5fbab2e2034b4823",
+    "results/benchmark/atlas_relational_multistep_v2/one_20270101.json": "326d642a29592bc0e09a556c12088059b552667b3d07b9ca554d9825c820f5a0",
+    "results/benchmark/atlas_relational_multistep_v2/one_20270102.json": "56c2ba803d87979cc8bbdaff3726419ecbf8ec0a19c5511f4da1241991379b1d",
+    "results/benchmark/atlas_relational_multistep_v2/seed_20261231.json": "8b0e6f7c8f092fa61b19702860f90ed2b37ad24a5c243294756d0b167a1cc53b",
+    "results/benchmark/atlas_relational_multistep_v2/seed_20270101.json": "3ac39028e14826b934a1c3026eeaa5bb49b013e60c184b6ef7261d443ea603e2",
+    "results/benchmark/atlas_relational_multistep_v2/seed_20270102.json": "b4496e1a1119cb43feac42cfaba95d911a914a6ac63d33aefe73821404333146",
+    "results/benchmark/deployed_prism_atlas_v1/config.json": "ce547a50ea7cb097c84b89501ca46539204b58b3847f98a06d0a30c11169be61",
+    "results/benchmark/deployed_prism_atlas_v1/queries.json.gz": "aae2831c286333c59a3fea0dcbddb5ae55804b235cb9f18dec27aafe12f2ac11",
+    "results/benchmark/deployed_prism_atlas_v1/scored.json.gz": "826853e3fda895f3462fa3642727fe3254339eaf3f8691fa3be4965731b24bf7"
+  },
+  "tested": "multi minus same-initialization one for each layout. Decompose into noise/message changes, mixed minus singleton only as representation diagnostic; print frozen legal references and actual state costs.",
+  "training_seeds": [
+    20261231,
+    20270101,
+    20270102
+  ]
+}
