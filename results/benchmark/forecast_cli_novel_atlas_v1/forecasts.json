@@ -1,0 +1,178 @@
+{
+  "actual_paths": 128,
+  "clip_bytes": 64400,
+  "clip_vs_native_max_nm": 0.000400543212890625,
+  "config_sha256": "8efa69c1bd04e3d7177cd3192814cd0cfc339774834cdf6c0159bb42c1a80868",
+  "prefix_sha256": "d979508f36c6d07cb4d3e89816618ade6299a7a1b8220dce0645faa466976711",
+  "rows": {
+    "site_1_name.json": {
+      "actions": [
+        {
+          "action": "STOP",
+          "atoms": [
+            4,
+            21,
+            45,
+            752,
+            766,
+            785
+          ],
+          "gain": 0.02287451239673785,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 15,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 1000000000.0
+        }
+      ],
+      "atom_indices": [
+        231,
+        233,
+        235,
+        242
+      ],
+      "captured_opens": 839,
+      "file_sha256": "6975a213eb177372a94447b5d0315797ad2bc551cd35898b0241bcdc7b0c7bd4",
+      "generation_s": 0.004159310832619667,
+      "mdtraj_prefix_max_rad": 1.3306537560708875e-07,
+      "path_sha256": "05054f5f21db3b1cc5ed1052d7964b2c12e706034d6ee753864fee56bd5a8dd1",
+      "preparation_s": 0.018330940045416355,
+      "raw_source_paths": [
+        "/liuyutian/protein_jepa/datasets/ATLAS/1ptq_A/1ptq_A.pdb"
+      ],
+      "raw_trajectory_opens": 0,
+      "retained_frames": [
+        3
+      ],
+      "static_bindings_match": true
+    },
+    "site_1_position.json": {
+      "actions": [
+        {
+          "action": "STOP",
+          "atoms": [
+            4,
+            21,
+            45,
+            752,
+            766,
+            785
+          ],
+          "gain": 0.02287451239673785,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 15,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 1000000000.0
+        }
+      ],
+      "atom_indices": [
+        231,
+        233,
+        235,
+        242
+      ],
+      "captured_opens": 839,
+      "file_sha256": "f9adaccb45d71b19a6964cea54adcfda8ddf3baae5c90bfefeb7c3e34f9d3230",
+      "generation_s": 0.00668186042457819,
+      "mdtraj_prefix_max_rad": 1.3306537560708875e-07,
+      "path_sha256": "05054f5f21db3b1cc5ed1052d7964b2c12e706034d6ee753864fee56bd5a8dd1",
+      "preparation_s": 0.044011485762894154,
+      "raw_source_paths": [
+        "/liuyutian/protein_jepa/datasets/ATLAS/1ptq_A/1ptq_A.pdb"
+      ],
+      "raw_trajectory_opens": 0,
+      "retained_frames": [
+        3
+      ],
+      "static_bindings_match": true
+    },
+    "site_2_name.json": {
+      "actions": [
+        {
+          "action": "STOP",
+          "atoms": [
+            215,
+            235,
+            246,
+            568,
+            582,
+            598
+          ],
+          "gain": -0.07336147328746771,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 15,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 1000000000.0
+        }
+      ],
+      "atom_indices": [
+        578,
+        580,
+        582,
+        594
+      ],
+      "captured_opens": 839,
+      "file_sha256": "44520d44af9c14b9f77aa0a70324d3dd16934ad47f5987d89e8f5ce4d840ca74",
+      "generation_s": 0.004175810143351555,
+      "mdtraj_prefix_max_rad": 2.0983670756535844e-07,
+      "path_sha256": "7008296b5bfc09f21691d801753346195f8a8d6ca5102a0d04ff244fa1f7469e",
+      "preparation_s": 0.018656393513083458,
+      "raw_source_paths": [
+        "/liuyutian/protein_jepa/datasets/ATLAS/1ptq_A/1ptq_A.pdb"
+      ],
+      "raw_trajectory_opens": 0,
+      "retained_frames": [
+        3
+      ],
+      "static_bindings_match": true
+    },
+    "site_2_position.json": {
+      "actions": [
+        {
+          "action": "STOP",
+          "atoms": [
+            215,
+            235,
+            246,
+            568,
+            582,
+            598
+          ],
+          "gain": -0.07336147328746771,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 15,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 1000000000.0
+        }
+      ],
+      "atom_indices": [
+        578,
+        580,
+        582,
+        594
+      ],
+      "captured_opens": 839,
+      "file_sha256": "469294139ed9e55aa3f7193cdd4d3b5daa02bfbcf8aaf470b0022feddbe3b330",
+      "generation_s": 0.0041958363726735115,
+      "mdtraj_prefix_max_rad": 2.0983670756535844e-07,
+      "path_sha256": "7008296b5bfc09f21691d801753346195f8a8d6ca5102a0d04ff244fa1f7469e",
+      "preparation_s": 0.02708067186176777,
+      "raw_source_paths": [
+        "/liuyutian/protein_jepa/datasets/ATLAS/1ptq_A/1ptq_A.pdb"
+      ],
+      "raw_trajectory_opens": 0,
+      "retained_frames": [
+        3
+      ],
+      "static_bindings_match": true
+    }
+  },
+  "same_site_alias_hashes_exact": true
+}
