@@ -81,3 +81,42 @@ def test_registered_graph_limit_covers_task_and_newly_induced_programs():
     assert all(sum(a.node.op==op for a in initial)<=2 for op in ("angle","distance","soft_contact"))
     assert any(a.node not in {v.node for v in bank} for a in bounded)
     assert len({a.node for a in bounded})==len(bounded)
+
+
+def test_bundle_can_select_two_supported_variables_when_greedy_stops(tmp_path):
+    import json
+
+    from prism.v2.bundle_projector import bundle_features, choose_bundle
+    from prism.v2.progressive_projector import bounded_proposals
+    from scripts.v2_forecast import load_projector
+
+    task, ref, observed = fixture()
+    bank = proposal_bank(task, ref, observed)
+    first = bounded_proposals(bank, (), 2)[0]
+    second = bounded_proposals(proposal_bank(task, ref, observed, (first,)), bank, 2)[0]
+    first_features = action_features(task, ref, observed, (), first)
+    second_features = action_features(task, ref, observed, (first,), second)
+
+    def constant(size, gain):
+        return dict(mean=[0.] * size, scale=[1.] * size, coef=[0.] * size, intercept=gain)
+
+    state = dict(schema=2, proposal_limit=2, thresholds=[.1, .1],
+                 support={support_key(task, (), first): 4},
+                 models={"0": constant(len(first_features), -.2)})
+    width = len(bundle_features(first_features, second_features))
+    checkpoint = dict(policy=state, bundle=dict(threshold=.1, ranker=constant(width, .4),
+                                             support={support_key(task, (first,), second): 4}))
+    path = tmp_path / "fit.json"
+    path.write_text(json.dumps(checkpoint))
+    policy = load_projector(path)
+    projection = policy.project(task, ref, observed, state_budget=4)
+    assert len(projection.auxiliaries) == 2
+    assert projection.auxiliaries[0].node == first.node
+    assert support_key(task, (first,), projection.auxiliaries[1]) in checkpoint["bundle"]["support"]
+    assert projection.state_scalars == 4
+    assert [step["action"] for step in projection.trace] == ["BUNDLE", "STOP"]
+    assert projection.trace[0]["gain"] == pytest.approx(.4)
+    assert policy.project(task, ref, observed, state_budget=4, max_adds=1).auxiliaries == ()
+    assert policy.project(task, ref, observed, state_budget=2).auxiliaries == ()
+    assert choose_bundle({"pair": .3}, greedy_gain=.4, threshold=.1) is None
+    assert choose_bundle({"pair": .2}, greedy_gain=0., threshold=.2) is None

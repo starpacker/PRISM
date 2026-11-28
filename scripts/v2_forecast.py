@@ -46,6 +46,15 @@ def _save(path, arrays):
             os.unlink(name)
 
 
+def load_projector(path):
+    checkpoint = json.loads(path.read_text())
+    if "bundle" in checkpoint:
+        from prism.v2.bundle_projector import BundleProjector
+
+        return BundleProjector.from_state(checkpoint)
+    return ProgressiveProjector.from_state(checkpoint["policy"])
+
+
 def load_history_policy(path):
     from prism.v2.conditional_history import ConditionalHistoryPolicy
     from prism.v2.runtime_matched_history import RuntimeMatchedHistoryPolicy
@@ -87,7 +96,7 @@ def main(argv=None):
     files = dict(pdb=args.pdb, prefix=args.prefix, task=args.task, model=args.model)
     if args.policy is not None:
         files["policy"] = args.policy
-        policy = ProgressiveProjector.from_state(json.loads(args.policy.read_text())["policy"])
+        policy = load_projector(args.policy)
     history_policy = None
     if args.history_policy is not None:
         files["history_policy"] = args.history_policy
