@@ -1,0 +1,2451 @@
+{
+  "chunks": [
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__1a62_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "1a62_A",
+        2
+      ],
+      "sha256": "4a2e8376d3e8ba17f2e20dc785cba808511c46844fa02b1cff02b39a8acb9440",
+      "timings": {
+        "conditional_history21": 0.021075132302939892,
+        "conditional_history3": 0.017849181778728962,
+        "conditional_history4": 0.017290856689214706,
+        "conditional_moments3": 0.024117354303598404,
+        "constant_history21": 0.012938651256263256,
+        "constant_history3": 0.011178997345268726,
+        "constant_history4": 0.010394479148089886,
+        "constant_moments3": 0.017203119583427906,
+        "persistence": 9.057484567165375e-05
+      },
+      "windows": 14,
+      "worker_s": 0.18528052885085344
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__1ail_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "1ail_A",
+        2
+      ],
+      "sha256": "c337bebb772e72654c93cfd4c5b70afe3366051e4ccd860fc610af6ba982b1f3",
+      "timings": {
+        "conditional_history21": 0.02010814193636179,
+        "conditional_history3": 0.016666517592966557,
+        "conditional_history4": 0.016457893885672092,
+        "conditional_moments3": 0.02314468938857317,
+        "constant_history21": 0.012033405713737011,
+        "constant_history3": 0.010415088385343552,
+        "constant_history4": 0.009725108742713928,
+        "constant_moments3": 0.01599521841853857,
+        "persistence": 8.091237396001816e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1760208997875452
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__1b2s_E__R2.npz",
+      "identity": [
+        "validation_replica",
+        "1b2s_E",
+        2
+      ],
+      "sha256": "0c679ef2cefc67747b27de7284a4e4d5f2654c1595f41069196240aedb81ec7d",
+      "timings": {
+        "conditional_history21": 0.020926174707710743,
+        "conditional_history3": 0.017777549102902412,
+        "conditional_history4": 0.017204921692609787,
+        "conditional_moments3": 0.023987297900021076,
+        "constant_history21": 0.012876089662313461,
+        "constant_history3": 0.011124522425234318,
+        "constant_history4": 0.010429027490317822,
+        "constant_moments3": 0.01708230935037136,
+        "persistence": 8.468795567750931e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1865273267030716
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__1bxy_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "1bxy_A",
+        2
+      ],
+      "sha256": "4fc74ebe799d4a7652583b303b96c7b9b7203d54fffa6c2b01afd0d456dfd844",
+      "timings": {
+        "conditional_history21": 0.02034303080290556,
+        "conditional_history3": 0.01667825598269701,
+        "conditional_history4": 0.016504742205142975,
+        "conditional_moments3": 0.023350308649241924,
+        "constant_history21": 0.011962810531258583,
+        "constant_history3": 0.011057660914957523,
+        "constant_history4": 0.009641148149967194,
+        "constant_moments3": 0.015895799733698368,
+        "persistence": 8.095428347587585e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1783152837306261
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__1by2_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "1by2_A",
+        2
+      ],
+      "sha256": "c617628df51709160f4bcd021d72fdd89ddd7c0cf6f0402610db1cb079d88abd",
+      "timings": {
+        "conditional_history21": 0.01968562602996826,
+        "conditional_history3": 0.01636931672692299,
+        "conditional_history4": 0.016132932156324387,
+        "conditional_moments3": 0.022687308490276337,
+        "constant_history21": 0.01180195715278387,
+        "constant_history3": 0.010099672712385654,
+        "constant_history4": 0.009554116986691952,
+        "constant_moments3": 0.015724227763712406,
+        "persistence": 7.658451795578003e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17315942328423262
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__1ctf_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "1ctf_A",
+        2
+      ],
+      "sha256": "9d062e8c07976145b3a3635404beeb7cf6fd49816d33f5b52f2fe4db9cdf43e3",
+      "timings": {
+        "conditional_history21": 0.019573993980884552,
+        "conditional_history3": 0.0163910249248147,
+        "conditional_history4": 0.01601927261799574,
+        "conditional_moments3": 0.022727401927113533,
+        "constant_history21": 0.011746780946850777,
+        "constant_history3": 0.010156957432627678,
+        "constant_history4": 0.009482089430093765,
+        "constant_moments3": 0.015714479610323906,
+        "persistence": 0.00029772985726594925
+      },
+      "windows": 14,
+      "worker_s": 0.17609834019094706
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__1bgf_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "1bgf_A",
+        1
+      ],
+      "sha256": "184001e1ce75a80b517e9aec2e4541df39458e60255473ece2a75161eb6f505d",
+      "timings": {
+        "conditional_history21": 0.01973131112754345,
+        "conditional_history3": 0.016554458998143673,
+        "conditional_history4": 0.016184508800506592,
+        "conditional_moments3": 0.02284024190157652,
+        "constant_history21": 0.011803213506937027,
+        "constant_history3": 0.010090520605444908,
+        "constant_history4": 0.009475033730268478,
+        "constant_moments3": 0.016705176793038845,
+        "persistence": 8.031073957681656e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17569650150835514
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__1dk8_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "1dk8_A",
+        1
+      ],
+      "sha256": "c234168537ccfcdeb2384cf7167cbe90faa5cf29867a3591d13a9a474f378b0c",
+      "timings": {
+        "conditional_history21": 0.020388437435030937,
+        "conditional_history3": 0.017272450029850006,
+        "conditional_history4": 0.01678259391337633,
+        "conditional_moments3": 0.023317611776292324,
+        "constant_history21": 0.012480046600103378,
+        "constant_history3": 0.010620630346238613,
+        "constant_history4": 0.010083251632750034,
+        "constant_moments3": 0.01653930451720953,
+        "persistence": 8.118338882923126e-05
+      },
+      "windows": 14,
+      "worker_s": 0.18283958546817303
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__1h02_B__R1.npz",
+      "identity": [
+        "validation_protein",
+        "1h02_B",
+        1
+      ],
+      "sha256": "e71d392f0b967f2bbd4a6f18cd41f4c9214ad478fc94050b7b1c62ab07cf17d0",
+      "timings": {
+        "conditional_history21": 0.01762579008936882,
+        "conditional_history3": 0.015030979178845882,
+        "conditional_history4": 0.014478595927357674,
+        "conditional_moments3": 0.020307102240622044,
+        "constant_history21": 0.010975033976137638,
+        "constant_history3": 0.00928207766264677,
+        "constant_history4": 0.008733692578971386,
+        "constant_moments3": 0.014351263642311096,
+        "persistence": 6.99581578373909e-05
+      },
+      "windows": 14,
+      "worker_s": 0.15410266071558
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__3mwz_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "3mwz_A",
+        1
+      ],
+      "sha256": "3d076b20d3f692b2e10f942d66f66a5fe543778593507ee851ba9afb69bd633d",
+      "timings": {
+        "conditional_history21": 0.01620537508279085,
+        "conditional_history3": 0.013655202463269234,
+        "conditional_history4": 0.013280323706567287,
+        "conditional_moments3": 0.018768036738038063,
+        "constant_history21": 0.009791149757802486,
+        "constant_history3": 0.008441702462732792,
+        "constant_history4": 0.007924809120595455,
+        "constant_moments3": 0.013151257298886776,
+        "persistence": 6.678234785795212e-05
+      },
+      "windows": 14,
+      "worker_s": 0.14564117789268494
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__2jdd_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "2jdd_A",
+        1
+      ],
+      "sha256": "bf8f3f8861ccbefcf86d199b9803ae2297582d6bee70fa83e95f1eb9f2a6aa8f",
+      "timings": {
+        "conditional_history21": 0.019633157178759575,
+        "conditional_history3": 0.01650342997163534,
+        "conditional_history4": 0.01599384192377329,
+        "conditional_moments3": 0.022703911177814007,
+        "constant_history21": 0.011951013468205929,
+        "constant_history3": 0.010164695791900158,
+        "constant_history4": 0.009599367156624794,
+        "constant_moments3": 0.015855468809604645,
+        "persistence": 7.906090468168259e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17500513792037964
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__1pch_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "1pch_A",
+        1
+      ],
+      "sha256": "3bfed11726ce12fbbdd28aac486cd88e73b4b3af8836e8ac50f3aa9d98038970",
+      "timings": {
+        "conditional_history21": 0.019395812414586544,
+        "conditional_history3": 0.016296830028295517,
+        "conditional_history4": 0.01589926052838564,
+        "conditional_moments3": 0.02252218872308731,
+        "constant_history21": 0.01179282832890749,
+        "constant_history3": 0.010107056237757206,
+        "constant_history4": 0.009472426027059555,
+        "constant_moments3": 0.015639953315258026,
+        "persistence": 7.631536573171616e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1775523778051138
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__2pag_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "2pag_A",
+        1
+      ],
+      "sha256": "893f6e89af0f30e2c1bb9793227f9dab847e156fd9892feb15ddcb154f46e9e4",
+      "timings": {
+        "conditional_history21": 0.019471654668450356,
+        "conditional_history3": 0.016276082955300808,
+        "conditional_history4": 0.015880749560892582,
+        "conditional_moments3": 0.02268173824995756,
+        "constant_history21": 0.011718269437551498,
+        "constant_history3": 0.010116010904312134,
+        "constant_history4": 0.009480209089815617,
+        "constant_moments3": 0.015646432526409626,
+        "persistence": 7.960759103298187e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17312848567962646
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__4eo1_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "4eo1_A",
+        1
+      ],
+      "sha256": "b2d4691dd2e82eb761c9b01f377d0a97863864e49bedf304863bbc9eb986c6a4",
+      "timings": {
+        "conditional_history21": 0.019409037195146084,
+        "conditional_history3": 0.016234801150858402,
+        "conditional_history4": 0.01586818415671587,
+        "conditional_moments3": 0.022365919314324856,
+        "constant_history21": 0.011638486757874489,
+        "constant_history3": 0.009989563375711441,
+        "constant_history4": 0.009348854422569275,
+        "constant_moments3": 0.01548238005489111,
+        "persistence": 7.663015276193619e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17356220446527004
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__7ead_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "7ead_A",
+        1
+      ],
+      "sha256": "ae42dffefb843f454d47ab604610e750bd494284893310832642f1f26bd78837",
+      "timings": {
+        "conditional_history21": 0.02006944641470909,
+        "conditional_history3": 0.01640351675450802,
+        "conditional_history4": 0.015974288806319237,
+        "conditional_moments3": 0.022275444120168686,
+        "constant_history21": 0.011724150739610195,
+        "constant_history3": 0.010043171234428883,
+        "constant_history4": 0.009441044181585312,
+        "constant_moments3": 0.015634337440133095,
+        "persistence": 7.762107998132706e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17463437467813492
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__4oe9_B__R1.npz",
+      "identity": [
+        "validation_protein",
+        "4oe9_B",
+        1
+      ],
+      "sha256": "dba3c3df6342e47c74ac041eb6ce16c2988b2427119555243589b8d83e8c44d9",
+      "timings": {
+        "conditional_history21": 0.01924019679427147,
+        "conditional_history3": 0.016306561417877674,
+        "conditional_history4": 0.015824063681066036,
+        "conditional_moments3": 0.022291752509772778,
+        "constant_history21": 0.011763595044612885,
+        "constant_history3": 0.01007307693362236,
+        "constant_history4": 0.009467101655900478,
+        "constant_moments3": 0.015688227489590645,
+        "persistence": 7.580220699310303e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17517812084406614
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__5yrv_I__R1.npz",
+      "identity": [
+        "validation_protein",
+        "5yrv_I",
+        1
+      ],
+      "sha256": "0ad79433f42a612e661af2cce7e34f6a822df856dc77e2cc97f3165bc514e4a4",
+      "timings": {
+        "conditional_history21": 0.016066769137978554,
+        "conditional_history3": 0.013446725904941559,
+        "conditional_history4": 0.013168929144740105,
+        "conditional_moments3": 0.019366837106645107,
+        "constant_history21": 0.009706630371510983,
+        "constant_history3": 0.007923933677375317,
+        "constant_history4": 0.007783174514770508,
+        "constant_moments3": 0.012807130813598633,
+        "persistence": 6.122887134552002e-05
+      },
+      "windows": 14,
+      "worker_s": 0.14229619409888983
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__2x5g_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "2x5g_A",
+        1
+      ],
+      "sha256": "106868daeedd0da67116db924a8c1d849514c4b337a06a439ee038eefdbb623b",
+      "timings": {
+        "conditional_history21": 0.0161611782386899,
+        "conditional_history3": 0.013422705233097076,
+        "conditional_history4": 0.013241021893918514,
+        "conditional_moments3": 0.01882811263203621,
+        "constant_history21": 0.009830394759774208,
+        "constant_history3": 0.007897130213677883,
+        "constant_history4": 0.007795401848852634,
+        "constant_moments3": 0.012800775468349457,
+        "persistence": 6.032455712556839e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1438209842890501
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__2vac_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "2vac_A",
+        1
+      ],
+      "sha256": "9eea42f6ce7b3e6fbc0f1cd665ac442eebbfc3d61d480fbcd6a44e5480020fff",
+      "timings": {
+        "conditional_history21": 0.019280927255749702,
+        "conditional_history3": 0.015940667130053043,
+        "conditional_history4": 0.015859433449804783,
+        "conditional_moments3": 0.02235398441553116,
+        "constant_history21": 0.011462105438113213,
+        "constant_history3": 0.009291677735745907,
+        "constant_history4": 0.00926987361162901,
+        "constant_moments3": 0.01512434333562851,
+        "persistence": 7.440708577632904e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1676602866500616
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__3ov5_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "3ov5_A",
+        1
+      ],
+      "sha256": "f7260ac38c4afc999f87a63d5c54a6053017419b362a2e8bfe22dd38f63f4801",
+      "timings": {
+        "conditional_history21": 0.01935516018420458,
+        "conditional_history3": 0.016046812757849693,
+        "conditional_history4": 0.015731552615761757,
+        "conditional_moments3": 0.022414744831621647,
+        "constant_history21": 0.011447655968368053,
+        "constant_history3": 0.009360264986753464,
+        "constant_history4": 0.00921635702252388,
+        "constant_moments3": 0.015064476989209652,
+        "persistence": 7.29067251086235e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17080154176801443
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__5b3p_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "5b3p_A",
+        1
+      ],
+      "sha256": "8142ce457720d8cd1906cdefadff2183b7f0357d98f5683454a2dc0e2b993660",
+      "timings": {
+        "conditional_history21": 0.019191143102943897,
+        "conditional_history3": 0.015902788378298283,
+        "conditional_history4": 0.015731138177216053,
+        "conditional_moments3": 0.022264905273914337,
+        "constant_history21": 0.011431549675762653,
+        "constant_history3": 0.009342106059193611,
+        "constant_history4": 0.009221951477229595,
+        "constant_moments3": 0.0150911258533597,
+        "persistence": 7.164478302001953e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1686533074826002
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__3ofg_B__R1.npz",
+      "identity": [
+        "validation_protein",
+        "3ofg_B",
+        1
+      ],
+      "sha256": "51ef5220811c19627cad894b66ab8f9d55061ab1bbbc6f68762bd512b19c5409",
+      "timings": {
+        "conditional_history21": 0.019092620350420475,
+        "conditional_history3": 0.015927400439977646,
+        "conditional_history4": 0.015844935551285744,
+        "conditional_moments3": 0.022273927927017212,
+        "constant_history21": 0.011432597413659096,
+        "constant_history3": 0.009322898462414742,
+        "constant_history4": 0.00920010544359684,
+        "constant_moments3": 0.015055429190397263,
+        "persistence": 7.385388016700745e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16975454986095428
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__1rlk_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "1rlk_A",
+        1
+      ],
+      "sha256": "a0513b01b30949e431935789642646141abe36f1f366a7112b7a7e9c64496cbe",
+      "timings": {
+        "conditional_history21": 0.019338720478117466,
+        "conditional_history3": 0.0159899378195405,
+        "conditional_history4": 0.01586307492107153,
+        "conditional_moments3": 0.022374817170202732,
+        "constant_history21": 0.011417077854275703,
+        "constant_history3": 0.00933780986815691,
+        "constant_history4": 0.009258325211703777,
+        "constant_moments3": 0.015063023194670677,
+        "persistence": 7.095187902450562e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1715472610667348
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__6dlm_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "6dlm_A",
+        1
+      ],
+      "sha256": "16561e3b1445a5fedf774bacbf8d48624889535392ea94ab98335eaab2bcd513",
+      "timings": {
+        "conditional_history21": 0.019245779141783714,
+        "conditional_history3": 0.015926634892821312,
+        "conditional_history4": 0.01584524381905794,
+        "conditional_moments3": 0.022271267138421535,
+        "constant_history21": 0.01147126778960228,
+        "constant_history3": 0.009295091964304447,
+        "constant_history4": 0.009313623420894146,
+        "constant_moments3": 0.015147971920669079,
+        "persistence": 7.394235581159592e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16663331538438797
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__6odd_B__R1.npz",
+      "identity": [
+        "validation_protein",
+        "6odd_B",
+        1
+      ],
+      "sha256": "df149f425a96e2f65f9b5ccd554ea82c060b47ff6975efbea5c677eb1d5bd35a",
+      "timings": {
+        "conditional_history21": 0.019154834561049938,
+        "conditional_history3": 0.015902571380138397,
+        "conditional_history4": 0.015725738368928432,
+        "conditional_moments3": 0.022224703803658485,
+        "constant_history21": 0.011469719000160694,
+        "constant_history3": 0.009335676208138466,
+        "constant_history4": 0.009223002940416336,
+        "constant_moments3": 0.015147620812058449,
+        "persistence": 7.221568375825882e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16614569537341595
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__2y39_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "2y39_A",
+        1
+      ],
+      "sha256": "4bd0a72f11dc1883771206420d0812b8782cca6faa7a55b5064198301cc6584d",
+      "timings": {
+        "conditional_history21": 0.019271922297775745,
+        "conditional_history3": 0.015969112515449524,
+        "conditional_history4": 0.015698798932135105,
+        "conditional_moments3": 0.022306633181869984,
+        "constant_history21": 0.011456637643277645,
+        "constant_history3": 0.009307575412094593,
+        "constant_history4": 0.009259830228984356,
+        "constant_moments3": 0.015155341476202011,
+        "persistence": 7.11735337972641e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16674236860126257
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__2pw8_I__R1.npz",
+      "identity": [
+        "validation_protein",
+        "2pw8_I",
+        1
+      ],
+      "sha256": "422109f172c76645828403a9675e4aadb6027346e6af4a7003b5eedeee5aebc5",
+      "timings": {
+        "conditional_history21": 0.019055543467402458,
+        "conditional_history3": 0.01575065217912197,
+        "conditional_history4": 0.015648482367396355,
+        "conditional_moments3": 0.022030974738299847,
+        "constant_history21": 0.01140429824590683,
+        "constant_history3": 0.009282004088163376,
+        "constant_history4": 0.009202922694385052,
+        "constant_moments3": 0.015029087662696838,
+        "persistence": 7.165782153606415e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16760111041367054
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__1krn_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "1krn_A",
+        1
+      ],
+      "sha256": "1a313c14799aba7fdc8b0482ee0c023e3c3eef39ecd61920e8bc26abf9d48822",
+      "timings": {
+        "conditional_history21": 0.01930518075823784,
+        "conditional_history3": 0.015940251760184765,
+        "conditional_history4": 0.015754536725580692,
+        "conditional_moments3": 0.022363990545272827,
+        "constant_history21": 0.011429857462644577,
+        "constant_history3": 0.00930369645357132,
+        "constant_history4": 0.009213292971253395,
+        "constant_moments3": 0.01506147813051939,
+        "persistence": 7.754471153020859e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17295670695602894
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__6jpt_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "6jpt_A",
+        1
+      ],
+      "sha256": "0736649bb6c28218c5ff29ba9bc0e88cd65c534b20f34b4e680d539fe4ad10bb",
+      "timings": {
+        "conditional_history21": 0.020057392306625843,
+        "conditional_history3": 0.017240386456251144,
+        "conditional_history4": 0.016368094831705093,
+        "conditional_moments3": 0.023419620469212532,
+        "constant_history21": 0.011797565035521984,
+        "constant_history3": 0.009584762156009674,
+        "constant_history4": 0.009428237564861774,
+        "constant_moments3": 0.0158582990989089,
+        "persistence": 7.344316691160202e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17961573228240013
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__4a56_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "4a56_A",
+        1
+      ],
+      "sha256": "4c5e498dad34c438e47a9ecefe88f6dc39f98a41f7d62e5a25572f5b763b53f4",
+      "timings": {
+        "conditional_history21": 0.019194875843822956,
+        "conditional_history3": 0.015861894004046917,
+        "conditional_history4": 0.015768636018037796,
+        "conditional_moments3": 0.02240161783993244,
+        "constant_history21": 0.011431660503149033,
+        "constant_history3": 0.009293799288570881,
+        "constant_history4": 0.009213857352733612,
+        "constant_moments3": 0.015093732625246048,
+        "persistence": 7.19558447599411e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17027477268129587
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__3jtz_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "3jtz_A",
+        1
+      ],
+      "sha256": "69fb05b1ba2328b2269bfa074ce4c0da076234678e5f9ab78df3ef999d4ab4e1",
+      "timings": {
+        "conditional_history21": 0.019150080159306526,
+        "conditional_history3": 0.015844072215259075,
+        "conditional_history4": 0.015644416213035583,
+        "conditional_moments3": 0.022126437164843082,
+        "constant_history21": 0.011432958766818047,
+        "constant_history3": 0.00933490227907896,
+        "constant_history4": 0.009297418408095837,
+        "constant_moments3": 0.01508015301078558,
+        "persistence": 6.754044443368912e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1701654139906168
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__2p9x_D__R1.npz",
+      "identity": [
+        "validation_protein",
+        "2p9x_D",
+        1
+      ],
+      "sha256": "519d63fc95fadb921733f389d80c1fb2c4229d1abc61a574704c77c37fefe90d",
+      "timings": {
+        "conditional_history21": 0.019260638393461704,
+        "conditional_history3": 0.016006942838430405,
+        "conditional_history4": 0.015757106244564056,
+        "conditional_moments3": 0.022388748824596405,
+        "constant_history21": 0.01143971923738718,
+        "constant_history3": 0.00931635219603777,
+        "constant_history4": 0.009222918190062046,
+        "constant_moments3": 0.015077296644449234,
+        "persistence": 7.229205220937729e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17215985618531704
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__1o4k_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "1o4k_A",
+        1
+      ],
+      "sha256": "153d067c7a97ab4bf7967f224ed3d68f7f22045adcd89b3a789d4200e8427dc3",
+      "timings": {
+        "conditional_history21": 0.01615067943930626,
+        "conditional_history3": 0.01348124910145998,
+        "conditional_history4": 0.013380197808146477,
+        "conditional_moments3": 0.01926966942846775,
+        "constant_history21": 0.009571999311447144,
+        "constant_history3": 0.00790779571980238,
+        "constant_history4": 0.007814595475792885,
+        "constant_moments3": 0.012693473137915134,
+        "persistence": 6.097368896007538e-05
+      },
+      "windows": 14,
+      "worker_s": 0.14507616218179464
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__3fp5_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "3fp5_A",
+        1
+      ],
+      "sha256": "31169dfc481cadbb2047cbda53d38623a34e0d226b830d52bdc9417b31d9764e",
+      "timings": {
+        "conditional_history21": 0.016145508736371994,
+        "conditional_history3": 0.01346694864332676,
+        "conditional_history4": 0.013266053982079029,
+        "conditional_moments3": 0.019146475940942764,
+        "constant_history21": 0.009732316248118877,
+        "constant_history3": 0.00783904641866684,
+        "constant_history4": 0.007778096944093704,
+        "constant_moments3": 0.012607226148247719,
+        "persistence": 6.0196034610271454e-05
+      },
+      "windows": 14,
+      "worker_s": 0.14307405706495047
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__3txs_C__R1.npz",
+      "identity": [
+        "validation_protein",
+        "3txs_C",
+        1
+      ],
+      "sha256": "9a79ba87c266447af3526e708431947aa98a4fbd80dc8b3c47fce0c823e984e1",
+      "timings": {
+        "conditional_history21": 0.01917098369449377,
+        "conditional_history3": 0.015993019565939903,
+        "conditional_history4": 0.01573150046169758,
+        "conditional_moments3": 0.022258661687374115,
+        "constant_history21": 0.011370502412319183,
+        "constant_history3": 0.009372249245643616,
+        "constant_history4": 0.009264141321182251,
+        "constant_moments3": 0.015237425453960896,
+        "persistence": 7.257703691720963e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1664051590487361
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__1qdd_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "1qdd_A",
+        1
+      ],
+      "sha256": "8f50adc7fdbae195c560008890dda41be1342fb9f9a08d9b7ea6ead7bdd788d5",
+      "timings": {
+        "conditional_history21": 0.019131281413137913,
+        "conditional_history3": 0.015897865407168865,
+        "conditional_history4": 0.0157499760389328,
+        "conditional_moments3": 0.022577897645533085,
+        "constant_history21": 0.011348496191203594,
+        "constant_history3": 0.009307336993515491,
+        "constant_history4": 0.009250419214367867,
+        "constant_moments3": 0.014904029667377472,
+        "persistence": 7.027573883533478e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1705559277907014
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__5wfy_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "5wfy_A",
+        1
+      ],
+      "sha256": "44310074d9c1036054c202e88d88ed55e953e3e1e50e9fa9b7065be456dec522",
+      "timings": {
+        "conditional_history21": 0.019082024693489075,
+        "conditional_history3": 0.015885576605796814,
+        "conditional_history4": 0.01569986529648304,
+        "conditional_moments3": 0.022296978160738945,
+        "constant_history21": 0.01134810782968998,
+        "constant_history3": 0.009313948452472687,
+        "constant_history4": 0.009175402112305164,
+        "constant_moments3": 0.015244807116687298,
+        "persistence": 7.014628499746323e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17056508176028728
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__2wcu_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "2wcu_A",
+        1
+      ],
+      "sha256": "41c09728b46eea8d388e1e58682f27abfdb652cbdbeed03398591d433549ce2e",
+      "timings": {
+        "conditional_history21": 0.01895701326429844,
+        "conditional_history3": 0.015936970710754395,
+        "conditional_history4": 0.015627624467015266,
+        "conditional_moments3": 0.022147689945995808,
+        "constant_history21": 0.011321337893605232,
+        "constant_history3": 0.009342296980321407,
+        "constant_history4": 0.00920042023062706,
+        "constant_moments3": 0.015145726501941681,
+        "persistence": 6.998889148235321e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16781463380903006
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__1vcc_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "1vcc_A",
+        1
+      ],
+      "sha256": "db29ca40da6ce3cf3f2a4f2c1f3a156a9943615bfed9186048a352d599cfe15b",
+      "timings": {
+        "conditional_history21": 0.019218419678509235,
+        "conditional_history3": 0.016002178192138672,
+        "conditional_history4": 0.015752115286886692,
+        "conditional_moments3": 0.022611801512539387,
+        "constant_history21": 0.011373196728527546,
+        "constant_history3": 0.009281852282583714,
+        "constant_history4": 0.009266895242035389,
+        "constant_moments3": 0.015276194550096989,
+        "persistence": 7.269904017448425e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17094557732343674
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__4wlr_B__R1.npz",
+      "identity": [
+        "validation_protein",
+        "4wlr_B",
+        1
+      ],
+      "sha256": "d754b9f7648c1a53b43a211b74cf92067851e481381ddd5f1569192da0ef5d1e",
+      "timings": {
+        "conditional_history21": 0.01889803260564804,
+        "conditional_history3": 0.015728979371488094,
+        "conditional_history4": 0.015617430210113525,
+        "conditional_moments3": 0.02211542520672083,
+        "constant_history21": 0.01135598961263895,
+        "constant_history3": 0.009253363125026226,
+        "constant_history4": 0.00920134037733078,
+        "constant_moments3": 0.015173929743468761,
+        "persistence": 6.965361535549164e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16660263948142529
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__5bnh_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "5bnh_A",
+        1
+      ],
+      "sha256": "a8c125d660891d597392e691c926854215375a8be9aa81130c4b6c64b7a7b7e3",
+      "timings": {
+        "conditional_history21": 0.019181582145392895,
+        "conditional_history3": 0.01589139737188816,
+        "conditional_history4": 0.01583375595510006,
+        "conditional_moments3": 0.022449972108006477,
+        "constant_history21": 0.011384409852325916,
+        "constant_history3": 0.009393295273184776,
+        "constant_history4": 0.009233345277607441,
+        "constant_moments3": 0.015227224677801132,
+        "persistence": 7.013045251369476e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16935856267809868
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__2vm5_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "2vm5_A",
+        1
+      ],
+      "sha256": "1c4f5a4a74279720ee39dea42fc2c2ebd900a9b7166d15ee5bae96002305fbec",
+      "timings": {
+        "conditional_history21": 0.018876262940466404,
+        "conditional_history3": 0.015887300483882427,
+        "conditional_history4": 0.015578068792819977,
+        "conditional_moments3": 0.022159293293952942,
+        "constant_history21": 0.011324548162519932,
+        "constant_history3": 0.0092865489423275,
+        "constant_history4": 0.009200370870530605,
+        "constant_moments3": 0.01517569087445736,
+        "persistence": 7.159169763326645e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17106127087026834
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__6anz_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "6anz_A",
+        1
+      ],
+      "sha256": "a17018cf9c5e702620d0916d257cd74fff4136f2a37732a6edfbd1957ba6b030",
+      "timings": {
+        "conditional_history21": 0.01910864282399416,
+        "conditional_history3": 0.015979209914803505,
+        "conditional_history4": 0.015765749849379063,
+        "conditional_moments3": 0.022621700540184975,
+        "constant_history21": 0.011356744915246964,
+        "constant_history3": 0.009331640787422657,
+        "constant_history4": 0.00921355839818716,
+        "constant_moments3": 0.014923332259058952,
+        "persistence": 7.188413292169571e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1697525419294834
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__3rjs_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "3rjs_A",
+        1
+      ],
+      "sha256": "d428f3a89459a4125c2de90a0f870d69bc13b8e0a1a915d44ae1d821033d04ee",
+      "timings": {
+        "conditional_history21": 0.01921953074634075,
+        "conditional_history3": 0.01588983926922083,
+        "conditional_history4": 0.015705060213804245,
+        "conditional_moments3": 0.022693319246172905,
+        "constant_history21": 0.011328497901558876,
+        "constant_history3": 0.009283434599637985,
+        "constant_history4": 0.009225900284945965,
+        "constant_moments3": 0.014952518045902252,
+        "persistence": 7.186084985733032e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17212023958563805
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__3luu_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "3luu_A",
+        1
+      ],
+      "sha256": "1662ce307b64e9677758f73737844b9f2be20f40d232359ad6729d128b78e0e0",
+      "timings": {
+        "conditional_history21": 0.01958891749382019,
+        "conditional_history3": 0.016025040298700333,
+        "conditional_history4": 0.015731743536889553,
+        "conditional_moments3": 0.022642620839178562,
+        "constant_history21": 0.011338808573782444,
+        "constant_history3": 0.00927168969064951,
+        "constant_history4": 0.00919442530721426,
+        "constant_moments3": 0.014888226054608822,
+        "persistence": 7.091276347637177e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17443601228296757
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__1yoc_B__R1.npz",
+      "identity": [
+        "validation_protein",
+        "1yoc_B",
+        1
+      ],
+      "sha256": "adcdc58700e4903bd56a2a34d872e1a28b3c38337183be3286d809fc70fd6190",
+      "timings": {
+        "conditional_history21": 0.019116731360554695,
+        "conditional_history3": 0.01591748557984829,
+        "conditional_history4": 0.01565267238765955,
+        "conditional_moments3": 0.02221254352480173,
+        "constant_history21": 0.011378304101526737,
+        "constant_history3": 0.009309308603405952,
+        "constant_history4": 0.009271855466067791,
+        "constant_moments3": 0.015259806998074055,
+        "persistence": 7.107667624950409e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1679410459473729
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__3d7a_B__R1.npz",
+      "identity": [
+        "validation_protein",
+        "3d7a_B",
+        1
+      ],
+      "sha256": "0d6e2797ff4abd7123ba04175f718521a7305ff83e89827d9d143c30d1bbeecc",
+      "timings": {
+        "conditional_history21": 0.01922509726136923,
+        "conditional_history3": 0.016133048571646214,
+        "conditional_history4": 0.015625291503965855,
+        "conditional_moments3": 0.022286849096417427,
+        "constant_history21": 0.011429039761424065,
+        "constant_history3": 0.009390019811689854,
+        "constant_history4": 0.00932927057147026,
+        "constant_moments3": 0.015256847254931927,
+        "persistence": 7.150508463382721e-05
+      },
+      "windows": 14,
+      "worker_s": 0.21165422163903713
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__4q0y_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "4q0y_A",
+        1
+      ],
+      "sha256": "cb0efb06b616a2b9c0e22175a35615859a713f49695e5d29d677bb2b1d0683df",
+      "timings": {
+        "conditional_history21": 0.02112160436809063,
+        "conditional_history3": 0.016978315077722073,
+        "conditional_history4": 0.01677646767348051,
+        "conditional_moments3": 0.024123286828398705,
+        "constant_history21": 0.011934681795537472,
+        "constant_history3": 0.009869749657809734,
+        "constant_history4": 0.009711960330605507,
+        "constant_moments3": 0.015952819027006626,
+        "persistence": 7.349997758865356e-05
+      },
+      "windows": 14,
+      "worker_s": 0.21842053160071373
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__1ve0_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "1ve0_A",
+        1
+      ],
+      "sha256": "4cc5bc01d11237b7e884f6212588c53cbad6210be369db9ffc878331339be0c8",
+      "timings": {
+        "conditional_history21": 0.05525555741041899,
+        "conditional_history3": 0.013520798645913601,
+        "conditional_history4": 0.013441229239106178,
+        "conditional_moments3": 0.019193616695702076,
+        "constant_history21": 0.009585605002939701,
+        "constant_history3": 0.007901333272457123,
+        "constant_history4": 0.007792833261191845,
+        "constant_moments3": 0.012832692824304104,
+        "persistence": 6.130523979663849e-05
+      },
+      "windows": 14,
+      "worker_s": 0.20995789859443903
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__3pkz_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "3pkz_A",
+        1
+      ],
+      "sha256": "11610b853b17a21447847f4795b6eb84566d289660db0feac0f3a54751da3afd",
+      "timings": {
+        "conditional_history21": 0.01616887655109167,
+        "conditional_history3": 0.01360053289681673,
+        "conditional_history4": 0.013344598934054375,
+        "conditional_moments3": 0.0189804770052433,
+        "constant_history21": 0.04854449350386858,
+        "constant_history3": 0.007865192368626595,
+        "constant_history4": 0.0078048100695014,
+        "constant_moments3": 0.012841084972023964,
+        "persistence": 5.998089909553528e-05
+      },
+      "windows": 14,
+      "worker_s": 0.20851758867502213
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__1wna_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "1wna_A",
+        1
+      ],
+      "sha256": "4789cc6d33a476230283d6d93e14181ba0a76bc6a5a6e43f170f04f11b88c9bd",
+      "timings": {
+        "conditional_history21": 0.01930293906480074,
+        "conditional_history3": 0.018770196475088596,
+        "conditional_history4": 0.045646571554243565,
+        "conditional_moments3": 0.02251771092414856,
+        "constant_history21": 0.011370167136192322,
+        "constant_history3": 0.009373472072184086,
+        "constant_history4": 0.04903658293187618,
+        "constant_moments3": 0.015147578902542591,
+        "persistence": 7.231254130601883e-05
+      },
+      "windows": 14,
+      "worker_s": 0.24248025845736265
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__1sei_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "1sei_A",
+        1
+      ],
+      "sha256": "b750138c86142d36b33c9aedf450902483f40e0dc0ed3101271d302d04a97aa6",
+      "timings": {
+        "conditional_history21": 0.019312207587063313,
+        "conditional_history3": 0.04576918110251427,
+        "conditional_history4": 0.015831798315048218,
+        "conditional_moments3": 0.061353763565421104,
+        "constant_history21": 0.01141816284507513,
+        "constant_history3": 0.0093148835003376,
+        "constant_history4": 0.009225537069141865,
+        "constant_moments3": 0.014997412450611591,
+        "persistence": 7.087551057338715e-05
+      },
+      "windows": 14,
+      "worker_s": 0.23763891495764256
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__3nuf_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "3nuf_A",
+        1
+      ],
+      "sha256": "4f19306d256eec103273786849a5cf212489ed92f8cd2b145ca1bd155acc38d0",
+      "timings": {
+        "conditional_history21": 0.01919514499604702,
+        "conditional_history3": 0.04577525891363621,
+        "conditional_history4": 0.015857523307204247,
+        "conditional_moments3": 0.06124084163457155,
+        "constant_history21": 0.011418853886425495,
+        "constant_history3": 0.009376570582389832,
+        "constant_history4": 0.009224156849086285,
+        "constant_moments3": 0.01526989322155714,
+        "persistence": 7.165037095546722e-05
+      },
+      "windows": 14,
+      "worker_s": 0.23896184377372265
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__3fyb_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "3fyb_A",
+        1
+      ],
+      "sha256": "a7e87c5b8e161233a154700aa7ec4a117c5465a9044c1264a20e44d24a30e904",
+      "timings": {
+        "conditional_history21": 0.020097745582461357,
+        "conditional_history3": 0.04598456900566816,
+        "conditional_history4": 0.01636512391269207,
+        "conditional_moments3": 0.06252829730510712,
+        "constant_history21": 0.013141958974301815,
+        "constant_history3": 0.009639774449169636,
+        "constant_history4": 0.00934880692511797,
+        "constant_moments3": 0.01538357138633728,
+        "persistence": 7.666926831007004e-05
+      },
+      "windows": 14,
+      "worker_s": 0.2445070818066597
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__1wq6_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "1wq6_A",
+        1
+      ],
+      "sha256": "8bb084d791498e7ab75b13f20d0b17d7c4a3de2b31169151355b3d3404eafa43",
+      "timings": {
+        "conditional_history21": 0.02037286013364792,
+        "conditional_history3": 0.016934437677264214,
+        "conditional_history4": 0.053880475461483,
+        "conditional_moments3": 0.025720336474478245,
+        "constant_history21": 0.012204136699438095,
+        "constant_history3": 0.0402184696868062,
+        "constant_history4": 0.010063228197395802,
+        "constant_moments3": 0.016362644731998444,
+        "persistence": 7.51810148358345e-05
+      },
+      "windows": 14,
+      "worker_s": 0.24147158302366734
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__3ajf_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "3ajf_A",
+        1
+      ],
+      "sha256": "ce73e4a0ed25c12da455db5ead6d4c54aa7c001aee66221f770396884229da6f",
+      "timings": {
+        "conditional_history21": 0.05997772701084614,
+        "conditional_history3": 0.0159091604873538,
+        "conditional_history4": 0.015696684829890728,
+        "conditional_moments3": 0.02248439285904169,
+        "constant_history21": 0.04113700147718191,
+        "constant_history3": 0.009354479610919952,
+        "constant_history4": 0.01099159475415945,
+        "constant_moments3": 0.015057133510708809,
+        "persistence": 7.066968828439713e-05
+      },
+      "windows": 14,
+      "worker_s": 0.24509613309055567
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_protein__7fd1_A__R1.npz",
+      "identity": [
+        "validation_protein",
+        "7fd1_A",
+        1
+      ],
+      "sha256": "bc038d10b0ca84a4225615f9271e907ff76b5e75205729e6945c5d424d7e09cd",
+      "timings": {
+        "conditional_history21": 0.017760775052011013,
+        "conditional_history3": 0.01469859853386879,
+        "conditional_history4": 0.05630769394338131,
+        "conditional_moments3": 0.020561791956424713,
+        "constant_history21": 0.010770952329039574,
+        "constant_history3": 0.008817050606012344,
+        "constant_history4": 0.038522642105817795,
+        "constant_moments3": 0.014227131381630898,
+        "persistence": 6.653368473052979e-05
+      },
+      "windows": 14,
+      "worker_s": 0.22388555947691202
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__2xdg_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "2xdg_A",
+        2
+      ],
+      "sha256": "6aecd622057ee6c2a530be7f2d3f029fedd7132ac5ea2bc23728f7202b4a85e2",
+      "timings": {
+        "conditional_history21": 0.01920621283352375,
+        "conditional_history3": 0.015963133424520493,
+        "conditional_history4": 0.05574794486165047,
+        "conditional_moments3": 0.022421270608901978,
+        "constant_history21": 0.04111396335065365,
+        "constant_history3": 0.009303826838731766,
+        "constant_history4": 0.009264585562050343,
+        "constant_moments3": 0.01499590091407299,
+        "persistence": 7.240846753120422e-05
+      },
+      "windows": 14,
+      "worker_s": 0.23975302651524544
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__2p6v_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "2p6v_A",
+        2
+      ],
+      "sha256": "38689dbcb2ec38cda502c16175dbba8f7174efd9ee9fb01469c41d5a4b7d9ebc",
+      "timings": {
+        "conditional_history21": 0.019440868869423866,
+        "conditional_history3": 0.015989908017218113,
+        "conditional_history4": 0.054685357958078384,
+        "conditional_moments3": 0.022467377595603466,
+        "constant_history21": 0.0411782031878829,
+        "constant_history3": 0.009306650608778,
+        "constant_history4": 0.009315143339335918,
+        "constant_moments3": 0.014996271580457687,
+        "persistence": 7.475819438695908e-05
+      },
+      "windows": 14,
+      "worker_s": 0.24015726801007986
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__2qhq_B__R2.npz",
+      "identity": [
+        "validation_replica",
+        "2qhq_B",
+        2
+      ],
+      "sha256": "5ec4f85fc886452f8ad038c4781b7303d1f1d5972a467aeb67719ff741392c13",
+      "timings": {
+        "conditional_history21": 0.01923729944974184,
+        "conditional_history3": 0.016051008366048336,
+        "conditional_history4": 0.01582365110516548,
+        "conditional_moments3": 0.05220326408743858,
+        "constant_history21": 0.011369634419679642,
+        "constant_history3": 0.00937721785157919,
+        "constant_history4": 0.009282751008868217,
+        "constant_moments3": 0.05378315318375826,
+        "persistence": 7.229112088680267e-05
+      },
+      "windows": 14,
+      "worker_s": 0.2406168533489108
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__2wzo_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "2wzo_A",
+        2
+      ],
+      "sha256": "ba3b5cad2ef96fdf14f2fe5e74c2dc396d2da14b3d18a33da38caf3a5b1bfb99",
+      "timings": {
+        "conditional_history21": 0.04923951718956232,
+        "conditional_history3": 0.01589926704764366,
+        "conditional_history4": 0.015932166948914528,
+        "conditional_moments3": 0.022469275631010532,
+        "constant_history21": 0.011403040029108524,
+        "constant_history3": 0.00929112359881401,
+        "constant_history4": 0.05099745653569698,
+        "constant_moments3": 0.015009148977696896,
+        "persistence": 7.197912782430649e-05
+      },
+      "windows": 14,
+      "worker_s": 0.24127055518329144
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__2g7o_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "2g7o_A",
+        2
+      ],
+      "sha256": "9bdcb57dd85df90fbcfff524ad0f9cd242b6e7011c8629973032fa93969577cd",
+      "timings": {
+        "conditional_history21": 0.019254451617598534,
+        "conditional_history3": 0.045786142349243164,
+        "conditional_history4": 0.015635334886610508,
+        "conditional_moments3": 0.02215234376490116,
+        "constant_history21": 0.012155620381236076,
+        "constant_history3": 0.049566698260605335,
+        "constant_history4": 0.01005645003169775,
+        "constant_moments3": 0.016324627213180065,
+        "persistence": 7.088854908943176e-05
+      },
+      "windows": 14,
+      "worker_s": 0.2379737515002489
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__3zfn_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "3zfn_A",
+        2
+      ],
+      "sha256": "a1e1607a9024f82e893dea027ac3515027fee94d0659c2d7209d65ff05357662",
+      "timings": {
+        "conditional_history21": 0.019403092563152313,
+        "conditional_history3": 0.017695151269435883,
+        "conditional_history4": 0.045632895082235336,
+        "conditional_moments3": 0.02242659404873848,
+        "constant_history21": 0.011430819518864155,
+        "constant_history3": 0.009365563280880451,
+        "constant_history4": 0.009296197444200516,
+        "constant_moments3": 0.01500994898378849,
+        "persistence": 7.010158151388168e-05
+      },
+      "windows": 14,
+      "worker_s": 0.20049216505140066
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__3kde_C__R2.npz",
+      "identity": [
+        "validation_replica",
+        "3kde_C",
+        2
+      ],
+      "sha256": "7475f18cd3e1355f42a29860ded329b4c8d7dbd479a7da1b01dab898a1bfb915",
+      "timings": {
+        "conditional_history21": 0.021049209870398045,
+        "conditional_history3": 0.01679860334843397,
+        "conditional_history4": 0.01719226222485304,
+        "conditional_moments3": 0.023936690762639046,
+        "constant_history21": 0.011770005337893963,
+        "constant_history3": 0.009758632630109787,
+        "constant_history4": 0.00964867603033781,
+        "constant_moments3": 0.042639088816940784,
+        "persistence": 8.148699998855591e-05
+      },
+      "windows": 14,
+      "worker_s": 0.203664967790246
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__4qb0_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "4qb0_A",
+        2
+      ],
+      "sha256": "7d6df48e0c198cdda5c43800b360ef512d4687660feca553ba4b91acf62560bb",
+      "timings": {
+        "conditional_history21": 0.017118582502007484,
+        "conditional_history3": 0.016371658071875572,
+        "conditional_history4": 0.01385450828820467,
+        "conditional_moments3": 0.019985024817287922,
+        "constant_history21": 0.00972022209316492,
+        "constant_history3": 0.008250287733972073,
+        "constant_history4": 0.007941965013742447,
+        "constant_moments3": 0.013309098780155182,
+        "persistence": 6.773322820663452e-05
+      },
+      "windows": 14,
+      "worker_s": 0.15096584521234035
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__1fk5_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "1fk5_A",
+        2
+      ],
+      "sha256": "21bed61145e1445662f50237a93e08320f50c1be481813cbde39cd305ef12ccb",
+      "timings": {
+        "conditional_history21": 0.01618250645697117,
+        "conditional_history3": 0.013403637334704399,
+        "conditional_history4": 0.013408316299319267,
+        "conditional_moments3": 0.020564675331115723,
+        "constant_history21": 0.009737404063344002,
+        "constant_history3": 0.007816443219780922,
+        "constant_history4": 0.00776229053735733,
+        "constant_moments3": 0.012597233057022095,
+        "persistence": 5.681440234184265e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1482092309743166
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__1upt_D__R2.npz",
+      "identity": [
+        "validation_replica",
+        "1upt_D",
+        2
+      ],
+      "sha256": "ea51aaf569e531835997d96d6b571611983902df86d575804de6f85e4947e8c7",
+      "timings": {
+        "conditional_history21": 0.01609733048826456,
+        "conditional_history3": 0.013321283273398876,
+        "conditional_history4": 0.0131478076800704,
+        "conditional_moments3": 0.018645286560058594,
+        "constant_history21": 0.0095348646864295,
+        "constant_history3": 0.007869770750403404,
+        "constant_history4": 0.007825696840882301,
+        "constant_moments3": 0.012576322071254253,
+        "persistence": 5.6381337344646454e-05
+      },
+      "windows": 14,
+      "worker_s": 0.14199024438858032
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__1g2r_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "1g2r_A",
+        2
+      ],
+      "sha256": "693f14eaf5ecdcdabf02a2863268c989480b5cf297bcc7b23c003aeb7bd5f1c5",
+      "timings": {
+        "conditional_history21": 0.018950436264276505,
+        "conditional_history3": 0.01569689903408289,
+        "conditional_history4": 0.015581929124891758,
+        "conditional_moments3": 0.022015846334397793,
+        "constant_history21": 0.011350709944963455,
+        "constant_history3": 0.009238885715603828,
+        "constant_history4": 0.009181594476103783,
+        "constant_moments3": 0.014942275360226631,
+        "persistence": 6.545986980199814e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1712814522907138
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__7bwf_B__R2.npz",
+      "identity": [
+        "validation_replica",
+        "7bwf_B",
+        2
+      ],
+      "sha256": "8f39a06a7810633519310f7a58c4ec74540a673d55dde5e10796ccee9a07c3aa",
+      "timings": {
+        "conditional_history21": 0.019124077633023262,
+        "conditional_history3": 0.01581607758998871,
+        "conditional_history4": 0.01553698256611824,
+        "conditional_moments3": 0.022107774391770363,
+        "constant_history21": 0.011330623179674149,
+        "constant_history3": 0.009309583343565464,
+        "constant_history4": 0.009187555871903896,
+        "constant_moments3": 0.014970717020332813,
+        "persistence": 6.886199116706848e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1672170301899314
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__4jmu_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "4jmu_A",
+        2
+      ],
+      "sha256": "acaabc1777ba0f47a03e5d36cf1c05e4d2b94172c84cc796341037c6806797ef",
+      "timings": {
+        "conditional_history21": 0.01906247530132532,
+        "conditional_history3": 0.015853820368647575,
+        "conditional_history4": 0.015713466331362724,
+        "conditional_moments3": 0.02214811649173498,
+        "constant_history21": 0.011356583796441555,
+        "constant_history3": 0.00924983061850071,
+        "constant_history4": 0.00919684674590826,
+        "constant_moments3": 0.014897635206580162,
+        "persistence": 6.608664989471436e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17071040533483028
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__1y0n_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "1y0n_A",
+        2
+      ],
+      "sha256": "5d033e00ab05c5fdcef4cb39e9bc121e5355d59222c3f7259d511f1510e82fe5",
+      "timings": {
+        "conditional_history21": 0.019088706001639366,
+        "conditional_history3": 0.015819846652448177,
+        "conditional_history4": 0.015638996846973896,
+        "conditional_moments3": 0.022117610089480877,
+        "constant_history21": 0.011368746869266033,
+        "constant_history3": 0.009216428734362125,
+        "constant_history4": 0.009181361645460129,
+        "constant_moments3": 0.014918431639671326,
+        "persistence": 6.791669875383377e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16721153259277344
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__6cka_B__R2.npz",
+      "identity": [
+        "validation_replica",
+        "6cka_B",
+        2
+      ],
+      "sha256": "e7f4b045a62f9a07d67e82f33e63ad5c49eb3aea4b335e05a152bfb9a26b543e",
+      "timings": {
+        "conditional_history21": 0.019161412492394447,
+        "conditional_history3": 0.015792961232364178,
+        "conditional_history4": 0.015672664158046246,
+        "conditional_moments3": 0.02222494874149561,
+        "constant_history21": 0.011311721056699753,
+        "constant_history3": 0.009237951599061489,
+        "constant_history4": 0.009213411249220371,
+        "constant_moments3": 0.014941842295229435,
+        "persistence": 6.811227649450302e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16602078266441822
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__2zfz_D__R2.npz",
+      "identity": [
+        "validation_replica",
+        "2zfz_D",
+        2
+      ],
+      "sha256": "d55c2dd769448914787301568877a8a9d8e1130fc0869e2e6d272f610f1cbace",
+      "timings": {
+        "conditional_history21": 0.019322394393384457,
+        "conditional_history3": 0.01583845354616642,
+        "conditional_history4": 0.015845405869185925,
+        "conditional_moments3": 0.022203337401151657,
+        "constant_history21": 0.011322607286274433,
+        "constant_history3": 0.009225210174918175,
+        "constant_history4": 0.009189938195049763,
+        "constant_moments3": 0.014918857254087925,
+        "persistence": 6.955023854970932e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1695969346910715
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__1vr8_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "1vr8_A",
+        2
+      ],
+      "sha256": "104873cf85c9677fb5d52fd5306ea5edee95c0e71d545bd87bdf829a4de16558",
+      "timings": {
+        "conditional_history21": 0.02001954149454832,
+        "conditional_history3": 0.016524480655789375,
+        "conditional_history4": 0.016484403982758522,
+        "conditional_moments3": 0.02318697702139616,
+        "constant_history21": 0.011884105391800404,
+        "constant_history3": 0.009465810842812061,
+        "constant_history4": 0.009518793784081936,
+        "constant_moments3": 0.015476302243769169,
+        "persistence": 7.081776857376099e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17389785312116146
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__2i9x_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "2i9x_A",
+        2
+      ],
+      "sha256": "3abe720b3121a78075001ee8f549bfe5b69746f7068cc6a9117b8eb57eaa70ae",
+      "timings": {
+        "conditional_history21": 0.01912012603133917,
+        "conditional_history3": 0.015922545455396175,
+        "conditional_history4": 0.01578359864652157,
+        "conditional_moments3": 0.022355787456035614,
+        "constant_history21": 0.011451777070760727,
+        "constant_history3": 0.009297064505517483,
+        "constant_history4": 0.009190182201564312,
+        "constant_moments3": 0.014903483912348747,
+        "persistence": 6.654299795627594e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17030936107039452
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__2qsk_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "2qsk_A",
+        2
+      ],
+      "sha256": "9d78ee1941e09429f724ef51c99a509a6f576d20e8fb74eb320efc2bd6bc71cf",
+      "timings": {
+        "conditional_history21": 0.019037380814552307,
+        "conditional_history3": 0.015851381234824657,
+        "conditional_history4": 0.015702848322689533,
+        "conditional_moments3": 0.022235164418816566,
+        "constant_history21": 0.01131715439260006,
+        "constant_history3": 0.009204819798469543,
+        "constant_history4": 0.009227185510098934,
+        "constant_moments3": 0.014972859062254429,
+        "persistence": 7.321033626794815e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16950152162462473
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__5dje_B__R2.npz",
+      "identity": [
+        "validation_replica",
+        "5dje_B",
+        2
+      ],
+      "sha256": "644c8ced381a3aec77004f1d9cc62bb15c38357d27de9e9c248bc5c3b69402fb",
+      "timings": {
+        "conditional_history21": 0.019363505765795708,
+        "conditional_history3": 0.015793828293681145,
+        "conditional_history4": 0.015678844414651394,
+        "conditional_moments3": 0.02251839078962803,
+        "constant_history21": 0.011369287967681885,
+        "constant_history3": 0.009290182963013649,
+        "constant_history4": 0.009225484915077686,
+        "constant_moments3": 0.014879251830279827,
+        "persistence": 7.347110658884048e-05
+      },
+      "windows": 14,
+      "worker_s": 0.172104736790061
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__3fn2_B__R2.npz",
+      "identity": [
+        "validation_replica",
+        "3fn2_B",
+        2
+      ],
+      "sha256": "88e35e805eed421d309277cd9c225350665aa5b1afa02e738578faefe1e64302",
+      "timings": {
+        "conditional_history21": 0.019098078832030296,
+        "conditional_history3": 0.015965989790856838,
+        "conditional_history4": 0.01558405626565218,
+        "conditional_moments3": 0.022046692669391632,
+        "constant_history21": 0.011336673982441425,
+        "constant_history3": 0.00927705317735672,
+        "constant_history4": 0.009178023785352707,
+        "constant_moments3": 0.014875541441142559,
+        "persistence": 6.927922368049622e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1664673862978816
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__3zzo_A__R2.npz",
+      "identity": [
+        "validation_replica",
+        "3zzo_A",
+        2
+      ],
+      "sha256": "0e8462a2f02fe850642e4ff5ce83fe86811322dcf3f25cd4fafc61767607c38a",
+      "timings": {
+        "conditional_history21": 0.019009001553058624,
+        "conditional_history3": 0.015805980190634727,
+        "conditional_history4": 0.015775002539157867,
+        "conditional_moments3": 0.02228324208408594,
+        "constant_history21": 0.01135717611759901,
+        "constant_history3": 0.009295637719333172,
+        "constant_history4": 0.009285216219723225,
+        "constant_moments3": 0.0149063216522336,
+        "persistence": 6.945617496967316e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17115585040301085
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__3o0g_D__R2.npz",
+      "identity": [
+        "validation_replica",
+        "3o0g_D",
+        2
+      ],
+      "sha256": "d6810e96bce4d76b039e3baf571738957b491d3f1e31d76b57f82c3c5b310e63",
+      "timings": {
+        "conditional_history21": 0.02059106808155775,
+        "conditional_history3": 0.01665928866714239,
+        "conditional_history4": 0.016994059085845947,
+        "conditional_moments3": 0.02392792236059904,
+        "constant_history21": 0.01197048183530569,
+        "constant_history3": 0.010301252827048302,
+        "constant_history4": 0.00976254977285862,
+        "constant_moments3": 0.015962966717779636,
+        "persistence": 7.21244141459465e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17769888322800398
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica__6fub_B__R2.npz",
+      "identity": [
+        "validation_replica",
+        "6fub_B",
+        2
+      ],
+      "sha256": "3cc9fb5d262a9e483b747e11383ed82567a62bd244bb6fb4bace2279d898153d",
+      "timings": {
+        "conditional_history21": 0.017132746055722237,
+        "conditional_history3": 0.014049890451133251,
+        "conditional_history4": 0.013983402401208878,
+        "conditional_moments3": 0.0195811465382576,
+        "constant_history21": 0.009969781152904034,
+        "constant_history3": 0.00813516415655613,
+        "constant_history4": 0.008092280477285385,
+        "constant_moments3": 0.013257171027362347,
+        "persistence": 6.738677620887756e-05
+      },
+      "windows": 14,
+      "worker_s": 0.14749090373516083
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__1a62_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "1a62_A",
+        3
+      ],
+      "sha256": "512ce2a350c0620e9b8462a90f453747e888274aa2aaa3864045b55b059fc979",
+      "timings": {
+        "conditional_history21": 0.01642783358693123,
+        "conditional_history3": 0.01356425415724516,
+        "conditional_history4": 0.013438645750284195,
+        "conditional_moments3": 0.018959874287247658,
+        "constant_history21": 0.009793722070753574,
+        "constant_history3": 0.007876921445131302,
+        "constant_history4": 0.0077855950221419334,
+        "constant_moments3": 0.012627167627215385,
+        "persistence": 6.106775254011154e-05
+      },
+      "windows": 14,
+      "worker_s": 0.14424136001616716
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__1ail_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "1ail_A",
+        3
+      ],
+      "sha256": "e324de5086743ad3d6c870e5cbb1bcd526c71feeae8d9e6c66485ea35f2830fb",
+      "timings": {
+        "conditional_history21": 0.01995241641998291,
+        "conditional_history3": 0.021373722702264786,
+        "conditional_history4": 0.01649985834956169,
+        "conditional_moments3": 0.022944387048482895,
+        "constant_history21": 0.011683727614581585,
+        "constant_history3": 0.009609310887753963,
+        "constant_history4": 0.009604020044207573,
+        "constant_moments3": 0.015497716143727303,
+        "persistence": 7.752329111099243e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17733201943337917
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__1b2s_E__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "1b2s_E",
+        3
+      ],
+      "sha256": "25e96411efa386ad460796f32a8f90e2ec6c2fbf3809104b1944eb72301c0298",
+      "timings": {
+        "conditional_history21": 0.022120824083685875,
+        "conditional_history3": 0.016088124364614487,
+        "conditional_history4": 0.015970248728990555,
+        "conditional_moments3": 0.023042894899845123,
+        "constant_history21": 0.011416593566536903,
+        "constant_history3": 0.00937960110604763,
+        "constant_history4": 0.009215380065143108,
+        "constant_moments3": 0.015060141682624817,
+        "persistence": 7.446389645338058e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1772649623453617
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__1bxy_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "1bxy_A",
+        3
+      ],
+      "sha256": "0c604acadfe5676d7a15bc2eea331690342ed839c79aebda7562735ebd027510",
+      "timings": {
+        "conditional_history21": 0.019619195722043514,
+        "conditional_history3": 0.015996085479855537,
+        "conditional_history4": 0.019090764224529266,
+        "conditional_moments3": 0.022306647151708603,
+        "constant_history21": 0.011374680325388908,
+        "constant_history3": 0.00927287619560957,
+        "constant_history4": 0.009200014173984528,
+        "constant_moments3": 0.015016256831586361,
+        "persistence": 7.368717342615128e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17303254269063473
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__1by2_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "1by2_A",
+        3
+      ],
+      "sha256": "5a6143eb0e71cb962b62198e99fbac788e8697513d721e9d04a87153d0580386",
+      "timings": {
+        "conditional_history21": 0.019250214099884033,
+        "conditional_history3": 0.01584636978805065,
+        "conditional_history4": 0.01813361793756485,
+        "conditional_moments3": 0.022159133106470108,
+        "constant_history21": 0.01139233447611332,
+        "constant_history3": 0.009276808239519596,
+        "constant_history4": 0.009227759204804897,
+        "constant_moments3": 0.014982920140028,
+        "persistence": 7.283594459295273e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17488247621804476
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__1ctf_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "1ctf_A",
+        3
+      ],
+      "sha256": "913cd49f93ce4f6f757b0f1b5e725b6cef8015330f975fbcb4c12002751ed6ad",
+      "timings": {
+        "conditional_history21": 0.019272728823125362,
+        "conditional_history3": 0.015887287445366383,
+        "conditional_history4": 0.015738277696073055,
+        "conditional_moments3": 0.02218033466488123,
+        "constant_history21": 0.011399276554584503,
+        "constant_history3": 0.009316819719970226,
+        "constant_history4": 0.009215044789016247,
+        "constant_moments3": 0.01503580529242754,
+        "persistence": 7.297378033399582e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1717421244829893
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__2xdg_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "2xdg_A",
+        3
+      ],
+      "sha256": "355988c7775f3427934a4fe743338e19be69afcba4bc4d693512ebc286b91bc8",
+      "timings": {
+        "conditional_history21": 0.019328340888023376,
+        "conditional_history3": 0.015901893377304077,
+        "conditional_history4": 0.015823607333004475,
+        "conditional_moments3": 0.02223365195095539,
+        "constant_history21": 0.011382367461919785,
+        "constant_history3": 0.00928882509469986,
+        "constant_history4": 0.009193568490445614,
+        "constant_moments3": 0.015025983564555645,
+        "persistence": 7.23050907254219e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17078903317451477
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__2p6v_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "2p6v_A",
+        3
+      ],
+      "sha256": "15879105e014a01520a2cdc4b6cca7968a35ff735df3f3f268ace5ce33adcb24",
+      "timings": {
+        "conditional_history21": 0.01951437722891569,
+        "conditional_history3": 0.015996990725398064,
+        "conditional_history4": 0.015921885147690773,
+        "conditional_moments3": 0.022282403893768787,
+        "constant_history21": 0.011375297792255878,
+        "constant_history3": 0.00934739038348198,
+        "constant_history4": 0.009216365404427052,
+        "constant_moments3": 0.018208877183496952,
+        "persistence": 7.341895252466202e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17976138275116682
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__2qhq_B__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "2qhq_B",
+        3
+      ],
+      "sha256": "5cb731875e0e10f8374481044e46c7fe716249d086a24948ae98a9a99d5fc0cb",
+      "timings": {
+        "conditional_history21": 0.01925172097980976,
+        "conditional_history3": 0.01597551256418228,
+        "conditional_history4": 0.01584397442638874,
+        "conditional_moments3": 0.028055190108716488,
+        "constant_history21": 0.012403680942952633,
+        "constant_history3": 0.010281386785209179,
+        "constant_history4": 0.00938522070646286,
+        "constant_moments3": 0.015055707655847073,
+        "persistence": 7.512327283620834e-05
+      },
+      "windows": 14,
+      "worker_s": 0.18115780130028725
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__2wzo_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "2wzo_A",
+        3
+      ],
+      "sha256": "1ddbb775cc99c33b2aaebf50885543b1dcaf91d8e0f0dcd0898e0359845da70f",
+      "timings": {
+        "conditional_history21": 0.019413888454437256,
+        "conditional_history3": 0.016039797104895115,
+        "conditional_history4": 0.015869267284870148,
+        "conditional_moments3": 0.022296459414064884,
+        "constant_history21": 0.01141372136771679,
+        "constant_history3": 0.012860344722867012,
+        "constant_history4": 0.009566075168550014,
+        "constant_moments3": 0.015058663673698902,
+        "persistence": 7.385388016700745e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1754859983921051
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__2g7o_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "2g7o_A",
+        3
+      ],
+      "sha256": "a2f8613ac442517328c75b95a974e8bccec18a997cb652b4907aa0e11e690e98",
+      "timings": {
+        "conditional_history21": 0.019237223081290722,
+        "conditional_history3": 0.015839540399610996,
+        "conditional_history4": 0.01574554666876793,
+        "conditional_moments3": 0.027133803814649582,
+        "constant_history21": 0.011444020085036755,
+        "constant_history3": 0.009352211840450764,
+        "constant_history4": 0.009299593977630138,
+        "constant_moments3": 0.015109967440366745,
+        "persistence": 7.604807615280151e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17368143796920776
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__3zfn_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "3zfn_A",
+        3
+      ],
+      "sha256": "789d9186877dcd70a428359dd7ecddbdd6cf56ed80389d99bd342f7a44d3abee",
+      "timings": {
+        "conditional_history21": 0.01930671464651823,
+        "conditional_history3": 0.015901874750852585,
+        "conditional_history4": 0.01582963578402996,
+        "conditional_moments3": 0.022164017893373966,
+        "constant_history21": 0.011364188976585865,
+        "constant_history3": 0.00930007640272379,
+        "constant_history4": 0.009203550405800343,
+        "constant_moments3": 0.014936968684196472,
+        "persistence": 6.798002868890762e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16892910189926624
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__3kde_C__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "3kde_C",
+        3
+      ],
+      "sha256": "25f658aa26da286e8a35f423354461aabe444660014f1a6ee2f9ca152ccc1837",
+      "timings": {
+        "conditional_history21": 0.01904661487787962,
+        "conditional_history3": 0.015867702662944794,
+        "conditional_history4": 0.015716508962213993,
+        "conditional_moments3": 0.022058777511119843,
+        "constant_history21": 0.011479249224066734,
+        "constant_history3": 0.009277882985770702,
+        "constant_history4": 0.009219758212566376,
+        "constant_moments3": 0.01506718248128891,
+        "persistence": 7.13476911187172e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16944063268601894
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__4qb0_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "4qb0_A",
+        3
+      ],
+      "sha256": "67b9695b16de7cacd2049ce76ecc42c8b6360d85fc2e765a0bd21ac0129b4a26",
+      "timings": {
+        "conditional_history21": 0.01932309102267027,
+        "conditional_history3": 0.01594521477818489,
+        "conditional_history4": 0.01591107528656721,
+        "conditional_moments3": 0.022202327847480774,
+        "constant_history21": 0.01138564944267273,
+        "constant_history3": 0.009407885372638702,
+        "constant_history4": 0.009193770587444305,
+        "constant_moments3": 0.015053436160087585,
+        "persistence": 7.214769721031189e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1727618593722582
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__1fk5_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "1fk5_A",
+        3
+      ],
+      "sha256": "b4c3e043c239b7db5b5e95c11b2776c169523e2b69436755bb08b599950debc6",
+      "timings": {
+        "conditional_history21": 0.016798884607851505,
+        "conditional_history3": 0.014021113514900208,
+        "conditional_history4": 0.014050074853003025,
+        "conditional_moments3": 0.01961101684719324,
+        "constant_history21": 0.009950918145477772,
+        "constant_history3": 0.008114086464047432,
+        "constant_history4": 0.007982962764799595,
+        "constant_moments3": 0.013075349852442741,
+        "persistence": 6.346497684717178e-05
+      },
+      "windows": 14,
+      "worker_s": 0.15460075251758099
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__1upt_D__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "1upt_D",
+        3
+      ],
+      "sha256": "db802f8b70a32eec9b45d0fda5522e88a454226391596267de93b61124c7a463",
+      "timings": {
+        "conditional_history21": 0.016217167489230633,
+        "conditional_history3": 0.01338035985827446,
+        "conditional_history4": 0.016624449752271175,
+        "conditional_moments3": 0.018838259391486645,
+        "constant_history21": 0.009791542775928974,
+        "constant_history3": 0.00783101562410593,
+        "constant_history4": 0.007783674634993076,
+        "constant_moments3": 0.012698383070528507,
+        "persistence": 5.6434422731399536e-05
+      },
+      "windows": 14,
+      "worker_s": 0.14671395812183619
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__1g2r_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "1g2r_A",
+        3
+      ],
+      "sha256": "0f33c179b6b95e360f5ba4ee4e8a409a963e12b7a11cdcc80c235f8bb79cb037",
+      "timings": {
+        "conditional_history21": 0.019285082817077637,
+        "conditional_history3": 0.01599214505404234,
+        "conditional_history4": 0.015819010324776173,
+        "conditional_moments3": 0.022235309705138206,
+        "constant_history21": 0.011468186974525452,
+        "constant_history3": 0.009355551563203335,
+        "constant_history4": 0.01382300816476345,
+        "constant_moments3": 0.015017281286418438,
+        "persistence": 9.422749280929565e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17713792901486158
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__7bwf_B__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "7bwf_B",
+        3
+      ],
+      "sha256": "32fac51dfa9b0d83af6581adffdffdc533a4476671ebc0dd71ba0f3bccafab29",
+      "timings": {
+        "conditional_history21": 0.020118974149227142,
+        "conditional_history3": 0.01629663724452257,
+        "conditional_history4": 0.021238498389720917,
+        "conditional_moments3": 0.023385480046272278,
+        "constant_history21": 0.011806742288172245,
+        "constant_history3": 0.009741182439029217,
+        "constant_history4": 0.009473065845668316,
+        "constant_moments3": 0.015465089119970798,
+        "persistence": 8.954573422670364e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1796312816441059
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__4jmu_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "4jmu_A",
+        3
+      ],
+      "sha256": "a7b36fe2b5f0565340ac7c14a6346d2020417c462317789da91247ba15e5ffad",
+      "timings": {
+        "conditional_history21": 0.01631625648587942,
+        "conditional_history3": 0.013588160276412964,
+        "conditional_history4": 0.01334861945360899,
+        "conditional_moments3": 0.018833929672837257,
+        "constant_history21": 0.009840154089033604,
+        "constant_history3": 0.007908802479505539,
+        "constant_history4": 0.007803044281899929,
+        "constant_moments3": 0.012751443311572075,
+        "persistence": 6.119906902313232e-05
+      },
+      "windows": 14,
+      "worker_s": 0.14593830052763224
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__1y0n_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "1y0n_A",
+        3
+      ],
+      "sha256": "df38ed9d6a3735bde92f125fe795674cf04a4330e835b3444d0e4d240040f2b4",
+      "timings": {
+        "conditional_history21": 0.019044166430830956,
+        "conditional_history3": 0.01581583544611931,
+        "conditional_history4": 0.01571088656783104,
+        "conditional_moments3": 0.022239793092012405,
+        "constant_history21": 0.011348625645041466,
+        "constant_history3": 0.009285200387239456,
+        "constant_history4": 0.009185103699564934,
+        "constant_moments3": 0.014959427528083324,
+        "persistence": 6.934627890586853e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16679725237190723
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__6cka_B__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "6cka_B",
+        3
+      ],
+      "sha256": "75c495989b5623cf84672e2916c33f56703ff8df17d4462c9e92e3cc80dbce9a",
+      "timings": {
+        "conditional_history21": 0.019023285247385502,
+        "conditional_history3": 0.015713154338300228,
+        "conditional_history4": 0.01561481598764658,
+        "conditional_moments3": 0.02221384085714817,
+        "constant_history21": 0.011402104049921036,
+        "constant_history3": 0.009279442019760609,
+        "constant_history4": 0.009176792576909065,
+        "constant_moments3": 0.014921524561941624,
+        "persistence": 6.849411875009537e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16568925883620977
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__2zfz_D__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "2zfz_D",
+        3
+      ],
+      "sha256": "8e80281af1b7d29168beb137cc78b33203a69b855051563266dff4adbaf52239",
+      "timings": {
+        "conditional_history21": 0.019134216010570526,
+        "conditional_history3": 0.01590288244187832,
+        "conditional_history4": 0.01565918792039156,
+        "conditional_moments3": 0.02225063554942608,
+        "constant_history21": 0.011430603452026844,
+        "constant_history3": 0.00923579279333353,
+        "constant_history4": 0.009211567230522633,
+        "constant_moments3": 0.014979156665503979,
+        "persistence": 7.666554301977158e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16840746626257896
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__1vr8_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "1vr8_A",
+        3
+      ],
+      "sha256": "71c1edfb576ea80eda224ac30af5671ff5359d43435c6c998ceca212a19b76e5",
+      "timings": {
+        "conditional_history21": 0.019155542366206646,
+        "conditional_history3": 0.015931923873722553,
+        "conditional_history4": 0.01571403443813324,
+        "conditional_moments3": 0.022294610738754272,
+        "constant_history21": 0.011401721276342869,
+        "constant_history3": 0.009328772313892841,
+        "constant_history4": 0.00922764278948307,
+        "constant_moments3": 0.014990744180977345,
+        "persistence": 6.761960685253143e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16976044792681932
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__2i9x_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "2i9x_A",
+        3
+      ],
+      "sha256": "151ea0ae54f79edd94581778c10b94a70e891e460a59d005ddbd3f115b470e79",
+      "timings": {
+        "conditional_history21": 0.019065888598561287,
+        "conditional_history3": 0.01584304589778185,
+        "conditional_history4": 0.015748671256005764,
+        "conditional_moments3": 0.022336339578032494,
+        "constant_history21": 0.011378571391105652,
+        "constant_history3": 0.009305045939981937,
+        "constant_history4": 0.009178364649415016,
+        "constant_moments3": 0.014935676008462906,
+        "persistence": 6.795208901166916e-05
+      },
+      "windows": 14,
+      "worker_s": 0.1688912333920598
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__2qsk_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "2qsk_A",
+        3
+      ],
+      "sha256": "0fa4283c54ace100155803b9b556f7a2163951770242f608279eda1e3554f163",
+      "timings": {
+        "conditional_history21": 0.01709890551865101,
+        "conditional_history3": 0.014334592036902905,
+        "conditional_history4": 0.014009548351168633,
+        "conditional_moments3": 0.019758607260882854,
+        "constant_history21": 0.010160229168832302,
+        "constant_history3": 0.008750906214118004,
+        "constant_history4": 0.008223803713917732,
+        "constant_moments3": 0.013716727495193481,
+        "persistence": 7.081124931573868e-05
+      },
+      "windows": 14,
+      "worker_s": 0.15483058989048004
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__5dje_B__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "5dje_B",
+        3
+      ],
+      "sha256": "cf3b6b6522cc4398b47a6e32c8e62a38b392f5524d6fc3187ba945afe65359f3",
+      "timings": {
+        "conditional_history21": 0.018997804261744022,
+        "conditional_history3": 0.015804922208189964,
+        "conditional_history4": 0.015735547058284283,
+        "conditional_moments3": 0.022172298282384872,
+        "constant_history21": 0.011386258527636528,
+        "constant_history3": 0.009264866821467876,
+        "constant_history4": 0.00915989838540554,
+        "constant_moments3": 0.014994599856436253,
+        "persistence": 6.823800504207611e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17092814296483994
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__3fn2_B__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "3fn2_B",
+        3
+      ],
+      "sha256": "73f0dd3240dcd90f4f4c04ea813ec8c9c33b401af4a9beb343155d559ec6dd62",
+      "timings": {
+        "conditional_history21": 0.01902028825134039,
+        "conditional_history3": 0.015741846524178982,
+        "conditional_history4": 0.015649231150746346,
+        "conditional_moments3": 0.0221727155148983,
+        "constant_history21": 0.011443288996815681,
+        "constant_history3": 0.009417838416993618,
+        "constant_history4": 0.009191647171974182,
+        "constant_moments3": 0.01510007306933403,
+        "persistence": 7.02887773513794e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16875724215060472
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__3zzo_A__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "3zzo_A",
+        3
+      ],
+      "sha256": "f936ff9b89e7742478739cdf3af8d29da2df71338c76af62b8b3a5fb4e4b1f42",
+      "timings": {
+        "conditional_history21": 0.019190014339983463,
+        "conditional_history3": 0.01598070003092289,
+        "conditional_history4": 0.01575461123138666,
+        "conditional_moments3": 0.02225943747907877,
+        "constant_history21": 0.01140364445745945,
+        "constant_history3": 0.00925431214272976,
+        "constant_history4": 0.00920944381505251,
+        "constant_moments3": 0.01496093813329935,
+        "persistence": 6.776675581932068e-05
+      },
+      "windows": 14,
+      "worker_s": 0.17126431223005056
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__3o0g_D__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "3o0g_D",
+        3
+      ],
+      "sha256": "f22ef4aab85314935cb2339e933aff942b9643b144411ce5cbd9ce245365855e",
+      "timings": {
+        "conditional_history21": 0.019087507389485836,
+        "conditional_history3": 0.015875406563282013,
+        "conditional_history4": 0.015689603984355927,
+        "conditional_moments3": 0.02231446374207735,
+        "constant_history21": 0.01139896921813488,
+        "constant_history3": 0.00927096325904131,
+        "constant_history4": 0.009176342748105526,
+        "constant_moments3": 0.014924544841051102,
+        "persistence": 6.830692291259766e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16874057333916426
+    },
+    {
+      "file": "results/benchmark/atlas_v3_q3_free_memory_v1/paths/validation_replica_3__6fub_B__R3.npz",
+      "identity": [
+        "validation_replica_3",
+        "6fub_B",
+        3
+      ],
+      "sha256": "736d3af8df4de9512192f92fb750187e36217f6ba25037debc3ba8e3ec34b891",
+      "timings": {
+        "conditional_history21": 0.019051839597523212,
+        "conditional_history3": 0.01594158448278904,
+        "conditional_history4": 0.015795567072927952,
+        "conditional_moments3": 0.02224700339138508,
+        "constant_history21": 0.011421469040215015,
+        "constant_history3": 0.009635870344936848,
+        "constant_history4": 0.009287242777645588,
+        "constant_moments3": 0.015211360529065132,
+        "persistence": 7.077772170305252e-05
+      },
+      "windows": 14,
+      "worker_s": 0.16979459673166275
+    }
+  ],
+  "config": "c709c5ea7ae250d6145aeddeaf3347edb44c14994e81290cb62207da88159ffe",
+  "model": "a1aa6bbd23cc540c5bb1ae88759ae7b4ad5cd92c1ae719fad2724037d3ec4aa7",
+  "prefix": "37efaf23176aa8507a2af311c8b504648b848bd54b600ab3a6d2867c60e7e204",
+  "wall_s": 1.4242700412869453,
+  "workers": 16
+}
