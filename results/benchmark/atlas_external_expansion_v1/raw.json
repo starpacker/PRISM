@@ -1,0 +1,4878 @@
+{
+  "config_sha256": "34da3811e3a3c58b35dcd843675c32b5481f2353e6b8fd75758f25c93815ff41",
+  "failures": [],
+  "rows": [
+    {
+      "cluster": "ATLAS:5znj_A",
+      "common_origins": [],
+      "local": {
+        "clock_origin_ns": 0.0,
+        "cluster": "ATLAS:5znj_A",
+        "native_stride_ns": 0.01,
+        "queries": [
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.23414601916652988,
+              0.1383156868595249,
+              0.17340624797981463,
+              0.2435581423986419,
+              0.18753077107651436,
+              0.2913769032134157,
+              0.1770416325719886,
+              0.28488543488183926,
+              0.5717052404057466,
+              0.3756207095989603,
+              0.48402744792754027,
+              0.2569471582463608,
+              0.22243608888863342,
+              0.43494165271308155
+            ],
+            "task_id": "T02_phi_189"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.16870996093669774,
+              0.14809023415154873,
+              0.13279719945044094,
+              0.10184225992402549,
+              0.12107438011606261,
+              0.212767464290262,
+              0.12587749508132495,
+              0.13388993464251542,
+              0.1329740761583357,
+              0.16507170024357415,
+              0.7486640850117329,
+              0.1435550974718882,
+              0.17956682572954658,
+              0.1497689166356564
+            ],
+            "task_id": "T02_phi_378"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.20230893083467524,
+              0.22820315227542187,
+              0.3270731249546583,
+              0.15531283722546252,
+              0.1729838368510624,
+              0.20200299760465992,
+              0.2086621253391267,
+              0.28322982921038803,
+              0.6324674441506716,
+              0.45421278091505196,
+              0.40639801077745213,
+              0.2474156620810756,
+              0.15528292498369825,
+              0.38466730713373515
+            ],
+            "task_id": "T02_psi_188"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.2532770977351946,
+              0.12639883742404104,
+              0.14894053025067103,
+              0.0858718966916569,
+              0.18693224305091188,
+              0.33821585729222853,
+              0.175013056376428,
+              0.12010636265224475,
+              0.22628741206137626,
+              0.18199514933574143,
+              0.5721621010659843,
+              0.1520767897551275,
+              0.11539208650104989,
+              0.19436461800068325
+            ],
+            "task_id": "T02_psi_377"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 28,
+                "start": 20
+              },
+              {
+                "event_lead": 7,
+                "start": 91
+              },
+              {
+                "event_lead": 6,
+                "start": 233
+              },
+              {
+                "event_lead": 3,
+                "start": 446
+              },
+              {
+                "event_lead": 2,
+                "start": 730
+              },
+              {
+                "event_lead": 18,
+                "start": 801
+              },
+              {
+                "event_lead": 23,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_224_397"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 6,
+                "start": 588
+              },
+              {
+                "event_lead": 15,
+                "start": 659
+              }
+            ],
+            "task_id": "T04_break_224_397"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 20
+              },
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 162
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_275_295"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_break_275_295"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 20
+              },
+              {
+                "event_lead": 27,
+                "start": 91
+              },
+              {
+                "event_lead": 3,
+                "start": 517
+              },
+              {
+                "event_lead": 35,
+                "start": 872
+              }
+            ],
+            "task_id": "T04_formation_88_107"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 3,
+                "start": 304
+              },
+              {
+                "event_lead": 11,
+                "start": 375
+              },
+              {
+                "event_lead": 22,
+                "start": 659
+              }
+            ],
+            "task_id": "T04_break_88_107"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 3,
+                "start": 20
+              }
+            ],
+            "task_id": "T04_formation_235_391"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 162
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_break_235_391"
+          }
+        ],
+        "replica": 1,
+        "sampled_frames": 1001,
+        "source_file": "5znj_A/5znj_A_prod_R1_fit.xtc",
+        "system": "5znj_A",
+        "track": "validation_protein"
+      },
+      "n_residues": 567,
+      "replica": 1,
+      "system": "5znj_A",
+      "t11": {
+        "candidate_origins": 14,
+        "n_ca": 567,
+        "project_and_label_s": 1.0334022622555494,
+        "record": {
+          "cluster": "ATLAS:5znj_A",
+          "replica": 1,
+          "system": "5znj_A",
+          "track": "validation_protein"
+        },
+        "risk": [],
+        "sampled_frames": 1001,
+        "target_atoms": 8936,
+        "target_binding_sha256": "205d91f1260bd735ac26f89ee8edbca0b42b13e082d66f6134e4e871a21ab348",
+        "task_sha256": "493f392a03c14ca8b2e5482b38e452adb0a9b006dfa8b0e1b23dc632defd8a17",
+        "threshold_nm": 2.5952006301213992
+      }
+    },
+    {
+      "cluster": "ATLAS:6gus_A",
+      "common_origins": [],
+      "local": {
+        "clock_origin_ns": 0.0,
+        "cluster": "ATLAS:6gus_A",
+        "native_stride_ns": 0.01,
+        "queries": [
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.18405007437264861,
+              0.18060178780307237,
+              0.16790316278485481,
+              0.21581218368083965,
+              0.17848562651151784,
+              0.15525917228167985,
+              0.3263171096891934,
+              0.16454952170340273,
+              0.3000949982778536,
+              0.43136480616237405,
+              0.17637871859396256,
+              0.2629464716280183,
+              0.1412952339586129,
+              0.16987265307625296
+            ],
+            "task_id": "T02_phi_52"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.24854544753689387,
+              0.2657291475973219,
+              0.18714435092710058,
+              0.27363392980189594,
+              0.2109110909362698,
+              0.3016267860821447,
+              0.25714695044881336,
+              0.26315502200777546,
+              0.2340304969630866,
+              0.2694709461367393,
+              0.17931223830616097,
+              0.1515720431186278,
+              0.18489628412312822,
+              0.22072471292118287
+            ],
+            "task_id": "T02_phi_103"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.15722528186282309,
+              0.23133462091622067,
+              0.17726745089637702,
+              0.18208421449395507,
+              0.16890258613214304,
+              0.18456173375793875,
+              0.3322827749966355,
+              0.2247507371012492,
+              0.39596753543789204,
+              0.2881326293732466,
+              0.14880339611085952,
+              0.16435171930045686,
+              0.15237177930746207,
+              0.17269608200711592
+            ],
+            "task_id": "T02_psi_51"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.14653187128300166,
+              0.3983426180848572,
+              0.19178756464435603,
+              0.14991474886367098,
+              0.12089419706350508,
+              0.16063102306839416,
+              0.17770590767424607,
+              0.19396913425283657,
+              0.11742758374253992,
+              0.14720397463117288,
+              0.13466412586571935,
+              0.1632313188034249,
+              0.14867293570371037,
+              0.1601644501293438
+            ],
+            "task_id": "T02_psi_102"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 162
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": 27,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_30_54"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_break_30_54"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 9,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": 32,
+                "start": 304
+              },
+              {
+                "event_lead": 27,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": 39,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_88_108"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 5,
+                "start": 20
+              },
+              {
+                "event_lead": 1,
+                "start": 162
+              },
+              {
+                "event_lead": 4,
+                "start": 517
+              }
+            ],
+            "task_id": "T04_break_88_108"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 20
+              },
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 162
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_1_5"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_break_1_5"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 20
+              },
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 162
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_35_50"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_break_35_50"
+          }
+        ],
+        "replica": 1,
+        "sampled_frames": 1001,
+        "source_file": "6gus_A/6gus_A_prod_R1_fit.xtc",
+        "system": "6gus_A",
+        "track": "validation_protein"
+      },
+      "n_residues": 155,
+      "replica": 1,
+      "system": "6gus_A",
+      "t11": {
+        "candidate_origins": 14,
+        "n_ca": 155,
+        "project_and_label_s": 0.2981992233544588,
+        "record": {
+          "cluster": "ATLAS:6gus_A",
+          "replica": 1,
+          "system": "6gus_A",
+          "track": "validation_protein"
+        },
+        "risk": [],
+        "sampled_frames": 1001,
+        "target_atoms": 2519,
+        "target_binding_sha256": "4307c74b05dd5d05661d7afa31f67ca6a9e2dbd105897bd279bd4625de4955c1",
+        "task_sha256": "6d4a1342ffbe738ce0a8285e2683f4215477b58495149b3bebc956adeac2408a",
+        "threshold_nm": 1.6843040169196917
+      }
+    },
+    {
+      "cluster": "ATLAS:6lrd_A",
+      "common_origins": [],
+      "local": {
+        "clock_origin_ns": 0.0,
+        "cluster": "ATLAS:6lrd_A",
+        "native_stride_ns": 0.01,
+        "queries": [
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.0938350298879943,
+              0.10164678631155226,
+              0.10477707826797372,
+              0.15797702011502962,
+              0.09334247274660193,
+              0.12656722394588973,
+              0.0826105066138437,
+              0.24058006696356402,
+              0.14677729978488238,
+              0.07342999928203113,
+              0.06818430366881398,
+              0.1081568003340477,
+              0.07332496923872471,
+              0.12390351743020755
+            ],
+            "task_id": "T02_phi_235"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.20453766843238172,
+              0.27476529885641876,
+              0.2683561938189396,
+              0.4399853111573271,
+              0.22243581570202725,
+              0.41396158594613175,
+              0.24827814920601884,
+              0.34645097074152836,
+              0.2576128374193457,
+              0.31028899166308177,
+              0.2094452762976314,
+              0.2323761161713095,
+              0.35307438521282086,
+              0.5490525417137595
+            ],
+            "task_id": "T02_phi_470"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.1392162463414583,
+              0.36427296207900994,
+              0.08248652138311066,
+              0.19534761030758507,
+              0.13079021622706996,
+              0.06058844109086567,
+              0.10986231467361277,
+              0.08502091831977054,
+              0.2198891007483277,
+              0.07044130069558144,
+              0.09818812074248148,
+              0.13915866409318287,
+              0.07683785936135633,
+              0.10852270705509863
+            ],
+            "task_id": "T02_psi_234"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.173465121281239,
+              0.18510124816529722,
+              0.40030098286279425,
+              0.184594212536072,
+              0.1816848244941754,
+              0.22567870350625427,
+              0.21152918511263644,
+              0.3619161579348223,
+              0.25913604268133666,
+              0.3077488209376462,
+              0.1529422618709405,
+              0.18810808219928543,
+              0.21140610005988367,
+              0.28596017670353996
+            ],
+            "task_id": "T02_psi_469"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 3,
+                "start": 233
+              }
+            ],
+            "task_id": "T04_formation_567_598"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 10,
+                "start": 659
+              },
+              {
+                "event_lead": 3,
+                "start": 801
+              }
+            ],
+            "task_id": "T04_break_567_598"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 10,
+                "start": 162
+              },
+              {
+                "event_lead": 2,
+                "start": 304
+              },
+              {
+                "event_lead": 1,
+                "start": 446
+              }
+            ],
+            "task_id": "T04_formation_454_459"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 20
+              },
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": 1,
+                "start": 233
+              },
+              {
+                "event_lead": 19,
+                "start": 659
+              },
+              {
+                "event_lead": 7,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              }
+            ],
+            "task_id": "T04_break_454_459"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 9,
+                "start": 20
+              },
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 162
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_82_215"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_break_82_215"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 20
+              },
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 162
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_64_97"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_break_64_97"
+          }
+        ],
+        "replica": 1,
+        "sampled_frames": 1001,
+        "source_file": "6lrd_A/6lrd_A_prod_R1_fit.xtc",
+        "system": "6lrd_A",
+        "track": "validation_protein"
+      },
+      "n_residues": 705,
+      "replica": 1,
+      "system": "6lrd_A",
+      "t11": {
+        "candidate_origins": 14,
+        "n_ca": 705,
+        "project_and_label_s": 1.1101196957752109,
+        "record": {
+          "cluster": "ATLAS:6lrd_A",
+          "replica": 1,
+          "system": "6lrd_A",
+          "track": "validation_protein"
+        },
+        "risk": [],
+        "sampled_frames": 1001,
+        "target_atoms": 10722,
+        "target_binding_sha256": "b523df89722ff553e6d73db8d4035347e4931148fd3374cecdedd49fe7a4deae",
+        "task_sha256": "d8a1024de26eb6d3bf551cf99c602af8427fc19379f906d11a9395606a2debed",
+        "threshold_nm": 2.7906559082602214
+      }
+    },
+    {
+      "cluster": "ATLAS:6okd_C",
+      "common_origins": [],
+      "local": {
+        "clock_origin_ns": 0.0,
+        "cluster": "ATLAS:6okd_C",
+        "native_stride_ns": 0.01,
+        "queries": [
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.10065505097752764,
+              0.33188488761584034,
+              0.14411980863318874,
+              0.07558480279659126,
+              0.21689487715991265,
+              0.13474985374190745,
+              0.11890576672618802,
+              0.0910346495765634,
+              0.06839327910422316,
+              0.06924510923589966,
+              0.07811580710829515,
+              0.08131563553933346,
+              0.0789311873715716,
+              0.16515936136132953
+            ],
+            "task_id": "T02_phi_17"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.1125599460770723,
+              0.15353229899581713,
+              0.14521637392221495,
+              0.16827396077416334,
+              0.1273538191595647,
+              0.1658229670162626,
+              0.1806640173551821,
+              0.09925105112834337,
+              0.09571222125604419,
+              0.1062134473108758,
+              0.08906550726245518,
+              0.14281833540949074,
+              0.12787515682343747,
+              0.11457072995787267
+            ],
+            "task_id": "T02_phi_34"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.15134839617010973,
+              0.12607419986023044,
+              0.16459936392386518,
+              0.07120681359134816,
+              0.07634688676171912,
+              0.132993063882045,
+              0.07989525176558548,
+              0.101302803547832,
+              0.08862976687239689,
+              0.07028425164516813,
+              0.0956757969582121,
+              0.08306540494965522,
+              0.0775766323807851,
+              0.09883167328052933
+            ],
+            "task_id": "T02_psi_16"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.17805005762584478,
+              0.1409039654356746,
+              0.2148200677877581,
+              0.24611441781420748,
+              0.5877059940168605,
+              0.236426427888574,
+              0.27991423615891603,
+              0.2831299428522765,
+              0.1411523466904547,
+              0.18132615281086578,
+              0.20235107541787467,
+              0.4689334727226453,
+              0.3135877019689239,
+              0.5250538805868825
+            ],
+            "task_id": "T02_psi_33"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 162
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_1_8"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_break_1_8"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 15,
+                "start": 446
+              },
+              {
+                "event_lead": 1,
+                "start": 588
+              },
+              {
+                "event_lead": 13,
+                "start": 659
+              },
+              {
+                "event_lead": 16,
+                "start": 730
+              },
+              {
+                "event_lead": 1,
+                "start": 872
+              },
+              {
+                "event_lead": 15,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_4_47"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 13,
+                "start": 162
+              },
+              {
+                "event_lead": 4,
+                "start": 304
+              }
+            ],
+            "task_id": "T04_break_4_47"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 3,
+                "start": 659
+              }
+            ],
+            "task_id": "T04_formation_38_42"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 20
+              },
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": 16,
+                "start": 162
+              },
+              {
+                "event_lead": 3,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": 34,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": 35,
+                "start": 588
+              },
+              {
+                "event_lead": 8,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              }
+            ],
+            "task_id": "T04_break_38_42"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 20
+              },
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 162
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_22_33"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_break_22_33"
+          }
+        ],
+        "replica": 1,
+        "sampled_frames": 1001,
+        "source_file": "6okd_C/6okd_C_prod_R1_fit.xtc",
+        "system": "6okd_C",
+        "track": "validation_protein"
+      },
+      "n_residues": 51,
+      "replica": 1,
+      "system": "6okd_C",
+      "t11": {
+        "candidate_origins": 14,
+        "n_ca": 51,
+        "project_and_label_s": 0.09966144245117903,
+        "record": {
+          "cluster": "ATLAS:6okd_C",
+          "replica": 1,
+          "system": "6okd_C",
+          "track": "validation_protein"
+        },
+        "risk": [],
+        "sampled_frames": 1001,
+        "target_atoms": 766,
+        "target_binding_sha256": "6e56970eafb6a778c4e76f57c626a97eaa9d25bfbdd3485da27ad380f68719b2",
+        "task_sha256": "76422ad880c71aad5e249e5f6fe1f22ba46cf2054dd1b227eb69c12e1f272566",
+        "threshold_nm": 1.1627864895492854
+      }
+    },
+    {
+      "anchor": {
+        "anchor_sha256": "d8bcb7bb56810f6818170cd25c1dfdcfa7e8f601175b2122dc63e427e053ed57",
+        "cluster": "ATLAS:6oz1_A",
+        "mapped_heavy_atoms": 4956,
+        "max_coordinate_error_nm": 0.0031005859374992895,
+        "origins": [
+          20,
+          91,
+          162,
+          233,
+          304,
+          375,
+          446,
+          517,
+          588,
+          659,
+          730,
+          801,
+          872,
+          943
+        ],
+        "replica": 1,
+        "retained_history_frames": 1,
+        "shape": [
+          14,
+          643,
+          14,
+          3
+        ],
+        "source_dt_ns": 0.01,
+        "system": "6oz1_A"
+      },
+      "cluster": "ATLAS:6oz1_A",
+      "common_origins": [
+        20,
+        91,
+        162,
+        233,
+        304,
+        375,
+        446,
+        517,
+        588,
+        659,
+        730,
+        801,
+        872,
+        943
+      ],
+      "local": {
+        "clock_origin_ns": 0.0,
+        "cluster": "ATLAS:6oz1_A",
+        "native_stride_ns": 0.01,
+        "queries": [
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.11719666953587066,
+              0.06404300376135472,
+              0.09218703580223002,
+              0.09379881368569071,
+              0.08580482323972954,
+              0.09516457983124514,
+              0.08876627706444541,
+              0.08479152690215147,
+              0.0703595657483572,
+              0.11574887104932477,
+              0.12039854793553813,
+              0.08829645596813282,
+              0.12319292669276112,
+              0.09490238968318014
+            ],
+            "task_id": "T02_phi_215"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.44946733289074337,
+              0.2470848625643294,
+              0.16002865769642471,
+              0.12464860376264209,
+              0.30464977141905913,
+              0.1753148682813187,
+              0.16220496908729523,
+              0.15323426357297393,
+              0.18665405795754883,
+              0.36032428806009287,
+              0.1528716908739241,
+              0.19319054810592992,
+              0.142410520779981,
+              0.26714479965461213
+            ],
+            "task_id": "T02_phi_429"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.12972394497401044,
+              0.25982758162395564,
+              0.34294730596417844,
+              0.20388694027716864,
+              0.18796719364109016,
+              0.1947042219803947,
+              0.13844590801859513,
+              0.11472819201157625,
+              0.10627359868162188,
+              0.12351156721618173,
+              0.11309641454094528,
+              0.13058996223959415,
+              0.12051303887806314,
+              0.17924072635244903
+            ],
+            "task_id": "T02_psi_214"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.4132536777761654,
+              0.44637287688389,
+              0.19205786356824958,
+              0.18955811441673046,
+              0.22697136676718233,
+              0.14939829128320317,
+              0.3413552725400929,
+              0.1795770736740378,
+              0.16051407304696796,
+              0.4141488996001735,
+              0.4269284481720762,
+              0.15769491540777755,
+              0.1721204300448895,
+              0.21403190297780428
+            ],
+            "task_id": "T02_psi_428"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 20
+              },
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 162
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_360_538"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_break_360_538"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 2,
+                "start": 659
+              },
+              {
+                "event_lead": 3,
+                "start": 872
+              }
+            ],
+            "task_id": "T04_formation_182_198"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 2,
+                "start": 20
+              },
+              {
+                "event_lead": 2,
+                "start": 446
+              },
+              {
+                "event_lead": 1,
+                "start": 730
+              },
+              {
+                "event_lead": 1,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_break_182_198"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 20
+              },
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 162
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_125_172"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_break_125_172"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_formation_547_559"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 3,
+                "start": 233
+              },
+              {
+                "event_lead": 1,
+                "start": 375
+              },
+              {
+                "event_lead": 37,
+                "start": 446
+              },
+              {
+                "event_lead": 19,
+                "start": 588
+              },
+              {
+                "event_lead": 7,
+                "start": 730
+              },
+              {
+                "event_lead": 14,
+                "start": 801
+              },
+              {
+                "event_lead": 24,
+                "start": 872
+              }
+            ],
+            "task_id": "T04_break_547_559"
+          }
+        ],
+        "replica": 1,
+        "sampled_frames": 1001,
+        "source_file": "6oz1_A/6oz1_A_prod_R1_fit.xtc",
+        "system": "6oz1_A",
+        "track": "validation_protein"
+      },
+      "n_residues": 643,
+      "replica": 1,
+      "system": "6oz1_A",
+      "t11": {
+        "candidate_origins": 14,
+        "n_ca": 643,
+        "project_and_label_s": 1.103307830169797,
+        "record": {
+          "cluster": "ATLAS:6oz1_A",
+          "replica": 1,
+          "system": "6oz1_A",
+          "track": "validation_protein"
+        },
+        "risk": [
+          {
+            "event_lead": null,
+            "origin": 20,
+            "tasks": {
+              "T02": "T02_psi_214",
+              "T04": "T04_formation_360_538",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 91,
+            "tasks": {
+              "T02": "T02_psi_214",
+              "T04": "T04_formation_125_172",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 162,
+            "tasks": {
+              "T02": "T02_psi_214",
+              "T04": "T04_formation_125_172",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 233,
+            "tasks": {
+              "T02": "T02_psi_428",
+              "T04": "T04_formation_360_538",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 304,
+            "tasks": {
+              "T02": "T02_phi_429",
+              "T04": "T04_formation_125_172",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 375,
+            "tasks": {
+              "T02": "T02_psi_214",
+              "T04": "T04_break_547_559",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 446,
+            "tasks": {
+              "T02": "T02_psi_214",
+              "T04": "T04_formation_360_538",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 517,
+            "tasks": {
+              "T02": "T02_phi_429",
+              "T04": "T04_formation_125_172",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 588,
+            "tasks": {
+              "T02": "T02_psi_214",
+              "T04": "T04_formation_125_172",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 659,
+            "tasks": {
+              "T02": "T02_psi_214",
+              "T04": "T04_formation_125_172",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 730,
+            "tasks": {
+              "T02": "T02_phi_429",
+              "T04": "T04_formation_125_172",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 801,
+            "tasks": {
+              "T02": "T02_psi_428",
+              "T04": "T04_formation_360_538",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 872,
+            "tasks": {
+              "T02": "T02_phi_429",
+              "T04": "T04_formation_360_538",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 943,
+            "tasks": {
+              "T02": "T02_psi_214",
+              "T04": "T04_formation_360_538",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          }
+        ],
+        "sampled_frames": 1001,
+        "target_atoms": 9864,
+        "target_binding_sha256": "c1976d5c6d670efb8e0968b58a7af0ec658bce6cb3fe0db1d7649fc15c696423",
+        "task_sha256": "996bd5b509da1162afb62110ded848de67b53b919afe869e11a1945dca40e808",
+        "threshold_nm": 2.706326827404187
+      }
+    },
+    {
+      "cluster": "ATLAS:6pnv_A",
+      "common_origins": [],
+      "local": {
+        "clock_origin_ns": 0.0,
+        "cluster": "ATLAS:6pnv_A",
+        "native_stride_ns": 0.01,
+        "queries": [
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.2775607132998689,
+              0.40859203261898225,
+              0.3747372423564599,
+              0.40148786730683095,
+              0.09922501924187255,
+              0.11335157333374662,
+              0.20879393033256555,
+              0.11974165966856544,
+              0.13494127025956085,
+              0.11140699236088979,
+              0.2256280771360583,
+              0.13383505756887987,
+              0.10245233719358708,
+              0.10553315635239521
+            ],
+            "task_id": "T02_phi_137"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.18401371835541538,
+              0.29502907129699396,
+              0.22908267956661274,
+              0.16120658419842016,
+              0.22477820080412633,
+              0.2313370634956705,
+              0.19836469393268133,
+              0.2225802102177083,
+              0.16838793812224787,
+              0.15582262209046718,
+              0.13208089721080818,
+              0.17045297069550547,
+              0.1450877324287773,
+              0.1374686848379531
+            ],
+            "task_id": "T02_phi_274"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.36612778312457583,
+              0.4055947846245055,
+              0.28317484676708654,
+              0.37947423740850583,
+              0.261835090146183,
+              0.19943761258744108,
+              0.19031255355348328,
+              0.34587063686926345,
+              0.3205202682011921,
+              0.24367689417607788,
+              0.3136107692973839,
+              0.3245718352400692,
+              0.2588870031514122,
+              0.1642218145635179
+            ],
+            "task_id": "T02_psi_136"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.27686463457042154,
+              0.1787541968582417,
+              0.20074876987641996,
+              0.12129586967102485,
+              0.17364835316015426,
+              0.22660459620465662,
+              0.13465270375818086,
+              0.14129989610712312,
+              0.1743980733945665,
+              0.14008685667498633,
+              0.1295224528792334,
+              0.11570511978462951,
+              0.24431816393516972,
+              0.20949029364411587
+            ],
+            "task_id": "T02_psi_273"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 20
+              },
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 162
+              },
+              {
+                "event_lead": 45,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": 34,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_375_400"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_break_375_400"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 44,
+                "start": 20
+              },
+              {
+                "event_lead": 3,
+                "start": 91
+              },
+              {
+                "event_lead": 42,
+                "start": 162
+              },
+              {
+                "event_lead": 48,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_82_94"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 1,
+                "start": 304
+              }
+            ],
+            "task_id": "T04_break_82_94"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_formation_164_174"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 20
+              },
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 162
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_break_164_174"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 17,
+                "start": 20
+              },
+              {
+                "event_lead": 21,
+                "start": 162
+              },
+              {
+                "event_lead": 1,
+                "start": 233
+              },
+              {
+                "event_lead": 39,
+                "start": 375
+              },
+              {
+                "event_lead": 13,
+                "start": 517
+              },
+              {
+                "event_lead": 12,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": 2,
+                "start": 801
+              },
+              {
+                "event_lead": 3,
+                "start": 872
+              }
+            ],
+            "task_id": "T04_formation_313_329"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 5,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_break_313_329"
+          }
+        ],
+        "replica": 1,
+        "sampled_frames": 1001,
+        "source_file": "6pnv_A/6pnv_A_prod_R1_fit.xtc",
+        "system": "6pnv_A",
+        "track": "validation_protein"
+      },
+      "n_residues": 411,
+      "replica": 1,
+      "system": "6pnv_A",
+      "t11": {
+        "candidate_origins": 14,
+        "n_ca": 411,
+        "project_and_label_s": 0.7498459070920944,
+        "record": {
+          "cluster": "ATLAS:6pnv_A",
+          "replica": 1,
+          "system": "6pnv_A",
+          "track": "validation_protein"
+        },
+        "risk": [],
+        "sampled_frames": 1001,
+        "target_atoms": 6122,
+        "target_binding_sha256": "5b0490243971efd910ca210de9843db9a294990f3343786652d0d107bed1f813",
+        "task_sha256": "fab7385dc53b0d0cbe103bc19b6437f383ae43fb3c2360d95cea83ba05202de3",
+        "threshold_nm": 2.331258999235443
+      }
+    },
+    {
+      "anchor": {
+        "anchor_sha256": "f4874931db54758b884d0295a98247fbf1c8f30d37c4f5c5d99e31d92b345209",
+        "cluster": "ATLAS:6ro6_A",
+        "mapped_heavy_atoms": 476,
+        "max_coordinate_error_nm": 0.0015501976013183594,
+        "origins": [
+          20,
+          91,
+          162,
+          233,
+          304,
+          375,
+          446,
+          517,
+          588,
+          659,
+          730,
+          801,
+          872,
+          943
+        ],
+        "replica": 1,
+        "retained_history_frames": 1,
+        "shape": [
+          14,
+          58,
+          14,
+          3
+        ],
+        "source_dt_ns": 0.01,
+        "system": "6ro6_A"
+      },
+      "cluster": "ATLAS:6ro6_A",
+      "common_origins": [
+        20,
+        91,
+        162,
+        233,
+        304,
+        375,
+        446,
+        517,
+        588,
+        659,
+        730,
+        801,
+        872,
+        943
+      ],
+      "local": {
+        "clock_origin_ns": 0.0,
+        "cluster": "ATLAS:6ro6_A",
+        "native_stride_ns": 0.01,
+        "queries": [
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.27689701197079125,
+              0.2305321453767506,
+              0.28776530947834195,
+              0.32440312049632475,
+              0.3026443040305621,
+              0.27564819692607145,
+              0.31668085061641965,
+              0.3436691660341074,
+              0.186744444162073,
+              0.22645457050015497,
+              0.3433202923072774,
+              0.5756414255960451,
+              0.6215146920695803,
+              0.25079862631619276
+            ],
+            "task_id": "T02_phi_20"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.18767420095947154,
+              0.24590698092311997,
+              0.20471518799031407,
+              0.1358410080924131,
+              0.23364543513343286,
+              0.13296559015369905,
+              0.12495964484368476,
+              0.17989080763009768,
+              0.11911655025823553,
+              0.1305370262865579,
+              0.1915023307758294,
+              0.20596203711741265,
+              0.15053219040469532,
+              0.1371069903330654
+            ],
+            "task_id": "T02_phi_39"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.3255112775550338,
+              0.32447643086980904,
+              0.5156558189141909,
+              0.3421657547209837,
+              0.3574473088194464,
+              0.33005764548024435,
+              0.5078062127147959,
+              0.19817064995374736,
+              0.4389730897058268,
+              0.35575474687911673,
+              0.5254010976370043,
+              0.4308906111558648,
+              0.4265844039897665,
+              0.3549218973775136
+            ],
+            "task_id": "T02_psi_19"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.1724747588661341,
+              0.33742673337917317,
+              0.23934819401122986,
+              0.21498779617693117,
+              0.29708384688211975,
+              0.12582459335057167,
+              0.23178216288430298,
+              0.26556719652328586,
+              0.21667246976143756,
+              0.18675337062702085,
+              0.17228372344695125,
+              0.7466356718312176,
+              0.19043765204128246,
+              0.1378552430024975
+            ],
+            "task_id": "T02_psi_38"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_formation_17_21"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 162
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_break_17_21"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 20
+              },
+              {
+                "event_lead": 39,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 162
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_7_44"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_break_7_44"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 1,
+                "start": 162
+              }
+            ],
+            "task_id": "T04_formation_33_39"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 13,
+                "start": 20
+              },
+              {
+                "event_lead": 34,
+                "start": 91
+              },
+              {
+                "event_lead": 14,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": 15,
+                "start": 446
+              },
+              {
+                "event_lead": 15,
+                "start": 659
+              },
+              {
+                "event_lead": 6,
+                "start": 730
+              },
+              {
+                "event_lead": 25,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_break_33_39"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 8,
+                "start": 446
+              },
+              {
+                "event_lead": 34,
+                "start": 588
+              },
+              {
+                "event_lead": 12,
+                "start": 659
+              },
+              {
+                "event_lead": 4,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": 40,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_30_45"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 37,
+                "start": 162
+              },
+              {
+                "event_lead": 27,
+                "start": 304
+              },
+              {
+                "event_lead": 9,
+                "start": 375
+              }
+            ],
+            "task_id": "T04_break_30_45"
+          }
+        ],
+        "replica": 1,
+        "sampled_frames": 1001,
+        "source_file": "6ro6_A/6ro6_A_prod_R1_fit.xtc",
+        "system": "6ro6_A",
+        "track": "validation_protein"
+      },
+      "n_residues": 58,
+      "replica": 1,
+      "system": "6ro6_A",
+      "t11": {
+        "candidate_origins": 14,
+        "n_ca": 58,
+        "project_and_label_s": 0.1230426486581564,
+        "record": {
+          "cluster": "ATLAS:6ro6_A",
+          "replica": 1,
+          "system": "6ro6_A",
+          "track": "validation_protein"
+        },
+        "risk": [
+          {
+            "event_lead": null,
+            "origin": 20,
+            "tasks": {
+              "T02": "T02_phi_39",
+              "T04": "T04_formation_7_44",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 91,
+            "tasks": {
+              "T02": "T02_phi_39",
+              "T04": "T04_break_17_21",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 162,
+            "tasks": {
+              "T02": "T02_phi_39",
+              "T04": "T04_break_17_21",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 233,
+            "tasks": {
+              "T02": "T02_psi_19",
+              "T04": "T04_formation_7_44",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 304,
+            "tasks": {
+              "T02": "T02_psi_19",
+              "T04": "T04_break_17_21",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 375,
+            "tasks": {
+              "T02": "T02_phi_39",
+              "T04": "T04_break_17_21",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 446,
+            "tasks": {
+              "T02": "T02_phi_20",
+              "T04": "T04_break_17_21",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 517,
+            "tasks": {
+              "T02": "T02_psi_19",
+              "T04": "T04_formation_7_44",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 588,
+            "tasks": {
+              "T02": "T02_phi_39",
+              "T04": "T04_formation_7_44",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 659,
+            "tasks": {
+              "T02": "T02_phi_39",
+              "T04": "T04_break_33_39",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 730,
+            "tasks": {
+              "T02": "T02_psi_38",
+              "T04": "T04_break_33_39",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 801,
+            "tasks": {
+              "T02": "T02_phi_39",
+              "T04": "T04_break_17_21",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 872,
+            "tasks": {
+              "T02": "T02_phi_39",
+              "T04": "T04_formation_7_44",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 943,
+            "tasks": {
+              "T02": "T02_psi_38",
+              "T04": "T04_formation_30_45",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          }
+        ],
+        "sampled_frames": 1001,
+        "target_atoms": 973,
+        "target_binding_sha256": "62d03b76d5b8f49073931e288546e6b7bab7636b8c5edaaf28362319bfca7751",
+        "task_sha256": "9945ce17aba46a49b853490ddecd68be09d66706142f49065b47b02ceb2c7c20",
+        "threshold_nm": 1.2137220711947225
+      }
+    },
+    {
+      "cluster": "ATLAS:6xb3_H",
+      "common_origins": [],
+      "local": {
+        "clock_origin_ns": 0.0,
+        "cluster": "ATLAS:6xb3_H",
+        "native_stride_ns": 0.01,
+        "queries": [
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.3982312277109059,
+              0.28093950814528584,
+              0.292322506441927,
+              0.3073446961355827,
+              0.4065366940809569,
+              0.7579536053518394,
+              0.24473460562024588,
+              0.5267970887688785,
+              0.45592068086062304,
+              0.32975342916037237,
+              0.26606702314138464,
+              0.39490383027890674,
+              0.34283344464216897,
+              0.15579759005491303
+            ],
+            "task_id": "T02_phi_81"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              1.618151043647249,
+              0.14905433880945487,
+              0.19680916193755402,
+              0.16591602451180962,
+              0.23190065377887026,
+              0.26168395478218576,
+              0.26408502401522616,
+              0.15080099690101875,
+              0.12376194464778868,
+              0.20313508363316235,
+              0.16859868890545535,
+              0.3661441216438949,
+              0.3835726729755182,
+              0.21109968635513063
+            ],
+            "task_id": "T02_phi_161"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.32544311285657274,
+              0.3519453933789611,
+              0.26778864558720017,
+              0.299128732687631,
+              0.36379754593031116,
+              0.718771096503206,
+              0.312874002824434,
+              0.3252304760791558,
+              0.4677658742380331,
+              0.3072134124571073,
+              0.21330734666811754,
+              0.30032410399238946,
+              0.40903675922902216,
+              0.17195369114115894
+            ],
+            "task_id": "T02_psi_80"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              1.6852900819260979,
+              0.5055895588957802,
+              0.17224545563870514,
+              0.2661734698682942,
+              0.272935935874725,
+              0.302995118669994,
+              0.37453888170222627,
+              0.6316995317618146,
+              0.16374039168135746,
+              0.30136521879472145,
+              0.216558658833902,
+              0.5991962608599581,
+              0.131508620845253,
+              0.6616181615698813
+            ],
+            "task_id": "T02_psi_160"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 29,
+                "start": 162
+              },
+              {
+                "event_lead": 4,
+                "start": 375
+              },
+              {
+                "event_lead": 8,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": 27,
+                "start": 588
+              },
+              {
+                "event_lead": 47,
+                "start": 659
+              },
+              {
+                "event_lead": 6,
+                "start": 730
+              },
+              {
+                "event_lead": 7,
+                "start": 801
+              },
+              {
+                "event_lead": 36,
+                "start": 872
+              },
+              {
+                "event_lead": 1,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_198_219"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 1,
+                "start": 20
+              },
+              {
+                "event_lead": 3,
+                "start": 91
+              },
+              {
+                "event_lead": 4,
+                "start": 304
+              }
+            ],
+            "task_id": "T04_break_198_219"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 5,
+                "start": 91
+              },
+              {
+                "event_lead": 5,
+                "start": 375
+              },
+              {
+                "event_lead": 22,
+                "start": 588
+              },
+              {
+                "event_lead": 3,
+                "start": 730
+              }
+            ],
+            "task_id": "T04_formation_35_50"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 24,
+                "start": 162
+              },
+              {
+                "event_lead": 8,
+                "start": 233
+              },
+              {
+                "event_lead": 2,
+                "start": 304
+              },
+              {
+                "event_lead": 6,
+                "start": 446
+              },
+              {
+                "event_lead": 17,
+                "start": 517
+              },
+              {
+                "event_lead": 31,
+                "start": 659
+              },
+              {
+                "event_lead": 15,
+                "start": 801
+              },
+              {
+                "event_lead": 1,
+                "start": 872
+              }
+            ],
+            "task_id": "T04_break_35_50"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 2,
+                "start": 91
+              }
+            ],
+            "task_id": "T04_formation_140_232"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 22,
+                "start": 20
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": 8,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_break_140_232"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 1,
+                "start": 91
+              }
+            ],
+            "task_id": "T04_formation_17_115"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 23,
+                "start": 20
+              },
+              {
+                "event_lead": 43,
+                "start": 162
+              },
+              {
+                "event_lead": 36,
+                "start": 233
+              },
+              {
+                "event_lead": 7,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": 9,
+                "start": 730
+              },
+              {
+                "event_lead": 7,
+                "start": 801
+              }
+            ],
+            "task_id": "T04_break_17_115"
+          }
+        ],
+        "replica": 1,
+        "sampled_frames": 1001,
+        "source_file": "6xb3_H/6xb3_H_prod_R1_fit.xtc",
+        "system": "6xb3_H",
+        "track": "validation_protein"
+      },
+      "n_residues": 241,
+      "replica": 1,
+      "system": "6xb3_H",
+      "t11": {
+        "candidate_origins": 14,
+        "n_ca": 241,
+        "project_and_label_s": 0.5118312882259488,
+        "record": {
+          "cluster": "ATLAS:6xb3_H",
+          "replica": 1,
+          "system": "6xb3_H",
+          "track": "validation_protein"
+        },
+        "risk": [],
+        "sampled_frames": 1001,
+        "target_atoms": 3874,
+        "target_binding_sha256": "553f775354354405f2be9c9bc928b66f302ed4353a19b25025e093e0961317a9",
+        "task_sha256": "6db84b0bdfce54c2a92ae5c0780ac772bca2333795fe0eb56f3d158173b05f4f",
+        "threshold_nm": 1.9512620551492244
+      }
+    },
+    {
+      "cluster": "ATLAS:7ec1_A",
+      "common_origins": [],
+      "local": {
+        "clock_origin_ns": 0.0,
+        "cluster": "ATLAS:7ec1_A",
+        "native_stride_ns": 0.01,
+        "queries": [
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.22558215322654412,
+              0.3084796526554025,
+              0.1885565202527914,
+              0.22002130063315864,
+              0.3026947752009497,
+              0.3033457507347883,
+              0.24425445356567996,
+              0.3155799085334599,
+              0.21948572177368594,
+              0.3846446205335593,
+              0.22452963818591512,
+              0.21472239729075138,
+              0.22248892173267087,
+              0.46508132032171895
+            ],
+            "task_id": "T02_phi_169"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.12020981181144379,
+              0.11214102479356353,
+              0.1759227838923747,
+              0.09127020678474997,
+              0.19380751930295412,
+              0.12479363467371718,
+              0.12990760720369043,
+              0.08353707394320606,
+              0.0793481583487933,
+              0.12619072854153213,
+              0.2822302721303265,
+              0.07910119607453123,
+              0.10990523504822163,
+              0.10862545964960219
+            ],
+            "task_id": "T02_phi_337"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.26464814797704117,
+              0.20137567483548832,
+              0.21974843431488922,
+              0.1820796061763579,
+              0.24340325749713657,
+              0.2896500861210816,
+              0.1640703090761571,
+              0.6309184963106701,
+              0.1742521313931628,
+              0.19524762030146306,
+              0.16090255388687683,
+              0.22706859845023178,
+              0.23590718324324567,
+              0.16767505927493762
+            ],
+            "task_id": "T02_psi_168"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.1136481686641654,
+              0.1310755657453982,
+              0.2639908628116339,
+              0.17873924435015412,
+              0.23640149251268103,
+              0.21407622471507243,
+              0.13726510350346127,
+              0.17081987148548167,
+              0.08684133079180867,
+              0.1334850839064593,
+              0.15185152930107554,
+              0.12924676121544482,
+              0.18046564194718254,
+              0.3235824051660156
+            ],
+            "task_id": "T02_psi_336"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 41,
+                "start": 20
+              },
+              {
+                "event_lead": 5,
+                "start": 91
+              },
+              {
+                "event_lead": 6,
+                "start": 233
+              },
+              {
+                "event_lead": 34,
+                "start": 375
+              },
+              {
+                "event_lead": 46,
+                "start": 446
+              },
+              {
+                "event_lead": 19,
+                "start": 517
+              },
+              {
+                "event_lead": 3,
+                "start": 659
+              },
+              {
+                "event_lead": 6,
+                "start": 730
+              },
+              {
+                "event_lead": 38,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_396_419"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_break_396_419"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 5,
+                "start": 872
+              }
+            ],
+            "task_id": "T04_formation_317_394"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 1,
+                "start": 20
+              },
+              {
+                "event_lead": 28,
+                "start": 91
+              },
+              {
+                "event_lead": 8,
+                "start": 162
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": 30,
+                "start": 304
+              },
+              {
+                "event_lead": 5,
+                "start": 659
+              },
+              {
+                "event_lead": 14,
+                "start": 730
+              },
+              {
+                "event_lead": 39,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_break_317_394"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_formation_8_60"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 2,
+                "start": 20
+              },
+              {
+                "event_lead": 12,
+                "start": 91
+              },
+              {
+                "event_lead": 10,
+                "start": 304
+              },
+              {
+                "event_lead": 3,
+                "start": 375
+              },
+              {
+                "event_lead": 31,
+                "start": 446
+              },
+              {
+                "event_lead": 10,
+                "start": 588
+              },
+              {
+                "event_lead": 39,
+                "start": 659
+              },
+              {
+                "event_lead": 34,
+                "start": 730
+              },
+              {
+                "event_lead": 3,
+                "start": 872
+              }
+            ],
+            "task_id": "T04_break_8_60"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 20
+              },
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": 21,
+                "start": 162
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_249_429"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_break_249_429"
+          }
+        ],
+        "replica": 1,
+        "sampled_frames": 1001,
+        "source_file": "7ec1_A/7ec1_A_prod_R1_fit.xtc",
+        "system": "7ec1_A",
+        "track": "validation_protein"
+      },
+      "n_residues": 505,
+      "replica": 1,
+      "system": "7ec1_A",
+      "t11": {
+        "candidate_origins": 14,
+        "n_ca": 505,
+        "project_and_label_s": 0.973896024748683,
+        "record": {
+          "cluster": "ATLAS:7ec1_A",
+          "replica": 1,
+          "system": "7ec1_A",
+          "track": "validation_protein"
+        },
+        "risk": [],
+        "sampled_frames": 1001,
+        "target_atoms": 8331,
+        "target_binding_sha256": "78bf433c5515406b9de8675a371388b3af480828ff87f9c66265017d4677fb74",
+        "task_sha256": "35b98144d69a7a8717cea57785f2399ffb5c5f8681f04a6169b6b1b51df5cf0f",
+        "threshold_nm": 2.4969338926997104
+      }
+    },
+    {
+      "anchor": {
+        "anchor_sha256": "1b36a050300bc45038ef8bdf353b280d0495eadc996f0c659a5e3f48b6e1dbae",
+        "cluster": "ATLAS:7jfl_C",
+        "mapped_heavy_atoms": 369,
+        "max_coordinate_error_nm": 0.0015501976013183594,
+        "origins": [
+          20,
+          91,
+          517,
+          588,
+          659,
+          730,
+          801,
+          872,
+          943
+        ],
+        "replica": 1,
+        "retained_history_frames": 1,
+        "shape": [
+          9,
+          47,
+          14,
+          3
+        ],
+        "source_dt_ns": 0.01,
+        "system": "7jfl_C"
+      },
+      "cluster": "ATLAS:7jfl_C",
+      "common_origins": [
+        20,
+        91,
+        517,
+        588,
+        659,
+        730,
+        801,
+        872,
+        943
+      ],
+      "local": {
+        "clock_origin_ns": 0.0,
+        "cluster": "ATLAS:7jfl_C",
+        "native_stride_ns": 0.01,
+        "queries": [
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.09132492581729462,
+              0.5971882962159928,
+              0.2572088908563889,
+              0.4263590948333954,
+              0.2973160063046001,
+              0.13717340004552123,
+              0.13260271811417174,
+              0.13095801113462988,
+              0.18312407898104158,
+              0.13411145690770507,
+              0.2190710301729215,
+              0.10844189913479911,
+              0.14144208097712216,
+              0.1627719350791923
+            ],
+            "task_id": "T02_phi_16"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "phi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              1.2778704342570244,
+              0.20112730642417678,
+              0.15087896256582176,
+              0.4458724464998363,
+              0.1491630020750173,
+              0.12121664779682632,
+              0.08760311121729625,
+              0.11379362984243274,
+              0.14191259473167236,
+              0.15202865883288993,
+              0.0846558420008509,
+              0.1504278031804782,
+              0.1159245070338325,
+              0.13271030908263115
+            ],
+            "task_id": "T02_phi_31"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              0.10971174398577493,
+              0.3979049610369991,
+              0.2692591169378984,
+              0.29666437928635253,
+              0.37307121392163317,
+              0.2003796219088259,
+              0.17866687007656126,
+              0.28677675939208497,
+              0.2494138751590271,
+              0.14870038747197534,
+              0.11492623291132437,
+              0.14766215537931981,
+              0.1821146274759472,
+              0.17858643591966727
+            ],
+            "task_id": "T02_psi_15"
+          },
+          {
+            "candidate_windows": 14,
+            "eligible_starts": [
+              20,
+              91,
+              162,
+              233,
+              304,
+              375,
+              446,
+              517,
+              588,
+              659,
+              730,
+              801,
+              872,
+              943
+            ],
+            "family": "T02",
+            "kind": "psi",
+            "metric": "circular_energy",
+            "persistence_circular_energy": [
+              1.5181374313155995,
+              0.370488663111377,
+              0.29853357301040007,
+              0.6558251352568832,
+              0.18647078293736116,
+              0.11730981443058099,
+              0.14753763549321175,
+              0.1708285475749211,
+              0.14460136952256972,
+              0.082643721440028,
+              0.12481728423872085,
+              0.13509263526628218,
+              0.1391606131471377,
+              0.21303020394080363
+            ],
+            "task_id": "T02_psi_30"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": 35,
+                "start": 588
+              }
+            ],
+            "task_id": "T04_formation_26_32"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 2,
+                "start": 162
+              },
+              {
+                "event_lead": 4,
+                "start": 304
+              },
+              {
+                "event_lead": 3,
+                "start": 375
+              },
+              {
+                "event_lead": 2,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": 4,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_break_26_32"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 19,
+                "start": 91
+              },
+              {
+                "event_lead": 34,
+                "start": 304
+              }
+            ],
+            "task_id": "T04_formation_15_19"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 37,
+                "start": 162
+              },
+              {
+                "event_lead": 8,
+                "start": 233
+              },
+              {
+                "event_lead": null,
+                "start": 375
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": 6,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_break_15_19"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 20
+              },
+              {
+                "event_lead": 47,
+                "start": 91
+              },
+              {
+                "event_lead": 6,
+                "start": 162
+              },
+              {
+                "event_lead": 8,
+                "start": 233
+              },
+              {
+                "event_lead": 7,
+                "start": 304
+              },
+              {
+                "event_lead": 12,
+                "start": 375
+              },
+              {
+                "event_lead": 36,
+                "start": 446
+              },
+              {
+                "event_lead": 14,
+                "start": 588
+              },
+              {
+                "event_lead": 27,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_25_29"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [],
+            "task_id": "T04_break_25_29"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "formation",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": null,
+                "start": 91
+              },
+              {
+                "event_lead": null,
+                "start": 233
+              },
+              {
+                "event_lead": 9,
+                "start": 304
+              },
+              {
+                "event_lead": null,
+                "start": 446
+              },
+              {
+                "event_lead": null,
+                "start": 517
+              },
+              {
+                "event_lead": null,
+                "start": 588
+              },
+              {
+                "event_lead": null,
+                "start": 659
+              },
+              {
+                "event_lead": null,
+                "start": 730
+              },
+              {
+                "event_lead": null,
+                "start": 801
+              },
+              {
+                "event_lead": null,
+                "start": 872
+              },
+              {
+                "event_lead": null,
+                "start": 943
+              }
+            ],
+            "task_id": "T04_formation_1_27"
+          },
+          {
+            "candidate_windows": 14,
+            "family": "T04",
+            "kind": "break",
+            "metric": "event_brier",
+            "risk_windows": [
+              {
+                "event_lead": 5,
+                "start": 20
+              },
+              {
+                "event_lead": 5,
+                "start": 375
+              }
+            ],
+            "task_id": "T04_break_1_27"
+          }
+        ],
+        "replica": 1,
+        "sampled_frames": 1001,
+        "source_file": "7jfl_C/7jfl_C_prod_R1_fit.xtc",
+        "system": "7jfl_C",
+        "track": "validation_protein"
+      },
+      "n_residues": 47,
+      "replica": 1,
+      "system": "7jfl_C",
+      "t11": {
+        "candidate_origins": 14,
+        "n_ca": 47,
+        "project_and_label_s": 0.0960026066750288,
+        "record": {
+          "cluster": "ATLAS:7jfl_C",
+          "replica": 1,
+          "system": "7jfl_C",
+          "track": "validation_protein"
+        },
+        "risk": [
+          {
+            "event_lead": 6,
+            "origin": 20,
+            "tasks": {
+              "T02": "T02_phi_31",
+              "T04": "T04_formation_25_29",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": 15,
+            "origin": 91,
+            "tasks": {
+              "T02": "T02_phi_16",
+              "T04": "T04_formation_15_19",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 517,
+            "tasks": {
+              "T02": "T02_phi_31",
+              "T04": "T04_formation_1_27",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 588,
+            "tasks": {
+              "T02": "T02_phi_31",
+              "T04": "T04_formation_26_32",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 659,
+            "tasks": {
+              "T02": "T02_psi_15",
+              "T04": "T04_break_26_32",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 730,
+            "tasks": {
+              "T02": "T02_psi_30",
+              "T04": "T04_formation_25_29",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 801,
+            "tasks": {
+              "T02": "T02_psi_30",
+              "T04": "T04_break_26_32",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 872,
+            "tasks": {
+              "T02": "T02_phi_31",
+              "T04": "T04_formation_1_27",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          },
+          {
+            "event_lead": null,
+            "origin": 943,
+            "tasks": {
+              "T02": "T02_phi_31",
+              "T04": "T04_break_26_32",
+              "T11": "atlas-t11-expanded-dev/0"
+            }
+          }
+        ],
+        "sampled_frames": 1001,
+        "target_atoms": 765,
+        "target_binding_sha256": "2618311fd445980245414926f25501827324ecb7634f5afba9045f0added2cca",
+        "task_sha256": "f4e12c6d09e1fb595b0fb53dec36558f5e6a1276a0257eeefd3166e834608c95",
+        "threshold_nm": 1.131555528945268
+      }
+    }
+  ]
+}
