@@ -1,0 +1,53 @@
+{
+  "arms": [
+    "retained",
+    "older",
+    "local_distance",
+    "other_distance",
+    "older_and_local"
+  ],
+  "cohort": "prism-T03-physical-context-v1",
+  "commit": "d3b8bc535dfa98e32d48e139f1e6857056891aa6",
+  "contrasts": [
+    [
+      "older",
+      "retained"
+    ],
+    [
+      "local_distance",
+      "retained"
+    ],
+    [
+      "local_distance",
+      "other_distance"
+    ],
+    [
+      "older_and_local",
+      "older"
+    ],
+    [
+      "older_and_local",
+      "local_distance"
+    ]
+  ],
+  "estimand": "conditional mean of the future unit-vector embedding, squared Euclidean loss; no rollout GO from a direct probe",
+  "gate": "search for missing conditional-mean information; no tolerance for a proof of equivalence is fitted",
+  "half_life_ns": 1.0,
+  "inputs": {
+    "/liuyutian/PRISM/results/benchmark/atlas_t03_context_v1/config.json": "1f19c58ec74a802f3302a9a3a7bf5fa72f1225329fa92c978d5060c9acc6f163",
+    "/liuyutian/PRISM/results/benchmark/atlas_t03_rotamer_v1/forecast.json.gz": "3f9e7d4dfbef54d74935df4871dab86690e8a78b1187fd94f91de56eff977a4f",
+    "/liuyutian/PRISM/results/benchmark/atlas_t03_rotamer_v1/native_independent_audit.json": "020dbd4d1cf755fd13bad041182c0fb35b45ea02421c8e064901316ef001af56",
+    "/liuyutian/PRISM/results/benchmark/atlas_t03_rotamer_v1/raw.json.gz": "4c7effbe8037ec298e2dfc5c71f250b78b43e94de32f7b4218a476ce519902ad",
+    "/liuyutian/PRISM/scripts/v2_benchmark_atlas_rotamer.py": "75b3de12555426e638199920fe0ab2ae3277bed440478069f287b979c9271e8b",
+    "/liuyutian/PRISM/scripts/v2_benchmark_atlas_rotamer_context.py": "affa3cb7f3d4f6c0e43e8b022ccae0a13a44fd4d94a10341d384770af12d3997",
+    "/liuyutian/PRISM/scripts/v2_probe_atlas_rotamer_closure.py": "2070ceefc6d20ead01b546828d39a20b62c3a898c6296adbb76280e6e86e403a",
+    "prism/memory.py": "f3408a09eaaadb3613712de8cba3deb688d22afdc3087ffce0949d35c3f874ef"
+  },
+  "interval": "5000 paired bootstrap draws, equal weights across canonical clusters, pointwise 95%",
+  "models": "separate deterministic HGB regressions for each sine/cosine component, max_iter=100, 15 leaves, leaf size 30, ridge=1; no early stopping or development tuning",
+  "primary_lead": 1,
+  "schema": "prism-T03-conditional-mean-closure-v1",
+  "secondary_lead": 10,
+  "time_grid_ns": 0.1,
+  "training": "30 R1 clusters only, all at-risk prefixes on the original five-frame fit hop with a full 10-step reference; identical rows for all inputs"
+}
