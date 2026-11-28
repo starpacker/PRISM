@@ -44,3 +44,23 @@ def test_singleton_clock_phase_history_and_noise_contract():
         generate_paths(m, ['distance'], [[0.]], [1.], seed=0, draws=2, steps=2)
     with pytest.raises(ValueError):
         generate_paths(m, ['distance'], [[1.]], [1.], innovations=np.zeros((1,2,2,2)))
+
+
+def test_training_registration_only_admits_original_canonical_R1():
+    from scripts.v2_train_relational_dynamics import training_registration
+    cases = training_registration()
+    assert len(cases) == len({c["cluster"] for c in cases}) == 30
+    assert all(c["track"] == "train" and c["replica"] == 1 and len(c["sidechains"]) == 2 for c in cases)
+
+
+def test_separately_sampled_set_losses_produce_real_shared_and_relational_effects():
+    from scripts.v2_train_relational_dynamics import fit_parameters
+    rng = np.random.default_rng(14)
+    n = 600
+    x = rng.normal(size=(n, FEATURE_COUNT))
+    x[:,0] = 1
+    kinds = np.arange(n) % len(KINDS)
+    y = .38*x[:,8] + .05*x[:,2] + rng.normal(size=n)*.02
+    model, run = fit_parameters(x, kinds, y, np.ones(n))
+    assert model.drift[8] > .2
+    assert run["n_rows"] == n and np.isfinite(run["final_gaussian_nll"])
