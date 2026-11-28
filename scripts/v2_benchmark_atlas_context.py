@@ -298,6 +298,17 @@ def observed_inputs(case, query):
     return indices, target, context, features
 
 
+def forecast_seed_keys(identities):
+    return [int.from_bytes(sha256(json.dumps(key).encode()).digest()[:4], "little") for key in identities]
+
+
+def forecast_innovations(keys, seed, steps, dimension, blocks):
+    # Preserve the first registered block at every lead when adding paths.
+    return np.stack([np.random.default_rng(np.random.SeedSequence([seed, key]))
+                     .normal(size=(blocks, steps, SAMPLES, dimension)).transpose(0, 2, 1, 3)
+                     .reshape(blocks * SAMPLES, steps, dimension) for key in keys])
+
+
 def physical_forecasts(identities, models, target, context, timings, *, family, model_group, steps,
                        candidates, operator_conditioned=False, sample_blocks=1, context_is_encoded=False,
                        seeds=SEEDS, target_scale=1.0):
@@ -316,20 +327,14 @@ def physical_forecasts(identities, models, target, context, timings, *, family, 
     for label, columns in columns_by_model.items():
         inputs = history[:, columns].reshape(n * len(columns), width, d + 1)
         routes.append((models[model_group, label], columns, inputs))
-    ids = [int.from_bytes(sha256(json.dumps(key).encode()).digest()[:4], "little") for key in identities]
+    ids = forecast_seed_keys(identities)
     if sample_blocks < 1:
         raise ValueError("forecast sampling requires at least one block of paths")
     samples = sample_blocks * SAMPLES
     timings["assemble_model_inputs_s"] += time.perf_counter() - start_time
     for seed in seeds:
         start_time = time.perf_counter()
-        # Preserve the first registered block at every lead when adding paths.
-        noise = np.stack([
-            np.random.default_rng(np.random.SeedSequence([seed, key]))
-            .normal(size=(sample_blocks, steps, SAMPLES, d + 1))
-            .transpose(0, 2, 1, 3).reshape(samples, steps, d + 1)
-            for key in ids
-        ])
+        noise = forecast_innovations(ids, seed, steps, d + 1, sample_blocks)
         timings["sample_innovations_s"] += time.perf_counter() - start_time
         start_time = time.perf_counter()
         target_paths = target_model.generate_batch(encoded, noise[..., :d])
