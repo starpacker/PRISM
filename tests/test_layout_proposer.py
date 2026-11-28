@@ -31,3 +31,10 @@ def test_two_coordinate_probe_uses_a_single_history_sample_for_second_coordinate
     result = layout_history(series, ((0, 1),), np.array([3, 8]))
     assert result.shape == (1, 2, 6)
     assert np.array_equal(result[0, 0], np.r_[series[0, 3], series[0, 2], series[1, 3]])
+
+
+def test_bounded_training_gain_limits_near_constant_geometry_outlier_leverage():
+    from scripts.v2_fit_robust_layout import bounded_gain
+
+    assert np.allclose(bounded_gain([2, 0, 1], [1, 0, 3]), [1/3, 0, -.5])
+    assert np.allclose(bounded_gain([2e9, 1e-9], [1e9, 3e-9]), [1/3, -.5])
