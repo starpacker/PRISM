@@ -1,0 +1,147 @@
+{
+  "config_sha256": "edcff715872daf1833e944a222082b2c947bcfd97bf31bc11e90a56b55915371",
+  "elapsed_s": 43.838543261401355,
+  "failures": [],
+  "legacy_unchanged": 18,
+  "raw_sha256": "d7ab98789f72485b2def86ed6078c6e80cd2b1621fe36b2a242785c365ad2da8",
+  "tracks": {
+    "validation_protein": {
+      "banks": {
+        "size_matched_distance": {
+          "candidates_per_site": {
+            "6": 102
+          },
+          "choices": {
+            "chi_tip_carbonyl": 102
+          },
+          "deployment_s": 0.7424338590353727,
+          "distinct_swap_aux_support": 51,
+          "distinct_swap_name": 0,
+          "distinct_swap_operator": 0,
+          "max_alias_delta": 0.0,
+          "optional_choices": {
+            "chi_tip_carbonyl": 102
+          }
+        },
+        "typed": {
+          "candidates_per_site": {
+            "6": 102
+          },
+          "choices": {
+            "chi_tip_carbonyl": 102
+          },
+          "deployment_s": 0.8338391510769725,
+          "distinct_swap_aux_support": 51,
+          "distinct_swap_name": 0,
+          "distinct_swap_operator": 0,
+          "max_alias_delta": 0.0,
+          "optional_choices": {
+            "chi_tip_carbonyl": 102
+          }
+        }
+      },
+      "candidates": 918,
+      "cases": 51,
+      "mapped_frames": 2142,
+      "max_aux_error_by_operator": {
+        "angle": 8.988260469244835e-07,
+        "distance": 8.442782228890167e-08,
+        "soft_contact": 1.0483671236682923e-07
+      },
+      "max_target_error_rad": 2.0223439634037277e-07,
+      "queries": 102
+    },
+    "validation_replica": {
+      "banks": {
+        "size_matched_distance": {
+          "candidates_per_site": {
+            "6": 60
+          },
+          "choices": {
+            "chi_tip_carbonyl": 60
+          },
+          "deployment_s": 0.4183110957965255,
+          "distinct_swap_aux_support": 30,
+          "distinct_swap_name": 0,
+          "distinct_swap_operator": 0,
+          "max_alias_delta": 0.0,
+          "optional_choices": {
+            "chi_tip_carbonyl": 60
+          }
+        },
+        "typed": {
+          "candidates_per_site": {
+            "6": 60
+          },
+          "choices": {
+            "chi_tip_carbonyl": 60
+          },
+          "deployment_s": 0.4798854663968086,
+          "distinct_swap_aux_support": 30,
+          "distinct_swap_name": 0,
+          "distinct_swap_operator": 0,
+          "max_alias_delta": 0.0,
+          "optional_choices": {
+            "chi_tip_carbonyl": 60
+          }
+        }
+      },
+      "candidates": 540,
+      "cases": 30,
+      "mapped_frames": 1260,
+      "max_aux_error_by_operator": {
+        "angle": 1.6540732672432057e-06,
+        "distance": 1.0498258440350128e-07,
+        "soft_contact": 9.513935939065021e-08
+      },
+      "max_target_error_rad": 1.6890239429301346e-07,
+      "queries": 60
+    },
+    "validation_replica_3": {
+      "banks": {
+        "size_matched_distance": {
+          "candidates_per_site": {
+            "6": 60
+          },
+          "choices": {
+            "chi_tip_carbonyl": 60
+          },
+          "deployment_s": 0.39058263320475817,
+          "distinct_swap_aux_support": 30,
+          "distinct_swap_name": 0,
+          "distinct_swap_operator": 0,
+          "max_alias_delta": 0.0,
+          "optional_choices": {
+            "chi_tip_carbonyl": 60
+          }
+        },
+        "typed": {
+          "candidates_per_site": {
+            "6": 60
+          },
+          "choices": {
+            "chi_tip_carbonyl": 60
+          },
+          "deployment_s": 0.43836826644837856,
+          "distinct_swap_aux_support": 30,
+          "distinct_swap_name": 0,
+          "distinct_swap_operator": 0,
+          "max_alias_delta": 0.0,
+          "optional_choices": {
+            "chi_tip_carbonyl": 60
+          }
+        }
+      },
+      "candidates": 540,
+      "cases": 30,
+      "mapped_frames": 1260,
+      "max_aux_error_by_operator": {
+        "angle": 1.8738237481663589e-06,
+        "distance": 1.0734908761911299e-07,
+        "soft_contact": 9.951201659919029e-08
+      },
+      "max_target_error_rad": 2.244978003496101e-07,
+      "queries": 60
+    }
+  }
+}
