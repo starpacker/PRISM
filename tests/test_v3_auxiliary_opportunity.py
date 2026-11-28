@@ -3,6 +3,9 @@ import pytest
 
 from prism.v3.auxiliary_opportunity import blocks, probe_risks, shortlist
 from scripts.v2_benchmark_task_coverage import circular_energy
+from scripts.v2_replay_t03_taskspec import dsl
+from scripts.v3_audit_auxiliary_opportunity import diagnostic_budget
+from prism.v2.taskspec import parse_task
 
 
 def test_three_time_blocks_exclude_entire_observation_and_future():
@@ -15,6 +18,20 @@ def test_three_time_blocks_exclude_entire_observation_and_future():
 
 def test_operator_balanced_shortlist_masks_and_tie_breaks():
     assert shortlist(np.array([.1, .1, .05, .2, .3]), ("a", "a", "a", "b", "b"), 2) == (0, 2, 3, 4)
+
+
+def test_t03_budget_override_is_experimental_and_keeps_the_native_task_identity():
+    observable = {"op": "torsion", **{key: {"op": "center", "select": {"residues": [5], "names": [name]}}
+                                     for key, name in zip("abcd", ("N", "CA", "CB", "CG"), strict=True)}}
+    task = parse_task(dsl({"id": "side_chain", "observable": observable}))
+    saved = task.hash
+    assert task.budget.max_dim == 1
+    protocol = {"t03_layout_max_dim": 3}
+    actual = diagnostic_budget(protocol, "T03", task)
+    assert actual.max_dim == 3 and actual.max_history_ns == task.budget.max_history_ns
+    assert actual.max_program_nodes == task.budget.max_program_nodes
+    assert diagnostic_budget(protocol, "T04", task) == task.budget
+    assert task.hash == saved and task.budget.max_dim == 1
 
 
 def test_pair_product_detects_joint_held_signal_under_equal_storage():

@@ -20,11 +20,13 @@ from prism.v2.sidechain_proposer import expanded_bank
 from prism.v3 import auxiliary_opportunity as probe
 from scripts import v2_train_region_proposer as native
 
-DEST = Path("results/benchmark/atlas_v3_auxiliary_opportunity_v1")
+PREVIOUS = Path("results/benchmark/atlas_v3_auxiliary_opportunity_v1")
+DEST = PREVIOUS.with_name("atlas_v3_auxiliary_opportunity_v2")
 CONFIG = DEST / "config.json"
 DECISIONS = DEST / "decisions.json.gz"
 SCORES = DEST / "scores.json.gz"
 SUMMARY = DEST / "summary.json"
+AUDIT = DEST / "audit.json"
 FAMILIES = native.FAMILIES
 KINDS = ("angle", "distance", "soft_contact", "torsion")
 RULES = tuple(f"{kind}/{part}" for kind in KINDS for part in ("near", "far"))
@@ -40,16 +42,18 @@ def freeze():
         raise ValueError("expected the registered R1-only protein-cluster roster")
     paths = [Path(__file__), native.CONFIG, native.PROTOCOLS, native.CANONICAL,
              Path(native.__file__), Path(native.rotamer.__file__), Path(native.coverage.__file__),
+             Path(native.kernel.__file__), Path(native.deploy.__file__), Path(native.rotamer_dsl.__code__.co_filename),
+             Path(native.task_for.__code__.co_filename), Path("prism/data.py"),
              *(Path(f"prism/v2/{name}.py") for name in ("atlas", "labels", "operators", "proposer_probes",
                                                           "query_projector", "region_proposer", "sidechain_proposer",
                                                           "taskspec")), Path(probe.__file__),
-             Path("prism/v3/conditional_auxiliary.py")]
+             Path("prism/v3/conditional_auxiliary.py"), *(PREVIOUS / p for p in ("config.json", "scores.json.gz"))]
     native.coverage._write(CONFIG, dict(
         code_commit=git("rev-parse", "HEAD"), sources={str(p.resolve().relative_to(Path.cwd())): native.file_hash(p)
                                                           for p in paths},
         train=[dict(system=c["system"], cluster=c["cluster"], xtc=c["xtc"]) for c in cases],
         blocks=dict(fit=[30, 316, 3], select=[392, 604, 4], held=[684, 948, 4]),
-        minimum_eligible=12, stride_ns=.1, observed_frames=21, horizon_frames=50,
+        minimum_eligible=12, stride_ns=.1, observed_frames=21, horizon_frames=50, t03_layout_max_dim=3,
         ridge=.15, residual_draws=8, analog_radius_nm=.8, balanced_shortlist_per_operator=2,
         folds={cluster: i % 5 for i, cluster in enumerate(sorted(
             (c["cluster"] for c in cases), key=lambda c: sha256(f"20261208:{c}".encode()).digest()))},
@@ -69,7 +73,10 @@ def freeze():
                "ADD4 options per operator. GREEDY must retain the best ADD4 member. REPLACE chooses a same-operator, "
                "anchor-disjoint pair using static geometry and ignores validation scores.",
         finite="Nearest legal candidate within each operator × local/nonlocal rule. Choose the rule by equal "
-               "training-cluster B-block rank (missing rule means target H5 fallback), then apply to a held cluster fold.",
+               "training-cluster B-block score (missing rule means target H5 fallback), then apply to a held cluster fold.",
+        amendment="T03's original DSL has max_dim=1 for the target-only deployment. Widen only the diagnostic "
+                  "layout envelope to three scalar coordinates. Retain native task hash, coordinates, clock, event "
+                  "rules and program-node bound. Recompute and verify exact non-T03 score parity with v1.",
         eligibility="Replay prior per-task risk sets with frozen training-only origins. All score arms share origins. "
                     "A and B require minimum eligible origins to select, C coverage separately. Event power also counts "
                     "non-overlapping positive windows within each registered query.",
@@ -122,7 +129,13 @@ def named(reference, indices):
     return [[str(reference.chain_id[i]), int(reference.residue_index[i]), str(reference.atom_name[i])] for i in indices]
 
 
-def scope(reference, task, bank, operands, coordinates):
+def diagnostic_budget(cfg, family, task):
+    if family == "T03" and "t03_layout_max_dim" in cfg:
+        return replace(task.budget, max_dim=cfg["t03_layout_max_dim"])
+    return task.budget
+
+
+def scope(reference, task, budget, bank, operands, coordinates):
     target = tuple(tuple(sorted(g)) for g in _operand_supports(task.observable, reference))
     anchors = np.stack([reference.xyz_nm[0, list(g)].mean(axis=0) for g in target])
     distances = np.linalg.norm(coordinates[:, None] - anchors[None], axis=-1).min(axis=1)
@@ -135,7 +148,7 @@ def scope(reference, task, bank, operands, coordinates):
                  or same_support and target_op == "distance" and node.op == "soft_contact"
                  and all(len(group) == 1 for group in target))
         mapping = MappingSpec((Variable("target", task.observable), Variable("z2", node)))
-        if not alias and task.budget.allows(mapping, .3):
+        if not alias and budget.allows(mapping, .3):
             eligible.append(i)
     return eligible, distances
 
@@ -159,10 +172,10 @@ def layout(length, *indices):
     return ((0, length), *((i + 1, 1) for i in indices))
 
 
-def legal_pair(task, bank, pair):
+def legal_pair(task, budget, bank, pair):
     members = tuple(Variable(f"z{i}", bank[index].node) for i, index in enumerate(pair, 2))
     mapping = MappingSpec((Variable("target", task.observable), *members))
-    return task.budget.allows(mapping, .2)
+    return budget.allows(mapping, .2)
 
 
 def choose_task(cfg, reference, task, family, target, bank, kinds, values, operands, coordinates, origins):
@@ -171,7 +184,8 @@ def choose_task(cfg, reference, task, family, target, bank, kinds, values, opera
     row = dict(family=family, task_id=task.id, task_hash=task.hash, fit=fit.tolist(), select=select.tolist())
     if min(len(fit), len(select)) < cfg["minimum_eligible"]:
         return dict(row, status="insufficient_fit_or_selection_origins")
-    allowed, distances = scope(reference, task, bank, operands, coordinates)
+    budget = diagnostic_budget(cfg, family, task)
+    allowed, distances = scope(reference, task, budget, bank, operands, coordinates)
     allowed = [i for i in allowed if values[i, fit].std() > 1e-7]
     if len(allowed) < 2:
         return dict(row, status="insufficient_physical_candidates")
@@ -190,7 +204,7 @@ def choose_task(cfg, reference, task, family, target, bank, kinds, values, opera
     by_index = np.full(len(bank), np.inf)
     by_index[allowed] = candidates4[1:]
     beam = probe.shortlist(by_index, kinds, cfg["balanced_shortlist_per_operator"])
-    pairs = [pair for pair in combinations(beam, 2) if legal_pair(task, bank, pair)]
+    pairs = [pair for pair in combinations(beam, 2) if legal_pair(task, budget, bank, pair)]
     actions = dict(BASELINES, ADD4=layout(3, winner4), ADD5=layout(4, winner5))
     pair_risk = []
     if pairs:
@@ -202,7 +216,7 @@ def choose_task(cfg, reference, task, family, target, bank, kinds, values, opera
         if follow is not None:
             actions["GREEDY"] = layout(3, *follow)
         swap = choose_swaps(winner, allowed, kinds, bank, distances)
-        if swap is not None and legal_pair(task, bank, swap):
+        if swap is not None and legal_pair(task, budget, bank, swap):
             actions["REPLACE"] = layout(3, *swap)
 
     finite = {}
@@ -424,12 +438,85 @@ def score(workers):
                                        families=summarize(cfg, records)))
 
 
+def audit():
+    cfg, cases = registered()
+    chosen = native.read_gzip(DECISIONS)
+    scored = native.read_gzip(SCORES)
+    earlier = native.read_gzip(PREVIOUS / SCORES.name)
+    archived = native.read(SUMMARY)
+    if (archived["families"] != summarize(cfg, scored["records"])
+            or native.file_hash(SCORES) != archived["scores_sha256"]
+            or native.file_hash(DECISIONS) != scored["decisions_sha256"]):
+        raise ValueError("aggregate or archival hash does not replay")
+    checks = Counter()
+    coverage = defaultdict(lambda: defaultdict(set))
+    for decision, held, prior in zip(chosen["records"], scored["records"], earlier["records"], strict=True):
+        if not decision["cluster"] == held["cluster"] == prior["cluster"]:
+            raise ValueError("changed cluster order")
+        for row, result, old in zip(decision["rows"], held["rows"], prior["rows"], strict=True):
+            if (row["family"], row["task_hash"]) != (result["family"], result["task_hash"]):
+                raise ValueError("changed task order or identity")
+            if row["family"] != "T03":
+                if result != old:
+                    raise ValueError("T03 budget amendment changed another task's score")
+                checks["non_t03_exact_query_parity"] += 1
+            if row["status"] != "selected":
+                continue
+            arms = row["layouts"]
+            for arm, members in arms.items():
+                if sum(h for _, h in members) * 8 != cfg["storage"].get(arm, 40):
+                    raise ValueError("wrong dynamic bytes")
+                if len({i for i, _ in members}) != len(members) or any(i-1 not in row["candidates"] for i, _ in members if i):
+                    raise ValueError("duplicate or inadmissible auxiliary index")
+                if arm in result.get("scores", {}) and len(result["scores"][arm]) != len(result["held"]):
+                    raise ValueError("unpaired origin")
+                checks["layouts"] += 1
+            for arm, risks in (("ADD4", "ADD4_risk"), ("ADD5", "ADD5_risk")):
+                winner = row["candidates"][int(np.argmin(row[risks]))] + 1
+                if arms[arm][-1][0] != winner:
+                    raise ValueError("ADD does not use the B-block optimum")
+            if "BUNDLE" in arms:
+                pair = row["pair_candidates"][int(np.argmin(row["pair_risk"]))]
+                if [i - 1 for i, _ in arms["BUNDLE"][1:]] != pair:
+                    raise ValueError("BUNDLE does not use the B-block optimum")
+            if "REPLACE" in arms:
+                kinds = lambda name: sorted(decision["bank"][i-1]["op"] for i, _ in arms[name][1:])
+                if kinds("BUNDLE") != kinds("REPLACE") or set(map(tuple, arms["BUNDLE"][1:])) & set(map(tuple, arms["REPLACE"][1:])):
+                    raise ValueError("REPLACE did not preserve operators and replace both bindings")
+            if result.get("scores"):
+                checks["scored_queries"] += 1
+                for key, vals in result["scores"].items():
+                    if not np.isfinite(vals).all():
+                        raise ValueError(f"nonfinite held risk in {key}")
+                coverage[row["family"]][held["cluster"]].update(result["held"])
+    replay = []
+    for i in (0, len(cases)//2, len(cases)-1):
+        old_choice, old_result = chosen["records"][i], scored["records"][i]
+        fresh = select_case((cases[i], cfg))
+        for a, b in zip(fresh["rows"], old_choice["rows"], strict=True):
+            if a["status"] == "selected":
+                a["layouts"]["FINITE"] = b["layouts"]["FINITE"]
+                a["finite_rule"] = b["finite_rule"]
+                a["finite_fallback"] = b["finite_fallback"]
+            if a != b:
+                raise ValueError("native A/B selection did not replay")
+        fresh_score = score_case((cases[i], cfg, fresh))
+        if fresh_score["rows"] != old_result["rows"]:
+            raise ValueError("raw native A/C scores did not replay")
+        replay.append(dict(cluster=old_choice["cluster"], tasks=len(old_choice["rows"]),
+                           held_task_windows=sum(len(q["held"]) for q in fresh_score["rows"] if q.get("scores"))))
+    native.coverage._write(AUDIT, dict(checks=checks, raw_native_replay=replay, finite_by_fold=chosen["finite_by_fold"],
+                     distinct_cluster_origins={family: sum(map(len, clusters.values())) for family, clusters in coverage.items()}))
+
+
 if __name__ == "__main__":
     cli = ArgumentParser(description=__doc__)
-    cli.add_argument("stage", choices=("freeze", "select", "score"))
+    cli.add_argument("stage", choices=("freeze", "select", "score", "audit"))
     cli.add_argument("--workers", type=int, default=12)
     args = cli.parse_args()
     if args.stage == "freeze":
         freeze()
+    elif args.stage == "audit":
+        audit()
     else:
         {"select": select, "score": score}[args.stage](args.workers)
