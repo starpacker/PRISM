@@ -86,9 +86,10 @@ def start_records(source,keys,family,labels,prefix,task):
         old=source[k]
         label=labels[i]
         lead=label.event_frame-label.start if label.event else None
-        if old["family"]!=family or old["event_lead"]!=lead:
+        if old["family"]!=family or (family!="T02" and "event_lead" not in old) or old.get("event_lead")!=lead:
             raise ValueError("source labels changed")
-        r={field:old[field] for field in ("system","cluster","replica","track","query","family","kind","origin","event_lead")}
+        r={field:old[field] for field in ("system","cluster","replica","track","query","family","kind","origin")}
+        r["event_lead"]=lead
         scores={n:float(old["scores"][n]) for n in FIXED if n in old["scores"] and n!="legacy_var21"}
         if family=="T02":
             score=float(np.mean(2*np.abs(np.sin((prefix[i,-1]-label.values)/2))))

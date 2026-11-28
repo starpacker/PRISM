@@ -1,0 +1,4 @@
+{
+  "elapsed_s": 0.421834010630846,
+  "error": "Traceback (most recent call last):\n  File \"/liuyutian/PRISM/scripts/v2_evaluate_atlas_cluster_scaling.py\", line 253, in main\n    rows,saved,timings,native=evaluate(root,dev,protocol,fit,reference)\n                              ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/liuyutian/PRISM/scripts/v2_evaluate_atlas_cluster_scaling.py\", line 145, in evaluate\n    batch=start_records(reference,keys,family,labels,prefix,task)\n  File \"/liuyutian/PRISM/scripts/v2_evaluate_atlas_cluster_scaling.py\", line 89, in start_records\n    if old[\"family\"]!=family or old[\"event_lead\"]!=lead:\n                                ~~~^^^^^^^^^^^^^^\nKeyError: 'event_lead'\n"
+}
