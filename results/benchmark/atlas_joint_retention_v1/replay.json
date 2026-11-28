@@ -1,0 +1,1636 @@
+{
+  "checks": [
+    {
+      "W": 21,
+      "checks": [
+        {
+          "action": "target_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        }
+      ],
+      "choices": {
+        "T02": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "target_long",
+          "joint_full_cap": "target_long",
+          "local_short": "bend_1",
+          "sequential": "contact_2",
+          "sequential_full_cap": "contact_2",
+          "stop": "target_1",
+          "swapped_next": "contact_2",
+          "swapped_previous": "contact_2",
+          "target_long": "target_long"
+        },
+        "T04": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "contact_2",
+          "joint_full_cap": "contact_2",
+          "local_short": "contact_1",
+          "sequential": "bend_2",
+          "sequential_full_cap": "bend_2",
+          "stop": "target_1",
+          "swapped_next": "contact_2",
+          "swapped_previous": "target_long",
+          "target_long": "target_long"
+        },
+        "T11": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "contact_2",
+          "joint_full_cap": "contact_2",
+          "local_short": "span_1",
+          "sequential": "contact_2",
+          "sequential_full_cap": "contact_2",
+          "stop": "target_1",
+          "swapped_next": "target_long",
+          "swapped_previous": "contact_2",
+          "target_long": "target_long"
+        }
+      },
+      "origin": 943,
+      "record": {
+        "cluster": "ATLAS:1a62_A",
+        "replica": 2,
+        "system": "1a62_A",
+        "track": "validation_replica"
+      }
+    },
+    {
+      "W": 21,
+      "checks": [
+        {
+          "action": "target_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        }
+      ],
+      "choices": {
+        "T02": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "target_long",
+          "joint_full_cap": "target_long",
+          "local_short": "bend_1",
+          "sequential": "target_long",
+          "sequential_full_cap": "target_long",
+          "stop": "target_1",
+          "swapped_next": "target_long",
+          "swapped_previous": "span_2",
+          "target_long": "target_long"
+        },
+        "T04": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "target_long",
+          "joint_full_cap": "target_long",
+          "local_short": "contact_1",
+          "sequential": "contact_2",
+          "sequential_full_cap": "contact_2",
+          "stop": "target_1",
+          "swapped_next": "span_2",
+          "swapped_previous": "target_long",
+          "target_long": "target_long"
+        },
+        "T11": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "span_2",
+          "joint_full_cap": "span_2",
+          "local_short": "span_1",
+          "sequential": "span_2",
+          "sequential_full_cap": "span_2",
+          "stop": "target_1",
+          "swapped_next": "target_long",
+          "swapped_previous": "target_long",
+          "target_long": "target_long"
+        }
+      },
+      "origin": 20,
+      "record": {
+        "cluster": "ATLAS:1b2s_E",
+        "replica": 2,
+        "system": "1b2s_E",
+        "track": "validation_replica"
+      }
+    },
+    {
+      "W": 21,
+      "checks": [
+        {
+          "action": "target_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        }
+      ],
+      "choices": {
+        "T02": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "target_long",
+          "joint_full_cap": "target_long",
+          "local_short": "bend_1",
+          "sequential": "target_long",
+          "sequential_full_cap": "target_long",
+          "stop": "target_1",
+          "swapped_next": "bend_1",
+          "swapped_previous": "contact_2",
+          "target_long": "target_long"
+        },
+        "T04": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "bend_1",
+          "joint_full_cap": "bend_2",
+          "local_short": "contact_1",
+          "sequential": "bend_1",
+          "sequential_full_cap": "bend_2",
+          "stop": "target_1",
+          "swapped_next": "contact_2",
+          "swapped_previous": "target_long",
+          "target_long": "target_long"
+        },
+        "T11": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "contact_2",
+          "joint_full_cap": "contact_2",
+          "local_short": "span_1",
+          "sequential": "contact_2",
+          "sequential_full_cap": "contact_2",
+          "stop": "target_1",
+          "swapped_next": "target_long",
+          "swapped_previous": "bend_1",
+          "target_long": "target_long"
+        }
+      },
+      "origin": 20,
+      "record": {
+        "cluster": "ATLAS:3mwz_A",
+        "replica": 1,
+        "system": "3mwz_A",
+        "track": "validation_protein"
+      }
+    },
+    {
+      "W": 21,
+      "checks": [
+        {
+          "action": "target_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        }
+      ],
+      "choices": {
+        "T02": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "target_long",
+          "joint_full_cap": "target_long",
+          "local_short": "bend_1",
+          "sequential": "span_2",
+          "sequential_full_cap": "span_2",
+          "stop": "target_1",
+          "swapped_next": "target_long",
+          "swapped_previous": "span_1",
+          "target_long": "target_long"
+        },
+        "T04": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "target_long",
+          "joint_full_cap": "target_long",
+          "local_short": "contact_1",
+          "sequential": "target_long",
+          "sequential_full_cap": "target_long",
+          "stop": "target_1",
+          "swapped_next": "span_1",
+          "swapped_previous": "target_long",
+          "target_long": "target_long"
+        },
+        "T11": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "span_1",
+          "joint_full_cap": "span_2",
+          "local_short": "span_1",
+          "sequential": "span_1",
+          "sequential_full_cap": "span_2",
+          "stop": "target_1",
+          "swapped_next": "target_long",
+          "swapped_previous": "target_long",
+          "target_long": "target_long"
+        }
+      },
+      "origin": 20,
+      "record": {
+        "cluster": "ATLAS:2jdd_A",
+        "replica": 1,
+        "system": "2jdd_A",
+        "track": "validation_protein"
+      }
+    },
+    {
+      "W": 21,
+      "checks": [
+        {
+          "action": "target_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        }
+      ],
+      "choices": {
+        "T02": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "target_long",
+          "joint_full_cap": "target_long",
+          "local_short": "bend_1",
+          "sequential": "target_long",
+          "sequential_full_cap": "target_long",
+          "stop": "target_1",
+          "swapped_next": "target_long",
+          "swapped_previous": "contact_1",
+          "target_long": "target_long"
+        },
+        "T04": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "target_long",
+          "joint_full_cap": "target_long",
+          "local_short": "contact_1",
+          "sequential": "target_long",
+          "sequential_full_cap": "target_long",
+          "stop": "target_1",
+          "swapped_next": "contact_1",
+          "swapped_previous": "target_long",
+          "target_long": "target_long"
+        },
+        "T11": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "contact_1",
+          "joint_full_cap": "contact_2",
+          "local_short": "span_1",
+          "sequential": "contact_1",
+          "sequential_full_cap": "contact_2",
+          "stop": "target_1",
+          "swapped_next": "target_long",
+          "swapped_previous": "target_long",
+          "target_long": "target_long"
+        }
+      },
+      "origin": 91,
+      "record": {
+        "cluster": "ATLAS:1a62_A",
+        "replica": 3,
+        "system": "1a62_A",
+        "track": "validation_replica_3"
+      }
+    },
+    {
+      "W": 21,
+      "checks": [
+        {
+          "action": "target_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T02",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T04",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 32,
+          "seeds": 3
+        },
+        {
+          "action": "target_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "target_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "target_long",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "bend_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "bend_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "contact_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "contact_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "span_1",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        },
+        {
+          "action": "span_2",
+          "family": "T11",
+          "max_score_delta": 0.0,
+          "max_trajectory_probe_delta": 0.0,
+          "path_samples": 64,
+          "seeds": 3
+        }
+      ],
+      "choices": {
+        "T02": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "target_long",
+          "joint_full_cap": "target_long",
+          "local_short": "bend_1",
+          "sequential": "target_long",
+          "sequential_full_cap": "target_long",
+          "stop": "target_1",
+          "swapped_next": "target_long",
+          "swapped_previous": "span_2",
+          "target_long": "target_long"
+        },
+        "T04": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "target_long",
+          "joint_full_cap": "target_long",
+          "local_short": "contact_1",
+          "sequential": "bend_2",
+          "sequential_full_cap": "bend_2",
+          "stop": "target_1",
+          "swapped_next": "span_2",
+          "swapped_previous": "target_long",
+          "target_long": "target_long"
+        },
+        "T11": {
+          "fixed_family": "target_long",
+          "fixed_family_full_cap": "target_long",
+          "fixed_global": "target_long",
+          "joint": "span_2",
+          "joint_full_cap": "span_2",
+          "local_short": "span_1",
+          "sequential": "span_2",
+          "sequential_full_cap": "span_2",
+          "stop": "target_1",
+          "swapped_next": "target_long",
+          "swapped_previous": "target_long",
+          "target_long": "target_long"
+        }
+      },
+      "origin": 20,
+      "record": {
+        "cluster": "ATLAS:1b2s_E",
+        "replica": 3,
+        "system": "1b2s_E",
+        "track": "validation_replica_3"
+      }
+    }
+  ]
+}
