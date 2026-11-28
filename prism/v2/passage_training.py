@@ -163,6 +163,20 @@ def refine_passage_model(base, observed, future, confirmations, directions, *, l
                          iterations=int(result.nit), message=str(result.message))
 
 
+def mix_scalar_refinement(base, refined, fraction):
+    """Scale a fitted correction in drift and log-noise units with common draws."""
+    validate_scalar_base(base)
+    validate_scalar_base(refined)
+    old, new = base.transition, refined.transition
+    if (base.decay != refined.decay or base.observed_frames != refined.observed_frames
+            or not np.array_equal(old.mean, new.mean) or not np.array_equal(old.scale, new.scale)):
+        raise ValueError("scalar correction requires the same initialization and coordinate system")
+    ratio = new.noise[0, 0] / old.noise[0, 0]
+    if not np.isfinite(fraction) or not 0 <= fraction <= 1 or ratio <= 0:
+        raise ValueError("scalar correction requires a fraction in [0,1] and a common innovation sign")
+    return replace(base, transition=replace(old, coef=old.coef+fraction*(new.coef-old.coef), noise=old.noise*ratio**fraction))
+
+
 def transfer_scalar_refinement(base, refined, augmented):
     """Transfer a raw target correction to coordinate zero of a coupled recurrence."""
     validate_scalar_base(base)

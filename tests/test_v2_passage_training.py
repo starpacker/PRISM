@@ -98,6 +98,21 @@ def test_passage_transfer_matches_the_raw_target_correction_and_keeps_auxiliary_
     np.testing.assert_array_equal(result.transition.noise[1], transition.noise[1])
 
 
+def test_passage_correction_interpolates_drift_and_geometric_noise_in_the_same_units():
+    from dataclasses import replace
+    from prism.v2.dynamics import TokenDynamics
+    from prism.v2.passage_training import mix_scalar_refinement
+    from prism.v2.streaming_memory import StreamingMemory
+
+    base = StreamingMemory(TokenDynamics(2, np.zeros(1), np.ones(1), np.array([[.1], [.4], [.0]]),
+                                          np.array([[-.25]])), 5, .8)
+    tuned = replace(base, transition=replace(base.transition, coef=np.array([[.2], [.6], [.1]]),
+                                            noise=np.array([[-1.]])))
+    model = mix_scalar_refinement(base, tuned, .5)
+    np.testing.assert_allclose(model.transition.coef[:, 0], [.15, .5, .05])
+    np.testing.assert_allclose(model.transition.noise, [[-.5]])
+
+
 def test_rolling_volatility_updates_after_each_generated_increment():
     from prism.v2.dynamics import TokenDynamics
     from prism.v2.state_dependent_noise import LOG_SCALE_LIMIT
