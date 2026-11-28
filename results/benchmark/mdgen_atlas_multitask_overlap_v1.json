@@ -1,0 +1,1607 @@
+{
+  "canonical_sequence_search": [
+    "--cov-mode",
+    "0",
+    "-c",
+    "0.75",
+    "--min-seq-id",
+    "0.3",
+    "--max-seqs",
+    "6787",
+    "-s",
+    "7.0",
+    "--threads",
+    "8",
+    "--format-output",
+    "query,target,pident,qcov,tcov,evalue"
+  ],
+  "checkpoint_sha256": "bc90c66e7539f52c9d0514aeddd96c552061150a1eef3b10c120bc3aaff08015",
+  "code_commit": "5f737c0425ed6e83520ad58df524aeb36b0f451e",
+  "code_sha256": "f54d2e2ad1abe866bbe5f0fcfc504e6d4bd1f58d320765bbc5fd777113066d2b",
+  "common_origins": {
+    "train": {
+      "outside_published_train_val_clusters": 0,
+      "train_system": 221,
+      "val_system": 8
+    },
+    "validation_protein": {
+      "outside_published_train_val_clusters": 28,
+      "train_system": 454,
+      "val_system": 14
+    },
+    "validation_replica": {
+      "outside_published_train_val_clusters": 0,
+      "train_system": 221,
+      "val_system": 5
+    },
+    "validation_replica_3": {
+      "outside_published_train_val_clusters": 0,
+      "train_system": 227,
+      "val_system": 13
+    }
+  },
+  "interpretation": "outside published clusters is an overlap screen; the original checkpoint training log is unavailable",
+  "native_history_frames": 1,
+  "native_stride_ns": 0.4,
+  "parents": {
+    "data/splits/global_canonical.json": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+    "results/M0_mdgen.json": "bdcbf205cd0781848ca3c3d5df02b4947bf98b2a8de96319518314b786e69d9b",
+    "results/benchmark/atlas_multitask_protocol_v1.config.json": "3619e61bb95a17df8db2894439aa079685b8abf977f6c36741a59f4c8a603f20",
+    "results/benchmark/atlas_multitask_protocol_v1.coverage.json": "8edc625198c4e8af545be5b849b1b98bae8ae032da4583d826c9b7c4d72be23b"
+  },
+  "published_split_counts": {
+    "test": 82,
+    "train": 1266,
+    "val": 39
+  },
+  "published_split_sha256": {
+    "splits/atlas_test.csv": "c5029649db0b7ff6ba41be6094341dde1ecd3036f07b011df4fe05ba2b305a9c",
+    "splits/atlas_train.csv": "f9618d3195a6ed48a42eeece38efcd6d4485ef07231a2a0b9886e7b5f488a4f4",
+    "splits/atlas_val.csv": "a4399b4004c694c7760fdffcf3e2db983278bbfd40c2c72f3357ddc91c42383c"
+  },
+  "rows": [
+    {
+      "cluster": "ATLAS:1a62_A",
+      "common_origins": 5,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1a62_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:1ail_A",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1ail_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:1b2s_E",
+      "common_origins": 13,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1b2s_E",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:1bxy_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1bxy_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:1by2_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1by2_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:1ctf_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1ctf_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:1a62_A",
+      "common_origins": 1,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "1a62_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:1ail_A",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "1ail_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:1b2s_E",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "1b2s_E",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:1bxy_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "1bxy_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:1by2_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "1by2_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:1ctf_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "1ctf_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:3mwz_A",
+      "common_origins": 10,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3mwz_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:2jdd_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2jdd_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:1pch_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1pch_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:2pag_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2pag_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:4eo1_A",
+      "common_origins": 4,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "4eo1_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:7ead_A",
+      "common_origins": 14,
+      "overlap": "outside_published_train_val_clusters",
+      "published_system_memberships": [
+        "test"
+      ],
+      "replica": 1,
+      "system": "7ead_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:4oe9_B",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "4oe9_B",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:5yrv_I",
+      "common_origins": 0,
+      "overlap": "val_system",
+      "published_system_memberships": [
+        "val"
+      ],
+      "replica": 1,
+      "system": "5yrv_I",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:2x5g_A",
+      "common_origins": 3,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2x5g_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:2vac_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2vac_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:3ov5_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3ov5_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:5b3p_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "5b3p_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:3ofg_B",
+      "common_origins": 12,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3ofg_B",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:1rlk_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1rlk_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:6dlm_A",
+      "common_origins": 0,
+      "overlap": "val_system",
+      "published_system_memberships": [
+        "val"
+      ],
+      "replica": 1,
+      "system": "6dlm_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:6odd_B",
+      "common_origins": 0,
+      "overlap": "outside_published_train_val_clusters",
+      "published_system_memberships": [
+        "test"
+      ],
+      "replica": 1,
+      "system": "6odd_B",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:2y39_A",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2y39_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:2pw8_I",
+      "common_origins": 2,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2pw8_I",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:1krn_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1krn_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:6jpt_A",
+      "common_origins": 14,
+      "overlap": "outside_published_train_val_clusters",
+      "published_system_memberships": [
+        "test"
+      ],
+      "replica": 1,
+      "system": "6jpt_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:4a56_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "4a56_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:3jtz_A",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3jtz_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:2p9x_D",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2p9x_D",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:1o4k_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1o4k_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:3fp5_A",
+      "common_origins": 9,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3fp5_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:3txs_C",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3txs_C",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:1qdd_A",
+      "common_origins": 12,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1qdd_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:5wfy_A",
+      "common_origins": 14,
+      "overlap": "val_system",
+      "published_system_memberships": [
+        "val"
+      ],
+      "replica": 1,
+      "system": "5wfy_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:2wcu_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2wcu_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:1vcc_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1vcc_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:4wlr_B",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "4wlr_B",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:5bnh_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "5bnh_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:2vm5_A",
+      "common_origins": 13,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2vm5_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:6anz_A",
+      "common_origins": 3,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "6anz_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:3rjs_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3rjs_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:3luu_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3luu_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:1yoc_B",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1yoc_B",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:3d7a_B",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3d7a_B",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:4q0y_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "4q0y_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:1ve0_A",
+      "common_origins": 8,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1ve0_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:3pkz_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3pkz_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:1wna_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1wna_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:1sei_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1sei_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:3nuf_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3nuf_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:3fyb_A",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3fyb_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:1wq6_A",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1wq6_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:3ajf_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3ajf_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:7fd1_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "7fd1_A",
+      "track": "validation_protein"
+    },
+    {
+      "cluster": "ATLAS:2xdg_A",
+      "common_origins": 4,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2xdg_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:2xdg_A",
+      "common_origins": 2,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "2xdg_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:2p6v_A",
+      "common_origins": 7,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2p6v_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:2p6v_A",
+      "common_origins": 9,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "2p6v_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:2qhq_B",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2qhq_B",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:2qhq_B",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "2qhq_B",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:2wzo_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2wzo_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:2wzo_A",
+      "common_origins": 13,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "2wzo_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:2g7o_A",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2g7o_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:2g7o_A",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "2g7o_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:3zfn_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3zfn_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:3zfn_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "3zfn_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:3kde_C",
+      "common_origins": 2,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3kde_C",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:3kde_C",
+      "common_origins": 3,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "3kde_C",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:4qb0_A",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "4qb0_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:4qb0_A",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "4qb0_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:1fk5_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1fk5_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:1fk5_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "1fk5_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:1upt_D",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1upt_D",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:1upt_D",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "1upt_D",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:1g2r_A",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1g2r_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:1g2r_A",
+      "common_origins": 6,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "1g2r_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:7bwf_B",
+      "common_origins": 0,
+      "overlap": "outside_published_train_val_clusters",
+      "published_system_memberships": [
+        "test"
+      ],
+      "replica": 1,
+      "system": "7bwf_B",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:7bwf_B",
+      "common_origins": 0,
+      "overlap": "outside_published_train_val_clusters",
+      "published_system_memberships": [
+        "test"
+      ],
+      "replica": 2,
+      "system": "7bwf_B",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:4jmu_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "4jmu_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:4jmu_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "4jmu_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:1y0n_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1y0n_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:1y0n_A",
+      "common_origins": 11,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "1y0n_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:6cka_B",
+      "common_origins": 7,
+      "overlap": "val_system",
+      "published_system_memberships": [
+        "val"
+      ],
+      "replica": 1,
+      "system": "6cka_B",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:6cka_B",
+      "common_origins": 5,
+      "overlap": "val_system",
+      "published_system_memberships": [
+        "val"
+      ],
+      "replica": 2,
+      "system": "6cka_B",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:2zfz_D",
+      "common_origins": 13,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2zfz_D",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:2zfz_D",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "2zfz_D",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:1vr8_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "1vr8_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:1vr8_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "1vr8_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:2i9x_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2i9x_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:2i9x_A",
+      "common_origins": 13,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "2i9x_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:2qsk_A",
+      "common_origins": 4,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "2qsk_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:2qsk_A",
+      "common_origins": 1,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "2qsk_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:5dje_B",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "5dje_B",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:5dje_B",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "5dje_B",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:3fn2_B",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3fn2_B",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:3fn2_B",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "3fn2_B",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:3zzo_A",
+      "common_origins": 5,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3zzo_A",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:3zzo_A",
+      "common_origins": 8,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "3zzo_A",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:3o0g_D",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 1,
+      "system": "3o0g_D",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:3o0g_D",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 2,
+      "system": "3o0g_D",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:6fub_B",
+      "common_origins": 1,
+      "overlap": "val_system",
+      "published_system_memberships": [
+        "val"
+      ],
+      "replica": 1,
+      "system": "6fub_B",
+      "track": "train"
+    },
+    {
+      "cluster": "ATLAS:6fub_B",
+      "common_origins": 0,
+      "overlap": "val_system",
+      "published_system_memberships": [
+        "val"
+      ],
+      "replica": 2,
+      "system": "6fub_B",
+      "track": "validation_replica"
+    },
+    {
+      "cluster": "ATLAS:1a62_A",
+      "common_origins": 9,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "1a62_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:1ail_A",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "1ail_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:1b2s_E",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "1b2s_E",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:1bxy_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "1bxy_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:1by2_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "1by2_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:1ctf_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "1ctf_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:2xdg_A",
+      "common_origins": 4,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "2xdg_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:2p6v_A",
+      "common_origins": 11,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "2p6v_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:2qhq_B",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "2qhq_B",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:2wzo_A",
+      "common_origins": 11,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "2wzo_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:2g7o_A",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "2g7o_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:3zfn_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "3zfn_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:3kde_C",
+      "common_origins": 1,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "3kde_C",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:4qb0_A",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "4qb0_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:1fk5_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "1fk5_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:1upt_D",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "1upt_D",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:1g2r_A",
+      "common_origins": 1,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "1g2r_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:7bwf_B",
+      "common_origins": 0,
+      "overlap": "outside_published_train_val_clusters",
+      "published_system_memberships": [
+        "test"
+      ],
+      "replica": 3,
+      "system": "7bwf_B",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:4jmu_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "4jmu_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:1y0n_A",
+      "common_origins": 12,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "1y0n_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:6cka_B",
+      "common_origins": 11,
+      "overlap": "val_system",
+      "published_system_memberships": [
+        "val"
+      ],
+      "replica": 3,
+      "system": "6cka_B",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:2zfz_D",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "2zfz_D",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:1vr8_A",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "1vr8_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:2i9x_A",
+      "common_origins": 10,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "2i9x_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:2qsk_A",
+      "common_origins": 5,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "2qsk_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:5dje_B",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "5dje_B",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:3fn2_B",
+      "common_origins": 0,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "3fn2_B",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:3zzo_A",
+      "common_origins": 9,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "3zzo_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:3o0g_D",
+      "common_origins": 14,
+      "overlap": "train_system",
+      "published_system_memberships": [
+        "train"
+      ],
+      "replica": 3,
+      "system": "3o0g_D",
+      "track": "validation_replica_3"
+    },
+    {
+      "cluster": "ATLAS:6fub_B",
+      "common_origins": 2,
+      "overlap": "val_system",
+      "published_system_memberships": [
+        "val"
+      ],
+      "replica": 3,
+      "system": "6fub_B",
+      "track": "validation_replica_3"
+    }
+  ],
+  "schema": "prism-mdgen-atlas-cohort-overlap-v1",
+  "scope": "published train/validation assignments and the canonical sequence groups for this task registry",
+  "trajectories": {
+    "train": {
+      "outside_published_train_val_clusters": 1,
+      "train_system": 27,
+      "val_system": 2
+    },
+    "validation_protein": {
+      "outside_published_train_val_clusters": 3,
+      "train_system": 42,
+      "val_system": 3
+    },
+    "validation_replica": {
+      "outside_published_train_val_clusters": 1,
+      "train_system": 27,
+      "val_system": 2
+    },
+    "validation_replica_3": {
+      "outside_published_train_val_clusters": 1,
+      "train_system": 27,
+      "val_system": 2
+    }
+  },
+  "upstream_commit": "81482a403b91c5a8437046da1d8d321ba97089cc"
+}
