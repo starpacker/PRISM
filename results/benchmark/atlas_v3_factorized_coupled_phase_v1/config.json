@@ -1,0 +1,38 @@
+{
+  "arms": [
+    "target3",
+    "target4",
+    "factorized",
+    "fixed_type",
+    "region_nearest",
+    "region_swapped",
+    "pooled",
+    "blind",
+    "finite_search",
+    "legacy_attention",
+    "factorized_blocked"
+  ],
+  "bootstrap_seed": 20261208,
+  "code_commit": "1cfcaff30063650808bd722da5ce55911ae051ac",
+  "comparison": "Freeze new and legacy layout identities first, then reuse the 120-R1 bidirectional phase checkpoint without refit. Same phase innovation across arms. Block both messages at the factorized layout and same realized inputs. H4 and H3+H1 have the same physical float64 slots plus the same single persistent phase flag. No new evaluation coordinates read.",
+  "draws": 32,
+  "horizon_frames": 50,
+  "outcomes_sha256": "4c7effbe8037ec298e2dfc5c71f250b78b43e94de32f7b4218a476ce519902ad",
+  "seeds": [
+    20261127,
+    20261128,
+    20261129
+  ],
+  "sources": {
+    "prism/v3/coupled_phase.py": "a09805f74d12301df48ae1783bed76247f9b4bd0d9c618c2f2c256dc832b98da",
+    "results/benchmark/atlas_t03_rotamer_v1/config.json": "d19def0b017c9719ddeabf902998a96dedd34af69b01490b5cb7b64e70522947",
+    "results/benchmark/atlas_v3_factorized_auxiliary_v1/forecast.json.gz": "ec75daa2557be35a94039c807bd3ee2f0c191a5ea75341fc0c48b8c27087bcdb",
+    "results/benchmark/atlas_v3_factorized_auxiliary_v1/seal.json": "80c8afdf0e6a1c032c15a12744d1dd84bcf57e68be6bc25ac8ab61228d01ca7b",
+    "results/benchmark/atlas_v3_t03_angular_phase_v1/model.joblib": "0dc6ef9cf9824b908dc8a34cb56910a19b8ec332ef2528784039bdd4c88d55fa",
+    "results/benchmark/atlas_v3_t03_coupled_phase_v1/config.json": "226a9e5f85ac102007b6a4da6bf3992d69bcae0e4c0fc21e4c568f83d975fdc3",
+    "results/benchmark/atlas_v3_t03_coupled_phase_v1/fit.json": "6005317ad75dc3a244bde194728772d78cdb3e13911d9565e91300c204fb356b",
+    "scripts/v3_cross_factorized_coupled_phase.py": "037d7329c453f9885034f0ecf15a4a5159db42d74ab6c789aa584460e5785e06",
+    "scripts/v3_score_t03_coupled_phase.py": "d5a65ca926c384df39211795246ee1c7412c57f8f415347d939287483747b277"
+  },
+  "task": "Original T03 21-frame prefix, three seeds, 49-lead CDF Brier and same 2,961 development windows."
+}
