@@ -77,3 +77,32 @@ def test_mixed_dwell_joint_cdf_only_scores_shared_identifiable_onset_leads():
     assert readout["event_probability"] == 1.
     values = np.column_stack((np.full((2, 3), -1.), late[:, 0, :]))
     assert label_future(task, values, start=2).event_frame == 7
+
+
+def test_compound_ast_reaches_v3_alignment_with_two_distinct_clause_anchors():
+    import torch
+
+    from prism.v2.operators import Structure
+    from prism.v3.alignment import AlignmentModel, build_alignment_inputs, direct_ast_mapping, propose_alignment
+
+    generator = np.random.default_rng(74)
+    coords = generator.normal(0, .16, size=(3, 24, 3))
+    coords[..., 0] += np.repeat(np.arange(6) * .28, 4)
+    metadata = (np.ones(24), np.repeat(np.arange(1, 7), 4), np.repeat("SER", 24),
+                np.tile(("N", "CA", "CB", "OG"), 6), np.repeat("A", 24),
+                np.tile(("N", "C", "C", "O"), 6))
+    reference, observed = Structure(coords[:1], *metadata), Structure(coords, *metadata)
+    task = parse_task(conjunction(site(2), site(4)))
+    inputs = build_alignment_inputs(task, reference, observed)
+    assert any(token.kind == "prediction:and" for token in inputs.tokens)
+    anchors = [{residue for token in inputs.tokens if token.leaf == i for residue in token.residues}
+               for i in range(2)]
+    assert anchors == [{1}, {3}]
+    direct = direct_ast_mapping(inputs)
+    assert len(direct.mapping.variables) == 2
+    assert direct.mapping.project(observed).shape == (3, 2)
+    with torch.random.fork_rng(devices=[]):
+        torch.manual_seed(74)
+        proposal, = propose_alignment(AlignmentModel(), inputs)
+    assert proposal.mapping.project(observed).shape == (3, 1)
+    assert proposal.mapping.provenance["task_sha256"] == task.hash

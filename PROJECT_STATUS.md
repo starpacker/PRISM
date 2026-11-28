@@ -1,6 +1,8 @@
 # PRISM 项目状态
 
-**当前研发重心是 v2.0 的渐进 Proposer。** 任务 DSL 定义需要预测的科学量或事件。Proposer 根据任务、结构、许可历史和已选变量，逐步选择原子支持与物理算子，输出可执行的 MappingSpec。固定表示下的动力学是候选价值核分和对照的共同基础。ATLAS 已具备五类原始开发任务与双位点复合任务的标签；mdCATH 有跨温度的独立未见蛋白轨，FastFolding 有三个蛋白的连续距离迁移轨。训练优先验证同一蛋白前缀换任务时，所选区域、变量和组合是否各有可测的增益。[v2.0 设计](PRISM_Research_Design_v2.0.md) · [长期路线](docs/superpowers/plans/2026-11-28-prism-v2-roadmap.md) · [Proposer 监督计划](docs/superpowers/plans/2026-11-28-prism-proposer-supervision.md)
+**当前研发重心是 v3.0 的渐进 Proposer。** 分开检验布局中可用的任务信息和共享动力学的自由 rollout，同时用双编码器将 DSL 与具名残基和相互作用区域对齐。ATLAS 先行评审使用冻结的训练和开发轨；mdCATH 与 FastFolding 的跨源试验及最终确认另行冻结。[v3.0 设计](PRISM_Research_Design_v3.0.md) · [首批实施门槛](docs/superpowers/plans/2026-11-28-prism-v3-first-gates.md)
+
+**v3.0 首批独立核分。** ATLAS T03 在 2,961 个开发窗完成四布局与三推进器的交叉对照。未见蛋白上，直接 χ1 相对错区的 Brier 差在表示探针、匹配三帧的 AR/VAR 及共享推进器下分别为 −0.01314、−0.03267 和 +0.04790。共享核与 AR/VAR 的 42 个实质排序比较有 31 个反转，当前共享核未过阶段 01 门槛。通用 AND 已逐窗复验 3,234 个原生起点。1,409 个双位点开发窗的固定双 χ1 自由 rollout 未显示全局创新耦合相对独立推进或窗内路径重配的稳定优势。两项核分均沿用开发集，确认集继续封存。[单点核分矩阵](reports/ATLAS_V3_T03_CRITICS_V1.md) · [联合任务](reports/ATLAS_V3_JOINT_PASSAGE_V1.md)
 
 **当前版本的端到端证据。** 单构象 PDB、截断的许可历史和任务 DSL 能直接生成具名物理变量、逐变量记忆及自由路径。ATLAS 的 962 个共同开发起点与两个额外目标区域已完成两类推进器和多种选取策略的同窗比较。40 个未见开发簇上，接触 Brier 从同预算固定 VAR 的 0.25290 降至多步动力学加开放投影的 0.23540；固定同一多步核、只用目标历史为 0.23268。T11 使用投影器的分数比同核纯目标高 0.00105，独立 R3 的多步首达有退化。目前可支持多步训练在接触任务上的改善，任务条件分配的泛化优势仍待确认。[开放 Projector 的真实训练](reports/ATLAS_OPEN_PROGRESSIVE_PROJECTOR_V2.md) · [三种子多步训练](reports/ATLAS_RELATIONAL_MULTISTEP_V2.md) · [完整同窗比较](reports/DEPLOYED_PRISM_ATLAS_V2.md) · [新 PDB 部署](reports/NEW_PDB_FORECAST_CLI_V1.md)
 
