@@ -1,0 +1,30 @@
+{
+  "failures": [],
+  "hashes": {
+    "four_markov": "9a56975d8fd56a34f135980d0f612d9bf3a98f2a0f445971894941fe881d4499",
+    "four_multi": "20702779cfb3409322e1760142b2f72cea4fd9fa298612160ad2a44f765251c0",
+    "four_one": "fa417c1f98f0fcc005ba3082682309075442434dc66d383bfd810358224ce696",
+    "three_multi": "7a4c07f31ceb4d02c3c73a5b47aba3a97b97aad97b3203a949531f89222d71f9"
+  },
+  "results": {
+    "four_markov": {
+      "final_train_loss": 0.22345455822467852,
+      "learned_decay": null,
+      "multi_s": 1.6671780040487647,
+      "one_s": 0.1318903686478734
+    },
+    "four_multi": {
+      "final_train_loss": 0.17287729401016372,
+      "learned_decay": 0.8957413224521669,
+      "multi_s": 2.039501785300672,
+      "one_s": 0.3321314826607704
+    },
+    "three_multi": {
+      "final_train_loss": 0.16484911984357364,
+      "learned_decay": 0.8920498453859169,
+      "multi_s": 1.9690497294068336,
+      "one_s": 0.2412922801449895
+    }
+  },
+  "seed": 20261231
+}
