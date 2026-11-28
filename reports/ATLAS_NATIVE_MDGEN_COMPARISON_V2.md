@@ -29,3 +29,7 @@ MDGen 的 ATLAS 发布 checkpoint 在本地以单张 A800 运行。56 条默认�
 | 全链重原子回转半径，nm | **0.01518** | 0.02118 | 0.02335 | 0.01643 |
 
 外部模型的扭转优势在这两个新蛋白的簇均值上继续出现。局部距离的 MDGen 与持久性顺序随队列改变。首轮和扩展分别报告，以保留前瞻数据的独立性及大蛋白的失败分母。[逐蛋白分数](../results/benchmark/atlas_external_expansion_v1/paired/summary.json) · [独立重放](../results/benchmark/atlas_external_expansion_v1/paired/replay.json)
+
+## 643 残基的独立兼容协议
+
+把轮换对齐使用的 4×4 特征分解按 8,192 个矩阵分批，保留 checkpoint、643 残基全链、250 帧和原始种子。相同 58 残基控制例的 250 帧全坐标与未修改实现逐位相同。6oz1_A 第一条完整路径耗时 95.85 s，峰值分配 15.65 GB，保存前 13 帧及完整输出哈希。已经为 14 个原起点、每起点 2 条路径预先登记独立兼容组；首个起点两条路径已完成。完整分母的均值以该组实际完成后的记录为准。这一组单列，未修改模型的 1 次失败和 27 条未运行仍计入上一节覆盖。[控制例](../results/benchmark/mdgen_eigh_compat_atlas_v1/control.json) · [全长首条](../results/benchmark/mdgen_eigh_compat_atlas_v1/long.json) · [预注册的完整队列](../results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/config.json) · [首个起点双样本比较](../results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/readout_first/summary.json)

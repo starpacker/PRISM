@@ -1,6 +1,10 @@
 # PRISM 项目状态
 
-M0–M3 第一阶段先导及证据核验完成。当前结论为 **NO-GO 提交普适联合优势主张，GO 继续受控机制与 ATLAS 局部距离的预注册诊断**。详见 [综合研究报告](reports/M0_M3_SYNTHESIS.md)。
+**当前研发重心是固定表示下的动力学和记忆。** ATLAS 已具备连续距离、主链扭转、侧链换态、接触和回转半径首达五类开发任务。mdCATH 有跨温度的独立未见蛋白轨，FastFolding 有三个蛋白的连续距离迁移轨。三者足以支撑首轮模型训练与比较。自动分配空间变量与时间记忆能否跨任务普遍胜过强固定方法，仍是开放的研究问题。阶段安排与验收见 [v2 长期路线](docs/superpowers/plans/2026-11-28-prism-v2-roadmap.md)。
+
+ATLAS 侧链 χ1 任务在 111 条开发轨迹上得到 2,961 个合格窗和 1,033 个事件。驻留记忆在三轨都改善无记忆圆周模型，未见蛋白和 R2 的 21 帧 VAR 仍更强。在另一项等持续状态预算的开发对照中，未见蛋白 T04 选择时间记忆比固定的空间辅助变量改善 Brier 0.02039。扩大排序器的训练窗后，选中辅助原子的频率显著变化，同窗预测收益仍未稳定。两个独立的小规模单帧队列中，默认长度 MDGen 在三项连续量的宏平均上均领先单帧 PRISM。[侧链任务](reports/ATLAS_T03_ROTAMER_V1.md) · [等预算实验](reports/ATLAS_EQUAL_SPACE_TIME_V1.md) · [排序器扩样](reports/ATLAS_ALL_R1_UTILITY_V1.md) · [外部模型比较](reports/ATLAS_NATIVE_MDGEN_COMPARISON_V2.md)
+
+M0–M3 第一阶段先导及证据核验完成。早期阶段判定和实验背景见 [综合研究报告](reports/M0_M3_SYNTHESIS.md)。
 
 **2026-11-28 更新。** ATLAS 的旧 T02 算子混用了单位归一化，已从原坐标重算 141 条轨迹、564,564 个主链扭转角，恢复了正确的弧度尺度。旧 T02 值及由此共训的排序器退出论文比较。修正后用 30 个 R1 簇重训五折选择器，T04 滚动推进相对 21 帧 VAR 在三个开发轨的点估计均有改善，未见轨和 R3 的配对区间低于零。18 组正确与错配描述比较的逐项区间均跨零。mdCATH 新增 128 个未见开发簇，三个温度均达到原定事件覆盖门槛，固定目标的两标量多步推进在三档温度都改善三帧 VAR。确认集保持封存。[物理角核验](reports/ATLAS_T02_PHYSICAL_V2.md) · [三任务重训](reports/ATLAS_PHYSICAL_TORSION_PROJECTOR_V2.md) · [mdCATH 新队列](reports/MDCATH_T07_UNSEEN_EXPANSION_V1.md)
 
