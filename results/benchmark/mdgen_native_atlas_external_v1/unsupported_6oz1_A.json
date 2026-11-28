@@ -1,0 +1,21 @@
+{
+  "cause": "native_cuda_batched_eigensolver_internal_error",
+  "config_sha256": "10012ba8f67a5a0dcbfccb1bfcfe4b6012e142034f6f8b0e68a97af6061f552b",
+  "diagnostic_sha256": "8bbeaa684bc6f4e964ebd0f7578b681a915dac2b380b97acd0448d25af3a5f25",
+  "failure_file": "failure_1795864166011062336.json",
+  "job": {
+    "draw": 0,
+    "index": 0,
+    "origin": 20,
+    "path": "results/benchmark/mdgen_native_atlas_external_v1/6oz1_A_0020_s0.npz",
+    "seed": 2249760630,
+    "system": "6oz1_A"
+  },
+  "shape": [
+    250,
+    643,
+    14,
+    3
+  ],
+  "system": "6oz1_A"
+}

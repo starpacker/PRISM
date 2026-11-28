@@ -1,0 +1,234 @@
+{
+  "code_sha256": "387ace2cd44a61cd85d0c9bc083cdd8c989dce3286f9bb40e5d2c34ea386820f",
+  "config_sha256": "10012ba8f67a5a0dcbfccb1bfcfe4b6012e142034f6f8b0e68a97af6061f552b",
+  "device": 0,
+  "first_failing_near_boundary": 65536,
+  "gpu": "NVIDIA A800-SXM4-80GB",
+  "interpretation": "The same native CUDA batched eigensolver error reproduces on valid identity rotations of the registered full shape. The CPU control is a local operator diagnostic only.",
+  "largest_passing_near_boundary": 65535,
+  "native_failure": "failure_1795864166011062336.json",
+  "native_failure_sha256": "cabb3c0099df4d468345932ca8acc019abf06cf7095a24540f13fd662598583d",
+  "native_module_sha256": "73a75840b2c9be855643a10af06641ea737d96412d853edb02aee2db2c292514",
+  "operating_input": "identity rotation matrix stack, native rot_to_quat implementation, no checkpoint evaluation",
+  "shape_diagnostic": [
+    {
+      "batch_rotations": 33750,
+      "batch_shape": [
+        1,
+        250,
+        135
+      ],
+      "device": "cuda",
+      "elapsed_seconds": 0.4885305929929018,
+      "max_abs_unit_error": 0.0,
+      "peak_allocated_bytes": 9275622912,
+      "residues": 135,
+      "status": "passed",
+      "torch": "2.8.0+cu129"
+    },
+    {
+      "batch_rotations": 64000,
+      "batch_shape": [
+        1,
+        250,
+        256
+      ],
+      "device": "cuda",
+      "elapsed_seconds": 0.007419438101351261,
+      "max_abs_unit_error": 0.0,
+      "peak_allocated_bytes": 17588006912,
+      "residues": 256,
+      "status": "passed",
+      "torch": "2.8.0+cu129"
+    },
+    {
+      "batch_rotations": 65500,
+      "batch_shape": [
+        1,
+        250,
+        262
+      ],
+      "device": "cuda",
+      "elapsed_seconds": 0.006836997345089912,
+      "max_abs_unit_error": 0.0,
+      "peak_allocated_bytes": 17999925760,
+      "residues": 262,
+      "status": "passed",
+      "torch": "2.8.0+cu129"
+    },
+    {
+      "batch_rotations": 65750,
+      "batch_shape": [
+        1,
+        250,
+        263
+      ],
+      "device": "cuda",
+      "elapsed_seconds": 0.0035039810463786125,
+      "message": "cusolver error: CUSOLVER_STATUS_INTERNAL_ERROR, when calling `cusolverDnXsyevBatched( handle, params, jobz, uplo, n, CUDA_R_32F, reinterpret_cast<void*>(A), lda, CUDA_R_32F, reinterpret_cast<void*>(W), CUDA_R_32F, bufferOnDevice, workspaceInBytesOnDevice, bufferOnHost, workspaceInBytesOnHost, info, batchSize)`. If you keep seeing this error, you may use `torch.backends.cuda.preferred_linalg_library()` to try linear algebra operators with other supported backends. See https://pytorch.org/docs/stable/backends.html#torch.backends.cuda.preferred_linalg_library",
+      "peak_allocated_bytes": 18068627968,
+      "residues": 263,
+      "status": "same_native_solver_error",
+      "torch": "2.8.0+cu129"
+    },
+    {
+      "batch_rotations": 160750,
+      "batch_shape": [
+        1,
+        250,
+        643
+      ],
+      "device": "cuda",
+      "elapsed_seconds": 1.4978960566222668,
+      "message": "cusolver error: CUSOLVER_STATUS_INTERNAL_ERROR, when calling `cusolverDnXsyevBatched( handle, params, jobz, uplo, n, CUDA_R_32F, reinterpret_cast<void*>(A), lda, CUDA_R_32F, reinterpret_cast<void*>(W), CUDA_R_32F, bufferOnDevice, workspaceInBytesOnDevice, bufferOnHost, workspaceInBytesOnHost, info, batchSize)`. If you keep seeing this error, you may use `torch.backends.cuda.preferred_linalg_library()` to try linear algebra operators with other supported backends. See https://pytorch.org/docs/stable/backends.html#torch.backends.cuda.preferred_linalg_library",
+      "peak_allocated_bytes": 44175387136,
+      "residues": 643,
+      "status": "same_native_solver_error",
+      "torch": "2.8.0+cu129"
+    },
+    {
+      "batch_rotations": 160750,
+      "batch_shape": [
+        1,
+        250,
+        643
+      ],
+      "device": "cpu",
+      "elapsed_seconds": 0.17182114534080029,
+      "max_abs_unit_error": 0.0,
+      "residues": 643,
+      "status": "passed",
+      "torch": "2.8.0+cu129"
+    },
+    {
+      "batch_rotations": 65500,
+      "batch_shape": [
+        65500
+      ],
+      "device": "cuda",
+      "elapsed_seconds": 0.0064940787851810455,
+      "max_abs_unit_error": 0.0,
+      "peak_allocated_bytes": 17999925760,
+      "residues": null,
+      "status": "passed",
+      "torch": "2.8.0+cu129"
+    },
+    {
+      "batch_rotations": 65750,
+      "batch_shape": [
+        65750
+      ],
+      "device": "cuda",
+      "elapsed_seconds": 0.0009292522445321083,
+      "message": "cusolver error: CUSOLVER_STATUS_INTERNAL_ERROR, when calling `cusolverDnXsyevBatched( handle, params, jobz, uplo, n, CUDA_R_32F, reinterpret_cast<void*>(A), lda, CUDA_R_32F, reinterpret_cast<void*>(W), CUDA_R_32F, bufferOnDevice, workspaceInBytesOnDevice, bufferOnHost, workspaceInBytesOnHost, info, batchSize)`. If you keep seeing this error, you may use `torch.backends.cuda.preferred_linalg_library()` to try linear algebra operators with other supported backends. See https://pytorch.org/docs/stable/backends.html#torch.backends.cuda.preferred_linalg_library",
+      "peak_allocated_bytes": 18068627968,
+      "residues": null,
+      "status": "same_native_solver_error",
+      "torch": "2.8.0+cu129"
+    },
+    {
+      "batch_rotations": 65625,
+      "batch_shape": [
+        65625
+      ],
+      "device": "cuda",
+      "elapsed_seconds": 0.0006001200526952744,
+      "message": "cusolver error: CUSOLVER_STATUS_INTERNAL_ERROR, when calling `cusolverDnXsyevBatched( handle, params, jobz, uplo, n, CUDA_R_32F, reinterpret_cast<void*>(A), lda, CUDA_R_32F, reinterpret_cast<void*>(W), CUDA_R_32F, bufferOnDevice, workspaceInBytesOnDevice, bufferOnHost, workspaceInBytesOnHost, info, batchSize)`. If you keep seeing this error, you may use `torch.backends.cuda.preferred_linalg_library()` to try linear algebra operators with other supported backends. See https://pytorch.org/docs/stable/backends.html#torch.backends.cuda.preferred_linalg_library",
+      "peak_allocated_bytes": 18034277376,
+      "residues": null,
+      "status": "same_native_solver_error",
+      "torch": "2.8.0+cu129"
+    },
+    {
+      "batch_rotations": 65562,
+      "batch_shape": [
+        65562
+      ],
+      "device": "cuda",
+      "elapsed_seconds": 0.0005169939249753952,
+      "message": "cusolver error: CUSOLVER_STATUS_INTERNAL_ERROR, when calling `cusolverDnXsyevBatched( handle, params, jobz, uplo, n, CUDA_R_32F, reinterpret_cast<void*>(A), lda, CUDA_R_32F, reinterpret_cast<void*>(W), CUDA_R_32F, bufferOnDevice, workspaceInBytesOnDevice, bufferOnHost, workspaceInBytesOnHost, info, batchSize)`. If you keep seeing this error, you may use `torch.backends.cuda.preferred_linalg_library()` to try linear algebra operators with other supported backends. See https://pytorch.org/docs/stable/backends.html#torch.backends.cuda.preferred_linalg_library",
+      "peak_allocated_bytes": 18016964096,
+      "residues": null,
+      "status": "same_native_solver_error",
+      "torch": "2.8.0+cu129"
+    },
+    {
+      "batch_rotations": 65531,
+      "batch_shape": [
+        65531
+      ],
+      "device": "cuda",
+      "elapsed_seconds": 0.004224560223519802,
+      "max_abs_unit_error": 0.0,
+      "peak_allocated_bytes": 18008444416,
+      "residues": null,
+      "status": "passed",
+      "torch": "2.8.0+cu129"
+    },
+    {
+      "batch_rotations": 65546,
+      "batch_shape": [
+        65546
+      ],
+      "device": "cuda",
+      "elapsed_seconds": 0.0007066633552312851,
+      "message": "cusolver error: CUSOLVER_STATUS_INTERNAL_ERROR, when calling `cusolverDnXsyevBatched( handle, params, jobz, uplo, n, CUDA_R_32F, reinterpret_cast<void*>(A), lda, CUDA_R_32F, reinterpret_cast<void*>(W), CUDA_R_32F, bufferOnDevice, workspaceInBytesOnDevice, bufferOnHost, workspaceInBytesOnHost, info, batchSize)`. If you keep seeing this error, you may use `torch.backends.cuda.preferred_linalg_library()` to try linear algebra operators with other supported backends. See https://pytorch.org/docs/stable/backends.html#torch.backends.cuda.preferred_linalg_library",
+      "peak_allocated_bytes": 18012568576,
+      "residues": null,
+      "status": "same_native_solver_error",
+      "torch": "2.8.0+cu129"
+    },
+    {
+      "batch_rotations": 65538,
+      "batch_shape": [
+        65538
+      ],
+      "device": "cuda",
+      "elapsed_seconds": 0.0005202600732445717,
+      "message": "cusolver error: CUSOLVER_STATUS_INTERNAL_ERROR, when calling `cusolverDnXsyevBatched( handle, params, jobz, uplo, n, CUDA_R_32F, reinterpret_cast<void*>(A), lda, CUDA_R_32F, reinterpret_cast<void*>(W), CUDA_R_32F, bufferOnDevice, workspaceInBytesOnDevice, bufferOnHost, workspaceInBytesOnHost, info, batchSize)`. If you keep seeing this error, you may use `torch.backends.cuda.preferred_linalg_library()` to try linear algebra operators with other supported backends. See https://pytorch.org/docs/stable/backends.html#torch.backends.cuda.preferred_linalg_library",
+      "peak_allocated_bytes": 18010371072,
+      "residues": null,
+      "status": "same_native_solver_error",
+      "torch": "2.8.0+cu129"
+    },
+    {
+      "batch_rotations": 65534,
+      "batch_shape": [
+        65534
+      ],
+      "device": "cuda",
+      "elapsed_seconds": 0.003667326644062996,
+      "max_abs_unit_error": 0.0,
+      "peak_allocated_bytes": 18009268224,
+      "residues": null,
+      "status": "passed",
+      "torch": "2.8.0+cu129"
+    },
+    {
+      "batch_rotations": 65536,
+      "batch_shape": [
+        65536
+      ],
+      "device": "cuda",
+      "elapsed_seconds": 0.0006641848012804985,
+      "message": "cusolver error: CUSOLVER_STATUS_INTERNAL_ERROR, when calling `cusolverDnXsyevBatched( handle, params, jobz, uplo, n, CUDA_R_32F, reinterpret_cast<void*>(A), lda, CUDA_R_32F, reinterpret_cast<void*>(W), CUDA_R_32F, bufferOnDevice, workspaceInBytesOnDevice, bufferOnHost, workspaceInBytesOnHost, info, batchSize)`. If you keep seeing this error, you may use `torch.backends.cuda.preferred_linalg_library()` to try linear algebra operators with other supported backends. See https://pytorch.org/docs/stable/backends.html#torch.backends.cuda.preferred_linalg_library",
+      "peak_allocated_bytes": 18009817600,
+      "residues": null,
+      "status": "same_native_solver_error",
+      "torch": "2.8.0+cu129"
+    },
+    {
+      "batch_rotations": 65535,
+      "batch_shape": [
+        65535
+      ],
+      "device": "cuda",
+      "elapsed_seconds": 0.004071840085089207,
+      "max_abs_unit_error": 0.0,
+      "peak_allocated_bytes": 18009543168,
+      "residues": null,
+      "status": "passed",
+      "torch": "2.8.0+cu129"
+    }
+  ]
+}
