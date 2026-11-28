@@ -1,0 +1,178 @@
+{
+  "failures": [],
+  "fit_s": 3.8944598343223333,
+  "mdgen": {
+    "config_sha256": "8874420d4382b75d15e529a2b832ecf3a9e1135d1d2b4378b5f35f0ca638690f",
+    "generation_schema": "prism-mdgen-native-atlas-v1",
+    "paths": 56,
+    "peak_allocated_bytes": 632445952,
+    "summary_sha256": "f57e5555b6fc9bf1e388f6355717299556dbe7b55bf6a9c22baa1ec87d39a355",
+    "total_inference_s": 109.77780074905604
+  },
+  "raw_sha256": "273c0934cf7bb4ecfb7d5623dfb8b409a5611b4977f9b60f3c4e43dbfef934df",
+  "scores": {
+    "T02": {
+      "macro": {
+        "draw0": {
+          "fixed_auxiliary": 0.4444017603736488,
+          "mdgen": 0.6630363907219843,
+          "persistence": 0.09593259558455086,
+          "static_projector": 0.3947218800970173,
+          "target_only": 0.433733666583797
+        },
+        "ensemble": {
+          "fixed_auxiliary": 0.25777065671930144,
+          "mdgen": 0.4951048899318906,
+          "persistence": 0.09593259558455086,
+          "static_projector": 0.2495853875734218,
+          "target_only": 0.3815832734965713
+        }
+      },
+      "per_protein": {
+        "6jpt_A": {
+          "draw0": {
+            "fixed_auxiliary": 0.49748309781472083,
+            "mdgen": 0.741340611666218,
+            "persistence": 0.19165666616143415,
+            "static_projector": 0.3981233372614578,
+            "target_only": 0.4764474636375481
+          },
+          "ensemble": {
+            "fixed_auxiliary": 0.30986365530678156,
+            "mdgen": 0.5164393183911355,
+            "persistence": 0.19165666616143415,
+            "static_projector": 0.29349311701502223,
+            "target_only": 0.39808269008068514
+          }
+        },
+        "7ead_A": {
+          "draw0": {
+            "fixed_auxiliary": 0.3913204229325768,
+            "mdgen": 0.5847321697777507,
+            "persistence": 0.00020852500766758574,
+            "static_projector": 0.3913204229325768,
+            "target_only": 0.3910198695300459
+          },
+          "ensemble": {
+            "fixed_auxiliary": 0.20567765813182137,
+            "mdgen": 0.4737704614726456,
+            "persistence": 0.00020852500766758574,
+            "static_projector": 0.20567765813182137,
+            "target_only": 0.3650838569124574
+          }
+        }
+      }
+    },
+    "T04": {
+      "macro": {
+        "draw0": {
+          "fixed_auxiliary": 0.1113826747884423,
+          "mdgen": 0.7436864799639149,
+          "persistence": 0.05076241180692037,
+          "static_projector": 0.10771094435367715,
+          "target_only": 0.09913183686676413
+        },
+        "ensemble": {
+          "fixed_auxiliary": 0.07590357341001996,
+          "mdgen": 0.5618880590055888,
+          "persistence": 0.05076241180692037,
+          "static_projector": 0.07620476778416158,
+          "target_only": 0.07460854736631474
+        }
+      },
+      "per_protein": {
+        "6jpt_A": {
+          "draw0": {
+            "fixed_auxiliary": 0.0942677763581509,
+            "mdgen": 0.6126518857443026,
+            "persistence": 0.049024695568176846,
+            "static_projector": 0.10921099723696229,
+            "target_only": 0.0990989208092616
+          },
+          "ensemble": {
+            "fixed_auxiliary": 0.06729427700392152,
+            "mdgen": 0.4774124082413211,
+            "persistence": 0.049024695568176846,
+            "static_projector": 0.06734083584883765,
+            "target_only": 0.07046044473037416
+          }
+        },
+        "7ead_A": {
+          "draw0": {
+            "fixed_auxiliary": 0.1284975732187337,
+            "mdgen": 0.8747210741835271,
+            "persistence": 0.05250012804566389,
+            "static_projector": 0.10621089147039202,
+            "target_only": 0.09916475292426667
+          },
+          "ensemble": {
+            "fixed_auxiliary": 0.08451286981611841,
+            "mdgen": 0.6463637097698566,
+            "persistence": 0.05250012804566389,
+            "static_projector": 0.0850686997194855,
+            "target_only": 0.07875665000225532
+          }
+        }
+      }
+    },
+    "T11": {
+      "macro": {
+        "draw0": {
+          "fixed_auxiliary": 0.045074216662190705,
+          "mdgen": 0.2031610881048873,
+          "persistence": 0.01579378069666668,
+          "static_projector": 0.045074216662190705,
+          "target_only": 0.0381236721948868
+        },
+        "ensemble": {
+          "fixed_auxiliary": 0.02994617903588253,
+          "mdgen": 0.17951434877522648,
+          "persistence": 0.01579378069666668,
+          "static_projector": 0.02994617903588253,
+          "target_only": 0.02507694788552252
+        }
+      },
+      "per_protein": {
+        "6jpt_A": {
+          "draw0": {
+            "fixed_auxiliary": 0.05067068648541205,
+            "mdgen": 0.1909497323512793,
+            "persistence": 0.021476265663470523,
+            "static_projector": 0.05067068648541205,
+            "target_only": 0.03614178198614117
+          },
+          "ensemble": {
+            "fixed_auxiliary": 0.03263967692464615,
+            "mdgen": 0.15357991073407368,
+            "persistence": 0.021476265663470523,
+            "static_projector": 0.03263967692464615,
+            "target_only": 0.026548470596732265
+          }
+        },
+        "7ead_A": {
+          "draw0": {
+            "fixed_auxiliary": 0.03947774683896935,
+            "mdgen": 0.21537244385849535,
+            "persistence": 0.010111295729862834,
+            "static_projector": 0.03947774683896935,
+            "target_only": 0.040105562403632423
+          },
+          "ensemble": {
+            "fixed_auxiliary": 0.02725268114711891,
+            "mdgen": 0.20544878681637932,
+            "persistence": 0.010111295729862834,
+            "static_projector": 0.02725268114711891,
+            "target_only": 0.02360542517431277
+          }
+        }
+      }
+    }
+  },
+  "timings_s": {
+    "fixed_auxiliary_rollout_s": 0.014143047854304314,
+    "projection_and_noise_s": 0.4873194582760334,
+    "static_projector_rollout_s": 0.012836265377700329,
+    "target_only_rollout_s": 0.01579111907631159
+  },
+  "windows": 84
+}

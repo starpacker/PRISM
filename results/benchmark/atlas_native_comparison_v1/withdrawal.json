@@ -1,0 +1,16 @@
+{
+  "affected": "T02 reference and forecasts; shared static ranking trained on incorrect T02 OOF utility",
+  "corrected_revision": "0a391b1",
+  "discovery": "7ead_A near-zero torsion persistence followed by dimension and MDTraj regression",
+  "legacy_operator_blob": "git show 195d1d9:prism/v2/operators.py",
+  "operator": "signed torsion had normalized cosine but unnormalized sine",
+  "preserved_files_sha256": {
+    "fit.json": "b069f1ba36d72a91a3299a7301a087881f321068c92fb3efab8005c7b3ed8ff6",
+    "forecast.json": "c87bc2d7fc96ab5502816d807599bbc9acad6c0b62bad72910c24d9c58da721c",
+    "raw.json": "273c0934cf7bb4ecfb7d5623dfb8b409a5611b4977f9b60f3c4e43dbfef934df",
+    "replay.json": "20620f42c1c4c3d94c4a3e997719312f5baa9dd73f21b03eceda43916b1ffce3",
+    "summary.json": "9c07e8462db4bfd273a43e61ff1e02fb7093ee8d6687f04a113f52c74801715d"
+  },
+  "status": "withdrawn",
+  "unaffected": "native MDGen coordinates, seed identity, clocks, frozen origins, Atom14 support"
+}
