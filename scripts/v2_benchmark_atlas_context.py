@@ -182,11 +182,13 @@ def augmented_dynamics_label(operator, *, operator_conditioned):
     return f"augmented_{operator}" if operator_conditioned else "augmented"
 
 
-def augmented_model_columns(query, *, operator_conditioned):
+def augmented_model_columns(candidates, candidate_count, *, operator_conditioned):
     if not operator_conditioned:
-        return {"augmented": range(query.context.shape[1])}
+        return {"augmented": range(candidate_count)}
+    if len(candidates) != candidate_count:
+        raise ValueError("each auxiliary history must have a matching operator")
     columns = defaultdict(list)
-    for i, candidate in enumerate(query.candidates):
+    for i, candidate in enumerate(candidates):
         columns[augmented_dynamics_label(candidate.node.op, operator_conditioned=True)].append(i)
     return columns
 
@@ -213,7 +215,9 @@ def fit_dynamics(cases, *, refine_contact=False, operator_conditioned=False):
             x_context = context[indices].swapaxes(1, 2)[..., None]
             y_context = context[following, :, None]
             n = len(x)
-            for label, columns in augmented_model_columns(query, operator_conditioned=operator_conditioned).items():
+            routes = augmented_model_columns(query.candidates, context.shape[1],
+                                             operator_conditioned=operator_conditioned)
+            for label, columns in routes.items():
                 k = len(columns)
                 augmented_x = np.concatenate((np.broadcast_to(x[:, None], (n, k, *x.shape[1:])),
                                               x_context[:, columns]), axis=-1)
@@ -273,22 +277,23 @@ def observed_inputs(case, query):
     return indices, target, context, features
 
 
-def physical_forecasts(identities, models, query, target, context, timings, *, operator_conditioned=False):
+def physical_forecasts(identities, models, target, context, timings, *, family, model_group, steps,
+                       candidates, operator_conditioned=False):
     """Free rollouts from the observed histories and seeded innovations only."""
     start_time = time.perf_counter()
-    encoded = controls.encode(query.family, target[..., 0])
-    context = encode_context(context, query.candidates)
+    encoded = controls.encode(family, target[..., 0])
+    context = encode_context(context, candidates)
     n, width, k = context.shape
     d = encoded.shape[-1]
     history = np.concatenate((np.broadcast_to(encoded[:, None], (n, k, width, d)),
                               context.swapaxes(1, 2)[..., None]), axis=-1)
-    target_model = models[query.model_group, "target"]
+    target_model = models[model_group, "target"]
     routes = []
-    for label, columns in augmented_model_columns(query, operator_conditioned=operator_conditioned).items():
+    columns_by_model = augmented_model_columns(candidates, k, operator_conditioned=operator_conditioned)
+    for label, columns in columns_by_model.items():
         inputs = history[:, columns].reshape(n * len(columns), width, d + 1)
-        routes.append((models[query.model_group, label], columns, inputs))
+        routes.append((models[model_group, label], columns, inputs))
     ids = [int.from_bytes(sha256(json.dumps(key).encode()).digest()[:4], "little") for key in identities]
-    steps = query.task.horizon_frames
     timings["assemble_model_inputs_s"] += time.perf_counter() - start_time
     for seed in SEEDS:
         start_time = time.perf_counter()
@@ -307,7 +312,7 @@ def physical_forecasts(identities, models, query, target, context, timings, *, o
             paths = model.generate_batch(inputs, np.repeat(noise, count, axis=0))
             candidate_paths[:, columns] = paths.reshape(n, count, SAMPLES, steps, d + 1)
         timings["rollout_all_candidates_s"] += time.perf_counter() - start_time
-        yield controls.decode(query.family, target_paths)[:, None], controls.decode(query.family, candidate_paths[..., :d])
+        yield controls.decode(family, target_paths)[:, None], controls.decode(family, candidate_paths[..., :d])
 
 
 def measure(case, query, models, target, context, timings, *, operator_conditioned=False):
@@ -315,11 +320,12 @@ def measure(case, query, models, target, context, timings, *, operator_condition
     rows = [dict(identity, origin=origin, family=query.family, query=query.task.id, kind=query.kind)
             for origin in query.starts]
     identifiers = [controls._window_key(row) for row in rows]
-    # Future labels are used here, after the predictor has received separate histories.
+    # Only the evaluator sees future labels. The generator receives two prefix arrays.
     labels = [label_future(query.task, query.target, origin) for origin in query.starts]
     per_seed = []
     for target_paths, candidate_paths in physical_forecasts(
-        identifiers, models, query, target, context, timings, operator_conditioned=operator_conditioned
+        identifiers, models, target, context, timings, family=query.family, model_group=query.model_group,
+        steps=query.task.horizon_frames, candidates=query.candidates, operator_conditioned=operator_conditioned,
     ):
         tick = time.perf_counter()
         scores = score_ensembles(query.task, query.family, np.concatenate((target_paths, candidate_paths), axis=1), labels)

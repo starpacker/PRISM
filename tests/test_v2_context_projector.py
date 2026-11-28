@@ -320,7 +320,8 @@ def test_operator_conditioning_fits_and_rolls_out_candidates_with_their_own_oper
                   for op, count in counts_per_operator.items()})
     indices = np.arange(task.protocol.history_frames)[None, :] + np.arange(2)[:, None]
     forecasts = list(trial.physical_forecasts(
-        [("one",), ("two",)], fixed, query, target[indices, None], context[indices], defaultdict(float),
+        [("one",), ("two",)], fixed, target[indices, None], context[indices], defaultdict(float),
+        family="T04", model_group="distance", steps=task.horizon_frames, candidates=candidates,
         operator_conditioned=True,
     ))
     assert len(forecasts) == len(trial.SEEDS)
