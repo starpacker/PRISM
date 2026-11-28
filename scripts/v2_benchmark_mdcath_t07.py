@@ -28,6 +28,7 @@ SCHEMA = "prism-benchmark-mdcath-t07-coverage-v1"
 THRESHOLD = 0.25
 DWELL = 3
 STRIDE_NS = 1.0
+DSSP_SYMBOLS = (b" ", b"C", b"H", b"G", b"I", b"E", b"B", b"S", b"T", b"P")
 
 
 def select_regions(codes, chains):
@@ -91,6 +92,17 @@ def regional_loss(dssp, region):
         raise ValueError("invalid residue indexing for local DSSP")
     same = np.isin(dssp[:, residues], codes[code])
     return (1 - same.mean(axis=1)).astype(np.float32)
+
+
+def read_native_dssp(dataset, max_frames):
+    """Read ASCII class bytes from fixed-width or variable-length HDF5 strings."""
+    if h5py.check_string_dtype(dataset.dtype) is None:
+        raise ValueError("expected native DSSP string records")
+    values = dataset[:max_frames]
+    valid = np.isin(values, DSSP_SYMBOLS)
+    if not valid.all():
+        raise ValueError(f"unknown or non-single-character DSSP class: {values[~valid][0]!r}")
+    return values.astype("S1", copy=False)
 
 
 def event_labels(values, starts, horizon):
@@ -205,9 +217,7 @@ def _domain_rows(root, case, config):
                 if (coordinates.attrs.get("unit") != "Angstrom" or coordinates.shape[0] != trace.attrs["numFrames"]
                         or dssp_dataset.shape != (coordinates.shape[0], case["n_residues"])):
                     raise ValueError(f"invalid trajectory/label metadata for {trace.name}")
-                dssp = dssp_dataset[:config["max_frames"]]
-                if dssp.dtype.kind != "S" or dssp.dtype.itemsize != 1:
-                    raise ValueError("expected native single-byte DSSP class records")
+                dssp = read_native_dssp(dssp_dataset, config["max_frames"])
                 if case["track"] == "train":
                     starts = list(range(last_history_frame, len(dssp) - horizon, config["training_stride_frames"]))
                 else:
@@ -300,14 +310,28 @@ def main():
     parser.add_argument("action", choices=("freeze", "measure"))
     parser.add_argument("--output", type=Path, default=DEST)
     parser.add_argument("--workers", type=int, choices=range(1, 5), default=2)
+    parser.add_argument("--retry-vlen", action="store_true", help="retry the frozen v1 with the corrected DSSP decoder")
     args = parser.parse_args()
     mdcath_root = Path(tomllib.loads((ROOT / "configs/local.toml").read_text())["paths"]["mdcath"])
-    config = args.output / "mdcath_t07_coverage_v1_config.json"
+    stem = f"mdcath_t07_coverage_v{2 if args.retry_vlen else 1}"
+    config = args.output / f"{stem}_config.json"
     if args.action == "freeze":
-        _write(config, freeze(mdcath_root))
+        if args.retry_vlen:
+            old_config = args.output / "mdcath_t07_coverage_v1_config.json"
+            old_result = args.output / "mdcath_t07_coverage_v1_raw.json"
+            protocol, failed = (json.loads(path.read_bytes()) for path in (old_config, old_result))
+            if (failed["config_sha256"] != _digest(old_config) or failed["rows"] or not failed["failures"]
+                    or {row["detail"] for row in failed["failures"]} != {"expected native single-byte DSSP class records"}):
+                raise ValueError("not the recorded v1 variable-length string failure")
+            protocol["retry"] = dict(config_sha256=_digest(old_config), failure_sha256=_digest(old_result),
+                change="accept HDF5 variable-length ASCII, validate whole symbols, preserve byte class semantics",
+                dssp_bytes="logical one-character label payload, excluding HDF5 storage overhead")
+        else:
+            protocol = freeze(mdcath_root)
+        _write(config, protocol)
         print(config, _digest(config), flush=True)
         return
-    raw = args.output / "mdcath_t07_coverage_v1_raw.json"
+    raw = args.output / f"{stem}_raw.json"
     result = measure(mdcath_root, config, args.workers)
     _write(raw, result)
     print(raw, _digest(raw), flush=True)

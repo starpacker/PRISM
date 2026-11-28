@@ -36,3 +36,7 @@ M3 先导 checkpoint 只在 ATLAS 300 K、0.1 ns 网格上训练。部署所支�
 ## 第二阶段实测
 
 [任务充分性诊断](reports/PHASE2_TASK_SUFFICIENCY.md) 记录 Q1 内部质量矩、Q2 精确保留端点、递推历史、原生标量距离基线和空间上下文的验证。运行 `python -m scripts.analyze_phase2` 可重新核对聚类边界及结果哈希并生成蛋白配对汇总。同系统的 8 个新验证蛋白用于方法评估，最终 8 个测试序列组保持冻结。
+
+## v2 开发基准
+
+[测评与数据准入](reports/BENCHMARK_V1.md) 记录 ATLAS、mdCATH、FastFolding 的冻结开发轨道、覆盖和基线结果。[流式记忆实验](reports/MEMORY_DEVELOPMENT_V1.md) 记录固定物理映射后的长短历史和多步拟合比较。[查询投影对照](reports/QUERY_PROJECTOR_V1.md) 记录 TaskSpec 到可执行变量与原子支持的核验。各报告提供本地复算命令，输出采用新文件名。
