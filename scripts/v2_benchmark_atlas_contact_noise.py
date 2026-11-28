@@ -1,4 +1,4 @@
-"""Test a bounded state-dependent innovation scale on the frozen ATLAS T04 cohort."""
+"""Compare compact drift or noise refinements on the frozen ATLAS T04 cohort."""
 
 from argparse import ArgumentParser
 from collections import defaultdict
@@ -14,6 +14,7 @@ import joblib
 import numpy as np
 
 from prism.v2.dynamics import TokenDynamics
+from prism.v2.residual_drift import COEFFICIENT_LIMITS, fit_residual_drifts
 from prism.v2.state_dependent_noise import LOG_SCALE_LIMIT, fit_state_noise
 from prism.v2.streaming_memory import StreamingMemory
 from scripts import v2_benchmark_atlas_contact_memory as memory
@@ -29,6 +30,8 @@ TRAIN_MAXITER = 45
 BASE = "single_slow_refined"
 CONSTANT = "constant_scale_refit"
 CONDITIONAL = "state_dependent_scale"
+AFFINE = "linear_drift_refit"
+NONLINEAR = "bounded_nonlinear_drift"
 
 
 def load_reference(reference, parents):
@@ -70,27 +73,29 @@ def verify_paired_replay(rows, archived):
     return differences
 
 
-def compare(rows):
+def compare(rows, *, drift=False):
     summary = memory.compare(rows)
     rng = np.random.default_rng(controls.BOOTSTRAP_SEED)
     contrasts = {}
+    first, second = (AFFINE, NONLINEAR) if drift else (CONSTANT, CONDITIONAL)
+    pairs = [(first, BASE), (second, BASE), (second, first), (second, "direct_hgb")]
     for track, groups in sorted(summary["scores"].items()):
         contrasts[track] = {}
         for group, arms in sorted(groups.items()):
             n = arms[BASE]["clusters"]
             draws = rng.integers(n, size=(5000, n))
-            pairs = [(CONSTANT, BASE), (CONDITIONAL, BASE), (CONDITIONAL, CONSTANT), (CONDITIONAL, "direct_hgb")]
             contrasts[track][group] = {}
             for method, other in pairs:
                 delta = np.asarray(arms[method]["cluster_scores"]) - arms[other]["cluster_scores"]
                 contrasts[track][group][f"{method}-{other}"] = dict(mean=float(delta.mean()),
                     ci95=np.quantile(delta[draws].mean(axis=1), [.025, .975]).tolist())
-    return dict(summary, paired_noise=contrasts)
+    return dict(summary, **{"paired_drift" if drift else "paired_noise": contrasts})
 
 
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True, help="new experiment filename prefix")
+    parser.add_argument("--drift", action="store_true", help="compare three-parameter affine and tanh drift corrections")
     args = parser.parse_args()
     paths = {name: args.out.with_suffix(suffix) for name, suffix in (
         ("config", ".config.json"), ("fit", ".fit.json"), ("raw", ".raw.json.gz"),
@@ -104,22 +109,30 @@ def main():
     names = ("scripts/v2_benchmark_atlas_contact_noise.py", "scripts/v2_benchmark_atlas_contact_memory.py",
              "scripts/v2_benchmark_atlas_context.py", "scripts/v2_benchmark_atlas_controls.py",
              "scripts/v2_benchmark_task_coverage.py", "scripts/v2_benchmark_task_coverage_v2.py",
-             "prism/v2/state_dependent_noise.py", "prism/v2/streaming_memory.py", "prism/v2/dynamics.py",
+             "prism/v2/state_dependent_noise.py", "prism/v2/residual_drift.py", "prism/v2/rollout_training.py",
+             "prism/v2/streaming_memory.py", "prism/v2/dynamics.py",
              "prism/v2/multistep_memory.py", "prism/v2/atlas.py", "prism/v2/taskspec.py",
              "prism/v2/operators.py", "prism/v2/labels.py", "prism/memory.py", "prism/data.py")
-    config = dict(schema="prism-atlas-contact-noise-v1", parents=parents,
+    training = dict(objective="free-rollout paired-draw log-distance marginal CRPS", seed=TRAIN_SEED,
+                    sample_pairs=TRAIN_PAIRS, maxiter=TRAIN_MAXITER, leads=memory.LEADS,
+                    deterministic_window_stride=FIT_SUBSAMPLE, base=BASE)
+    if args.drift:
+        training.update(new_parameters_per_arm=3, absolute_limits=COEFFICIENT_LIMITS,
+            basis="bias, standardized current coordinate, current minus memory; tanh on both state terms for nonlinear",
+            comparison="fixed constant innovation noise and two-scalar state, affine versus bounded nonlinear drift",
+            stability="spectral constraint on refitted affine; frozen stable linear tail plus bounded nonlinear residual")
+    else:
+        training.update(conditional_features="tanh of current log distance and deviation from past summary, standardized",
+            scale_multiplier_bounds=[np.exp(-LOG_SCALE_LIMIT), np.exp(LOG_SCALE_LIMIT)],
+            comparison="drift and state fixed; free scale intercept versus intercept plus state terms")
+    config = dict(schema="prism-atlas-contact-drift-v1" if args.drift else "prism-atlas-contact-noise-v1", parents=parents,
         code_commit=subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
         code_sha256={name: coverage._digest(coverage.ROOT / name) for name in names},
         scope="train R1, independent R2 development, unseen protein development; confirmation excluded",
         metric="the unchanged T04 first passage Brier and risk sets", history_ns=coverage.HISTORY_NS,
         observed_frames=base.observed_frames, stride_ns=coverage.STRIDE_NS, horizon_ns=coverage.HORIZON_NS,
         persistent_scalars=base.cached_scalars, source_train_hop=controls.FIT_HOP,
-        train=dict(objective="free-rollout paired-draw log-distance marginal CRPS", seed=TRAIN_SEED,
-                   sample_pairs=TRAIN_PAIRS, maxiter=TRAIN_MAXITER, leads=memory.LEADS,
-                   deterministic_window_stride=FIT_SUBSAMPLE, base=BASE,
-                   conditional_features="tanh of current log distance and deviation from past summary, standardized",
-                   scale_multiplier_bounds=[np.exp(-LOG_SCALE_LIMIT), np.exp(LOG_SCALE_LIMIT)],
-                   comparison="drift and state fixed; free scale intercept versus intercept plus state terms"),
+        train=training,
         seeds=controls.SEEDS, samples_per_seed=controls.ROLLOUT_SAMPLES, bootstrap_seed=controls.BOOTSTRAP_SEED)
     coverage._write(paths["config"], config)
     digest = coverage._digest(paths["config"])
@@ -132,24 +145,30 @@ def main():
         if len(x) != expected_train:
             raise ValueError("the archived complete T04 training origins changed")
         tick = perf_counter()
-        fitted, fit_log = fit_state_noise(base, x[::FIT_SUBSAMPLE], y[::FIT_SUBSAMPLE],
+        fit = fit_residual_drifts if args.drift else fit_state_noise
+        fitted, fit_log = fit(base, x[::FIT_SUBSAMPLE], y[::FIT_SUBSAMPLE],
             leads=memory.LEADS, seed=TRAIN_SEED, pairs=TRAIN_PAIRS, maxiter=TRAIN_MAXITER)
-        timings["fit_noise_s"] = perf_counter() - tick
-        print("T04 scale refinement", fit_log, flush=True)
-        models = {BASE: base, CONSTANT: fitted["constant"], CONDITIONAL: fitted["conditional"]}
+        if args.drift:
+            timings["fit_drift_s"] = perf_counter() - tick
+            models = {BASE: base, AFFINE: fitted["linear"], NONLINEAR: fitted["nonlinear"]}
+        else:
+            timings["fit_noise_s"] = perf_counter() - tick
+            models = {BASE: base, CONSTANT: fitted["constant"], CONDITIONAL: fitted["conditional"]}
+        print("T04 rollout refinement", fit_log, flush=True)
         # The checkpoint digest comes from the verified, locally produced reference artifact.
         direct = joblib.load(direct_path)
         rows = memory.evaluate(memory.contact_cases(atlas_root, cohort, archive, training=False, timings=timings),
                                models, direct, reference, timings)
         parity = verify_paired_replay(rows, archived)
-        report = compare(rows)
+        report = compare(rows, drift=args.drift)
     except Exception:
         coverage._write(paths["failure"], dict(config_sha256=digest, error=traceback.format_exc(),
                                              elapsed_s=perf_counter() - start, timings_s=dict(timings)))
         raise
+    field = "drift_coefficients" if args.drift else "noise_coefficients"
+    coefficients = {name: model.coefficients.tolist() for name, model in fitted.items()}
     coverage._write(paths["fit"], dict(config_sha256=digest, base=memory.serialized_state(base),
-        training_windows=len(x), noise_coefficients={name: model.coefficients.tolist() for name, model in fitted.items()},
-        optimizer=fit_log))
+        training_windows=len(x), optimizer=fit_log, **{field: coefficients}))
     with paths["raw"].open("xb") as stream:
         with gzip.GzipFile(fileobj=stream, mode="wb", mtime=0) as writer:
             writer.write(json.dumps(rows, allow_nan=False, separators=(",", ":")).encode())
