@@ -1,0 +1,38 @@
+# Supplementary comparison. The original 0.1 ns event protocols keep their original denominators and scores.
+version = 2
+selection = "all 28 origins outside published MDGen train/val clusters, from the frozen anchor archive"
+schedule = "one previously assigned local torsion, local residue-centroid distance and global gyration per origin"
+atom_support = "identical upstream Atom14 named slots for both arms and native reference, excluding H and OXT"
+initialization = "same archived float16 Angstrom Atom14 frame, geometry and canonical topology only"
+clock = "relative to each exact origin; output frame zero is diagnostic and excluded"
+dt_ns = 0.4
+steps = 12
+draws = [0, 1]
+seed_prefix = 20261220
+seed_rule = "little-endian first four SHA256 bytes of prefix|system|origin|draw"
+score = "mean across 12 leads of empirical circular chordal energy for torsion; empirical scalar CRPS in nm for distance and mass-weighted Rg"
+single_draw_diagnostic = "draw 0 only; same readout and physical leads"
+aggregation = "all scheduled windows per protein, equal protein weights, no significance inference for two proteins"
+training = "30 registered ATLAS R1 training sequences only; all consecutive native-grid transitions; unique physical readouts per trajectory"
+dynamics = "Gaussian VAR(1) in sine/cosine torsion or log-positive length; scale Rg by residue count^(1/3); condition auxiliary transition on physical operator"
+ridge = 0.0001
+projector = "previous R1 out-of-fold static semantic ranker, typed query-specific candidate bank, forced one auxiliary; single observed frame is also its geometry reference"
+fit_context_reference = "first training frame of each training trajectory; all typed candidates"
+controls = ["persistence", "target_only", "fixed_auxiliary", "static_projector", "mdgen"]
+fixed_auxiliary = "spatial distance, fallback first typed candidate; full chain span_first_last"
+native_root = "results/benchmark/mdgen_native_atlas_v1"
+
+ranker_checkpoint = "results/benchmark/atlas_multitask_physical_torsion_v2.fit.json"
+correction = "Unit-invariant dihedrals checked against MDTraj. Same training recipe retrained on corrected T02."
+
+[parents]
+"results/benchmark/mdgen_atlas_multitask_anchors_v1.config.json" = "0e58dfded84249a298161b83b7e6f2d4c4f995027ae5ed8d34571db975b7f5b9"
+"results/benchmark/mdgen_atlas_multitask_anchors_v1.summary.json" = "f4445b28c507e464e5ef1f88018aa5abb052238a2d182fd8e057c2732a7d20a3"
+"results/benchmark/mdgen_atlas_multitask_anchors_v1.anchors.npz" = "1e36dc5b3fdd18e5a27eccb86f5e61f7e9452086b755cd256e1711b77eddc32e"
+"results/benchmark/atlas_multitask_protocol_v1.config.json" = "3619e61bb95a17df8db2894439aa079685b8abf977f6c36741a59f4c8a603f20"
+"results/benchmark/atlas_multitask_protocol_v1.coverage.json" = "8edc625198c4e8af545be5b849b1b98bae8ae032da4583d826c9b7c4d72be23b"
+"results/benchmark/task_coverage_atlas_t02_t04_v2_config.json" = "b4f4df9e085c23384f1406dc7136c234b9c16ccae546408b8f5dfaee7722c410"
+"results/benchmark/atlas_multitask_physical_torsion_v2.fit.json" = "1f0847e23ca12aef43a93ded5f0e33b5f3dcb93eb88ba73ddb882a6ca60347d5"
+"configs/mdgen_atlas_native_comparison_v1.toml" = "b03837992fbefde836863071655a067e7f38468b8c4be135fadd0cc9e5978257"
+"prism/v2/operators.py" = "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533"
+"results/benchmark/mdgen_native_atlas_v1/summary.json" = "f57e5555b6fc9bf1e388f6355717299556dbe7b55bf6a9c22baa1ec87d39a355"
