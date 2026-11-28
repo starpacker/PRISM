@@ -193,7 +193,7 @@ def augmented_model_columns(candidates, candidate_count, *, operator_conditioned
     return columns
 
 
-def fit_dynamics(cases, *, refine_contact=False, operator_conditioned=False):
+def fit_dynamics(cases, *, refine_contact=False, operator_conditioned=False, context_is_encoded=False):
     blocks = defaultdict(list)
     for case in cases:
         if case.metadata["track"] != "train":
@@ -203,7 +203,7 @@ def fit_dynamics(cases, *, refine_contact=False, operator_conditioned=False):
                 continue
             width = query.task.protocol.history_frames
             target = controls.encode(query.family, query.target)
-            context = encode_context(query.context, query.candidates)
+            context = query.context if context_is_encoded else encode_context(query.context, query.candidates)
             refine = refine_contact and query.family == "T04"
             horizon = query.task.horizon_frames if refine else 1
             starts = np.arange(0, len(target) - width - horizon + 1, controls.FIT_HOP)
@@ -278,11 +278,12 @@ def observed_inputs(case, query):
 
 
 def physical_forecasts(identities, models, target, context, timings, *, family, model_group, steps,
-                       candidates, operator_conditioned=False, sample_blocks=1):
+                       candidates, operator_conditioned=False, sample_blocks=1, context_is_encoded=False):
     """Free rollouts from the observed histories and seeded innovations only."""
     start_time = time.perf_counter()
     encoded = controls.encode(family, target[..., 0])
-    context = encode_context(context, candidates)
+    if not context_is_encoded:
+        context = encode_context(context, candidates)
     n, width, k = context.shape
     d = encoded.shape[-1]
     history = np.concatenate((np.broadcast_to(encoded[:, None], (n, k, width, d)),
@@ -321,7 +322,8 @@ def physical_forecasts(identities, models, target, context, timings, *, family, 
         yield controls.decode(family, target_paths)[:, None], controls.decode(family, candidate_paths[..., :d])
 
 
-def measure(case, query, models, target, context, timings, *, operator_conditioned=False, sample_blocks=1):
+def measure(case, query, models, target, context, timings, *, operator_conditioned=False, sample_blocks=1,
+            context_is_encoded=False):
     identity = {field: case.metadata[field] for field in extension.KEY_FIELDS}
     rows = [dict(identity, origin=origin, family=query.family, query=query.task.id, kind=query.kind)
             for origin in query.starts]
@@ -335,7 +337,7 @@ def measure(case, query, models, target, context, timings, *, operator_condition
     for target_paths, candidate_paths in physical_forecasts(
         identifiers, models, target, context, timings, family=query.family, model_group=query.model_group,
         steps=query.task.horizon_frames, candidates=query.candidates, operator_conditioned=operator_conditioned,
-        sample_blocks=sample_blocks,
+        sample_blocks=sample_blocks, context_is_encoded=context_is_encoded,
     ):
         tick = time.perf_counter()
         scores = score_ensembles(query.task, query.family, np.concatenate((target_paths, candidate_paths), axis=1), labels)

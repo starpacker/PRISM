@@ -394,3 +394,27 @@ def test_training_sampling_stability_separates_ties_and_uses_held_seed():
     assert result["unique_winner_windows"] == 2
     assert result["same_unique_winner_windows"] == 1
     assert result["held_minus_fixed_sum"] == pytest.approx((0.3 - 0.5) + (1.4 / 3 - 0.5))
+
+
+def test_linear_context_keeps_signed_model_coordinates_without_a_second_encoding():
+    from scripts import v2_benchmark_atlas_context as trial
+
+    task = _task(5, 13)
+    target = np.exp(np.arange(40) / 100)
+    latent = np.cos(np.arange(40)[:, None] / 3)
+    query = trial.QueryTrace(task, "T04", "formation", None, target, (), latent, (), (3, 14))
+    metadata = dict(system="fixture", cluster="cluster", replica=1, track="train")
+    case = trial.Case(metadata, None, (query,))
+
+    encoded, _, _ = trial.fit_dynamics([case], context_is_encoded=True)
+    raw_query = replace(query, context=np.exp(latent))
+    ordinary, _, _ = trial.fit_dynamics([replace(case, queries=(raw_query,))])
+    for key in encoded:
+        np.testing.assert_allclose(encoded[key].transition.coef, ordinary[key].transition.coef, atol=1e-11)
+
+    indices = np.array([0, 11])[:, None] + np.arange(task.protocol.history_frames)
+    _, encoded_scores = trial.measure(case, query, encoded, target[indices, None], latent[indices],
+                                     defaultdict(float), context_is_encoded=True)
+    _, ordinary_scores = trial.measure(case, raw_query, ordinary, target[indices, None], raw_query.context[indices],
+                                       defaultdict(float))
+    np.testing.assert_array_equal(encoded_scores, ordinary_scores)

@@ -121,8 +121,7 @@ def select_routes(reference, observed, task, kind, ranker, fixed, *, expanded=Fa
     return routes, elapsed
 
 
-def replay_case(atlas_root, case, row, layout, config, models, ranker, fixed):
-    started = time.perf_counter()
+def load_prefix(atlas_root, case, row, config):
     pdb, xtc = atlas_root / case["pdb"], atlas_root / case["xtc"]
     if coverage._digest(pdb) != case["pdb_sha256"] or coverage._tag(xtc) != case["xtc_stat"]:
         raise ValueError("saved rollout source changed")
@@ -133,10 +132,18 @@ def replay_case(atlas_root, case, row, layout, config, models, ranker, fixed):
     if stride < 1 or not np.isclose(stride * replica.dt_ns, config["stride_ns"], rtol=0, atol=1e-8):
         raise ValueError("saved rollout source grid changed")
     desc = next(q for q in case["queries"] if q["task"]["id"] == row["query"])
-    task, family, origin = parse_task(desc["task"]), desc["family"], row["origin"]
-    width, steps = task.protocol.history_frames, task.horizon_frames
+    task, origin = parse_task(desc["task"]), row["origin"]
+    width = task.protocol.history_frames
     obs = atlas.build_structure(replica, np.arange(origin - width + 1, origin + 1) * stride)
     reference = replace(obs, xyz_nm=md.load_pdb(str(pdb)).xyz.astype(float))
+    return desc, task, obs, reference, replica, stride
+
+
+def replay_case(atlas_root, case, row, layout, config, models, ranker, fixed):
+    started = time.perf_counter()
+    desc, task, obs, reference, replica, stride = load_prefix(atlas_root, case, row, config)
+    family, origin = desc["family"], row["origin"]
+    width, steps = task.protocol.history_frames, task.horizon_frames
     load_s = time.perf_counter() - started
     routes, timings = select_routes(reference, obs, task, desc["kind"], ranker, fixed,
                                      expanded="expanded_context" in config)
