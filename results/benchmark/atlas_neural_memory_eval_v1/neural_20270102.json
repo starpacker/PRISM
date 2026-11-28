@@ -1,0 +1,37 @@
+{
+  "arms": 4,
+  "code_commit": "8a79b683f683907d32c9f1f784a748a99e49b0d5",
+  "elapsed_s": 48.69745281059295,
+  "failures": [],
+  "max_seeded_frozen_linear_reference_error": 0.0,
+  "parents": {
+    "results/benchmark/atlas_neural_memory_eval_v1/registry.json": "c9d4b19207b06534dfda9f754596a47acdede760eac671f7039c70242b158d56",
+    "results/benchmark/atlas_neural_memory_v1/config.json": "0975cbd0aa3a2e7d5cbb78dbe43dcd41fd725c8e0332e99f010a85b011729157",
+    "results/benchmark/atlas_neural_memory_v1/four_markov_20270102.pt": "585a849a094e488b9b1eec9b5c8578552f991760ffffcb6818131cae774ff73e",
+    "results/benchmark/atlas_neural_memory_v1/four_multi_20270102.pt": "d7d253403ba9ac87cb23a4192afdd181ece9ebc3e2f23b5cd710aa73b48c2dab",
+    "results/benchmark/atlas_neural_memory_v1/four_one_20270102.pt": "ac421d6d220a9ef3d96cd4d01ef4e6e0a96ce9985b0fd4de4462b50c6aeec4ab",
+    "results/benchmark/atlas_neural_memory_v1/seed_20270102.json": "b5363515b279ee4580110d7ad598abec451ea47aa8941f1aed1f551c3938752b",
+    "results/benchmark/atlas_neural_memory_v1/three_multi_20270102.pt": "83711ceb0dfb423c1b1bde5957f43d3dd2cafde8f5441b4c67a41465636e6188",
+    "results/benchmark/atlas_neural_memory_v1/training.json": "9ee7cdbbcf159c56caf277b04043fb1b8bb191720f377b98938cbf0b01f40b54"
+  },
+  "probes_sha256": "51ccc773dd90762c9acd01a92fdfa0e8dcc65cdbc04507bd2bfc416170112ad1",
+  "raw_sha256": "59e3a0d81089dfe0135661b7a86eb2e96cc2e8a43cec2154b40f649ba4365e1c",
+  "rows": 5847,
+  "seed": 20270102,
+  "source_sha256": {
+    "prism/v2/benchmark_scores.py": "ab802a0cdf2ec25fc00443481f7141bd4f733345e8455de3e0588e71f20d62c2",
+    "prism/v2/labels.py": "c6c437af344342a21260d7aff0032f8f4bd492d8a769fc8e6564756072f3bce8",
+    "prism/v2/neural_memory.py": "107fa0abddf35e914d33256f364a5fc2cbecd8e1c911900b0aabf0393973b9ff",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "scripts/v2_benchmark_atlas_context.py": "e07c5cefd689bf767c4203f12b3d00ed95883bae864cc2669ebd465225d897d2",
+    "scripts/v2_evaluate_atlas_neural_memory.py": "8657d05028f0ac47fd3df9b4ee50593f4b932cda126054e6e7396b76c0b2d3b6"
+  },
+  "timings_s": {
+    "four_markov": 7.951613483019173,
+    "four_multi": 8.130263252183795,
+    "four_one": 8.126986761577427,
+    "innovations": 1.3890871442854404,
+    "readout_and_hashes": 13.329451407305896,
+    "three_multi": 8.135931347496808
+  }
+}
