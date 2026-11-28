@@ -78,7 +78,8 @@ def crossfit(atlas_root, registered, config, checkpoint, expected, timings):
         fit_cases = [(case, archive) for case, archive in training if folds[case.metadata["cluster"]] != fold]
         hold = [case for case, _ in training if folds[case.metadata["cluster"]] == fold]
         tick = time.perf_counter()
-        inputs = ((case.metadata, q.kind, q.task, controls.encode(q.family, q.target), frozen["risk_windows"])
+        inputs = (({key: case.metadata[key] for key in trial.extension.KEY_FIELDS}, q.kind, q.task,
+                   controls.encode(q.family, q.target), frozen["risk_windows"])
                   for case, archived in fit_cases for q, frozen in zip(case.queries, archived, strict=True))
         models, fits[str(fold)] = refit(checkpoint["fold_dynamics"][str(fold)], inputs, config["dynamics_ridge"])
         timings[f"fold_{fold}_fit_s"] += time.perf_counter() - tick
