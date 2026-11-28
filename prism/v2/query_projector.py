@@ -120,7 +120,10 @@ def project_query(task: TaskSpec, structure: Structure) -> QueryProjection:
     mapping = replace(mapping, provenance={"task_sha256": task.hash, "binding_sha256": binding,
                                             "atom_indices": atoms, "operand_atom_indices": operands})
     with np.errstate(divide="ignore", invalid="ignore", over="ignore"):
-        values = mapping.project(structure)
+        try:
+            values = mapping.project(structure)
+        except ValueError as exc:
+            raise ValueError(f"invalid or nonfinite observable geometry on the observed frames: {exc}") from exc
     if not np.isfinite(values).all():
         raise ValueError("observable produced nonfinite geometry on the observed frames")
     values.flags.writeable = False
