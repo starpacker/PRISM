@@ -1,0 +1,67 @@
+{
+  "bound": {
+    "site_1_name.json": {
+      "atoms": [
+        231,
+        233,
+        235,
+        242
+      ],
+      "task_sha256": "11420ff41a408e85f5596cdabaf2fa5a02cbb46c7c7a1d26d49b9a22594bf4b4"
+    },
+    "site_1_position.json": {
+      "atoms": [
+        231,
+        233,
+        235,
+        242
+      ],
+      "task_sha256": "82f5ce94ab67a7657031e52547a344f0cd1fecb67ba3343c5b6de0fdbd12f6f9"
+    },
+    "site_2_name.json": {
+      "atoms": [
+        578,
+        580,
+        582,
+        594
+      ],
+      "task_sha256": "7c0fd0c96a69b1deecde4170cf13e9f896603ae5ef6fddc21f2abf62481d88ee"
+    },
+    "site_2_position.json": {
+      "atoms": [
+        578,
+        580,
+        582,
+        594
+      ],
+      "task_sha256": "b4701cabbb8d0f162fb5863afc68760b02812750347c353b78fe2f425822349e"
+    }
+  },
+  "budget": 6,
+  "case": {
+    "cluster": "ATLAS:1ptq_A",
+    "pdb": "1ptq_A/1ptq_A.pdb",
+    "pdb_sha256": "d56a7954c054dde2ed052758fad61d60a40b703c44807ecefff5fd5a576da8c3",
+    "replica": 1,
+    "seq_hash": "d1ae6a9895060bc1c638b4aba424680048b0f6b51f29c483232e5e897390d8c2",
+    "system": "1ptq_A",
+    "track": "extra_unseen_region",
+    "xtc": "1ptq_A/1ptq_A_prod_R1_fit.xtc",
+    "xtc_stat": {
+      "mtime_ns": 1670554300000000000,
+      "size": 37678828
+    }
+  },
+  "code_commit": "2e3814897b6258251631cb2e64e4339fad37df7a",
+  "cohort_sha256": "ce547a50ea7cb097c84b89501ca46539204b58b3847f98a06d0a30c11169be61",
+  "draws": 32,
+  "dt_ns": 0.1,
+  "frames": 21,
+  "isolation": "Read only 21 allowed native frames to build the XTC clip. Child inference processes may open only the static PDB under the source root. Score future angles only after forecasts are committed.",
+  "model_sha256": "591b898ea01bdc3c712619ba82b26b6a06989f7684d21fc74e1482157a5940cd",
+  "origin": 20,
+  "policy_sha256": "5ddeae3ea2bd4d1422041b21677920ba1dd0c0d2a49fdfd17e6c0127eddc6872",
+  "scope": "First pre-registered novel protein/origin, both static target sites and equivalent DSL addresses. CLI interface audit.",
+  "seed": 20270111,
+  "steps": 50
+}

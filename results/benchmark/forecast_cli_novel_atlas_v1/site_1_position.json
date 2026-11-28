@@ -1,0 +1,71 @@
+{
+  "id": "phi_1_position",
+  "observable": {
+    "a": {
+      "op": "center",
+      "select": {
+        "chains": [
+          " "
+        ],
+        "names": [
+          "C"
+        ],
+        "positions": [
+          12
+        ]
+      }
+    },
+    "b": {
+      "op": "center",
+      "select": {
+        "chains": [
+          " "
+        ],
+        "names": [
+          "N"
+        ],
+        "positions": [
+          13
+        ]
+      }
+    },
+    "c": {
+      "op": "center",
+      "select": {
+        "chains": [
+          " "
+        ],
+        "names": [
+          "CA"
+        ],
+        "positions": [
+          13
+        ]
+      }
+    },
+    "d": {
+      "op": "center",
+      "select": {
+        "chains": [
+          " "
+        ],
+        "names": [
+          "C"
+        ],
+        "positions": [
+          13
+        ]
+      }
+    },
+    "op": "torsion"
+  },
+  "prediction": {
+    "horizon_ns": 5,
+    "type": "path",
+    "unit": "rad"
+  },
+  "protocol": {
+    "observed_history_ns": 2,
+    "stride_ns": 0.1
+  }
+}
