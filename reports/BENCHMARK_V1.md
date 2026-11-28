@@ -1,0 +1,30 @@
+# PRISM v2 测评开发版
+
+## 数据与任务
+
+首轮按 [v2 长期推进计划](../docs/superpowers/plans/2026-11-28-prism-v2-roadmap.md) 建立开发基准。统一入口读取已冻结训练和开发组，使用已有任务口径。预留确认集及历史测试的原轨迹未被本次重放打开。同蛋白独立 R2 与未见蛋白开发组分开登记。
+
+| 协议 | 物理时钟和任务 | 合法开发窗 | 对齐归档分数 |
+| --- | --- | ---: | ---: |
+| ATLAS T01 | 0.1 ns 采样，2 ns 前史，5 ns 连续 Cα 距离 | 252 | 1,512 |
+| ATLAS T11 | 0.1 ns 采样，2 ns 前史，5 ns 回转半径首达 | 496（36 事件） | 1,984 |
+| mdCATH T01 | 1 ns 采样，16 ns 可见前史，10 ns 连续 Cα 距离 | 108 | 648 |
+| mdCATH T11 | 1 ns 采样，16 ns 可见前史，10 ns 回转半径首达 | 564（58 事件） | 2,256 |
+
+同窗重训目标量历史 VAR 和重放持久性对照，归档可配对的 6,400 条逐窗分数最大绝对差为 1.39×10⁻¹⁶。mdCATH T11 统一用第一个空上下文对应的随机流，只记一个科学目标，另生成了 564 条持久性开发分数。归档没有完整连续样本路径，核验对象是逐窗分数。ATLAS 来源属性为此次读取得到的文件身份，mdCATH 读取前校验了已有来源记录。结果保存了冻结协议、来源属性与源码指纹、逐窗分数、候选及风险分母和实测时间。[协议](../results/benchmark/replay_v1.config.json) · [逐窗结果](../results/benchmark/replay_v1.json)
+
+开发版另登记了 ATLAS **T02 主链 φ/ψ 路径**和 **T04 接触形成与断裂**。首次覆盖核验使用 6 个训练蛋白、同蛋白 6 条 R2 和 51 个未见开发蛋白。在 51 个未见开发蛋白上，T02 有 2,856 个完整窗，T04 有 2,297 个风险窗和 999 个查询事件，按轨迹内非重叠起点去重后有 576 个事件起点。首次训练与同蛋白 R2 的蛋白覆盖仅 6 个，按冻结事件覆盖规则留待扩样。新任务的指标、风险起点和驻留规则在读取轨迹前冻结。[任务与窗口](../results/benchmark/task_coverage_atlas_t02_t04_config.json) · [标签与覆盖](../results/benchmark/task_coverage_atlas_t02_t04_raw.json)
+
+扩样从 canonical 训练折按静态规则增加 24 个序列簇的 R1/R2，沿用上述任务和评分，未见开发组维持 51 个序列簇。T02 的训练、独立 R2 与未见开发组分别有 **1,680、1,680、2,856** 个完整窗。T04 分别有 **1,320、1,323、2,297** 个风险窗及 **364、372、576** 个去重正事件起点。形成与断裂两个方向在三组均达到冻结的覆盖门槛。原轨迹实际读入 48 条新 replica，63 条旧记录通过窗口身份校验后复用。[扩样协议](../results/benchmark/task_coverage_atlas_t02_t04_v2_config.json) · [逐窗覆盖](../results/benchmark/task_coverage_atlas_t02_t04_v2_raw.json)
+
+FastFolding 的 12 个蛋白名、26 个编号目录实读 1,040 个快照，覆盖每目录五段八帧抽样。原始快照的物理时钟与母轨迹尚未核实。2JOF 的派生 XTC 有 8,363 帧，但全程时间和步号相同，编号索引有 77 处非相邻跳变。独立赋速的两个 CLN025 开发分支各有可核实的 20 ns 时钟，共享一个起始构象。它们提供两条 16 ns 开发窗，展开 0/2，折叠方向无合格起点。本地原始 FastFolding 的折叠事件数量保留未知。[FastFolding 审计](../results/benchmark/fastfolding_readiness.json)
+
+## 复现入口
+
+```bash
+OPENBLAS_NUM_THREADS=1 python -m scripts.v2_replay_benchmark --out results/benchmark/replay_v1_repeat.json
+python -m scripts.v2_audit_fastfolding --help
+python -m scripts.v2_benchmark_task_coverage --help
+```
+
+复现入口要求新的输出文件名。原始轨迹采用本地路径只读访问。基准验收覆盖窗与事件定义、预测前缀与标签隔离、已有目标历史和持久性对照的逐窗计分。新模型的优化与独立确认需使用各自冻结的训练协议、模型和评分记录。
