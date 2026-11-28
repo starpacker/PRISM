@@ -1,0 +1,1625 @@
+{
+  "code": {
+    "commit": "6880a79db2de2f1f5bb8aa62fdcddad693f7c0f4",
+    "dirty": true,
+    "dirty_paths": [
+      "prism/v2/coverage.py",
+      "prism/v2/feedback.py",
+      "prism/v2/inventory.py",
+      "prism/v2/multistep_memory.py",
+      "prism/v2/oracle.py",
+      "prism/v2/registry.py",
+      "prism/v2/synthetic.py",
+      "reports/FRAMEWORK_AND_RESULTS_BRIEF.md",
+      "reports/V2_EVIDENCE_STATUS.md",
+      "reports/V2_P0_AUDIT.md",
+      "reports/V2_P1_ORACLE.md",
+      "reports/V2_P1_TASK_SWITCH.md",
+      "reports/V2_P2_ATLAS_PILOT.md",
+      "reports/V2_P2_ATLAS_T11_DEV.md",
+      "reports/V2_P2_ATLAS_T11_EXPANDED_DEV.md",
+      "reports/V2_P2_ATLAS_T11_FEEDBACK.md",
+      "reports/V2_P3_COHORT_SCALE.md",
+      "reports/V2_P3_EVENT_SELECTABILITY.md",
+      "reports/V2_P3_MDCATH_POINTER.md",
+      "reports/V2_P4_MDCATH_COARSE.md",
+      "results/benchmark/atlas_controls_t02_t04_v1_config.json",
+      "results/benchmark/memory_mdcath_t11_development_v1.config.json",
+      "results/benchmark/multistep_development_v1.config.json",
+      "results/benchmark/multistep_development_v1.json",
+      "results/v2/p0/",
+      "results/v2/p0_audit.log",
+      "results/v2/p1/",
+      "results/v2/p2/atlas_t01_dev_one_step_raw.json",
+      "results/v2/p2/atlas_t01_dev_one_step_summary.json",
+      "results/v2/p2/atlas_t01_pilot_summary.json",
+      "results/v2/p2/atlas_t11_dev_attempt1_coverage.json",
+      "results/v2/p2/atlas_t11_dev_attempt1_failure.json",
+      "results/v2/p2/atlas_t11_dev_raw.json",
+      "results/v2/p2/atlas_t11_dev_summary.json",
+      "results/v2/p2/atlas_t11_expanded_dev_replay_summary.json",
+      "results/v2/p2/atlas_t11_expanded_feedback_config.json",
+      "results/v2/p2/atlas_t11_expanded_feedback_raw.json",
+      "results/v2/p2/atlas_t11_expanded_feedback_summary.json",
+      "results/v2/p3/mdcath_cohort_scale_analysis.json",
+      "results/v2/p3/mdcath_cohort_scale_failure.json",
+      "results/v2/p3/mdcath_cohort_scale_raw.json",
+      "results/v2/p3/mdcath_cohort_scale_selectability.json",
+      "results/v2/p3/mdcath_event_selectability_analysis.json",
+      "results/v2/p3/mdcath_event_selectability_config_v1.json",
+      "results/v2/p3/mdcath_event_selectability_coverage_v1.json",
+      "results/v2/p3/mdcath_pointer_dev_analysis.json",
+      "results/v2/p3/mdcath_pointer_dev_attribution.json",
+      "results/v2/p3/mdcath_pointer_dev_config.json",
+      "results/v2/p3/mdcath_pointer_dev_contrasts.json",
+      "results/v2/p3/mdcath_pointer_dev_diagnostics.json",
+      "results/v2/p3/mdcath_pointer_dev_raw.json",
+      "results/v2/p3/synthetic_fixed_library.config.json",
+      "results/v2/p3/synthetic_fixed_library.raw.json",
+      "results/v2/p4/synthetic_frontier_config.json",
+      "results/v2/p4/synthetic_frontier_raw.json",
+      "scripts/v2_benchmark_atlas_controls.py",
+      "scripts/v2_benchmark_multistep.py",
+      "scripts/v2_mdcath_parallel.py",
+      "scripts/v2_p0_audit.py",
+      "scripts/v2_p1_task_switch.py",
+      "scripts/v2_p2_acceptance.py",
+      "scripts/v2_p2_atlas.py",
+      "scripts/v2_p2_atlas_dev_one_step.py",
+      "scripts/v2_p2_atlas_summary.py",
+      "scripts/v2_p2_atlas_t11_coverage.py",
+      "scripts/v2_p2_atlas_t11_dev.py",
+      "scripts/v2_p2_atlas_t11_feedback.py",
+      "scripts/v2_p2_atlas_t11_replay.py",
+      "scripts/v2_p3_cohort_scale.py",
+      "scripts/v2_p3_cohort_scale_analysis.py",
+      "scripts/v2_p3_cohort_scale_selectability.py",
+      "scripts/v2_p3_event_selectability.py",
+      "scripts/v2_p3_event_selectability_analysis.py",
+      "scripts/v2_p3_mdcath_pointer.py",
+      "scripts/v2_p3_mdcath_pointer_analysis.py",
+      "scripts/v2_p3_mdcath_pointer_attribution.py",
+      "scripts/v2_p3_mdcath_pointer_contrasts.py",
+      "scripts/v2_p3_mdcath_pointer_diagnostics.py",
+      "scripts/v2_p3_synthetic_proposer.py",
+      "scripts/v2_p4_mdcath_pilot.py",
+      "scripts/v2_p4_synthetic_frontier.py",
+      "scripts/v2_synthetic_oracle.py",
+      "tests/test_v2_atlas_pilot.py",
+      "tests/test_v2_atlas_t11_dev.py",
+      "tests/test_v2_benchmark_atlas_controls.py",
+      "tests/test_v2_dynamics.py",
+      "tests/test_v2_feedback.py",
+      "tests/test_v2_inventory.py",
+      "tests/test_v2_labels.py",
+      "tests/test_v2_mdcath_resume.py",
+      "tests/test_v2_multistep_memory.py",
+      "tests/test_v2_operators.py",
+      "tests/test_v2_oracle.py",
+      "tests/test_v2_p3_cohort_scale.py",
+      "tests/test_v2_p3_event_selectability.py",
+      "tests/test_v2_p3_pointer.py",
+      "tests/test_v2_synthetic.py",
+      "tests/test_v2_taskspec.py"
+    ],
+    "source_hash": "24e0aff6dc2515a7b66c6c4f560aba2373b03f28217151b8af2d662e83ef2535"
+  },
+  "protocols": {
+    "atlas-t01-p2": {
+      "id": "atlas-t01-p2",
+      "dataset": "ATLAS",
+      "task_family": "T01",
+      "stride_ns": 0.1,
+      "observed_history_ns": 2,
+      "retained_history_frames": [
+        21
+      ],
+      "prediction_ns": 5,
+      "horizon_frames": 50,
+      "rollout_samples": 64,
+      "seeds": [
+        20261127,
+        20261128,
+        20261129
+      ],
+      "ridge": 0.0001,
+      "training_window_step_frames": 1,
+      "window_grid": {
+        "first_end_frame": 20,
+        "spacing_frames": 71
+      },
+      "observable": {
+        "operator": "ca_distance",
+        "unit": "nm",
+        "target_pair_fractions": [
+          [
+            [
+              1,
+              5
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ]
+        ],
+        "position_rule": "floor((n_CA - 1) * fraction), in topology C-alpha order"
+      },
+      "metric": {
+        "name": "crps",
+        "lead_count": 50,
+        "semantics": "empirical CRPS (nm), average over 50 future times; paired by protein"
+      },
+      "controls": [
+        "persistence",
+        "target_only_var",
+        "fixed_single",
+        "random_single",
+        "fixed_shared",
+        "random_shared"
+      ],
+      "tracks": {
+        "train": {
+          "status": "training",
+          "replicas": [
+            {
+              "system": "1a62_A",
+              "cluster": "ATLAS:1a62_A",
+              "n_residues": 130,
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1ail_A",
+              "cluster": "ATLAS:1ail_A",
+              "n_residues": 73,
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1b2s_E",
+              "cluster": "ATLAS:1b2s_E",
+              "n_residues": 90,
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1bxy_A",
+              "cluster": "ATLAS:1bxy_A",
+              "n_residues": 60,
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1by2_A",
+              "cluster": "ATLAS:1by2_A",
+              "n_residues": 119,
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1ctf_A",
+              "cluster": "ATLAS:1ctf_A",
+              "n_residues": 74,
+              "replica": 1,
+              "temperature_k": 300
+            }
+          ]
+        },
+        "validation_seen": {
+          "status": "development",
+          "replicas": [
+            {
+              "system": "1a62_A",
+              "cluster": "ATLAS:1a62_A",
+              "n_residues": 130,
+              "replica": 2,
+              "temperature_k": 300
+            },
+            {
+              "system": "1ail_A",
+              "cluster": "ATLAS:1ail_A",
+              "n_residues": 73,
+              "replica": 2,
+              "temperature_k": 300
+            },
+            {
+              "system": "1b2s_E",
+              "cluster": "ATLAS:1b2s_E",
+              "n_residues": 90,
+              "replica": 2,
+              "temperature_k": 300
+            },
+            {
+              "system": "1bxy_A",
+              "cluster": "ATLAS:1bxy_A",
+              "n_residues": 60,
+              "replica": 2,
+              "temperature_k": 300
+            },
+            {
+              "system": "1by2_A",
+              "cluster": "ATLAS:1by2_A",
+              "n_residues": 119,
+              "replica": 2,
+              "temperature_k": 300
+            },
+            {
+              "system": "1ctf_A",
+              "cluster": "ATLAS:1ctf_A",
+              "n_residues": 74,
+              "replica": 2,
+              "temperature_k": 300
+            }
+          ]
+        },
+        "validation_unseen": {
+          "status": "development",
+          "replicas": [
+            {
+              "system": "1bgf_A",
+              "cluster": "ATLAS:1bgf_A",
+              "n_residues": 124,
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1dk8_A",
+              "cluster": "ATLAS:1dk8_A",
+              "n_residues": 147,
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1h02_B",
+              "cluster": "ATLAS:1h02_B",
+              "n_residues": 70,
+              "replica": 1,
+              "temperature_k": 300
+            }
+          ]
+        },
+        "test_seen": {
+          "status": "historical_test",
+          "replicas": [
+            {
+              "system": "1a62_A",
+              "cluster": "ATLAS:1a62_A",
+              "n_residues": 130,
+              "replica": 3,
+              "temperature_k": 300
+            },
+            {
+              "system": "1ail_A",
+              "cluster": "ATLAS:1ail_A",
+              "n_residues": 73,
+              "replica": 3,
+              "temperature_k": 300
+            },
+            {
+              "system": "1b2s_E",
+              "cluster": "ATLAS:1b2s_E",
+              "n_residues": 90,
+              "replica": 3,
+              "temperature_k": 300
+            },
+            {
+              "system": "1bxy_A",
+              "cluster": "ATLAS:1bxy_A",
+              "n_residues": 60,
+              "replica": 3,
+              "temperature_k": 300
+            },
+            {
+              "system": "1by2_A",
+              "cluster": "ATLAS:1by2_A",
+              "n_residues": 119,
+              "replica": 3,
+              "temperature_k": 300
+            },
+            {
+              "system": "1ctf_A",
+              "cluster": "ATLAS:1ctf_A",
+              "n_residues": 74,
+              "replica": 3,
+              "temperature_k": 300
+            }
+          ]
+        },
+        "test_unseen": {
+          "status": "historical_test",
+          "replicas": [
+            {
+              "system": "1c52_A",
+              "cluster": "ATLAS:1c52_A",
+              "n_residues": 131,
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1c52_A",
+              "cluster": "ATLAS:1c52_A",
+              "n_residues": 131,
+              "replica": 2,
+              "temperature_k": 300
+            },
+            {
+              "system": "1c52_A",
+              "cluster": "ATLAS:1c52_A",
+              "n_residues": 131,
+              "replica": 3,
+              "temperature_k": 300
+            },
+            {
+              "system": "1cpq_A",
+              "cluster": "ATLAS:1cpq_A",
+              "n_residues": 129,
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1cpq_A",
+              "cluster": "ATLAS:1cpq_A",
+              "n_residues": 129,
+              "replica": 2,
+              "temperature_k": 300
+            },
+            {
+              "system": "1cpq_A",
+              "cluster": "ATLAS:1cpq_A",
+              "n_residues": 129,
+              "replica": 3,
+              "temperature_k": 300
+            },
+            {
+              "system": "1huf_A",
+              "cluster": "ATLAS:1huf_A",
+              "n_residues": 140,
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1huf_A",
+              "cluster": "ATLAS:1huf_A",
+              "n_residues": 140,
+              "replica": 2,
+              "temperature_k": 300
+            },
+            {
+              "system": "1huf_A",
+              "cluster": "ATLAS:1huf_A",
+              "n_residues": 140,
+              "replica": 3,
+              "temperature_k": 300
+            },
+            {
+              "system": "1lri_A",
+              "cluster": "ATLAS:1lri_A",
+              "n_residues": 98,
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1lri_A",
+              "cluster": "ATLAS:1lri_A",
+              "n_residues": 98,
+              "replica": 2,
+              "temperature_k": 300
+            },
+            {
+              "system": "1lri_A",
+              "cluster": "ATLAS:1lri_A",
+              "n_residues": 98,
+              "replica": 3,
+              "temperature_k": 300
+            },
+            {
+              "system": "1lsl_A",
+              "cluster": "ATLAS:1lsl_A",
+              "n_residues": 113,
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1lsl_A",
+              "cluster": "ATLAS:1lsl_A",
+              "n_residues": 113,
+              "replica": 2,
+              "temperature_k": 300
+            },
+            {
+              "system": "1lsl_A",
+              "cluster": "ATLAS:1lsl_A",
+              "n_residues": 113,
+              "replica": 3,
+              "temperature_k": 300
+            },
+            {
+              "system": "1n8u_A",
+              "cluster": "ATLAS:1n8u_A",
+              "n_residues": 112,
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1n8u_A",
+              "cluster": "ATLAS:1n8u_A",
+              "n_residues": 112,
+              "replica": 2,
+              "temperature_k": 300
+            },
+            {
+              "system": "1n8u_A",
+              "cluster": "ATLAS:1n8u_A",
+              "n_residues": 112,
+              "replica": 3,
+              "temperature_k": 300
+            }
+          ]
+        }
+      },
+      "raw_path": "results/v2/p2/atlas_t01_pilot_raw.json",
+      "sources": {
+        "data/splits/global_canonical.json": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+        "results/v2/p2/atlas_t01_pilot_config.json": "228575234c6ba05634082515a47d7b06a3ca2c95401a9a8ca5bf65d574c801b2",
+        "results/v2/p2/atlas_t01_pilot_raw.json": "baa704669f5f723fee713805ef281d0f6d3436460aa9cbaa31b610680b6fcdab"
+      }
+    },
+    "atlas-t11-expanded-dev": {
+      "id": "atlas-t11-expanded-dev",
+      "dataset": "ATLAS",
+      "task_family": "T11",
+      "stride_ns": 0.1,
+      "observed_history_ns": 2,
+      "retained_history_frames": [
+        21
+      ],
+      "prediction_ns": 5,
+      "horizon_frames": 50,
+      "rollout_samples": 64,
+      "seeds": [
+        20261127,
+        20261128,
+        20261129
+      ],
+      "ridge": 0.0001,
+      "training_window_step_frames": 1,
+      "window_grid": {
+        "first_end_frame": 20,
+        "spacing_frames": 71
+      },
+      "observable": {
+        "operator": "gyration",
+        "unit": "nm",
+        "mass_weighted": true
+      },
+      "event": {
+        "training_scale_nm": 0.3135522476887498,
+        "direction": "above",
+        "dwell_frames": 2,
+        "dwell_ns": 0.2,
+        "query_count": 1,
+        "threshold_rule": "training_scale_nm * n_CA ** (1 / 3)",
+        "initial_risk_set": "initial last observed Rg <= threshold",
+        "censoring": "administrative after the complete future window"
+      },
+      "metric": {
+        "name": "onset_brier",
+        "lead_count": 49,
+        "semantics": "mean time-dependent Brier score for cumulative event probability on leads 1 through 49 (last identifiable onset); aggregate seeds/windows within protein then equal-weight proteins separately by track"
+      },
+      "tracks": {
+        "train": {
+          "status": "training",
+          "replicas": [
+            {
+              "system": "1a62_A",
+              "cluster": "ATLAS:1a62_A",
+              "n_residues": 130,
+              "seq_hash": "0df3e4f4d4b698b4bd0a36850c5e2a3597670b6fb3e3d26b0a87e151abda9a7d",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1ail_A",
+              "cluster": "ATLAS:1ail_A",
+              "n_residues": 73,
+              "seq_hash": "151429e00d80012dea492086244fde3a18877175d07a12dc0b3ce913f18d89f5",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1b2s_E",
+              "cluster": "ATLAS:1b2s_E",
+              "n_residues": 90,
+              "seq_hash": "a014502804fd3538eb83e2984404e8dae6739cf05a2e774e1427b255076ced93",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1bxy_A",
+              "cluster": "ATLAS:1bxy_A",
+              "n_residues": 60,
+              "seq_hash": "d8cbedf3ef2adc843d9e0f7c0c161efe24d6094a99ad9fa316383f7eebded20d",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1by2_A",
+              "cluster": "ATLAS:1by2_A",
+              "n_residues": 119,
+              "seq_hash": "3a964ff8df32950f3e9f55d4e9a037eb87fb092a1fcb8059644c15a83ead0a9a",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1ctf_A",
+              "cluster": "ATLAS:1ctf_A",
+              "n_residues": 74,
+              "seq_hash": "068338b1883385d54fba253debf64270d25d45e2802add7af2c1430f95203dcb",
+              "replica": 1,
+              "temperature_k": 300
+            }
+          ]
+        },
+        "validation_unseen": {
+          "status": "development",
+          "replicas": [
+            {
+              "system": "3mwz_A",
+              "cluster": "ATLAS:3mwz_A",
+              "n_residues": 115,
+              "seq_hash": "682d3c3b1ea6f14a8aae20fa320707ba8f25c1b5381d8ae6010d094b4285d70e",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "2jdd_A",
+              "cluster": "ATLAS:2jdd_A",
+              "n_residues": 146,
+              "seq_hash": "9dc9600b0286f12ef82588fba88fa2283e32603ae4583b14fce30f26dd5f1918",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1pch_A",
+              "cluster": "ATLAS:1pch_A",
+              "n_residues": 88,
+              "seq_hash": "7c0e8b8a33a841bfb7d2633522d0cc9369c7ab731aa33252aa097adad7ff81c1",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "2pag_A",
+              "cluster": "ATLAS:2pag_A",
+              "n_residues": 135,
+              "seq_hash": "93372dd8deff4d9dbeb8445c03ce601524b2f7ae6877590c0afb8bd5fe02fbcf",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "4eo1_A",
+              "cluster": "ATLAS:4eo1_A",
+              "n_residues": 70,
+              "seq_hash": "d3d4b4121a43fd4997c4aeeb9882378342b8044f1551aa314b8061186fe55551",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "7ead_A",
+              "cluster": "ATLAS:7ead_A",
+              "n_residues": 135,
+              "seq_hash": "8afaeb3dce617fd9602039aae5dd5761e595e7ee613eaa698278751a11b746e1",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "4oe9_B",
+              "cluster": "ATLAS:4oe9_B",
+              "n_residues": 121,
+              "seq_hash": "ad6311665da12994a6e5e623a6bed93fb9263c17bc14880f2314e7cd0f61eb9e",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "5yrv_I",
+              "cluster": "ATLAS:5yrv_I",
+              "n_residues": 137,
+              "seq_hash": "4c06652e8aa5581bb74d5eed0fce7f4f12b079eee52733e52ffcc7c5ea9d83fb",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "2x5g_A",
+              "cluster": "ATLAS:2x5g_A",
+              "n_residues": 96,
+              "seq_hash": "23c954af27cb6ee1d0038093f98759cb0217561aaf19a38a97a66035b2182226",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "2vac_A",
+              "cluster": "ATLAS:2vac_A",
+              "n_residues": 134,
+              "seq_hash": "2619388a582881d32ce988e2a1fdc357214fbde5072bef47d22372c2598179d1",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "3ov5_A",
+              "cluster": "ATLAS:3ov5_A",
+              "n_residues": 85,
+              "seq_hash": "32bd5d50f0fb797af825907ea24cf0746495fd5e6aa71592d09c93b0c9b0e34d",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "5b3p_A",
+              "cluster": "ATLAS:5b3p_A",
+              "n_residues": 134,
+              "seq_hash": "3d70a7768f68250921bd44b5c56aa683be9a2fe135643bf26c9df40aa20910b3",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "3ofg_B",
+              "cluster": "ATLAS:3ofg_B",
+              "n_residues": 95,
+              "seq_hash": "7e1ff71ccbad3e491992fe14b7089f41b5ab02b566a7db8d0270e5c56c443c5a",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1rlk_A",
+              "cluster": "ATLAS:1rlk_A",
+              "n_residues": 117,
+              "seq_hash": "9a5c5ce708b47aef475baee6364e851c8b0ffe22e8ac686501d7009eae818b5b",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "6dlm_A",
+              "cluster": "ATLAS:6dlm_A",
+              "n_residues": 75,
+              "seq_hash": "2a160c6e816a89ca9b7dc0ab5f491db11080b10560994c473098a2aa56cf11fe",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "6odd_B",
+              "cluster": "ATLAS:6odd_B",
+              "n_residues": 74,
+              "seq_hash": "82a6152b43250d28a5f67ebcceb9711378171d1874a3f771a1e37b4139628595",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "2y39_A",
+              "cluster": "ATLAS:2y39_A",
+              "n_residues": 118,
+              "seq_hash": "2cde063379d018026fa1c9297d753936d89e8566cfbbb72df27f2eee957d8399",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "2pw8_I",
+              "cluster": "ATLAS:2pw8_I",
+              "n_residues": 65,
+              "seq_hash": "d344c4805111b9974d0ad6df8bc36e540824b5d51b2d4e5c3b879b16829ce1e5",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1krn_A",
+              "cluster": "ATLAS:1krn_A",
+              "n_residues": 88,
+              "seq_hash": "8e5835dbfd4013b10ce32c6986bab26f41c04a2261393c6728545c119e51bab1",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "6jpt_A",
+              "cluster": "ATLAS:6jpt_A",
+              "n_residues": 122,
+              "seq_hash": "79d2463c8acf45633d510db5e7e97e62956456a45077c80daec252c1dd5b3e37",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "4a56_A",
+              "cluster": "ATLAS:4a56_A",
+              "n_residues": 93,
+              "seq_hash": "0b812c25764a2b70eedb2f7880cbff1553a906d2e53c955b4f970f2ff4ed8b63",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "3jtz_A",
+              "cluster": "ATLAS:3jtz_A",
+              "n_residues": 88,
+              "seq_hash": "3e179c8f17df006dab9610d86d3de513b29e33cf4b3676a06685ddaf57c30f21",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "2p9x_D",
+              "cluster": "ATLAS:2p9x_D",
+              "n_residues": 99,
+              "seq_hash": "76c2db5f68eac07e71a042961cbd5c13c860b7c20557ba07f05402e79664b7db",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1o4k_A",
+              "cluster": "ATLAS:1o4k_A",
+              "n_residues": 108,
+              "seq_hash": "7a866a7768809ddc39b70c7063a2654d8b56d50e68137225550fa63ce82c72a5",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "3fp5_A",
+              "cluster": "ATLAS:3fp5_A",
+              "n_residues": 106,
+              "seq_hash": "e7beb9c0851e4b2676c8ac4b802c4dd5a932f435be89d408aac730ba22f17e8a",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "3txs_C",
+              "cluster": "ATLAS:3txs_C",
+              "n_residues": 94,
+              "seq_hash": "aaf6374b08326d6cc53a4729460234b59e12a272323bd77650aebd23366a61ff",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1qdd_A",
+              "cluster": "ATLAS:1qdd_A",
+              "n_residues": 144,
+              "seq_hash": "cf1cd888faeb25ea7bb6aa587f42b64af2d2c8208ff6fdb824c06250afce3ebd",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "5wfy_A",
+              "cluster": "ATLAS:5wfy_A",
+              "n_residues": 136,
+              "seq_hash": "bd410ba265c65c23832017640aa5c29c98ba6f5b44da083e7b299b9d14b1be71",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "2wcu_A",
+              "cluster": "ATLAS:2wcu_A",
+              "n_residues": 149,
+              "seq_hash": "6cc83ffd9bf14c7926e257716052c903fd8b166caaf74eda7f46dc8915b44a42",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1vcc_A",
+              "cluster": "ATLAS:1vcc_A",
+              "n_residues": 77,
+              "seq_hash": "be5657ba37aa6997b1168f4078028027acabbd12f8f371cc016b8d7b1203447b",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "4wlr_B",
+              "cluster": "ATLAS:4wlr_B",
+              "n_residues": 102,
+              "seq_hash": "812ce5048ee6f6f08f1c367a35e56654e354c9f220f09363677781bdea83f70f",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "5bnh_A",
+              "cluster": "ATLAS:5bnh_A",
+              "n_residues": 123,
+              "seq_hash": "8675b7e7d8bac3aa92a0576211efcfb7ae9fcdb73396ebad92158d908d507570",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "2vm5_A",
+              "cluster": "ATLAS:2vm5_A",
+              "n_residues": 106,
+              "seq_hash": "b02f0f55bea6e5ee42a840c821126c8defab562cae044779a0e873fda277c7d4",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "6anz_A",
+              "cluster": "ATLAS:6anz_A",
+              "n_residues": 146,
+              "seq_hash": "38ea6f5df1a9911abc544111f8e93f4447c849b5de9f9ade5c277ff30647d856",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "3rjs_A",
+              "cluster": "ATLAS:3rjs_A",
+              "n_residues": 89,
+              "seq_hash": "10380612462d0f58835ad69f2a387738331d2b09ef0039c5061464bb8a38687e",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "3luu_A",
+              "cluster": "ATLAS:3luu_A",
+              "n_residues": 101,
+              "seq_hash": "dd9b65175015b2e0e9681d2fb79f0ab27afe7db386a46d915c2cdcb6269f0244",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1yoc_B",
+              "cluster": "ATLAS:1yoc_B",
+              "n_residues": 147,
+              "seq_hash": "751e09d474a0c36f124cc5038ff34224ea7ef660ceff0a2046005a69b294e35d",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "3d7a_B",
+              "cluster": "ATLAS:3d7a_B",
+              "n_residues": 138,
+              "seq_hash": "25ddc9aa559bc0456ac5c56b82d44b35b9b93b3506afe77a3205de627fe4db8c",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "4q0y_A",
+              "cluster": "ATLAS:4q0y_A",
+              "n_residues": 134,
+              "seq_hash": "40feb7c23a2125c794c82cf918836df2d9fe5d841fb985a154db8d07364782eb",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1ve0_A",
+              "cluster": "ATLAS:1ve0_A",
+              "n_residues": 134,
+              "seq_hash": "e3cd974b666ae4d4130196f17e8fa0989f296d9dca48d53e2f90555931b63262",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "3pkz_A",
+              "cluster": "ATLAS:3pkz_A",
+              "n_residues": 124,
+              "seq_hash": "4348858dbb971a505754069ebddc22b60b434742563b1a4512d3679111eabb5c",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1wna_A",
+              "cluster": "ATLAS:1wna_A",
+              "n_residues": 131,
+              "seq_hash": "b96e8d15a545294319ec1c7a7cc6d2edbe7c50f4b0bb9917a12679b98ace5d89",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1sei_A",
+              "cluster": "ATLAS:1sei_A",
+              "n_residues": 130,
+              "seq_hash": "676109c43503455546637191c065628510de7c50f88b08faf87a430968ad2243",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "3nuf_A",
+              "cluster": "ATLAS:3nuf_A",
+              "n_residues": 119,
+              "seq_hash": "c8e3091ef77fa6c06635e49282fcaaf0feb12596dc6120724b129cd2e52232c8",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "3fyb_A",
+              "cluster": "ATLAS:3fyb_A",
+              "n_residues": 104,
+              "seq_hash": "817b1528fec364565627b4691652f3d3939bb2e3c4a50dbb642a80fad446623d",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "1wq6_A",
+              "cluster": "ATLAS:1wq6_A",
+              "n_residues": 72,
+              "seq_hash": "fd3f0b207f8daf146f5432a370a412eb7ebf318fd6f95223446e62d4ae7bd1c3",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "3ajf_A",
+              "cluster": "ATLAS:3ajf_A",
+              "n_residues": 94,
+              "seq_hash": "7f0cb74d546f41c0ff5cdbb2fbc64322cdc65700a7cb3d62fe6329e6e29014ed",
+              "replica": 1,
+              "temperature_k": 300
+            },
+            {
+              "system": "7fd1_A",
+              "cluster": "ATLAS:7fd1_A",
+              "n_residues": 106,
+              "seq_hash": "b26a5c032edcef6ffa4961daf185cad8d1950a02d0f7497dcfc44b2fda346ced",
+              "replica": 1,
+              "temperature_k": 300
+            }
+          ]
+        }
+      },
+      "controls": [
+        "target_history",
+        "fixed_same_dimension_single",
+        "random_same_dimension_single",
+        "cross_task_joint",
+        "persistence",
+        "train_only_event_climatology"
+      ],
+      "coverage": {
+        "validation_unseen": {
+          "at_risk": 496,
+          "event_systems": 10,
+          "events": 36,
+          "risk_systems": 40,
+          "systems": 48,
+          "windows": 672
+        }
+      },
+      "raw_path": "results/v2/p2/atlas_t11_expanded_dev_replay_raw.json",
+      "sources": {
+        "data/splits/global_canonical.json": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+        "results/v2/p2/atlas_t11_dev_config.json": "f5bf11033b6e19dd945d9efefb144e07e847d748241c62a01e28205702a4ae55",
+        "results/v2/p2/atlas_t11_dev_coverage.json": "b40339a5a2415cb2d18bcc9ea0be191cbef83522d938965bfc96b9c91b25be89",
+        "results/v2/p2/atlas_t11_expanded_dev_config.json": "cb7ad69401c4275638f82b31e9773d3d2053fe5be6755eaa9c1e896c1d741a74",
+        "results/v2/p2/atlas_t11_expanded_dev_coverage.json": "d1f35a18bb9c23d4a0c550bb32a09d4127226aac6ed5b8713e8e4a3f3fb451d6",
+        "results/v2/p2/atlas_t11_expanded_dev_replay_config.json": "e1e270ea7a00e212e83a6f934a57b961ba57826aea6b0f4da7201c048bddf1c5",
+        "results/v2/p2/atlas_t11_expanded_dev_replay_raw.json": "cd7070ef616fb034a7a8507a07eb4f126441951b564cbdc76c420b138bc97e46"
+      }
+    },
+    "mdcath-t01-p4": {
+      "id": "mdcath-t01-p4",
+      "dataset": "mdCATH",
+      "task_family": "T01",
+      "stride_ns": 1,
+      "observed_history_ns": 16,
+      "retained_history_frames": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "prediction_ns": 10,
+      "horizon_frames": 10,
+      "rollout_samples": 32,
+      "seeds": [
+        20261127
+      ],
+      "ridge": 0.0001,
+      "training_window_step_frames": 1,
+      "window_grid": {
+        "first_end_frame": 16,
+        "spacing_frames": 27,
+        "source_frames": 251
+      },
+      "observable": {
+        "operator": "ca_distance",
+        "unit": "nm",
+        "target_pair_fractions": [
+          [
+            [
+              1,
+              5
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ]
+        ],
+        "position_rule": "floor((n_CA - 1) * fraction), in topology C-alpha order"
+      },
+      "metric": {
+        "name": "crps",
+        "lead_count": 10,
+        "semantics": "protein-macro empirical CRPS in nm over the same windows and physical leads"
+      },
+      "controls": [
+        "persistence",
+        "target",
+        "fixed",
+        "random"
+      ],
+      "tracks": {
+        "train": {
+          "status": "training",
+          "replicas": [
+            {
+              "system": "3safA02",
+              "cluster": "mdCATH:3safA02",
+              "n_residues": 100,
+              "seq_hash": "2371be6ce36ca78abe5661af03e15f868fc115a3c3b41b3eac1cb4a0d544b6c3",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3safA02.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3safA02.h5",
+                "size": 509512004,
+                "mtime_ns": 1786592657962130973
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "4m00A03",
+              "cluster": "mdCATH:4m00A03",
+              "n_residues": 86,
+              "seq_hash": "575d1b1aad3b1eed235e8921ca22195b066e45dc569370394870e330d65f7761",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_4m00A03.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_4m00A03.h5",
+                "size": 408341460,
+                "mtime_ns": 1786684136502020261
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "1adnA00",
+              "cluster": "mdCATH:1adnA00",
+              "n_residues": 92,
+              "seq_hash": "ec672097d8adf50c544f808e6f472e1e67af4a95a05976e66b1e9ed9fc1c95e3",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_1adnA00.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_1adnA00.h5",
+                "size": 433485999,
+                "mtime_ns": 1786664864273665383
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "3jc2200",
+              "cluster": "mdCATH:3jc2200",
+              "n_residues": 62,
+              "seq_hash": "0d477e2c8af7f954c909dc1713fa6540f9198747eabb08ad2e4bbed639298d70",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3jc2200.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3jc2200.h5",
+                "size": 316792276,
+                "mtime_ns": 1786745339523492154
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "2db2A01",
+              "cluster": "mdCATH:2db2A01",
+              "n_residues": 94,
+              "seq_hash": "ec03641c77a2f3e907887840576dd862677f7e7afa23e8a8d9ead0bbacd37091",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2db2A01.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2db2A01.h5",
+                "size": 492989060,
+                "mtime_ns": 1786609604517911018
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "4a64C03",
+              "cluster": "mdCATH:4a64C03",
+              "n_residues": 100,
+              "seq_hash": "07ad9edf511ecfafd8176e9fd91b3454d1119560e5cd8264514691d7933848b4",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_4a64C03.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_4a64C03.h5",
+                "size": 543650916,
+                "mtime_ns": 1786567013705573551
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "1mixA01",
+              "cluster": "mdCATH:1mixA01",
+              "n_residues": 98,
+              "seq_hash": "7cf64820d4df9fbeeca58fe455803850a43ce83f9448dd443b07579ed380ff54",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_1mixA01.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_1mixA01.h5",
+                "size": 480306768,
+                "mtime_ns": 1786625044237451490
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "1igrA02",
+              "cluster": "mdCATH:1igrA02",
+              "n_residues": 76,
+              "seq_hash": "64a5c32cdd027ffffdad1b0810a7e5652f330be55da4b7ed0aefdc0e852e4c89",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_1igrA02.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_1igrA02.h5",
+                "size": 333720592,
+                "mtime_ns": 1786737026089768739
+              },
+              "replica": 0,
+              "temperature_k": 320
+            }
+          ]
+        },
+        "validation": {
+          "status": "development",
+          "replicas": [
+            {
+              "system": "3pmsA01",
+              "cluster": "mdCATH:3pmsA01",
+              "n_residues": 135,
+              "seq_hash": "180fff94cf88e0ca674b828ef4fbeb637cda684d50c51baf9b0e558c03943604",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3pmsA01.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3pmsA01.h5",
+                "size": 699368256,
+                "mtime_ns": 1786424313600957447
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "2lmeA00",
+              "cluster": "mdCATH:2lmeA00",
+              "n_residues": 105,
+              "seq_hash": "27e3b3c026a18fa311416eaae7a545ed67f0b959032657881e09f3b8b282ddf7",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2lmeA00.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2lmeA00.h5",
+                "size": 523873500,
+                "mtime_ns": 1786582658648342521
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "2j22A00",
+              "cluster": "mdCATH:2j22A00",
+              "n_residues": 137,
+              "seq_hash": "5b849e6d93e8e4b0f16335c1907b99655a3b15ba09e8f2df245cf9678ef867bd",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2j22A00.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2j22A00.h5",
+                "size": 705114392,
+                "mtime_ns": 1786420486424819424
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "2wu5D00",
+              "cluster": "mdCATH:2wu5D00",
+              "n_residues": 105,
+              "seq_hash": "bcef5ee64c9ab61a906cd9f9d31478319e7c3581a7a7d90ac9759bfc43a88c9d",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2wu5D00.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2wu5D00.h5",
+                "size": 564282060,
+                "mtime_ns": 1786544181576064505
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "4dckA01",
+              "cluster": "mdCATH:4dckA01",
+              "n_residues": 120,
+              "seq_hash": "141b8aec8596ccf805f2c07ccd40dea93c37a5a88a03a526224abff744919ee4",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_4dckA01.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_4dckA01.h5",
+                "size": 592689716,
+                "mtime_ns": 1786515936271632410
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "1sknP00",
+              "cluster": "mdCATH:1sknP00",
+              "n_residues": 74,
+              "seq_hash": "d10a2f69c8b308c18009e328750e6601a67a517fd0e9cd6683b25ee1afe4fbe6",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_1sknP00.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_1sknP00.h5",
+                "size": 371050500,
+                "mtime_ns": 1786715728784209961
+              },
+              "replica": 0,
+              "temperature_k": 320
+            }
+          ]
+        },
+        "test_320": {
+          "status": "historical_test",
+          "replicas": [
+            {
+              "system": "2nogA01",
+              "cluster": "mdCATH:2nogA01",
+              "n_residues": 70,
+              "seq_hash": "59c61d9b0ea7dc5f8aab8df50d72ddd1f51ca6b6eb733e4f3d6c794534a04741",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2nogA01.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2nogA01.h5",
+                "size": 395891436,
+                "mtime_ns": 1786693319059921247
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "3b8cA04",
+              "cluster": "mdCATH:3b8cA04",
+              "n_residues": 148,
+              "seq_hash": "c7ea5800170e61b6c887511b207e602e0c9c0a2cf43ec28e6473d181a067e3c7",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3b8cA04.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3b8cA04.h5",
+                "size": 732419380,
+                "mtime_ns": 1786400756013951920
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "2dchX02",
+              "cluster": "mdCATH:2dchX02",
+              "n_residues": 111,
+              "seq_hash": "3c4b93309fc36f3b3f79870fb1b72cc259ffe96a484cd40e0124f594bef50d58",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2dchX02.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2dchX02.h5",
+                "size": 587384600,
+                "mtime_ns": 1786521924278631803
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "2x2vA00",
+              "cluster": "mdCATH:2x2vA00",
+              "n_residues": 68,
+              "seq_hash": "f1404ff83b2c797e912dd2e29d56bbee31e0b293e79a69a82b9b99258322e15a",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2x2vA00.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2x2vA00.h5",
+                "size": 333823788,
+                "mtime_ns": 1786736996278350006
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "2xgvA00",
+              "cluster": "mdCATH:2xgvA00",
+              "n_residues": 133,
+              "seq_hash": "62d3e9059de70b67d7e799bdd8333756686280e6327098412903ff2f6c03376b",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2xgvA00.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2xgvA00.h5",
+                "size": 639241576,
+                "mtime_ns": 1786481258725323015
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "2jpiA00",
+              "cluster": "mdCATH:2jpiA00",
+              "n_residues": 96,
+              "seq_hash": "0ebd025e6dcb3271ded48836a7ec65a1e1319ac48bbcc211a8b52bb176502b06",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2jpiA00.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2jpiA00.h5",
+                "size": 489069908,
+                "mtime_ns": 1786614215479079029
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "3k30A03",
+              "cluster": "mdCATH:3k30A03",
+              "n_residues": 133,
+              "seq_hash": "ef869005a6919dd2e9f6c2cb270eda89119055808830fcd3be098967a69469a4",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3k30A03.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3k30A03.h5",
+                "size": 676195448,
+                "mtime_ns": 1786446495233413414
+              },
+              "replica": 0,
+              "temperature_k": 320
+            },
+            {
+              "system": "3wrbB02",
+              "cluster": "mdCATH:3wrbB02",
+              "n_residues": 107,
+              "seq_hash": "d47ff1987b4988ccbbfc519edaebfa2000b7e2ab1aa9659accc9aeb1ba22a8d8",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3wrbB02.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3wrbB02.h5",
+                "size": 565638976,
+                "mtime_ns": 1786542009861057231
+              },
+              "replica": 0,
+              "temperature_k": 320
+            }
+          ]
+        },
+        "test_413": {
+          "status": "historical_test",
+          "replicas": [
+            {
+              "system": "2nogA01",
+              "cluster": "mdCATH:2nogA01",
+              "n_residues": 70,
+              "seq_hash": "59c61d9b0ea7dc5f8aab8df50d72ddd1f51ca6b6eb733e4f3d6c794534a04741",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2nogA01.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2nogA01.h5",
+                "size": 395891436,
+                "mtime_ns": 1786693319059921247
+              },
+              "replica": 0,
+              "temperature_k": 413
+            },
+            {
+              "system": "3b8cA04",
+              "cluster": "mdCATH:3b8cA04",
+              "n_residues": 148,
+              "seq_hash": "c7ea5800170e61b6c887511b207e602e0c9c0a2cf43ec28e6473d181a067e3c7",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3b8cA04.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3b8cA04.h5",
+                "size": 732419380,
+                "mtime_ns": 1786400756013951920
+              },
+              "replica": 0,
+              "temperature_k": 413
+            },
+            {
+              "system": "2dchX02",
+              "cluster": "mdCATH:2dchX02",
+              "n_residues": 111,
+              "seq_hash": "3c4b93309fc36f3b3f79870fb1b72cc259ffe96a484cd40e0124f594bef50d58",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2dchX02.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2dchX02.h5",
+                "size": 587384600,
+                "mtime_ns": 1786521924278631803
+              },
+              "replica": 0,
+              "temperature_k": 413
+            },
+            {
+              "system": "2x2vA00",
+              "cluster": "mdCATH:2x2vA00",
+              "n_residues": 68,
+              "seq_hash": "f1404ff83b2c797e912dd2e29d56bbee31e0b293e79a69a82b9b99258322e15a",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2x2vA00.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2x2vA00.h5",
+                "size": 333823788,
+                "mtime_ns": 1786736996278350006
+              },
+              "replica": 0,
+              "temperature_k": 413
+            },
+            {
+              "system": "2xgvA00",
+              "cluster": "mdCATH:2xgvA00",
+              "n_residues": 133,
+              "seq_hash": "62d3e9059de70b67d7e799bdd8333756686280e6327098412903ff2f6c03376b",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2xgvA00.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2xgvA00.h5",
+                "size": 639241576,
+                "mtime_ns": 1786481258725323015
+              },
+              "replica": 0,
+              "temperature_k": 413
+            },
+            {
+              "system": "2jpiA00",
+              "cluster": "mdCATH:2jpiA00",
+              "n_residues": 96,
+              "seq_hash": "0ebd025e6dcb3271ded48836a7ec65a1e1319ac48bbcc211a8b52bb176502b06",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2jpiA00.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2jpiA00.h5",
+                "size": 489069908,
+                "mtime_ns": 1786614215479079029
+              },
+              "replica": 0,
+              "temperature_k": 413
+            },
+            {
+              "system": "3k30A03",
+              "cluster": "mdCATH:3k30A03",
+              "n_residues": 133,
+              "seq_hash": "ef869005a6919dd2e9f6c2cb270eda89119055808830fcd3be098967a69469a4",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3k30A03.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3k30A03.h5",
+                "size": 676195448,
+                "mtime_ns": 1786446495233413414
+              },
+              "replica": 0,
+              "temperature_k": 413
+            },
+            {
+              "system": "3wrbB02",
+              "cluster": "mdCATH:3wrbB02",
+              "n_residues": 107,
+              "seq_hash": "d47ff1987b4988ccbbfc519edaebfa2000b7e2ab1aa9659accc9aeb1ba22a8d8",
+              "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3wrbB02.h5",
+              "source": {
+                "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_3wrbB02.h5",
+                "size": 565638976,
+                "mtime_ns": 1786542009861057231
+              },
+              "replica": 0,
+              "temperature_k": 413
+            }
+          ]
+        }
+      },
+      "raw_path": "results/v2/p4/mdcath_t01_coarse_raw.json",
+      "sources": {
+        "data/splits/global_canonical.json": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+        "results/v2/p4/mdcath_t01_coarse_config.json": "4a727f31beaf54eacb632bc80f1f12730e5895e4116d2a2529b7cf89c4cdc5bf",
+        "results/v2/p4/mdcath_t01_coarse_selection.json": "03ccf5b1653c5265dc97999d5c403dbde5b095bebef35376fe5b8c12d7b3d90f",
+        "results/v2/p4/mdcath_t01_coarse_raw.json": "c943a0484ce6ebd8c4196248e54253b7aa7812f49368418b92f88982287506ab"
+      }
+    }
+  },
+  "arms": {
+    "atlas-t01-p2": {
+      "lag2": {
+        "kind": "lag",
+        "history_frames": 2,
+        "cached_scalars": 2
+      },
+      "lag_long": {
+        "kind": "lag",
+        "history_frames": 21
+      },
+      "stream_one_step": {
+        "kind": "stream",
+        "history_frames": 21,
+        "cached_scalars": 2,
+        "half_life_ns": 1.0
+      },
+      "stream_multi_step": {
+        "kind": "stream",
+        "history_frames": 21,
+        "cached_scalars": 2,
+        "half_life_ns": 1.0
+      }
+    },
+    "atlas-t11-expanded-dev": {
+      "lag2": {
+        "kind": "lag",
+        "history_frames": 2,
+        "cached_scalars": 2
+      },
+      "lag_long": {
+        "kind": "lag",
+        "history_frames": 21
+      },
+      "stream_one_step": {
+        "kind": "stream",
+        "history_frames": 21,
+        "cached_scalars": 2,
+        "half_life_ns": 0.2
+      },
+      "stream_multi_step": {
+        "kind": "stream",
+        "history_frames": 21,
+        "cached_scalars": 2,
+        "half_life_ns": 0.2
+      }
+    },
+    "mdcath-t01-p4": {
+      "lag2": {
+        "kind": "lag",
+        "history_frames": 2,
+        "cached_scalars": 2
+      },
+      "lag_long": {
+        "kind": "lag",
+        "history_frames": 16
+      },
+      "stream_one_step": {
+        "kind": "stream",
+        "history_frames": 17,
+        "cached_scalars": 2,
+        "half_life_ns": 2
+      },
+      "stream_multi_step": {
+        "kind": "stream",
+        "history_frames": 17,
+        "cached_scalars": 2,
+        "half_life_ns": 2
+      }
+    }
+  },
+  "training_leads": {
+    "atlas-t01-p2": [
+      1,
+      11,
+      21,
+      30,
+      40,
+      50
+    ],
+    "atlas-t11-expanded-dev": [
+      1,
+      11,
+      21,
+      30,
+      40,
+      50
+    ],
+    "mdcath-t01-p4": [
+      1,
+      3,
+      5,
+      6,
+      8,
+      10
+    ]
+  },
+  "max_iterations": 70,
+  "rollout_seeds": [
+    20261128,
+    20261129,
+    20261130
+  ],
+  "bootstrap_seed": 20261201,
+  "source_sha256": {
+    "prism/v2/multistep_memory.py": "f57c364a34ba7d34013f05853ed4c1e8bd2df6fffabc172c8757407235f96e65",
+    "prism/v2/streaming_memory.py": "2da9d873ff0353a1ecc174e735e44b51c94a397824271758505b90ed361d4121",
+    "prism/v2/benchmark_scores.py": "0fb44eae06cc8026db1df1d4b30bd7669b5c136da0b804e50d2b7514d88da6f0",
+    "prism/v2/dynamics.py": "1f007ec6bdbb028c2b78e9b1258d3623a04803e0bef84d37c3e825c7ad965e74",
+    "prism/memory.py": "f3408a09eaaadb3613712de8cba3deb688d22afdc3087ffce0949d35c3f874ef",
+    "scripts/v2_benchmark_memory.py": "5ac060c41e06de904cff57114592f89a91306e0463680fc8b14a93a7c3fcfcb8",
+    "scripts/v2_benchmark_multistep.py": "9baf4bf74b7d5c4c7b68671c3a96ec312461dc6e80fbe82ab263b9cf43524e3e",
+    "scripts/v2_replay_benchmark.py": "05f065583825ebf7dd809f9640cc519197dc18a06a47a7c364c541fd96984005"
+  },
+  "objective": "mean Gaussian CRPS of recursive scalar marginals on training trajectories",
+  "fit_cases": "all arms fit identical complete observed and future window origins"
+}
