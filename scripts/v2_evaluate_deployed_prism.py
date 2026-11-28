@@ -331,18 +331,26 @@ def innovations(group,family,sample_seed,draws,k):
     return np.concatenate(cols,axis=-1)
 
 
-def get_states():
+def get_states(*, restore=False):
     states={}
     registry=defaultdict(dict)
     for mode,selection,stage in (("calibrated","selection.json.gz","prepare"),("raw","raw_selection.json.gz","raw_prepare")):
         reports=rows_file(DEST/selection)
         for report in reports["cases"]:
             path=data_file(report,stage,"pkl")
-            if digest(path)!=report["scratch_sha256"]:raise ValueError("prepared local cache changed; rebuild from registered prefixes")
+            if restore and (not path.exists() or digest(path)!=report["scratch_sha256"]):
+                jobs={(c["system"],c["replica"]):(c,group,programs) for c,group,programs in case_jobs()}
+                rebuilt=prepare_case((*jobs[report["system"],report["replica"]],mode))
+                exact=lambda doc:{(r["i"], r["arm"]):(r["signature"],r["mapping"]) for r in doc["selected"]}
+                if exact(rebuilt)!=exact(report):raise ValueError("regenerated selection differs from seal")
+            elif not restore and not path.is_file():
+                raise ValueError("run restore-cache to recover prepared inputs and generated path payloads")
             with path.open("rb") as f: batch=pickle.load(f)
             for item,p in batch.items():
                 if physical_signature(p)!=item[1]:
                     raise ValueError("invalid serialized physical state")
+            expected={(v["i"],v["signature"]) for v in report["selected"]}
+            if set(batch)!=expected:raise ValueError("prepared mappings differ from sealed physical input registry")
             states.update(batch)
             for a in report["selected"]:
                 name=a["arm"] if mode=="calibrated" or a["arm"]=="target_only" else "raw_"+a["arm"]
@@ -482,7 +490,9 @@ def compare_group(rows,arm,other,eligible=None):
         score=float(values[:,0].mean()),control=float(values[:,1].mean()),delta=float(x.mean()),ci95=ci)
 
 
-def score(workers):
+def score(workers,output=None):
+    output=DEST if output is None else Path(output)
+    output.mkdir(parents=True,exist_ok=True)
     from scripts import v2_benchmark_atlas_controls as controls
     from prism.v2 import dynamics
     seal=json_file(DEST/"forecast_seal.json")
@@ -538,5 +548,250 @@ def score(workers):
             signature=v["signature"]) for a,v in registry[i].items()}
         raw.append(dict(index=i,**{k:r[k] for k in ("system","replica","cluster","origin","track","family","query","kind")},
             event_lead=event,arms=arms,seeded=seeded,scores=baseline|{a:float(np.mean(list(v.values()))) for a,v in seeded.items()}))
-    packed_write(DEST/"scored.json.gz",dict(rows=raw,forecasts_sha256=seal["archive_sha256"]))
-    summarize(raw,seal)
+    packed_write(output/"scored.json.gz",dict(rows=raw,forecasts_sha256=seal["archive_sha256"]))
+    summarize(raw,seal,output)
+
+
+def replay_one(job):
+    from prism.v2.deployment import prepare_forecast,generate_forecasts
+    from prism.v2.progressive_projector import ProgressiveProjector
+    from prism.v2.relational_dynamics import load_model
+    from scripts.v2_forecast import read_observed_xtc
+    c,r,i,program,sig,records,mode=job
+    ref,top,xtc=static_data(c)
+    t,a,_=translate(program,ref,top)
+    with md.open(str(xtc)) as reader:
+        obs,times=raw_window(reader,ref,r["origin"]-20,21)
+    state=json_file(POLICY)["policy"]
+    if mode=="raw":state=dict(state,thresholds=[0.,0.])
+    policy=ProgressiveProjector.from_state(state)
+    f=r["family"]
+    cfg=json_file(DEST/"config.json")
+    model=load_model(MODELS/f"seed_{TRAIN_SEEDS[0]}.json")
+    p=prepare_forecast(a,ref,obs,times,policy=policy,state_budget=CAPS[f])
+    if physical_signature(p)!=sig:raise ValueError("alias changed archived physical signature")
+    checks=0
+    for seed in TRAIN_SEEDS:
+        m=load_model(MODELS/f"seed_{seed}.json")
+        for si,ss in enumerate(cfg["sample_seeds"][f]):
+            z=innovations([r],f,ss,cfg["draws"][f],len(p.kinds))
+            joint=generate_forecasts(m,[p],innovations=z)[0]
+            if sha256(np.ascontiguousarray(joint).tobytes()).hexdigest()!=records[f"{seed}_{si}"]["path_sha256"]:
+                raise ValueError("standalone native prefix/positional DSL replay differs from pre-reference physical ensemble")
+            checks+=1
+    with tempfile.TemporaryDirectory() as directory:
+        directory=Path(directory)
+        # Conversion is a round trip on the registered XTC grid. Both public entries see the exact same re-read coordinates.
+        trajectory=md.Trajectory(obs.xyz_nm.astype("f4"),top,time=times*1000.)
+        file=directory/"prefix.xtc"
+        trajectory.save_xtc(str(file))
+        recovered,clock=read_observed_xtc(ref,file,21)
+        p=prepare_forecast(t,ref,recovered,clock,policy=policy,state_budget=CAPS[f])
+        direct=generate_forecasts(model,[p],seed=4721,draws=8)[0]
+        taskfile=directory/"task.json"
+        taskfile.write_text(json.dumps(t.raw))
+        policyfile=directory/"policy.json"
+        policyfile.write_text(json.dumps(dict(policy=state)))
+        out=directory/"pred.npz"
+        args=["python","-m","scripts.v2_forecast","--pdb",str(source_root()/c["pdb"]),"--prefix",str(file),
+              "--task",str(taskfile),"--policy",str(policyfile),"--model",str(MODELS/f"seed_{TRAIN_SEEDS[0]}.json"),
+              "--state-budget",str(CAPS[f]),"--seed","4721","--draws","8","--out",str(out)]
+        subprocess.run(args,check=True,capture_output=True)
+        with np.load(out,allow_pickle=False) as archive:
+            delta=float(np.max(np.abs(archive["paths"]-direct)))
+            if delta>1e-12 or not np.allclose(archive["time_ns"],times[-1]+.1*np.arange(1,51),atol=1e-10,rtol=0):
+                raise ValueError("native CLI differs from in-process replay or changed forecast time")
+        extra=np.concatenate([obs.xyz_nm,obs.xyz_nm[-1:]+.13],axis=0)
+        md.Trajectory(extra.astype("f4"),top,time=np.r_[times,times[-1]+.1]*1000.).save_xtc(str(directory/"overlong.xtc"))
+        try: read_observed_xtc(ref,directory/"overlong.xtc",21)
+        except ValueError as e:
+            if "exactly" not in str(e):raise
+        else:raise ValueError("prefix feeder accepted a post-decision coordinate")
+    return dict(i=i,mode=mode,track=r["track"],family=f,system=r["system"],kinds=list(p.kinds),
+        archived_full_path_hashes=checks,alias_unchanged=True,cli_max_path_error=delta,overlong_rejected=True,
+        reencoding_coordinate_max_nm=float(np.max(np.abs(recovered.xyz_nm-obs.xyz_nm))))
+
+
+def replay(workers):
+    cfg,q,_=inputs()
+    if digest(DEST/"forecasts.json.gz")!=json_file(DEST/"forecast_seal.json")["archive_sha256"]:
+        raise ValueError("replay requires immutable forecasts")
+    forecast=rows_file(DEST/"forecasts.json.gz")["chunks"]
+    pred={k:v for b in forecast for k,v in b["forecasts"].items()}
+    _,reg=get_states()
+    cases={(c["system"],c["replica"]):c for c in cfg["systems"]}
+    selected={}
+    for i,r in enumerate(q["rows"]):
+        for mode,arm in (("calibrated","own"),("raw","raw_own")):
+            k=r["track"],r["family"],mode
+            selection=reg[i][arm]
+            # Geometry / trace only. For raw probes prefer a true spatial selection, retaining each declared role/family.
+            rank=(-len(selection["kinds"]),key(r))
+            if k not in selected or rank<selected[k][0]:
+                sig=selection["signature"]
+                selected[k]=(rank,(cases[r["system"],r["replica"]],r,i,q["programs"][r["task_sha256"]],sig,pred[f"{i}:{sig}"],mode))
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        checks=list(pool.map(replay_one,[v[1] for v in selected.values()]))
+    _write(DEST/"replay.json",dict(checks=checks,total_ensembles=sum(r["archived_full_path_hashes"] for r in checks),
+        sources=dict(forecast_seal=digest(DEST/"forecast_seal.json"),package=digest(Path("prism/v2/deployment.py")),
+          cli=digest(Path("scripts/v2_forecast.py"))),failures=[]))
+
+
+def summarize(rows,seal,output):
+    groups=defaultdict(list)
+    for r in rows:groups[r["track"],r["family"]].append(r)
+    results={}
+    for (track,f),sub in sorted(groups.items()):
+        arms=list(sub[0]["arms"])
+        controls=sorted(set.intersection(*(set(r["scores"]) for r in sub))-set(arms))
+        info={}
+        for own in ("own","raw_own"):
+            others=[v for v in arms if v=="target_only" or v.startswith("from_" if own=="own" else "raw_from_")]
+            comparisons={}
+            for b in others+controls:
+                pair={"all":compare_group(sub,own,b)}
+                if b in arms:
+                    for label,fields in (("equal_encoded",("encoded",)),("equal_actual",("persistent",)),("equal_H",("retained",)),
+                                        ("equal_all_different_mapping",("encoded","persistent","retained"))):
+                        def predicate(r,flags=fields,different=label.endswith("different_mapping")):
+                            m,n=r["arms"][own],r["arms"][b]
+                            return all(m[k]==n[k] for k in flags) and (not different or m["signature"]!=n["signature"])
+                        pair[label]=compare_group(sub,own,b,predicate)
+                    pair["same_physical_state"]=sum(r["arms"][own]["signature"]==r["arms"][b]["signature"] for r in sub)
+                comparisons[b]=pair
+            info[own]=dict(comparisons=comparisons,actions=dict(Counter(str(len(r["arms"][own]["retained"])-1) for r in sub)))
+        counts=Counter()
+        for r in sub:
+            for a,v in r["arms"].items():
+                counts[a,tuple(v["kinds"]),tuple(v["retained"]),v["encoded"],v["persistent"]]+=1
+        costs=[dict(arm=a,kinds=k,retained=h,encoded=d,persistent=actual,n=n) for (a,k,h,d,actual),n in sorted(counts.items())]
+        results[f"{track}/{f}"]=dict(rows=len(sub),clusters=len({r["cluster"] for r in sub}),events=sum(r["event_lead"] is not None for r in sub),
+            policies=info,costs=costs)
+    select={}
+    for mode,name in (("calibrated","selection"),("raw","raw_selection")):
+        data=rows_file(DEST/f"{name}.json.gz")
+        per=defaultdict(float)
+        for c in data["cases"]:
+            for r in c["selected"]:per[r["arm"]]+=r["elapsed_s"]
+        select[mode]=dict(wall_s=data["elapsed_s"],worker_projection_s=dict(per))
+    f=rows_file(DEST/"forecasts.json.gz")["chunks"]
+    byshape=defaultdict(lambda:[0.,0])
+    for b in f:
+        key=(tuple(b["coordinates"]),tuple(b["retained"]))
+        byshape[key][0]+=sum(b["seconds"].values()); byshape[key][1]+=len(b["ids"])*b["draws"]*9
+    t=[dict(kinds=k,retained=h,generate_worker_s=v[0],physical_paths=v[1]) for (k,h),v in sorted(byshape.items())]
+    _write(output/"summary.json",dict(roles=results,projection_cost=select,generation_by_shape=t,seal=seal,
+          score_sha256=digest(output/"scored.json.gz"),native_replay_sha256=digest(DEST/"replay.json"),
+          recorded_failures=[],historical_baselines="Prior exact same-window archives. Their individual histories, seeds and timings are recorded in the cited original configurations. VAR21 and four-family neural baselines consume the entire 21-frame target, not the projected H=2..4."))
+
+
+def restore_cache(workers):
+    """Rebuild local numerical caches from sealed origins/checkpoints without reference futures."""
+    global _CONFIG,_QUERIES,_STATES
+    _CONFIG,_QUERIES,_=inputs()
+    jobs={(c["system"],c["replica"]):(c,g,p) for c,g,p in case_jobs()}
+    missing=[]
+    for mode,name,stage in (("calibrated","selection","prepare"),("raw","raw_selection","raw_prepare")):
+        for item in rows_file(DEST/f"{name}.json.gz")["cases"]:
+            cache=data_file(item,stage,"pkl")
+            if not cache.is_file():
+                missing.append(((*jobs[item["system"],item["replica"]],mode),item))
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        for (_,previous),rebuilt in zip(missing,pool.map(prepare_case,(job for job,_ in missing)),strict=True):
+            fields=lambda item:{(r["i"],r["arm"]):(r["mapping"],r["signature"]) for r in item["selected"]}
+            if fields(previous)!=fields(rebuilt):raise ValueError("fresh native physical preparation changed")
+    _STATES,_=get_states()
+    frozen=rows_file(DEST/"forecasts.json.gz")["chunks"]
+    missing=[b for b in frozen if b["scratch_sha256"] and
+             (not (CACHE/"forecast"/f"{b['chunk']}.npz").is_file() or
+              digest(CACHE/"forecast"/f"{b['chunk']}.npz")!=b["scratch_sha256"])]
+    import multiprocessing
+    with ProcessPoolExecutor(max_workers=workers,mp_context=multiprocessing.get_context("fork")) as pool:
+        for old,new in zip(missing,pool.map(predict_job,((b["chunk"],[tuple(v) for v in b["ids"]]) for b in missing)),strict=True):
+            if new["scratch_sha256"]!=old["scratch_sha256"] or new["forecasts"]!=old["forecasts"]:
+                raise ValueError("regenerated path payload differs from sealed pre-reference predictions")
+
+
+def audit():
+    from scripts import v2_benchmark_atlas_controls as controls
+    from scripts import v2_benchmark_atlas_context as trial
+    from prism.v2.labels import label_future
+    cfg,q,groups=inputs()
+    rows=rows_file(DEST/"scored.json.gz")["rows"]
+    old_file=BASE/"atlas_joint_retention_v1/raw.json.gz"
+    duplicate=BASE/"atlas_second_add_v1/raw.json.gz"
+    old={controls._window_key(r):r for r in rows_file(old_file)["rows"]}
+    other={controls._window_key(r):r for r in rows_file(duplicate)}
+    by=defaultdict(list)
+    old_timing=defaultdict(lambda:np.zeros(3))
+    for r in rows:
+        if r["track"]=="extra_unseen_region":continue
+        k=controls._window_key(r)
+        ref=old[k]
+        seed_score=ref["action_scores"]["target_long"]
+        m=ref["state_costs"]["target_long"]
+        loss=float(np.mean(seed_score))
+        if (loss!=ref["scores"]["target_long"] or abs(loss-other[k]["scored"]["target_long"])>1e-12 or
+            r["arms"]["own"]["retained"]!=[m["H"]] or r["arms"]["own"]["encoded"]!=m["persistent_scalars"]):
+            raise ValueError("historical fixed budget, seeds or independent frozen scores differ")
+        r["scores"]["fixed_VAR_H"]=loss
+        by[r["track"]+"/"+r["family"]].append(r)
+        old_timing[r["family"]]+=np.asarray([m["projection_seconds_per_origin"],m["generate_decode_seconds_per_origin"],1])
+    if len(old)!=2886 or sum(map(len,by.values()))!=2886:raise ValueError("changed fixed VAR denominator")
+    fixed={k:compare_group(group,"own","fixed_VAR_H") for k,group in sorted(by.items())}
+    root_cases=json_file(MODELS/"training_sources.json")["cases"]
+    tc={v["cluster"] for v in root_cases}
+    atlas_train={v["system"] for v in root_cases}
+    new={c["system"] for c in cfg["systems"] if c["track"]=="extra_unseen_region"}
+    if len(atlas_train)!=30 or len(new)!=1:raise ValueError("changed source membership")
+    bytrack=defaultdict(list)
+    for c in cfg["systems"]:bytrack[c["track"]].append(c)
+    roles={k:dict(sources=len(g),overlap_r1_systems=len(atlas_train&{x["system"] for x in g}),
+                   overlap_r1_clusters=len(tc&{x["cluster"] for x in g}),replicas=sorted({x["replica"] for x in g})) for k,g in bytrack.items()}
+    # Directly re-evaluate all primary scores on one deterministic probe from each task / track against the registered score routine.
+    probes={}
+    for i,r in enumerate(q["rows"]):probes.setdefault((r["track"],r["family"]),i)
+    states,reg=get_states()
+    jobs=case_jobs()
+    jobs=[(c,[(i,r) for i,r in g if i in probes.values()],pr) for c,g,pr in jobs if any(i in probes.values() for i,_ in g)]
+    truths={i:(x,y,e) for job in jobs for i,x,y,e in reference_case(job)}
+    max_error=0.;count=0
+    from prism.v2.deployment import generate_forecasts
+    from prism.v2.relational_dynamics import load_model
+    for i in probes.values():
+        r=q["rows"][i];f=r["family"]
+        x,y,e=truths[i]
+        for arm in ("own","raw_own"):
+            sig=reg[i][arm]["signature"]
+            p=states[i,sig]
+            truth=label_future(p.task,np.r_[x,y],20)
+            for seed in TRAIN_SEEDS:
+                model=load_model(MODELS/f"seed_{seed}.json")
+                for si,ss in enumerate(cfg["sample_seeds"][f]):
+                    z=innovations([r],f,ss,cfg["draws"][f],len(p.kinds))
+                    sample=generate_forecasts(model,[p],innovations=z)[...,0]
+                    actual=trial.score_ensembles(p.task,f,sample[:,None],[truth])[0,0]
+                    max_error=max(max_error,abs(float(actual)-rows[i]["seeded"][arm][f"{seed}_{si}"]))
+                    count+=1
+    if max_error>1e-12:raise ValueError("separately implemented circular/event loss differs")
+    _write(DEST/"audit.json",dict(fixed_budget_matched_VAR=fixed,primary_independent_scores=count,max_score_error=max_error,
+         fixed_VAR_projection_generate_s_per_origin={f:(v[:2]/v[2]).tolist() for f,v in old_timing.items()},
+         fixed_VAR_training_sources=30,source_overlap=roles,primary_rows=len(rows),primary_native_future_exact=2886,
+         target_long_duplicated_studies_matched=2886,scored_sha256=digest(DEST/"scored.json.gz"),
+         fixed_VAR_sources={str(v):digest(v) for v in (old_file,duplicate)}))
+
+
+if __name__=="__main__":
+    ap=ArgumentParser(description=__doc__)
+    ap.add_argument("stage",choices=["freeze","prefix","prepare","prepare_raw","forecast","replay","score","audit","restore-cache"])
+    ap.add_argument("--workers",type=int,default=12)
+    ap.add_argument("--output",type=Path,help="separate writable location for native score outputs")
+    args=ap.parse_args()
+    if args.stage=="freeze":register()
+    elif args.stage=="prefix":audit_prefix(args.workers)
+    elif args.stage.startswith("prepare"):prepare(args.workers,"raw" if args.stage=="prepare_raw" else "calibrated")
+    elif args.stage=="forecast":predict(args.workers)
+    elif args.stage=="replay":replay(args.workers)
+    elif args.stage=="audit":audit()
+    elif args.stage=="restore-cache":restore_cache(args.workers)
+    else:score(args.workers,args.output)

@@ -1,0 +1,162 @@
+{
+  "fixed_VAR_projection_generate_s_per_origin": {
+    "T02": [
+      0.0009657331159543599,
+      0.0011801566171562481
+    ],
+    "T04": [
+      0.0005079934019169427,
+      0.0009190723369684123
+    ],
+    "T11": [
+      0.0037413487567134513,
+      0.0005278368528909088
+    ]
+  },
+  "fixed_VAR_sources": {
+    "results/benchmark/atlas_joint_retention_v1/raw.json.gz": "e3e42b087499192fca4ed532d9c38e70ecdfdbaffbf9bea124a4b77e8c1457a6",
+    "results/benchmark/atlas_second_add_v1/raw.json.gz": "4f172a50d9887c533e8a8d6c06a2f692ca957e65c887397532982bb71f29e564"
+  },
+  "fixed_VAR_training_sources": 30,
+  "fixed_budget_matched_VAR": {
+    "validation_protein/T02": {
+      "ci95": [
+        0.015227412970817884,
+        0.04363244541621868
+      ],
+      "clusters": 40,
+      "control": 0.2046565645979889,
+      "delta": 0.029259905729276215,
+      "n": 496,
+      "score": 0.2339164703272651
+    },
+    "validation_protein/T04": {
+      "ci95": [
+        0.0017913174099392474,
+        0.02063330320328001
+      ],
+      "clusters": 40,
+      "control": 0.2528962831105165,
+      "delta": 0.01155183892773411,
+      "n": 496,
+      "score": 0.26444812203825063
+    },
+    "validation_protein/T11": {
+      "ci95": [
+        -0.011179798153544055,
+        0.052623901217368464
+      ],
+      "clusters": 40,
+      "control": 0.04792584986759305,
+      "delta": 0.016016910946690423,
+      "n": 496,
+      "score": 0.06394276081428348
+    },
+    "validation_replica/T02": {
+      "ci95": [
+        0.009828024421746972,
+        0.04798728950743764
+      ],
+      "clusters": 22,
+      "control": 0.2154254715909102,
+      "delta": 0.02730240426746059,
+      "n": 226,
+      "score": 0.24272787585837075
+    },
+    "validation_replica/T04": {
+      "ci95": [
+        0.009987771241821757,
+        0.03879491615389719
+      ],
+      "clusters": 22,
+      "control": 0.2332744476709764,
+      "delta": 0.023413246605496242,
+      "n": 226,
+      "score": 0.2566876942764727
+    },
+    "validation_replica/T11": {
+      "ci95": [
+        -0.019974978723946987,
+        0.03844431495889403
+      ],
+      "clusters": 22,
+      "control": 0.07881245091462284,
+      "delta": 0.0060591136751480396,
+      "n": 226,
+      "score": 0.0848715645897709
+    },
+    "validation_replica_3/T02": {
+      "ci95": [
+        -3.744646960569237e-05,
+        0.03935611549760903
+      ],
+      "clusters": 23,
+      "control": 0.24577655021689668,
+      "delta": 0.021245208947792808,
+      "n": 240,
+      "score": 0.26702175916468945
+    },
+    "validation_replica_3/T04": {
+      "ci95": [
+        -0.002544327093356889,
+        0.016103971004934818
+      ],
+      "clusters": 23,
+      "control": 0.2567251023433089,
+      "delta": 0.006513180908136753,
+      "n": 240,
+      "score": 0.26323828325144555
+    },
+    "validation_replica_3/T11": {
+      "ci95": [
+        -0.01569098450108274,
+        0.04591472903251672
+      ],
+      "clusters": 23,
+      "control": 0.11008131747247452,
+      "delta": 0.015761238982048828,
+      "n": 240,
+      "score": 0.12584255645452333
+    }
+  },
+  "max_score_error": 1.1102230246251565e-16,
+  "primary_independent_scores": 180,
+  "primary_native_future_exact": 2886,
+  "primary_rows": 2914,
+  "scored_sha256": "826853e3fda895f3462fa3642727fe3254339eaf3f8691fa3be4965731b24bf7",
+  "source_overlap": {
+    "extra_unseen_region": {
+      "overlap_r1_clusters": 0,
+      "overlap_r1_systems": 0,
+      "replicas": [
+        1
+      ],
+      "sources": 1
+    },
+    "validation_protein": {
+      "overlap_r1_clusters": 0,
+      "overlap_r1_systems": 0,
+      "replicas": [
+        1
+      ],
+      "sources": 40
+    },
+    "validation_replica": {
+      "overlap_r1_clusters": 22,
+      "overlap_r1_systems": 22,
+      "replicas": [
+        2
+      ],
+      "sources": 22
+    },
+    "validation_replica_3": {
+      "overlap_r1_clusters": 23,
+      "overlap_r1_systems": 23,
+      "replicas": [
+        3
+      ],
+      "sources": 23
+    }
+  },
+  "target_long_duplicated_studies_matched": 2886
+}

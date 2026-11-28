@@ -1,0 +1,11 @@
+{
+  "native_rows": 2914,
+  "physical_states": 3986,
+  "replay": "Re-ran all public projections and precomputed then verified every physical ensemble against its sealed digest; rescored freshly read native data without the original scratch path files, including both policy modes and all training/sampling seeds.",
+  "scores_from_fresh_local_cache": {
+    "scored.json.gz": "826853e3fda895f3462fa3642727fe3254339eaf3f8691fa3be4965731b24bf7",
+    "summary.json": "96d73871a223c35445a24c97d5f1c427305d3f6bad348b219c7976cc8bde866e"
+  },
+  "source_checkpoint": "28fc00d",
+  "unique_ensembles": 35874
+}
