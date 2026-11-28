@@ -1,0 +1,5263 @@
+{
+  "chi1_audit": [
+    {
+      "max_circular_error": 1.8076912589037875e-07,
+      "novel_sidechain_programs": 112,
+      "system": "1bgf_A",
+      "values": 2352
+    },
+    {
+      "max_circular_error": 1.8654609812429612e-07,
+      "novel_sidechain_programs": 130,
+      "system": "1dk8_A",
+      "values": 2730
+    },
+    {
+      "max_circular_error": 1.8563653902958777e-07,
+      "novel_sidechain_programs": 57,
+      "system": "1h02_B",
+      "values": 1197
+    }
+  ],
+  "first_config_sha256": "d81c6c2b80f166236eef293f055af06bdd80b7bdd3ecf0ca5d7d9a6805d45a7a",
+  "first_weights_sha256": "e97d64650de8e3c216f8960745e1a9b6c5e49ff2ebe773750ce8014d78d22224",
+  "n_tasks": 51,
+  "policies_use_only_prefix": true,
+  "rows": [
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T01",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 503.66492673207574,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "4355a49a3d289d2cdfcabebf938f78859b093ba162224fabc0a2836a6fd8ce94",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T01",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 500.2782042910201,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "a1c04f4a27e65d7fd38b2512cd49f4831a1095c85e47f0ddf717e645960974bd",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T02",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 522.9422484084712,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "8bef777c1696c31f158243b54e1b2197fe1032bff5a85f34ab4a20247cd08f6b",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T02",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 425.33675542997946,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "e830ce9ba454cd8c901b01ed40d8654d318b9bd00bd128b9de6ebcd30bbe72dc",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T02",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 543.3327289524213,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "d1b79be467b4778763373e4a53723fdf46a50f2cd72bcfca773999f78e7a5eba",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T02",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 414.3531887376596,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "5ae1baa6310a560066be3e39b25c60e07507445daef60a6de9accd6e3f65c936",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 753.8952107070966,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "64874de9b74a4b9c4181e9ad3903d3022cec6febebd13b97023cd24bd1591dbf",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 763.4192056690592,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "f62e3053f4db80863a1a0926fd056cc464d11085acd7a27504bb845c0a010be9",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 784.4137520656058,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "0154be27fc2660c7110bb1216a9a507db12a0981da2a34c864a5e27e8db60f4d",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 798.4953003097526,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "fad5e7ec338d1a9b61b3958a0202c8e6294fa881698bdace60b32e286da81767",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 789.913976903425,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "3879a6019e7e12775de2e6d3d980a584647b22868e603b98b5583eeeeaab7573",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 804.4544290537718,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "8bff36cfa3aa42559c29433d35b331915c48551b07bc116b767b46310861cde3",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 771.390959765237,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "7925c97931c376187a619a687ba609ce6f1e5451eba5e77bc5ae4299aaffbbc5",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 781.6295407204819,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "99e9fe7721b45981426b51a8f64e673207abe1515c2636bac8724508b6e3f030",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T03",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 849.6414420053558,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "c7cfa90678e497825d4b647649480b9bbd1583678f45c824bcf1f4d4ff9f7e51",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T03",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 743.5356242299976,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "4503aaf010a9f4897843074dce3607d8e5859574850b7cac2e89155954d1f9d0",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T11",
+      "first": {
+        "atom_indices": [
+          20,
+          23,
+          587
+        ],
+        "atoms": [
+          [
+            " ",
+            3,
+            "CB"
+          ],
+          [
+            " ",
+            3,
+            "OG"
+          ],
+          [
+            " ",
+            36,
+            "CB"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 775.9514721725201,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "5cb25f241dcff11dd085e9ec363dbe5b191f8708b8d29abb5e79b2600ac7e8aa",
+      "mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "one_mapping_sha256": "322f6fbedfd2e890ee97d334869644321c81a2ddc9848b12fc449ed74d85c0d2",
+      "physical_prefix_sha256": "12349f88117274bf9bc3e358d9b4711e3b5c8d3c52130ed8b04e50268c427b86",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          173
+        ],
+        "support": [
+          [
+            [
+              " ",
+              3,
+              "CB"
+            ],
+            [
+              " ",
+              3,
+              "OG"
+            ],
+            [
+              " ",
+              36,
+              "CB"
+            ]
+          ]
+        ]
+      },
+      "system": "1bgf_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T01",
+      "first": {
+        "atom_indices": [
+          2328,
+          2330,
+          2332,
+          2344
+        ],
+        "atoms": [
+          [
+            " ",
+            146,
+            "C"
+          ],
+          [
+            " ",
+            147,
+            "N"
+          ],
+          [
+            " ",
+            147,
+            "CA"
+          ],
+          [
+            " ",
+            147,
+            "C"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 390.77450115413217,
+        "program_name": "backbone_phi"
+      },
+      "legacy_task_sha256": "cd512fc2f8fea2e309ffdcbfdc57b553e3397c231242029c1b9e892effcce826",
+      "mapping_sha256": "471e2f8c911eb33932e22c2c8e84cba70befd8cc31d0e9e3faf8b74d3c4b69fb",
+      "one_mapping_sha256": "471e2f8c911eb33932e22c2c8e84cba70befd8cc31d0e9e3faf8b74d3c4b69fb",
+      "physical_prefix_sha256": "7c878c4fd8d0d4f6f1ed6dd8373887d124799364d5c60751462071eb29b43ce4",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          60
+        ],
+        "support": [
+          [
+            [
+              " ",
+              146,
+              "C"
+            ],
+            [
+              " ",
+              147,
+              "N"
+            ],
+            [
+              " ",
+              147,
+              "CA"
+            ],
+            [
+              " ",
+              147,
+              "C"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T01",
+      "first": {
+        "atom_indices": [
+          2328,
+          2330,
+          2332,
+          2344
+        ],
+        "atoms": [
+          [
+            " ",
+            146,
+            "C"
+          ],
+          [
+            " ",
+            147,
+            "N"
+          ],
+          [
+            " ",
+            147,
+            "CA"
+          ],
+          [
+            " ",
+            147,
+            "C"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 406.72180677090574,
+        "program_name": "backbone_phi"
+      },
+      "legacy_task_sha256": "8f89c1e8bfe17862f9f6d0d5823c9dc167a4688ff3e38543a7bd1613eb7cc103",
+      "mapping_sha256": "471e2f8c911eb33932e22c2c8e84cba70befd8cc31d0e9e3faf8b74d3c4b69fb",
+      "one_mapping_sha256": "471e2f8c911eb33932e22c2c8e84cba70befd8cc31d0e9e3faf8b74d3c4b69fb",
+      "physical_prefix_sha256": "7c878c4fd8d0d4f6f1ed6dd8373887d124799364d5c60751462071eb29b43ce4",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          60
+        ],
+        "support": [
+          [
+            [
+              " ",
+              146,
+              "C"
+            ],
+            [
+              " ",
+              147,
+              "N"
+            ],
+            [
+              " ",
+              147,
+              "CA"
+            ],
+            [
+              " ",
+              147,
+              "C"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T02",
+      "first": {
+        "atom_indices": [
+          1263,
+          1266,
+          1267,
+          1268,
+          1333,
+          1336
+        ],
+        "atoms": [
+          [
+            " ",
+            79,
+            "CB"
+          ],
+          [
+            " ",
+            79,
+            "CG"
+          ],
+          [
+            " ",
+            79,
+            "OD1"
+          ],
+          [
+            " ",
+            79,
+            "ND2"
+          ],
+          [
+            " ",
+            84,
+            "CB"
+          ],
+          [
+            " ",
+            84,
+            "OG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 260.32592202728154,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "d2bef4cf098bce4f2cd5c8b1c17dbfa2ea63fdccc30e1a3cb51b28fac7594510",
+      "mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "one_mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "physical_prefix_sha256": "9ae8b82a9c1c7cc5c5c7dd86efe6560121bf35698b8aaaed8ddd03772f7429d0",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          199
+        ],
+        "support": [
+          [
+            [
+              " ",
+              79,
+              "CB"
+            ],
+            [
+              " ",
+              79,
+              "CG"
+            ],
+            [
+              " ",
+              79,
+              "OD1"
+            ],
+            [
+              " ",
+              79,
+              "ND2"
+            ],
+            [
+              " ",
+              84,
+              "CB"
+            ],
+            [
+              " ",
+              84,
+              "OG"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T02",
+      "first": {
+        "atom_indices": [
+          1263,
+          1266,
+          1267,
+          1268,
+          1333,
+          1336
+        ],
+        "atoms": [
+          [
+            " ",
+            79,
+            "CB"
+          ],
+          [
+            " ",
+            79,
+            "CG"
+          ],
+          [
+            " ",
+            79,
+            "OD1"
+          ],
+          [
+            " ",
+            79,
+            "ND2"
+          ],
+          [
+            " ",
+            84,
+            "CB"
+          ],
+          [
+            " ",
+            84,
+            "OG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 370.3127548526843,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "249268765a423d57701c5c784114affe25824f9f9a83ba7e295836a488cd4282",
+      "mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "one_mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "physical_prefix_sha256": "9ae8b82a9c1c7cc5c5c7dd86efe6560121bf35698b8aaaed8ddd03772f7429d0",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          199
+        ],
+        "support": [
+          [
+            [
+              " ",
+              79,
+              "CB"
+            ],
+            [
+              " ",
+              79,
+              "CG"
+            ],
+            [
+              " ",
+              79,
+              "OD1"
+            ],
+            [
+              " ",
+              79,
+              "ND2"
+            ],
+            [
+              " ",
+              84,
+              "CB"
+            ],
+            [
+              " ",
+              84,
+              "OG"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T02",
+      "first": {
+        "atom_indices": [
+          1263,
+          1266,
+          1267,
+          1268,
+          1333,
+          1336
+        ],
+        "atoms": [
+          [
+            " ",
+            79,
+            "CB"
+          ],
+          [
+            " ",
+            79,
+            "CG"
+          ],
+          [
+            " ",
+            79,
+            "OD1"
+          ],
+          [
+            " ",
+            79,
+            "ND2"
+          ],
+          [
+            " ",
+            84,
+            "CB"
+          ],
+          [
+            " ",
+            84,
+            "OG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 266.63933964803607,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "5ebe9e0145726ba8697f93d83f0cbb0c6f115e7dd0d395abc3de68fad4354c23",
+      "mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "one_mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "physical_prefix_sha256": "9ae8b82a9c1c7cc5c5c7dd86efe6560121bf35698b8aaaed8ddd03772f7429d0",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          199
+        ],
+        "support": [
+          [
+            [
+              " ",
+              79,
+              "CB"
+            ],
+            [
+              " ",
+              79,
+              "CG"
+            ],
+            [
+              " ",
+              79,
+              "OD1"
+            ],
+            [
+              " ",
+              79,
+              "ND2"
+            ],
+            [
+              " ",
+              84,
+              "CB"
+            ],
+            [
+              " ",
+              84,
+              "OG"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T02",
+      "first": {
+        "atom_indices": [
+          1263,
+          1266,
+          1267,
+          1268,
+          1333,
+          1336
+        ],
+        "atoms": [
+          [
+            " ",
+            79,
+            "CB"
+          ],
+          [
+            " ",
+            79,
+            "CG"
+          ],
+          [
+            " ",
+            79,
+            "OD1"
+          ],
+          [
+            " ",
+            79,
+            "ND2"
+          ],
+          [
+            " ",
+            84,
+            "CB"
+          ],
+          [
+            " ",
+            84,
+            "OG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 370.30203905572705,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "c5efb1821cbd83cedda4e511f0c0967238512633359ca19d1a3e37604695f7a1",
+      "mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "one_mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "physical_prefix_sha256": "9ae8b82a9c1c7cc5c5c7dd86efe6560121bf35698b8aaaed8ddd03772f7429d0",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          199
+        ],
+        "support": [
+          [
+            [
+              " ",
+              79,
+              "CB"
+            ],
+            [
+              " ",
+              79,
+              "CG"
+            ],
+            [
+              " ",
+              79,
+              "OD1"
+            ],
+            [
+              " ",
+              79,
+              "ND2"
+            ],
+            [
+              " ",
+              84,
+              "CB"
+            ],
+            [
+              " ",
+              84,
+              "OG"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          1263,
+          1266,
+          1267,
+          1268,
+          1333,
+          1336
+        ],
+        "atoms": [
+          [
+            " ",
+            79,
+            "CB"
+          ],
+          [
+            " ",
+            79,
+            "CG"
+          ],
+          [
+            " ",
+            79,
+            "OD1"
+          ],
+          [
+            " ",
+            79,
+            "ND2"
+          ],
+          [
+            " ",
+            84,
+            "CB"
+          ],
+          [
+            " ",
+            84,
+            "OG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 641.8927176428193,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "4cd9974e028d203dd1fea85c935cf21cd365f5fb5acbf597e245d176cddb0306",
+      "mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "one_mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "physical_prefix_sha256": "9ae8b82a9c1c7cc5c5c7dd86efe6560121bf35698b8aaaed8ddd03772f7429d0",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          199
+        ],
+        "support": [
+          [
+            [
+              " ",
+              79,
+              "CB"
+            ],
+            [
+              " ",
+              79,
+              "CG"
+            ],
+            [
+              " ",
+              79,
+              "OD1"
+            ],
+            [
+              " ",
+              79,
+              "ND2"
+            ],
+            [
+              " ",
+              84,
+              "CB"
+            ],
+            [
+              " ",
+              84,
+              "OG"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          1263,
+          1266,
+          1267,
+          1268,
+          1333,
+          1336
+        ],
+        "atoms": [
+          [
+            " ",
+            79,
+            "CB"
+          ],
+          [
+            " ",
+            79,
+            "CG"
+          ],
+          [
+            " ",
+            79,
+            "OD1"
+          ],
+          [
+            " ",
+            79,
+            "ND2"
+          ],
+          [
+            " ",
+            84,
+            "CB"
+          ],
+          [
+            " ",
+            84,
+            "OG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 654.998923231211,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "ad4d75f039da6bdee6d6e3b6c00c1a8df0b1425ac136ed4ab50878f577004765",
+      "mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "one_mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "physical_prefix_sha256": "9ae8b82a9c1c7cc5c5c7dd86efe6560121bf35698b8aaaed8ddd03772f7429d0",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          199
+        ],
+        "support": [
+          [
+            [
+              " ",
+              79,
+              "CB"
+            ],
+            [
+              " ",
+              79,
+              "CG"
+            ],
+            [
+              " ",
+              79,
+              "OD1"
+            ],
+            [
+              " ",
+              79,
+              "ND2"
+            ],
+            [
+              " ",
+              84,
+              "CB"
+            ],
+            [
+              " ",
+              84,
+              "OG"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          1263,
+          1266,
+          1267,
+          1268,
+          1333,
+          1336
+        ],
+        "atoms": [
+          [
+            " ",
+            79,
+            "CB"
+          ],
+          [
+            " ",
+            79,
+            "CG"
+          ],
+          [
+            " ",
+            79,
+            "OD1"
+          ],
+          [
+            " ",
+            79,
+            "ND2"
+          ],
+          [
+            " ",
+            84,
+            "CB"
+          ],
+          [
+            " ",
+            84,
+            "OG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 680.1860396820792,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "72fb4af6665f526b3ba607553f74b439660e0b9afa96dff05b067e1ee4a07224",
+      "mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "one_mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "physical_prefix_sha256": "9ae8b82a9c1c7cc5c5c7dd86efe6560121bf35698b8aaaed8ddd03772f7429d0",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          199
+        ],
+        "support": [
+          [
+            [
+              " ",
+              79,
+              "CB"
+            ],
+            [
+              " ",
+              79,
+              "CG"
+            ],
+            [
+              " ",
+              79,
+              "OD1"
+            ],
+            [
+              " ",
+              79,
+              "ND2"
+            ],
+            [
+              " ",
+              84,
+              "CB"
+            ],
+            [
+              " ",
+              84,
+              "OG"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          1263,
+          1266,
+          1267,
+          1268,
+          1333,
+          1336
+        ],
+        "atoms": [
+          [
+            " ",
+            79,
+            "CB"
+          ],
+          [
+            " ",
+            79,
+            "CG"
+          ],
+          [
+            " ",
+            79,
+            "OD1"
+          ],
+          [
+            " ",
+            79,
+            "ND2"
+          ],
+          [
+            " ",
+            84,
+            "CB"
+          ],
+          [
+            " ",
+            84,
+            "OG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 702.7244932634075,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "f839d4937891489f848e6f69ccd935df4def94c7c3adc793856c9394c980986d",
+      "mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "one_mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "physical_prefix_sha256": "9ae8b82a9c1c7cc5c5c7dd86efe6560121bf35698b8aaaed8ddd03772f7429d0",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          199
+        ],
+        "support": [
+          [
+            [
+              " ",
+              79,
+              "CB"
+            ],
+            [
+              " ",
+              79,
+              "CG"
+            ],
+            [
+              " ",
+              79,
+              "OD1"
+            ],
+            [
+              " ",
+              79,
+              "ND2"
+            ],
+            [
+              " ",
+              84,
+              "CB"
+            ],
+            [
+              " ",
+              84,
+              "OG"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          1263,
+          1266,
+          1267,
+          1268,
+          1333,
+          1336
+        ],
+        "atoms": [
+          [
+            " ",
+            79,
+            "CB"
+          ],
+          [
+            " ",
+            79,
+            "CG"
+          ],
+          [
+            " ",
+            79,
+            "OD1"
+          ],
+          [
+            " ",
+            79,
+            "ND2"
+          ],
+          [
+            " ",
+            84,
+            "CB"
+          ],
+          [
+            " ",
+            84,
+            "OG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 537.8574704248529,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "8913d68c7e4744c22e2dc7c0d408dedbe060cb26958adb53e2544e7aa5fa3c10",
+      "mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "one_mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "physical_prefix_sha256": "9ae8b82a9c1c7cc5c5c7dd86efe6560121bf35698b8aaaed8ddd03772f7429d0",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          199
+        ],
+        "support": [
+          [
+            [
+              " ",
+              79,
+              "CB"
+            ],
+            [
+              " ",
+              79,
+              "CG"
+            ],
+            [
+              " ",
+              79,
+              "OD1"
+            ],
+            [
+              " ",
+              79,
+              "ND2"
+            ],
+            [
+              " ",
+              84,
+              "CB"
+            ],
+            [
+              " ",
+              84,
+              "OG"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          1263,
+          1266,
+          1267,
+          1268,
+          1333,
+          1336
+        ],
+        "atoms": [
+          [
+            " ",
+            79,
+            "CB"
+          ],
+          [
+            " ",
+            79,
+            "CG"
+          ],
+          [
+            " ",
+            79,
+            "OD1"
+          ],
+          [
+            " ",
+            79,
+            "ND2"
+          ],
+          [
+            " ",
+            84,
+            "CB"
+          ],
+          [
+            " ",
+            84,
+            "OG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 532.4575662018613,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "12eaeef068e138a7d6790d8817a5ab4410d22c4a35dfb035c4335e91674caec8",
+      "mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "one_mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "physical_prefix_sha256": "9ae8b82a9c1c7cc5c5c7dd86efe6560121bf35698b8aaaed8ddd03772f7429d0",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          199
+        ],
+        "support": [
+          [
+            [
+              " ",
+              79,
+              "CB"
+            ],
+            [
+              " ",
+              79,
+              "CG"
+            ],
+            [
+              " ",
+              79,
+              "OD1"
+            ],
+            [
+              " ",
+              79,
+              "ND2"
+            ],
+            [
+              " ",
+              84,
+              "CB"
+            ],
+            [
+              " ",
+              84,
+              "OG"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          1263,
+          1266,
+          1267,
+          1268,
+          1333,
+          1336
+        ],
+        "atoms": [
+          [
+            " ",
+            79,
+            "CB"
+          ],
+          [
+            " ",
+            79,
+            "CG"
+          ],
+          [
+            " ",
+            79,
+            "OD1"
+          ],
+          [
+            " ",
+            79,
+            "ND2"
+          ],
+          [
+            " ",
+            84,
+            "CB"
+          ],
+          [
+            " ",
+            84,
+            "OG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 672.0067999763266,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "90e7a930d096de111feba94f60c0b1f079a08830f92d3270e31f387bc03fc982",
+      "mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "one_mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "physical_prefix_sha256": "9ae8b82a9c1c7cc5c5c7dd86efe6560121bf35698b8aaaed8ddd03772f7429d0",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          199
+        ],
+        "support": [
+          [
+            [
+              " ",
+              79,
+              "CB"
+            ],
+            [
+              " ",
+              79,
+              "CG"
+            ],
+            [
+              " ",
+              79,
+              "OD1"
+            ],
+            [
+              " ",
+              79,
+              "ND2"
+            ],
+            [
+              " ",
+              84,
+              "CB"
+            ],
+            [
+              " ",
+              84,
+              "OG"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          1263,
+          1266,
+          1267,
+          1268,
+          1333,
+          1336
+        ],
+        "atoms": [
+          [
+            " ",
+            79,
+            "CB"
+          ],
+          [
+            " ",
+            79,
+            "CG"
+          ],
+          [
+            " ",
+            79,
+            "OD1"
+          ],
+          [
+            " ",
+            79,
+            "ND2"
+          ],
+          [
+            " ",
+            84,
+            "CB"
+          ],
+          [
+            " ",
+            84,
+            "OG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 691.1059198663266,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "bdc3da3e44b81e1928f107cdcbfef108c82f2f53d445ed968a2be0062bb28f0e",
+      "mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "one_mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "physical_prefix_sha256": "9ae8b82a9c1c7cc5c5c7dd86efe6560121bf35698b8aaaed8ddd03772f7429d0",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          199
+        ],
+        "support": [
+          [
+            [
+              " ",
+              79,
+              "CB"
+            ],
+            [
+              " ",
+              79,
+              "CG"
+            ],
+            [
+              " ",
+              79,
+              "OD1"
+            ],
+            [
+              " ",
+              79,
+              "ND2"
+            ],
+            [
+              " ",
+              84,
+              "CB"
+            ],
+            [
+              " ",
+              84,
+              "OG"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T03",
+      "first": {
+        "atom_indices": [
+          1263,
+          1266,
+          1267,
+          1268,
+          1333,
+          1336
+        ],
+        "atoms": [
+          [
+            " ",
+            79,
+            "CB"
+          ],
+          [
+            " ",
+            79,
+            "CG"
+          ],
+          [
+            " ",
+            79,
+            "OD1"
+          ],
+          [
+            " ",
+            79,
+            "ND2"
+          ],
+          [
+            " ",
+            84,
+            "CB"
+          ],
+          [
+            " ",
+            84,
+            "OG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 589.5561930085117,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "2aeddc17b8919c674f6a5919fe6f4e2da1177b23c5512ffaa2c9f65dcc2b40ba",
+      "mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "one_mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "physical_prefix_sha256": "9ae8b82a9c1c7cc5c5c7dd86efe6560121bf35698b8aaaed8ddd03772f7429d0",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          199
+        ],
+        "support": [
+          [
+            [
+              " ",
+              79,
+              "CB"
+            ],
+            [
+              " ",
+              79,
+              "CG"
+            ],
+            [
+              " ",
+              79,
+              "OD1"
+            ],
+            [
+              " ",
+              79,
+              "ND2"
+            ],
+            [
+              " ",
+              84,
+              "CB"
+            ],
+            [
+              " ",
+              84,
+              "OG"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T03",
+      "first": {
+        "atom_indices": [
+          1263,
+          1266,
+          1267,
+          1268,
+          1333,
+          1336
+        ],
+        "atoms": [
+          [
+            " ",
+            79,
+            "CB"
+          ],
+          [
+            " ",
+            79,
+            "CG"
+          ],
+          [
+            " ",
+            79,
+            "OD1"
+          ],
+          [
+            " ",
+            79,
+            "ND2"
+          ],
+          [
+            " ",
+            84,
+            "CB"
+          ],
+          [
+            " ",
+            84,
+            "OG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 650.4194255834828,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "ace5a9fad911d424bd9007c0e573cec5cb39f73792ea04e32a42d2fd3740fdf9",
+      "mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "one_mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "physical_prefix_sha256": "9ae8b82a9c1c7cc5c5c7dd86efe6560121bf35698b8aaaed8ddd03772f7429d0",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          199
+        ],
+        "support": [
+          [
+            [
+              " ",
+              79,
+              "CB"
+            ],
+            [
+              " ",
+              79,
+              "CG"
+            ],
+            [
+              " ",
+              79,
+              "OD1"
+            ],
+            [
+              " ",
+              79,
+              "ND2"
+            ],
+            [
+              " ",
+              84,
+              "CB"
+            ],
+            [
+              " ",
+              84,
+              "OG"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T11",
+      "first": {
+        "atom_indices": [
+          1263,
+          1266,
+          1267,
+          1268,
+          1333,
+          1336
+        ],
+        "atoms": [
+          [
+            " ",
+            79,
+            "CB"
+          ],
+          [
+            " ",
+            79,
+            "CG"
+          ],
+          [
+            " ",
+            79,
+            "OD1"
+          ],
+          [
+            " ",
+            79,
+            "ND2"
+          ],
+          [
+            " ",
+            84,
+            "CB"
+          ],
+          [
+            " ",
+            84,
+            "OG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 586.2499469424065,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "aae3b5b3fde88f334683964d05d2b9fa0b371681c4f059ad2ece32ca850178ca",
+      "mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "one_mapping_sha256": "4b41ba5ffaa9d2992e816a8da54a50341aabaa6f9d27c87cb791210a0b75dc64",
+      "physical_prefix_sha256": "9ae8b82a9c1c7cc5c5c7dd86efe6560121bf35698b8aaaed8ddd03772f7429d0",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          199
+        ],
+        "support": [
+          [
+            [
+              " ",
+              79,
+              "CB"
+            ],
+            [
+              " ",
+              79,
+              "CG"
+            ],
+            [
+              " ",
+              79,
+              "OD1"
+            ],
+            [
+              " ",
+              79,
+              "ND2"
+            ],
+            [
+              " ",
+              84,
+              "CB"
+            ],
+            [
+              " ",
+              84,
+              "OG"
+            ]
+          ]
+        ]
+      },
+      "system": "1dk8_A"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T01",
+      "first": {
+        "atom_indices": [
+          429,
+          1037
+        ],
+        "atoms": [
+          [
+            " ",
+            30,
+            "CA"
+          ],
+          [
+            " ",
+            70,
+            "CA"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 292.3644382153777,
+        "program_name": "packing_span"
+      },
+      "legacy_task_sha256": "d2c33743cbc9f71e6dcd459a37bdefb1dcdd9ef04fd22fbac3bbd0525ad14822",
+      "mapping_sha256": "b3b3b2a7bc9bda34dbefaf2cfbda6cc7e2a256c7febd007759042cc12f81235a",
+      "one_mapping_sha256": "b3b3b2a7bc9bda34dbefaf2cfbda6cc7e2a256c7febd007759042cc12f81235a",
+      "physical_prefix_sha256": "7016c7db5b2f74efcfc5b59952b3e07950a15c9df9583e4dc6efb9395629669a",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          52
+        ],
+        "support": [
+          [
+            [
+              " ",
+              30,
+              "CA"
+            ],
+            [
+              " ",
+              70,
+              "CA"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T01",
+      "first": {
+        "atom_indices": [
+          429,
+          1037
+        ],
+        "atoms": [
+          [
+            " ",
+            30,
+            "CA"
+          ],
+          [
+            " ",
+            70,
+            "CA"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 274.53930481632875,
+        "program_name": "packing_span"
+      },
+      "legacy_task_sha256": "dfbb9859398c662ca445584a9b21632c3a152770c59e3ae44493354abe5ef8fc",
+      "mapping_sha256": "b3b3b2a7bc9bda34dbefaf2cfbda6cc7e2a256c7febd007759042cc12f81235a",
+      "one_mapping_sha256": "b3b3b2a7bc9bda34dbefaf2cfbda6cc7e2a256c7febd007759042cc12f81235a",
+      "physical_prefix_sha256": "7016c7db5b2f74efcfc5b59952b3e07950a15c9df9583e4dc6efb9395629669a",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          52
+        ],
+        "support": [
+          [
+            [
+              " ",
+              30,
+              "CA"
+            ],
+            [
+              " ",
+              70,
+              "CA"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T02",
+      "first": {
+        "atom_indices": [
+          429,
+          1037
+        ],
+        "atoms": [
+          [
+            " ",
+            30,
+            "CA"
+          ],
+          [
+            " ",
+            70,
+            "CA"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 221.06093553662913,
+        "program_name": "packing_span"
+      },
+      "legacy_task_sha256": "eedcf39450fa7160dd996c522f4a6fafa57016fcf337053fdf19a58b191da7b2",
+      "mapping_sha256": "b3b3b2a7bc9bda34dbefaf2cfbda6cc7e2a256c7febd007759042cc12f81235a",
+      "one_mapping_sha256": "b3b3b2a7bc9bda34dbefaf2cfbda6cc7e2a256c7febd007759042cc12f81235a",
+      "physical_prefix_sha256": "7016c7db5b2f74efcfc5b59952b3e07950a15c9df9583e4dc6efb9395629669a",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          52
+        ],
+        "support": [
+          [
+            [
+              " ",
+              30,
+              "CA"
+            ],
+            [
+              " ",
+              70,
+              "CA"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T02",
+      "first": {
+        "atom_indices": [
+          752,
+          754,
+          756,
+          759
+        ],
+        "atoms": [
+          [
+            " ",
+            53,
+            "N"
+          ],
+          [
+            " ",
+            53,
+            "CA"
+          ],
+          [
+            " ",
+            53,
+            "CB"
+          ],
+          [
+            " ",
+            53,
+            "CG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 207.05198406496058,
+        "program_name": "sidechain_chi1"
+      },
+      "legacy_task_sha256": "b91707711f258e2e252b6dbb8fd86250b85c3dd0a3d8693773e77bee5313314b",
+      "mapping_sha256": "47a601a99cd71885e5e4320adb8250eced98257203c91bdaebf6eb405e2afeba",
+      "one_mapping_sha256": "47a601a99cd71885e5e4320adb8250eced98257203c91bdaebf6eb405e2afeba",
+      "physical_prefix_sha256": "2db0009af187be6cb0c87eb4ce95716a85420bfba70426fa0b844476b06a54bc",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          97
+        ],
+        "support": [
+          [
+            [
+              " ",
+              53,
+              "N"
+            ],
+            [
+              " ",
+              53,
+              "CA"
+            ],
+            [
+              " ",
+              53,
+              "CB"
+            ],
+            [
+              " ",
+              53,
+              "CG"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T02",
+      "first": {
+        "atom_indices": [
+          429,
+          1037
+        ],
+        "atoms": [
+          [
+            " ",
+            30,
+            "CA"
+          ],
+          [
+            " ",
+            70,
+            "CA"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 237.36474499492107,
+        "program_name": "packing_span"
+      },
+      "legacy_task_sha256": "2a9cf1d19197d8957e252a280889beb78f5cdcbbfd92dc8bcc636e4e59b44fa1",
+      "mapping_sha256": "b3b3b2a7bc9bda34dbefaf2cfbda6cc7e2a256c7febd007759042cc12f81235a",
+      "one_mapping_sha256": "b3b3b2a7bc9bda34dbefaf2cfbda6cc7e2a256c7febd007759042cc12f81235a",
+      "physical_prefix_sha256": "7016c7db5b2f74efcfc5b59952b3e07950a15c9df9583e4dc6efb9395629669a",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          52
+        ],
+        "support": [
+          [
+            [
+              " ",
+              30,
+              "CA"
+            ],
+            [
+              " ",
+              70,
+              "CA"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T02",
+      "first": {
+        "atom_indices": [
+          752,
+          754,
+          756,
+          759
+        ],
+        "atoms": [
+          [
+            " ",
+            53,
+            "N"
+          ],
+          [
+            " ",
+            53,
+            "CA"
+          ],
+          [
+            " ",
+            53,
+            "CB"
+          ],
+          [
+            " ",
+            53,
+            "CG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 216.291192293004,
+        "program_name": "sidechain_chi1"
+      },
+      "legacy_task_sha256": "b0f1227f54d04f4cf97dc1676a428cfe1131f3b2fc88a478d71a43472d3e3b9e",
+      "mapping_sha256": "47a601a99cd71885e5e4320adb8250eced98257203c91bdaebf6eb405e2afeba",
+      "one_mapping_sha256": "47a601a99cd71885e5e4320adb8250eced98257203c91bdaebf6eb405e2afeba",
+      "physical_prefix_sha256": "2db0009af187be6cb0c87eb4ce95716a85420bfba70426fa0b844476b06a54bc",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          97
+        ],
+        "support": [
+          [
+            [
+              " ",
+              53,
+              "N"
+            ],
+            [
+              " ",
+              53,
+              "CA"
+            ],
+            [
+              " ",
+              53,
+              "CB"
+            ],
+            [
+              " ",
+              53,
+              "CG"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          345,
+          365,
+          379,
+          586,
+          600,
+          607
+        ],
+        "atoms": [
+          [
+            " ",
+            25,
+            "CA"
+          ],
+          [
+            " ",
+            26,
+            "CA"
+          ],
+          [
+            " ",
+            27,
+            "CA"
+          ],
+          [
+            " ",
+            41,
+            "CA"
+          ],
+          [
+            " ",
+            42,
+            "CA"
+          ],
+          [
+            " ",
+            43,
+            "CA"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 294.7601277346008,
+        "program_name": "packing_contact"
+      },
+      "legacy_task_sha256": "caca6186f9adb4169db54a20327d655241e4dfe0dce24a523b8889d0c43aeb5f",
+      "mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "one_mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "physical_prefix_sha256": "fd03cae14d1fc5b9fd887189fdbce187336c1429886983fc9882f6f98ff0063a",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          31
+        ],
+        "support": [
+          [
+            [
+              " ",
+              25,
+              "CA"
+            ],
+            [
+              " ",
+              26,
+              "CA"
+            ],
+            [
+              " ",
+              27,
+              "CA"
+            ],
+            [
+              " ",
+              41,
+              "CA"
+            ],
+            [
+              " ",
+              42,
+              "CA"
+            ],
+            [
+              " ",
+              43,
+              "CA"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          345,
+          365,
+          379,
+          586,
+          600,
+          607
+        ],
+        "atoms": [
+          [
+            " ",
+            25,
+            "CA"
+          ],
+          [
+            " ",
+            26,
+            "CA"
+          ],
+          [
+            " ",
+            27,
+            "CA"
+          ],
+          [
+            " ",
+            41,
+            "CA"
+          ],
+          [
+            " ",
+            42,
+            "CA"
+          ],
+          [
+            " ",
+            43,
+            "CA"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 316.8684087703653,
+        "program_name": "packing_contact"
+      },
+      "legacy_task_sha256": "6817e23db197ef79831126123072dca8f886530eb67a488e30765c5e9e14b492",
+      "mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "one_mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "physical_prefix_sha256": "fd03cae14d1fc5b9fd887189fdbce187336c1429886983fc9882f6f98ff0063a",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          31
+        ],
+        "support": [
+          [
+            [
+              " ",
+              25,
+              "CA"
+            ],
+            [
+              " ",
+              26,
+              "CA"
+            ],
+            [
+              " ",
+              27,
+              "CA"
+            ],
+            [
+              " ",
+              41,
+              "CA"
+            ],
+            [
+              " ",
+              42,
+              "CA"
+            ],
+            [
+              " ",
+              43,
+              "CA"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          345,
+          365,
+          379,
+          586,
+          600,
+          607
+        ],
+        "atoms": [
+          [
+            " ",
+            25,
+            "CA"
+          ],
+          [
+            " ",
+            26,
+            "CA"
+          ],
+          [
+            " ",
+            27,
+            "CA"
+          ],
+          [
+            " ",
+            41,
+            "CA"
+          ],
+          [
+            " ",
+            42,
+            "CA"
+          ],
+          [
+            " ",
+            43,
+            "CA"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 311.31323965747464,
+        "program_name": "packing_contact"
+      },
+      "legacy_task_sha256": "a5043c5777063d993fa7e39a73cd0074253c93b5722e619d26c2de2d6d60a147",
+      "mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "one_mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "physical_prefix_sha256": "fd03cae14d1fc5b9fd887189fdbce187336c1429886983fc9882f6f98ff0063a",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          31
+        ],
+        "support": [
+          [
+            [
+              " ",
+              25,
+              "CA"
+            ],
+            [
+              " ",
+              26,
+              "CA"
+            ],
+            [
+              " ",
+              27,
+              "CA"
+            ],
+            [
+              " ",
+              41,
+              "CA"
+            ],
+            [
+              " ",
+              42,
+              "CA"
+            ],
+            [
+              " ",
+              43,
+              "CA"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          345,
+          365,
+          379,
+          586,
+          600,
+          607
+        ],
+        "atoms": [
+          [
+            " ",
+            25,
+            "CA"
+          ],
+          [
+            " ",
+            26,
+            "CA"
+          ],
+          [
+            " ",
+            27,
+            "CA"
+          ],
+          [
+            " ",
+            41,
+            "CA"
+          ],
+          [
+            " ",
+            42,
+            "CA"
+          ],
+          [
+            " ",
+            43,
+            "CA"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 334.75433461616524,
+        "program_name": "packing_contact"
+      },
+      "legacy_task_sha256": "3e25fee1b5ca47d43e01f42dd8f7cd2c638bd46e9fe26ea7a67b2b8e9c07e61c",
+      "mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "one_mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "physical_prefix_sha256": "fd03cae14d1fc5b9fd887189fdbce187336c1429886983fc9882f6f98ff0063a",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          31
+        ],
+        "support": [
+          [
+            [
+              " ",
+              25,
+              "CA"
+            ],
+            [
+              " ",
+              26,
+              "CA"
+            ],
+            [
+              " ",
+              27,
+              "CA"
+            ],
+            [
+              " ",
+              41,
+              "CA"
+            ],
+            [
+              " ",
+              42,
+              "CA"
+            ],
+            [
+              " ",
+              43,
+              "CA"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          345,
+          365,
+          379,
+          586,
+          600,
+          607
+        ],
+        "atoms": [
+          [
+            " ",
+            25,
+            "CA"
+          ],
+          [
+            " ",
+            26,
+            "CA"
+          ],
+          [
+            " ",
+            27,
+            "CA"
+          ],
+          [
+            " ",
+            41,
+            "CA"
+          ],
+          [
+            " ",
+            42,
+            "CA"
+          ],
+          [
+            " ",
+            43,
+            "CA"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 290.9116415254366,
+        "program_name": "packing_contact"
+      },
+      "legacy_task_sha256": "e42424eee7949e2b5654929050a310e4d368935f27fdb34d6c6b4afcbe716be1",
+      "mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "one_mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "physical_prefix_sha256": "fd03cae14d1fc5b9fd887189fdbce187336c1429886983fc9882f6f98ff0063a",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          31
+        ],
+        "support": [
+          [
+            [
+              " ",
+              25,
+              "CA"
+            ],
+            [
+              " ",
+              26,
+              "CA"
+            ],
+            [
+              " ",
+              27,
+              "CA"
+            ],
+            [
+              " ",
+              41,
+              "CA"
+            ],
+            [
+              " ",
+              42,
+              "CA"
+            ],
+            [
+              " ",
+              43,
+              "CA"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          345,
+          365,
+          379,
+          586,
+          600,
+          607
+        ],
+        "atoms": [
+          [
+            " ",
+            25,
+            "CA"
+          ],
+          [
+            " ",
+            26,
+            "CA"
+          ],
+          [
+            " ",
+            27,
+            "CA"
+          ],
+          [
+            " ",
+            41,
+            "CA"
+          ],
+          [
+            " ",
+            42,
+            "CA"
+          ],
+          [
+            " ",
+            43,
+            "CA"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 308.44306772448397,
+        "program_name": "packing_contact"
+      },
+      "legacy_task_sha256": "544d94ed8c68a7a374adf211ca07355cbb429eb8ddb1da801ae53e3dcf4bda1f",
+      "mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "one_mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "physical_prefix_sha256": "fd03cae14d1fc5b9fd887189fdbce187336c1429886983fc9882f6f98ff0063a",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          31
+        ],
+        "support": [
+          [
+            [
+              " ",
+              25,
+              "CA"
+            ],
+            [
+              " ",
+              26,
+              "CA"
+            ],
+            [
+              " ",
+              27,
+              "CA"
+            ],
+            [
+              " ",
+              41,
+              "CA"
+            ],
+            [
+              " ",
+              42,
+              "CA"
+            ],
+            [
+              " ",
+              43,
+              "CA"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          345,
+          365,
+          379,
+          586,
+          600,
+          607
+        ],
+        "atoms": [
+          [
+            " ",
+            25,
+            "CA"
+          ],
+          [
+            " ",
+            26,
+            "CA"
+          ],
+          [
+            " ",
+            27,
+            "CA"
+          ],
+          [
+            " ",
+            41,
+            "CA"
+          ],
+          [
+            " ",
+            42,
+            "CA"
+          ],
+          [
+            " ",
+            43,
+            "CA"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 311.90589451352116,
+        "program_name": "packing_contact"
+      },
+      "legacy_task_sha256": "a1757d02c5ad3c77dca54d226a08ded773af0f32d47cea393f55988b3324bab5",
+      "mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "one_mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "physical_prefix_sha256": "fd03cae14d1fc5b9fd887189fdbce187336c1429886983fc9882f6f98ff0063a",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          31
+        ],
+        "support": [
+          [
+            [
+              " ",
+              25,
+              "CA"
+            ],
+            [
+              " ",
+              26,
+              "CA"
+            ],
+            [
+              " ",
+              27,
+              "CA"
+            ],
+            [
+              " ",
+              41,
+              "CA"
+            ],
+            [
+              " ",
+              42,
+              "CA"
+            ],
+            [
+              " ",
+              43,
+              "CA"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T04",
+      "first": {
+        "atom_indices": [
+          345,
+          365,
+          379,
+          586,
+          600,
+          607
+        ],
+        "atoms": [
+          [
+            " ",
+            25,
+            "CA"
+          ],
+          [
+            " ",
+            26,
+            "CA"
+          ],
+          [
+            " ",
+            27,
+            "CA"
+          ],
+          [
+            " ",
+            41,
+            "CA"
+          ],
+          [
+            " ",
+            42,
+            "CA"
+          ],
+          [
+            " ",
+            43,
+            "CA"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 337.3424680513958,
+        "program_name": "packing_contact"
+      },
+      "legacy_task_sha256": "a159a7fc1e2d5ba719288276d192cf3a06531b789a91c56422f685404e04cf2f",
+      "mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "one_mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "physical_prefix_sha256": "fd03cae14d1fc5b9fd887189fdbce187336c1429886983fc9882f6f98ff0063a",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          31
+        ],
+        "support": [
+          [
+            [
+              " ",
+              25,
+              "CA"
+            ],
+            [
+              " ",
+              26,
+              "CA"
+            ],
+            [
+              " ",
+              27,
+              "CA"
+            ],
+            [
+              " ",
+              41,
+              "CA"
+            ],
+            [
+              " ",
+              42,
+              "CA"
+            ],
+            [
+              " ",
+              43,
+              "CA"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T03",
+      "first": {
+        "atom_indices": [
+          345,
+          365,
+          379,
+          586,
+          600,
+          607
+        ],
+        "atoms": [
+          [
+            " ",
+            25,
+            "CA"
+          ],
+          [
+            " ",
+            26,
+            "CA"
+          ],
+          [
+            " ",
+            27,
+            "CA"
+          ],
+          [
+            " ",
+            41,
+            "CA"
+          ],
+          [
+            " ",
+            42,
+            "CA"
+          ],
+          [
+            " ",
+            43,
+            "CA"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 333.13300591509454,
+        "program_name": "packing_contact"
+      },
+      "legacy_task_sha256": "ff00712294e780d15c88f41bff81a0840577f843e2d63cd6d662f723012a9144",
+      "mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "one_mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "physical_prefix_sha256": "fd03cae14d1fc5b9fd887189fdbce187336c1429886983fc9882f6f98ff0063a",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          31
+        ],
+        "support": [
+          [
+            [
+              " ",
+              25,
+              "CA"
+            ],
+            [
+              " ",
+              26,
+              "CA"
+            ],
+            [
+              " ",
+              27,
+              "CA"
+            ],
+            [
+              " ",
+              41,
+              "CA"
+            ],
+            [
+              " ",
+              42,
+              "CA"
+            ],
+            [
+              " ",
+              43,
+              "CA"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T03",
+      "first": {
+        "atom_indices": [
+          10,
+          15,
+          18,
+          735,
+          738
+        ],
+        "atoms": [
+          [
+            " ",
+            2,
+            "CD"
+          ],
+          [
+            " ",
+            2,
+            "CB"
+          ],
+          [
+            " ",
+            2,
+            "CG"
+          ],
+          [
+            " ",
+            51,
+            "CB"
+          ],
+          [
+            " ",
+            51,
+            "OG"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 315.9776598670179,
+        "program_name": "sidechain_packing"
+      },
+      "legacy_task_sha256": "855af1011d2ac0d0e685c109b1357f785625917f360580b9473d92a1600f72c0",
+      "mapping_sha256": "d7d3f3e22cb1a0c19e1199730fbd93a7b6ac5c617b20936faf82953731978c1d",
+      "one_mapping_sha256": "d7d3f3e22cb1a0c19e1199730fbd93a7b6ac5c617b20936faf82953731978c1d",
+      "physical_prefix_sha256": "c96fcd4a9e784b702468526bc6db9100a5f62cd0f4d491f6a436293ba36a2023",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          112
+        ],
+        "support": [
+          [
+            [
+              " ",
+              2,
+              "CD"
+            ],
+            [
+              " ",
+              2,
+              "CB"
+            ],
+            [
+              " ",
+              2,
+              "CG"
+            ],
+            [
+              " ",
+              51,
+              "CB"
+            ],
+            [
+              " ",
+              51,
+              "OG"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    },
+    {
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "family": "T11",
+      "first": {
+        "atom_indices": [
+          345,
+          365,
+          379,
+          586,
+          600,
+          607
+        ],
+        "atoms": [
+          [
+            " ",
+            25,
+            "CA"
+          ],
+          [
+            " ",
+            26,
+            "CA"
+          ],
+          [
+            " ",
+            27,
+            "CA"
+          ],
+          [
+            " ",
+            41,
+            "CA"
+          ],
+          [
+            " ",
+            42,
+            "CA"
+          ],
+          [
+            " ",
+            43,
+            "CA"
+          ]
+        ],
+        "direct_observable": false,
+        "estimated_utility": 306.6965242951363,
+        "program_name": "packing_contact"
+      },
+      "legacy_task_sha256": "3a41e7d49c5f6a35378e52391f87533ace33b8d66162f651dcb50e29ed287c40",
+      "mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "one_mapping_sha256": "dac012b773bcb5471363f82e6bef2081d2e3aba054740a483f233fcc68447f40",
+      "physical_prefix_sha256": "fd03cae14d1fc5b9fd887189fdbce187336c1429886983fc9882f6f98ff0063a",
+      "proposal": {
+        "action": "STOP",
+        "history": [
+          3
+        ],
+        "ids": [
+          31
+        ],
+        "support": [
+          [
+            [
+              " ",
+              25,
+              "CA"
+            ],
+            [
+              " ",
+              26,
+              "CA"
+            ],
+            [
+              " ",
+              27,
+              "CA"
+            ],
+            [
+              " ",
+              41,
+              "CA"
+            ],
+            [
+              " ",
+              42,
+              "CA"
+            ],
+            [
+              " ",
+              43,
+              "CA"
+            ]
+          ]
+        ]
+      },
+      "system": "1h02_B"
+    }
+  ],
+  "second_config_sha256": "bbc75f7dda53259a87ae73b55415d0783f118852a436abcc31e55ed7571f06d5",
+  "second_weights_sha256": "a15eacdc514b7751818ccc1eddbd4acba1fbd3bc8e8453fe07df767f29a6e18b"
+}
