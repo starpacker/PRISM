@@ -1,0 +1,1535 @@
+{
+  "confirmation_test": "NOT_RUN",
+  "development_overlap": "R2/R3 reuse canonical training protein groups and use independent trajectories. Unseen-protein track excludes training clusters.",
+  "device": "CPU",
+  "evaluation_workers": 5,
+  "fit_sha256": "05b8be587f9240b3c508944c24518c3b6b9fd940c1635ee9f749ffea0faa148b",
+  "independent_free_rollout": "NOT_RUN",
+  "observed_history_ns": 2.0,
+  "phase_02_go": false,
+  "raw_sha256": "2e829561ba0d6a62fba3799e5ced96572cb66e436062add297e4d598a739baf3",
+  "retained_history_ns": 0.2,
+  "torch_threads": 1,
+  "tracks": {
+    "validation_protein": {
+      "T01": {
+        "blind": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.3105653476694332,
+            0.0015461553842554818
+          ],
+          "future_risk_delta": -0.14432980293552494,
+          "hard_action_change_rate": 0.9803921568627451,
+          "loss_attention": 2.087939611494211,
+          "loss_ci95": [
+            -0.41352691287866344,
+            0.008673834622083765
+          ],
+          "loss_control": 2.2774431675207376,
+          "loss_delta": -0.18950355602652677,
+          "query_count": 102
+        },
+        "direct_ast": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            0.12197426766588232,
+            0.5176537908253385
+          ],
+          "future_risk_delta": 0.2889769487482234,
+          "hard_action_change_rate": null,
+          "loss_attention": 2.087939611494211,
+          "loss_ci95": [
+            0.4473816039041893,
+            1.018619729100644
+          ],
+          "loss_control": 1.4002772172322626,
+          "loss_delta": 0.6876623942619476,
+          "query_count": 102
+        },
+        "oracle_bank": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            0.16550263881098976,
+            0.5077984401915372
+          ],
+          "future_risk_delta": 0.3151324025723834,
+          "hard_action_change_rate": null,
+          "loss_attention": 2.087939611494211,
+          "loss_ci95": [
+            0.21257798631750138,
+            0.6555149288849026
+          ],
+          "loss_control": 1.6807164505645409,
+          "loss_delta": 0.4072231609296695,
+          "query_count": 102
+        },
+        "pooled": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.0048428174628135975,
+            0.010867139083286546
+          ],
+          "future_risk_delta": 0.002359634178044275,
+          "hard_action_change_rate": 0.11764705882352941,
+          "loss_attention": 2.087939611494211,
+          "loss_ci95": [
+            -0.006655848368145053,
+            0.031930244861847576
+          ],
+          "loss_control": 2.0788997613666886,
+          "loss_delta": 0.009039850127522089,
+          "query_count": 102
+        },
+        "wrong_family": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.3368281668832961,
+            0.06595869984123437
+          ],
+          "future_risk_delta": -0.12028791017704757,
+          "hard_action_change_rate": 1.0,
+          "loss_attention": 2.087939611494211,
+          "loss_ci95": [
+            -0.4354530618207963,
+            0.08486094330670167
+          ],
+          "loss_control": 2.24763124646628,
+          "loss_delta": -0.15969163497206912,
+          "query_count": 102
+        },
+        "wrong_region": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.25187854855840935,
+            0.0915198265243893
+          ],
+          "future_risk_delta": -0.07199547731189539,
+          "hard_action_change_rate": 1.0,
+          "loss_attention": 2.087939611494211,
+          "loss_ci95": [
+            -0.37753233179259754,
+            0.11215375588940005
+          ],
+          "loss_control": 2.2063844185205035,
+          "loss_delta": -0.11844480702629301,
+          "query_count": 102
+        }
+      },
+      "T02": {
+        "blind": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.15532303209773032,
+            0.00719637116510092
+          ],
+          "future_risk_delta": -0.05545778241289225,
+          "hard_action_change_rate": 0.9901960784313726,
+          "loss_attention": 1.9302874701363821,
+          "loss_ci95": [
+            -0.19391309037880025,
+            -0.02620214060924533
+          ],
+          "loss_control": 2.0309919804322707,
+          "loss_delta": -0.10070451029588844,
+          "query_count": 204
+        },
+        "direct_ast": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.4847490106180309,
+            -0.004313729101593291
+          ],
+          "future_risk_delta": -0.188753039180547,
+          "hard_action_change_rate": null,
+          "loss_attention": 1.9302874701363821,
+          "loss_ci95": [
+            -0.07555551993333148,
+            0.3042508952344126
+          ],
+          "loss_control": 1.7774982124062977,
+          "loss_delta": 0.15278925773008475,
+          "query_count": 204
+        },
+        "oracle_bank": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            0.0484165455628227,
+            0.17271899685520128
+          ],
+          "future_risk_delta": 0.1031758665174537,
+          "hard_action_change_rate": null,
+          "loss_attention": 1.9302874701363821,
+          "loss_ci95": [
+            0.09032546478348505,
+            0.2542565294927502
+          ],
+          "loss_control": 1.7672667805786624,
+          "loss_delta": 0.16302068955772006,
+          "query_count": 204
+        },
+        "pooled": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.012301148371726965,
+            0.004977826751335196
+          ],
+          "future_risk_delta": -0.002851320894168821,
+          "hard_action_change_rate": 0.0784313725490196,
+          "loss_attention": 1.9302874701363821,
+          "loss_ci95": [
+            -0.00541749708928548,
+            0.038476708438052266
+          ],
+          "loss_control": 1.9193519319495898,
+          "loss_delta": 0.010935538186792673,
+          "query_count": 204
+        },
+        "wrong_family": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.0613567185317008,
+            0.004786706321639511
+          ],
+          "future_risk_delta": -0.024561930921664626,
+          "hard_action_change_rate": 1.0,
+          "loss_attention": 1.9302874701363821,
+          "loss_ci95": [
+            -0.11800502232692862,
+            -0.03449414890042271
+          ],
+          "loss_control": 2.002925458521601,
+          "loss_delta": -0.07263798838521862,
+          "query_count": 204
+        },
+        "wrong_region": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.0472486013499146,
+            0.006654861580140411
+          ],
+          "future_risk_delta": -0.018230324510084484,
+          "hard_action_change_rate": 0.7549019607843137,
+          "loss_attention": 1.9302874701363821,
+          "loss_ci95": [
+            -0.08605345996207484,
+            -0.024250039955817617
+          ],
+          "loss_control": 1.9819157843408106,
+          "loss_delta": -0.05162831420442853,
+          "query_count": 204
+        }
+      },
+      "T03": {
+        "blind": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.005996418443651018,
+            0.007920223387432155
+          ],
+          "future_risk_delta": 0.0012753152002443764,
+          "hard_action_change_rate": 0.9509803921568627,
+          "loss_attention": 1.0650506372079056,
+          "loss_ci95": [
+            -0.09378999038599417,
+            0.0008283170680230768
+          ],
+          "loss_control": 1.102383164355377,
+          "loss_delta": -0.03733252714747149,
+          "query_count": 102
+        },
+        "direct_ast": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.012160347739979316,
+            0.014206806761745757
+          ],
+          "future_risk_delta": 0.0016743501647430757,
+          "hard_action_change_rate": null,
+          "loss_attention": 1.0650506372079056,
+          "loss_ci95": [
+            0.5770455246206597,
+            1.1953703622842098
+          ],
+          "loss_control": 0.21717833812053863,
+          "loss_delta": 0.8478722990873668,
+          "query_count": 102
+        },
+        "oracle_bank": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            0.011095576652076852,
+            0.025164060796095015
+          ],
+          "future_risk_delta": 0.017723504053773365,
+          "hard_action_change_rate": null,
+          "loss_attention": 1.0650506372079056,
+          "loss_ci95": [
+            0.056614087013311505,
+            0.10507214659447676
+          ],
+          "loss_control": 0.9862930571429268,
+          "loss_delta": 0.07875758006497861,
+          "query_count": 102
+        },
+        "pooled": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.0024256466736225298,
+            0.004487445457575248
+          ],
+          "future_risk_delta": 0.0010164958759122712,
+          "hard_action_change_rate": 0.6078431372549019,
+          "loss_attention": 1.0650506372079056,
+          "loss_ci95": [
+            -0.011913006899723522,
+            0.006274384835822275
+          ],
+          "loss_control": 1.0674701842040017,
+          "loss_delta": -0.002419546996096341,
+          "query_count": 102
+        },
+        "wrong_family": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.0065560625451350826,
+            0.006883326409822136
+          ],
+          "future_risk_delta": 0.000690871661209096,
+          "hard_action_change_rate": 0.9901960784313726,
+          "loss_attention": 1.0650506372079056,
+          "loss_ci95": [
+            -0.03686853462736516,
+            0.00408183694819366
+          ],
+          "loss_control": 1.0791052627175504,
+          "loss_delta": -0.01405462550964494,
+          "query_count": 102
+        },
+        "wrong_region": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.013813664174329878,
+            0.0029503453665605723
+          ],
+          "future_risk_delta": -0.0038361385967957307,
+          "hard_action_change_rate": 1.0,
+          "loss_attention": 1.0650506372079056,
+          "loss_ci95": [
+            -0.10498714807847785,
+            -0.00318464349200473
+          ],
+          "loss_control": 1.1105963473259033,
+          "loss_delta": -0.04554571011799805,
+          "query_count": 102
+        }
+      },
+      "T04": {
+        "blind": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.0111977527457826,
+            0.008219325141609486
+          ],
+          "future_risk_delta": -0.0008602883033025771,
+          "hard_action_change_rate": 0.9137254901960784,
+          "loss_attention": 1.072908385192703,
+          "loss_ci95": [
+            -0.25891220292372163,
+            -0.014010491572161164
+          ],
+          "loss_control": 1.1783800384535759,
+          "loss_delta": -0.10547165326087306,
+          "query_count": 255
+        },
+        "direct_ast": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            0.0027251480564727593,
+            0.016166500533475892
+          ],
+          "future_risk_delta": 0.009406349595555932,
+          "hard_action_change_rate": null,
+          "loss_attention": 1.072908385192703,
+          "loss_ci95": [
+            0.4097139381171394,
+            1.8186157829570049
+          ],
+          "loss_control": 0.1594284416590763,
+          "loss_delta": 0.9134799435336266,
+          "query_count": 255
+        },
+        "oracle_bank": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            0.023760424153445238,
+            0.04082277455173168
+          ],
+          "future_risk_delta": 0.03187294298754114,
+          "hard_action_change_rate": null,
+          "loss_attention": 1.072908385192703,
+          "loss_ci95": [
+            0.10910371372654623,
+            1.4270573007330014
+          ],
+          "loss_control": 0.5123910184898586,
+          "loss_delta": 0.5605173667028442,
+          "query_count": 255
+        },
+        "pooled": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.0019778581386055544,
+            0.002160360434570889
+          ],
+          "future_risk_delta": -2.1121578875211417e-05,
+          "hard_action_change_rate": 0.23137254901960785,
+          "loss_attention": 1.072908385192703,
+          "loss_ci95": [
+            0.0017508106687913912,
+            0.012656135218249598
+          ],
+          "loss_control": 1.066096098790775,
+          "loss_delta": 0.006812286401927781,
+          "query_count": 255
+        },
+        "wrong_family": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.012425279550214248,
+            0.004286705661861965
+          ],
+          "future_risk_delta": -0.0035379824735516765,
+          "hard_action_change_rate": 0.9607843137254902,
+          "loss_attention": 1.072908385192703,
+          "loss_ci95": [
+            -0.06703346350519085,
+            1.2458422656201593
+          ],
+          "loss_control": 0.6888812542943245,
+          "loss_delta": 0.38402713089837837,
+          "query_count": 255
+        },
+        "wrong_region": {
+          "cluster_count": 51,
+          "future_risk_ci95": [
+            -0.004967687956852055,
+            0.009535365028054119
+          ],
+          "future_risk_delta": 0.0022903685389151296,
+          "hard_action_change_rate": 0.9755102040816327,
+          "loss_attention": 0.6502929026931576,
+          "loss_ci95": [
+            -0.04607888535321871,
+            0.009694311866360055
+          ],
+          "loss_control": 0.6670544774242009,
+          "loss_delta": -0.0167615747310434,
+          "query_count": 245
+        }
+      },
+      "T11": {
+        "blind": {
+          "cluster_count": 39,
+          "future_risk_ci95": [
+            -0.0017609776513946428,
+            -9.77625654788563e-05
+          ],
+          "future_risk_delta": -0.0008089587821591621,
+          "hard_action_change_rate": 0.2564102564102564,
+          "loss_attention": 0.559384931620284,
+          "loss_ci95": [
+            -0.010216276546312448,
+            0.024839115921059234
+          ],
+          "loss_control": 0.5551087135231129,
+          "loss_delta": 0.004276218097171232,
+          "query_count": 39
+        },
+        "direct_ast": {
+          "cluster_count": 39,
+          "future_risk_ci95": [
+            -0.0006220654901151633,
+            0.008103413035626183
+          ],
+          "future_risk_delta": 0.003277067044716752,
+          "hard_action_change_rate": null,
+          "loss_attention": 0.559384931620284,
+          "loss_ci95": [
+            0.3920584699923114,
+            0.6355251945095812
+          ],
+          "loss_control": 0.05406469476810901,
+          "loss_delta": 0.5053202368521752,
+          "query_count": 39
+        },
+        "oracle_bank": {
+          "cluster_count": 39,
+          "future_risk_ci95": [
+            -0.00035434727853891565,
+            0.007086924916824678
+          ],
+          "future_risk_delta": 0.002523743215371034,
+          "hard_action_change_rate": null,
+          "loss_attention": 0.559384931620284,
+          "loss_ci95": [
+            0.10046501811948565,
+            0.26488307261435984
+          ],
+          "loss_control": 0.3853346196977574,
+          "loss_delta": 0.1740503119225267,
+          "query_count": 39
+        },
+        "pooled": {
+          "cluster_count": 39,
+          "future_risk_ci95": [
+            -0.0015416656398018224,
+            0.0
+          ],
+          "future_risk_delta": -0.0005896467705663418,
+          "hard_action_change_rate": 0.2564102564102564,
+          "loss_attention": 0.559384931620284,
+          "loss_ci95": [
+            -0.0074767730295296365,
+            0.02861581630427801
+          ],
+          "loss_control": 0.5512670341438934,
+          "loss_delta": 0.00811789747639061,
+          "query_count": 39
+        },
+        "wrong_family": {
+          "cluster_count": 39,
+          "future_risk_ci95": [
+            -0.01673382531777136,
+            0.0004056089260030625
+          ],
+          "future_risk_delta": -0.005864087935670824,
+          "hard_action_change_rate": 0.9743589743589743,
+          "loss_attention": 0.559384931620284,
+          "loss_ci95": [
+            -0.08029369732755608,
+            0.06212721083124756
+          ],
+          "loss_control": 0.5687102221090536,
+          "loss_delta": -0.009325290488769435,
+          "query_count": 39
+        }
+      }
+    },
+    "validation_replica": {
+      "T01": {
+        "blind": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.17343790792816186,
+            -0.03301603464304425
+          ],
+          "future_risk_delta": -0.09499133906862585,
+          "hard_action_change_rate": 0.9166666666666666,
+          "loss_attention": 2.912972634795779,
+          "loss_ci95": [
+            -0.25260424303385187,
+            -0.05587045098057922
+          ],
+          "loss_control": 3.0562438092343074,
+          "loss_delta": -0.14327117443852846,
+          "query_count": 60
+        },
+        "direct_ast": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            0.06605259612693362,
+            1.1840380432002746
+          ],
+          "future_risk_delta": 0.4571476137575029,
+          "hard_action_change_rate": null,
+          "loss_attention": 2.912972634795779,
+          "loss_ci95": [
+            0.38709050986037125,
+            2.2078136583776917
+          ],
+          "loss_control": 1.8942340937670927,
+          "loss_delta": 1.0187385410286856,
+          "query_count": 60
+        },
+        "oracle_bank": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            0.10739745177065273,
+            0.6998775251148118
+          ],
+          "future_risk_delta": 0.317057025179032,
+          "hard_action_change_rate": null,
+          "loss_attention": 2.912972634795779,
+          "loss_ci95": [
+            0.13497372218075565,
+            0.8034279622768262
+          ],
+          "loss_control": 2.5410289373577677,
+          "loss_delta": 0.3719436974380107,
+          "query_count": 60
+        },
+        "pooled": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.0027796425625671232,
+            0.0012620195168764263
+          ],
+          "future_risk_delta": -0.00043978233945607403,
+          "hard_action_change_rate": 0.06666666666666667,
+          "loss_attention": 2.912972634795779,
+          "loss_ci95": [
+            -0.004735259089542362,
+            0.005437444610818535
+          ],
+          "loss_control": 2.9126993126487264,
+          "loss_delta": 0.0002733221470521574,
+          "query_count": 60
+        },
+        "wrong_family": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.12743260700097883,
+            -0.0069625012309484265
+          ],
+          "future_risk_delta": -0.05585151754364604,
+          "hard_action_change_rate": 1.0,
+          "loss_attention": 2.912972634795779,
+          "loss_ci95": [
+            -0.17884567722490588,
+            -0.026042596081418103
+          ],
+          "loss_control": 3.000548559883112,
+          "loss_delta": -0.08757592508733311,
+          "query_count": 60
+        },
+        "wrong_region": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.2722452353798932,
+            -0.04127839486474023
+          ],
+          "future_risk_delta": -0.1414808533431655,
+          "hard_action_change_rate": 1.0,
+          "loss_attention": 2.912972634795779,
+          "loss_ci95": [
+            -0.3632612252935972,
+            -0.05730800753195557
+          ],
+          "loss_control": 3.1019027337319347,
+          "loss_delta": -0.18893009893615656,
+          "query_count": 60
+        }
+      },
+      "T02": {
+        "blind": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.09536632959362625,
+            -0.001501097633493967
+          ],
+          "future_risk_delta": -0.04230612711039175,
+          "hard_action_change_rate": 1.0,
+          "loss_attention": 3.5950296896310117,
+          "loss_ci95": [
+            -0.1717306019115529,
+            0.03168439163417257
+          ],
+          "loss_control": 3.671280546044846,
+          "loss_delta": -0.07625085641383532,
+          "query_count": 120
+        },
+        "direct_ast": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -5.788833648089152,
+            -0.03733179441150298
+          ],
+          "future_risk_delta": -1.9853813100927942,
+          "hard_action_change_rate": null,
+          "loss_attention": 3.5950296896310117,
+          "loss_ci95": [
+            -4.427159578773273,
+            0.23055585208150067
+          ],
+          "loss_control": 4.93043561784121,
+          "loss_delta": -1.3354059282101998,
+          "query_count": 120
+        },
+        "oracle_bank": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            0.026551660096863106,
+            0.07774332148092966
+          ],
+          "future_risk_delta": 0.05040900545192289,
+          "hard_action_change_rate": null,
+          "loss_attention": 3.5950296896310117,
+          "loss_ci95": [
+            0.06895129317293357,
+            0.2085983168661058
+          ],
+          "loss_control": 3.4694346305251544,
+          "loss_delta": 0.12559505910585633,
+          "query_count": 120
+        },
+        "pooled": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.004878345505110734,
+            0.0022498005464985957
+          ],
+          "future_risk_delta": -0.0012423948070996893,
+          "hard_action_change_rate": 0.11666666666666667,
+          "loss_attention": 3.5950296896310117,
+          "loss_ci95": [
+            -0.013943368987535036,
+            0.0029531550483165147
+          ],
+          "loss_control": 3.600348486255934,
+          "loss_delta": -0.005318796624922739,
+          "query_count": 120
+        },
+        "wrong_family": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.12023574508154186,
+            -0.021441246643380377
+          ],
+          "future_risk_delta": -0.06811451458099627,
+          "hard_action_change_rate": 1.0,
+          "loss_attention": 3.5950296896310117,
+          "loss_ci95": [
+            -0.20736352227326857,
+            0.007251886920551237
+          ],
+          "loss_control": 3.701754026478122,
+          "loss_delta": -0.10672433684711087,
+          "query_count": 120
+        },
+        "wrong_region": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.022831068064738266,
+            0.006215001344529761
+          ],
+          "future_risk_delta": -0.007938749733968072,
+          "hard_action_change_rate": 0.75,
+          "loss_attention": 3.5950296896310117,
+          "loss_ci95": [
+            -0.06290207078624574,
+            0.01840767279954109
+          ],
+          "loss_control": 3.62271151740965,
+          "loss_delta": -0.027681827778638833,
+          "query_count": 120
+        }
+      },
+      "T03": {
+        "blind": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.009753163100269545,
+            0.01056723193138833
+          ],
+          "future_risk_delta": 0.0001276166061662587,
+          "hard_action_change_rate": 0.9166666666666666,
+          "loss_attention": 1.1847506320577825,
+          "loss_ci95": [
+            -0.046253445266577486,
+            0.01838013975077175
+          ],
+          "loss_control": 1.2014104426405876,
+          "loss_delta": -0.016659810582804954,
+          "query_count": 60
+        },
+        "direct_ast": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            0.005044792575058906,
+            0.018205842778773223
+          ],
+          "future_risk_delta": 0.011676994078218712,
+          "hard_action_change_rate": null,
+          "loss_attention": 1.1847506320577825,
+          "loss_ci95": [
+            0.41460758127323677,
+            1.6104547185924107
+          ],
+          "loss_control": 0.22957584249900695,
+          "loss_delta": 0.9551747895587759,
+          "query_count": 60
+        },
+        "oracle_bank": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            0.013487356375490494,
+            0.03008442561856029
+          ],
+          "future_risk_delta": 0.02116666754232612,
+          "hard_action_change_rate": null,
+          "loss_attention": 1.1847506320577825,
+          "loss_ci95": [
+            0.050556844644917595,
+            0.10612097693379252
+          ],
+          "loss_control": 1.1093740672515169,
+          "loss_delta": 0.07537656480626573,
+          "query_count": 60
+        },
+        "pooled": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            0.00023387729096869134,
+            0.012180603280439309
+          ],
+          "future_risk_delta": 0.005354417699513075,
+          "hard_action_change_rate": 0.5833333333333334,
+          "loss_attention": 1.1847506320577825,
+          "loss_ci95": [
+            -0.09909787176021614,
+            0.04198009258920021
+          ],
+          "loss_control": 1.2018342705430285,
+          "loss_delta": -0.01708363848524602,
+          "query_count": 60
+        },
+        "wrong_family": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.01263154119304422,
+            0.008932860109927903
+          ],
+          "future_risk_delta": -0.0017971372714701728,
+          "hard_action_change_rate": 1.0,
+          "loss_attention": 1.1847506320577825,
+          "loss_ci95": [
+            -0.0647319328524417,
+            0.020484185690111033
+          ],
+          "loss_control": 1.207175051487408,
+          "loss_delta": -0.022424419429625374,
+          "query_count": 60
+        },
+        "wrong_region": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.0066495634671431105,
+            0.011108220487025795
+          ],
+          "future_risk_delta": 0.0011866678242362363,
+          "hard_action_change_rate": 1.0,
+          "loss_attention": 1.1847506320577825,
+          "loss_ci95": [
+            -0.04249031184348169,
+            0.0228135914930309
+          ],
+          "loss_control": 1.1944315998960913,
+          "loss_delta": -0.009680967838308581,
+          "query_count": 60
+        }
+      },
+      "T04": {
+        "blind": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.012430936196040354,
+            0.016122380936917823
+          ],
+          "future_risk_delta": 0.0019445952712387165,
+          "hard_action_change_rate": 0.9261744966442953,
+          "loss_attention": 1.5855314581322737,
+          "loss_ci95": [
+            -0.05708621212174445,
+            0.055248324288882794
+          ],
+          "loss_control": 1.5907655993650893,
+          "loss_delta": -0.005234141232815555,
+          "query_count": 149
+        },
+        "direct_ast": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            0.010633292861658945,
+            0.029228779793208037
+          ],
+          "future_risk_delta": 0.019135837011650565,
+          "hard_action_change_rate": null,
+          "loss_attention": 1.5855314581322737,
+          "loss_ci95": [
+            0.4525258922411705,
+            2.877337489207919
+          ],
+          "loss_control": 0.1580794097251799,
+          "loss_delta": 1.427452048407094,
+          "query_count": 149
+        },
+        "oracle_bank": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            0.030354373477705227,
+            0.05104210603412001
+          ],
+          "future_risk_delta": 0.04036125324071534,
+          "hard_action_change_rate": null,
+          "loss_attention": 1.5855314581322737,
+          "loss_ci95": [
+            0.1267912077849287,
+            0.35618177648908317
+          ],
+          "loss_control": 1.3589515163913728,
+          "loss_delta": 0.22657994174090101,
+          "query_count": 149
+        },
+        "pooled": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.0013242655675589341,
+            0.008043740151892447
+          ],
+          "future_risk_delta": 0.002689175026008717,
+          "hard_action_change_rate": 0.15436241610738255,
+          "loss_attention": 1.5855314581322737,
+          "loss_ci95": [
+            0.0027710678486360806,
+            0.08999756674851923
+          ],
+          "loss_control": 1.5507509269254873,
+          "loss_delta": 0.03478053120678684,
+          "query_count": 149
+        },
+        "wrong_family": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.015024525994800576,
+            0.009827296251116046
+          ],
+          "future_risk_delta": -0.00240921788593818,
+          "hard_action_change_rate": 0.959731543624161,
+          "loss_attention": 1.5855314581322737,
+          "loss_ci95": [
+            -0.056993389499797424,
+            0.06238713700125397
+          ],
+          "loss_control": 1.58793422278,
+          "loss_delta": -0.0024027646477256174,
+          "query_count": 149
+        },
+        "wrong_region": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.005402322533061118,
+            0.01954966097325643
+          ],
+          "future_risk_delta": 0.006850784427259724,
+          "hard_action_change_rate": 0.9855072463768116,
+          "loss_attention": 1.7454309851918823,
+          "loss_ci95": [
+            -0.0680869700044346,
+            0.056840784425707606
+          ],
+          "loss_control": 1.7522156978474326,
+          "loss_delta": -0.0067847126555504456,
+          "query_count": 138
+        }
+      },
+      "T11": {
+        "blind": {
+          "cluster_count": 18,
+          "future_risk_ci95": [
+            -0.003913170609828431,
+            0.0
+          ],
+          "future_risk_delta": -0.0013335457789277888,
+          "hard_action_change_rate": 0.2222222222222222,
+          "loss_attention": 1.086293457593825,
+          "loss_ci95": [
+            -0.017920973073125363,
+            0.00033720654611486204
+          ],
+          "loss_control": 1.0930122451699857,
+          "loss_delta": -0.006718787576160732,
+          "query_count": 18
+        },
+        "direct_ast": {
+          "cluster_count": 18,
+          "future_risk_ci95": [
+            -0.00840492649108727,
+            0.016481409997860096
+          ],
+          "future_risk_delta": 0.004460013306635685,
+          "hard_action_change_rate": null,
+          "loss_attention": 1.086293457593825,
+          "loss_ci95": [
+            0.3786521099941442,
+            1.9386226148436665
+          ],
+          "loss_control": 0.09871528421011852,
+          "loss_delta": 0.9875781733837066,
+          "query_count": 18
+        },
+        "oracle_bank": {
+          "cluster_count": 18,
+          "future_risk_ci95": [
+            -0.0017168032852211976,
+            0.02296269134798975
+          ],
+          "future_risk_delta": 0.00905300216451849,
+          "hard_action_change_rate": null,
+          "loss_attention": 1.086293457593825,
+          "loss_ci95": [
+            0.07090278262380932,
+            0.20776267823211905
+          ],
+          "loss_control": 0.9579901885432821,
+          "loss_delta": 0.1283032690505429,
+          "query_count": 18
+        },
+        "pooled": {
+          "cluster_count": 18,
+          "future_risk_ci95": [
+            -0.0002624001808648052,
+            0.0
+          ],
+          "future_risk_delta": -8.746672695493507e-05,
+          "hard_action_change_rate": 0.16666666666666666,
+          "loss_attention": 1.086293457593825,
+          "loss_ci95": [
+            -0.0036674916935516464,
+            0.001995795358258723
+          ],
+          "loss_control": 1.0871372401291655,
+          "loss_delta": -0.0008437825353404352,
+          "query_count": 18
+        },
+        "wrong_family": {
+          "cluster_count": 18,
+          "future_risk_ci95": [
+            -0.010795143884705568,
+            0.005586207457014726
+          ],
+          "future_risk_delta": -0.0010182715005256652,
+          "hard_action_change_rate": 0.8888888888888888,
+          "loss_attention": 1.086293457593825,
+          "loss_ci95": [
+            -0.020742926803046857,
+            0.017521458842558128
+          ],
+          "loss_control": 1.0875801655552122,
+          "loss_delta": -0.0012867079613871932,
+          "query_count": 18
+        }
+      }
+    },
+    "validation_replica_3": {
+      "T01": {
+        "blind": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.9822095118452236,
+            0.06840050390222348
+          ],
+          "future_risk_delta": -0.31380025981432763,
+          "hard_action_change_rate": 0.9333333333333333,
+          "loss_attention": 1.9929820181423332,
+          "loss_ci95": [
+            -1.1334219615759877,
+            0.05539651655295586
+          ],
+          "loss_control": 2.368335835540486,
+          "loss_delta": -0.37535381739815343,
+          "query_count": 60
+        },
+        "direct_ast": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            0.11084934447466285,
+            0.5036979873858513
+          ],
+          "future_risk_delta": 0.2803059956890705,
+          "hard_action_change_rate": null,
+          "loss_attention": 1.9929820181423332,
+          "loss_ci95": [
+            0.45342099434668215,
+            0.90007595477583
+          ],
+          "loss_control": 1.3495645532130527,
+          "loss_delta": 0.6434174649292806,
+          "query_count": 60
+        },
+        "oracle_bank": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            0.11707306434827947,
+            0.44256165092005967
+          ],
+          "future_risk_delta": 0.25247451614032596,
+          "hard_action_change_rate": null,
+          "loss_attention": 1.9929820181423332,
+          "loss_ci95": [
+            0.1701559007289534,
+            0.5263871469864776
+          ],
+          "loss_control": 1.6750799242037568,
+          "loss_delta": 0.31790209393857616,
+          "query_count": 60
+        },
+        "pooled": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.0034510509889691316,
+            0.0014439222899617966
+          ],
+          "future_risk_delta": -0.0008119119845420981,
+          "hard_action_change_rate": 0.08333333333333333,
+          "loss_attention": 1.9929820181423332,
+          "loss_ci95": [
+            -0.01004246396821626,
+            0.00027110508081487443
+          ],
+          "loss_control": 1.9964009313276454,
+          "loss_delta": -0.003418913185311782,
+          "query_count": 60
+        },
+        "wrong_family": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.06291691850093208,
+            0.18603121117139462
+          ],
+          "future_risk_delta": 0.04551116691190667,
+          "hard_action_change_rate": 1.0,
+          "loss_attention": 1.9929820181423332,
+          "loss_ci95": [
+            -0.07944173978213823,
+            0.1803206635199418
+          ],
+          "loss_control": 1.9567683144184767,
+          "loss_delta": 0.03621370372385632,
+          "query_count": 60
+        },
+        "wrong_region": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.07833413632025683,
+            0.10422964187948931
+          ],
+          "future_risk_delta": 0.0029114969290018593,
+          "hard_action_change_rate": 1.0,
+          "loss_attention": 1.9929820181423332,
+          "loss_ci95": [
+            -0.10742140139013497,
+            0.1104044656367017
+          ],
+          "loss_control": 2.003029944201022,
+          "loss_delta": -0.010047926058688643,
+          "query_count": 60
+        }
+      },
+      "T02": {
+        "blind": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.17881739144934095,
+            0.09304335283367711
+          ],
+          "future_risk_delta": -0.03906189423752444,
+          "hard_action_change_rate": 1.0,
+          "loss_attention": 1.6790935769432602,
+          "loss_ci95": [
+            -0.24773282392706858,
+            0.02147449740605959
+          ],
+          "loss_control": 1.7853125899095885,
+          "loss_delta": -0.10621901296632809,
+          "query_count": 120
+        },
+        "direct_ast": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.032538486523065666,
+            0.03302730323001028
+          ],
+          "future_risk_delta": -0.0028495572005737936,
+          "hard_action_change_rate": null,
+          "loss_attention": 1.6790935769432602,
+          "loss_ci95": [
+            0.20369086373781087,
+            0.3514520050895628
+          ],
+          "loss_control": 1.413398129834193,
+          "loss_delta": 0.2656954471090673,
+          "query_count": 120
+        },
+        "oracle_bank": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            0.028957428641204267,
+            0.21692406512310705
+          ],
+          "future_risk_delta": 0.1001788111086895,
+          "hard_action_change_rate": null,
+          "loss_attention": 1.6790935769432602,
+          "loss_ci95": [
+            0.06858046725292685,
+            0.2921342719217229
+          ],
+          "loss_control": 1.522532836953018,
+          "loss_delta": 0.1565607399902426,
+          "query_count": 120
+        },
+        "pooled": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            0.001255410938344827,
+            0.016590833272920796
+          ],
+          "future_risk_delta": 0.007911774103296314,
+          "hard_action_change_rate": 0.125,
+          "loss_attention": 1.6790935769432602,
+          "loss_ci95": [
+            -0.013800716180958354,
+            0.002841370054125159
+          ],
+          "loss_control": 1.6842515125000068,
+          "loss_delta": -0.005157935556745985,
+          "query_count": 120
+        },
+        "wrong_family": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.13244093337878812,
+            0.10945215566008791
+          ],
+          "future_risk_delta": -0.012890119773931452,
+          "hard_action_change_rate": 1.0,
+          "loss_attention": 1.6790935769432602,
+          "loss_ci95": [
+            -0.22103823140896045,
+            0.03451189695779688
+          ],
+          "loss_control": 1.7635935343168174,
+          "loss_delta": -0.08449995737355671,
+          "query_count": 120
+        },
+        "wrong_region": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.05299588338395391,
+            0.0033463596898821676
+          ],
+          "future_risk_delta": -0.019672214027649536,
+          "hard_action_change_rate": 0.7583333333333333,
+          "loss_attention": 1.6790935769432602,
+          "loss_ci95": [
+            -0.12093526880729961,
+            -0.038267061279534276
+          ],
+          "loss_control": 1.7502134241389726,
+          "loss_delta": -0.07111984719571202,
+          "query_count": 120
+        }
+      },
+      "T03": {
+        "blind": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.021547397901949643,
+            0.0010386131695079694
+          ],
+          "future_risk_delta": -0.008688927530875155,
+          "hard_action_change_rate": 0.9333333333333333,
+          "loss_attention": 0.675413060508031,
+          "loss_ci95": [
+            -0.06397689367603096,
+            -0.012428501899838292
+          ],
+          "loss_control": 0.7110032016304982,
+          "loss_delta": -0.03559014112246723,
+          "query_count": 60
+        },
+        "direct_ast": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.007309067791186904,
+            0.013165439575220409
+          ],
+          "future_risk_delta": 0.0033006074631379166,
+          "hard_action_change_rate": null,
+          "loss_attention": 0.675413060508031,
+          "loss_ci95": [
+            0.37124946368955214,
+            0.7045496329406677
+          ],
+          "loss_control": 0.15828277146324127,
+          "loss_delta": 0.5171302890447899,
+          "query_count": 60
+        },
+        "oracle_bank": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.0006496864216062459,
+            0.01877436626743437
+          ],
+          "future_risk_delta": 0.009572902047939202,
+          "hard_action_change_rate": null,
+          "loss_attention": 0.675413060508031,
+          "loss_ci95": [
+            0.04025882751148567,
+            0.07783678238450564
+          ],
+          "loss_control": 0.6188836886728815,
+          "loss_delta": 0.05652937183514958,
+          "query_count": 60
+        },
+        "pooled": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.008228899211611615,
+            0.001490384213594406
+          ],
+          "future_risk_delta": -0.003152441584843919,
+          "hard_action_change_rate": 0.5833333333333334,
+          "loss_attention": 0.675413060508031,
+          "loss_ci95": [
+            -0.044988007658362174,
+            -0.004092290225230121
+          ],
+          "loss_control": 0.696034285346027,
+          "loss_delta": -0.02062122483799574,
+          "query_count": 60
+        },
+        "wrong_family": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.005669092690445202,
+            0.006638460674891407
+          ],
+          "future_risk_delta": 0.0003721527898211484,
+          "hard_action_change_rate": 1.0,
+          "loss_attention": 0.675413060508031,
+          "loss_ci95": [
+            -0.04452286929908102,
+            -0.0026916054353488513
+          ],
+          "loss_control": 0.6966491394091066,
+          "loss_delta": -0.021236078901075425,
+          "query_count": 60
+        },
+        "wrong_region": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.009206173132202488,
+            0.0006312705081213307
+          ],
+          "future_risk_delta": -0.004241900871070581,
+          "hard_action_change_rate": 1.0,
+          "loss_attention": 0.675413060508031,
+          "loss_ci95": [
+            -0.05314529684417801,
+            -0.008679568651103645
+          ],
+          "loss_control": 0.7027948855047391,
+          "loss_delta": -0.027381824996707896,
+          "query_count": 60
+        }
+      },
+      "T04": {
+        "blind": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.01047423103834596,
+            0.006792356713801889
+          ],
+          "future_risk_delta": -0.0020828918751770466,
+          "hard_action_change_rate": 0.9407894736842105,
+          "loss_attention": 0.9100482051829465,
+          "loss_ci95": [
+            -0.20524507985637142,
+            -0.015417110170183854
+          ],
+          "loss_control": 1.0060467438821616,
+          "loss_delta": -0.09599853869921483,
+          "query_count": 152
+        },
+        "direct_ast": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.0011005902014740063,
+            0.019526107820739318
+          ],
+          "future_risk_delta": 0.007955180046131436,
+          "hard_action_change_rate": null,
+          "loss_attention": 0.9100482051829465,
+          "loss_ci95": [
+            0.39099273831371734,
+            1.3973100228287152
+          ],
+          "loss_control": 0.14705996173666544,
+          "loss_delta": 0.7629882434462814,
+          "query_count": 152
+        },
+        "oracle_bank": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            0.01199810864673419,
+            0.025642468005924707
+          ],
+          "future_risk_delta": 0.018810847925235272,
+          "hard_action_change_rate": null,
+          "loss_attention": 0.9100482051829465,
+          "loss_ci95": [
+            0.1003530233433723,
+            0.4996066577226949
+          ],
+          "loss_control": 0.6602613261371129,
+          "loss_delta": 0.24978687904583355,
+          "query_count": 152
+        },
+        "pooled": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.0008496312643206528,
+            0.0022244258770676697
+          ],
+          "future_risk_delta": 0.0006793923434649218,
+          "hard_action_change_rate": 0.15789473684210525,
+          "loss_attention": 0.9100482051829465,
+          "loss_ci95": [
+            0.0018276971839942088,
+            0.05498317850576554
+          ],
+          "loss_control": 0.8862937049024466,
+          "loss_delta": 0.023754500280500135,
+          "query_count": 152
+        },
+        "wrong_family": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.013471364890452496,
+            0.0048205756964378845
+          ],
+          "future_risk_delta": -0.004542733970664962,
+          "hard_action_change_rate": 0.9407894736842105,
+          "loss_attention": 0.9100482051829465,
+          "loss_ci95": [
+            -0.199504399964319,
+            -0.024318124301933763
+          ],
+          "loss_control": 1.0041022415155725,
+          "loss_delta": -0.09405403633262586,
+          "query_count": 152
+        },
+        "wrong_region": {
+          "cluster_count": 30,
+          "future_risk_ci95": [
+            -0.0066101116541765126,
+            0.010232030529564002
+          ],
+          "future_risk_delta": 0.0010706360452048577,
+          "hard_action_change_rate": 0.9793103448275862,
+          "loss_attention": 0.978688987702403,
+          "loss_ci95": [
+            -0.2263875519696665,
+            -0.010757854311940561
+          ],
+          "loss_control": 1.0696251205043739,
+          "loss_delta": -0.09093613280197113,
+          "query_count": 145
+        }
+      },
+      "T11": {
+        "blind": {
+          "cluster_count": 20,
+          "future_risk_ci95": [
+            -4.9907407056092726e-05,
+            0.00595964068473422
+          ],
+          "future_risk_delta": 0.0020437222310415886,
+          "hard_action_change_rate": 0.35,
+          "loss_attention": 0.6333329557075001,
+          "loss_ci95": [
+            -0.0018746570922548555,
+            0.03495234614301775
+          ],
+          "loss_control": 0.6184304713932933,
+          "loss_delta": 0.014902484314206862,
+          "query_count": 20
+        },
+        "direct_ast": {
+          "cluster_count": 20,
+          "future_risk_ci95": [
+            0.0020411012846173306,
+            0.08476112268495505
+          ],
+          "future_risk_delta": 0.032824877668368446,
+          "hard_action_change_rate": null,
+          "loss_attention": 0.6333329557075001,
+          "loss_ci95": [
+            0.34629841952107504,
+            0.8612431197442836
+          ],
+          "loss_control": 0.06646847340837056,
+          "loss_delta": 0.5668644822991296,
+          "query_count": 20
+        },
+        "oracle_bank": {
+          "cluster_count": 20,
+          "future_risk_ci95": [
+            0.0006599839378789926,
+            0.05278821023551084
+          ],
+          "future_risk_delta": 0.01946753573687119,
+          "hard_action_change_rate": null,
+          "loss_attention": 0.6333329557075001,
+          "loss_ci95": [
+            0.08179852255907488,
+            0.24888972642308668
+          ],
+          "loss_control": 0.47628887476353654,
+          "loss_delta": 0.15704408094396355,
+          "query_count": 20
+        },
+        "pooled": {
+          "cluster_count": 20,
+          "future_risk_ci95": [
+            -0.00018427526116841924,
+            0.002699843871522097
+          ],
+          "future_risk_delta": 0.0008999479571740323,
+          "hard_action_change_rate": 0.2,
+          "loss_attention": 0.6333329557075001,
+          "loss_ci95": [
+            -0.0014182727132049766,
+            0.01690207763679851
+          ],
+          "loss_control": 0.6283753214469946,
+          "loss_delta": 0.004957634260505608,
+          "query_count": 20
+        },
+        "wrong_family": {
+          "cluster_count": 20,
+          "future_risk_ci95": [
+            -0.006090236452206087,
+            0.014054157511729618
+          ],
+          "future_risk_delta": 0.001957828771113694,
+          "hard_action_change_rate": 0.95,
+          "loss_attention": 0.6333329557075001,
+          "loss_ci95": [
+            -0.0073258298138124045,
+            0.05673160667517881
+          ],
+          "loss_control": 0.6098191774689308,
+          "loss_delta": 0.02351377823856936,
+          "query_count": 20
+        }
+      }
+    }
+  },
+  "worker_seconds": {
+    "inference_seconds": 102.05327325873077,
+    "offline_direct_scoring_seconds": 85.2067015664652,
+    "prepare_seconds": 789.5651871971786
+  }
+}
