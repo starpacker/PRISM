@@ -1,0 +1,35 @@
+{
+  "archive_sha256": "7f0726e774495584ff899fdf5335f974addd3c963f7e64cbd3ce80a44a3a9e0f",
+  "elapsed_s": 4.5426612719893456,
+  "logical_ensembles": 183078,
+  "logical_states": 20342,
+  "native_reference_read": false,
+  "prediction_only": true,
+  "registered_rows": 2914,
+  "sampling": "Registered family-specific target stream, component 0 for the tangent torsion. Extra variable streams are independently salted by column. Identical physical target, input histories, static references and kind sequence for one row reuse a numerical rollout across arms. All arms have their own measured projection call.",
+  "source_hashes": {
+    "/liuyutian/PRISM/scripts/v2_evaluate_deployed_prism.py": "af2d7817f89b87c616bae27a140e22fbda8a456148712aef3f233ac06dd16862",
+    "prism/v2/deployment.py": "21792ff836f79e83a77dc11c225a59e8cd330fab446f44ec1b24491b10ec4269",
+    "prism/v2/progressive_projector.py": "c3a1077ea8f6af512dc7c02ba49d495dba8b564f1ee3edfc237a33eb89f63ccf",
+    "prism/v2/relational_dynamics.py": "78d374c36978ec9b3ba69031772de1b2763db9a336afad97ff70c3489b594fbb",
+    "results/benchmark/atlas_open_progressive_v1/fit.json": "5ddeae3ea2bd4d1422041b21677920ba1dd0c0d2a49fdfd17e6c0127eddc6872",
+    "results/benchmark/atlas_relational_dynamics_v1/config.json": "7b3042970c50a5d7badad300bfd14e1de9be57bfeacabc2d1fa786316a50f051",
+    "results/benchmark/atlas_relational_dynamics_v1/seed_20261231.json": "591b898ea01bdc3c712619ba82b26b6a06989f7684d21fc74e1482157a5940cd",
+    "results/benchmark/atlas_relational_dynamics_v1/seed_20270101.json": "3e8d1fccab9b3a171989a4aade05b69408db17b3ad7013c74f7ddf78ea75f876",
+    "results/benchmark/atlas_relational_dynamics_v1/seed_20270102.json": "7f75d349475d0d0a72867c9cb2f7a617d8c60f0327f5f465d9fd696e6cfc1ed8",
+    "results/benchmark/deployed_prism_atlas_v1/config.json": "ce547a50ea7cb097c84b89501ca46539204b58b3847f98a06d0a30c11169be61",
+    "results/benchmark/deployed_prism_atlas_v1/prefix_audit.json.gz": "be4fb3d1d3d87ffb79fa88d90131c063cd3ba322150e867153ef7b438e7ca766",
+    "results/benchmark/deployed_prism_atlas_v1/queries.json.gz": "aae2831c286333c59a3fea0dcbddb5ae55804b235cb9f18dec27aafe12f2ac11",
+    "results/benchmark/deployed_prism_atlas_v1/raw_diagnostic_config.json": "b72be4a35c71bfa4f4ead824d7713e03ef966aa21f0b62e6e35e202ff65fa26f",
+    "results/benchmark/deployed_prism_atlas_v1/raw_selection.json.gz": "275a2731f59089f81a00371a66427ec3cc0c4335cbc5ecbce3ade5d99b89277a",
+    "results/benchmark/deployed_prism_atlas_v1/selection.json.gz": "6b05cae1abcc7cd95ae52ea863772853eeddd6d4d445b5728c4fe7c27c4fcdd9"
+  },
+  "training_seeds": [
+    20261231,
+    20270101,
+    20270102
+  ],
+  "unique_ensembles": 35874,
+  "unique_physical_states": 3986,
+  "workers": 14
+}
