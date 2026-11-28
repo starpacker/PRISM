@@ -269,26 +269,35 @@ def evaluate(examples, horizon, rollout, direct, climatology, timings):
         predictions = forecast(history, len(region["residues"]), region["code"], source["temperature_k"],
                                windows, horizon=horizon, rollout=rollout, direct=direct,
                                climatology=climatology, timings=timings)
-        for i, (origin, onset) in enumerate(zip(origins, onsets, strict=True)):
-            truth = onset is not None
-            rows.append(dict({k: source[k] for k in IDENTITY}, query=region["query"], family="T07",
-                             kind=region["code"], region_size=len(region["residues"]), origin=int(origin),
-                             history=history[i].tolist(), event_lead=None if onset is None else int(onset - origin),
-                             scores={k: float(np.mean((p[i] - truth)**2)) for k, p in predictions.items()},
-                             probabilities={k: p[i].tolist() for k, p in predictions.items()}))
+        rows.extend(score_forecasts(source, region, origins, history, onsets, predictions))
     return rows
 
 
-def summarize(rows, archive_summary, temperatures):
+def score_forecasts(source, region, origins, history, onsets, predictions):
+    identity = {k: source[k] for k in IDENTITY}
+    rows = []
+    for i, (origin, onset) in enumerate(zip(origins, onsets, strict=True)):
+        truth = onset is not None
+        rows.append(dict(identity, query=region["query"], family="T07",
+                         kind=region["code"], region_size=len(region["residues"]), origin=int(origin),
+                         history=history[i].tolist(), event_lead=None if onset is None else int(onset - origin),
+                         scores={k: float(np.mean((p[i] - truth)**2)) for k, p in predictions.items()},
+                         probabilities={k: p[i].tolist() for k, p in predictions.items()}))
+    return rows
+
+
+def summarize(rows, archive_summary, temperatures, *, track=DEVELOPMENT):
+    if {row["track"] for row in rows} != {track}:
+        raise ValueError("T07 tracks must be scored separately")
     rng = np.random.default_rng(scoring.BOOTSTRAP_SEED)
     summary = {}
     for temp in temperatures:
         subset = [row for row in rows if row["temperature_k"] == temp]
-        registered = archive_summary[f"{DEVELOPMENT}:{temp}:all"]
+        registered = archive_summary[f"{track}:{temp}:all"]
         if (len(subset) != registered["eligible_query_windows"]
                 or sum(row["event_lead"] is not None for row in subset) != registered["positive_query_windows"]):
             raise ValueError("T07 scores and registered denominators disagree")
-        arms = scoring.summarize(subset)[DEVELOPMENT]
+        arms = scoring.summarize(subset)[track]
         cluster_scores = {k: np.asarray(v["cluster_scores"]) for k, v in arms["T07"].items()}
         n = len(cluster_scores["train_climatology"])
         draws = rng.integers(n, size=(5000, n))
