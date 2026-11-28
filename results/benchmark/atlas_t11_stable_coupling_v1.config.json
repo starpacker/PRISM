@@ -1,0 +1,79 @@
+{
+  "code_commit": "0dbe2924b02ec9fae21acae762d0dab81b193207",
+  "code_sha256": {
+    "prism/v2/context_projector.py": "5298bb7e98faccff98f95429ca1eb3aa4efaaf25083a4b7f062bf32e5ceb1dfd",
+    "prism/v2/passage_training.py": "556180d7c67633261cd4b6ba630a16f21be0311ebd5a924cf8abf64bd08eaeab",
+    "scripts/v2_benchmark_atlas_context.py": "674f620ca4734e0a0e5d122fcdd672d47d9cffbbcd09e493c45e10ffa8f10060",
+    "scripts/v2_benchmark_atlas_multitask.py": "85dbf05906954962144b9c5588739fffca5b08ea69a0dd8958d565715e9d7f93",
+    "scripts/v2_benchmark_atlas_t11_coupling.py": "d0bc15955eabb782b6df2df94caa3a7c09e948f8fae3b0739307f371aa9215ad",
+    "scripts/v2_benchmark_atlas_t11_memory.py": "ae8030489ff7066bf9b3f1ec973d5ee2de06a43088a9631c7bfdfff45aec96a8"
+  },
+  "criterion": {
+    "choice": "largest grid fraction admitted by every target and auxiliary route",
+    "grid": [
+      1.0,
+      0.75,
+      0.5,
+      0.25,
+      0.0
+    ],
+    "spectral_radius_max": 0.9999
+  },
+  "metric": {
+    "lead_count": 49,
+    "name": "onset_brier",
+    "semantics": "mean time-dependent Brier score for cumulative event probability on leads 1 through 49 (last identifiable onset); aggregate seeds/windows within protein then equal-weight proteins separately by track"
+  },
+  "parents": {
+    "data/splits/global_canonical.json": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+    "results/benchmark/atlas_controls_t02_t04_v1_config.json": "4896363a9ebac48ee562d1ac84ef8d5f1ff3ba863639bec9e4fcc339de69acdf",
+    "results/benchmark/atlas_controls_t02_t04_v1_raw.json": "fb78167c73ba30e2938e6e06186adc33c2f51a149c46457f89a9e994ec7fb305",
+    "results/benchmark/atlas_multitask_context_v1.config.json": "37313a94df6c85209efbe6b0d967d5b0da5489c25fdd9da87e590b7c161015ce",
+    "results/benchmark/atlas_multitask_context_v1.fit.json": "67f8df43cade6ad75a96ca95344ed1214342cd897f95050c003e09351df9873e",
+    "results/benchmark/atlas_multitask_context_v1.raw.json.gz": "a9474b7cb037829d8b7c08426e4a283a88142ec49351190fffdcbe6b195aba65",
+    "results/benchmark/atlas_multitask_context_v1.replay.json": "8c836f932923d90a6244fb1036cf06f0d3aaf5cdcc09085cf7d1f6b82fbe207b",
+    "results/benchmark/atlas_multitask_context_v1.summary.json": "77390f8c2ce030373ec34d37b70be4edb3aaa337805d537d21f5ba4baffa4aba",
+    "results/benchmark/atlas_multitask_protocol_v1.config.json": "3619e61bb95a17df8db2894439aa079685b8abf977f6c36741a59f4c8a603f20",
+    "results/benchmark/atlas_multitask_protocol_v1.coverage.json": "8edc625198c4e8af545be5b849b1b98bae8ae032da4583d826c9b7c4d72be23b",
+    "results/benchmark/atlas_t04_volatility_projector_v1.config.json": "a96f449ad31de7ee4149d1428c4a7130d954d45724268812126bb074fa67c328",
+    "results/benchmark/atlas_t04_volatility_projector_v1.fit.json": "7c656be495c176317db44d620efe31f792d62ea64a883cd2c50f72efc1dfeec8",
+    "results/benchmark/atlas_t04_volatility_projector_v1.raw.json.gz": "b790073a0f068ca984c75433ff60ae4aaa6ab0f6f6b5601b7ea36c3a9e4fb7ed",
+    "results/benchmark/atlas_t04_volatility_projector_v1.summary.json": "413d13a2b1f8fb2610f9108abd58abb49b4c357f9f61d5bb3188d91c7b993f0b",
+    "results/benchmark/atlas_t11_onset_memory_v1.config.json": "29e9dd9238540e4ee67ddc301fc367105c2a7a032b6208efd8c2c58ba0fda8dd",
+    "results/benchmark/atlas_t11_onset_memory_v1.fit.json": "3fd6655a5a229c0e1e2318ceb90ce15be0faabe521a4e18613612ef46c280eda",
+    "results/benchmark/atlas_t11_onset_memory_v1.raw.json.gz": "4783c0231b920db26b757a5484125e95c30b808ccde57b6510c79fde642a24af",
+    "results/benchmark/atlas_t11_onset_memory_v1.replay.json": "294b4974d019583b5da0d67013e835828937356f5e1516fb22ddcc3fe45a948c",
+    "results/benchmark/atlas_t11_onset_memory_v1.summary.json": "2d2a6e411d7f32ee6252d859e8c55c55169a39b6a334bca686387cfc9d7fe068",
+    "results/benchmark/contact_memory_atlas_v1.config.json": "caca56c620703b00cb51a9573fbd99eb4f0f8cb2fcf1a960a67e82a9433f1b64",
+    "results/benchmark/contact_memory_atlas_v1.raw.json.gz": "3cd736354cbb15be9405c36d1f7d13c3c529ea51922637c00b48ab28b4b8dfaf",
+    "results/benchmark/contact_memory_atlas_v1.summary.json": "99debb5255d78c5472064d426a80c8e07bbd62700570c5ea59b209fe3be97da0",
+    "results/benchmark/projector_atlas_r3_v1.config.json": "7e932b1c628b16c675fc1ff04a3a36e4058d89b45806de811020bfa28b0a5c09",
+    "results/benchmark/projector_atlas_r3_v1.coverage.json": "fc23e5a5a450d0a6533e6d6e66dfa73a9069fc33ff52c37a3e5a7062eb9f3ff7",
+    "results/benchmark/projector_atlas_utility_sampling_v1.config.json": "3b6b0ea4436f22d11cf1e12b3b8c33ea960d16befe7b98db418479a2f64c437c",
+    "results/benchmark/projector_atlas_utility_sampling_v1.fit.json": "6735ff7cc213ab8dae28d3170b3d7e8f260888831dd1494c368a4cfc5b7b20c5",
+    "results/benchmark/projector_atlas_utility_sampling_v1.raw.json.gz": "dd123b074360ce57a644a1a5b8e4c1230da067d942927b06dfd2d45cd227002a",
+    "results/benchmark/projector_atlas_utility_sampling_v1.summary.json": "1a78b6dd0d48550dd9664b0f426940885c4c29ba994e8c2c742ab9cd97ba084c",
+    "results/benchmark/replay_v1.config.json": "7b3775ee9faeaca8ff9df062bd707029daa64ec11ec10a1ce24b02e93546813a",
+    "results/benchmark/task_coverage_atlas_t02_t04_v2_config.json": "b4f4df9e085c23384f1406dc7136c234b9c16ccae546408b8f5dfaee7722c410",
+    "results/benchmark/task_coverage_atlas_t02_t04_v2_raw.json": "067c2f74ab5bd58f7d41403cb0bec83befb3f5f442abf48466af60e82c38399c",
+    "results/v2/p2/atlas_t11_dev_config.json": "f5bf11033b6e19dd945d9efefb144e07e847d748241c62a01e28205702a4ae55",
+    "results/v2/p2/atlas_t11_dev_coverage.json": "b40339a5a2415cb2d18bcc9ea0be191cbef83522d938965bfc96b9c91b25be89",
+    "results/v2/p2/atlas_t11_expanded_dev_config.json": "cb7ad69401c4275638f82b31e9773d3d2053fe5be6755eaa9c1e896c1d741a74",
+    "results/v2/p2/atlas_t11_expanded_dev_coverage.json": "d1f35a18bb9c23d4a0c550bb32a09d4127226aac6ed5b8713e8e4a3f3fb451d6",
+    "results/v2/p2/atlas_t11_expanded_dev_replay_config.json": "e1e270ea7a00e212e83a6f934a57b961ba57826aea6b0f4da7201c048bddf1c5",
+    "results/v2/p2/atlas_t11_expanded_dev_replay_raw.json": "cd7070ef616fb034a7a8507a07eb4f126441951b564cbdc76c420b138bc97e46"
+  },
+  "policy": "frozen T11 and swapped choices; same normalized target correction for pure and coupled histories",
+  "samples": 64,
+  "schema": "prism-atlas-t11-stable-coupling-v1",
+  "seeds": [
+    20261127,
+    20261128,
+    20261129
+  ],
+  "variants": [
+    "onset_a",
+    "onset_b"
+  ],
+  "workers": 4
+}
