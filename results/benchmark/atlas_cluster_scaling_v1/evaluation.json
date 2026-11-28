@@ -1,0 +1,32 @@
+{
+  "code_commit": "a5b64c97d6c1c5c72d9c461161a4ff030b302ff6",
+  "code_sha256": "c8b2d568ee57481af04ca49f34c76f3b322b7125130e08daed451e20710d5d6f",
+  "config_sha256": "f57c303a0c56d487863371a7d1247d13dc85f18e3bdf52a1eb4506ca4e731c34",
+  "elapsed_s": 54.29527108930051,
+  "extra_control_parents": {
+    "results/benchmark/atlas_t11_onset_memory_v1.config.json": "29e9dd9238540e4ee67ddc301fc367105c2a7a032b6208efd8c2c58ba0fda8dd",
+    "results/benchmark/atlas_t11_onset_memory_v1.fit.json": "3fd6655a5a229c0e1e2318ceb90ce15be0faabe521a4e18613612ef46c280eda",
+    "results/benchmark/atlas_t11_onset_memory_v1.raw.json.gz": "4783c0231b920db26b757a5484125e95c30b808ccde57b6510c79fde642a24af",
+    "results/benchmark/atlas_t11_onset_memory_v1.replay.json": "294b4974d019583b5da0d67013e835828937356f5e1516fb22ddcc3fe45a948c",
+    "results/benchmark/atlas_t11_onset_memory_v1.summary.json": "2d2a6e411d7f32ee6252d859e8c55c55169a39b6a334bca686387cfc9d7fe068"
+  },
+  "fit_sha256": "4b7e5ddcf527732dc98ffaf4988e72b99ad8f8ec8e9bf905aaca9e83d310b203",
+  "opened_cases": 85,
+  "probe_sha256": "7c3a251cd63280e8e9f1711d66eaed5a1abd83603e4e80d6acdac213a4390412",
+  "raw_sha256": "c189993bf4dfe9d860e9346575467800d9de28de9b4eb80d618b1f71dc6beb44",
+  "timings_s": {
+    "ema1ns_120_equal_cluster": 2.500511348247528,
+    "ema1ns_120_equal_total": 2.467894851230085,
+    "ema1ns_30_shared": 2.455546958371997,
+    "ema1ns_60_equal_cluster": 2.4450431130826473,
+    "ema1ns_60_equal_total": 2.441963859833777,
+    "evaluation_projection": 15.848268275149167,
+    "sample_common_innovations": 0.8808132223784924,
+    "scores_and_hashes": 5.695538635365665,
+    "var21_120_equal_cluster": 3.7579371547326446,
+    "var21_120_equal_total": 3.7047433499246836,
+    "var21_30_shared": 3.692360680550337,
+    "var21_60_equal_cluster": 3.695697642862797,
+    "var21_60_equal_total": 3.685769774019718
+  }
+}
