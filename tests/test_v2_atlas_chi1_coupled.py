@@ -37,3 +37,24 @@ def test_numpy_deployment_matches_differentiable_two_channel_rollout():
     direct=rollout(anchor,weights,x,noise)
     delta=np.angle(np.exp(1j*(direct-np.arctan2(xy[...,0],xy[...,1]))))
     assert np.abs(delta).max()<1e-12
+
+
+def test_independent_anchor_prevents_cross_component_feedback():
+    rng=np.random.default_rng(219)
+    x=rng.uniform(.2,1.,size=(1,21))
+    angles=torch.tensor(np.concatenate((x,np.pi-x)))
+    z=rng.normal(size=(2,5,50,2))
+    z[1,...,0]=z[0,...,0]
+    anchor=dict(mean=[.1,-.2],scale=[.9,.6],coef=[[.2,0.],[0.,.3],[.75,0.],[0.,.58],[.11,-.09]],
+                noise=[[.3,0.],[0.,.15]],decay=.91)
+    weights=torch.tensor(rng.normal(size=(2,4,2))*.2)
+    with torch.no_grad():
+        isolated=run.AngularEMA(anchor)
+        isolated.weights.copy_(weights)
+        v=isolated(angles,torch.tensor(z)).numpy()
+        np.testing.assert_allclose(v[0,...,0],v[1,...,0],atol=1e-12,rtol=0)
+        anchor['coef'][1][0]=.23
+        joint=run.AngularEMA(anchor)
+        joint.weights.copy_(weights)
+        v=joint(angles,torch.tensor(z)).numpy()
+        assert np.abs(v[0,...,0]-v[1,...,0]).max()>.1
