@@ -1,0 +1,64 @@
+{
+  "action": "variance",
+  "bootstrap_draws": 5000,
+  "commit": "5922d566267fc6a20ef26dc1a07c7b1626b19f64",
+  "draws": 8,
+  "files": {
+    "prism/metrics.py": "7f811d4e7b6c8cdb42e609bbadf42c28b02b55f78a0c6a41cbf9a127a8091fc6",
+    "prism/v3/q3_fourth_state.py": "e91ec2b14c026e4547d3bfb542cc0a6756db31fb5dbb31f33dc625d69f685f16",
+    "prism/v3/q3_free_dynamics.py": "7c4e8d8bc27b1a5d9f407a4838b6df38737bd24017d00d587b8b3a63bd6316a8",
+    "results/benchmark/atlas_v3_q3_fourth_state_v1/config.json": "56d2b57c6b4edf326460d2b30be288161e5a49f498851b7ee0dbae5f763b1f0d",
+    "results/benchmark/atlas_v3_q3_fourth_state_v1/predictions.json": "317dab4c4a4f303f63dd6397b251a7f27d78b568ec908be70f410778686ae71e",
+    "results/benchmark/atlas_v3_q3_free_memory_v1/config.json": "c709c5ea7ae250d6145aeddeaf3347edb44c14994e81290cb62207da88159ffe",
+    "results/benchmark/atlas_v3_q3_free_memory_v1/fit.json": "a1aa6bbd23cc540c5bb1ae88759ae7b4ad5cd92c1ae719fad2724037d3ec4aa7",
+    "results/benchmark/atlas_v3_q3_free_memory_v1/forecast.json": "da868846f8aec68db4ab105b4c81dc784ad87e045310e6096c7c3e5ddfaaffe1",
+    "results/benchmark/atlas_v3_q3_free_memory_v1/prefixes.json.gz": "37efaf23176aa8507a2af311c8b504648b848bd54b600ab3a6d2867c60e7e204",
+    "results/benchmark/atlas_v3_q3_free_memory_v1/reference_paths.json.gz": "7f4d3d879a8008405122b47e6c14cbbb5216b62dad71eedde2819e43a68cb018",
+    "results/benchmark/atlas_v3_q3_free_memory_v1/scores.json.gz": "d13aadfd34d04cfe69761f6e83dbff54ad422fac32f1929f143db09d84e07f6a",
+    "results/benchmark/atlas_v3_q3_free_memory_v1/train_counts.json.gz": "1988e046a2acbca915b60762672357bd39f586bc25772015926b8e8e70f24452",
+    "scripts/v3_replay_q3_variance.py": "29ccebc032ee98820efac8268931d978ec39980987977796fe567432f7f1c47b"
+  },
+  "half": [
+    0.3,
+    0.7
+  ],
+  "horizon": 50,
+  "lags": [
+    1,
+    2,
+    5,
+    8
+  ],
+  "medium": 0.45,
+  "observed": 21,
+  "pooling": 32,
+  "recursions": [
+    0,
+    1,
+    4,
+    12,
+    24,
+    48
+  ],
+  "ridge": 0.001,
+  "scope": "Fixed-layout repeat on exposed development tracks. This experiment registers no spatial arm, uses no final confirmation trajectory and confers no end-to-end GO.",
+  "score": "Original 5 ns Q3 W1+ACF on the existing 111 development trajectories. Pair with exact original memory3 scores on each query and seed. Preserve edge masks, origins, physical observation, fitted scale and common random numbers. No development outcomes in fitting or role choice.",
+  "seed": 20261128,
+  "seeds": [
+    20261128,
+    20261129,
+    20261130
+  ],
+  "selection_votes": [
+    "variance",
+    "medium",
+    "variance",
+    "variance",
+    "variance"
+  ],
+  "state_bytes": {
+    "baseline": 24,
+    "variance": 32
+  },
+  "stride_ns": 0.1
+}
