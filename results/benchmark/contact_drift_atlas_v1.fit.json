@@ -1,0 +1,85 @@
+{
+  "base": {
+    "coef": [
+      [
+        0.4152348267123719
+      ],
+      [
+        0.5750258290204922
+      ],
+      [
+        0.00022284929693810844
+      ]
+    ],
+    "decays": [
+      0.9330329915368074
+    ],
+    "history": 2,
+    "mean": [
+      -0.18928035796379966
+    ],
+    "noise": [
+      [
+        0.3044529734211564
+      ]
+    ],
+    "observed_frames": 21,
+    "persistent_scalars": 2,
+    "ridge": 0.0001,
+    "scale": [
+      0.16239623822237503
+    ],
+    "spectral_radius": 0.9986706092985728
+  },
+  "config_sha256": "30d7c6390f757b3a36f55ac9210dc90b84c98a02244adca36cd14a40bc62efe8",
+  "drift_coefficients": {
+    "linear": [
+      1.8101738129224516e-05,
+      -0.00018902797129887125,
+      -0.009356622532847142
+    ],
+    "nonlinear": [
+      -0.0003165074688642118,
+      -0.00754816076125864,
+      -0.02897729114325001
+    ]
+  },
+  "optimizer": {
+    "initial_crps": 0.042079401695031195,
+    "linear": {
+      "accepted": true,
+      "crps": 0.042078004314930195,
+      "evaluations": 12,
+      "iterations": 9,
+      "linear_part_spectral_radius": 0.998670671967987,
+      "message": "Optimization terminated successfully",
+      "status": 0,
+      "success": true
+    },
+    "nonlinear": {
+      "accepted": true,
+      "crps": 0.04205035591202699,
+      "evaluations": 13,
+      "iterations": 12,
+      "linear_part_spectral_radius": 0.9986706092985728,
+      "message": "Optimization terminated successfully",
+      "status": 0,
+      "success": true
+    },
+    "training": {
+      "leads": [
+        1,
+        2,
+        5,
+        10,
+        20,
+        35,
+        50
+      ],
+      "n_windows": 5610,
+      "pairs": 8,
+      "seed": 20261205
+    }
+  },
+  "training_windows": 22440
+}

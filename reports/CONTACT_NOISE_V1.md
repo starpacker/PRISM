@@ -16,3 +16,20 @@
 ```bash
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m scripts.v2_benchmark_atlas_contact_noise --out results/benchmark/contact_noise_atlas_v1_repeat
 ```
+
+## 等参数漂移消融
+
+复用预定的 5,610 个训练起点、相同创新样本和七个训练预测步。固定两标量记忆和常量噪声，两个方法各拟合三个漂移修正系数。线性修正使用偏置、当前坐标和当前坐标减历史摘要。非线性修正在两个状态项上使用有界的 tanh，保留原线性漂移。线性对照在稳定域内拟合，部署使用融合后的线性核。两者共用原 3,620 个风险窗和首达 Brier。[冻结配置](../results/benchmark/contact_drift_atlas_v1.config.json) · [拟合参数](../results/benchmark/contact_drift_atlas_v1.fit.json)
+
+| 开发轨道 | 冻结两标量 | 重拟合线性 | 有界非线性 | 21 帧 VAR | 直接 HGB |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 未见蛋白 | 0.17998 | 0.17967 | 0.18077 | 0.17965 | 0.17155 |
+| 独立 R2 | 0.17873 | 0.17885 | 0.17957 | 0.17566 | 0.16699 |
+
+非线性减等参数线性对照的 Brier 差值分别为 **+0.00110 [0.00059, 0.00167]** 和 **+0.00072 [0.00005, 0.00140]**，均按序列簇配对。非线性训练 CRPS 为 0.0420504，线性为 0.0420780。当前两项开发结果支持以紧凑线性推进器作为候选变量筛选参照。[配对统计](../results/benchmark/contact_drift_atlas_v1.summary.json)
+
+本地运行耗时 **54.96 s**，其中漂移拟合 **6.22 s**。线性和非线性全窗生成加读出为 **1.89 s、2.75 s**。原紧凑模型和直接 HGB 的全部匹配概率与旧归档相同。另从 8 个原始前缀重放了 **80 个概率输出**，生成完成后才读取对应的参考未来，最大差为零。[逐窗结果](../results/benchmark/contact_drift_atlas_v1.raw.json.gz) · [重放记录](../results/benchmark/contact_drift_atlas_v1.replay.json)
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m scripts.v2_benchmark_atlas_contact_noise --drift --out results/benchmark/contact_drift_atlas_v1_repeat
+```

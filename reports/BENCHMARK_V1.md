@@ -31,6 +31,8 @@ CLN025 沿原有 8 个预先登记的起点核验了 **4,088/4,088 帧**，每�
 
 FastFolding **T01 连续 Cα 距离**另接入 1FME-1、UVF-0 与 UVF-1 的三个来源目录。沿用既有 T01 静态残基分位选取规则，在独立登记的 0.2 ns 轨道上使用 2 ns 观察和 16 ns 未来。六个冻结候选窗有 **5 个完整通过**，共 455 个原始帧和 10 个任务实例。UVF-1 有一窗缺少一帧时钟文件，保留为排除记录。模型前缀与参考未来分文件保存。持久性按来源等权的 CRPS 为 **0.13559 nm**，样本用于开发跑通。[冻结配置](../results/benchmark/fastfolding_t01_linked_native_v1.config.json) · [时钟准入](../results/benchmark/fastfolding_t01_linked_native_v1.json) · [持久性分数](../results/benchmark/fastfolding_t01_linked_native_v1.persistence.json)
 
+在四个已建立时钟链接的来源内部固定均匀抽取 48 个新起点。**42 个新窗、84 个距离任务实例**完整通过准入，分别来自 1FME 12 窗、CLN025 12 窗、UVF 18 窗。UVF-1 的六个排除窗保存了缺失时钟文件的帧号。两个 UVF 来源按同一蛋白组报告。按蛋白组等权汇总的持久性 CRPS 为 **0.15319 nm**，0.2 ns 网格、2 ns 许可历史和 16 ns 评测都复用 T01 协议。[扩展配置](../results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.config.json) · [按来源准入](../results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.json) · [按蛋白分数](../results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.summary.json)
+
 ## 复现入口
 
 ```bash

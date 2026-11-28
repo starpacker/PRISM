@@ -1,0 +1,334 @@
+{
+  "artifact_sha256": {
+    "config": "30d7c6390f757b3a36f55ac9210dc90b84c98a02244adca36cd14a40bc62efe8",
+    "fit": "8cff2089b585fbac61fbc19ae67ae07dd78b372cfb505f89db88b6dde78a7c08",
+    "raw": "f1f416a7aaf91583d25d19690a0385df1b011008de8d35d4df3e4c1cc3378f09",
+    "summary": "9679cfdf1db8db24dcf1c8fbe72c28271c40e445eb1128077a7cb35af628e2dd"
+  },
+  "max_delta": 0.0,
+  "scope": "generated predictions from raw permitted prefixes before loading reference future frames",
+  "selection": "first two distinct proteins per development split and direction",
+  "timings_s": {
+    "future_read_after_generation_s": 0.334264119155705,
+    "inference_direct_s": 0.01707538403570652,
+    "innovations_s": 0.0024715885519981384,
+    "prefix_read_and_projection_s": 0.38478410337120295,
+    "rollout_bounded_nonlinear_drift_s": 0.033635254949331284,
+    "rollout_linear_drift_refit_s": 0.022625142708420753,
+    "rollout_single_slow_refined_s": 0.02324972301721573
+  },
+  "windows": [
+    {
+      "event_lead": 39,
+      "forecast_frames": 50,
+      "max_probability_delta": {
+        "bounded_nonlinear_drift": 0.0,
+        "direct_hgb": 0.0,
+        "linear_drift_refit": 0.0,
+        "single_slow_refined": 0.0
+      },
+      "observed_frames": 21,
+      "probabilities": {
+        "bounded_nonlinear_drift": [
+          0.90625,
+          0.71875,
+          0.90625
+        ],
+        "direct_hgb": [
+          0.5543899338268363
+        ],
+        "linear_drift_refit": [
+          0.90625,
+          0.75,
+          0.90625
+        ],
+        "single_slow_refined": [
+          0.90625,
+          0.75,
+          0.90625
+        ]
+      },
+      "window": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica",
+        "T04_formation_52_65",
+        20
+      ]
+    },
+    {
+      "event_lead": 2,
+      "forecast_frames": 50,
+      "max_probability_delta": {
+        "bounded_nonlinear_drift": 0.0,
+        "direct_hgb": 0.0,
+        "linear_drift_refit": 0.0,
+        "single_slow_refined": 0.0
+      },
+      "observed_frames": 21,
+      "probabilities": {
+        "bounded_nonlinear_drift": [
+          0.96875,
+          0.96875,
+          1.0
+        ],
+        "direct_hgb": [
+          0.986135019233928
+        ],
+        "linear_drift_refit": [
+          0.96875,
+          0.96875,
+          1.0
+        ],
+        "single_slow_refined": [
+          0.96875,
+          0.96875,
+          1.0
+        ]
+      },
+      "window": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica",
+        "T04_break_52_65",
+        730
+      ]
+    },
+    {
+      "event_lead": 10,
+      "forecast_frames": 50,
+      "max_probability_delta": {
+        "bounded_nonlinear_drift": 0.0,
+        "direct_hgb": 0.0,
+        "linear_drift_refit": 0.0,
+        "single_slow_refined": 0.0
+      },
+      "observed_frames": 21,
+      "probabilities": {
+        "bounded_nonlinear_drift": [
+          0.90625,
+          0.875,
+          0.75
+        ],
+        "direct_hgb": [
+          0.8713591549320787
+        ],
+        "linear_drift_refit": [
+          0.90625,
+          0.875,
+          0.75
+        ],
+        "single_slow_refined": [
+          0.90625,
+          0.875,
+          0.75
+        ]
+      },
+      "window": [
+        "1ail_A",
+        "ATLAS:1ail_A",
+        2,
+        "validation_replica",
+        "T04_formation_16_61",
+        20
+      ]
+    },
+    {
+      "event_lead": 4,
+      "forecast_frames": 50,
+      "max_probability_delta": {
+        "bounded_nonlinear_drift": 0.0,
+        "direct_hgb": 0.0,
+        "linear_drift_refit": 0.0,
+        "single_slow_refined": 0.0
+      },
+      "observed_frames": 21,
+      "probabilities": {
+        "bounded_nonlinear_drift": [
+          0.9375,
+          0.9375,
+          0.875
+        ],
+        "direct_hgb": [
+          0.9761954211270928
+        ],
+        "linear_drift_refit": [
+          0.9375,
+          0.90625,
+          0.875
+        ],
+        "single_slow_refined": [
+          0.90625,
+          0.90625,
+          0.875
+        ]
+      },
+      "window": [
+        "1ail_A",
+        "ATLAS:1ail_A",
+        2,
+        "validation_replica",
+        "T04_break_16_61",
+        91
+      ]
+    },
+    {
+      "event_lead": 34,
+      "forecast_frames": 50,
+      "max_probability_delta": {
+        "bounded_nonlinear_drift": 0.0,
+        "direct_hgb": 0.0,
+        "linear_drift_refit": 0.0,
+        "single_slow_refined": 0.0
+      },
+      "observed_frames": 21,
+      "probabilities": {
+        "bounded_nonlinear_drift": [
+          0.84375,
+          0.5625,
+          0.71875
+        ],
+        "direct_hgb": [
+          0.8715217342736225
+        ],
+        "linear_drift_refit": [
+          0.84375,
+          0.53125,
+          0.6875
+        ],
+        "single_slow_refined": [
+          0.875,
+          0.53125,
+          0.71875
+        ]
+      },
+      "window": [
+        "1bgf_A",
+        "ATLAS:1bgf_A",
+        1,
+        "validation_protein",
+        "T04_formation_47_52",
+        20
+      ]
+    },
+    {
+      "event_lead": 7,
+      "forecast_frames": 50,
+      "max_probability_delta": {
+        "bounded_nonlinear_drift": 0.0,
+        "direct_hgb": 0.0,
+        "linear_drift_refit": 0.0,
+        "single_slow_refined": 0.0
+      },
+      "observed_frames": 21,
+      "probabilities": {
+        "bounded_nonlinear_drift": [
+          0.78125,
+          0.9375,
+          0.875
+        ],
+        "direct_hgb": [
+          0.9425770727951197
+        ],
+        "linear_drift_refit": [
+          0.75,
+          0.9375,
+          0.84375
+        ],
+        "single_slow_refined": [
+          0.75,
+          0.9375,
+          0.84375
+        ]
+      },
+      "window": [
+        "1bgf_A",
+        "ATLAS:1bgf_A",
+        1,
+        "validation_protein",
+        "T04_break_66_70",
+        91
+      ]
+    },
+    {
+      "event_lead": 25,
+      "forecast_frames": 50,
+      "max_probability_delta": {
+        "bounded_nonlinear_drift": 0.0,
+        "direct_hgb": 0.0,
+        "linear_drift_refit": 0.0,
+        "single_slow_refined": 0.0
+      },
+      "observed_frames": 21,
+      "probabilities": {
+        "bounded_nonlinear_drift": [
+          0.875,
+          0.96875,
+          0.96875
+        ],
+        "direct_hgb": [
+          0.23979515068415233
+        ],
+        "linear_drift_refit": [
+          0.875,
+          0.96875,
+          0.96875
+        ],
+        "single_slow_refined": [
+          0.875,
+          0.9375,
+          0.96875
+        ]
+      },
+      "window": [
+        "1dk8_A",
+        "ATLAS:1dk8_A",
+        1,
+        "validation_protein",
+        "T04_formation_32_39",
+        20
+      ]
+    },
+    {
+      "event_lead": 1,
+      "forecast_frames": 50,
+      "max_probability_delta": {
+        "bounded_nonlinear_drift": 0.0,
+        "direct_hgb": 0.0,
+        "linear_drift_refit": 0.0,
+        "single_slow_refined": 0.0
+      },
+      "observed_frames": 21,
+      "probabilities": {
+        "bounded_nonlinear_drift": [
+          0.96875,
+          0.96875,
+          0.96875
+        ],
+        "direct_hgb": [
+          0.8508104138879676
+        ],
+        "linear_drift_refit": [
+          0.96875,
+          0.96875,
+          0.96875
+        ],
+        "single_slow_refined": [
+          0.96875,
+          0.96875,
+          0.96875
+        ]
+      },
+      "window": [
+        "1dk8_A",
+        "ATLAS:1dk8_A",
+        1,
+        "validation_protein",
+        "T04_break_76_95",
+        91
+      ]
+    }
+  ]
+}

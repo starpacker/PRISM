@@ -1,0 +1,39 @@
+{
+  "config": {
+    "path": "results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.config.json",
+    "sha256": "15163b2079d7d0e11b19049d60a1ff4de3426d31f84c2a1e5d7f02232155c126"
+  },
+  "coverage": {
+    "path": "results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.json",
+    "sha256": "34d94cb0d7ce7b4cf2bdc167bcd894789b8eea60620fd5f0c32a6d6dc7f06382"
+  },
+  "persistence": {
+    "path": "results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.persistence.json",
+    "sha256": "6173f27246886e25cc285d07d7b9dcdc8e3761f610f8bfd9deadc8f2a5974041"
+  },
+  "verified_windows": 42,
+  "candidates": 48,
+  "verified_frames": 3822,
+  "independent_replica_claim": false,
+  "by_protein": {
+    "1FME": {
+      "scored_sources": 1,
+      "declared_sources": 1,
+      "windows": 12,
+      "source_mean_crps_nm": 0.22070201256627442
+    },
+    "CLN025": {
+      "scored_sources": 1,
+      "declared_sources": 1,
+      "windows": 12,
+      "source_mean_crps_nm": 0.1041539391309088
+    },
+    "UVF": {
+      "scored_sources": 2,
+      "declared_sources": 2,
+      "windows": 18,
+      "source_mean_crps_nm": 0.1347015027061808
+    }
+  },
+  "equal_protein_mean_crps_nm": 0.15318581813445467
+}

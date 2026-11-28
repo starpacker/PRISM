@@ -1,0 +1,40 @@
+{
+  "max_delta_by_arm": {
+    "direct_hgb1": 0.0,
+    "direct_hgb3": 0.0,
+    "no_transition": 0.0,
+    "target_stream2": 0.0,
+    "target_stream2_refined": 0.0,
+    "target_var1": 0.0,
+    "target_var3": 0.0,
+    "train_climatology": 0.0
+  },
+  "parent_sha256": {
+    "config": "86c8f125e3414edebb979887936f00b5b11c88c9419dba58dd67ae312c816f4b",
+    "coverage": "f930c84da08a5aca7aaefdcee5f0ed4ef82f9fd9a6e9d0feb3c46f034d7fdbd2",
+    "raw": "a3bbed7ecf689962ff6589f5c14a6e59f276439d664fb536f8e2c65b98da8ee1",
+    "summary": "04ae33e9bc7da12c9ebc85963cd99f484ce66355f5a3003c9380051a638a4cac"
+  },
+  "probabilities_by_arm": {
+    "direct_hgb1": 1616,
+    "direct_hgb3": 1616,
+    "no_transition": 1616,
+    "target_stream2": 4848,
+    "target_stream2_refined": 4848,
+    "target_var1": 4848,
+    "target_var3": 4848,
+    "train_climatology": 1616
+  },
+  "scope": "frozen models replayed from the permitted stored prefixes, with separate observed event labels",
+  "timings_s": {
+    "infer_hgb1_s": 0.703298157081008,
+    "infer_hgb3_s": 0.6480964822694659,
+    "innovations_s": 0.19329772610217333,
+    "prepare_inference_s": 0.07394633628427982,
+    "rollout_readout_stream2_refined_s": 0.7526035346090794,
+    "rollout_readout_stream2_s": 0.7731242785230279,
+    "rollout_readout_var1_s": 0.647590521723032,
+    "rollout_readout_var3_s": 0.6664748936891556
+  },
+  "windows": 1616
+}

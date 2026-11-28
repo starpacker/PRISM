@@ -35,3 +35,21 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m scripts.v2_
 ```bash
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m scripts.v2_benchmark_mdcath_t07_controls --compact-memory --out results/benchmark/mdcath_t07_compact_memory_v1_repeat
 ```
+
+## 同蛋白独立 replica 复验
+
+按原静态区域、起点、时钟、事件与 Brier 口径，单独注册 96 个训练序列簇的 replica index 2。模型检查点由同一批蛋白的 index 0、1 拟合。复验直接恢复六组动力学和 HGB 检查点，复用已拟合的训练发生率。每个温度读 96 条来源轨迹，先从许可的三帧区域历史预测，再计算未来事件标签。各温度均达到预定的覆盖门槛。首轮归档因 NumPy 帧号的 JSON 类型失败，修正类型后按相同配置重跑。[冻结复验](../results/benchmark/mdcath_t07_replica_v2.config.json) · [首轮失败记录](../results/benchmark/mdcath_t07_replica_v1.failure.json)
+
+| 温度 | 合格窗 / 去重区域事件 | 三帧 VAR | 两标量多步 | 三帧 HGB | 两标量多步减三帧 VAR 与 95% 区间 |
+| --- | ---: | ---: | ---: | ---: | --- |
+| 320 K | 697 / 65 | 0.10479 | 0.08618 | 0.07504 | −0.01861 [−0.02555, −0.01125] |
+| 413 K | 531 / 138 | 0.20136 | 0.18253 | 0.16629 | −0.01884 [−0.03747, 0.00064] |
+| 450 K | 388 / 145 | 0.22327 | 0.22818 | 0.22604 | +0.00491 [−0.02145, 0.03404] |
+
+320 K 的两标量多步模型也改善了同预算一步流式模型，差值为 −0.01149 [−0.01730, −0.00495]。该温度的 HGB 分数更好，差值为 +0.01113 [0.00374, 0.01861]。450 K 未见蛋白开发轨上的增益在同蛋白 replica 轨上没有复现。两轨分别统计，支持继续验证条件相关的记忆收益。[覆盖与逐窗标签](../results/benchmark/mdcath_t07_replica_v2.coverage.json) · [配对统计](../results/benchmark/mdcath_t07_replica_v2.summary.json)
+
+整轮评价用时 **34.82 s**。三帧 VAR 和两标量多步在 **1,616 个窗**的生成加读出分别用 **5.00 s、5.56 s**，三帧 HGB 推理 **2.05 s**。从保存的合法前缀重放 **25,856 个概率输出**，最大差为零。[逐窗结果](../results/benchmark/mdcath_t07_replica_v2.raw.json.gz) · [重放记录](../results/benchmark/mdcath_t07_replica_v2.replay.json)
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m scripts.v2_benchmark_mdcath_t07_replica --out results/benchmark/mdcath_t07_replica_repeat
+```

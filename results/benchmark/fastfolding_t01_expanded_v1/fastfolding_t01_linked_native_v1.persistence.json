@@ -1,0 +1,414 @@
+{
+  "reference": "repeat last observed target distance for each forecast step",
+  "metric": "time-averaged one-member empirical CRPS in nm",
+  "scope": "development-only reference; run groups are not assumed independent replicas",
+  "observation_ns": 2,
+  "forecast_ns": 16,
+  "stride_ps": 200,
+  "candidate_windows": 48,
+  "scored_windows": 42,
+  "excluded_case_ids": [
+    "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/259251",
+    "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/325236",
+    "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/523190",
+    "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/655159",
+    "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/721144",
+    "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/787129"
+  ],
+  "per_source_directory": {
+    "1FME-1-protein": {
+      "windows": 12,
+      "crps_nm_by_target": [
+        0.2978639040821709,
+        0.14354012105037797
+      ],
+      "mean_crps_nm": 0.22070201256627442
+    },
+    "CLN025-0-protein": {
+      "windows": 12,
+      "crps_nm_by_target": [
+        0.16892845546502322,
+        0.03937942279679433
+      ],
+      "mean_crps_nm": 0.1041539391309088
+    },
+    "UVF-0-protein": {
+      "windows": 12,
+      "crps_nm_by_target": [
+        0.12670506184886907,
+        0.09980752996243435
+      ],
+      "mean_crps_nm": 0.11325629590565171
+    },
+    "UVF-1-protein": {
+      "windows": 6,
+      "crps_nm_by_target": [
+        0.19161409033353463,
+        0.12067932867988514
+      ],
+      "mean_crps_nm": 0.15614670950670992
+    }
+  },
+  "equal_source_mean_crps_nm": 0.14856473927738623,
+  "window_scores": [
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/49048",
+      "run_directory_name": "1FME-1-protein",
+      "crps_nm_by_target": [
+        0.07074411223925293,
+        0.054914541585023055
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/73373",
+      "run_directory_name": "1FME-1-protein",
+      "crps_nm_by_target": [
+        0.0406063988478786,
+        0.1755701171518235
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/97698",
+      "run_directory_name": "1FME-1-protein",
+      "crps_nm_by_target": [
+        1.2109603419815622,
+        0.229198627471555
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/122023",
+      "run_directory_name": "1FME-1-protein",
+      "crps_nm_by_target": [
+        0.19310455079121835,
+        0.22663086064131027
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/146348",
+      "run_directory_name": "1FME-1-protein",
+      "crps_nm_by_target": [
+        0.2701567586865306,
+        0.1639262734634399
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/170673",
+      "run_directory_name": "1FME-1-protein",
+      "crps_nm_by_target": [
+        0.4422022547050382,
+        0.06374864813858468
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/194998",
+      "run_directory_name": "1FME-1-protein",
+      "crps_nm_by_target": [
+        0.09533406245181178,
+        0.09567040430095054
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/219323",
+      "run_directory_name": "1FME-1-protein",
+      "crps_nm_by_target": [
+        0.18169604955267935,
+        0.04050992316403695
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/243648",
+      "run_directory_name": "1FME-1-protein",
+      "crps_nm_by_target": [
+        0.08179292522820987,
+        0.09680483680403415
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/267973",
+      "run_directory_name": "1FME-1-protein",
+      "crps_nm_by_target": [
+        0.5932121320342454,
+        0.14318483038459395
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/292298",
+      "run_directory_name": "1FME-1-protein",
+      "crps_nm_by_target": [
+        0.13762533605709595,
+        0.20864867417794022
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/316623",
+      "run_directory_name": "1FME-1-protein",
+      "crps_nm_by_target": [
+        0.2569319264105276,
+        0.2236737153212433
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/53895",
+      "run_directory_name": "UVF-0-protein",
+      "crps_nm_by_target": [
+        0.11564980771506912,
+        0.07918099583478717
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/83068",
+      "run_directory_name": "UVF-0-protein",
+      "crps_nm_by_target": [
+        0.16354719125264933,
+        0.1396429035870723
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/112241",
+      "run_directory_name": "UVF-0-protein",
+      "crps_nm_by_target": [
+        0.09424679891638055,
+        0.10418127635990015
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/141414",
+      "run_directory_name": "UVF-0-protein",
+      "crps_nm_by_target": [
+        0.07285642239531238,
+        0.04548844775134751
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/170586",
+      "run_directory_name": "UVF-0-protein",
+      "crps_nm_by_target": [
+        0.08102765413790504,
+        0.07337293778976019
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/199759",
+      "run_directory_name": "UVF-0-protein",
+      "crps_nm_by_target": [
+        0.17023078198940597,
+        0.06800551773164795
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/228932",
+      "run_directory_name": "UVF-0-protein",
+      "crps_nm_by_target": [
+        0.10079627269209472,
+        0.20655779956910963
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/258105",
+      "run_directory_name": "UVF-0-protein",
+      "crps_nm_by_target": [
+        0.1242921102689731,
+        0.055830636007785775
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/287277",
+      "run_directory_name": "UVF-0-protein",
+      "crps_nm_by_target": [
+        0.19584886448833416,
+        0.10052165148440469
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/316450",
+      "run_directory_name": "UVF-0-protein",
+      "crps_nm_by_target": [
+        0.09988008119506434,
+        0.04403863938490293
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/345623",
+      "run_directory_name": "UVF-0-protein",
+      "crps_nm_by_target": [
+        0.09040150990974485,
+        0.09194089159770037
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/374796",
+      "run_directory_name": "UVF-0-protein",
+      "crps_nm_by_target": [
+        0.2116832472254952,
+        0.18892866245079334
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/127281",
+      "run_directory_name": "UVF-1-protein",
+      "crps_nm_by_target": [
+        0.2027590012703612,
+        0.07714941903262874
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/193266",
+      "run_directory_name": "UVF-1-protein",
+      "crps_nm_by_target": [
+        0.10135792707004931,
+        0.054476542710096075
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/391220",
+      "run_directory_name": "UVF-1-protein",
+      "crps_nm_by_target": [
+        0.08619722951910472,
+        0.08274631572482663
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/457205",
+      "run_directory_name": "UVF-1-protein",
+      "crps_nm_by_target": [
+        0.26462034158328657,
+        0.20849566323015498
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/589175",
+      "run_directory_name": "UVF-1-protein",
+      "crps_nm_by_target": [
+        0.3594566873967956,
+        0.19361001866253105
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/853114",
+      "run_directory_name": "UVF-1-protein",
+      "crps_nm_by_target": [
+        0.13529335516161045,
+        0.10759801271907339
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/48863",
+      "run_directory_name": "CLN025-0-protein",
+      "crps_nm_by_target": [
+        0.7134428185447239,
+        0.0673039808655638
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/80517",
+      "run_directory_name": "CLN025-0-protein",
+      "crps_nm_by_target": [
+        0.0299195993209521,
+        0.04934701784014561
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/112171",
+      "run_directory_name": "CLN025-0-protein",
+      "crps_nm_by_target": [
+        0.023404122233959372,
+        0.017859108332344796
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/143824",
+      "run_directory_name": "CLN025-0-protein",
+      "crps_nm_by_target": [
+        0.023160341671031936,
+        0.032593175452241746
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/175478",
+      "run_directory_name": "CLN025-0-protein",
+      "crps_nm_by_target": [
+        0.040309369532671724,
+        0.016768092042350143
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/207132",
+      "run_directory_name": "CLN025-0-protein",
+      "crps_nm_by_target": [
+        0.053034422353485856,
+        0.023436309334909266
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/238785",
+      "run_directory_name": "CLN025-0-protein",
+      "crps_nm_by_target": [
+        0.029937534015816225,
+        0.020403449941370947
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/270439",
+      "run_directory_name": "CLN025-0-protein",
+      "crps_nm_by_target": [
+        0.48861509102508915,
+        0.12084934533319298
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/302093",
+      "run_directory_name": "CLN025-0-protein",
+      "crps_nm_by_target": [
+        0.5554839905200801,
+        0.06770519705983577
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/333746",
+      "run_directory_name": "CLN025-0-protein",
+      "crps_nm_by_target": [
+        0.021533661973691654,
+        0.01677716640905535
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/365400",
+      "run_directory_name": "CLN025-0-protein",
+      "crps_nm_by_target": [
+        0.02203209178589069,
+        0.021910376274831445
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/397054",
+      "run_directory_name": "CLN025-0-protein",
+      "crps_nm_by_target": [
+        0.02626842260288619,
+        0.017599854675690065
+      ]
+    }
+  ],
+  "inputs": {
+    "prefix": {
+      "path": "results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.prefix.json",
+      "sha256": "c4da7252f341d6e742ff3aa545820fa9120ec9eb95cd6c33a02857ae777cb398"
+    },
+    "truth": {
+      "path": "results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.truth.json",
+      "sha256": "d05e430d65e5866ae92b00d5a802cbfebf7e63b6e7a36a10d771dfb8bae440f0"
+    },
+    "config": {
+      "path": "results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.config.json",
+      "sha256": "15163b2079d7d0e11b19049d60a1ff4de3426d31f84c2a1e5d7f02232155c126"
+    },
+    "coverage": {
+      "path": "results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.json",
+      "sha256": "34d94cb0d7ce7b4cf2bdc167bcd894789b8eea60620fd5f0c32a6d6dc7f06382"
+    }
+  },
+  "score_source": {
+    "path": "/liuyutian/PRISM/scripts/v2_score_fastfolding_persistence.py",
+    "sha256": "dbc815d83d8a441a49fa79258ef44a7d9c134d6dffbaa80620bcb158c03a8cb0"
+  },
+  "elapsed_s": 0.01419632975012064
+}
