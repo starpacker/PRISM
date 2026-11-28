@@ -4,6 +4,8 @@
 
 ATLAS 侧链 χ1 任务在 111 条开发轨迹上得到 2,961 个合格窗和 1,033 个事件。驻留记忆在三轨都改善无记忆圆周模型，未见蛋白和 R2 的 21 帧 VAR 仍更强。在另一项等持续状态预算的开发对照中，未见蛋白 T04 选择时间记忆比固定的空间辅助变量改善 Brier 0.02039。扩大排序器的训练窗后，选中辅助原子的频率显著变化，同窗预测收益仍未稳定。两个独立的小规模单帧队列中，默认长度 MDGen 在三项连续量的宏平均上均领先单帧 PRISM。[侧链任务](reports/ATLAS_T03_ROTAMER_V1.md) · [等预算实验](reports/ATLAS_EQUAL_SPACE_TIME_V1.md) · [排序器扩样](reports/ATLAS_ALL_R1_UTILITY_V1.md) · [外部模型比较](reports/ATLAS_NATIVE_MDGEN_COMPARISON_V2.md)
 
+**新完成的三项检验。** 侧链换态的任务语法已通过六臂全量归档重放。在相同 χ1 上只换辅助原子，使用正确距离在独立 R2、R3 降低首达 Brier，未见蛋白的区间跨零，纯目标指数记忆在未见组的点估计最低。相同 21 帧历史现在可由正常入口输出 1、2 或 21 帧以初始化动力学。嵌套 30、60、120 个 R1 蛋白后，固定每簇暴露的 VAR21 改善未见 T02、加重 T11 误差，T04 区间跨零。[侧链任务 DSL](reports/ATLAS_T03_TASKSPEC_V1.md) · [真实变量干预](reports/ATLAS_T03_CONTEXT_V1.md) · [短历史部署](reports/ATLAS_OBSERVATION_RETENTION_V1.md) · [训练规模曲线](reports/ATLAS_CLUSTER_SCALING_V1.md)
+
 M0–M3 第一阶段先导及证据核验完成。早期阶段判定和实验背景见 [综合研究报告](reports/M0_M3_SYNTHESIS.md)。
 
 **2026-11-28 更新。** ATLAS 的旧 T02 算子混用了单位归一化，已从原坐标重算 141 条轨迹、564,564 个主链扭转角，恢复了正确的弧度尺度。旧 T02 值及由此共训的排序器退出论文比较。修正后用 30 个 R1 簇重训五折选择器，T04 滚动推进相对 21 帧 VAR 在三个开发轨的点估计均有改善，未见轨和 R3 的配对区间低于零。18 组正确与错配描述比较的逐项区间均跨零。mdCATH 新增 128 个未见开发簇，三个温度均达到原定事件覆盖门槛，固定目标的两标量多步推进在三档温度都改善三帧 VAR。确认集保持封存。[物理角核验](reports/ATLAS_T02_PHYSICAL_V2.md) · [三任务重训](reports/ATLAS_PHYSICAL_TORSION_PROJECTOR_V2.md) · [mdCATH 新队列](reports/MDCATH_T07_UNSEEN_EXPANSION_V1.md)
