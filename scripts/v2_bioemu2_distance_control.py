@@ -54,7 +54,7 @@ def register():
     cases=[]
     for r in candidates[:2]:
         name=r["system"]
-        msa=ASSETS/"local_msa_swissprot5298_audit_v1"/"a3m"/(name+".a3m")
+        msa=ASSETS/"local_msa_swissprot_seqcanon5298_audit_v1"/"a3m"/(name+".a3m")
         if not msa.is_file(): raise ValueError("missing local MSA for preselected protein")
         cases.append(dict(r,msa=str(msa),msa_sha256=digest(msa)))
     if digest(MODEL)!=WEIGHT: raise ValueError("unexpected BioEmu2 weights")

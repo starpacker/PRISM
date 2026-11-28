@@ -1,0 +1,164 @@
+{
+  "baselines": "unchanged single-frame persistence, three frozen R1 relational kernels using one positive physical scalar, official BioEmu2",
+  "cases": [
+    {
+      "cluster": "mdCATH:1sknP00",
+      "msa": "/liuyutian/protein_jepa_frame/artifacts/ipa_gle_clean/local_msa_swissprot5298_audit_v1/a3m/1sknP00.a3m",
+      "msa_sha256": "429d8dc13895ea0e817ab2ef69962d75f71d6c43b38ffcf0b205115e9351d2cc",
+      "n_residues": 74,
+      "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_1sknP00.h5",
+      "replica": 0,
+      "seq_hash": "d10a2f69c8b308c18009e328750e6601a67a517fd0e9cd6683b25ee1afe4fbe6",
+      "source": {
+        "mtime_ns": 1786715728784209961,
+        "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_1sknP00.h5",
+        "size": 371050500
+      },
+      "system": "1sknP00",
+      "temperature_k": 320
+    },
+    {
+      "cluster": "mdCATH:2lmeA00",
+      "msa": "/liuyutian/protein_jepa_frame/artifacts/ipa_gle_clean/local_msa_swissprot5298_audit_v1/a3m/2lmeA00.a3m",
+      "msa_sha256": "04ef1e192fef65cf4ed8458a855dad452b21ca697d6fbbb8b2d76b0e5d33fa6e",
+      "n_residues": 105,
+      "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2lmeA00.h5",
+      "replica": 0,
+      "seq_hash": "27e3b3c026a18fa311416eaae7a545ed67f0b959032657881e09f3b8b282ddf7",
+      "source": {
+        "mtime_ns": 1786582658648342521,
+        "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2lmeA00.h5",
+        "size": 523873500
+      },
+      "system": "2lmeA00",
+      "temperature_k": 320
+    }
+  ],
+  "clock_ns": 1,
+  "code_sha256": "d5b85fdded8d1c6c439cfbe89dd4b56762005ee960857b3a169a574632cf95f2",
+  "draws": 2,
+  "eligible_sorted": [
+    "1sknP00",
+    "2lmeA00",
+    "2wu5D00",
+    "4dckA01",
+    "3pmsA01",
+    "2j22A00"
+  ],
+  "external_checkpoint": "/octopus-runtime/cache/huggingface/hub/models--microsoft--bioemu2/snapshots/dd4b0c1b69984b68edcb6200a544213be4d75242/checkpoints/bioemu2-preview/checkpoint.ckpt",
+  "external_config_sha256": "90326e3b77e524420f5aad68a777355ecbbbe07bc006ddf88f7ee921b0f772e3",
+  "external_innovation_seed": "20270120+1000*lexical_selected_index+lead",
+  "external_sha256": "3b4ba9236b7b458f47b40b694847b6bb4110c744becd6d2c53de7b1d04c07a81",
+  "inputs": "BioEmu2 receives the mapped single frame and a preexisting local MSA; PRISM uses the identical starting C-alpha positions, no older dynamics, and its frozen ATLAS kernel. Each predicts both registered C-alpha distance queries.",
+  "model_condition": "mdCATH 320 K reference; native equilibrium model has no temperature input; original pretraining overlap unknown",
+  "native_sampler": "edm equilibrium; bf16 mixed; feed previous sampled structure forward at 1 ns; four ordered paths per protein in fixed origin-major slots",
+  "origins": [
+    16,
+    43
+  ],
+  "pairs": [
+    [
+      [
+        1,
+        5
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        5
+      ]
+    ]
+  ],
+  "parent_sha256": "a064cd84a64357f09a34d8355e0d173076bd39879edcd332b89f7d6ca43229d2",
+  "physical_leads_ns": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "primary": "mean empirical CRPS in nm over +1..+10 ns; two draws per origin/method, first take means within protein then equal protein weights; per-protein and per-query values; no population CI for two clusters",
+  "prism_commit": "d3af844cee8fe5ffe1544423c12b45e08de368f5",
+  "prism_innovation_seed": "20270120+1000*lexical_selected_index+origin*10+query, paired across all three train seeds",
+  "schema": "prism-mdcath-bioemu2-ordered-cold-v1",
+  "scope": "supplementary single observed frame, the first two registered origins at 320 K in R0 of the two shortest previously registered development proteins; no source-score selection",
+  "seq_lineage_check": {
+    "by_role": {
+      "T01_train": {
+        "clusters": [],
+        "mmseqs": [],
+        "pdb_or_exact_substring": []
+      },
+      "T01_validation": {
+        "clusters": [],
+        "mmseqs": [],
+        "pdb_or_exact_substring": []
+      },
+      "T11_train": {
+        "clusters": [
+          "ATLAS:1fk5_A"
+        ],
+        "mmseqs": [
+          [
+            "1fk5_A",
+            "2n2zA00",
+            "60.800",
+            "0.978",
+            "0.989",
+            "5.984E-31"
+          ]
+        ],
+        "pdb_or_exact_substring": []
+      },
+      "T11_validation": {
+        "clusters": [],
+        "mmseqs": [],
+        "pdb_or_exact_substring": []
+      }
+    },
+    "command": [
+      "/liuyutian/protein_jepa_frame/artifacts/ipa_gle_clean/local_msa_resources/mmseqs/bin/mmseqs",
+      "easy-search",
+      "atlas.fa",
+      "md.fa",
+      "hits.tsv",
+      "scratch",
+      "--cov-mode",
+      "0",
+      "-c",
+      "0.75",
+      "--min-seq-id",
+      "0.3",
+      "-s",
+      "7",
+      "--max-seqs",
+      "93",
+      "--threads",
+      "1",
+      "--format-output",
+      "query,target,pident,qcov,tcov,evalue"
+    ],
+    "criteria": "30% identity / 75% bilateral coverage, exact substring/PDB and frozen canonical clusters"
+  },
+  "source_commit": "6d1ca744fa8ed285edafae7b98da65205bf00fd3",
+  "steps": 10,
+  "training_models": {
+    "20261231": "591b898ea01bdc3c712619ba82b26b6a06989f7684d21fc74e1482157a5940cd",
+    "20270101": "3e8d1fccab9b3a171989a4aade05b69408db17b3ad7013c74f7ddf78ea75f876",
+    "20270102": "7f75d349475d0d0a72867c9cb2f7a617d8c60f0327f5f465d9fd696e6cfc1ed8"
+  }
+}

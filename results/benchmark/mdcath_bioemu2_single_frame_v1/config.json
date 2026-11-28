@@ -3,8 +3,8 @@
   "cases": [
     {
       "cluster": "mdCATH:1sknP00",
-      "msa": "/liuyutian/protein_jepa_frame/artifacts/ipa_gle_clean/local_msa_swissprot5298_audit_v1/a3m/1sknP00.a3m",
-      "msa_sha256": "429d8dc13895ea0e817ab2ef69962d75f71d6c43b38ffcf0b205115e9351d2cc",
+      "msa": "/liuyutian/protein_jepa_frame/artifacts/ipa_gle_clean/local_msa_swissprot_seqcanon5298_audit_v1/a3m/1sknP00.a3m",
+      "msa_sha256": "ee695933c78395bdcd327f19da05ae1614bd73800c56a85c97349aab0504098a",
       "n_residues": 74,
       "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_1sknP00.h5",
       "replica": 0,
@@ -19,8 +19,8 @@
     },
     {
       "cluster": "mdCATH:2lmeA00",
-      "msa": "/liuyutian/protein_jepa_frame/artifacts/ipa_gle_clean/local_msa_swissprot5298_audit_v1/a3m/2lmeA00.a3m",
-      "msa_sha256": "04ef1e192fef65cf4ed8458a855dad452b21ca697d6fbbb8b2d76b0e5d33fa6e",
+      "msa": "/liuyutian/protein_jepa_frame/artifacts/ipa_gle_clean/local_msa_swissprot_seqcanon5298_audit_v1/a3m/2lmeA00.a3m",
+      "msa_sha256": "636d8c5f106254b276980477c9470efcae57ca5c144138d252ea8dc47e89676b",
       "n_residues": 105,
       "path": "/liuyutian/protein_jepa/datasets/mdCATH/repo/data/mdcath_dataset_2lmeA00.h5",
       "replica": 0,
@@ -35,7 +35,7 @@
     }
   ],
   "clock_ns": 1,
-  "code_sha256": "d5b85fdded8d1c6c439cfbe89dd4b56762005ee960857b3a169a574632cf95f2",
+  "code_sha256": "638e048a19a6459b28dcac363dfd3ac78a5a60d94f42b8913cca666fa843dc8f",
   "draws": 2,
   "eligible_sorted": [
     "1sknP00",
@@ -92,7 +92,7 @@
     10
   ],
   "primary": "mean empirical CRPS in nm over +1..+10 ns; two draws per origin/method, first take means within protein then equal protein weights; per-protein and per-query values; no population CI for two clusters",
-  "prism_commit": "d3af844cee8fe5ffe1544423c12b45e08de368f5",
+  "prism_commit": "7a8b26ac9dbbba6c65f5ee341c1c68cfdd23d10f",
   "prism_innovation_seed": "20270120+1000*lexical_selected_index+origin*10+query, paired across all three train seeds",
   "schema": "prism-mdcath-bioemu2-ordered-cold-v1",
   "scope": "supplementary single observed frame, the first two registered origins at 320 K in R0 of the two shortest previously registered development proteins; no source-score selection",
