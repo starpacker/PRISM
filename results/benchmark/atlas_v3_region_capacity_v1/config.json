@@ -1,0 +1,1076 @@
+{
+  "balanced_shortlist_per_operator": 2,
+  "banks": "Retain current sparse bank for control; extend with unique task-local backbone, tertiary segment geometry and existing physical templates. Operator-matched substitution keeps the identical number of admitted singles per task and operator. All search arms cap and log B pair attempts.",
+  "blocks": {
+    "fit": [
+      30,
+      316,
+      3
+    ],
+    "held": [
+      684,
+      948,
+      4
+    ],
+    "select": [
+      392,
+      604,
+      4
+    ]
+  },
+  "bootstrap_draws": 5000,
+  "brier_effect": 0.01,
+  "commit": "7484cf1f764b2735dfb58d9d1b03abd328ca679b",
+  "comparisons": [
+    [
+      "expanded",
+      "matched"
+    ],
+    [
+      "matched",
+      "sparse"
+    ],
+    [
+      "expanded",
+      "sparse"
+    ],
+    [
+      "expanded",
+      "tuned_H5"
+    ],
+    [
+      "expanded",
+      "tuned_history"
+    ],
+    [
+      "expanded",
+      "local_tuned_history"
+    ],
+    [
+      "expanded",
+      "replace_region"
+    ],
+    [
+      "fold_ranked",
+      "tuned_history"
+    ],
+    [
+      "fold_ranked",
+      "tuned_H5"
+    ],
+    [
+      "fold_ranked",
+      "fold_blind_head"
+    ],
+    [
+      "fold_ranked",
+      "topology_rule"
+    ]
+  ],
+  "contrasts_definition": "Signs are test arm minus comparator; lower is better. Same-operator replacement uses original atom-disjoint alternative and equal byte budget or is recorded missing.",
+  "design": "Reuse previously sealed physical menus. The tuned H5 probe family comes solely from B on the other four cluster folds. Use that same probe for all 40-byte layouts including H5. Rerank the fixed oracle menus on B under the new probe, then seal choices before C is opened. Keep the previously cross-fitted ranker's and blind head's physical selections fixed; their scores characterize capacity sensitivity, not retraining. Shorter histories keep their prior rules.",
+  "fixed_critic": [
+    2,
+    0.15
+  ],
+  "folds": {
+    "ATLAS:1a62_A": 4,
+    "ATLAS:1ail_A": 4,
+    "ATLAS:1b2s_E": 3,
+    "ATLAS:1bxy_A": 3,
+    "ATLAS:1by2_A": 0,
+    "ATLAS:1ctf_A": 2,
+    "ATLAS:1doi_A": 1,
+    "ATLAS:1dtd_B": 0,
+    "ATLAS:1egw_B": 2,
+    "ATLAS:1f3u_G": 1,
+    "ATLAS:1fk5_A": 3,
+    "ATLAS:1g2r_A": 2,
+    "ATLAS:1g6g_A": 4,
+    "ATLAS:1i4m_A": 3,
+    "ATLAS:1ijt_A": 3,
+    "ATLAS:1j2l_A": 1,
+    "ATLAS:1jif_A": 2,
+    "ATLAS:1kpt_A": 1,
+    "ATLAS:1l2p_A": 2,
+    "ATLAS:1m8s_A": 0,
+    "ATLAS:1m9z_A": 1,
+    "ATLAS:1mk0_A": 2,
+    "ATLAS:1njh_A": 4,
+    "ATLAS:1ok0_A": 3,
+    "ATLAS:1pcf_C": 0,
+    "ATLAS:1qau_A": 0,
+    "ATLAS:1tov_A": 1,
+    "ATLAS:1u07_A": 2,
+    "ATLAS:1upt_D": 0,
+    "ATLAS:1utg_A": 1,
+    "ATLAS:1vbw_A": 0,
+    "ATLAS:1vr8_A": 1,
+    "ATLAS:1wq8_A": 4,
+    "ATLAS:1wqj_B": 1,
+    "ATLAS:1x6i_A": 4,
+    "ATLAS:1y0n_A": 3,
+    "ATLAS:1yu5_X": 2,
+    "ATLAS:1z21_A": 1,
+    "ATLAS:1z7k_B": 2,
+    "ATLAS:2ad6_A": 0,
+    "ATLAS:2b1y_A": 2,
+    "ATLAS:2bw3_B": 3,
+    "ATLAS:2cwy_A": 3,
+    "ATLAS:2d28_C": 3,
+    "ATLAS:2e6x_A": 3,
+    "ATLAS:2ftx_A": 3,
+    "ATLAS:2fyg_A": 2,
+    "ATLAS:2g7o_A": 2,
+    "ATLAS:2gib_B": 3,
+    "ATLAS:2i5u_A": 4,
+    "ATLAS:2i9x_A": 3,
+    "ATLAS:2lis_A": 2,
+    "ATLAS:2nqw_A": 4,
+    "ATLAS:2o4t_A": 1,
+    "ATLAS:2oxl_B": 1,
+    "ATLAS:2oy9_B": 0,
+    "ATLAS:2p6v_A": 0,
+    "ATLAS:2qhq_B": 4,
+    "ATLAS:2qsk_A": 2,
+    "ATLAS:2qwo_B": 4,
+    "ATLAS:2wzo_A": 3,
+    "ATLAS:2xdg_A": 4,
+    "ATLAS:2xeu_A": 2,
+    "ATLAS:2y7b_A": 1,
+    "ATLAS:2zfz_D": 0,
+    "ATLAS:3a7l_A": 2,
+    "ATLAS:3agn_A": 4,
+    "ATLAS:3b4q_B": 1,
+    "ATLAS:3bpj_B": 2,
+    "ATLAS:3bqp_B": 4,
+    "ATLAS:3c0f_B": 4,
+    "ATLAS:3e9v_A": 2,
+    "ATLAS:3emi_A": 1,
+    "ATLAS:3fn2_B": 1,
+    "ATLAS:3fpn_A": 1,
+    "ATLAS:3g28_A": 2,
+    "ATLAS:3ga3_A": 2,
+    "ATLAS:3hgl_A": 0,
+    "ATLAS:3hms_A": 3,
+    "ATLAS:3ino_A": 1,
+    "ATLAS:3ipf_A": 2,
+    "ATLAS:3kde_C": 3,
+    "ATLAS:3l9a_X": 0,
+    "ATLAS:3o0g_D": 3,
+    "ATLAS:3omd_B": 3,
+    "ATLAS:3onj_A": 4,
+    "ATLAS:3po8_A": 4,
+    "ATLAS:3tbn_A": 4,
+    "ATLAS:3ueb_E": 0,
+    "ATLAS:3wx4_A": 4,
+    "ATLAS:3zfn_A": 3,
+    "ATLAS:3zrg_B": 4,
+    "ATLAS:3zzo_A": 4,
+    "ATLAS:4cv4_A": 4,
+    "ATLAS:4ebg_A": 0,
+    "ATLAS:4ftf_A": 0,
+    "ATLAS:4gn0_A": 4,
+    "ATLAS:4jmu_A": 3,
+    "ATLAS:4jo7_A": 1,
+    "ATLAS:4ksn_C": 3,
+    "ATLAS:4myy_A": 2,
+    "ATLAS:4qb0_A": 1,
+    "ATLAS:4rr9_A": 1,
+    "ATLAS:4u5h_G": 0,
+    "ATLAS:4wrp_A": 2,
+    "ATLAS:4xqm_A": 0,
+    "ATLAS:5b1n_A": 1,
+    "ATLAS:5b5i_B": 4,
+    "ATLAS:5btz_A": 1,
+    "ATLAS:5cyz_C": 1,
+    "ATLAS:5dje_B": 3,
+    "ATLAS:5n6y_C": 2,
+    "ATLAS:5v0m_A": 0,
+    "ATLAS:5w82_E": 4,
+    "ATLAS:6c0h_A": 0,
+    "ATLAS:6cka_B": 3,
+    "ATLAS:6fub_B": 0,
+    "ATLAS:6l4p_B": 0,
+    "ATLAS:6o2v_A": 0,
+    "ATLAS:7bwf_B": 0
+  },
+  "history_grid": [
+    [
+      1,
+      1,
+      0.03
+    ],
+    [
+      1,
+      1,
+      0.3
+    ],
+    [
+      1,
+      2,
+      0.15
+    ],
+    [
+      1,
+      2,
+      1.0
+    ],
+    [
+      2,
+      1,
+      0.03
+    ],
+    [
+      2,
+      1,
+      0.3
+    ],
+    [
+      2,
+      2,
+      0.15
+    ],
+    [
+      2,
+      2,
+      1.0
+    ],
+    [
+      3,
+      1,
+      0.03
+    ],
+    [
+      3,
+      1,
+      0.3
+    ],
+    [
+      3,
+      2,
+      0.15
+    ],
+    [
+      3,
+      2,
+      1.0
+    ],
+    [
+      4,
+      1,
+      0.03
+    ],
+    [
+      4,
+      1,
+      0.3
+    ],
+    [
+      4,
+      2,
+      0.15
+    ],
+    [
+      4,
+      2,
+      1.0
+    ],
+    [
+      5,
+      1,
+      0.03
+    ],
+    [
+      5,
+      1,
+      0.3
+    ],
+    [
+      5,
+      2,
+      0.15
+    ],
+    [
+      5,
+      2,
+      1.0
+    ]
+  ],
+  "horizon_frames": 50,
+  "inference": "All decision, model and timing archives are committed before C. Native score by protein cluster. The five-family primary intervals are 99% separately per contrast; the three contrasts separately assess library coverage, signal opportunity and fold-transferred selection. No joint familywise claim across the three contrasts.",
+  "metrics": {
+    "T01": "empirical CRPS in nm",
+    "T02": "circular energy on unit-circle embedding",
+    "T03": "49-lead cumulative incidence Brier",
+    "T04": "terminal 5 ns event Brier",
+    "T11": "49-lead cumulative incidence Brier"
+  },
+  "minimum_disjoint_event_windows": 50,
+  "minimum_eligible": 12,
+  "minimum_event_clusters": 10,
+  "minimum_family_clusters": 20,
+  "observed_frames": 21,
+  "policy": "Fixed static menu, three proposed coordinates per operator total, preferentially include one existing global program. No held-cluster observed data or scores in the held-cluster ranker or in its static menu. Ridge predicts B risks relative to H5 from other R1 folds. Blind head sees the same task-seeded proposal menu, but has no target-relative or source descriptors.",
+  "predictors": "All chosen auxiliaries use 40 bytes (H4+1 or H3+1+1). Tuned H5 uses 40 bytes. Tuned history uses at most 40 bytes. The latter searches H1\u2013H5, linear/quadratic features and two ridge strengths each, either on foreign R1 fold data or local B as marked.",
+  "primary_family_interval": 0.99,
+  "probes": {
+    "0": {
+      "T01": [
+        1,
+        0.3
+      ],
+      "T02": [
+        1,
+        0.3
+      ],
+      "T03": [
+        1,
+        0.3
+      ],
+      "T04": [
+        1,
+        0.3
+      ],
+      "T11": [
+        1,
+        0.3
+      ]
+    },
+    "1": {
+      "T01": [
+        1,
+        0.3
+      ],
+      "T02": [
+        1,
+        0.3
+      ],
+      "T03": [
+        1,
+        0.3
+      ],
+      "T04": [
+        1,
+        0.3
+      ],
+      "T11": [
+        1,
+        0.3
+      ]
+    },
+    "2": {
+      "T01": [
+        1,
+        0.3
+      ],
+      "T02": [
+        1,
+        0.3
+      ],
+      "T03": [
+        1,
+        0.3
+      ],
+      "T04": [
+        1,
+        0.3
+      ],
+      "T11": [
+        1,
+        0.3
+      ]
+    },
+    "3": {
+      "T01": [
+        1,
+        0.3
+      ],
+      "T02": [
+        1,
+        0.3
+      ],
+      "T03": [
+        1,
+        0.3
+      ],
+      "T04": [
+        1,
+        0.3
+      ],
+      "T11": [
+        1,
+        0.3
+      ]
+    },
+    "4": {
+      "T01": [
+        1,
+        0.3
+      ],
+      "T02": [
+        1,
+        0.3
+      ],
+      "T03": [
+        1,
+        0.3
+      ],
+      "T04": [
+        1,
+        0.3
+      ],
+      "T11": [
+        1,
+        0.3
+      ]
+    }
+  },
+  "ranker_ridge": 0.15,
+  "relative_continuous_effect": 0.05,
+  "residual_draws": 8,
+  "scope": "Method sensitivity on the same already exposed R1 diagnostic. No new trajectories, task or score.",
+  "seed": 20261208,
+  "sources": {
+    "data/splits/global_canonical.json": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+    "prism/data.py": "f17affa26acfe79ae68a7f66c790d7cd83b0f9f283ad918d90dac0da51441faa",
+    "prism/v2/atlas.py": "1ec210a493f7d62fd8a8ce3e7752f7d06b55fcf22054d7b7bf7f8b2a8a9fa1cb",
+    "prism/v2/context_projector.py": "b372365c56f1e9c3ddcf6bdc30c794835bcb68d21572baf18bf0f902d87acf6f",
+    "prism/v2/labels.py": "aafb4c1c8122ed4bbbb719a49106a07202850d9018fd1750afb943fd9be5ae41",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "prism/v2/proposer_probes.py": "5fbcdd0e2683a7648a7f239e0caad7766f51b8b646735d5bda082f6430b9a8f2",
+    "prism/v2/query_projector.py": "1de9f753369163425cc367443304724cf44664a63d4d95de80f206a18f3ab67a",
+    "prism/v2/region_proposer.py": "31c134080e7b5f83aa41fb1c82bf56b4cd6d096ca599ca1537f870055dca59d1",
+    "prism/v2/sidechain_proposer.py": "4932c71807964471a7326c505f8539964a6879d1f529e9877ef7754fa335223f",
+    "prism/v2/taskspec.py": "a43a50053debefb7f5ee1c29b7ccb949b5279df9a7e7d68ea047d52315d40caa",
+    "prism/v3/auxiliary_opportunity.py": "57c868142952cfe913987ebc103a897850870827c49540c452ff8f255a5828d1",
+    "prism/v3/conditional_auxiliary.py": "59004ec0c340f7fdca5049a42019e20a07e26f57d8590985db7d58a6db141361",
+    "prism/v3/region_critic.py": "d1dd0a3b592dab60bb165f560bc4f9f3976979b144215a14d526424d03619226",
+    "prism/v3/region_library.py": "91d12d5b08418e6156afb869655f17574294bef3e747225a746aea6cadb8ec75",
+    "results/benchmark/atlas_region_proposer_v1/config.json": "cb6a2e68c6412516f98fc3237818d3b18b82153bd401295bee98fa0e49f01ef6",
+    "results/benchmark/atlas_v3_auxiliary_opportunity_v1/config.json": "aac963810432facee4963367caefbd5ad7a792a2773a375349790fe0cde80c02",
+    "results/benchmark/atlas_v3_auxiliary_opportunity_v1/scores.json.gz": "0a893609ca3b5c7de6331565039a075353b23387c5cf402f26bf59bbd1dad549",
+    "results/benchmark/atlas_v3_auxiliary_opportunity_v2/config.json": "16fae5f5cc876385b335ad4b387543b9ac7f6c2053dad742337f13f36f587e58",
+    "results/benchmark/atlas_v3_region_coverage_v1/config.json": "4df825427f4214fe9a5dece6576e9615f3bfdb4739f2d53530fb5fa7dac77fc8",
+    "results/benchmark/atlas_v3_region_coverage_v1/decisions.json.gz": "075df34379ae1fb50c2ccb7ccfc111fcddbffe31030a19fcfd55fcd5c44270a0",
+    "results/benchmark/atlas_v3_region_coverage_v1/selection_evidence.json.gz": "4125cb3393a7e1d049e84f8aab3761183de36f82b7076ec35cb3f62b2bacc2cd",
+    "results/benchmark/replay_v1.config.json": "7b3775ee9faeaca8ff9df062bd707029daa64ec11ec10a1ce24b02e93546813a",
+    "scripts/v2_benchmark_atlas_rotamer.py": "75b3de12555426e638199920fe0ab2ae3277bed440478069f287b979c9271e8b",
+    "scripts/v2_benchmark_atlas_shared_kernel.py": "73dd436b14c91230fbab03169a97d62c5f1f3aea7424a2d5e8f5ca08b64ef1a1",
+    "scripts/v2_benchmark_task_coverage.py": "e990382f3e54f1c873854803f335972b7d53a6e8aac6ccc84a7aa47625a109c7",
+    "scripts/v2_evaluate_deployed_prism.py": "662d2701b5c06d8f96cb4ad276c2357f09ed7820e2f4df89813ea21504033c9a",
+    "scripts/v2_replay_benchmark.py": "05f065583825ebf7dd809f9640cc519197dc18a06a47a7c364c541fd96984005",
+    "scripts/v2_replay_t03_taskspec.py": "989668ff3c813221f0e3e913c40fc7f33de274f2640ec65d7bdeac19333fc951",
+    "scripts/v2_train_region_proposer.py": "952e5d55924b4937f6424d8742d21beb459eefbf065b9158f5a79ef65c137e2a",
+    "scripts/v3_audit_auxiliary_opportunity.py": "85d7ea20ce7b31ee68d85b47fd863c9c138358a5c1c8e4e26d9921703f773f48",
+    "scripts/v3_audit_region_coverage.py": "5090bac425fb8ba784f23222db9e872d8e62769b9ffb267d39dc650a1de0a95a",
+    "scripts/v3_check_region_capacity.py": "7694063491deb9d5fc91ad003822e666e547522d6e6e070363dc26d808305cbb"
+  },
+  "split": "All 120 ATLAS train R1, same previously exposed temporal blocks for paired comparison. A fits a per-task representation diagnostic. B selects within-case oracle or trains held-cluster static layout ranking and history model selection. C uses archived choices with no C fit. No independent development, validation or confirmation trajectories are read.",
+  "stride_ns": 0.1,
+  "t03_layout_max_dim": 3,
+  "templates_per_operator": 3,
+  "train": [
+    {
+      "cluster": "ATLAS:1a62_A",
+      "system": "1a62_A",
+      "xtc": "1a62_A/1a62_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1ail_A",
+      "system": "1ail_A",
+      "xtc": "1ail_A/1ail_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1b2s_E",
+      "system": "1b2s_E",
+      "xtc": "1b2s_E/1b2s_E_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1bxy_A",
+      "system": "1bxy_A",
+      "xtc": "1bxy_A/1bxy_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1by2_A",
+      "system": "1by2_A",
+      "xtc": "1by2_A/1by2_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1ctf_A",
+      "system": "1ctf_A",
+      "xtc": "1ctf_A/1ctf_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2xdg_A",
+      "system": "2xdg_A",
+      "xtc": "2xdg_A/2xdg_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2p6v_A",
+      "system": "2p6v_A",
+      "xtc": "2p6v_A/2p6v_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2qhq_B",
+      "system": "2qhq_B",
+      "xtc": "2qhq_B/2qhq_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2wzo_A",
+      "system": "2wzo_A",
+      "xtc": "2wzo_A/2wzo_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2g7o_A",
+      "system": "2g7o_A",
+      "xtc": "2g7o_A/2g7o_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3zfn_A",
+      "system": "3zfn_A",
+      "xtc": "3zfn_A/3zfn_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3kde_C",
+      "system": "3kde_C",
+      "xtc": "3kde_C/3kde_C_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:4qb0_A",
+      "system": "4qb0_A",
+      "xtc": "4qb0_A/4qb0_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1fk5_A",
+      "system": "1fk5_A",
+      "xtc": "1fk5_A/1fk5_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1upt_D",
+      "system": "1upt_D",
+      "xtc": "1upt_D/1upt_D_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1g2r_A",
+      "system": "1g2r_A",
+      "xtc": "1g2r_A/1g2r_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:7bwf_B",
+      "system": "7bwf_B",
+      "xtc": "7bwf_B/7bwf_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:4jmu_A",
+      "system": "4jmu_A",
+      "xtc": "4jmu_A/4jmu_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1y0n_A",
+      "system": "1y0n_A",
+      "xtc": "1y0n_A/1y0n_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:6cka_B",
+      "system": "6cka_B",
+      "xtc": "6cka_B/6cka_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2zfz_D",
+      "system": "2zfz_D",
+      "xtc": "2zfz_D/2zfz_D_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1vr8_A",
+      "system": "1vr8_A",
+      "xtc": "1vr8_A/1vr8_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2i9x_A",
+      "system": "2i9x_A",
+      "xtc": "2i9x_A/2i9x_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2qsk_A",
+      "system": "2qsk_A",
+      "xtc": "2qsk_A/2qsk_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:5dje_B",
+      "system": "5dje_B",
+      "xtc": "5dje_B/5dje_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3fn2_B",
+      "system": "3fn2_B",
+      "xtc": "3fn2_B/3fn2_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3zzo_A",
+      "system": "3zzo_A",
+      "xtc": "3zzo_A/3zzo_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3o0g_D",
+      "system": "3o0g_D",
+      "xtc": "3o0g_D/3o0g_D_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:6fub_B",
+      "system": "6fub_B",
+      "xtc": "6fub_B/6fub_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:4ksn_C",
+      "system": "4ksn_C",
+      "xtc": "4ksn_C/4ksn_C_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1yu5_X",
+      "system": "2rjw_A",
+      "xtc": "2rjw_A/2rjw_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1ok0_A",
+      "system": "1ok0_A",
+      "xtc": "1ok0_A/1ok0_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3g28_A",
+      "system": "3g28_A",
+      "xtc": "3g28_A/3g28_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1z7k_B",
+      "system": "1z7k_B",
+      "xtc": "1z7k_B/1z7k_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1egw_B",
+      "system": "1egw_B",
+      "xtc": "1egw_B/1egw_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2bw3_B",
+      "system": "2bw3_B",
+      "xtc": "2bw3_B/2bw3_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2ad6_A",
+      "system": "2ad6_D",
+      "xtc": "2ad6_D/2ad6_D_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:4myy_A",
+      "system": "4myy_A",
+      "xtc": "4myy_A/4myy_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:4jo7_A",
+      "system": "4jo7_A",
+      "xtc": "4jo7_A/4jo7_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1u07_A",
+      "system": "1u07_A",
+      "xtc": "1u07_A/1u07_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:5cyz_C",
+      "system": "5cyz_C",
+      "xtc": "5cyz_C/5cyz_C_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:4u5h_G",
+      "system": "4u5h_G",
+      "xtc": "4u5h_G/4u5h_G_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3agn_A",
+      "system": "3agn_A",
+      "xtc": "3agn_A/3agn_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:5w82_E",
+      "system": "5w82_E",
+      "xtc": "5w82_E/5w82_E_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1mk0_A",
+      "system": "1mk0_A",
+      "xtc": "1mk0_A/1mk0_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1m9z_A",
+      "system": "1m9z_A",
+      "xtc": "1m9z_A/1m9z_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1x6i_A",
+      "system": "1x6j_A",
+      "xtc": "1x6j_A/1x6j_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3ueb_E",
+      "system": "3ueb_E",
+      "xtc": "3ueb_E/3ueb_E_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3b4q_B",
+      "system": "3b4q_B",
+      "xtc": "3b4q_B/3b4q_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3po8_A",
+      "system": "3po8_A",
+      "xtc": "3po8_A/3po8_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2ftx_A",
+      "system": "2ftx_A",
+      "xtc": "2ftx_A/2ftx_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1njh_A",
+      "system": "1njh_A",
+      "xtc": "1njh_A/1njh_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3ga3_A",
+      "system": "3ga3_A",
+      "xtc": "3ga3_A/3ga3_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2y7b_A",
+      "system": "2y7b_A",
+      "xtc": "2y7b_A/2y7b_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2fyg_A",
+      "system": "2fyg_A",
+      "xtc": "2fyg_A/2fyg_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:6c0h_A",
+      "system": "6c0h_A",
+      "xtc": "6c0h_A/6c0h_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:5btz_A",
+      "system": "5btz_A",
+      "xtc": "5btz_A/5btz_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1ijt_A",
+      "system": "1ijt_A",
+      "xtc": "1ijt_A/1ijt_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1doi_A",
+      "system": "1doi_A",
+      "xtc": "1doi_A/1doi_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:5b1n_A",
+      "system": "5b1n_A",
+      "xtc": "5b1n_A/5b1n_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1j2l_A",
+      "system": "1j2l_A",
+      "xtc": "1j2l_A/1j2l_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3zrg_B",
+      "system": "3zrg_B",
+      "xtc": "3zrg_B/3zrg_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2e6x_A",
+      "system": "2e6x_A",
+      "xtc": "2e6x_A/2e6x_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3bpj_B",
+      "system": "3bpj_B",
+      "xtc": "3bpj_B/3bpj_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1pcf_C",
+      "system": "1pcf_C",
+      "xtc": "1pcf_C/1pcf_C_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3hgl_A",
+      "system": "3hgl_A",
+      "xtc": "3hgl_A/3hgl_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3bqp_B",
+      "system": "3bqp_B",
+      "xtc": "3bqp_B/3bqp_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1wqj_B",
+      "system": "1wqj_B",
+      "xtc": "1wqj_B/1wqj_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3tbn_A",
+      "system": "3tbn_A",
+      "xtc": "3tbn_A/3tbn_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:4ftf_A",
+      "system": "4ftf_A",
+      "xtc": "4ftf_A/4ftf_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3fpn_A",
+      "system": "3fpn_A",
+      "xtc": "3fpn_A/3fpn_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:5v0m_A",
+      "system": "5v0m_A",
+      "xtc": "5v0m_A/5v0m_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1f3u_G",
+      "system": "1f3u_G",
+      "xtc": "1f3u_G/1f3u_G_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3hms_A",
+      "system": "3hms_A",
+      "xtc": "3hms_A/3hms_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2qwo_B",
+      "system": "2qwo_B",
+      "xtc": "2qwo_B/2qwo_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2gib_B",
+      "system": "2gib_B",
+      "xtc": "2gib_B/2gib_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2o4t_A",
+      "system": "2o4t_A",
+      "xtc": "2o4t_A/2o4t_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2b1y_A",
+      "system": "2b1y_A",
+      "xtc": "2b1y_A/2b1y_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1wq8_A",
+      "system": "1wq8_A",
+      "xtc": "1wq8_A/1wq8_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:4ebg_A",
+      "system": "4ebg_A",
+      "xtc": "4ebg_A/4ebg_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:5n6y_C",
+      "system": "5n6y_C",
+      "xtc": "5n6y_C/5n6y_C_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2cwy_A",
+      "system": "2cwy_A",
+      "xtc": "2cwy_A/2cwy_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3omd_B",
+      "system": "3omd_B",
+      "xtc": "3omd_B/3omd_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1g6g_A",
+      "system": "1g6g_A",
+      "xtc": "1g6g_A/1g6g_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:4cv4_A",
+      "system": "4cv4_A",
+      "xtc": "4cv4_A/4cv4_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:4wrp_A",
+      "system": "4wrp_A",
+      "xtc": "4wrp_A/4wrp_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3a7l_A",
+      "system": "3klr_A",
+      "xtc": "3klr_A/3klr_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:6l4p_B",
+      "system": "6l4p_B",
+      "xtc": "6l4p_B/6l4p_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2lis_A",
+      "system": "2lis_A",
+      "xtc": "2lis_A/2lis_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1vbw_A",
+      "system": "1vbw_A",
+      "xtc": "1vbw_A/1vbw_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1dtd_B",
+      "system": "1dtd_B",
+      "xtc": "1dtd_B/1dtd_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2oxl_B",
+      "system": "2oxl_B",
+      "xtc": "2oxl_B/2oxl_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3l9a_X",
+      "system": "3l9a_X",
+      "xtc": "3l9a_X/3l9a_X_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3ipf_A",
+      "system": "3ipf_A",
+      "xtc": "3ipf_A/3ipf_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1l2p_A",
+      "system": "1l2p_A",
+      "xtc": "1l2p_A/1l2p_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2xeu_A",
+      "system": "2xeu_A",
+      "xtc": "2xeu_A/2xeu_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2i5u_A",
+      "system": "2i5u_A",
+      "xtc": "2i5u_A/2i5u_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1utg_A",
+      "system": "1utg_A",
+      "xtc": "1utg_A/1utg_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:5b5i_B",
+      "system": "5b5i_B",
+      "xtc": "5b5i_B/5b5i_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1tov_A",
+      "system": "1tov_A",
+      "xtc": "1tov_A/1tov_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2nqw_A",
+      "system": "2nqw_A",
+      "xtc": "2nqw_A/2nqw_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2oy9_B",
+      "system": "2oy9_B",
+      "xtc": "2oy9_B/2oy9_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3emi_A",
+      "system": "3emi_A",
+      "xtc": "3emi_A/3emi_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3c0f_B",
+      "system": "3c0f_B",
+      "xtc": "3c0f_B/3c0f_B_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3wx4_A",
+      "system": "3wx4_A",
+      "xtc": "3wx4_A/3wx4_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1i4m_A",
+      "system": "3o79_A",
+      "xtc": "3o79_A/3o79_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1z21_A",
+      "system": "1z21_A",
+      "xtc": "1z21_A/1z21_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1qau_A",
+      "system": "1qau_A",
+      "xtc": "1qau_A/1qau_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:4xqm_A",
+      "system": "4xqm_A",
+      "xtc": "4xqm_A/4xqm_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:4gn0_A",
+      "system": "4gn0_A",
+      "xtc": "4gn0_A/4gn0_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1kpt_A",
+      "system": "1kpt_A",
+      "xtc": "1kpt_A/1kpt_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3onj_A",
+      "system": "3onj_A",
+      "xtc": "3onj_A/3onj_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:2d28_C",
+      "system": "2d28_C",
+      "xtc": "2d28_C/2d28_C_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:6o2v_A",
+      "system": "6o2v_A",
+      "xtc": "6o2v_A/6o2v_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:4rr9_A",
+      "system": "4rr9_A",
+      "xtc": "4rr9_A/4rr9_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3ino_A",
+      "system": "3ino_A",
+      "xtc": "3ino_A/3ino_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1m8s_A",
+      "system": "1m8s_A",
+      "xtc": "1m8s_A/1m8s_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:3e9v_A",
+      "system": "3e9v_A",
+      "xtc": "3e9v_A/3e9v_A_prod_R1_fit.xtc"
+    },
+    {
+      "cluster": "ATLAS:1jif_A",
+      "system": "1jif_A",
+      "xtc": "1jif_A/1jif_A_prod_R1_fit.xtc"
+    }
+  ],
+  "variation": "Frozen B menus retain prior screening under the original quadratic probe and cover only its shortlisted pairs. This audit tests sensitivity for those physical layouts."
+}
