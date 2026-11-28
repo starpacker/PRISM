@@ -1,0 +1,1147 @@
+{
+  "arms": [
+    "H3",
+    "H5",
+    "H21",
+    "BUNDLE",
+    "REPLACE",
+    "FINITE"
+  ],
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 20261208,
+  "cases": {
+    "train": [
+      {
+        "cluster": "ATLAS:1a62_A",
+        "pdb_sha256": "895e1b285104395d06bf19261632e8596bfc8faa8784c0208580454677725893",
+        "replica": 1,
+        "system": "1a62_A",
+        "track": "train",
+        "xtc": "1a62_A/1a62_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686329667000000000,
+          "size": 97008012
+        }
+      },
+      {
+        "cluster": "ATLAS:1ail_A",
+        "pdb_sha256": "e0b53d0c32144c63467387b6e17e5c761569717b7f480a8a5d54d46d0af4affe",
+        "replica": 1,
+        "system": "1ail_A",
+        "track": "train",
+        "xtc": "1ail_A/1ail_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1669998239000000000,
+          "size": 55411580
+        }
+      },
+      {
+        "cluster": "ATLAS:1b2s_E",
+        "pdb_sha256": "a3c803e91323f1aea81cae80faebfd2539469857bd791d1ff287c74a8eb1b035",
+        "replica": 1,
+        "system": "1b2s_E",
+        "track": "train",
+        "xtc": "1b2s_E/1b2s_E_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670005832000000000,
+          "size": 68083872
+        }
+      },
+      {
+        "cluster": "ATLAS:1bxy_A",
+        "pdb_sha256": "2beefdd9e8a23d6f07abf0cb5b8a8640570789d9ae1b82a47710f6871601c942",
+        "replica": 1,
+        "system": "1bxy_A",
+        "track": "train",
+        "xtc": "1bxy_A/1bxy_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686766331000000000,
+          "size": 47513176
+        }
+      },
+      {
+        "cluster": "ATLAS:1by2_A",
+        "pdb_sha256": "46fc4395c2d35abbc28baf788025da75b4973ecd76a47d84fb973d9de314b13e",
+        "replica": 1,
+        "system": "1by2_A",
+        "track": "train",
+        "xtc": "1by2_A/1by2_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670013951000000000,
+          "size": 80972720
+        }
+      },
+      {
+        "cluster": "ATLAS:1ctf_A",
+        "pdb_sha256": "fa72232d6aeb913575715e4fa411b5951076eafb6bcc116c96d90c6d01eb1202",
+        "replica": 1,
+        "system": "1ctf_A",
+        "track": "train",
+        "xtc": "1ctf_A/1ctf_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686714651000000000,
+          "size": 51585840
+        }
+      },
+      {
+        "cluster": "ATLAS:1fk5_A",
+        "pdb_sha256": "ef10ca3cf8dbdb39ebf4f7122045bce7377dfe00b676df0aa76770c6253e51db",
+        "replica": 1,
+        "system": "1fk5_A",
+        "track": "train",
+        "xtc": "1fk5_A/1fk5_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670089814000000000,
+          "size": 58374640
+        }
+      },
+      {
+        "cluster": "ATLAS:1g2r_A",
+        "pdb_sha256": "869686399cfc93919986d9971927f8ab0fe6572c3846b7a5686fc6c19a7b3be1",
+        "replica": 1,
+        "system": "1g2r_A",
+        "track": "train",
+        "xtc": "1g2r_A/1g2r_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670102070000000000,
+          "size": 77946776
+        }
+      },
+      {
+        "cluster": "ATLAS:1upt_D",
+        "pdb_sha256": "dac56b0ef4fbc24b666661228337f4492b276704d420de9d9af80158b844e920",
+        "replica": 1,
+        "system": "1upt_D",
+        "track": "train",
+        "xtc": "1upt_D/1upt_D_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686765892000000000,
+          "size": 47859588
+        }
+      },
+      {
+        "cluster": "ATLAS:1vr8_A",
+        "pdb_sha256": "7c789f36f95515a78331553ffda0ca74975c8378b8f7d81b5a53cb37d965b24c",
+        "replica": 1,
+        "system": "1vr8_A",
+        "track": "train",
+        "xtc": "1vr8_A/1vr8_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670735436000000000,
+          "size": 109371468
+        }
+      },
+      {
+        "cluster": "ATLAS:1y0n_A",
+        "pdb_sha256": "5777a389f49ffb0cd08291414c040c7c492a019959f826f6b1f7d228bed7edb8",
+        "replica": 1,
+        "system": "1y0n_A",
+        "track": "train",
+        "xtc": "1y0n_A/1y0n_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686327491000000000,
+          "size": 58166756
+        }
+      },
+      {
+        "cluster": "ATLAS:2g7o_A",
+        "pdb_sha256": "840197c7a91b30c892249abbff3ffd0bc97b4121376d69831dac7901498b17c6",
+        "replica": 1,
+        "system": "2g7o_A",
+        "track": "train",
+        "xtc": "2g7o_A/2g7o_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670986271000000000,
+          "size": 52161044
+        }
+      },
+      {
+        "cluster": "ATLAS:2i9x_A",
+        "pdb_sha256": "c8fd00ba8589033484a80a25ab878390128d498ec892ee326f7ed9c28d049b9b",
+        "replica": 1,
+        "system": "2i9x_A",
+        "track": "train",
+        "xtc": "2i9x_A/2i9x_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671048964000000000,
+          "size": 65048340
+        }
+      },
+      {
+        "cluster": "ATLAS:2p6v_A",
+        "pdb_sha256": "1f929aa39892c3e61bc5b020cc747c6f4dec62ad80f4024a2ac331de7423e72a",
+        "replica": 1,
+        "system": "2p6v_A",
+        "track": "train",
+        "xtc": "2p6v_A/2p6v_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686423930000000000,
+          "size": 83003928
+        }
+      },
+      {
+        "cluster": "ATLAS:2qhq_B",
+        "pdb_sha256": "9332edee74ec3cd18f3fb6ab027ec82553bba042e79095f7faf7b4576d4d4a02",
+        "replica": 1,
+        "system": "2qhq_B",
+        "track": "train",
+        "xtc": "2qhq_B/2qhq_B_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671197360000000000,
+          "size": 89115984
+        }
+      },
+      {
+        "cluster": "ATLAS:2qsk_A",
+        "pdb_sha256": "4e74bb98d77766a5e2632892918e1fd49ddb893d54cb34bddfc8fda5afa56c13",
+        "replica": 1,
+        "system": "2qsk_A",
+        "track": "train",
+        "xtc": "2qsk_A/2qsk_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671222461000000000,
+          "size": 59808316
+        }
+      },
+      {
+        "cluster": "ATLAS:2wzo_A",
+        "pdb_sha256": "d000ec22000a47c42a26171d9575bf52144ae78c29c5c4ce056609a34cc48672",
+        "replica": 1,
+        "system": "2wzo_A",
+        "track": "train",
+        "xtc": "2wzo_A/2wzo_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671340708000000000,
+          "size": 103866212
+        }
+      },
+      {
+        "cluster": "ATLAS:2xdg_A",
+        "pdb_sha256": "3251d5923848b8d36be4941828b97b501629788917f668a0f1de7b75fa8d2c36",
+        "replica": 1,
+        "system": "2xdg_A",
+        "track": "train",
+        "xtc": "2xdg_A/2xdg_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671355016000000000,
+          "size": 63394676
+        }
+      },
+      {
+        "cluster": "ATLAS:2zfz_D",
+        "pdb_sha256": "86792e94cc07d24f011305092ab8613dbe49c3a437592c159b9907624025a35d",
+        "replica": 1,
+        "system": "2zfz_D",
+        "track": "train",
+        "xtc": "2zfz_D/2zfz_D_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1681879076000000000,
+          "size": 54177336
+        }
+      },
+      {
+        "cluster": "ATLAS:3fn2_B",
+        "pdb_sha256": "1d5353cd73b1c60515e5bbc1aebdb5bd67d913b4717d8405c80c77876f9dbad9",
+        "replica": 1,
+        "system": "3fn2_B",
+        "track": "train",
+        "xtc": "3fn2_B/3fn2_B_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671565850000000000,
+          "size": 81957616
+        }
+      },
+      {
+        "cluster": "ATLAS:3kde_C",
+        "pdb_sha256": "3baf8fbae8bb1f1ce186fa6846b566d647010781abfe80318a910dffb04eb762",
+        "replica": 1,
+        "system": "3kde_C",
+        "track": "train",
+        "xtc": "3kde_C/3kde_C_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671704207000000000,
+          "size": 58115160
+        }
+      },
+      {
+        "cluster": "ATLAS:3o0g_D",
+        "pdb_sha256": "288e4d8dad765e52289444244fe38649a7a90e954ae54e61d8311200f5f27aa6",
+        "replica": 1,
+        "system": "3o0g_D",
+        "track": "train",
+        "xtc": "3o0g_D/3o0g_D_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671842963000000000,
+          "size": 112691568
+        }
+      },
+      {
+        "cluster": "ATLAS:3zfn_A",
+        "pdb_sha256": "5a82dda3a9fee90e151ba94f10ffa524764b151d8dc8a6d05cd461dbf5b5be2e",
+        "replica": 1,
+        "system": "3zfn_A",
+        "track": "train",
+        "xtc": "3zfn_A/3zfn_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686692457000000000,
+          "size": 108628972
+        }
+      },
+      {
+        "cluster": "ATLAS:3zzo_A",
+        "pdb_sha256": "daf15e831cc452a3d9264666679af6114c23d0bbbd44ae0a4303d86d9615255a",
+        "replica": 1,
+        "system": "3zzo_A",
+        "track": "train",
+        "xtc": "3zzo_A/3zzo_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671979229000000000,
+          "size": 66970692
+        }
+      },
+      {
+        "cluster": "ATLAS:4jmu_A",
+        "pdb_sha256": "b277e29b78f293430cc1ef0c6d93f01f129be40a5e39231fb68237b672a292e3",
+        "replica": 1,
+        "system": "4jmu_A",
+        "track": "train",
+        "xtc": "4jmu_A/4jmu_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1672106482000000000,
+          "size": 84912364
+        }
+      },
+      {
+        "cluster": "ATLAS:4qb0_A",
+        "pdb_sha256": "7a8f9a03063fc0327919ab09d513bef46c0fca9e13e4b185e99415094d95e898",
+        "replica": 1,
+        "system": "4qb0_A",
+        "track": "train",
+        "xtc": "4qb0_A/4qb0_A_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1672188787000000000,
+          "size": 78130020
+        }
+      },
+      {
+        "cluster": "ATLAS:5dje_B",
+        "pdb_sha256": "05fab91af75ef3ebf1f7d689eebd4c88f3f4154119ebc09d2debf40e1aec2fba",
+        "replica": 1,
+        "system": "5dje_B",
+        "track": "train",
+        "xtc": "5dje_B/5dje_B_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686350984000000000,
+          "size": 108803408
+        }
+      },
+      {
+        "cluster": "ATLAS:6cka_B",
+        "pdb_sha256": "11820e7c896ec0c01bb6b4626831e116498600127e0579cd33b663239a1d2a4d",
+        "replica": 1,
+        "system": "6cka_B",
+        "track": "train",
+        "xtc": "6cka_B/6cka_B_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1681856660000000000,
+          "size": 53425716
+        }
+      },
+      {
+        "cluster": "ATLAS:6fub_B",
+        "pdb_sha256": "48120ff544c0f7ca0e28a1abf34a8954cf6c71a59195ca75613495e2c76dfd9f",
+        "replica": 1,
+        "system": "6fub_B",
+        "track": "train",
+        "xtc": "6fub_B/6fub_B_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1672586939000000000,
+          "size": 69823048
+        }
+      },
+      {
+        "cluster": "ATLAS:7bwf_B",
+        "pdb_sha256": "9bb81e9170242eb74778c449f3790b8e125be7ae8f3729e644e7e6866eee5bb5",
+        "replica": 1,
+        "system": "7bwf_B",
+        "track": "train",
+        "xtc": "7bwf_B/7bwf_B_prod_R1_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1672684387000000000,
+          "size": 67462812
+        }
+      }
+    ],
+    "validation_replica": [
+      {
+        "cluster": "ATLAS:1a62_A",
+        "pdb_sha256": "895e1b285104395d06bf19261632e8596bfc8faa8784c0208580454677725893",
+        "replica": 2,
+        "system": "1a62_A",
+        "track": "validation_replica",
+        "xtc": "1a62_A/1a62_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686329961000000000,
+          "size": 97039216
+        }
+      },
+      {
+        "cluster": "ATLAS:1ail_A",
+        "pdb_sha256": "e0b53d0c32144c63467387b6e17e5c761569717b7f480a8a5d54d46d0af4affe",
+        "replica": 2,
+        "system": "1ail_A",
+        "track": "validation_replica",
+        "xtc": "1ail_A/1ail_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1669998470000000000,
+          "size": 55425080
+        }
+      },
+      {
+        "cluster": "ATLAS:1b2s_E",
+        "pdb_sha256": "a3c803e91323f1aea81cae80faebfd2539469857bd791d1ff287c74a8eb1b035",
+        "replica": 2,
+        "system": "1b2s_E",
+        "track": "validation_replica",
+        "xtc": "1b2s_E/1b2s_E_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670006093000000000,
+          "size": 68058680
+        }
+      },
+      {
+        "cluster": "ATLAS:1bxy_A",
+        "pdb_sha256": "2beefdd9e8a23d6f07abf0cb5b8a8640570789d9ae1b82a47710f6871601c942",
+        "replica": 2,
+        "system": "1bxy_A",
+        "track": "validation_replica",
+        "xtc": "1bxy_A/1bxy_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686766471000000000,
+          "size": 47515312
+        }
+      },
+      {
+        "cluster": "ATLAS:1by2_A",
+        "pdb_sha256": "46fc4395c2d35abbc28baf788025da75b4973ecd76a47d84fb973d9de314b13e",
+        "replica": 2,
+        "system": "1by2_A",
+        "track": "validation_replica",
+        "xtc": "1by2_A/1by2_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670014278000000000,
+          "size": 80921576
+        }
+      },
+      {
+        "cluster": "ATLAS:1ctf_A",
+        "pdb_sha256": "fa72232d6aeb913575715e4fa411b5951076eafb6bcc116c96d90c6d01eb1202",
+        "replica": 2,
+        "system": "1ctf_A",
+        "track": "validation_replica",
+        "xtc": "1ctf_A/1ctf_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686714821000000000,
+          "size": 51615280
+        }
+      },
+      {
+        "cluster": "ATLAS:1fk5_A",
+        "pdb_sha256": "ef10ca3cf8dbdb39ebf4f7122045bce7377dfe00b676df0aa76770c6253e51db",
+        "replica": 2,
+        "system": "1fk5_A",
+        "track": "validation_replica",
+        "xtc": "1fk5_A/1fk5_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670090037000000000,
+          "size": 58385040
+        }
+      },
+      {
+        "cluster": "ATLAS:1g2r_A",
+        "pdb_sha256": "869686399cfc93919986d9971927f8ab0fe6572c3846b7a5686fc6c19a7b3be1",
+        "replica": 2,
+        "system": "1g2r_A",
+        "track": "validation_replica",
+        "xtc": "1g2r_A/1g2r_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670102378000000000,
+          "size": 77862664
+        }
+      },
+      {
+        "cluster": "ATLAS:1upt_D",
+        "pdb_sha256": "dac56b0ef4fbc24b666661228337f4492b276704d420de9d9af80158b844e920",
+        "replica": 2,
+        "system": "1upt_D",
+        "track": "validation_replica",
+        "xtc": "1upt_D/1upt_D_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686766042000000000,
+          "size": 47830084
+        }
+      },
+      {
+        "cluster": "ATLAS:1vr8_A",
+        "pdb_sha256": "7c789f36f95515a78331553ffda0ca74975c8378b8f7d81b5a53cb37d965b24c",
+        "replica": 2,
+        "system": "1vr8_A",
+        "track": "validation_replica",
+        "xtc": "1vr8_A/1vr8_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670735863000000000,
+          "size": 109317192
+        }
+      },
+      {
+        "cluster": "ATLAS:1y0n_A",
+        "pdb_sha256": "5777a389f49ffb0cd08291414c040c7c492a019959f826f6b1f7d228bed7edb8",
+        "replica": 2,
+        "system": "1y0n_A",
+        "track": "validation_replica",
+        "xtc": "1y0n_A/1y0n_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686327668000000000,
+          "size": 58204992
+        }
+      },
+      {
+        "cluster": "ATLAS:2g7o_A",
+        "pdb_sha256": "840197c7a91b30c892249abbff3ffd0bc97b4121376d69831dac7901498b17c6",
+        "replica": 2,
+        "system": "2g7o_A",
+        "track": "validation_replica",
+        "xtc": "2g7o_A/2g7o_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670986486000000000,
+          "size": 52164072
+        }
+      },
+      {
+        "cluster": "ATLAS:2i9x_A",
+        "pdb_sha256": "c8fd00ba8589033484a80a25ab878390128d498ec892ee326f7ed9c28d049b9b",
+        "replica": 2,
+        "system": "2i9x_A",
+        "track": "validation_replica",
+        "xtc": "2i9x_A/2i9x_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671049205000000000,
+          "size": 65009084
+        }
+      },
+      {
+        "cluster": "ATLAS:2p6v_A",
+        "pdb_sha256": "1f929aa39892c3e61bc5b020cc747c6f4dec62ad80f4024a2ac331de7423e72a",
+        "replica": 2,
+        "system": "2p6v_A",
+        "track": "validation_replica",
+        "xtc": "2p6v_A/2p6v_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686424180000000000,
+          "size": 82987480
+        }
+      },
+      {
+        "cluster": "ATLAS:2qhq_B",
+        "pdb_sha256": "9332edee74ec3cd18f3fb6ab027ec82553bba042e79095f7faf7b4576d4d4a02",
+        "replica": 2,
+        "system": "2qhq_B",
+        "track": "validation_replica",
+        "xtc": "2qhq_B/2qhq_B_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671197704000000000,
+          "size": 89075476
+        }
+      },
+      {
+        "cluster": "ATLAS:2qsk_A",
+        "pdb_sha256": "4e74bb98d77766a5e2632892918e1fd49ddb893d54cb34bddfc8fda5afa56c13",
+        "replica": 2,
+        "system": "2qsk_A",
+        "track": "validation_replica",
+        "xtc": "2qsk_A/2qsk_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671222692000000000,
+          "size": 59810772
+        }
+      },
+      {
+        "cluster": "ATLAS:2wzo_A",
+        "pdb_sha256": "d000ec22000a47c42a26171d9575bf52144ae78c29c5c4ce056609a34cc48672",
+        "replica": 2,
+        "system": "2wzo_A",
+        "track": "validation_replica",
+        "xtc": "2wzo_A/2wzo_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671341097000000000,
+          "size": 103871448
+        }
+      },
+      {
+        "cluster": "ATLAS:2xdg_A",
+        "pdb_sha256": "3251d5923848b8d36be4941828b97b501629788917f668a0f1de7b75fa8d2c36",
+        "replica": 2,
+        "system": "2xdg_A",
+        "track": "validation_replica",
+        "xtc": "2xdg_A/2xdg_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671355249000000000,
+          "size": 63358920
+        }
+      },
+      {
+        "cluster": "ATLAS:2zfz_D",
+        "pdb_sha256": "86792e94cc07d24f011305092ab8613dbe49c3a437592c159b9907624025a35d",
+        "replica": 2,
+        "system": "2zfz_D",
+        "track": "validation_replica",
+        "xtc": "2zfz_D/2zfz_D_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1681879254000000000,
+          "size": 54164880
+        }
+      },
+      {
+        "cluster": "ATLAS:3fn2_B",
+        "pdb_sha256": "1d5353cd73b1c60515e5bbc1aebdb5bd67d913b4717d8405c80c77876f9dbad9",
+        "replica": 2,
+        "system": "3fn2_B",
+        "track": "validation_replica",
+        "xtc": "3fn2_B/3fn2_B_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671566139000000000,
+          "size": 81892096
+        }
+      },
+      {
+        "cluster": "ATLAS:3kde_C",
+        "pdb_sha256": "3baf8fbae8bb1f1ce186fa6846b566d647010781abfe80318a910dffb04eb762",
+        "replica": 2,
+        "system": "3kde_C",
+        "track": "validation_replica",
+        "xtc": "3kde_C/3kde_C_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671704423000000000,
+          "size": 58100772
+        }
+      },
+      {
+        "cluster": "ATLAS:3o0g_D",
+        "pdb_sha256": "288e4d8dad765e52289444244fe38649a7a90e954ae54e61d8311200f5f27aa6",
+        "replica": 2,
+        "system": "3o0g_D",
+        "track": "validation_replica",
+        "xtc": "3o0g_D/3o0g_D_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671843373000000000,
+          "size": 112713904
+        }
+      },
+      {
+        "cluster": "ATLAS:3zfn_A",
+        "pdb_sha256": "5a82dda3a9fee90e151ba94f10ffa524764b151d8dc8a6d05cd461dbf5b5be2e",
+        "replica": 2,
+        "system": "3zfn_A",
+        "track": "validation_replica",
+        "xtc": "3zfn_A/3zfn_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686692797000000000,
+          "size": 108658504
+        }
+      },
+      {
+        "cluster": "ATLAS:3zzo_A",
+        "pdb_sha256": "daf15e831cc452a3d9264666679af6114c23d0bbbd44ae0a4303d86d9615255a",
+        "replica": 2,
+        "system": "3zzo_A",
+        "track": "validation_replica",
+        "xtc": "3zzo_A/3zzo_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671979475000000000,
+          "size": 66966072
+        }
+      },
+      {
+        "cluster": "ATLAS:4jmu_A",
+        "pdb_sha256": "b277e29b78f293430cc1ef0c6d93f01f129be40a5e39231fb68237b672a292e3",
+        "replica": 2,
+        "system": "4jmu_A",
+        "track": "validation_replica",
+        "xtc": "4jmu_A/4jmu_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1672106791000000000,
+          "size": 84945560
+        }
+      },
+      {
+        "cluster": "ATLAS:4qb0_A",
+        "pdb_sha256": "7a8f9a03063fc0327919ab09d513bef46c0fca9e13e4b185e99415094d95e898",
+        "replica": 2,
+        "system": "4qb0_A",
+        "track": "validation_replica",
+        "xtc": "4qb0_A/4qb0_A_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1672189073000000000,
+          "size": 78123620
+        }
+      },
+      {
+        "cluster": "ATLAS:5dje_B",
+        "pdb_sha256": "05fab91af75ef3ebf1f7d689eebd4c88f3f4154119ebc09d2debf40e1aec2fba",
+        "replica": 2,
+        "system": "5dje_B",
+        "track": "validation_replica",
+        "xtc": "5dje_B/5dje_B_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686351334000000000,
+          "size": 108883800
+        }
+      },
+      {
+        "cluster": "ATLAS:6cka_B",
+        "pdb_sha256": "11820e7c896ec0c01bb6b4626831e116498600127e0579cd33b663239a1d2a4d",
+        "replica": 2,
+        "system": "6cka_B",
+        "track": "validation_replica",
+        "xtc": "6cka_B/6cka_B_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1681856819000000000,
+          "size": 53445668
+        }
+      },
+      {
+        "cluster": "ATLAS:6fub_B",
+        "pdb_sha256": "48120ff544c0f7ca0e28a1abf34a8954cf6c71a59195ca75613495e2c76dfd9f",
+        "replica": 2,
+        "system": "6fub_B",
+        "track": "validation_replica",
+        "xtc": "6fub_B/6fub_B_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1672587205000000000,
+          "size": 69845436
+        }
+      },
+      {
+        "cluster": "ATLAS:7bwf_B",
+        "pdb_sha256": "9bb81e9170242eb74778c449f3790b8e125be7ae8f3729e644e7e6866eee5bb5",
+        "replica": 2,
+        "system": "7bwf_B",
+        "track": "validation_replica",
+        "xtc": "7bwf_B/7bwf_B_prod_R2_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1672684655000000000,
+          "size": 67566344
+        }
+      }
+    ],
+    "validation_replica_3": [
+      {
+        "cluster": "ATLAS:1a62_A",
+        "pdb_sha256": "895e1b285104395d06bf19261632e8596bfc8faa8784c0208580454677725893",
+        "replica": 3,
+        "system": "1a62_A",
+        "track": "validation_replica_3",
+        "xtc": "1a62_A/1a62_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686330256000000000,
+          "size": 97012084
+        }
+      },
+      {
+        "cluster": "ATLAS:1ail_A",
+        "pdb_sha256": "e0b53d0c32144c63467387b6e17e5c761569717b7f480a8a5d54d46d0af4affe",
+        "replica": 3,
+        "system": "1ail_A",
+        "track": "validation_replica_3",
+        "xtc": "1ail_A/1ail_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1669998684000000000,
+          "size": 55430896
+        }
+      },
+      {
+        "cluster": "ATLAS:1b2s_E",
+        "pdb_sha256": "a3c803e91323f1aea81cae80faebfd2539469857bd791d1ff287c74a8eb1b035",
+        "replica": 3,
+        "system": "1b2s_E",
+        "track": "validation_replica_3",
+        "xtc": "1b2s_E/1b2s_E_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670006347000000000,
+          "size": 68096136
+        }
+      },
+      {
+        "cluster": "ATLAS:1bxy_A",
+        "pdb_sha256": "2beefdd9e8a23d6f07abf0cb5b8a8640570789d9ae1b82a47710f6871601c942",
+        "replica": 3,
+        "system": "1bxy_A",
+        "track": "validation_replica_3",
+        "xtc": "1bxy_A/1bxy_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686766617000000000,
+          "size": 47504304
+        }
+      },
+      {
+        "cluster": "ATLAS:1by2_A",
+        "pdb_sha256": "46fc4395c2d35abbc28baf788025da75b4973ecd76a47d84fb973d9de314b13e",
+        "replica": 3,
+        "system": "1by2_A",
+        "track": "validation_replica_3",
+        "xtc": "1by2_A/1by2_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670014588000000000,
+          "size": 81097620
+        }
+      },
+      {
+        "cluster": "ATLAS:1ctf_A",
+        "pdb_sha256": "fa72232d6aeb913575715e4fa411b5951076eafb6bcc116c96d90c6d01eb1202",
+        "replica": 3,
+        "system": "1ctf_A",
+        "track": "validation_replica_3",
+        "xtc": "1ctf_A/1ctf_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686714993000000000,
+          "size": 51615956
+        }
+      },
+      {
+        "cluster": "ATLAS:1fk5_A",
+        "pdb_sha256": "ef10ca3cf8dbdb39ebf4f7122045bce7377dfe00b676df0aa76770c6253e51db",
+        "replica": 3,
+        "system": "1fk5_A",
+        "track": "validation_replica_3",
+        "xtc": "1fk5_A/1fk5_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670090263000000000,
+          "size": 58361288
+        }
+      },
+      {
+        "cluster": "ATLAS:1g2r_A",
+        "pdb_sha256": "869686399cfc93919986d9971927f8ab0fe6572c3846b7a5686fc6c19a7b3be1",
+        "replica": 3,
+        "system": "1g2r_A",
+        "track": "validation_replica_3",
+        "xtc": "1g2r_A/1g2r_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670102665000000000,
+          "size": 77969888
+        }
+      },
+      {
+        "cluster": "ATLAS:1upt_D",
+        "pdb_sha256": "dac56b0ef4fbc24b666661228337f4492b276704d420de9d9af80158b844e920",
+        "replica": 3,
+        "system": "1upt_D",
+        "track": "validation_replica_3",
+        "xtc": "1upt_D/1upt_D_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686766194000000000,
+          "size": 47851608
+        }
+      },
+      {
+        "cluster": "ATLAS:1vr8_A",
+        "pdb_sha256": "7c789f36f95515a78331553ffda0ca74975c8378b8f7d81b5a53cb37d965b24c",
+        "replica": 3,
+        "system": "1vr8_A",
+        "track": "validation_replica_3",
+        "xtc": "1vr8_A/1vr8_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670736285000000000,
+          "size": 109198308
+        }
+      },
+      {
+        "cluster": "ATLAS:1y0n_A",
+        "pdb_sha256": "5777a389f49ffb0cd08291414c040c7c492a019959f826f6b1f7d228bed7edb8",
+        "replica": 3,
+        "system": "1y0n_A",
+        "track": "validation_replica_3",
+        "xtc": "1y0n_A/1y0n_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686327846000000000,
+          "size": 58218612
+        }
+      },
+      {
+        "cluster": "ATLAS:2g7o_A",
+        "pdb_sha256": "840197c7a91b30c892249abbff3ffd0bc97b4121376d69831dac7901498b17c6",
+        "replica": 3,
+        "system": "2g7o_A",
+        "track": "validation_replica_3",
+        "xtc": "2g7o_A/2g7o_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1670986688000000000,
+          "size": 52154052
+        }
+      },
+      {
+        "cluster": "ATLAS:2i9x_A",
+        "pdb_sha256": "c8fd00ba8589033484a80a25ab878390128d498ec892ee326f7ed9c28d049b9b",
+        "replica": 3,
+        "system": "2i9x_A",
+        "track": "validation_replica_3",
+        "xtc": "2i9x_A/2i9x_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671049458000000000,
+          "size": 65023740
+        }
+      },
+      {
+        "cluster": "ATLAS:2p6v_A",
+        "pdb_sha256": "1f929aa39892c3e61bc5b020cc747c6f4dec62ad80f4024a2ac331de7423e72a",
+        "replica": 3,
+        "system": "2p6v_A",
+        "track": "validation_replica_3",
+        "xtc": "2p6v_A/2p6v_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686424434000000000,
+          "size": 82904380
+        }
+      },
+      {
+        "cluster": "ATLAS:2qhq_B",
+        "pdb_sha256": "9332edee74ec3cd18f3fb6ab027ec82553bba042e79095f7faf7b4576d4d4a02",
+        "replica": 3,
+        "system": "2qhq_B",
+        "track": "validation_replica_3",
+        "xtc": "2qhq_B/2qhq_B_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671198053000000000,
+          "size": 89029436
+        }
+      },
+      {
+        "cluster": "ATLAS:2qsk_A",
+        "pdb_sha256": "4e74bb98d77766a5e2632892918e1fd49ddb893d54cb34bddfc8fda5afa56c13",
+        "replica": 3,
+        "system": "2qsk_A",
+        "track": "validation_replica_3",
+        "xtc": "2qsk_A/2qsk_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671222926000000000,
+          "size": 59778796
+        }
+      },
+      {
+        "cluster": "ATLAS:2wzo_A",
+        "pdb_sha256": "d000ec22000a47c42a26171d9575bf52144ae78c29c5c4ce056609a34cc48672",
+        "replica": 3,
+        "system": "2wzo_A",
+        "track": "validation_replica_3",
+        "xtc": "2wzo_A/2wzo_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671341479000000000,
+          "size": 103864976
+        }
+      },
+      {
+        "cluster": "ATLAS:2xdg_A",
+        "pdb_sha256": "3251d5923848b8d36be4941828b97b501629788917f668a0f1de7b75fa8d2c36",
+        "replica": 3,
+        "system": "2xdg_A",
+        "track": "validation_replica_3",
+        "xtc": "2xdg_A/2xdg_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671355514000000000,
+          "size": 63366852
+        }
+      },
+      {
+        "cluster": "ATLAS:2zfz_D",
+        "pdb_sha256": "86792e94cc07d24f011305092ab8613dbe49c3a437592c159b9907624025a35d",
+        "replica": 3,
+        "system": "2zfz_D",
+        "track": "validation_replica_3",
+        "xtc": "2zfz_D/2zfz_D_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1681879431000000000,
+          "size": 54165664
+        }
+      },
+      {
+        "cluster": "ATLAS:3fn2_B",
+        "pdb_sha256": "1d5353cd73b1c60515e5bbc1aebdb5bd67d913b4717d8405c80c77876f9dbad9",
+        "replica": 3,
+        "system": "3fn2_B",
+        "track": "validation_replica_3",
+        "xtc": "3fn2_B/3fn2_B_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671566451000000000,
+          "size": 81851456
+        }
+      },
+      {
+        "cluster": "ATLAS:3kde_C",
+        "pdb_sha256": "3baf8fbae8bb1f1ce186fa6846b566d647010781abfe80318a910dffb04eb762",
+        "replica": 3,
+        "system": "3kde_C",
+        "track": "validation_replica_3",
+        "xtc": "3kde_C/3kde_C_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671704649000000000,
+          "size": 58123260
+        }
+      },
+      {
+        "cluster": "ATLAS:3o0g_D",
+        "pdb_sha256": "288e4d8dad765e52289444244fe38649a7a90e954ae54e61d8311200f5f27aa6",
+        "replica": 3,
+        "system": "3o0g_D",
+        "track": "validation_replica_3",
+        "xtc": "3o0g_D/3o0g_D_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671843821000000000,
+          "size": 112737336
+        }
+      },
+      {
+        "cluster": "ATLAS:3zfn_A",
+        "pdb_sha256": "5a82dda3a9fee90e151ba94f10ffa524764b151d8dc8a6d05cd461dbf5b5be2e",
+        "replica": 3,
+        "system": "3zfn_A",
+        "track": "validation_replica_3",
+        "xtc": "3zfn_A/3zfn_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686693125000000000,
+          "size": 108685048
+        }
+      },
+      {
+        "cluster": "ATLAS:3zzo_A",
+        "pdb_sha256": "daf15e831cc452a3d9264666679af6114c23d0bbbd44ae0a4303d86d9615255a",
+        "replica": 3,
+        "system": "3zzo_A",
+        "track": "validation_replica_3",
+        "xtc": "3zzo_A/3zzo_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1671979721000000000,
+          "size": 66981160
+        }
+      },
+      {
+        "cluster": "ATLAS:4jmu_A",
+        "pdb_sha256": "b277e29b78f293430cc1ef0c6d93f01f129be40a5e39231fb68237b672a292e3",
+        "replica": 3,
+        "system": "4jmu_A",
+        "track": "validation_replica_3",
+        "xtc": "4jmu_A/4jmu_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1672107100000000000,
+          "size": 84893620
+        }
+      },
+      {
+        "cluster": "ATLAS:4qb0_A",
+        "pdb_sha256": "7a8f9a03063fc0327919ab09d513bef46c0fca9e13e4b185e99415094d95e898",
+        "replica": 3,
+        "system": "4qb0_A",
+        "track": "validation_replica_3",
+        "xtc": "4qb0_A/4qb0_A_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1672189367000000000,
+          "size": 78164820
+        }
+      },
+      {
+        "cluster": "ATLAS:5dje_B",
+        "pdb_sha256": "05fab91af75ef3ebf1f7d689eebd4c88f3f4154119ebc09d2debf40e1aec2fba",
+        "replica": 3,
+        "system": "5dje_B",
+        "track": "validation_replica_3",
+        "xtc": "5dje_B/5dje_B_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1686351696000000000,
+          "size": 108823692
+        }
+      },
+      {
+        "cluster": "ATLAS:6cka_B",
+        "pdb_sha256": "11820e7c896ec0c01bb6b4626831e116498600127e0579cd33b663239a1d2a4d",
+        "replica": 3,
+        "system": "6cka_B",
+        "track": "validation_replica_3",
+        "xtc": "6cka_B/6cka_B_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1681856978000000000,
+          "size": 53437548
+        }
+      },
+      {
+        "cluster": "ATLAS:6fub_B",
+        "pdb_sha256": "48120ff544c0f7ca0e28a1abf34a8954cf6c71a59195ca75613495e2c76dfd9f",
+        "replica": 3,
+        "system": "6fub_B",
+        "track": "validation_replica_3",
+        "xtc": "6fub_B/6fub_B_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1672587462000000000,
+          "size": 69813528
+        }
+      },
+      {
+        "cluster": "ATLAS:7bwf_B",
+        "pdb_sha256": "9bb81e9170242eb74778c449f3790b8e125be7ae8f3729e644e7e6866eee5bb5",
+        "replica": 3,
+        "system": "7bwf_B",
+        "track": "validation_replica_3",
+        "xtc": "7bwf_B/7bwf_B_prod_R3_fit.xtc",
+        "xtc_stat": {
+          "mtime_ns": 1672684923000000000,
+          "size": 67536528
+        }
+      }
+    ]
+  },
+  "commit": "62541c28b6e87be246b3b7603258bf27ff68ce6a",
+  "draws": 32,
+  "evaluation": "Native physical T02 circular energy, 50 forecast leads, 32 paths and three seeds. Pending forecast score uses only sealed generated target paths, stored in float32 radians; full float64 multivariate path hashes, native initial values and runtime stored in the manifest. Forecast code reads only native initialization prefixes. Truth comes from the independent MDTraj archive after seal.",
+  "forecast_frames": 50,
+  "label_git_blob": "39aa77a0c694d4cf9c259c35e6e57eba86b46c8f",
+  "match": "At inference the target sample index and target standardized innovations are common across arms within each method. Seed noise arrays use the same leading entries for both methods. Both BUNDLE and REPLACE retain three target samples and two auxiliary values; H5 retains five target samples. H21 and archived VAR21 use a larger budget and are reported separately. Persistence is zero-memory apart from the current value.",
+  "meaningful_relative_difference": 0.05,
+  "methods": [
+    "shared",
+    "mixed_var"
+  ],
+  "mix": "Mixed VAR uses one R1-only fit per query and each physical layout, with chart/angle encoding, one-step ridge and joint residual innovations. Shared uses three already frozen, task-independent relational fits on all 30 R1s, trained on generic mappings. Both update all physical coordinates from generated state.",
+  "observed_frames": 21,
+  "origin_stride_frames": 71,
+  "retained_bytes": {
+    "BUNDLE": 40,
+    "FINITE": 40,
+    "H21": 168,
+    "H3": 24,
+    "H5": 40,
+    "REPLACE": 40
+  },
+  "ridge": 0.001,
+  "scope": "Known protein: 30 registered R1 systems calibrate fixed R1-selected hard T02 layouts. Registered R2 and R3 score separately. There is no unseen-protein model or confirmation access.",
+  "seeds": [
+    20261128,
+    20261129,
+    20261130
+  ],
+  "sources": {
+    "/liuyutian/PRISM/scripts/v3_replay_t02_bundle.py": "ce81fe91cce443653d1c06b137305df9f447483eeb66e240b4b17c7adef545aa",
+    "prism/data.py": "f17affa26acfe79ae68a7f66c790d7cd83b0f9f283ad918d90dac0da51441faa",
+    "prism/v2/atlas.py": "1ec210a493f7d62fd8a8ce3e7752f7d06b55fcf22054d7b7bf7f8b2a8a9fa1cb",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "prism/v2/relational_dynamics.py": "78d374c36978ec9b3ba69031772de1b2763db9a336afad97ff70c3489b594fbb",
+    "prism/v2/sidechain_proposer.py": "4932c71807964471a7326c505f8539964a6879d1f529e9877ef7754fa335223f",
+    "prism/v3/mixed_history_var.py": "9ea458e8ff76a7dc405cf392acc90452ac43527eec0d3c3a9c9380666db823fa",
+    "results/benchmark/atlas_region_proposer_v1/config.json": "cb6a2e68c6412516f98fc3237818d3b18b82153bd401295bee98fa0e49f01ef6",
+    "results/benchmark/atlas_relational_dynamics_v1/config.json": "7b3042970c50a5d7badad300bfd14e1de9be57bfeacabc2d1fa786316a50f051",
+    "results/benchmark/atlas_relational_dynamics_v1/seed_20261231.json": "591b898ea01bdc3c712619ba82b26b6a06989f7684d21fc74e1482157a5940cd",
+    "results/benchmark/atlas_relational_dynamics_v1/seed_20270101.json": "3e8d1fccab9b3a171989a4aade05b69408db17b3ad7013c74f7ddf78ea75f876",
+    "results/benchmark/atlas_relational_dynamics_v1/seed_20270102.json": "7f75d349475d0d0a72867c9cb2f7a617d8c60f0327f5f465d9fd696e6cfc1ed8",
+    "results/benchmark/atlas_t02_physical_v2.config.json": "91e8b54b000eed608f7c4d14d9b9971a8aebd1f1cc555e85a1cc8252b946cbf9",
+    "results/benchmark/atlas_v3_auxiliary_opportunity_v2/config.json": "16fae5f5cc876385b335ad4b387543b9ac7f6c2053dad742337f13f36f587e58",
+    "results/benchmark/atlas_v3_auxiliary_opportunity_v2/decisions.json.gz": "b0f77e0481c907e29d59170f35093baa3632a5d0599d55621ad33ddcfd8d79e8"
+  },
+  "stride_ns": 0.1
+}
