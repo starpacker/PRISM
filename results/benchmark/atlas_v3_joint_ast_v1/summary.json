@@ -1,0 +1,37 @@
+{
+  "by_role": {
+    "train": {
+      "eligible": 1547,
+      "origins": 1680,
+      "positive": 160,
+      "readout_parity": 1547,
+      "trajectories": 120
+    },
+    "validation_protein": {
+      "eligible": 634,
+      "origins": 714,
+      "positive": 68,
+      "readout_parity": 634,
+      "trajectories": 51
+    },
+    "validation_replica": {
+      "eligible": 395,
+      "origins": 420,
+      "positive": 43,
+      "readout_parity": 395,
+      "trajectories": 30
+    },
+    "validation_replica_3": {
+      "eligible": 380,
+      "origins": 420,
+      "positive": 71,
+      "readout_parity": 380,
+      "trajectories": 30
+    }
+  },
+  "config_sha256": "25696b0f87df454fcb5ead048758d956d5f00295ec1454bd0de426cf1fe531d4",
+  "failures": [],
+  "replay_sha256": "bea64247b7c934bcbdaa924e124f256df58933a0c44ed5af568666a8f389df6e",
+  "wall_seconds": 11.87347940262407,
+  "worker_seconds": 92.82300681062043
+}
