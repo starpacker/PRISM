@@ -1,0 +1,159 @@
+{
+  "canonical_split_sha256": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+  "closure_extra": "mass-weighted global radius of gyration and alternate target history for single arms; Rg only for shared",
+  "cohort_rule": "lexicographic, 60–150 residues, 3 local replicas, unique canonical clusters",
+  "controls": [
+    "persistence",
+    "target_only_var",
+    "fixed_single",
+    "random_single",
+    "fixed_shared",
+    "random_shared"
+  ],
+  "evaluation_window_step_frames": 71,
+  "fixed": "target plus two CA pairs linking each target endpoint to its second neighbor towards the other endpoint; shared is union",
+  "history_frames": 21,
+  "history_ns": 2,
+  "horizon_frames": 50,
+  "horizon_ns": 5,
+  "metric": "empirical CRPS (nm), average over 50 future times; paired by protein",
+  "notes": "Two instances of T01, not two task families. Shared and single budgets differ.",
+  "random": "retain targets; draw distinct CA pairs of the same sequence separation, excluding targets and fixed contextual pairs",
+  "readout": "identity on generated target coordinate",
+  "replicas": {
+    "test_seen": [
+      3
+    ],
+    "test_unseen": [
+      1,
+      2,
+      3
+    ],
+    "train": [
+      1
+    ],
+    "validation_seen": [
+      2
+    ],
+    "validation_unseen": [
+      1
+    ]
+  },
+  "ridge": 0.0001,
+  "rollout_samples": 64,
+  "seeds": [
+    20261127,
+    20261128,
+    20261129
+  ],
+  "stride_ns": 0.1,
+  "systems": {
+    "test": [
+      {
+        "cluster": "ATLAS:1c52_A",
+        "n_residues": 131,
+        "system": "1c52_A"
+      },
+      {
+        "cluster": "ATLAS:1cpq_A",
+        "n_residues": 129,
+        "system": "1cpq_A"
+      },
+      {
+        "cluster": "ATLAS:1huf_A",
+        "n_residues": 140,
+        "system": "1huf_A"
+      },
+      {
+        "cluster": "ATLAS:1lri_A",
+        "n_residues": 98,
+        "system": "1lri_A"
+      },
+      {
+        "cluster": "ATLAS:1lsl_A",
+        "n_residues": 113,
+        "system": "1lsl_A"
+      },
+      {
+        "cluster": "ATLAS:1n8u_A",
+        "n_residues": 112,
+        "system": "1n8u_A"
+      }
+    ],
+    "train": [
+      {
+        "cluster": "ATLAS:1a62_A",
+        "n_residues": 130,
+        "system": "1a62_A"
+      },
+      {
+        "cluster": "ATLAS:1ail_A",
+        "n_residues": 73,
+        "system": "1ail_A"
+      },
+      {
+        "cluster": "ATLAS:1b2s_E",
+        "n_residues": 90,
+        "system": "1b2s_E"
+      },
+      {
+        "cluster": "ATLAS:1bxy_A",
+        "n_residues": 60,
+        "system": "1bxy_A"
+      },
+      {
+        "cluster": "ATLAS:1by2_A",
+        "n_residues": 119,
+        "system": "1by2_A"
+      },
+      {
+        "cluster": "ATLAS:1ctf_A",
+        "n_residues": 74,
+        "system": "1ctf_A"
+      }
+    ],
+    "validation": [
+      {
+        "cluster": "ATLAS:1bgf_A",
+        "n_residues": 124,
+        "system": "1bgf_A"
+      },
+      {
+        "cluster": "ATLAS:1dk8_A",
+        "n_residues": 147,
+        "system": "1dk8_A"
+      },
+      {
+        "cluster": "ATLAS:1h02_B",
+        "n_residues": 70,
+        "system": "1h02_B"
+      }
+    ]
+  },
+  "target_pair_fractions": [
+    [
+      [
+        1,
+        5
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        5
+      ]
+    ]
+  ],
+  "target_selection": "floor((n_CA-1)*fraction), in topology C-alpha order",
+  "task": "T01",
+  "training_window_step_frames": 1,
+  "tuning": "none"
+}

@@ -1,0 +1,119 @@
+{
+  "arms": {
+    "cross_task_joint": [
+      "Rg",
+      "T01 target 1",
+      "T01 target 2"
+    ],
+    "fixed_same_dimension_single": [
+      "Rg",
+      "T01 target 1 neighboring distance 1",
+      "T01 target 2 neighboring distance 1"
+    ],
+    "persistence": [
+      "Rg"
+    ],
+    "random_same_dimension_single": [
+      "Rg",
+      "matched random analog of target 1 neighbor 1",
+      "matched random analog of target 2 neighbor 1"
+    ],
+    "target_history": [
+      "Rg"
+    ],
+    "train_only_event_climatology": []
+  },
+  "canonical_split_sha256": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+  "cohort": {
+    "train": {
+      "replicas": [
+        1
+      ],
+      "systems": [
+        "1a62_A",
+        "1ail_A",
+        "1b2s_E",
+        "1bxy_A",
+        "1by2_A",
+        "1ctf_A"
+      ]
+    },
+    "validation_seen": {
+      "replicas": [
+        2
+      ],
+      "systems": [
+        "1a62_A",
+        "1ail_A",
+        "1b2s_E",
+        "1bxy_A",
+        "1by2_A",
+        "1ctf_A"
+      ]
+    },
+    "validation_unseen": {
+      "replicas": [
+        1
+      ],
+      "systems": [
+        "1bgf_A",
+        "1dk8_A",
+        "1h02_B"
+      ]
+    }
+  },
+  "evaluation_window_step_frames": 71,
+  "history_frames": 21,
+  "history_ns": 2,
+  "horizon_frames": 50,
+  "horizon_ns": 5,
+  "observable": "all-atom mass-weighted radius of gyration in nm",
+  "pilot_config_sha256": "228575234c6ba05634082515a47d7b06a3ca2c95401a9a8ca5bf65d574c801b2",
+  "ridge": 0.0001,
+  "rollout_samples": 64,
+  "scope": "development only; never discover or open original test trajectories",
+  "scoring": {
+    "coverage": "report risk and event counts before fitting; report coverage limitations rather than changing the threshold or replacing the endpoint",
+    "primary": "mean time-dependent Brier score for cumulative event probability on leads 1 through 49 (last identifiable onset); aggregate seeds/windows within protein then equal-weight proteins separately by track",
+    "reset": "diagnostic only; never compute an event curve by stitching reset predictions",
+    "secondary": "lead-specific Brier, observed event prevalence/counts and 5 ns window event Brier (same event indicator as lead 49), and continuous Rg/T01 CRPS for free vs truth-history-reset diagnostics"
+  },
+  "seeds": [
+    20261127,
+    20261128,
+    20261129
+  ],
+  "stride_ns": 0.1,
+  "target_pair_fractions": [
+    [
+      [
+        1,
+        5
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        5
+      ]
+    ]
+  ],
+  "task": "T11",
+  "threshold": {
+    "direction": "above",
+    "dwell_ns": 0.2,
+    "initial_risk_set": "initial last observed Rg <= threshold",
+    "quantile": 0.75,
+    "rule": "pooled training-grid 75th percentile of Rg / n_CA**(1/3), linear interpolation, multiplied by evaluation protein n_CA**(1/3); n_CA is static topology only",
+    "time": "first future frame of a complete two-frame above-threshold run; both frames must lie in the 50-frame future; no observed run is administratively censored at 5 ns"
+  },
+  "training_window_step_frames": 1
+}

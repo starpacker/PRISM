@@ -1,0 +1,4012 @@
+{
+  "schema": "prism-benchmark-fastfolding-readiness-v1",
+  "status": "snapshots_located_timed_original_runs_unverified",
+  "scope": "bounded numbered PDB probes and exact replay of existing CLN025 development labels",
+  "root": "/liuyutian/folddata/FastFolding",
+  "earlier_audit": {
+    "path": "/liuyutian/PRISM/data/manifests/phase5_event_references.json",
+    "sha256": "e271f598658b85580c6464d785bb804cf4be0b0b752a1909d4f5e8dc0f6f4cd7"
+  },
+  "code_commit": "6827e1aa2a327f38e256c70dbb3648db2835c448",
+  "source_sha256": [
+    {
+      "path": "/liuyutian/PRISM/scripts/v2_audit_fastfolding.py",
+      "sha256": "69820665b5a06335e0e57388591129a8452c7c38938170b0913c7cbe43388f7e"
+    },
+    {
+      "path": "/liuyutian/PRISM/prism/v2/fastfolding_audit.py",
+      "sha256": "20ccb37a81760ef717e5ee43942cbddd3c2be4ae30285d3fe6672966b9b1e721"
+    },
+    {
+      "path": "/liuyutian/PRISM/scripts/audit_phase5_event_windows.py",
+      "sha256": "201dd803ef9236875fc60a75b3984eaf26773f81c751cc5b4a566b4f43b159bd"
+    },
+    {
+      "path": "/liuyutian/PRISM/prism/gating.py",
+      "sha256": "be2bd3ab7b2aea9f42b9a565295f96549dec46ea2d3caf30a7bfd6e9d32c64a7"
+    },
+    {
+      "path": "/liuyutian/Aevum/evaluations/when/extract.py",
+      "sha256": "a5c55f2cbc2372e094fb7eb17ef10838ec7805bcf16b03ae65df8341870ab6a7"
+    },
+    {
+      "path": "/liuyutian/Aevum/evaluations/when/geometry.py",
+      "sha256": "b81b2647e96f594ce2fddf2369b32e4e6881fbc502cd7c8aef2b0882bf63a2d7"
+    }
+  ],
+  "protein_names": 12,
+  "numbered_run_directories": 26,
+  "numbered_probe_blocks": 130,
+  "numbered_probe_frames_per_block": 8,
+  "numbered_probe_failures": [],
+  "physical_time_admitted_original_runs": 0,
+  "original_folding_event_count": null,
+  "original_folding_path_event_count": null,
+  "local_candidate_time_note": {
+    "path": "/liuyutian/folding/FoldFlow/docs/TRAINING_NOISE_PROPOSALS.md",
+    "sha256": "78d93579825fa86d89aa79731a9a1d8b13405762bfc5c1d87f7d3421b50ac181"
+  },
+  "clock_note_status": "A secondary 200 ps statement is linked to a derived stride=k3 analysis. The original run and frame-to-time mapping remain unverified.",
+  "derived_2jof_xtc": {
+    "trajectory": {
+      "path": "/liuyutian/weiyan/metadata_transitions_2JOF-0-protein/trajectory.xtc",
+      "sha256": "e82f9692992c7bb217fc2b670728a678438b161d5f8014b2078a6709480b27bf"
+    },
+    "assembly_code": {
+      "path": "/liuyutian/weiyan/metadata_transitions_2JOF-0-protein/traj.py",
+      "sha256": "5b72469d30a40709ed91972256e15f2bb41985b66873552f2ca469abbcb0738d"
+    },
+    "source_index_list": {
+      "path": "/liuyutian/weiyan/metadata_transitions_2JOF-0-protein/frames_2JOF-0-protein.txt",
+      "sha256": "8bffab1da709aefe0c113c1e0b4d5ced3e3319e3e117102491143a6fdf43e337"
+    },
+    "xtc_frames": 8363,
+    "source_index_count": 8363,
+    "xtc_distinct_times_ps": 1,
+    "xtc_distinct_steps": 1,
+    "source_index_delta_counts": {
+      "1": 8285,
+      "1095": 1,
+      "8622": 1,
+      "147": 1,
+      "242": 1,
+      "87156": 1,
+      "10882": 1,
+      "2": 17,
+      "1557": 1,
+      "4013": 1,
+      "13055": 1,
+      "631": 1,
+      "117545": 1,
+      "21": 1,
+      "57607": 1,
+      "3412": 1,
+      "225": 1,
+      "110": 1,
+      "451": 1,
+      "40268": 1,
+      "250": 1,
+      "39769": 1,
+      "7819": 1,
+      "3083": 1,
+      "10801": 1,
+      "8739": 1,
+      "96963": 1,
+      "413": 1,
+      "917": 1,
+      "493": 1,
+      "501": 1,
+      "4": 2,
+      "4917": 1,
+      "14343": 1,
+      "97285": 1,
+      "8318": 1,
+      "2419": 1,
+      "58": 1,
+      "28": 1,
+      "17": 1,
+      "39086": 1,
+      "815": 1,
+      "15270": 1,
+      "18965": 1,
+      "8498": 1,
+      "6629": 1,
+      "5257": 1,
+      "39851": 1,
+      "532": 1,
+      "154": 1,
+      "893": 1,
+      "5583": 1,
+      "654": 1,
+      "14262": 1,
+      "1348": 1,
+      "3": 1,
+      "16582": 1,
+      "129896": 1,
+      "14999": 1,
+      "20": 1,
+      "58934": 1
+    },
+    "admissible_for_timed_windows": false,
+    "status": "selection_derived_without_verified_source_clock"
+  },
+  "snapshot_runs": [
+    {
+      "directory": "1FME-0-protein",
+      "protein": "1FME",
+      "directory_run_number": 0,
+      "reference_path": "/liuyutian/folddata/FastFolding/1FME-0-protein/1FME-0-protein_ref.pdb",
+      "reference": {
+        "sha256": "5c178ec77bbe566d996287881e02e71bbceab6fade181406614bc36e82a5802e",
+        "atom_count": 504,
+        "hydrogen_count": 253,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 28,
+        "residue_count": 28,
+        "complete_backbone_residues": 27,
+        "observed_residue_names": [
+          "GLU",
+          "GLN",
+          "TYR",
+          "THR",
+          "ALA",
+          "LYS",
+          "TYR",
+          "LYS",
+          "GLY",
+          "ARG",
+          "THR",
+          "PHE",
+          "ARG",
+          "ASN",
+          "GLU",
+          "LYS",
+          "GLU",
+          "LEU",
+          "ARG",
+          "ASP",
+          "PHE",
+          "ILE",
+          "GLU",
+          "LYS",
+          "PHE",
+          "LYS",
+          "GLY",
+          "ARG"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 1114452,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "44c96da20805f51028d3d72f57080264e902074bfbf0cb1b336ce12da3002b40"
+        },
+        {
+          "first_filename_index": 278611,
+          "last_filename_index": 278618,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "0733623cf493875e1050bc80300754fd436d116ce0cf224c2e550ed701fb0d2a"
+        },
+        {
+          "first_filename_index": 557222,
+          "last_filename_index": 557229,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "83e4fb4802852019f28679253dcb5381697c7a0a34be498f954cae437ad3277d"
+        },
+        {
+          "first_filename_index": 835833,
+          "last_filename_index": 835840,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "93e96bfe4241a1d6de498eb2a8e60a0bdc4978db558a8dd0982a7ecd4721f668"
+        },
+        {
+          "first_filename_index": 1114445,
+          "last_filename_index": 1114452,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "e54d0df73037e9a687d24c705d5f7fb7ad9829ab3d4e28f6cb7e84730d6667f3"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "1FME-1-protein",
+      "protein": "1FME",
+      "directory_run_number": 1,
+      "reference_path": "/liuyutian/folddata/FastFolding/1FME-1-protein/1FME-1-protein_ref.pdb",
+      "reference": {
+        "sha256": "9c6c5469aad5977a54d39b6495a53c582dc7229c60b1c9b41e051f0ba3d6c4a9",
+        "atom_count": 504,
+        "hydrogen_count": 253,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 28,
+        "residue_count": 28,
+        "complete_backbone_residues": 27,
+        "observed_residue_names": [
+          "GLU",
+          "GLN",
+          "TYR",
+          "THR",
+          "ALA",
+          "LYS",
+          "TYR",
+          "LYS",
+          "GLY",
+          "ARG",
+          "THR",
+          "PHE",
+          "ARG",
+          "ASN",
+          "GLU",
+          "LYS",
+          "GLU",
+          "LEU",
+          "ARG",
+          "ASP",
+          "PHE",
+          "ILE",
+          "GLU",
+          "LYS",
+          "PHE",
+          "LYS",
+          "GLY",
+          "ARG"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 510557,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "dc5ebc6693af2fad307fd07c0aca56dc37795e002203ce4722eff34b0341e6cc"
+        },
+        {
+          "first_filename_index": 127637,
+          "last_filename_index": 127644,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "5e6ae9a6ef730126490c37a9b6727bda708a4043719e7577a4910f9097ae6770"
+        },
+        {
+          "first_filename_index": 255275,
+          "last_filename_index": 255282,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "f27bbe0023c9cb49c07e3ab7ee1492bf3112f13e1fe3b5fafe6a27514dd487a5"
+        },
+        {
+          "first_filename_index": 382912,
+          "last_filename_index": 382919,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "f835fc36d179cf83872acdd2a88d707db8e86a16ddd83d236637a6dfb21cd4ac"
+        },
+        {
+          "first_filename_index": 510550,
+          "last_filename_index": 510557,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "d3ba0c195dfcb09a0da8984d2195ad939ef21ed299990fe0073860decbb6b384"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "2F4K-0-protein",
+      "protein": "2F4K",
+      "directory_run_number": 0,
+      "reference_path": "/liuyutian/folddata/FastFolding/2F4K-0-protein/2F4K-0-protein_ref.pdb",
+      "reference": {
+        "sha256": "e389943f3e8dca3bd5ab4ca1a498e1dd138e2633d334d6c6504c6c3751aa8c0c",
+        "atom_count": 577,
+        "hydrogen_count": 290,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 35,
+        "residue_count": 35,
+        "complete_backbone_residues": 35,
+        "observed_residue_names": [
+          "LEU",
+          "SER",
+          "ASP",
+          "GLU",
+          "ASP",
+          "PHE",
+          "LYS",
+          "ALA",
+          "VAL",
+          "PHE",
+          "GLY",
+          "MET",
+          "THR",
+          "ARG",
+          "SER",
+          "ALA",
+          "PHE",
+          "ALA",
+          "ASN",
+          "LEU",
+          "PRO",
+          "LEU",
+          "TRP",
+          "NLE",
+          "GLN",
+          "GLN",
+          "HIP",
+          "LEU",
+          "NLE",
+          "LYS",
+          "GLU",
+          "LYS",
+          "GLY",
+          "LEU",
+          "PHE"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 627814,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "8afb7578e78f1d1342132ed1f962527dec05060d76d1e1184eb94a4d16fa7d49"
+        },
+        {
+          "first_filename_index": 156951,
+          "last_filename_index": 156958,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "8045a73ef9a7a85e125d16768f34ddf04934c87541cadb1db30d45e4d85f0097"
+        },
+        {
+          "first_filename_index": 313903,
+          "last_filename_index": 313910,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "f12ade0556b7ab43f14e1c678f27fc41736291383b97df0607caa4edcbb25b81"
+        },
+        {
+          "first_filename_index": 470855,
+          "last_filename_index": 470862,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "051d71d1e28a41ed4812e673eeaefc7fd2d635b540cf0f2d2dea93a624e3e2ee"
+        },
+        {
+          "first_filename_index": 627807,
+          "last_filename_index": 627814,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "32b768f4e89e14ad6e74b8cc1901a0da757adca458e13f9010193e6a4ae2bcc1"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "2JOF-0-protein",
+      "protein": "2JOF",
+      "directory_run_number": 0,
+      "reference_path": "/liuyutian/folddata/FastFolding/2JOF-0-protein/2JOF-0-protein_ref.pdb",
+      "reference": {
+        "sha256": "efe2afcca7dc582228de3b47e73f13959d065c6745ce598910987fe5de67b5ae",
+        "atom_count": 272,
+        "hydrogen_count": 128,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 20,
+        "residue_count": 20,
+        "complete_backbone_residues": 20,
+        "observed_residue_names": [
+          "ASP",
+          "ALA",
+          "TYR",
+          "ALA",
+          "GLN",
+          "TRP",
+          "LEU",
+          "ALA",
+          "ASP",
+          "GLY",
+          "GLY",
+          "PRO",
+          "SER",
+          "SER",
+          "GLY",
+          "ARG",
+          "PRO",
+          "PRO",
+          "PRO",
+          "SER"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 1043907,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "0940f159733b90d017c2c852c1213b9ec04c9c8cadf091fa296e40a6e99309b3"
+        },
+        {
+          "first_filename_index": 260975,
+          "last_filename_index": 260982,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "d11ddd8cb0f2ddfe9a3ec081b1abdd0bde9e9338ec328a986d1f322544465095"
+        },
+        {
+          "first_filename_index": 521950,
+          "last_filename_index": 521957,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "e87acdafeeb95105dd368f9f3a3503eebb9a290e4e3f18f1745e7ebf1cba9e23"
+        },
+        {
+          "first_filename_index": 782925,
+          "last_filename_index": 782932,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "361b37050d7ddb2c66c1be5114751033e6313487ab06df4b272c0906e9ba7852"
+        },
+        {
+          "first_filename_index": 1043900,
+          "last_filename_index": 1043907,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "9df34e24454fd8a801bda8f860c235c1ae89e7e9594e8dc96597d8c626d7f28c"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "2WAV-0-protein",
+      "protein": "2WAV",
+      "directory_run_number": 0,
+      "reference_path": "/liuyutian/folddata/FastFolding/2WAV-0-protein/2WAV-0-protein_ref.pdb",
+      "reference": {
+        "sha256": "0fcfaf011afa5c03da27ddb5a380073372ba5543847b02eaaed2fbdcf1e418b4",
+        "atom_count": 710,
+        "hydrogen_count": 358,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 47,
+        "residue_count": 47,
+        "complete_backbone_residues": 47,
+        "observed_residue_names": [
+          "GLY",
+          "SER",
+          "GLN",
+          "ASN",
+          "ASN",
+          "ASP",
+          "ALA",
+          "LEU",
+          "SER",
+          "PRO",
+          "ALA",
+          "ILE",
+          "ARG",
+          "ARG",
+          "LEU",
+          "LEU",
+          "ALA",
+          "GLU",
+          "TRP",
+          "ASN",
+          "LEU",
+          "ASP",
+          "ALA",
+          "SER",
+          "ALA",
+          "ILE",
+          "LYS",
+          "GLY",
+          "THR",
+          "GLY",
+          "VAL",
+          "GLY",
+          "GLY",
+          "ARG",
+          "LEU",
+          "THR",
+          "ARG",
+          "GLU",
+          "ASP",
+          "VAL",
+          "GLU",
+          "LYS",
+          "HIE",
+          "LEU",
+          "ALA",
+          "LYS",
+          "ALA"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 1361526,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "a5d6ab59543e554c7379396ba06e594a0643d331f60e6be9f7c23db9cf879dc8"
+        },
+        {
+          "first_filename_index": 340379,
+          "last_filename_index": 340386,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "a721280c6226d96cfe378ad681604f4b94d3130cbb2b1d71b5113949a714b319"
+        },
+        {
+          "first_filename_index": 680759,
+          "last_filename_index": 680766,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "3173a46883d5280ca52451edd9223ed12acc502c9da8cb1f0817572988d199b0"
+        },
+        {
+          "first_filename_index": 1021139,
+          "last_filename_index": 1021146,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "361fad87c16d2f9fe7401fd70e636b7e2c8ae99b59c4fbc3da8b590f20c28a9e"
+        },
+        {
+          "first_filename_index": 1361519,
+          "last_filename_index": 1361526,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "a5d343eabe07bb99a5f413447e84275849dfafd423ce62e09925c418fd9ed53a"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "2WAV-1-protein",
+      "protein": "2WAV",
+      "directory_run_number": 1,
+      "reference_path": "/liuyutian/folddata/FastFolding/2WAV-1-protein/2WAV-1-protein_ref.pdb",
+      "reference": {
+        "sha256": "e53350900da1a967ec3171b8a33509ad6e7f36d83bb1d9ff190a3c2dca02359c",
+        "atom_count": 710,
+        "hydrogen_count": 358,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 47,
+        "residue_count": 47,
+        "complete_backbone_residues": 47,
+        "observed_residue_names": [
+          "GLY",
+          "SER",
+          "GLN",
+          "ASN",
+          "ASN",
+          "ASP",
+          "ALA",
+          "LEU",
+          "SER",
+          "PRO",
+          "ALA",
+          "ILE",
+          "ARG",
+          "ARG",
+          "LEU",
+          "LEU",
+          "ALA",
+          "GLU",
+          "TRP",
+          "ASN",
+          "LEU",
+          "ASP",
+          "ALA",
+          "SER",
+          "ALA",
+          "ILE",
+          "LYS",
+          "GLY",
+          "THR",
+          "GLY",
+          "VAL",
+          "GLY",
+          "GLY",
+          "ARG",
+          "LEU",
+          "THR",
+          "ARG",
+          "GLU",
+          "ASP",
+          "VAL",
+          "GLU",
+          "LYS",
+          "HIE",
+          "LEU",
+          "ALA",
+          "LYS",
+          "ALA"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 788435,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "98357dcfc0ab57eba83655fe6de76a96110d443d0e952ed44524d577bd214988"
+        },
+        {
+          "first_filename_index": 197107,
+          "last_filename_index": 197114,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "5117d5e654b6cce05deb1686babb721b32a61b60bb52ffc8ae18e2bd21228d01"
+        },
+        {
+          "first_filename_index": 394214,
+          "last_filename_index": 394221,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "9cf8d41fee773c92e4ea4231279c0508e098526c95300929b18e71d499416422"
+        },
+        {
+          "first_filename_index": 591321,
+          "last_filename_index": 591328,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "51ec9f23bd3e2599fd4edd746d1d42857a7ebec780dfccb173d9949c811ceb5d"
+        },
+        {
+          "first_filename_index": 788428,
+          "last_filename_index": 788435,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "67c92b15dffb3e21817210e5f1a84891be1c77d3fa548cdf20d5cf8c1c14923c"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "A3D-0-protein",
+      "protein": "A3D",
+      "directory_run_number": 0,
+      "reference_path": "/liuyutian/folddata/FastFolding/A3D-0-protein/A3D-0-protein_ref.pdb",
+      "reference": {
+        "sha256": "899470d62587f57b1793886fb128670da5046e74aa59c93435947b1470f95911",
+        "atom_count": 1140,
+        "hydrogen_count": 568,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 73,
+        "residue_count": 73,
+        "complete_backbone_residues": 73,
+        "observed_residue_names": [
+          "MET",
+          "GLY",
+          "SER",
+          "TRP",
+          "ALA",
+          "GLU",
+          "PHE",
+          "LYS",
+          "GLN",
+          "ARG",
+          "LEU",
+          "ALA",
+          "ALA",
+          "ILE",
+          "LYS",
+          "THR",
+          "ARG",
+          "LEU",
+          "GLN",
+          "ALA",
+          "LEU",
+          "GLY",
+          "GLY",
+          "SER",
+          "GLU",
+          "ALA",
+          "GLU",
+          "LEU",
+          "ALA",
+          "ALA",
+          "PHE",
+          "GLU",
+          "LYS",
+          "GLU",
+          "ILE",
+          "ALA",
+          "ALA",
+          "PHE",
+          "GLU",
+          "SER",
+          "GLU",
+          "LEU",
+          "GLN",
+          "ALA",
+          "TYR",
+          "LYS",
+          "GLY",
+          "LYS",
+          "GLY",
+          "ASN",
+          "PRO",
+          "GLU",
+          "VAL",
+          "GLU",
+          "ALA",
+          "LEU",
+          "ARG",
+          "LYS",
+          "GLU",
+          "ALA",
+          "ALA",
+          "ALA",
+          "ILE",
+          "ARG",
+          "ASP",
+          "GLU",
+          "LEU",
+          "GLN",
+          "ALA",
+          "TYR",
+          "ARG",
+          "HIS",
+          "ASN"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 1732617,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "aa4cccb0545dbda4d153f6e9dc4d627bc68567bf7be59c486bfadac18d756bd9"
+        },
+        {
+          "first_filename_index": 433152,
+          "last_filename_index": 433159,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "14ff679167951c2456c12b30533dc840664c1f15f6cf4c735f1293dc8f73bd92"
+        },
+        {
+          "first_filename_index": 866305,
+          "last_filename_index": 866312,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "f388f798d3a2cac2ac4a1e9fb65234e2889b036e0adf3d32dc88895cee08dd6f"
+        },
+        {
+          "first_filename_index": 1299457,
+          "last_filename_index": 1299464,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "53de83ba01cfbc82e04f5756fdb4303e0172aff7981dafcd753b288e6a627b1c"
+        },
+        {
+          "first_filename_index": 1732610,
+          "last_filename_index": 1732617,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "63afa21e481acd5798eff0d93419b1a51947237eb9947edf66acee6cb80664d4"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "A3D-1-protein",
+      "protein": "A3D",
+      "directory_run_number": 1,
+      "reference_path": "/liuyutian/folddata/FastFolding/A3D-1-protein/A3D-1-protein_ref.pdb",
+      "reference": {
+        "sha256": "5933116ff56e530562446caf94d71413a1b9ca4b786cdcee5cdeb97cc0d2fcca",
+        "atom_count": 1140,
+        "hydrogen_count": 568,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 73,
+        "residue_count": 73,
+        "complete_backbone_residues": 73,
+        "observed_residue_names": [
+          "MET",
+          "GLY",
+          "SER",
+          "TRP",
+          "ALA",
+          "GLU",
+          "PHE",
+          "LYS",
+          "GLN",
+          "ARG",
+          "LEU",
+          "ALA",
+          "ALA",
+          "ILE",
+          "LYS",
+          "THR",
+          "ARG",
+          "LEU",
+          "GLN",
+          "ALA",
+          "LEU",
+          "GLY",
+          "GLY",
+          "SER",
+          "GLU",
+          "ALA",
+          "GLU",
+          "LEU",
+          "ALA",
+          "ALA",
+          "PHE",
+          "GLU",
+          "LYS",
+          "GLU",
+          "ILE",
+          "ALA",
+          "ALA",
+          "PHE",
+          "GLU",
+          "SER",
+          "GLU",
+          "LEU",
+          "GLN",
+          "ALA",
+          "TYR",
+          "LYS",
+          "GLY",
+          "LYS",
+          "GLY",
+          "ASN",
+          "PRO",
+          "GLU",
+          "VAL",
+          "GLU",
+          "ALA",
+          "LEU",
+          "ARG",
+          "LYS",
+          "GLU",
+          "ALA",
+          "ALA",
+          "ALA",
+          "ILE",
+          "ARG",
+          "ASP",
+          "GLU",
+          "LEU",
+          "GLN",
+          "ALA",
+          "TYR",
+          "ARG",
+          "HIS",
+          "ASN"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 1802644,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "76bd1d86c1034f2932f627f8cef0683fd61e85885a9dc7994dd12c9bd1d64aaa"
+        },
+        {
+          "first_filename_index": 450659,
+          "last_filename_index": 450666,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "82de3bf7c2c2ae351dd666b535c24ca57b93982fff4f1eb01d57f1322985a49e"
+        },
+        {
+          "first_filename_index": 901318,
+          "last_filename_index": 901325,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "8f3bb63335d89b582c7dcdd52d22d9661a830af1b023798afa38523010013533"
+        },
+        {
+          "first_filename_index": 1351977,
+          "last_filename_index": 1351984,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "2eeb522e61cbe21dd95f42afb64506e059d5e17efb30f2392aa76e255fa76e40"
+        },
+        {
+          "first_filename_index": 1802637,
+          "last_filename_index": 1802644,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "316187cd20e04a737fa91f43db8bdc380bd7ca1229da7d0be7ea8d3cb1ee1460"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "CLN025-0-protein",
+      "protein": "CLN025",
+      "directory_run_number": 0,
+      "reference_path": "/liuyutian/folddata/FastFolding/CLN025-0-protein/CLN025-0-protein_ref.pdb",
+      "reference": {
+        "sha256": "42e8603ad55aac6b2d29ea35062aab965c82d48e8418a26240d0b6c4bb01ef61",
+        "atom_count": 166,
+        "hydrogen_count": 73,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 10,
+        "residue_count": 10,
+        "complete_backbone_residues": 9,
+        "observed_residue_names": [
+          "TYR",
+          "TYR",
+          "ASP",
+          "PRO",
+          "GLU",
+          "THR",
+          "GLY",
+          "THR",
+          "TRP",
+          "TYR"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 534650,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "f81e1e8d62d99ac33a43fe51631648ced664fefde676c72c708ee7161efc1a8a"
+        },
+        {
+          "first_filename_index": 133660,
+          "last_filename_index": 133667,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "e3586520d0beb775350350c98fccbdbacf15a6f366c0f927749bd4ba641cef60"
+        },
+        {
+          "first_filename_index": 267321,
+          "last_filename_index": 267328,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "f6cb2611528e7a92c43d025c603089bdd0668f8e5c70c8171b4238bce06fe1db"
+        },
+        {
+          "first_filename_index": 400982,
+          "last_filename_index": 400989,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "38a3bc93d6deda267330129b4aa1d823da9aa85e094e1319fb87ed21d71f379f"
+        },
+        {
+          "first_filename_index": 534643,
+          "last_filename_index": 534650,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "a7ab0b24825061b5d9ffaaf30d5510324458a171d80b88b4e6b8c117586633a6"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "GTT-0-protein",
+      "protein": "GTT",
+      "directory_run_number": 0,
+      "reference_path": "/liuyutian/folddata/FastFolding/GTT-0-protein/GTT-0-protein_ref.pdb",
+      "reference": {
+        "sha256": "eb91f80c57e6c500fefa861d111b90aa520cd41674a6965ceaca3659f1ecd6c0",
+        "atom_count": 562,
+        "hydrogen_count": 275,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 35,
+        "residue_count": 35,
+        "complete_backbone_residues": 34,
+        "observed_residue_names": [
+          "GLY",
+          "SER",
+          "LYS",
+          "LEU",
+          "PRO",
+          "PRO",
+          "GLY",
+          "TRP",
+          "GLU",
+          "LYS",
+          "ARG",
+          "MET",
+          "SER",
+          "ARG",
+          "ASP",
+          "GLY",
+          "ARG",
+          "VAL",
+          "TYR",
+          "TYR",
+          "PHE",
+          "ASN",
+          "HSD",
+          "ILE",
+          "THR",
+          "GLY",
+          "THR",
+          "THR",
+          "GLN",
+          "PHE",
+          "GLU",
+          "ARG",
+          "PRO",
+          "SER",
+          "GLY"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 2432493,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "731863744c857f1be2be09f27ef2877467d592139330b465ecd8a923ce42d45a"
+        },
+        {
+          "first_filename_index": 608121,
+          "last_filename_index": 608128,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "467c0cf31560dc867dfc0b231779c5e6af975ca8c014ef439688a9bfef4c4331"
+        },
+        {
+          "first_filename_index": 1216243,
+          "last_filename_index": 1216250,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "e43766db8bbf941a57e2bf1ab405d055070fa5154fc1a270e346f6c702a658d9"
+        },
+        {
+          "first_filename_index": 1824364,
+          "last_filename_index": 1824371,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "b7776d1f1538003711c4f7fda68d115b54e47fffe61ba365f2ede6c039160215"
+        },
+        {
+          "first_filename_index": 2432486,
+          "last_filename_index": 2432493,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "d0faf43061faf4403d6c4f37455af4b840f9e4dbc0d70cef7686a5bd12bd52d3"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "GTT-1-protein",
+      "protein": "GTT",
+      "directory_run_number": 1,
+      "reference_path": "/liuyutian/folddata/FastFolding/GTT-1-protein/GTT-1-protein_ref.pdb",
+      "reference": {
+        "sha256": "3577b0c56cd7be582530b6a29c7c5f43347daf0e6498bf03164411fcc958b565",
+        "atom_count": 562,
+        "hydrogen_count": 275,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 35,
+        "residue_count": 35,
+        "complete_backbone_residues": 34,
+        "observed_residue_names": [
+          "GLY",
+          "SER",
+          "LYS",
+          "LEU",
+          "PRO",
+          "PRO",
+          "GLY",
+          "TRP",
+          "GLU",
+          "LYS",
+          "ARG",
+          "MET",
+          "SER",
+          "ARG",
+          "ASP",
+          "GLY",
+          "ARG",
+          "VAL",
+          "TYR",
+          "TYR",
+          "PHE",
+          "ASN",
+          "HSD",
+          "ILE",
+          "THR",
+          "GLY",
+          "THR",
+          "THR",
+          "GLN",
+          "PHE",
+          "GLU",
+          "ARG",
+          "PRO",
+          "SER",
+          "GLY"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 3254033,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "9afe91fe6b8c293f3d7cf5c978a049c68043b2b639bc8ae63c9bc6aec2dd272b"
+        },
+        {
+          "first_filename_index": 813506,
+          "last_filename_index": 813513,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "f223a9fa202dc65e39002f0e7e55b66e2f53d543048fd3dd4603cdd1c2d3434d"
+        },
+        {
+          "first_filename_index": 1627013,
+          "last_filename_index": 1627020,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "f35f7640bd9abe4b932bc2058029eb1c68f7e169ec4f85147474265ebc4a1b84"
+        },
+        {
+          "first_filename_index": 2440519,
+          "last_filename_index": 2440526,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "7c8254cac30d49afe3d3d3917ccf1a209addb98e108a341520bd68f0a86954eb"
+        },
+        {
+          "first_filename_index": 3254026,
+          "last_filename_index": 3254033,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "253583fec8f1fe3cbbde07159837b3ee7a6f1cf01479d725f8398420c8d76261"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "NTL9-0-protein",
+      "protein": "NTL9",
+      "directory_run_number": 0,
+      "reference_path": "/liuyutian/folddata/FastFolding/NTL9-0-protein/NTL9-0-protein_ref.pdb",
+      "reference": {
+        "sha256": "39abfd1076afae0048649515b93c064607e09fd3a42eb6e5065ffafe8f68a27e",
+        "atom_count": 624,
+        "hydrogen_count": 323,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 39,
+        "residue_count": 39,
+        "complete_backbone_residues": 39,
+        "observed_residue_names": [
+          "MET",
+          "LYS",
+          "VAL",
+          "ILE",
+          "PHE",
+          "LEU",
+          "LYS",
+          "ASP",
+          "VAL",
+          "LYS",
+          "GLY",
+          "MET",
+          "GLY",
+          "LYS",
+          "LYS",
+          "GLY",
+          "GLU",
+          "ILE",
+          "LYS",
+          "ASN",
+          "VAL",
+          "ALA",
+          "ASP",
+          "GLY",
+          "TYR",
+          "ALA",
+          "ASN",
+          "ASN",
+          "PHE",
+          "LEU",
+          "PHE",
+          "LYS",
+          "GLN",
+          "GLY",
+          "LEU",
+          "ALA",
+          "ILE",
+          "GLU",
+          "ALA"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 5560735,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "eaca33d3d69cced3f57931c4c6665e626ba4e148036105926cdbbacbd6418ad2"
+        },
+        {
+          "first_filename_index": 1390182,
+          "last_filename_index": 1390189,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "238bad86d7e5da0efe2510efa7d62e62e55ff683f0e52f84dbb729c61daa8eb6"
+        },
+        {
+          "first_filename_index": 2780364,
+          "last_filename_index": 2780371,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "d3b10833963885e482220bc74e1d03a2bc6f935b7e3cda32ed9416bfd4fda454"
+        },
+        {
+          "first_filename_index": 4170546,
+          "last_filename_index": 4170553,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "220d32c53addddd57679709b6b9c59328b16c3a702ada7b22dc6a623de67faaa"
+        },
+        {
+          "first_filename_index": 5560728,
+          "last_filename_index": 5560735,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "e02a089afd6cd7aba4f43c504ba3be84d49329b94fe66cc61a741d0054f84cf0"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "NTL9-1-protein",
+      "protein": "NTL9",
+      "directory_run_number": 1,
+      "reference_path": "/liuyutian/folddata/FastFolding/NTL9-1-protein/NTL9-1-protein_ref.pdb",
+      "reference": {
+        "sha256": "97ecfe73f61462030e04f91145ac0bff2574a007b9f877e4b24b70d14d882673",
+        "atom_count": 624,
+        "hydrogen_count": 323,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 39,
+        "residue_count": 39,
+        "complete_backbone_residues": 39,
+        "observed_residue_names": [
+          "MET",
+          "LYS",
+          "VAL",
+          "ILE",
+          "PHE",
+          "LEU",
+          "LYS",
+          "ASP",
+          "VAL",
+          "LYS",
+          "GLY",
+          "MET",
+          "GLY",
+          "LYS",
+          "LYS",
+          "GLY",
+          "GLU",
+          "ILE",
+          "LYS",
+          "ASN",
+          "VAL",
+          "ALA",
+          "ASP",
+          "GLY",
+          "TYR",
+          "ALA",
+          "ASN",
+          "ASN",
+          "PHE",
+          "LEU",
+          "PHE",
+          "LYS",
+          "GLN",
+          "GLY",
+          "LEU",
+          "ALA",
+          "ILE",
+          "GLU",
+          "ALA"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 5365684,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "5b81b8cc601fbaac9e9c28111f33b53d3e14fddedc5c50879affef233f74a49e"
+        },
+        {
+          "first_filename_index": 1341419,
+          "last_filename_index": 1341426,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "0565fcb7cf0b9ec80938ec47027c93d35595289a20c5d9f28192eb2d02ac36ef"
+        },
+        {
+          "first_filename_index": 2682838,
+          "last_filename_index": 2682845,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "1f8f6c0c2e800abf131fb0ea4e7d1755deb474c40aa4d75e2237bde64ddfd509"
+        },
+        {
+          "first_filename_index": 4024257,
+          "last_filename_index": 4024264,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "d00ebff700a05ede71c64e3a919b02951939b009357a3cc5f0f98c09b3251643"
+        },
+        {
+          "first_filename_index": 5365677,
+          "last_filename_index": 5365684,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "a072e557429abd69bac321bf02c7cf96737fa7a9d75ab2c27451569c3b8a6586"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "NTL9-2-protein",
+      "protein": "NTL9",
+      "directory_run_number": 2,
+      "reference_path": "/liuyutian/folddata/FastFolding/NTL9-2-protein/NTL9-2-protein_ref.pdb",
+      "reference": {
+        "sha256": "9a89c03371bf69225feca939979587da858a649dc52c5f48894832d2a81f0c82",
+        "atom_count": 624,
+        "hydrogen_count": 323,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 39,
+        "residue_count": 39,
+        "complete_backbone_residues": 39,
+        "observed_residue_names": [
+          "MET",
+          "LYS",
+          "VAL",
+          "ILE",
+          "PHE",
+          "LEU",
+          "LYS",
+          "ASP",
+          "VAL",
+          "LYS",
+          "GLY",
+          "MET",
+          "GLY",
+          "LYS",
+          "LYS",
+          "GLY",
+          "GLU",
+          "ILE",
+          "LYS",
+          "ASN",
+          "VAL",
+          "ALA",
+          "ASP",
+          "GLY",
+          "TYR",
+          "ALA",
+          "ASN",
+          "ASN",
+          "PHE",
+          "LEU",
+          "PHE",
+          "LYS",
+          "GLN",
+          "GLY",
+          "LEU",
+          "ALA",
+          "ILE",
+          "GLU",
+          "ALA"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 1945133,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "66d4d2e1cc369012956ff92bcba9ec5503b2801989d1ef885b3824f9d911b241"
+        },
+        {
+          "first_filename_index": 486281,
+          "last_filename_index": 486288,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "3070103174491f149b041c01ba381e0e6c631c8dea12f278d9d0d13e7afef687"
+        },
+        {
+          "first_filename_index": 972563,
+          "last_filename_index": 972570,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "d01f8a832ea3b98d6ff1aeced7a0f269caa9fb19981f948a96bfb4068347bb57"
+        },
+        {
+          "first_filename_index": 1458844,
+          "last_filename_index": 1458851,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "f4cc838e5d954fa4bda8bf8945a17e5fe77ab9c47d01274537c86dd9c0ac64f3"
+        },
+        {
+          "first_filename_index": 1945126,
+          "last_filename_index": 1945133,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "5ca9ffe161a077b0dec91f744a353dad3198d5b368e339527cd785bfd8728917"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "NTL9-3-protein",
+      "protein": "NTL9",
+      "directory_run_number": 3,
+      "reference_path": "/liuyutian/folddata/FastFolding/NTL9-3-protein/NTL9-3-protein_ref.pdb",
+      "reference": {
+        "sha256": "7be2c98e4ae914b59a8657f004c90f2925cd7f286a08a0e16227af98422e8fe5",
+        "atom_count": 624,
+        "hydrogen_count": 323,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 39,
+        "residue_count": 39,
+        "complete_backbone_residues": 39,
+        "observed_residue_names": [
+          "MET",
+          "LYS",
+          "VAL",
+          "ILE",
+          "PHE",
+          "LEU",
+          "LYS",
+          "ASP",
+          "VAL",
+          "LYS",
+          "GLY",
+          "MET",
+          "GLY",
+          "LYS",
+          "LYS",
+          "GLY",
+          "GLU",
+          "ILE",
+          "LYS",
+          "ASN",
+          "VAL",
+          "ALA",
+          "ASP",
+          "GLY",
+          "TYR",
+          "ALA",
+          "ASN",
+          "ASN",
+          "PHE",
+          "LEU",
+          "PHE",
+          "LYS",
+          "GLN",
+          "GLY",
+          "LEU",
+          "ALA",
+          "ILE",
+          "GLU",
+          "ALA"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 1883506,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "bb4a1d25c0047906f1edec2ec9373a363efe937fb9a7aadff832d092f33612a6"
+        },
+        {
+          "first_filename_index": 470874,
+          "last_filename_index": 470881,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "7acc7e47a09f062175262eebb39dbb945235e632283050697bfe507e6d505c4e"
+        },
+        {
+          "first_filename_index": 941749,
+          "last_filename_index": 941756,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "8d61f3e44fde47058f179a8923f91b8ea539f35648f62be6560e7ca00cb52654"
+        },
+        {
+          "first_filename_index": 1412624,
+          "last_filename_index": 1412631,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "6380499955eca513afbb8bd2a8c8277757f9f95065c206468626ff5184cb953e"
+        },
+        {
+          "first_filename_index": 1883499,
+          "last_filename_index": 1883506,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "76b9501e6022334831b3a80255ef810d867da30ae365079712a0208b54714d6c"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "NuG2-0-protein",
+      "protein": "NuG2",
+      "directory_run_number": 0,
+      "reference_path": "/liuyutian/folddata/FastFolding/NuG2-0-protein/NuG2-0-protein_ref.pdb",
+      "reference": {
+        "sha256": "88ed90b023b4243e5ca3ecbcbc491bdaedfb34880573cd957c7a258e801aa5fd",
+        "atom_count": 846,
+        "hydrogen_count": 411,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 56,
+        "residue_count": 56,
+        "complete_backbone_residues": 56,
+        "observed_residue_names": [
+          "ASP",
+          "THR",
+          "TYR",
+          "LYS",
+          "LEU",
+          "VAL",
+          "ILE",
+          "VAL",
+          "LEU",
+          "ASN",
+          "GLY",
+          "THR",
+          "THR",
+          "PHE",
+          "THR",
+          "TYR",
+          "THR",
+          "THR",
+          "GLU",
+          "ALA",
+          "VAL",
+          "ASP",
+          "ALA",
+          "ALA",
+          "THR",
+          "ALA",
+          "GLU",
+          "LYS",
+          "VAL",
+          "PHE",
+          "LYS",
+          "GLN",
+          "TYR",
+          "ALA",
+          "ASN",
+          "ASP",
+          "ALA",
+          "GLY",
+          "VAL",
+          "ASP",
+          "GLY",
+          "GLU",
+          "TRP",
+          "THR",
+          "TYR",
+          "ASP",
+          "ALA",
+          "ALA",
+          "THR",
+          "LYS",
+          "THR",
+          "PHE",
+          "THR",
+          "VAL",
+          "THR",
+          "GLU"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 1849158,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "323d8d65fd90bacba6022a4c856a52ada61569c14167c1aaca5d3771f8de3633"
+        },
+        {
+          "first_filename_index": 462287,
+          "last_filename_index": 462294,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "1351c523b87339a57330db74a04fe6be0ec887aadc34fc263e582de1bcf0bb6c"
+        },
+        {
+          "first_filename_index": 924575,
+          "last_filename_index": 924582,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "b83a95645c829528022889fcb66ec27b96bc4985d656e6978f5a554ec2bbeb5f"
+        },
+        {
+          "first_filename_index": 1386863,
+          "last_filename_index": 1386870,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "c1880ad29aca7239d7e04497f95c947fe3e562a500b49699f0cec2933be79cb8"
+        },
+        {
+          "first_filename_index": 1849151,
+          "last_filename_index": 1849158,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "3f7e464b8e9cf5c6b92c392c0aed7ed508a563799e20d79aed4476f8a237a1cd"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "NuG2-1-protein",
+      "protein": "NuG2",
+      "directory_run_number": 1,
+      "reference_path": "/liuyutian/folddata/FastFolding/NuG2-1-protein/NuG2-1-protein_ref.pdb",
+      "reference": {
+        "sha256": "268cef4a3ba07beb71e203d721cfa3176ee6e7c2cb45e5789eb02b92946b7f4e",
+        "atom_count": 846,
+        "hydrogen_count": 411,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 56,
+        "residue_count": 56,
+        "complete_backbone_residues": 56,
+        "observed_residue_names": [
+          "ASP",
+          "THR",
+          "TYR",
+          "LYS",
+          "LEU",
+          "VAL",
+          "ILE",
+          "VAL",
+          "LEU",
+          "ASN",
+          "GLY",
+          "THR",
+          "THR",
+          "PHE",
+          "THR",
+          "TYR",
+          "THR",
+          "THR",
+          "GLU",
+          "ALA",
+          "VAL",
+          "ASP",
+          "ALA",
+          "ALA",
+          "THR",
+          "ALA",
+          "GLU",
+          "LYS",
+          "VAL",
+          "PHE",
+          "LYS",
+          "GLN",
+          "TYR",
+          "ALA",
+          "ASN",
+          "ASP",
+          "ALA",
+          "GLY",
+          "VAL",
+          "ASP",
+          "GLY",
+          "GLU",
+          "TRP",
+          "THR",
+          "TYR",
+          "ASP",
+          "ALA",
+          "ALA",
+          "THR",
+          "LYS",
+          "THR",
+          "PHE",
+          "THR",
+          "VAL",
+          "THR",
+          "GLU"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 2215532,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "ae5bca7700d6fb824be3613e3a0cff37efba48f919c13f2c8e56b93b8e9410b6"
+        },
+        {
+          "first_filename_index": 553881,
+          "last_filename_index": 553888,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "313cd6c47a0ce68c6c2db19b922f6356d32600504d7ce03c2c0faa49647fe5c9"
+        },
+        {
+          "first_filename_index": 1107762,
+          "last_filename_index": 1107769,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "86e816def42d15748fd712d78231cb44fcad77b724f4e66d050decf24bf4263f"
+        },
+        {
+          "first_filename_index": 1661643,
+          "last_filename_index": 1661650,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "3beafb57bbc2d0bf9454381a9d2a25d933b4188002cae9ffb5308ecbd02e50e0"
+        },
+        {
+          "first_filename_index": 2215525,
+          "last_filename_index": 2215532,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "220ec8de5eda2303e98dc4cbf5ad5498d6b9a5883548da0a73dca40e409c3031"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "NuG2-2-protein",
+      "protein": "NuG2",
+      "directory_run_number": 2,
+      "reference_path": "/liuyutian/folddata/FastFolding/NuG2-2-protein/NuG2-2-protein_ref.pdb",
+      "reference": {
+        "sha256": "353288efe833a5340974f9b1efb4bb569306bd6713c7af13c64911211ed6e5cc",
+        "atom_count": 846,
+        "hydrogen_count": 411,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 56,
+        "residue_count": 56,
+        "complete_backbone_residues": 56,
+        "observed_residue_names": [
+          "ASP",
+          "THR",
+          "TYR",
+          "LYS",
+          "LEU",
+          "VAL",
+          "ILE",
+          "VAL",
+          "LEU",
+          "ASN",
+          "GLY",
+          "THR",
+          "THR",
+          "PHE",
+          "THR",
+          "TYR",
+          "THR",
+          "THR",
+          "GLU",
+          "ALA",
+          "VAL",
+          "ASP",
+          "ALA",
+          "ALA",
+          "THR",
+          "ALA",
+          "GLU",
+          "LYS",
+          "VAL",
+          "PHE",
+          "LYS",
+          "GLN",
+          "TYR",
+          "ALA",
+          "ASN",
+          "ASP",
+          "ALA",
+          "GLY",
+          "VAL",
+          "ASP",
+          "GLY",
+          "GLU",
+          "TRP",
+          "THR",
+          "TYR",
+          "ASP",
+          "ALA",
+          "ALA",
+          "THR",
+          "LYS",
+          "THR",
+          "PHE",
+          "THR",
+          "VAL",
+          "THR",
+          "GLU"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 844275,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "7ff4903eccd18330e35dac5b2c90c470c5fe299d5975c861a31dc7c005371584"
+        },
+        {
+          "first_filename_index": 211067,
+          "last_filename_index": 211074,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "b5d5020665dbeec2d832e34870d06ddea47fcae840720942f5339c4b1c2d0669"
+        },
+        {
+          "first_filename_index": 422134,
+          "last_filename_index": 422141,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "226329c1ab43faf05f10530558dc9bec62a04476bafc1d76c2e3ef95c760a792"
+        },
+        {
+          "first_filename_index": 633201,
+          "last_filename_index": 633208,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "5f0f1706b981dca37f3206d81809dba9b5daa28217bbff37d551a7539a70a20f"
+        },
+        {
+          "first_filename_index": 844268,
+          "last_filename_index": 844275,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "660be8641a06513e5e4542dffd5ed11fe074f400fdaad5163f0978ba7a093064"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "NuG2-3-protein",
+      "protein": "NuG2",
+      "directory_run_number": 3,
+      "reference_path": "/liuyutian/folddata/FastFolding/NuG2-3-protein/NuG2-3-protein_ref.pdb",
+      "reference": {
+        "sha256": "07e22837d97467bd1f6f5851783d2770f164da0c4fb52a622cadc9ebd0b078e0",
+        "atom_count": 846,
+        "hydrogen_count": 411,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 56,
+        "residue_count": 56,
+        "complete_backbone_residues": 56,
+        "observed_residue_names": [
+          "ASP",
+          "THR",
+          "TYR",
+          "LYS",
+          "LEU",
+          "VAL",
+          "ILE",
+          "VAL",
+          "LEU",
+          "ASN",
+          "GLY",
+          "THR",
+          "THR",
+          "PHE",
+          "THR",
+          "TYR",
+          "THR",
+          "THR",
+          "GLU",
+          "ALA",
+          "VAL",
+          "ASP",
+          "ALA",
+          "ALA",
+          "THR",
+          "ALA",
+          "GLU",
+          "LYS",
+          "VAL",
+          "PHE",
+          "LYS",
+          "GLN",
+          "TYR",
+          "ALA",
+          "ASN",
+          "ASP",
+          "ALA",
+          "GLY",
+          "VAL",
+          "ASP",
+          "GLY",
+          "GLU",
+          "TRP",
+          "THR",
+          "TYR",
+          "ASP",
+          "ALA",
+          "ALA",
+          "THR",
+          "LYS",
+          "THR",
+          "PHE",
+          "THR",
+          "VAL",
+          "THR",
+          "GLU"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 863679,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "ede58a35b734e116e5dbe7f2e437d550e802f32d43bce32641a09166e6032f84"
+        },
+        {
+          "first_filename_index": 215918,
+          "last_filename_index": 215925,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "f0f89fab5c1a6cd9d39f923482ba33b5aad6ec2a8ae33e0f389d4539a5846e14"
+        },
+        {
+          "first_filename_index": 431836,
+          "last_filename_index": 431843,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "7b906776326b2cccd8b5069460c007986129b574661ac1937b98521b6ad275de"
+        },
+        {
+          "first_filename_index": 647754,
+          "last_filename_index": 647761,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "2ddd18959535ccd00ace95aa9b7d4f85346dc69c5c5f4f8937208d0642be7c86"
+        },
+        {
+          "first_filename_index": 863672,
+          "last_filename_index": 863679,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "fd440aa2cdccc1395731487c90f601c1c24047d0ea67bd2e6c96228debb6fded"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "PRB-0-protein",
+      "protein": "PRB",
+      "directory_run_number": 0,
+      "reference_path": "/liuyutian/folddata/FastFolding/PRB-0-protein/PRB-0-protein_ref.pdb",
+      "reference": {
+        "sha256": "a03e2b39033f909d3ae954616dbb2bcdc0a9a0f18923907b0532f5b50e46ec88",
+        "atom_count": 737,
+        "hydrogen_count": 375,
+        "author_atom_key_collision_count": 1,
+        "ca_count": 47,
+        "residue_count": 47,
+        "complete_backbone_residues": 47,
+        "observed_residue_names": [
+          "LEU",
+          "LYS",
+          "ASN",
+          "ALA",
+          "ILE",
+          "GLU",
+          "ASP",
+          "ALA",
+          "ILE",
+          "ALA",
+          "GLU",
+          "LEU",
+          "LYS",
+          "LYS",
+          "ALA",
+          "GLY",
+          "ILE",
+          "THR",
+          "SER",
+          "ASP",
+          "PHE",
+          "TYR",
+          "PHE",
+          "ASN",
+          "ALA",
+          "ILE",
+          "ASN",
+          "LYS",
+          "ALA",
+          "LYS",
+          "THR",
+          "VAL",
+          "GLU",
+          "GLU",
+          "VAL",
+          "ASN",
+          "ALA",
+          "LEU",
+          "VAL",
+          "ASN",
+          "GLU",
+          "ILE",
+          "LEU",
+          "LYS",
+          "ALA",
+          "HIE",
+          "ALA"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 520157,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "509550c52cfd61c9c6a95abf8865e65459adc9cd23708a0ce38290d556439a70"
+        },
+        {
+          "first_filename_index": 130037,
+          "last_filename_index": 130044,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "48cc8ff83fc44a3591a245029c42714065f0812816a9f4160c1c9f207f06b332"
+        },
+        {
+          "first_filename_index": 260075,
+          "last_filename_index": 260082,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "6258e2e11ff271ca15356b2748e8dc35e281d2a43f388e893fb179c071142861"
+        },
+        {
+          "first_filename_index": 390112,
+          "last_filename_index": 390119,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "84be225d7b4bec04d0838b78ca1944e980c748b729f8c5aaf79d358c883f3c85"
+        },
+        {
+          "first_filename_index": 520150,
+          "last_filename_index": 520157,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "cedb5b137cd1c49ee92984bcb36c334f216a637d60f3777195157aa16b4d5117"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "UVF-0-protein",
+      "protein": "UVF",
+      "directory_run_number": 0,
+      "reference_path": "/liuyutian/folddata/FastFolding/UVF-0-protein/UVF-0-protein_ref.pdb",
+      "reference": {
+        "sha256": "1fce17d3f1d804735e695d6e8a9b3ea1d42b125698b3cb52da49b209a6b5d791",
+        "atom_count": 919,
+        "hydrogen_count": 453,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 52,
+        "residue_count": 52,
+        "complete_backbone_residues": 52,
+        "observed_residue_names": [
+          "MET",
+          "LYS",
+          "GLN",
+          "TRP",
+          "SER",
+          "GLU",
+          "ASN",
+          "VAL",
+          "GLU",
+          "GLU",
+          "LYS",
+          "LEU",
+          "LYS",
+          "GLU",
+          "PHE",
+          "VAL",
+          "LYS",
+          "ARG",
+          "HIS",
+          "GLN",
+          "ARG",
+          "ILE",
+          "THR",
+          "GLN",
+          "GLU",
+          "GLU",
+          "LEU",
+          "HIS",
+          "GLN",
+          "TYR",
+          "ALA",
+          "GLN",
+          "ARG",
+          "LEU",
+          "GLY",
+          "LEU",
+          "ASN",
+          "GLU",
+          "GLU",
+          "ALA",
+          "ILE",
+          "ARG",
+          "GLN",
+          "PHE",
+          "PHE",
+          "GLU",
+          "GLU",
+          "PHE",
+          "GLU",
+          "GLN",
+          "ARG",
+          "LYS"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 645713,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "db7f968e2120e203fc3ecd522214fb96a230e286ac8375c4fb3dd793f3085e66"
+        },
+        {
+          "first_filename_index": 161426,
+          "last_filename_index": 161433,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "30531ac9bd543295b207574565098497b09f3839ffd043113d78e1e8420c325b"
+        },
+        {
+          "first_filename_index": 322853,
+          "last_filename_index": 322860,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "ea1c858fb8c7ce36f971f46db02d54c556773c02a4410127123697a2862334ae"
+        },
+        {
+          "first_filename_index": 484279,
+          "last_filename_index": 484286,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "bdd5dbc05161ddfe6f1b3455e1a1b91b0e050222c0641ece09cee75fc9193610"
+        },
+        {
+          "first_filename_index": 645706,
+          "last_filename_index": 645713,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "07b430896e65fb0713c720998b59622244bb080f8fe83829bcf2eec430423444"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "UVF-1-protein",
+      "protein": "UVF",
+      "directory_run_number": 1,
+      "reference_path": "/liuyutian/folddata/FastFolding/UVF-1-protein/UVF-1-protein_ref.pdb",
+      "reference": {
+        "sha256": "1cfa9b57002471fddcad09defa96b5b0785c5d7ba028f6b6e18daaa74bf72b93",
+        "atom_count": 919,
+        "hydrogen_count": 453,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 52,
+        "residue_count": 52,
+        "complete_backbone_residues": 52,
+        "observed_residue_names": [
+          "MET",
+          "LYS",
+          "GLN",
+          "TRP",
+          "SER",
+          "GLU",
+          "ASN",
+          "VAL",
+          "GLU",
+          "GLU",
+          "LYS",
+          "LEU",
+          "LYS",
+          "GLU",
+          "PHE",
+          "VAL",
+          "LYS",
+          "ARG",
+          "HIS",
+          "GLN",
+          "ARG",
+          "ILE",
+          "THR",
+          "GLN",
+          "GLU",
+          "GLU",
+          "LEU",
+          "HIS",
+          "GLN",
+          "TYR",
+          "ALA",
+          "GLN",
+          "ARG",
+          "LEU",
+          "GLY",
+          "LEU",
+          "ASN",
+          "GLU",
+          "GLU",
+          "ALA",
+          "ILE",
+          "ARG",
+          "GLN",
+          "PHE",
+          "PHE",
+          "GLU",
+          "GLU",
+          "PHE",
+          "GLU",
+          "GLN",
+          "ARG",
+          "LYS"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 990127,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "4307866128c12a8f07fc25082cb82c7fbe2864300a1d4f06041eea4c0a194f10"
+        },
+        {
+          "first_filename_index": 247530,
+          "last_filename_index": 247537,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "01a6a37b3995edfa3644b0ba542fb349fa5e0b31e8cca9863efe81cadeff1c20"
+        },
+        {
+          "first_filename_index": 495060,
+          "last_filename_index": 495067,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "6da3c503983d7bbe253636824f7869a7605589a56c160903f8fa7234f5639689"
+        },
+        {
+          "first_filename_index": 742590,
+          "last_filename_index": 742597,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "09ac4861189f90ae9201ffbc1f1457a45cb4b3439eff0c80a52978e87f9ea6d6"
+        },
+        {
+          "first_filename_index": 990120,
+          "last_filename_index": 990127,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "02eeef23f0dad16ec7079d419d18af8afe48c99e4267d3b7648339ac2844f9c6"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "lambda-0-protein",
+      "protein": "lambda",
+      "directory_run_number": 0,
+      "reference_path": "/liuyutian/folddata/FastFolding/lambda-0-protein/lambda-0-protein_ref.pdb",
+      "reference": {
+        "sha256": "2b2ec19a6e61107c88a4315c69af5d85c8df11ed4348fe859a5397e18c39de21",
+        "atom_count": 1258,
+        "hydrogen_count": 640,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 80,
+        "residue_count": 80,
+        "complete_backbone_residues": 80,
+        "observed_residue_names": [
+          "PRO",
+          "LEU",
+          "THR",
+          "GLN",
+          "GLU",
+          "GLN",
+          "LEU",
+          "GLU",
+          "ALA",
+          "ALA",
+          "ARG",
+          "ARG",
+          "LEU",
+          "LYS",
+          "ALA",
+          "ILE",
+          "TRP",
+          "GLU",
+          "LYS",
+          "LYS",
+          "LYS",
+          "ASN",
+          "GLU",
+          "LEU",
+          "GLY",
+          "LEU",
+          "SER",
+          "TYR",
+          "GLU",
+          "SER",
+          "VAL",
+          "ALA",
+          "ASP",
+          "LYS",
+          "MET",
+          "GLY",
+          "MET",
+          "GLY",
+          "GLN",
+          "SER",
+          "ALA",
+          "VAL",
+          "ALA",
+          "ALA",
+          "LEU",
+          "PHE",
+          "ASN",
+          "GLY",
+          "ILE",
+          "ASN",
+          "ALA",
+          "LEU",
+          "ASN",
+          "ALA",
+          "TYR",
+          "ASN",
+          "ALA",
+          "ALA",
+          "LEU",
+          "LEU",
+          "ALA",
+          "LYS",
+          "ILE",
+          "LEU",
+          "LYS",
+          "VAL",
+          "SER",
+          "VAL",
+          "GLU",
+          "GLU",
+          "PHE",
+          "SER",
+          "PRO",
+          "SER",
+          "ILE",
+          "ALA",
+          "ARG",
+          "GLU",
+          "ILE",
+          "TYR"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 805014,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "3e70870814b99ce77526a68e19415486a0078efad72d04b19cb5d8d33eb8a22f"
+        },
+        {
+          "first_filename_index": 201251,
+          "last_filename_index": 201258,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "bb464d5c880c96711e61f6507ea84fdd9c33c4897c0b93e7c01adaaf53043438"
+        },
+        {
+          "first_filename_index": 402503,
+          "last_filename_index": 402510,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "1de3f3fbc45bad72d719c9a27a276526b00afb557ce6e31ea18dec392e54b976"
+        },
+        {
+          "first_filename_index": 603755,
+          "last_filename_index": 603762,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "3fb1728fec9b6a9dbece2a94bc4841b539762286b750f67f14aa243a1ee71acf"
+        },
+        {
+          "first_filename_index": 805007,
+          "last_filename_index": 805014,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "46b97cbed04c0ddd90cfb3d31bcc9075d358a303cdcf00a483957cd188810248"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "lambda-1-protein",
+      "protein": "lambda",
+      "directory_run_number": 1,
+      "reference_path": "/liuyutian/folddata/FastFolding/lambda-1-protein/lambda-1-protein_ref.pdb",
+      "reference": {
+        "sha256": "8582eedcb3b80ee9d8d4dba2b33a23128027252210c0d04d1cdb7b4a51d6c106",
+        "atom_count": 1258,
+        "hydrogen_count": 640,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 80,
+        "residue_count": 80,
+        "complete_backbone_residues": 80,
+        "observed_residue_names": [
+          "PRO",
+          "LEU",
+          "THR",
+          "GLN",
+          "GLU",
+          "GLN",
+          "LEU",
+          "GLU",
+          "ALA",
+          "ALA",
+          "ARG",
+          "ARG",
+          "LEU",
+          "LYS",
+          "ALA",
+          "ILE",
+          "TRP",
+          "GLU",
+          "LYS",
+          "LYS",
+          "LYS",
+          "ASN",
+          "GLU",
+          "LEU",
+          "GLY",
+          "LEU",
+          "SER",
+          "TYR",
+          "GLU",
+          "SER",
+          "VAL",
+          "ALA",
+          "ASP",
+          "LYS",
+          "MET",
+          "GLY",
+          "MET",
+          "GLY",
+          "GLN",
+          "SER",
+          "ALA",
+          "VAL",
+          "ALA",
+          "ALA",
+          "LEU",
+          "PHE",
+          "ASN",
+          "GLY",
+          "ILE",
+          "ASN",
+          "ALA",
+          "LEU",
+          "ASN",
+          "ALA",
+          "TYR",
+          "ASN",
+          "ALA",
+          "ALA",
+          "LEU",
+          "LEU",
+          "ALA",
+          "LYS",
+          "ILE",
+          "LEU",
+          "LYS",
+          "VAL",
+          "SER",
+          "VAL",
+          "GLU",
+          "GLU",
+          "PHE",
+          "SER",
+          "PRO",
+          "SER",
+          "ILE",
+          "ALA",
+          "ARG",
+          "GLU",
+          "ILE",
+          "TYR"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 769416,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "a421ed9b4afa92613ece047c6f1b6dd169f72b8e382bc2f5fd202ed3b7174b68"
+        },
+        {
+          "first_filename_index": 192352,
+          "last_filename_index": 192359,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "9402ea84ed713f1717cf60f544f3fecc8bf2bdb4378b0aeb829cff04d7f47866"
+        },
+        {
+          "first_filename_index": 384704,
+          "last_filename_index": 384711,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "5ad374bbfac52e4ffb99c855e27dcba3765211ca3a4e0a05d9abfdbc51330472"
+        },
+        {
+          "first_filename_index": 577056,
+          "last_filename_index": 577063,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "35de0918e9d76562faa79cb04687a6e4249e3691253399d0574e72634994a0b7"
+        },
+        {
+          "first_filename_index": 769409,
+          "last_filename_index": 769416,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "e91c8f8a4eeb4fa95c52c3217aaace602ae3c0e261985a30eaf5fd7d5c6f5427"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "lambda-2-protein",
+      "protein": "lambda",
+      "directory_run_number": 2,
+      "reference_path": "/liuyutian/folddata/FastFolding/lambda-2-protein/lambda-2-protein_ref.pdb",
+      "reference": {
+        "sha256": "4ce2d4930e8290ef09cf1f0344e92ec7cf07a94e2b2317a7a687eea2a1db2215",
+        "atom_count": 1258,
+        "hydrogen_count": 640,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 80,
+        "residue_count": 80,
+        "complete_backbone_residues": 80,
+        "observed_residue_names": [
+          "PRO",
+          "LEU",
+          "THR",
+          "GLN",
+          "GLU",
+          "GLN",
+          "LEU",
+          "GLU",
+          "ALA",
+          "ALA",
+          "ARG",
+          "ARG",
+          "LEU",
+          "LYS",
+          "ALA",
+          "ILE",
+          "TRP",
+          "GLU",
+          "LYS",
+          "LYS",
+          "LYS",
+          "ASN",
+          "GLU",
+          "LEU",
+          "GLY",
+          "LEU",
+          "SER",
+          "TYR",
+          "GLU",
+          "SER",
+          "VAL",
+          "ALA",
+          "ASP",
+          "LYS",
+          "MET",
+          "GLY",
+          "MET",
+          "GLY",
+          "GLN",
+          "SER",
+          "ALA",
+          "VAL",
+          "ALA",
+          "ALA",
+          "LEU",
+          "PHE",
+          "ASN",
+          "GLY",
+          "ILE",
+          "ASN",
+          "ALA",
+          "LEU",
+          "ASN",
+          "ALA",
+          "TYR",
+          "ASN",
+          "ALA",
+          "ALA",
+          "LEU",
+          "LEU",
+          "ALA",
+          "LYS",
+          "ILE",
+          "LEU",
+          "LYS",
+          "VAL",
+          "SER",
+          "VAL",
+          "GLU",
+          "GLU",
+          "PHE",
+          "SER",
+          "PRO",
+          "SER",
+          "ILE",
+          "ALA",
+          "ARG",
+          "GLU",
+          "ILE",
+          "TYR"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 808174,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "6ea9b8fff9ad62be5243d7b2522ca472b7f4170b4dbc0184438d4f5e474266a0"
+        },
+        {
+          "first_filename_index": 202041,
+          "last_filename_index": 202048,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "553a7c296232940919c2af4ce2a301e9f8f295cedcf920313b17db2cba6041fe"
+        },
+        {
+          "first_filename_index": 404083,
+          "last_filename_index": 404090,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "33061858585af004db195c688e963136c7af1c49444fd2474e0dbe11aededd0b"
+        },
+        {
+          "first_filename_index": 606125,
+          "last_filename_index": 606132,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "1c334b9d975f44d0fffee20fdccdb45eecc6a3f0494879bfe8cfab3e6d893b67"
+        },
+        {
+          "first_filename_index": 808167,
+          "last_filename_index": 808174,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "90a2318f11a72199d9a2c41fbb485a3c626f2f3bfd003b8f49d546ae1146002b"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    },
+    {
+      "directory": "lambda-3-protein",
+      "protein": "lambda",
+      "directory_run_number": 3,
+      "reference_path": "/liuyutian/folddata/FastFolding/lambda-3-protein/lambda-3-protein_ref.pdb",
+      "reference": {
+        "sha256": "4445563181cfed51a9d31f307db98077cd47c26d172ac2a26db86df30266d9d7",
+        "atom_count": 1258,
+        "hydrogen_count": 640,
+        "author_atom_key_collision_count": 0,
+        "ca_count": 80,
+        "residue_count": 80,
+        "complete_backbone_residues": 80,
+        "observed_residue_names": [
+          "PRO",
+          "LEU",
+          "THR",
+          "GLN",
+          "GLU",
+          "GLN",
+          "LEU",
+          "GLU",
+          "ALA",
+          "ALA",
+          "ARG",
+          "ARG",
+          "LEU",
+          "LYS",
+          "ALA",
+          "ILE",
+          "TRP",
+          "GLU",
+          "LYS",
+          "LYS",
+          "LYS",
+          "ASN",
+          "GLU",
+          "LEU",
+          "GLY",
+          "LEU",
+          "SER",
+          "TYR",
+          "GLU",
+          "SER",
+          "VAL",
+          "ALA",
+          "ASP",
+          "LYS",
+          "MET",
+          "GLY",
+          "MET",
+          "GLY",
+          "GLN",
+          "SER",
+          "ALA",
+          "VAL",
+          "ALA",
+          "ALA",
+          "LEU",
+          "PHE",
+          "ASN",
+          "GLY",
+          "ILE",
+          "ASN",
+          "ALA",
+          "LEU",
+          "ASN",
+          "ALA",
+          "TYR",
+          "ASN",
+          "ALA",
+          "ALA",
+          "LEU",
+          "LEU",
+          "ALA",
+          "LYS",
+          "ILE",
+          "LEU",
+          "LYS",
+          "VAL",
+          "SER",
+          "VAL",
+          "GLU",
+          "GLU",
+          "PHE",
+          "SER",
+          "PRO",
+          "SER",
+          "ILE",
+          "ALA",
+          "ARG",
+          "GLU",
+          "ILE",
+          "TYR"
+        ]
+      },
+      "minimum_observed_filename_index": 0,
+      "maximum_observed_filename_index": 852387,
+      "probes": [
+        {
+          "first_filename_index": 0,
+          "last_filename_index": 7,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "4a2e1dcb48185721360d584c923d697705049d3a630829c74d4d68c7961641dc"
+        },
+        {
+          "first_filename_index": 213095,
+          "last_filename_index": 213102,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "01f6506c63529551dd5b308e3b67b13a960a23f51a93b5f2169a3ceac70bca58"
+        },
+        {
+          "first_filename_index": 426190,
+          "last_filename_index": 426197,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "3e359463fba32f0557a238a9fdf08cff752ed0e6f986e2558ec60391d542d4d4"
+        },
+        {
+          "first_filename_index": 639285,
+          "last_filename_index": 639292,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "16845db48750c2a86a30b605b2186975f2d0f8e0f0a2ca7bea16b5f94391b349"
+        },
+        {
+          "first_filename_index": 852380,
+          "last_filename_index": 852387,
+          "complete_numbering": true,
+          "consistent_reference_atom_keys": true,
+          "missing_indices": [],
+          "atom_key_mismatch_indices": [],
+          "invalid_coordinate_indices": [],
+          "pdb_titles": [
+            "MDANALYSIS FRAME 0: Created by PDBWriter"
+          ],
+          "candidate_clock_metadata_fields": [],
+          "present_frames_sha256": "94ca5d25d2cc9d66e95bd19b56823d8e9e448b70dcbaaa005c6bc56b75948d3a"
+        }
+      ],
+      "physical_time_grid_ns": null,
+      "independent_parent_id": null,
+      "admissible_for_timed_windows": false
+    }
+  ],
+  "cln025_development": {
+    "status": "verified_shared_origin_development_reference",
+    "history_ns": 0.7,
+    "horizon_ns": 16.0,
+    "branches": [
+      {
+        "manifest": {
+          "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6501/manifest.json",
+          "sha256": "38a4ac80fca57f5a2108e9203e4fd77d1fc2a89be52aa1ab249eefabdfb88741"
+        },
+        "sources": {
+          "input.pdb": {
+            "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6501/input.pdb",
+            "sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f"
+          },
+          "topology.pdb": {
+            "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6501/topology.pdb",
+            "sha256": "0a2dba9a23233df5a4fd0e18fc632f378d75fd45a7a883155deceb98e1e8514f"
+          },
+          "trajectory.xtc": {
+            "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6501/trajectory.xtc",
+            "sha256": "c0d7800988ce3173e22c6b8fe01eb1613a6f2470015f4559a3be3d9b06423fb9"
+          },
+          "times_ns.npy": {
+            "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6501/times_ns.npy",
+            "sha256": "88e8ad5df26b44cca1dff2d215dcb53aecdf810d4f8cc845f5acd4e98f3b80b5"
+          }
+        },
+        "clock": {
+          "frames": 2001,
+          "first_time_ns": 0.0,
+          "last_time_ns": 20.0,
+          "native_dt_ns": 0.01
+        },
+        "protein_atoms": 166,
+        "temperature_k": 300,
+        "common_origin_sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f",
+        "velocity_seed": 6504,
+        "environment_id": "openmm-fixed-solute-nvt-v1:d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f:6501",
+        "complete_window_at_frozen_origin": true,
+        "events": {
+          "hairpin_folding": {
+            "definition": {
+              "path": "/liuyutian/Aevum/systems/cln025_apo_5awl_A_v1/events/hairpin_folding.yaml",
+              "sha256": "d359714ac3acf3b0ddd9f10f038d93c5cc1727c9c87679bec85516504e3cd3af"
+            },
+            "state_counts": {
+              "B": 1891,
+              "I": 110
+            },
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "hairpin_unfolding": {
+            "definition": {
+              "path": "/liuyutian/Aevum/systems/cln025_apo_5awl_A_v1/events/hairpin_unfolding.yaml",
+              "sha256": "08c1053f9d793a68677614c64efb2559088e726c65c71349561b80836a108e08"
+            },
+            "state_counts": {
+              "A": 1891,
+              "I": 110
+            },
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          }
+        }
+      },
+      {
+        "manifest": {
+          "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6502/manifest.json",
+          "sha256": "05efa93a95b8306d04f0963a6b7005ee003963a822d9e2b97dd8b48f809fac4f"
+        },
+        "sources": {
+          "input.pdb": {
+            "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6502/input.pdb",
+            "sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f"
+          },
+          "topology.pdb": {
+            "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6502/topology.pdb",
+            "sha256": "02f40d599cf9889c5e25fbe6025e1491c150c2f244952f1d446e54ebe6e1bf12"
+          },
+          "trajectory.xtc": {
+            "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6502/trajectory.xtc",
+            "sha256": "2ce5458508d2733f9aa90967eb3fe8cf3efc676770121df47b1d928b02957f3f"
+          },
+          "times_ns.npy": {
+            "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6502/times_ns.npy",
+            "sha256": "88e8ad5df26b44cca1dff2d215dcb53aecdf810d4f8cc845f5acd4e98f3b80b5"
+          }
+        },
+        "clock": {
+          "frames": 2001,
+          "first_time_ns": 0.0,
+          "last_time_ns": 20.0,
+          "native_dt_ns": 0.01
+        },
+        "protein_atoms": 166,
+        "temperature_k": 300,
+        "common_origin_sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f",
+        "velocity_seed": 6505,
+        "environment_id": "openmm-fixed-solute-nvt-v1:d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f:6502",
+        "complete_window_at_frozen_origin": true,
+        "events": {
+          "hairpin_folding": {
+            "definition": {
+              "path": "/liuyutian/Aevum/systems/cln025_apo_5awl_A_v1/events/hairpin_folding.yaml",
+              "sha256": "d359714ac3acf3b0ddd9f10f038d93c5cc1727c9c87679bec85516504e3cd3af"
+            },
+            "state_counts": {
+              "B": 1999,
+              "I": 2
+            },
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "hairpin_unfolding": {
+            "definition": {
+              "path": "/liuyutian/Aevum/systems/cln025_apo_5awl_A_v1/events/hairpin_unfolding.yaml",
+              "sha256": "08c1053f9d793a68677614c64efb2559088e726c65c71349561b80836a108e08"
+            },
+            "state_counts": {
+              "A": 1999,
+              "I": 2
+            },
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          }
+        }
+      }
+    ],
+    "distinct_input_origins": 1,
+    "distinct_velocity_seeds": 2,
+    "complete_windows": 2,
+    "event_totals": {
+      "hairpin_folding": {
+        "eligible_at_frozen_origin": 0,
+        "observed_hits": 0
+      },
+      "hairpin_unfolding": {
+        "eligible_at_frozen_origin": 2,
+        "observed_hits": 0
+      }
+    },
+    "comparison_role": "same sequence, separate local simulation, shared initial structure",
+    "admissible_for_independent_fastfolding_evaluation": false
+  },
+  "elapsed_s": 79.75794430822134
+}
