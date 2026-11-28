@@ -1,0 +1,77 @@
+{
+  "bootstrap_seed": 20261202,
+  "climatology_fit": "eligible training windows per temperature and static class",
+  "code_commit": "ed0a5c19a9e9e90f356eb4dec97296edbe87c0b5",
+  "compact_memory": {
+    "comparison": "same W, split, projection and complete train origins as VAR controls",
+    "half_life_ns": 1.0,
+    "leads": [
+      1,
+      2,
+      4,
+      8,
+      12,
+      16
+    ],
+    "maxiter": 70,
+    "objective": "Gaussian marginal CRPS in the count-logit space on free paths",
+    "observed_frames": 3,
+    "persistent_scalars": 2
+  },
+  "direct_fit": "eligible training windows only, per temperature; history, static class and log region length",
+  "direct_hgb": {
+    "early_stopping": false,
+    "l2_regularization": 1.0,
+    "learning_rate": 0.07,
+    "max_iter": 128,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 20,
+    "random_state": 20261204
+  },
+  "dynamic_fit": "all complete frozen train origins, Gaussian VAR by temperature and static DSSP class",
+  "dynamic_value": "half-count logit of lost residue count, decoded to the nearest legal count",
+  "history_frames": 3,
+  "history_ns": 2,
+  "horizon_frames": 16,
+  "horizon_ns": 16,
+  "lags": [
+    1,
+    3
+  ],
+  "metric": "registered onset probability Brier with a >=0.25 three-frame dwell",
+  "parents": {
+    "results/benchmark/mdcath_t07_controls_v1.config.json": "056b2b9a7f32f4a29d0a2a70b1cb8073ff026ba8564b6edfd409a1bd4f87c9cf",
+    "results/benchmark/mdcath_t07_controls_v1.raw.json.gz": "5987435afe9d5e1ed38492ab69fc78e460bfd66ba3a9cbf03664318ef3344469",
+    "results/benchmark/mdcath_t07_controls_v1.summary.json": "aada371686ee63077f100941b45391e721cc1443292273c8e794542a98363d34",
+    "results/benchmark/mdcath_t07_coverage_v2_config.json": "088e1a2f3b75d8f8e1612cfe0afcf7a3bcd1c563fb98312f1278a32e80407a62",
+    "results/benchmark/mdcath_t07_coverage_v2_raw.json": "770c02eacb7a38184b23d957e89a4e1e050419c8f5d698838ddb244269a2fef5"
+  },
+  "ridge": 0.0001,
+  "samples_per_seed": 32,
+  "schema": "prism-mdcath-t07-compact-v1",
+  "scope": "frozen T07 unseen development domains; no independent-replica or confirmation evaluation",
+  "seeds": [
+    20261128,
+    20261129,
+    20261130
+  ],
+  "source_sha256": {
+    "prism/data.py": "f17affa26acfe79ae68a7f66c790d7cd83b0f9f283ad918d90dac0da51441faa",
+    "prism/instability_data.py": "68e5b038ed090c84c02b37a55d6731e19aef2292c94c8767621e37a5b474ad5d",
+    "prism/memory.py": "f3408a09eaaadb3613712de8cba3deb688d22afdc3087ffce0949d35c3f874ef",
+    "prism/v2/dynamics.py": "397711356e94592062f481b2565300feeaf418eb62a1c52d11fd6c9dfd26d46a",
+    "prism/v2/multistep_memory.py": "4eeb41d9be6927a7e4e6dc72f41df88a2a496cce8769fbee5ea5e5eb1935318d",
+    "prism/v2/streaming_memory.py": "953e28596449b88440ecd5f086bf0cd4dd92be0c11b1751e6fbab759b545be09",
+    "scripts/v2_benchmark_atlas_controls.py": "a4edd82394dd33489793b569fa62d089531b2d7f00fd4accc2f89cfceba59fbb",
+    "scripts/v2_benchmark_mdcath_t07.py": "aa5acc4dfdf8312fc5d20f10759eaae842f838514d1b54f2d740573b17ee37ab",
+    "scripts/v2_benchmark_mdcath_t07_controls.py": "717847729933ab02e86943df63741f29f86c5e27e42460c7f93d695d50e71df6",
+    "scripts/v2_benchmark_task_coverage.py": "e990382f3e54f1c873854803f335972b7d53a6e8aac6ccc84a7aa47625a109c7"
+  },
+  "stride_ns": 1.0,
+  "temperatures": [
+    320,
+    413,
+    450
+  ],
+  "workers": 2
+}

@@ -1,0 +1,41 @@
+{
+  "input_sha256": {
+    "config": "d6174b53f9f04950f23a9ff58be083538eae96d97bda4ab80746187e0c918c81",
+    "direct": "9302d2fbad0af04debee6ff55d36216fa58326d93caf797a65884e0ea199582c",
+    "fit": "f3c77781081af9ea2fc26d60ad80f44f7c15236edffe76ac8de20a7247f6f7de",
+    "raw": "4518c0a7349db02e95df8e58e8657fb0d3d7e110f122e6692ab71717e2cc1206",
+    "summary": "eb920df27875cf34dcff9ed99c8d15077e965fe4de798e5ad97688f72ab1f108"
+  },
+  "max_delta_by_arm": {
+    "direct_hgb1": 0.0,
+    "direct_hgb3": 0.0,
+    "no_transition": 0.0,
+    "target_stream2": 0.0,
+    "target_stream2_refined": 0.0,
+    "target_var1": 0.0,
+    "target_var3": 0.0,
+    "train_climatology": 0.0
+  },
+  "probabilities_by_arm": {
+    "direct_hgb1": 244,
+    "direct_hgb3": 244,
+    "no_transition": 244,
+    "target_stream2": 732,
+    "target_stream2_refined": 732,
+    "target_var1": 732,
+    "target_var3": 732,
+    "train_climatology": 244
+  },
+  "scope": "restored checkpoints replay saved permitted regional prefixes only",
+  "timings_s": {
+    "infer_hgb1_s": 0.10578953102231026,
+    "infer_hgb3_s": 0.09078377112746239,
+    "innovations_s": 0.025308294221758842,
+    "prepare_inference_s": 0.010423997417092323,
+    "rollout_readout_stream2_refined_s": 0.10511478688567877,
+    "rollout_readout_stream2_s": 0.10772532504051924,
+    "rollout_readout_var1_s": 0.09001776855438948,
+    "rollout_readout_var3_s": 0.09266929514706135
+  },
+  "windows": 244
+}

@@ -17,3 +17,21 @@
 ```bash
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m scripts.v2_benchmark_mdcath_t07_controls --out results/benchmark/mdcath_t07_controls_v1_repeat
 ```
+
+## 两标量流式记忆复验
+
+在同一批 244 个开发窗和同一组逐窗随机流上，与显式三帧 VAR 比较两标量流式推进。两种模型都可读三帧初态。流式推进持续维护当前变量与 1 ns 半衰期的历史摘要。先按原完整训练起点拟合一步转移，再在 1、2、4、8、12、16 ns 的自由路径边际上拟合计数 logit 的高斯 CRPS。按温度和静态区域类别分别拟合的六个模型都收敛，谱半径介于 0.981 和 0.993。既有六个对照的逐窗概率全部与归档一致。[冻结配置](../results/benchmark/mdcath_t07_compact_memory_v1.config.json) · [拟合记录](../results/benchmark/mdcath_t07_compact_memory_v1.fit.json)
+
+| 温度 | 三帧 VAR | 两标量一步拟合 | 两标量多步拟合 | 多步减三帧 VAR 的配对差值与 95% 区间 |
+| --- | ---: | ---: | ---: | --- |
+| 320 K | 0.12275 | 0.12448 | 0.11899 | −0.00376 [−0.01990, 0.01385] |
+| 413 K | 0.19885 | 0.19557 | 0.20215 | +0.00330 [−0.04605, 0.06510] |
+| 450 K | 0.24675 | 0.23536 | 0.20354 | −0.04322 [−0.08798, −0.00186] |
+
+450 K 的多步流式模型优于该轨道的三帧 VAR，和三帧 HGB、一步流式模型的配对区间均跨零。450 K 只有 15 个可评分开发簇和 28 个事件。三温度比较保留为开发证据，等待更多独立事件与 replica 验证。[配对统计](../results/benchmark/mdcath_t07_compact_memory_v1.summary.json)
+
+整轮用时 **46.45 s**。六个多步训练合计 **0.51 s**，三帧 VAR 和两标量多步的生成加读出分别用 **0.64 s、0.78 s**。恢复检查点并从合法前缀重放 **3,904 个概率输出**，与归档精确一致。[逐窗结果](../results/benchmark/mdcath_t07_compact_memory_v1.raw.json.gz) · [重放记录](../results/benchmark/mdcath_t07_compact_memory_v1.replay.json)
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m scripts.v2_benchmark_mdcath_t07_controls --compact-memory --out results/benchmark/mdcath_t07_compact_memory_v1_repeat
+```

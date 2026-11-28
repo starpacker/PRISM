@@ -8,7 +8,7 @@
 
 当前可用 ATLAS T02/T04 启动模型迭代，保留已重放的 ATLAS/mdCATH T01/T11 做迁移检查。mdCATH T07 已具备冻结开发覆盖及同窗历史与直接事件对照，按温度做记忆验证。FastFolding 先保留时钟已核验的距离开发窗和折叠事件覆盖记录。见 [测评开发版](../../../reports/BENCHMARK_V1.md)。
 
-近期的模型交付是固定映射的动力学对照。已有两标量 T04 多步流式记忆，并有同窗 21 帧 VAR 和直接事件 HGB。状态依赖噪声在两条开发轨道仅小幅改善点估计。下一轮固定观察、预测时距和主评分，比较小型非线性漂移，以及 mdCATH T07 的显式历史与紧凑记忆，再用固定物理模板测额外变量的价值。收益学习和更大的候选库按候选上限及匹配对照表现排期。见 [接触记忆](../../../reports/CONTACT_MEMORY_V1.md)、[接触噪声消融](../../../reports/CONTACT_NOISE_V1.md) 和 [Projector 复测](../../../reports/CONTEXT_PROJECTOR_V2_REFINED.md)。
+近期的模型交付是固定映射的动力学对照。已有两标量 T04 多步流式记忆，并有同窗 21 帧 VAR 和直接事件 HGB。状态依赖噪声在两条开发轨道仅小幅改善点估计。mdCATH T07 的两标量多步模型在 450 K 开发轨道改善了三帧 VAR，覆盖仍需扩展。下一轮比较 T04 小型非线性漂移，并在独立 replica 上复验 T07 紧凑记忆，然后用固定物理模板测额外变量的价值。收益学习和更大的候选库按候选上限及匹配对照表现排期。见 [接触噪声消融](../../../reports/CONTACT_NOISE_V1.md)、[T07 紧凑记忆复验](../../../reports/MDCATH_T07_CONTROLS_V1.md#两标量流式记忆复验) 和 [Projector 复测](../../../reports/CONTEXT_PROJECTOR_V2_REFINED.md)。
 
 ## 与现有实现的关系
 
