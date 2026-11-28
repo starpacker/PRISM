@@ -21,6 +21,8 @@
 
 沿用原 30 个训练蛋白的静态任务，新登记独立 R3。30 条轨迹通过时钟、序列和来源核验，每个 R3 文件与对应的 R1、R2 文件分离。T02 共 **1,680 个合格窗**，T04 共 **1,323 个风险窗、664 个阳性窗及 368 个按轨迹起点去重的正窗**。形成和断裂都通过原覆盖门槛。读取 R3 前已锁定同一 Projector 检查点及 T04 正确任务对错配任务的主比较。[R3 注册](../results/benchmark/projector_atlas_r3_v1.config.json) · [R3 逐窗覆盖](../results/benchmark/projector_atlas_r3_v1.coverage.json) · [独立 R3 评分](ATLAS_PROJECTOR_R3_V1.md)
 
+用系统、replica 与起始帧连接冻结任务后，T02 和 T04 的共享起点在训练 R1、未见蛋白、独立 R2、独立 R3 分别为 **417、714、420、419** 个。同一物理时钟下，已有 T11 回转半径首达还在未见蛋白的 **40 个序列簇、496 个起点**上与这两类任务共用前缀。历史 T01 同样有未见蛋白 42 个、独立 R2 84 个共享起点。T01/T11 的连接逐条核对 XTC 文件名、文件大小和修改时间。各任务保留自己的标签和主分数。共享起点适用于设计同前缀任务交换，联合训练和交换预测尚待运行。[原 T01/T11 协议](../results/benchmark/replay_v1.config.json) · [原逐窗重放](../results/benchmark/replay_v1.json) · [T02/T04 覆盖](../results/benchmark/task_coverage_atlas_t02_t04_v2_raw.json)
+
 mdCATH **T07 区域二级结构持续失稳**沿用原子级分支的冻结事件定义和 2 ns 观察、16 ns 预测。修正 HDF5 可变长 ASCII DSSP 解码后，624 条轨迹完成只读覆盖审计，抽查与既有实现的 432 个标签完全一致。训练组有 **21,596 个合格窗和 2,353 个去重事件**。未见蛋白开发组在 320、413、450 K 分别有 **12、20、28** 个去重事件，各温度保持开发证据状态。首次读取失败和修复后的结果均保留。[冻结定义](../results/benchmark/mdcath_t07_coverage_v2_config.json) · [覆盖结果](../results/benchmark/mdcath_t07_coverage_v2_raw.json)
 
 T07 的 **244 个未见蛋白风险窗**已运行同窗对照。三帧目标历史的生成 VAR 在三个温度都改善末帧 VAR。轨道还提供同源合法目标历史的直接 HGB，以及按温度和静态区域类别拟合的训练发生率。[T07 同窗开发对照](MDCATH_T07_CONTROLS_V1.md)
