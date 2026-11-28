@@ -1,0 +1,100 @@
+{
+  "native_traces": "f6fa31d32f9a8dc0fdb20acd7f390bbc9c59d3a281a416a5506717bb1f24c713",
+  "predictions": "203b9b78f81bd2f487ed088bfc505ff4643f9c27bca755f04228d11807052c9d",
+  "primary_score": "d8ce7aaea5ee466cb289915843bb9d2c6f6cd73fd0176370e08794f6ce9ebfe9",
+  "raw": "ae1ac921b64c0aab35f030136c3df2efbfba966fc5e0c2dfa03e0dc656632ee2",
+  "result": {
+    "boundary/native": {
+      "generated": {
+        "complement_contact_fraction": 0.8952862594743695,
+        "mean_abs_concentration_step": 0.01401084938433952,
+        "mean_concentration_step_times_target_step": 0.00030819560395028636,
+        "rms_within_path_concentration_sd": 0.021179882926769415,
+        "subgroup_boundary_fraction": 0.013326636904761904,
+        "subgroup_contact_fraction": 0.6302898084581298
+      },
+      "native": {
+        "complement_contact_fraction": 0.8978562538063106,
+        "mean_abs_concentration_step": 0.013069287144492904,
+        "mean_concentration_step_times_target_step": 0.00029035461541427606,
+        "rms_within_path_concentration_sd": 0.012944061461529738,
+        "subgroup_boundary_fraction": 0.011160714285714284,
+        "subgroup_contact_fraction": 0.6209600766828886
+      }
+    },
+    "boundary/swap": {
+      "generated": {
+        "complement_contact_fraction": 0.8273971872057189,
+        "mean_abs_concentration_step": 0.009944323598029844,
+        "mean_concentration_step_times_target_step": 1.6017262957819023e-06,
+        "rms_within_path_concentration_sd": 0.016580107469535452,
+        "subgroup_boundary_fraction": 0.10770808531746029,
+        "subgroup_contact_fraction": 0.8419498260319164
+      },
+      "native": {
+        "complement_contact_fraction": 0.8247421209604586,
+        "mean_abs_concentration_step": 0.009103481598800162,
+        "mean_concentration_step_times_target_step": 8.037058960695814e-06,
+        "rms_within_path_concentration_sd": 0.009405053699774004,
+        "subgroup_boundary_fraction": 0.10418452380952382,
+        "subgroup_contact_fraction": 0.8460256913469367
+      }
+    },
+    "hub/native": {
+      "generated": {
+        "complement_contact_fraction": 0.8293592915710994,
+        "mean_abs_concentration_step": 0.01062649096132987,
+        "mean_concentration_step_times_target_step": 7.844043736031152e-06,
+        "rms_within_path_concentration_sd": 0.02032321224996871,
+        "subgroup_boundary_fraction": 0.12860763888888893,
+        "subgroup_contact_fraction": 0.8360920829834487
+      },
+      "native": {
+        "complement_contact_fraction": 0.8241757468242646,
+        "mean_abs_concentration_step": 0.010027164813185932,
+        "mean_concentration_step_times_target_step": 1.9371725698068767e-05,
+        "rms_within_path_concentration_sd": 0.010519237742108315,
+        "subgroup_boundary_fraction": 0.11095833333333334,
+        "subgroup_contact_fraction": 0.8475708805615919
+      }
+    },
+    "hub/swap": {
+      "generated": {
+        "complement_contact_fraction": 0.8345393262838152,
+        "mean_abs_concentration_step": 0.010248640992223317,
+        "mean_concentration_step_times_target_step": 1.932523837634931e-06,
+        "rms_within_path_concentration_sd": 0.01694982189675592,
+        "subgroup_boundary_fraction": 0.07043849206349208,
+        "subgroup_contact_fraction": 0.82012748481397
+      },
+      "native": {
+        "complement_contact_fraction": 0.8328847096051565,
+        "mean_abs_concentration_step": 0.009431610554790066,
+        "mean_concentration_step_times_target_step": 7.574199330674408e-06,
+        "rms_within_path_concentration_sd": 0.009664054337969826,
+        "subgroup_boundary_fraction": 0.060369047619047614,
+        "subgroup_contact_fraction": 0.8213024720700347
+      }
+    },
+    "no_feedback": {
+      "generated": {
+        "complement_contact_fraction": 0.895821026054937,
+        "mean_abs_concentration_step": 0.014010522188736978,
+        "mean_concentration_step_times_target_step": 0.0003025987813231749,
+        "rms_within_path_concentration_sd": 0.021005278171618236,
+        "subgroup_boundary_fraction": 0.015321924603174601,
+        "subgroup_contact_fraction": 0.6314046023600516
+      },
+      "native": {
+        "complement_contact_fraction": 0.8978562538063106,
+        "mean_abs_concentration_step": 0.013069287144492904,
+        "mean_concentration_step_times_target_step": 0.00029035461541427606,
+        "rms_within_path_concentration_sd": 0.012944061461529738,
+        "subgroup_boundary_fraction": 0.011160714285714284,
+        "subgroup_contact_fraction": 0.6209600766828886
+      }
+    }
+  },
+  "scope": "Retrospective native physical-path diagnostic after primary scoring. No fitted state or selection changes.",
+  "windows": 3360
+}
