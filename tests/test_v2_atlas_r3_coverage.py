@@ -1,4 +1,5 @@
 from pathlib import Path
+import json
 
 import pytest
 
@@ -36,3 +37,15 @@ def test_r3_cannot_alias_either_replica_or_touch_a_historical_test_cluster(tmp_p
     path.hardlink_to(tmp_path / old[1]["xtc"])
     with pytest.raises(ValueError, match="aliases"):
         third_replicas(tmp_path, old, historical_tests=set())
+
+
+def test_r3_evaluation_rejects_a_different_model_after_the_registry_is_frozen(tmp_path):
+    from scripts.v2_benchmark_atlas_r3_scores import load_registry
+
+    registry = tmp_path / "registry"
+    registry.with_suffix(".config.json").write_text(json.dumps({
+        "schema": "prism-atlas-r3-projector-v1", "model_checkpoint": {"model": "original"},
+    }))
+
+    with pytest.raises(ValueError, match="frozen checkpoint"):
+        load_registry(registry, {"model": "changed"})
