@@ -1,0 +1,100 @@
+{
+  "checkpoint_sha256": "bc90c66e7539f52c9d0514aeddd96c552061150a1eef3b10c120bc3aaff08015",
+  "code_commit": "fda801d84077f453c15a9d415fde37b49178b848",
+  "code_sha256": "c3ec983df1c7d455f691a1cdc812f99dca6205bd254a03462be1b759f768cae2",
+  "draw_count": 2,
+  "history_frames": 1,
+  "jobs": [
+    {
+      "draw": 0,
+      "full_path": "results/benchmark/mdgen_native_atlas_250f_v1/7ead_A_0020_s0.full.npz",
+      "index": 0,
+      "origin": 20,
+      "parent_draw_sha256": "b76704cfbad7837934a1c553442e4f3ac83c6a883ce761d40649af6a09210137",
+      "path": "results/benchmark/mdgen_native_atlas_250f_v1/7ead_A_0020_s0.npz",
+      "seed": 1414127136,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "full_path": "results/benchmark/mdgen_native_atlas_250f_v1/6jpt_A_0020_s0.full.npz",
+      "index": 0,
+      "origin": 20,
+      "parent_draw_sha256": "4e08d5e540c791b7115ce38b94b017e064c81f0762b4a0d44e0dda33c5ec77b3",
+      "path": "results/benchmark/mdgen_native_atlas_250f_v1/6jpt_A_0020_s0.npz",
+      "seed": 4131013968,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 1,
+      "full_path": "results/benchmark/mdgen_native_atlas_250f_v1/7ead_A_0020_s1.full.npz",
+      "index": 0,
+      "origin": 20,
+      "parent_draw_sha256": "e262e99162372f79367c091e3366709d1ea794b48a15411cf7892ed15595b52b",
+      "path": "results/benchmark/mdgen_native_atlas_250f_v1/7ead_A_0020_s1.npz",
+      "seed": 3047278802,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 1,
+      "full_path": "results/benchmark/mdgen_native_atlas_250f_v1/6jpt_A_0020_s1.full.npz",
+      "index": 0,
+      "origin": 20,
+      "parent_draw_sha256": "4a1baaf3a9297139b612a9245fed6f4eea0d8380deaf357172a91e6131e19c68",
+      "path": "results/benchmark/mdgen_native_atlas_250f_v1/6jpt_A_0020_s1.npz",
+      "seed": 3943932086,
+      "system": "6jpt_A"
+    }
+  ],
+  "local_compatibility": {
+    "mdgen/tensor_utils.py": {
+      "edit": "return data[ranges] becomes return data[tuple(ranges)]",
+      "reason": "local PyTorch multidimensional indexing",
+      "upstream_sha256": "faafc6f9eb8d4c619c7bbe073db6b397da18384ac859f33ac06007784248b9f5"
+    }
+  },
+  "native_dt_ns": 0.4,
+  "native_helper_sha256": "9129a8a5b78bf420c5c065d6afd9aa1f4e60290d25bd14d975209800960f21c4",
+  "parents": {
+    "results/benchmark/mdgen_native_atlas_v1/cli_replay.json": "d55b4793b08ad7521a32e63a6d0e39831d4ef6aa1e1e36ba874d78332a322a3d",
+    "results/benchmark/mdgen_native_atlas_v1/config.json": "8874420d4382b75d15e529a2b832ecf3a9e1135d1d2b4378b5f35f0ca638690f",
+    "results/benchmark/mdgen_native_atlas_v1/summary.json": "f57e5555b6fc9bf1e388f6355717299556dbe7b55bf6a9c22baa1ec87d39a355"
+  },
+  "representation": "Full native float32 Atom14 positions in nm; exact 13-frame prefix also stored",
+  "schema": "prism-mdgen-atlas-native-training-length-sensitivity-v1",
+  "score_frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "scored_horizon_ns": 4.8,
+  "segment_frames": 250,
+  "segment_horizon_ns": 99.6,
+  "selection": "first frozen origin per screened validation protein",
+  "source": "/liuyutian/Aevum/.venv/mdgen/mdgen_source_81482a4",
+  "stored_frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "upstream_commit": "81482a403b91c5a8437046da1d8d321ba97089cc"
+}
