@@ -2,9 +2,11 @@
 
 **当前研发重心是固定表示下的动力学和记忆。** ATLAS 已具备连续距离、主链扭转、侧链换态、接触和回转半径首达五类开发任务。mdCATH 有跨温度的独立未见蛋白轨，FastFolding 有三个蛋白的连续距离迁移轨。三者足以支撑首轮模型训练与比较。自动分配空间变量与时间记忆能否跨任务普遍胜过强固定方法，仍是开放的研究问题。阶段安排与验收见 [v2 长期路线](docs/superpowers/plans/2026-11-28-prism-v2-roadmap.md)。
 
-ATLAS 侧链 χ1 任务在 111 条开发轨迹上得到 2,961 个合格窗和 1,033 个事件。驻留记忆在三轨都改善无记忆圆周模型，未见蛋白和 R2 的 21 帧 VAR 仍更强。在另一项等持续状态预算的开发对照中，未见蛋白 T04 选择时间记忆比固定的空间辅助变量改善 Brier 0.02039。扩大排序器的训练窗后，选中辅助原子的频率显著变化，同窗预测收益仍未稳定。两个独立的小规模单帧队列中，默认长度 MDGen 在三项连续量的宏平均上均领先单帧 PRISM。[侧链任务](reports/ATLAS_T03_ROTAMER_V1.md) · [等预算实验](reports/ATLAS_EQUAL_SPACE_TIME_V1.md) · [排序器扩样](reports/ATLAS_ALL_R1_UTILITY_V1.md) · [外部模型比较](reports/ATLAS_NATIVE_MDGEN_COMPARISON_V2.md)
+**当前训练结果。** 四任务共享推进器在 30 个 ATLAS R1 簇完成三种子训练。未见蛋白的主链扭转和全局扩张接近强固定对照，接触与侧链换态仍落后于专项模型。侧链换态的注册任务已有 111 条开发轨、2,961 个风险窗、1,033 个事件。把 χ1 专用 EMA 恢复后，未见首达 Brier 从共享模型的 0.18720 回到 0.13453，另加首达训练为 0.13395。专用配方的收益有伴随代价：优化换盆概率会损失部分连续角路径精度。嵌套 30、60、120 簇的实验也表明，增加训练蛋白的收益因任务而异。[四任务共享训练](reports/ATLAS_NEURAL_MEMORY_FOUR_TASK_V1.md) · [χ1 动力学与损失](reports/ATLAS_CHI1_COUPLED_PASSAGE_V1.md) · [注册任务重放](reports/ATLAS_T03_TASKSPEC_V1.md) · [训练规模](reports/ATLAS_CLUSTER_SCALING_V1.md)
 
-**新完成的三项检验。** 侧链换态的任务语法已通过六臂全量归档重放。在相同 χ1 上只换辅助原子，使用正确距离在独立 R2、R3 降低首达 Brier，未见蛋白的区间跨零，纯目标指数记忆在未见组的点估计最低。相同 21 帧历史现在可由正常入口输出 1、2 或 21 帧以初始化动力学。嵌套 30、60、120 个 R1 蛋白后，固定每簇暴露的 VAR21 改善未见 T02、加重 T11 误差，T04 区间跨零。[侧链任务 DSL](reports/ATLAS_T03_TASKSPEC_V1.md) · [真实变量干预](reports/ATLAS_T03_CONTEXT_V1.md) · [短历史部署](reports/ATLAS_OBSERVATION_RETENTION_V1.md) · [训练规模曲线](reports/ATLAS_CLUSTER_SCALING_V1.md)
+**选择与闭合。** 在同一个 2 ns 观察前缀下，Projector 能改变保留历史以及具名原子。把 χ1 辅助距离换成另一位点的距离后，已知蛋白的独立 R2/R3 换态分数会变差，未见组的差值区间跨零。独立均值探针也显示，同位点距离在未见蛋白上未带来稳定改善。三任务联合选择和经过训练折校准的分步选择在 2,886 个窗中有 2,816 次给出相同动作，三个未见任务的纯目标长历史都更强。在同一固定候选库上允许第二个辅助变量后，R3 接触有收益，未见回转半径的结果恶化。后续优先检验模型能否从任务与已选变量提出有增量价值的新原子支持。[侧链空间干预](reports/ATLAS_T03_CONTEXT_V1.md) · [闭合诊断](reports/ATLAS_T03_CLOSURE_V1.md) · [W/H 实测](reports/ATLAS_JOINT_RETENTION_V1.md) · [两步 ADD 与 STOP](reports/ATLAS_SECOND_ADD_V1.md)
+
+**跨来源与确认。** 冻结的 ATLAS 模型在 FastFolding 三个蛋白上的距离 CRPS 为 0.11225 nm，强波动基线为 0.11351 nm。mdCATH 320 K 的 T01/T11 同观察三帧下，均未建立对短历史强对照的优势。ATLAS 新登记的 128 个来源成分与 mdCATH 预留的 120 个簇分别封存；ATLAS 目前只有静态任务与样本身份，确认轨迹尚未打开。强基线、带版本的部署模型及统计规则锁定后再计最终分数。[FastFolding 迁移](reports/FASTFOLDING_NEURAL_DISTANCE_V1.md) · [mdCATH 迁移](reports/MDCATH_NEURAL_PHYSICAL_TRANSFER_V1.md) · [ATLAS 确认名册](reports/ATLAS_CONFIRMATION_ROSTER_V1.md)
 
 M0–M3 第一阶段先导及证据核验完成。早期阶段判定和实验背景见 [综合研究报告](reports/M0_M3_SYNTHESIS.md)。
 
@@ -17,7 +19,7 @@ M0–M3 第一阶段先导及证据核验完成。早期阶段判定和实验背
 | [M2](reports/M2_report.md) | 12 个 ATLAS 蛋白、408 个候选配置、独立 replica 路径与交叉评测，VAMP-CG、SPIB、全原子及参考波动控制 |
 | [M3](reports/M3_report.md) | 共享随机动力学和预算选择器，四个冻结测试蛋白、1,440 行对照，observed-history 与 cold-start 部署 |
 
-技术运行与论文级证据边界见 [baseline 状态](reports/BASELINE_STATUS.md) 和 [流量记录](reports/DOWNLOAD_MANIFEST.md)。全量实验、原生 VAMP-CG 示例、外部 Cα 匹配比较及 mdCATH 跨域泛化保留在后续范围。作者 VAMP-CG 代码归档未确认下载大小，目前对应示例为 BLOCKED。
+技术运行与论文级证据边界见 [baseline 状态](reports/BASELINE_STATUS.md) 和 [流量记录](reports/DOWNLOAD_MANIFEST.md)。全量确认、原生 VAMP-CG 示例和更多外部模型的同条件比较仍待完成。作者 VAMP-CG 代码归档未确认下载大小，目前对应示例为 BLOCKED。
 
 ## 第二阶段诊断
 
