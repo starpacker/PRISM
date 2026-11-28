@@ -1,0 +1,108 @@
+{
+  "schema": "prism-fastfolding-cln025-native-development-v1",
+  "index_offset": 10000,
+  "first_time_ps": 200,
+  "step_ps": 200,
+  "raw_directory": "/liuyutian/folddata/FastFolding/CLN025-0-protein",
+  "clock_directory": "/liuyutian/folddata/preprocessed/preprocessedfold",
+  "clock_aliases": [
+    "chignolin",
+    "chignolin_340K_106ms"
+  ],
+  "alias_duplicate_evidence": [
+    {
+      "raw_index": 17200,
+      "alias_file_records": [
+        {
+          "path": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin/protein_frame27200_3440200ps.pkl",
+          "sha256": "82bc0eccead2fbaf7b72d3089e27492a0fa9bc907c0fb9a594f8a250edbde634"
+        },
+        {
+          "path": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin_340K_106ms/protein_frame27200_3440200ps.pkl",
+          "sha256": "82bc0eccead2fbaf7b72d3089e27492a0fa9bc907c0fb9a594f8a250edbde634"
+        }
+      ]
+    },
+    {
+      "raw_index": 309907,
+      "alias_file_records": [
+        {
+          "path": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin/protein_frame319907_61981600ps.pkl",
+          "sha256": "770898133ed4a00288919e994b53e13fde416dd6b3b05476f7adf98c39863d98"
+        },
+        {
+          "path": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin_340K_106ms/protein_frame319907_61981600ps.pkl",
+          "sha256": "770898133ed4a00288919e994b53e13fde416dd6b3b05476f7adf98c39863d98"
+        }
+      ]
+    }
+  ],
+  "raw_reference_pdb": {
+    "path": "/liuyutian/folddata/FastFolding/CLN025-0-protein/CLN025-0-protein_ref.pdb",
+    "sha256": "42e8603ad55aac6b2d29ea35062aab965c82d48e8418a26240d0b6c4bb01ef61"
+  },
+  "clock_source_lineage": "Local preprocessedfold/metadata.csv retains named source PDBs from /gpfs/share/home/2201111701/MujieLin/MDdata/DE_Shaw_protein_folding/chignolin. That filesystem is absent here. Verify every frame by coordinate linkage to local clock-labelled processed files. No extrapolation outside verified windows.",
+  "anchor_file_indices": [
+    17200,
+    170308,
+    381634,
+    428698
+  ],
+  "candidate_first_frames": [
+    17200,
+    75985,
+    134772,
+    193556,
+    252342,
+    311127,
+    369913,
+    428698
+  ],
+  "selection": "fixed, roughly evenly spaced between the outer geometry-matched anchors; no event labels used",
+  "max_ca_pair_distance_error_angstrom": 0.005,
+  "observation_ns": 2,
+  "forecast_ns": 16,
+  "legacy_observation_ns": 0.7,
+  "mother_group": "FastFolding/CLN025-0-protein",
+  "event_definitions": [
+    {
+      "path": "/liuyutian/Aevum/systems/cln025_apo_5awl_A_v1/events/hairpin_folding.yaml",
+      "sha256": "d359714ac3acf3b0ddd9f10f038d93c5cc1727c9c87679bec85516504e3cd3af"
+    },
+    {
+      "path": "/liuyutian/Aevum/systems/cln025_apo_5awl_A_v1/events/hairpin_unfolding.yaml",
+      "sha256": "08c1053f9d793a68677614c64efb2559088e726c65c71349561b80836a108e08"
+    }
+  ],
+  "source_code": [
+    {
+      "path": "/liuyutian/PRISM/scripts/v2_fastfolding_clock_link.py",
+      "sha256": "7f1053fb43f19b76284e6d17b3d32beeffc94691da3d28f5bf278b0f86b2b381"
+    },
+    {
+      "path": "/liuyutian/PRISM/prism/v2/fastfolding_clock_link.py",
+      "sha256": "faad568721ac9b63784535137e1772012fe3491899d867eebc0f63c1986c34fe"
+    },
+    {
+      "path": "/liuyutian/PRISM/prism/v2/fastfolding_audit.py",
+      "sha256": "20ccb37a81760ef717e5ee43942cbddd3c2be4ae30285d3fe6672966b9b1e721"
+    },
+    {
+      "path": "/liuyutian/PRISM/prism/gating.py",
+      "sha256": "be2bd3ab7b2aea9f42b9a565295f96549dec46ea2d3caf30a7bfd6e9d32c64a7"
+    },
+    {
+      "path": "/liuyutian/PRISM/scripts/audit_phase5_event_windows.py",
+      "sha256": "201dd803ef9236875fc60a75b3984eaf26773f81c751cc5b4a566b4f43b159bd"
+    },
+    {
+      "path": "/liuyutian/Aevum/evaluations/when/extract.py",
+      "sha256": "a5c55f2cbc2372e094fb7eb17ef10838ec7805bcf16b03ae65df8341870ab6a7"
+    },
+    {
+      "path": "/liuyutian/Aevum/evaluations/when/geometry.py",
+      "sha256": "b81b2647e96f594ce2fddf2369b32e4e6881fbc502cd7c8aef2b0882bf63a2d7"
+    }
+  ],
+  "code_commit": "99bb6e37a2b39118f9dc3351607ebb1eaec8879f"
+}
