@@ -1,0 +1,321 @@
+{
+  "bytes": 681308,
+  "config_sha256": "33075ba25e1e0dc9db5c27e982419aade1ff5304f941d5ff345e090c01da0df5",
+  "costs": {
+    "T02/four_multi_20261231": {
+      "direct_feature_count": null,
+      "encoded_width": 2,
+      "kind": "physical_rollout",
+      "persistent_bytes": 32,
+      "persistent_generated_scalars": 4,
+      "retained_input_frames": 21
+    },
+    "T02/four_multi_20270101": {
+      "direct_feature_count": null,
+      "encoded_width": 2,
+      "kind": "physical_rollout",
+      "persistent_bytes": 32,
+      "persistent_generated_scalars": 4,
+      "retained_input_frames": 21
+    },
+    "T02/four_multi_20270102": {
+      "direct_feature_count": null,
+      "encoded_width": 2,
+      "kind": "physical_rollout",
+      "persistent_bytes": 32,
+      "persistent_generated_scalars": 4,
+      "retained_input_frames": 21
+    },
+    "T02/same_h_var": {
+      "direct_feature_count": null,
+      "encoded_width": 2,
+      "kind": "physical_rollout",
+      "persistent_bytes": 48,
+      "persistent_generated_scalars": 6,
+      "retained_input_frames": 3
+    },
+    "T02/var21": {
+      "direct_feature_count": null,
+      "encoded_width": 2,
+      "kind": "physical_rollout",
+      "persistent_bytes": 336,
+      "persistent_generated_scalars": 42,
+      "retained_input_frames": 21
+    },
+    "T03/direct_hgb": {
+      "direct_feature_count": 13,
+      "encoded_width": 2,
+      "kind": "direct",
+      "persistent_bytes": 0,
+      "persistent_generated_scalars": 0,
+      "retained_input_frames": 21
+    },
+    "T03/same_h_var": {
+      "direct_feature_count": null,
+      "encoded_width": 2,
+      "kind": "physical_rollout",
+      "persistent_bytes": 48,
+      "persistent_generated_scalars": 6,
+      "retained_input_frames": 3
+    },
+    "T03/target_ema": {
+      "direct_feature_count": null,
+      "encoded_width": 2,
+      "kind": "physical_rollout",
+      "persistent_bytes": 32,
+      "persistent_generated_scalars": 4,
+      "retained_input_frames": 21
+    },
+    "T03/var21": {
+      "direct_feature_count": null,
+      "encoded_width": 2,
+      "kind": "physical_rollout",
+      "persistent_bytes": 336,
+      "persistent_generated_scalars": 42,
+      "retained_input_frames": 21
+    },
+    "T04/direct_hgb": {
+      "direct_feature_count": 21,
+      "encoded_width": 1,
+      "kind": "direct",
+      "persistent_bytes": 0,
+      "persistent_generated_scalars": 0,
+      "retained_input_frames": 21
+    },
+    "T04/hgb_ema_rms3": {
+      "direct_feature_count": 3,
+      "encoded_width": 1,
+      "kind": "direct",
+      "persistent_bytes": 0,
+      "persistent_generated_scalars": 0,
+      "retained_input_frames": 21
+    },
+    "T04/rolling_target": {
+      "direct_feature_count": null,
+      "encoded_width": 1,
+      "kind": "physical_rollout",
+      "persistent_bytes": 24,
+      "persistent_generated_scalars": 3,
+      "retained_input_frames": 21
+    },
+    "T04/same_h_var": {
+      "direct_feature_count": null,
+      "encoded_width": 1,
+      "kind": "physical_rollout",
+      "persistent_bytes": 32,
+      "persistent_generated_scalars": 4,
+      "retained_input_frames": 4
+    },
+    "T04/var21": {
+      "direct_feature_count": null,
+      "encoded_width": 1,
+      "kind": "physical_rollout",
+      "persistent_bytes": 168,
+      "persistent_generated_scalars": 21,
+      "retained_input_frames": 21
+    },
+    "T11/hgb21_cdf": {
+      "direct_feature_count": 22,
+      "encoded_width": 1,
+      "kind": "direct",
+      "persistent_bytes": 0,
+      "persistent_generated_scalars": 0,
+      "retained_input_frames": 21
+    },
+    "T11/hgb3_cdf": {
+      "direct_feature_count": 4,
+      "encoded_width": 1,
+      "kind": "direct",
+      "persistent_bytes": 0,
+      "persistent_generated_scalars": 0,
+      "retained_input_frames": 21
+    },
+    "T11/linear_typed_noise": {
+      "direct_feature_count": null,
+      "encoded_width": 1,
+      "kind": "physical_rollout",
+      "persistent_bytes": 16,
+      "persistent_generated_scalars": 2,
+      "retained_input_frames": 21
+    },
+    "T11/rolling_target": {
+      "direct_feature_count": null,
+      "encoded_width": 1,
+      "kind": "physical_rollout",
+      "persistent_bytes": 16,
+      "persistent_generated_scalars": 2,
+      "retained_input_frames": 21
+    },
+    "T11/same_h_var": {
+      "direct_feature_count": null,
+      "encoded_width": 1,
+      "kind": "physical_rollout",
+      "persistent_bytes": 32,
+      "persistent_generated_scalars": 4,
+      "retained_input_frames": 4
+    },
+    "T11/var21": {
+      "direct_feature_count": null,
+      "encoded_width": 1,
+      "kind": "physical_rollout",
+      "persistent_bytes": 168,
+      "persistent_generated_scalars": 21,
+      "retained_input_frames": 21
+    }
+  },
+  "decays": {
+    "T04": 0.9330329915368074,
+    "T11": 0.9330329915368074
+  },
+  "extra_fit": {
+    "elapsed_s": 0.4334686230868101,
+    "inputs": 11760,
+    "sites": 60,
+    "var21_max_parameter_error": 0.0
+  },
+  "failures": [],
+  "first_passage": "T04 terminal probability; T03/T11 CDF from possible onset leads 1..49. Direct methods have zero rollout cache and positive observation, feature and prediction cost.",
+  "model_file": "models.joblib",
+  "model_sha256": "a95320101147c14e83deaa37ecfdc941a7f5f2a2bccbde344ae8e57ae0a392cb",
+  "neural_norms": {
+    "T02": {
+      "location": [
+        -0.3270936542021294,
+        0.14574729877584325
+      ],
+      "scale": [
+        0.6747648902177752,
+        0.6453369733787484
+      ]
+    },
+    "T03": {
+      "location": [
+        -0.3270936542021294,
+        0.14574729877584325
+      ],
+      "scale": [
+        0.6747648902177752,
+        0.6453369733787484
+      ]
+    },
+    "T04": {
+      "location": [
+        -0.18878928945539375
+      ],
+      "scale": [
+        0.17030316706877435
+      ]
+    },
+    "T11": {
+      "location": [
+        0.0008140918259373529
+      ],
+      "scale": [
+        0.11117425228959867
+      ]
+    }
+  },
+  "parents": {
+    "/liuyutian/PRISM/scripts/v2_package_strong_baselines.py": "864e9c2072b3a58838089b5d0e34f30189187027701ebe3fcf8cd6363de533a4",
+    "data/splits/global_canonical.json": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+    "prism/v2/dynamics.py": "397711356e94592062f481b2565300feeaf418eb62a1c52d11fd6c9dfd26d46a",
+    "prism/v2/neural_memory.py": "107fa0abddf35e914d33256f364a5fc2cbecd8e1c911900b0aabf0393973b9ff",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "prism/v2/query_projector.py": "1de9f753369163425cc367443304724cf44664a63d4d95de80f206a18f3ab67a",
+    "prism/v2/streaming_memory.py": "953e28596449b88440ecd5f086bf0cd4dd92be0c11b1751e6fbab759b545be09",
+    "prism/v2/strong_baselines.py": "d78bea89a4995bdd7505997117c8f1467f2d7011f2c4f8d7f26a25b59d489017",
+    "prism/v2/volatility_memory.py": "e25246e1f0da7df177416a9a2f46e75544d638472892fd211a30333961747089",
+    "results/benchmark/atlas_joint_retention_v1/fit.json": "032975f9e72bc4d0f4cce9a0e3971de53f94ceb48ab52d7240f7c0d054a728ce",
+    "results/benchmark/atlas_multitask_foldwise_t11_v1.fit.json": "0d2331b730542f7bd953cff758a448666f5a21d51d73d4c709953f40f71ec7a8",
+    "results/benchmark/atlas_multitask_protocol_v1.config.json": "3619e61bb95a17df8db2894439aa079685b8abf977f6c36741a59f4c8a603f20",
+    "results/benchmark/atlas_neural_memory_v1/config.json": "0975cbd0aa3a2e7d5cbb78dbe43dcd41fd725c8e0332e99f010a85b011729157",
+    "results/benchmark/atlas_neural_memory_v1/four_multi_20261231.pt": "20702779cfb3409322e1760142b2f72cea4fd9fa298612160ad2a44f765251c0",
+    "results/benchmark/atlas_neural_memory_v1/four_multi_20270101.pt": "5878dcd96398f53eeabd3fa98837c838b40ea933c4fb17c61547c1c850aaedac",
+    "results/benchmark/atlas_neural_memory_v1/four_multi_20270102.pt": "d7d253403ba9ac87cb23a4192afdd181ece9ebc3e2f23b5cd710aa73b48c2dab",
+    "results/benchmark/atlas_neural_memory_v1/seed_20261231.json": "253a29747fa8eb4a60014e2c2a9135082f836c0b58b9fa138b06f151d696ca9e",
+    "results/benchmark/atlas_neural_memory_v1/seed_20270101.json": "b60239fa9cb8ddf8900f0dab374488a870fb570e9dfb4e689d452445a4e69c4d",
+    "results/benchmark/atlas_neural_memory_v1/seed_20270102.json": "b5363515b279ee4580110d7ad598abec451ea47aa8941f1aed1f551c3938752b",
+    "results/benchmark/atlas_neural_memory_v1/training.json": "9ee7cdbbcf159c56caf277b04043fb1b8bb191720f377b98938cbf0b01f40b54",
+    "results/benchmark/atlas_relational_dynamics_v1/config.json": "7b3042970c50a5d7badad300bfd14e1de9be57bfeacabc2d1fa786316a50f051",
+    "results/benchmark/atlas_relational_dynamics_v1/training_sources.json": "14fce2e43e8648582111a80fc3a11fbc94210e966910aed4fd84a43d2b956205",
+    "results/benchmark/atlas_shared_noise_v1/fit.json": "7c232ab9d4f80c07f4d72a4eced6b3f0d43d1e690205e31bd6a3b7732fa8877f",
+    "results/benchmark/atlas_t03_context_v1/fit.joblib": "f7f93801be29f1ec838e8c22bc3fff342acef72678ba9c5d69886516a0f87c25",
+    "results/benchmark/atlas_t03_rotamer_v1/config.json": "d19def0b017c9719ddeabf902998a96dedd34af69b01490b5cb7b64e70522947",
+    "results/benchmark/atlas_t03_rotamer_v1/direct.joblib": "1ffc1b1374dbd2f494b074f7479afa3de7c75f727a23fef59a0b96ab32f0e270",
+    "results/benchmark/atlas_t03_rotamer_v1/fit.json": "10fdff3014b7887c7a008ccaadd9a6b5890493585bcb1c80d9d7eb8b48a9de0e",
+    "results/benchmark/atlas_t04_contact_memory_probe_v1.config.json": "4ccb4e524088f8c12d5d2747ea89ff3bff6bdc88d37a3c784b9c4924e28f18bf",
+    "results/benchmark/atlas_t04_contact_memory_probe_v1.fit.joblib": "4ef7903d1f9d2b287db69fdc9ab73e9660d2ae1d730f0c356e23a1f344c7846a",
+    "results/benchmark/atlas_t11_onset_memory_v1.direct.joblib": "80d473e93db4281380686b910aee3cc75f5f9633640a0630e7422553feb667f8",
+    "results/benchmark/atlas_t11_onset_memory_v1.fit.json": "3fd6655a5a229c0e1e2318ceb90ce15be0faabe521a4e18613612ef46c280eda"
+  },
+  "physical_normalization": "T02/T03 native sin/cos; T04 log nm; T11 log(Rg / original size threshold); per-model R1 centering/scales stored in transition. Direct HGB as originally trained.",
+  "schema": "prism-strong-baselines-atlas-v1",
+  "seconds": 0.706094584427774,
+  "software": {
+    "joblib": "1.6.0",
+    "numpy": "2.3.3",
+    "python": "3.13.5",
+    "sklearn": "1.9.1",
+    "torch": "2.8.0+cu129"
+  },
+  "train_clusters": [
+    "ATLAS:1a62_A",
+    "ATLAS:1ail_A",
+    "ATLAS:1b2s_E",
+    "ATLAS:1bxy_A",
+    "ATLAS:1by2_A",
+    "ATLAS:1ctf_A",
+    "ATLAS:1fk5_A",
+    "ATLAS:1g2r_A",
+    "ATLAS:1upt_D",
+    "ATLAS:1vr8_A",
+    "ATLAS:1y0n_A",
+    "ATLAS:2g7o_A",
+    "ATLAS:2i9x_A",
+    "ATLAS:2p6v_A",
+    "ATLAS:2qhq_B",
+    "ATLAS:2qsk_A",
+    "ATLAS:2wzo_A",
+    "ATLAS:2xdg_A",
+    "ATLAS:2zfz_D",
+    "ATLAS:3fn2_B",
+    "ATLAS:3kde_C",
+    "ATLAS:3o0g_D",
+    "ATLAS:3zfn_A",
+    "ATLAS:3zzo_A",
+    "ATLAS:4jmu_A",
+    "ATLAS:4qb0_A",
+    "ATLAS:5dje_B",
+    "ATLAS:6cka_B",
+    "ATLAS:6fub_B",
+    "ATLAS:7bwf_B"
+  ],
+  "typed_norms": {
+    "T02": {
+      "location": [
+        -0.3270936542021294,
+        0.14574729877584325
+      ],
+      "scale": [
+        0.6747648902177752,
+        0.6453369733787484
+      ]
+    },
+    "T04": {
+      "location": [
+        -0.18878928945539375
+      ],
+      "scale": [
+        0.17030316706877435
+      ]
+    },
+    "T11": {
+      "location": [
+        0.0008140918259373529
+      ],
+      "scale": [
+        0.11117425228959867
+      ]
+    }
+  }
+}
