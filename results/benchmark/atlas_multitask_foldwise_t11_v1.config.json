@@ -1,0 +1,195 @@
+{
+  "code_commit": "b558111b60592767dd5eb69cac8348d2efcc7201",
+  "dataset": "original R1 matched fixed-Rg risk origins, five held-cluster folds",
+  "fallback": "zero correction if an outcome class is absent, the stable training objective fails to improve or only zero passes the cap; fail closed on bad data or an unsafe warm kernel",
+  "horizon": 50,
+  "matrix_selection": {
+    "fractions": [
+      1.0,
+      0.75,
+      0.5,
+      0.25,
+      0.0
+    ],
+    "maximum_radius": 0.9999
+  },
+  "metrics": {
+    "T02": "circular energy",
+    "T04": "confirmed event Brier",
+    "T11": {
+      "lead_count": 49,
+      "name": "onset_brier",
+      "semantics": "mean time-dependent Brier score for cumulative event probability on leads 1 through 49 (last identifiable onset); aggregate seeds/windows within protein then equal-weight proteins separately by track"
+    }
+  },
+  "physical_grid": {
+    "forecast_ns": 5,
+    "history_ns": 2,
+    "stride_ns": 0.1
+  },
+  "primary": "T11 intended vs STOP (target-only), swapped T02/T04 and frozen parent-ranker choices on exactly the same new dynamics",
+  "rollout": {
+    "T02": {
+      "paths": 32,
+      "seeds": [
+        20261128,
+        20261129,
+        20261130
+      ]
+    },
+    "T04": {
+      "paths": 32,
+      "seeds": [
+        20261128,
+        20261129,
+        20261130
+      ]
+    },
+    "T11": {
+      "paths": 64,
+      "seeds": [
+        20261127,
+        20261128,
+        20261129
+      ]
+    }
+  },
+  "schema": "prism-atlas-foldwise-stable-t11-v1",
+  "seed": 20261218,
+  "source_sha256": {
+    "/liuyutian/PRISM/scripts/v2_benchmark_atlas_foldwise_t11.py": "bae34e75613c8f4892260df145132a3d482814ed87984b96979328a0bf3fb6e0",
+    "prism/v2/atlas.py": "1ec210a493f7d62fd8a8ce3e7752f7d06b55fcf22054d7b7bf7f8b2a8a9fa1cb",
+    "prism/v2/context_projector.py": "5298bb7e98faccff98f95429ca1eb3aa4efaaf25083a4b7f062bf32e5ceb1dfd",
+    "prism/v2/dynamics.py": "397711356e94592062f481b2565300feeaf418eb62a1c52d11fd6c9dfd26d46a",
+    "prism/v2/labels.py": "1e5267abf662c6034bdaa4ee267bcb576e279023d98652e08292406495eaa442",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "prism/v2/passage_training.py": "556180d7c67633261cd4b6ba630a16f21be0311ebd5a924cf8abf64bd08eaeab",
+    "prism/v2/query_projector.py": "edc9495ae77c9439af8603bad247ff91a383ae50c3adc88f5d58933f7a828a96",
+    "prism/v2/rollout_training.py": "b5e54bf1ddedbb8d078e05cf457c846c39dc9708e5215fbd3ae4fa24c87b1d1d",
+    "prism/v2/streaming_memory.py": "953e28596449b88440ecd5f086bf0cd4dd92be0c11b1751e6fbab759b545be09",
+    "prism/v2/volatility_memory.py": "e25246e1f0da7df177416a9a2f46e75544d638472892fd211a30333961747089",
+    "scripts/v2_benchmark_atlas_context.py": "674f620ca4734e0a0e5d122fcdd672d47d9cffbbcd09e493c45e10ffa8f10060",
+    "scripts/v2_benchmark_atlas_controls.py": "4a00ae7866438d1e1d650acccdcae8d03708909bfc0dae3bde14f9c7d0255673",
+    "scripts/v2_benchmark_atlas_multitask.py": "093cd66e50504ae9ec0ff2faa2a55a5ed556f820572a5fae592c006cf7f110ca",
+    "scripts/v2_benchmark_atlas_multitask_rolling.py": "42a8f4ee6498c3e1fb10d5998393985ee5ab2ee5a62a5d62d3258ac426bc9cd4",
+    "scripts/v2_benchmark_atlas_t11_coupling.py": "d0bc15955eabb782b6df2df94caa3a7c09e948f8fae3b0739307f371aa9215ad",
+    "scripts/v2_benchmark_atlas_t11_memory.py": "ae8030489ff7066bf9b3f1ec973d5ee2de06a43088a9631c7bfdfff45aec96a8",
+    "scripts/v2_register_atlas_multitask.py": "19e600091169a6f8259d4e565738cda6256451179ccc034369fc8f59ca100ff1",
+    "scripts/v2_replay_atlas_context.py": "39b6df41205a8319970c6ee8fdf9a9f1381361515fd30638d080fb117f20cb27"
+  },
+  "sources": {
+    "results/benchmark/atlas_multitask_physical_torsion_rolling_v2.fit.json": "72c510e0e1f65173f622100c3301604f85bc152492c0d21c2d968d347c2a24c4",
+    "results/benchmark/atlas_multitask_physical_torsion_rolling_v2.lineage.json": "2c400b8ad946843647584683b76d8c76b09a7e58869896e25e7fafae1268e567",
+    "results/benchmark/atlas_multitask_physical_torsion_rolling_v2.raw.json.gz": "4f3905489484e7ff55453bf316479ec7de6677b7e186883ea225ef4cf9e5a377",
+    "results/benchmark/atlas_multitask_physical_torsion_rolling_v2.summary.json": "ac1a310c9d8f96e1de93e6eab3bd851acda7ac5c7c71b184e355930a4bf7d0bb",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.audit.json": "1b73f842232b594a53d522ab0dad79f43902d300dd4a7dc107270af18a281432",
+    "results/benchmark/atlas_t11_onset_memory_v1.fit.json": "3fd6655a5a229c0e1e2318ceb90ce15be0faabe521a4e18613612ef46c280eda",
+    "results/benchmark/atlas_t11_onset_memory_v1.raw.json.gz": "4783c0231b920db26b757a5484125e95c30b808ccde57b6510c79fde642a24af",
+    "results/benchmark/atlas_t11_onset_memory_v1.summary.json": "2d2a6e411d7f32ee6252d859e8c55c55169a39b6a334bca686387cfc9d7fe068",
+    "results/benchmark/atlas_t11_physical_torsion_coupling_v2.fit.json": "8e5c75bb203e40491e35a8bd855b82e12b95c8ebd7cd752e84d38b80a44f239c",
+    "results/benchmark/atlas_t11_physical_torsion_coupling_v2.raw.json.gz": "2da8f8dd2ea5c43141c012281f911384bdf41a5acf2da54a451adc09fd60dc2b",
+    "results/benchmark/atlas_t11_physical_torsion_coupling_v2.summary.json": "063049dbcdd43f19f929de79b6c11329dc5eed9671f1d791ac0973557c2c9b45"
+  },
+  "statistics": "same original 5000 cluster bootstrap, pointwise 95%; development tracks separate",
+  "training": {
+    "deadlines": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "equal_deadline_weights": true,
+    "event_weight": 1.0,
+    "maxiter": 60,
+    "pairs": 32,
+    "paths": [
+      1,
+      2,
+      5,
+      10,
+      20,
+      35,
+      50
+    ],
+    "temperature_log_ratio": 0.01
+  },
+  "training_cluster_folds": {
+    "ATLAS:1a62_A": 0,
+    "ATLAS:1ail_A": 4,
+    "ATLAS:1b2s_E": 3,
+    "ATLAS:1bxy_A": 4,
+    "ATLAS:1by2_A": 3,
+    "ATLAS:1ctf_A": 1,
+    "ATLAS:1fk5_A": 3,
+    "ATLAS:1g2r_A": 0,
+    "ATLAS:1upt_D": 0,
+    "ATLAS:1vr8_A": 4,
+    "ATLAS:1y0n_A": 1,
+    "ATLAS:2g7o_A": 2,
+    "ATLAS:2i9x_A": 2,
+    "ATLAS:2p6v_A": 1,
+    "ATLAS:2qhq_B": 4,
+    "ATLAS:2qsk_A": 1,
+    "ATLAS:2wzo_A": 2,
+    "ATLAS:2xdg_A": 4,
+    "ATLAS:2zfz_D": 2,
+    "ATLAS:3fn2_B": 3,
+    "ATLAS:3kde_C": 4,
+    "ATLAS:3o0g_D": 2,
+    "ATLAS:3zfn_A": 3,
+    "ATLAS:3zzo_A": 2,
+    "ATLAS:4jmu_A": 0,
+    "ATLAS:4qb0_A": 1,
+    "ATLAS:5dje_B": 1,
+    "ATLAS:6cka_B": 0,
+    "ATLAS:6fub_B": 3,
+    "ATLAS:7bwf_B": 0
+  },
+  "training_paths_per_seed": 128,
+  "workers": 4
+}

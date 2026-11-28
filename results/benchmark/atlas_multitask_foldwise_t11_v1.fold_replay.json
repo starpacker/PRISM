@@ -1,0 +1,85 @@
+{
+  "checked_seeds_scores": 261,
+  "config_sha256": "7f5b4d5ab043c9101c46a7e3f8d4c5ef0c4669072b1880e064732b8a8ea0484c",
+  "fit_sha256": "0d2331b730542f7bd953cff758a448666f5a21d51d73d4c709953f40f71ec7a8",
+  "folds": {
+    "0": {
+      "candidate_seed_scores": 54,
+      "candidates": 17,
+      "independent_paths_per_seed": 128,
+      "max_error": 0.0,
+      "seconds": 0.039651052094995975,
+      "window": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        1,
+        "train",
+        "atlas-t11-expanded-dev/0",
+        91
+      ]
+    },
+    "1": {
+      "candidate_seed_scores": 48,
+      "candidates": 15,
+      "independent_paths_per_seed": 128,
+      "max_error": 0.0,
+      "seconds": 0.03522480186074972,
+      "window": [
+        "1ctf_A",
+        "ATLAS:1ctf_A",
+        1,
+        "train",
+        "atlas-t11-expanded-dev/0",
+        20
+      ]
+    },
+    "2": {
+      "candidate_seed_scores": 54,
+      "candidates": 17,
+      "independent_paths_per_seed": 128,
+      "max_error": 0.0,
+      "seconds": 0.0386580228805542,
+      "window": [
+        "2wzo_A",
+        "ATLAS:2wzo_A",
+        1,
+        "train",
+        "atlas-t11-expanded-dev/0",
+        20
+      ]
+    },
+    "3": {
+      "candidate_seed_scores": 51,
+      "candidates": 16,
+      "independent_paths_per_seed": 128,
+      "max_error": 0.0,
+      "seconds": 0.03683274704962969,
+      "window": [
+        "1b2s_E",
+        "ATLAS:1b2s_E",
+        1,
+        "train",
+        "atlas-t11-expanded-dev/0",
+        20
+      ]
+    },
+    "4": {
+      "candidate_seed_scores": 54,
+      "candidates": 17,
+      "independent_paths_per_seed": 128,
+      "max_error": 0.0,
+      "seconds": 0.03961776848882437,
+      "window": [
+        "1bxy_A",
+        "ATLAS:1bxy_A",
+        1,
+        "train",
+        "atlas-t11-expanded-dev/0",
+        20
+      ]
+    }
+  },
+  "max_error": 0.0,
+  "raw_sha256": "744e0c07a98b4a6cf4c2a543d70e4d380a0d762283f4e6cd2364e16a8b42546c",
+  "source_sha256": "03cd6121c44fe53e44fed9cf97b828105345327ef612cee83dc53f66622ddfcc"
+}
