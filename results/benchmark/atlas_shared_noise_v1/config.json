@@ -1,0 +1,29 @@
+{
+  "calibration": "one positive innovation scale per observable type on R1, shared multi-step drift frozen, same standardized marginal CRPS and lead grid; no evaluation outcomes or task identifier as input",
+  "code_commit": "701ae992c6b01bc013b1dbf8f7123545b4500c3d",
+  "code_sha256": {
+    "/liuyutian/PRISM/scripts/v2_benchmark_atlas_shared_kernel.py": "73dd436b14c91230fbab03169a97d62c5f1f3aea7424a2d5e8f5ca08b64ef1a1",
+    "/liuyutian/PRISM/scripts/v2_benchmark_atlas_shared_noise.py": "a5f8c56a2ef26d09d9d396188bbe16e936fc3a1e8b7a77238dd52090b63e9935"
+  },
+  "interventions": [
+    "shared_drift_family_noise",
+    "family_drift_shared_noise",
+    "shared_drift_calibrated_noise"
+  ],
+  "parents": {
+    "/liuyutian/PRISM/results/benchmark/task_coverage_atlas_t02_t04_v2_config.json": "b4f4df9e085c23384f1406dc7136c234b9c16ccae546408b8f5dfaee7722c410",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.lineage.json": "10bd9b9a2c22b7b36422d546917acf9ea1abf62e5017054879947fef27317611",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.raw.json.gz": "78a82fb9dd8b94735451c4b084876fb9c4ab65591884d44e33cefc635a9d740b",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.summary.json": "c8d1390dbd999ab03c65cd888fc3123da9f09ab41bdb09623b452a7aea8338d3",
+    "results/benchmark/atlas_multitask_protocol_v1.config.json": "3619e61bb95a17df8db2894439aa079685b8abf977f6c36741a59f4c8a603f20",
+    "results/benchmark/atlas_multitask_protocol_v1.coverage.json": "8edc625198c4e8af545be5b849b1b98bae8ae032da4583d826c9b7c4d72be23b",
+    "results/benchmark/atlas_shared_kernel_v1/fit.json": "8db919d6efe145209f395fd815c21aa1bea6c6d16f0829d7593b40031b775982",
+    "results/benchmark/atlas_shared_kernel_v1/raw.json.gz": "6f6e6525f6c00d23b707c3b5b248d10c1eaa0ef0cf45bb6c99971423d6a92952",
+    "results/benchmark/atlas_shared_kernel_v1/summary.json": "c264cda500bc08f09742967a955f1451030cdc982f9bebf8355c1d61fbc43521",
+    "results/benchmark/projector_atlas_r3_v1.config.json": "7e932b1c628b16c675fc1ff04a3a36e4058d89b45806de811020bfa28b0a5c09"
+  },
+  "schema": "prism-shared-physical-noise-v1",
+  "scope": "same 30 R1 clusters and 962 common development starts",
+  "seed": 20261202
+}

@@ -1,0 +1,626 @@
+{
+  "config_sha256": "33524077debe66b3fc363f6466990350f73a343d8485e61be93447179aece6ed",
+  "fit_s": 10.08070089481771,
+  "normalizations": {
+    "T02": {
+      "location": [
+        -0.3270936542021294,
+        0.14574729877584325
+      ],
+      "scale": [
+        0.6747648902177752,
+        0.6453369733787484
+      ]
+    },
+    "T04": {
+      "location": [
+        -0.18878928945539375
+      ],
+      "scale": [
+        0.17030316706877435
+      ]
+    },
+    "T11": {
+      "location": [
+        0.0008140918259373529
+      ],
+      "scale": [
+        0.11117425228959867
+      ]
+    }
+  },
+  "parameters": {
+    "T02/multi": {
+      "diagnostics": {
+        "accepted": true,
+        "final_crps": 0.13566671583486165,
+        "initial_crps": 0.13805840320334886,
+        "initial_spectral_radius": 0.9995032091529236,
+        "iterations": 15,
+        "leads": [
+          1,
+          2,
+          5,
+          10,
+          20,
+          35,
+          50
+        ],
+        "message": "Optimization terminated successfully",
+        "n_windows": 5610,
+        "spectral_radius": 0.9999978074222866,
+        "status": 0,
+        "success": true
+      },
+      "state": {
+        "coef": [
+          [
+            0.7306688088630809
+          ],
+          [
+            0.2693050748296323
+          ],
+          [
+            -0.0002896348206303027
+          ]
+        ],
+        "decay": 0.9330329915368074,
+        "mean": [
+          -0.0043913482026188555
+        ],
+        "noise": [
+          [
+            0.18258422692899867
+          ]
+        ],
+        "observed_frames": 21,
+        "scale": [
+          0.9884815810476495
+        ]
+      },
+      "windows": 5610
+    },
+    "T02/one": {
+      "diagnostics": {},
+      "state": {
+        "coef": [
+          [
+            0.7459442530926839
+          ],
+          [
+            0.24798385354581867
+          ],
+          [
+            0.0018713294867005212
+          ]
+        ],
+        "decay": 0.9330329915368074,
+        "mean": [
+          -0.0043913482026188555
+        ],
+        "noise": [
+          [
+            0.24507025374456098
+          ]
+        ],
+        "observed_frames": 21,
+        "scale": [
+          0.9884815810476495
+        ]
+      },
+      "windows": 5610
+    },
+    "T04/multi": {
+      "diagnostics": {
+        "accepted": true,
+        "final_crps": 0.24719783161340883,
+        "initial_crps": 0.25086812707339085,
+        "initial_spectral_radius": 0.9967587231846354,
+        "iterations": 13,
+        "leads": [
+          1,
+          2,
+          5,
+          10,
+          20,
+          35,
+          50
+        ],
+        "message": "Optimization terminated successfully",
+        "n_windows": 5610,
+        "spectral_radius": 0.9986573899619406,
+        "status": 0,
+        "success": true
+      },
+      "state": {
+        "coef": [
+          [
+            0.4171185060443146
+          ],
+          [
+            0.5730050534107556
+          ],
+          [
+            0.00016987350062709993
+          ]
+        ],
+        "decay": 0.9330329915368074,
+        "mean": [
+          -0.003220297154546931
+        ],
+        "noise": [
+          [
+            0.3035401641837419
+          ]
+        ],
+        "observed_frames": 21,
+        "scale": [
+          0.9583465065728897
+        ]
+      },
+      "windows": 5610
+    },
+    "T04/one": {
+      "diagnostics": {},
+      "state": {
+        "coef": [
+          [
+            0.47316682669017335
+          ],
+          [
+            0.49952524985906377
+          ],
+          [
+            0.005815789161896026
+          ]
+        ],
+        "decay": 0.9330329915368074,
+        "mean": [
+          -0.003220297154546931
+        ],
+        "noise": [
+          [
+            0.38907449135084615
+          ]
+        ],
+        "observed_frames": 21,
+        "scale": [
+          0.9583465065728897
+        ]
+      },
+      "windows": 5610
+    },
+    "T11/multi": {
+      "diagnostics": {
+        "accepted": true,
+        "final_crps": 0.07655230339045345,
+        "initial_crps": 0.07812384815667388,
+        "initial_spectral_radius": 0.9991555729157733,
+        "iterations": 16,
+        "leads": [
+          1,
+          2,
+          5,
+          10,
+          20,
+          35,
+          50
+        ],
+        "message": "Optimization terminated successfully",
+        "n_windows": 5610,
+        "spectral_radius": 0.9997241819882803,
+        "status": 0,
+        "success": true
+      },
+      "state": {
+        "coef": [
+          [
+            0.20183312310145923
+          ],
+          [
+            0.7970563277876132
+          ],
+          [
+            -0.0003444289197486587
+          ]
+        ],
+        "decay": 0.9330329915368074,
+        "mean": [
+          -0.0036400150323724675
+        ],
+        "noise": [
+          [
+            0.06706999679017796
+          ]
+        ],
+        "observed_frames": 21,
+        "scale": [
+          0.9958690776120595
+        ]
+      },
+      "windows": 5610
+    },
+    "T11/one": {
+      "diagnostics": {},
+      "state": {
+        "coef": [
+          [
+            0.28397502863964597
+          ],
+          [
+            0.7115540039864638
+          ],
+          [
+            -0.001253716743767129
+          ]
+        ],
+        "decay": 0.9330329915368074,
+        "mean": [
+          -0.0036400150323724675
+        ],
+        "noise": [
+          [
+            0.09676992191507316
+          ]
+        ],
+        "observed_frames": 21,
+        "scale": [
+          0.9958690776120595
+        ]
+      },
+      "windows": 5610
+    },
+    "shared/multi": {
+      "diagnostics": {
+        "accepted": true,
+        "final_crps": 0.15985778706506473,
+        "initial_crps": 0.16453029602488478,
+        "initial_spectral_radius": 0.9986591252013068,
+        "iterations": 16,
+        "leads": [
+          1,
+          2,
+          5,
+          10,
+          20,
+          35,
+          50
+        ],
+        "message": "Optimization terminated successfully",
+        "n_windows": 16830,
+        "spectral_radius": 0.9996396214693255,
+        "status": 0,
+        "success": true
+      },
+      "state": {
+        "coef": [
+          [
+            0.4693697411645518
+          ],
+          [
+            0.5277303316466992
+          ],
+          [
+            -0.00023623810325484244
+          ]
+        ],
+        "decay": 0.9330329915368074,
+        "mean": [
+          -0.0037505534631794156
+        ],
+        "noise": [
+          [
+            0.17729259645934647
+          ]
+        ],
+        "observed_frames": 21,
+        "scale": [
+          0.9810334324040156
+        ]
+      },
+      "windows": 16830
+    },
+    "shared/one": {
+      "diagnostics": {},
+      "state": {
+        "coef": [
+          [
+            0.5392331310448977
+          ],
+          [
+            0.44840836938309997
+          ],
+          [
+            0.002301122279083105
+          ]
+        ],
+        "decay": 0.9330329915368074,
+        "mean": [
+          -0.0037505534631794156
+        ],
+        "noise": [
+          [
+            0.2706603791235894
+          ]
+        ],
+        "observed_frames": 21,
+        "scale": [
+          0.9810334324040156
+        ]
+      },
+      "windows": 16830
+    }
+  },
+  "training": [
+    {
+      "cluster": "ATLAS:1a62_A",
+      "system": "1a62_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:1ail_A",
+      "system": "1ail_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:1b2s_E",
+      "system": "1b2s_E",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:1bxy_A",
+      "system": "1bxy_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:1by2_A",
+      "system": "1by2_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:1ctf_A",
+      "system": "1ctf_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:2xdg_A",
+      "system": "2xdg_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:2p6v_A",
+      "system": "2p6v_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:2qhq_B",
+      "system": "2qhq_B",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:2wzo_A",
+      "system": "2wzo_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:2g7o_A",
+      "system": "2g7o_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:3zfn_A",
+      "system": "3zfn_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:3kde_C",
+      "system": "3kde_C",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:4qb0_A",
+      "system": "4qb0_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:1fk5_A",
+      "system": "1fk5_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:1upt_D",
+      "system": "1upt_D",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:1g2r_A",
+      "system": "1g2r_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:7bwf_B",
+      "system": "7bwf_B",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:4jmu_A",
+      "system": "4jmu_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:1y0n_A",
+      "system": "1y0n_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:6cka_B",
+      "system": "6cka_B",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:2zfz_D",
+      "system": "2zfz_D",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:1vr8_A",
+      "system": "1vr8_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:2i9x_A",
+      "system": "2i9x_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:2qsk_A",
+      "system": "2qsk_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:5dje_B",
+      "system": "5dje_B",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:3fn2_B",
+      "system": "3fn2_B",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:3zzo_A",
+      "system": "3zzo_A",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:3o0g_D",
+      "system": "3o0g_D",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    },
+    {
+      "cluster": "ATLAS:6fub_B",
+      "system": "6fub_B",
+      "windows_by_family": {
+        "T02": 187,
+        "T04": 187,
+        "T11": 187
+      }
+    }
+  ]
+}

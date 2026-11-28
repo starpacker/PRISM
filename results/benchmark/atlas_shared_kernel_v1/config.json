@@ -1,0 +1,97 @@
+{
+  "ablation": "one-step vs analytic multistep marginal CRPS, one pooled kernel vs three single-family kernels",
+  "arms": [
+    "shared_one",
+    "shared_multi",
+    "separate_one",
+    "separate_multi"
+  ],
+  "bootstrap_seed": 20261202,
+  "code_commit": "ae9c5c5a521dc77e1a2cca0d4280d338a6ad9067",
+  "code_sha256": "dbb364e99aa177c0df604d43031f9265677909c74eb0c4a8c399f966949bf22f",
+  "design": "same scalar affine Gaussian kernel for every standardized encoded coordinate, independent noises; three physical operator families have R1-only channel means and scales, with no task ID in recurrence",
+  "leads": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    35,
+    50
+  ],
+  "maxiter": 70,
+  "memory_half_life_ns": 1.0,
+  "parents": {
+    "/liuyutian/PRISM/results/benchmark/task_coverage_atlas_t02_t04_v2_config.json": "b4f4df9e085c23384f1406dc7136c234b9c16ccae546408b8f5dfaee7722c410",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.lineage.json": "10bd9b9a2c22b7b36422d546917acf9ea1abf62e5017054879947fef27317611",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.raw.json.gz": "78a82fb9dd8b94735451c4b084876fb9c4ab65591884d44e33cefc635a9d740b",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.summary.json": "c8d1390dbd999ab03c65cd888fc3123da9f09ab41bdb09623b452a7aea8338d3",
+    "results/benchmark/atlas_multitask_protocol_v1.config.json": "3619e61bb95a17df8db2894439aa079685b8abf977f6c36741a59f4c8a603f20",
+    "results/benchmark/atlas_multitask_protocol_v1.coverage.json": "8edc625198c4e8af545be5b849b1b98bae8ae032da4583d826c9b7c4d72be23b",
+    "results/benchmark/projector_atlas_r3_v1.config.json": "7e932b1c628b16c675fc1ff04a3a36e4058d89b45806de811020bfa28b0a5c09"
+  },
+  "ridge": 0.0001,
+  "roles": {
+    "T02": {
+      "samples": 32,
+      "seeds": [
+        20261128,
+        20261129,
+        20261130
+      ]
+    },
+    "T04": {
+      "samples": 32,
+      "seeds": [
+        20261128,
+        20261129,
+        20261130
+      ]
+    },
+    "T11": {
+      "samples": 64,
+      "seeds": [
+        20261127,
+        20261128,
+        20261129
+      ]
+    }
+  },
+  "sampling": "same number of scalar windows from each family in each R1 trajectory at five-frame hop; deterministic cycle over the distinct available physical observables and their sine/cosine or log channels",
+  "schema": "prism-shared-physical-kernel-v1",
+  "training": [
+    "ATLAS:1a62_A",
+    "ATLAS:1ail_A",
+    "ATLAS:1b2s_E",
+    "ATLAS:1bxy_A",
+    "ATLAS:1by2_A",
+    "ATLAS:1ctf_A",
+    "ATLAS:2xdg_A",
+    "ATLAS:2p6v_A",
+    "ATLAS:2qhq_B",
+    "ATLAS:2wzo_A",
+    "ATLAS:2g7o_A",
+    "ATLAS:3zfn_A",
+    "ATLAS:3kde_C",
+    "ATLAS:4qb0_A",
+    "ATLAS:1fk5_A",
+    "ATLAS:1upt_D",
+    "ATLAS:1g2r_A",
+    "ATLAS:7bwf_B",
+    "ATLAS:4jmu_A",
+    "ATLAS:1y0n_A",
+    "ATLAS:6cka_B",
+    "ATLAS:2zfz_D",
+    "ATLAS:1vr8_A",
+    "ATLAS:2i9x_A",
+    "ATLAS:2qsk_A",
+    "ATLAS:5dje_B",
+    "ATLAS:3fn2_B",
+    "ATLAS:3zzo_A",
+    "ATLAS:3o0g_D",
+    "ATLAS:6fub_B"
+  ],
+  "training_hop": 5,
+  "training_metric": "Gaussian marginal CRPS in standardized coordinates; official task metrics unchanged at scoring"
+}
