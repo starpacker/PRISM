@@ -11,7 +11,7 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from prism.v2.taskspec import TaskSpec
+from prism.v2.taskspec import CompoundTaskSpec, TaskSpec
 
 
 @dataclass(frozen=True)
@@ -59,7 +59,24 @@ def circular_initial_core(task: TaskSpec, prefix: np.ndarray) -> int | None:
     return int(states[0]) if states[0] >= 0 and (states == states[0]).all() else None
 
 
-def candidate_starts(n_frames: int, task: TaskSpec) -> range:
+def conjunction_initial_cores(task: CompoundTaskSpec, prefix: np.ndarray) -> tuple[int | None, ...] | None:
+    """Return the declared initial circular cores, or None if any leaf is ineligible."""
+    values = np.asarray(prefix)
+    leaves = task.leaves
+    if values.shape != (len(leaves), task.protocol.history_frames) or not np.isfinite(values).all():
+        raise ValueError("conjunction requires one complete observed prefix per leaf")
+    cores = []
+    for leaf, series in zip(leaves, values, strict=True):
+        core = None
+        if leaf.prediction.type == "circular_first_passage":
+            core = circular_initial_core(leaf, series)
+            if core is None:
+                return None
+        cores.append(core)
+    return tuple(cores)
+
+
+def candidate_starts(n_frames: int, task: TaskSpec | CompoundTaskSpec) -> range:
     """Starts with a full observed-history prefix and a full future window."""
     history = task.protocol.history_frames
     horizon = task.horizon_frames
@@ -68,12 +85,26 @@ def candidate_starts(n_frames: int, task: TaskSpec) -> range:
     return range(first, max(first, last))
 
 
-def label_future(task: TaskSpec, values: np.ndarray, start: int,
+def label_future(task: TaskSpec | CompoundTaskSpec, values: np.ndarray, start: int,
                  stride_ns: float | None = None) -> FutureLabel:
-    """Compute the label for one window.  ``values`` is the full observable series."""
+    """Label one window from real series, with one row per leaf for a conjunction."""
     stride = task.protocol.stride_ns if stride_ns is None else stride_ns
     horizon = task.horizon_frames
     stop = start + horizon
+    if isinstance(task, CompoundTaskSpec):
+        leaves = task.leaves
+        series = np.asarray(values)
+        if (series.ndim != 2 or len(series) != len(leaves)
+                or start < task.protocol.history_frames - 1 or stop >= series.shape[1]):
+            raise ValueError("conjunction label needs complete prefix and future observables for each leaf")
+        if not np.isfinite(series[:, start + 1 - task.protocol.history_frames:stop + 1]).all():
+            raise ValueError("conjunction observables must be finite")
+        labels = [label_future(leaf, row, start, stride) for leaf, row in zip(leaves, series, strict=True)]
+        if not all(label.event for label in labels):
+            return FutureLabel(start, horizon, event=False, event_time_ns=horizon * stride, censored=True)
+        onset = max(label.event_frame for label in labels)
+        return FutureLabel(start, horizon, event=True, event_frame=onset,
+                           event_time_ns=(onset - start) * stride, censored=False)
     if start < 0 or stop >= len(values):
         raise ValueError("window does not fit inside the trajectory")
     future = np.asarray(values[start + 1:stop + 1], dtype=float)

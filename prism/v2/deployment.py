@@ -11,7 +11,7 @@ from numpy.lib.stride_tricks import sliding_window_view
 from prism.v2.labels import circular_initial_core, in_state
 from prism.v2.operators import MappingSpec, Node, Structure, execute
 from prism.v2.query_projector import _operand_supports
-from prism.v2.taskspec import TaskSpec
+from prism.v2.taskspec import CompoundTaskSpec, TaskSpec
 
 
 ATOM_FIELDS = ("mass", "residue_index", "residue_name", "atom_name", "chain_id", "element")
@@ -226,20 +226,14 @@ def generate_forecasts(model, prepared_list, *, innovations=None, seed=None, dra
 def readout_paths(task, target_paths, *, initial_core=None, initial_value=None):
     """Read task outputs from generated targets in physical units, preserving dwell and censoring."""
     paths = np.asarray(target_paths, dtype=float)
+    if isinstance(task, CompoundTaskSpec):
+        return _readout_conjunction(task, paths, initial_core)
     if paths.ndim != 2 or not len(paths) or paths.shape[1] != task.horizon_frames or not np.isfinite(paths).all():
         raise ValueError("readout requires finite physical paths covering the task horizon")
     pred = task.prediction
     if pred.type == "path":
         return {}
-    if pred.type == "circular_first_passage":
-        cores = pred.circular_cores
-        if (isinstance(initial_core, bool) or not isinstance(initial_core, Integral)
-                or not 0 <= initial_core < len(cores.centers_rad)):
-            raise ValueError("circular readout requires the known initial core")
-        chunks = sliding_window_view(cores.classify(paths), task.dwell_frames, axis=1)
-        entered = (chunks[..., 0] >= 0) & (chunks[..., 0] != initial_core)
-        onsets = entered & (chunks == chunks[..., :1]).all(axis=-1)
-    else:
+    if pred.type not in {"first_passage", "circular_first_passage"}:
         states = in_state(paths, pred.threshold, pred.direction)
         if pred.type == "occupancy":
             return dict(occupancy_samples=states.mean(axis=1))
@@ -250,6 +244,39 @@ def readout_paths(task, target_paths, *, initial_core=None, initial_value=None):
                         final_state_probability=float(states[:, -1].mean()))
         if pred.type == "threshold":
             return dict(event_probability=float(states.any(axis=1).mean()))
-        onsets = sliding_window_view(states, task.dwell_frames, axis=1).all(axis=-1)
-    cdf = np.logical_or.accumulate(onsets, axis=1).mean(axis=0)
+    cdf = _passage_reached(task, paths, initial_core).mean(axis=0)
     return dict(onset_cdf=cdf, event_probability=float(cdf[-1]))
+
+
+def _passage_reached(task, paths, initial_core):
+    pred = task.prediction
+    if pred.type == "circular_first_passage":
+        cores = pred.circular_cores
+        if (isinstance(initial_core, bool) or not isinstance(initial_core, Integral)
+                or not 0 <= initial_core < len(cores.centers_rad)):
+            raise ValueError("circular readout requires the known initial core")
+        chunks = sliding_window_view(cores.classify(paths), task.dwell_frames, axis=1)
+        entered = (chunks[..., 0] >= 0) & (chunks[..., 0] != initial_core)
+        onsets = entered & (chunks == chunks[..., :1]).all(axis=-1)
+    else:
+        states = in_state(paths, pred.threshold, pred.direction)
+        onsets = sliding_window_view(states, task.dwell_frames, axis=1).all(axis=-1)
+    return np.logical_or.accumulate(onsets, axis=1)
+
+
+def _readout_conjunction(task, paths, initial_cores):
+    leaves = task.leaves
+    if (paths.ndim != 3 or paths.shape[0] != len(leaves) or not paths.shape[1]
+            or paths.shape[2] != task.horizon_frames or not np.isfinite(paths).all()):
+        raise ValueError("conjunction requires finite paired paths with axes [leaf, draw, time]")
+    if initial_cores is None:
+        initial_cores = (None,) * len(leaves)
+    if np.shape(initial_cores) != (len(leaves),):
+        raise ValueError("conjunction requires one initial-core entry per leaf")
+    reached = tuple(_passage_reached(leaf, path, core)
+                    for leaf, path, core in zip(leaves, paths, initial_cores, strict=True))
+    paired = np.stack([item[:, :task.lead_count] for item in reached])
+    # With unequal dwells, a terminal joint event may occur after the common onset grid.
+    terminal = np.logical_and.reduce([item[:, -1] for item in reached])
+    return dict(onset_cdf=paired.all(axis=0).mean(axis=0), child_onset_cdf=paired.mean(axis=1),
+                event_probability=float(terminal.mean()))

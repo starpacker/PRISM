@@ -3,7 +3,7 @@
 The DSL has three layers (design v2.0 §2):
 
 * ``observable``  — an executable scalar program from :mod:`prism.v2.operators`
-* ``prediction``  — path / threshold hit / first passage / occupancy / transition
+* ``prediction``  — scalar predictions or a tree combining passage events
 * ``constraints`` — condition, budget and observation protocol
 
 Parsing is purely static: it validates types, units and budgets and returns an
@@ -16,7 +16,7 @@ from dataclasses import dataclass, field
 from hashlib import sha256
 import json
 from math import isclose, isfinite, pi
-from typing import Any
+from typing import Any, ClassVar
 
 import numpy as np
 import yaml
@@ -25,6 +25,7 @@ from prism.v2.operators import MappingSpec, Node, parse_node
 
 PREDICTION_TYPES = {"path", "threshold", "first_passage", "circular_first_passage", "occupancy", "transition"}
 DIRECTIONS = {"above", "below"}
+PASSAGE_TYPES = {"first_passage", "circular_first_passage"}
 
 
 @dataclass(frozen=True)
@@ -167,8 +168,11 @@ class TaskSpec:
 
     @property
     def hash(self):
-        payload = json.dumps(_canonical_raw(self.raw), sort_keys=True, separators=(",", ":"))
-        return sha256(payload.encode()).hexdigest()
+        return _task_hash(self.raw)
+
+    @property
+    def leaves(self):
+        return (self,)
 
     @property
     def horizon_frames(self):
@@ -180,42 +184,114 @@ class TaskSpec:
                    if self.prediction.dwell_ns > 0 else 1)
 
 
-def parse_task(data: str | dict, *, task_id: str | None = None) -> TaskSpec:
-    """Parse YAML/JSON text or a dict into a validated :class:`TaskSpec`."""
+@dataclass(frozen=True)
+class ConjunctivePrediction:
+    """All child passages must occur, with onset at the latest child onset."""
+
+    type: ClassVar[str] = "and"
+    children: tuple[TaskSpec | CompoundTaskSpec, ...]
+
+    @property
+    def horizon_ns(self):
+        return self.children[0].prediction.horizon_ns
+
+
+@dataclass(frozen=True)
+class CompoundTaskSpec:
+    id: str
+    prediction: ConjunctivePrediction
+    condition: Condition
+    budget: Budget
+    protocol: Protocol
+    name: str = ""
+    schema: str = "prism-v2"
+    raw: dict = field(default_factory=dict, compare=False)
+
+    def __post_init__(self):
+        if not self.id or len(self.prediction.children) < 2:
+            raise ValueError("a named conjunction needs at least two children")
+        for leaf in self.leaves:
+            if leaf.protocol != self.protocol or leaf.condition != self.condition or leaf.budget != self.budget:
+                raise ValueError("conjunction children must share the parent protocol, condition and budget")
+            if leaf.prediction.type not in PASSAGE_TYPES or leaf.dwell_frames > leaf.horizon_frames:
+                raise ValueError("conjunction requires valid first-passage leaves")
+            if not isclose(leaf.prediction.horizon_ns, self.prediction.horizon_ns, rel_tol=0., abs_tol=1e-9):
+                raise ValueError("conjunction children must share a physical horizon")
+            for duration in (leaf.prediction.horizon_ns, leaf.prediction.dwell_ns):
+                frames = duration / self.protocol.stride_ns
+                if not isfinite(frames) or not isclose(frames, round(frames), rel_tol=0., abs_tol=1e-9):
+                    raise ValueError("conjunction durations must align to the common observation grid")
+
+    @property
+    def leaves(self):
+        return tuple(leaf for child in self.prediction.children for leaf in child.leaves)
+
+    @property
+    def hash(self):
+        return _task_hash(self.raw)
+
+    @property
+    def horizon_frames(self):
+        return self.prediction.children[0].horizon_frames
+
+    @property
+    def lead_count(self):
+        """Onset leads identifiable for every leaf, even when dwell lengths differ."""
+        return self.horizon_frames - max(leaf.dwell_frames for leaf in self.leaves) + 1
+
+
+def parse_task(data: str | dict, *, task_id: str | None = None) -> TaskSpec | CompoundTaskSpec:
+    """Parse a scalar prediction or an AND tree in the existing task DSL."""
     if isinstance(data, str):
         raw = yaml.safe_load(data)
     elif isinstance(data, dict):
         raw = json.loads(json.dumps(data))
     else:
         raise TypeError("task DSL must be YAML text or a dict")
+    if isinstance(raw, dict) and "task" in raw:
+        raw = raw["task"]
+    return _parse_task_document(raw, task_id=task_id)
+
+
+def _parse_task_document(raw, *, task_id=None, inherited=None, depth=0):
     if not isinstance(raw, dict):
         raise ValueError("task DSL must be a mapping")
-    if "task" in raw:
-        raw = raw["task"]
-    required = {"observable", "prediction"}
-    missing = required - set(raw)
+    if depth > 16:
+        raise ValueError("conjunction exceeds maximum nesting depth")
+    is_compound = isinstance(raw.get("prediction"), dict) and raw["prediction"].get("type") == "and"
+    required = {"prediction"} if is_compound else {"observable", "prediction"}
+    missing = required - raw.keys()
     if missing:
         raise ValueError(f"task is missing {sorted(missing)}")
-    prediction = _parse_prediction(raw["prediction"])
-    observable = parse_node(raw["observable"])
-    if observable.unit != prediction.unit:
-        raise ValueError(f"network declared unit {prediction.unit!r} does not match "
-                         f"observable unit {observable.unit!r}")
-    budget = Budget(**_pick(raw.get("budget", {}),
+    settings = {}
+    for key in ("protocol", "condition", "budget"):
+        value = raw.get(key, {})
+        if not isinstance(value, dict):
+            raise ValueError(f"{key} must be a mapping")
+        settings[key] = {**(inherited or {}).get(key, {}), **value}
+    budget = Budget(**_pick(settings["budget"],
                             "max_dim", "max_history_ns", "max_program_nodes"))
-    protocol = Protocol(**_pick(raw.get("protocol", {}),
+    protocol = Protocol(**_pick(settings["protocol"],
                                 "observed_history_ns", "stride_ns"))
-    condition = _parse_condition(raw.get("condition", {}))
-    return TaskSpec(
+    condition = _parse_condition(settings["condition"])
+    common = dict(
         id=task_id or raw.get("id") or "task",
         name=raw.get("name", ""),
-        observable=observable,
-        prediction=prediction,
         condition=condition,
         budget=budget,
         protocol=protocol,
-        raw=raw,
+        raw={**raw, **settings} if inherited is not None else raw,
     )
+    if is_compound:
+        children = raw["prediction"].get("children")
+        if "observable" in raw or set(raw["prediction"]) != {"type", "children"} or not isinstance(children, list):
+            raise ValueError("conjunction expects a prediction with a children list and no root observable")
+        try:
+            compiled = tuple(_parse_task_document(child, inherited=settings, depth=depth + 1) for child in children)
+        except ValueError as exc:
+            raise ValueError(f"invalid conjunction child: {exc}") from exc
+        return CompoundTaskSpec(prediction=ConjunctivePrediction(compiled), **common)
+    return TaskSpec(observable=parse_node(raw["observable"]), prediction=_parse_prediction(raw["prediction"]), **common)
 
 
 def _parse_prediction(raw: dict) -> Prediction:
@@ -266,3 +342,8 @@ def _canonical_raw(raw: Any) -> Any:
     if isinstance(raw, float) and raw.is_integer():
         return int(raw)
     return raw
+
+
+def _task_hash(raw):
+    payload = json.dumps(_canonical_raw(raw), sort_keys=True, separators=(",", ":"))
+    return sha256(payload.encode()).hexdigest()
