@@ -1,0 +1,367 @@
+{
+  "commit": "d127d34fa15c0bc917e5e7d5eb925973f4dd6937",
+  "declared_windows": 48,
+  "evaluator": {
+    "path": "results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.truth.json",
+    "sha256": "d05e430d65e5866ae92b00d5a802cbfebf7e63b6e7a36a10d771dfb8bae440f0"
+  },
+  "external_sequence_screen": {
+    "exact_substring_or_pdb_matches": [],
+    "excluded": [],
+    "folding_sequence_sha256": {
+      "1FME": "17351d8ebdffb260a6cc5eb8320603b850eee8847bc73e92dc5a8d02a13aa60b",
+      "CLN025": "f609fa0969c762f6dcfca00a744c3418b8e343e8e0ce4bc7915f65a412ac877f",
+      "UVF": "db9eafb50d67dfee2fdc62cca0623f20d560e2eb9e28b3f01b754fcc6dddfcea"
+    },
+    "hits_tsv": "",
+    "mmseqs_version": "0a0e39f2ea281ada5688b14943b1030a4d780213",
+    "options": [
+      "--cov-mode",
+      "0",
+      "-c",
+      "0.75",
+      "--min-seq-id",
+      "0.3",
+      "--max-seqs",
+      "33",
+      "-s",
+      "7.0",
+      "--threads",
+      "1",
+      "--format-output",
+      "query,target,pident,qcov,tcov,evalue"
+    ]
+  },
+  "files": {
+    "/liuyutian/PRISM/scripts/v2_benchmark_fastfolding_transfer.py": "03989b33a5c0f12d42a6c0e590ff03e1702a8422f61550964031f77aef0496d4",
+    "/liuyutian/PRISM/scripts/v2_train_atlas_neural_memory.py": "921f99c5bebda369ffe3662a35459d729faabefdf6d789e5caedd497d86b3aae",
+    "/liuyutian/PRISM/scripts/v2_transfer_neural_fastfolding.py": "d5dbd1463775851b74ce7f89c2fb87969215b7048d7a816b3fb9ef4d69e1f4d2",
+    "prism/v2/neural_memory.py": "107fa0abddf35e914d33256f364a5fc2cbecd8e1c911900b0aabf0393973b9ff",
+    "results/benchmark/atlas_neural_memory_v1/config.json": "0975cbd0aa3a2e7d5cbb78dbe43dcd41fd725c8e0332e99f010a85b011729157",
+    "results/benchmark/fastfolding_t01_atlas_volatility_v1.config.json": "d6ca4f7294f53a43e8cd0b7bd513efaee8ac3dd5748a7059228ff68b2fe7ae9a",
+    "results/benchmark/fastfolding_t01_atlas_volatility_v1.fit.json": "90cf14bee7a33e2839f64bb8a77d6ea23245d6afa9d6a1c5d2e0e7f5493b53a8",
+    "results/benchmark/fastfolding_t01_atlas_volatility_v1.raw.json.gz": "932e1d243653bcd8a6618774154bcc242993e6c9dcdc7bb07aa3c703b95df981",
+    "results/benchmark/fastfolding_t01_atlas_volatility_v1.summary.json": "4fa779d11db9a1572b976ec076b8c74d2b1886f83eb651012da63736cec39cad",
+    "results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.json": "34d94cb0d7ce7b4cf2bdc167bcd894789b8eea60620fd5f0c32a6d6dc7f06382"
+  },
+  "fractions": [
+    [
+      [
+        1,
+        5
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        5
+      ]
+    ]
+  ],
+  "innovation_bridge": {
+    "salt": 8242,
+    "transform": "fine pair (z+b,z-b)/sqrt(2); z is the archived transfer baseline's coarse innovation and b is independent using the frozen salt"
+  },
+  "innovation_seeds": [
+    20261128,
+    20261129,
+    20261130
+  ],
+  "input": "11 real FastFolding distance frames at 0.2 ns covering -2..0 ns; repeat each previous real frame once at an odd 0.1 ns grid position excluding a repeat after the final observation; independent 160 internal steps; read 2,4,...,160",
+  "normalization": {
+    "location": [
+      -0.18878928945539375
+    ],
+    "scale": [
+      0.17030316706877435
+    ]
+  },
+  "parent_distance_baseline": "results/benchmark/fastfolding_t01_atlas_volatility_v1",
+  "physical_scale": 1.0,
+  "physical_type": "T04",
+  "prefix": {
+    "path": "results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.prefix.json",
+    "sha256": "c4da7252f341d6e742ff3aa545820fa9120ec9eb95cd6c33a02857ae777cb398"
+  },
+  "primary": "time-mean empirical CRPS in nm over leads 0.2..16 ns, independently scored per 32 paths/innovation seed/fit, then mean over seeds, instances within source, sources within protein and the three proteins equally",
+  "primary_arm": "four_multi",
+  "registered": [
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/49048",
+      "origin_time_ps": 9809800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/73373",
+      "origin_time_ps": 14674800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/97698",
+      "origin_time_ps": 19539800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/122023",
+      "origin_time_ps": 24404800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/146348",
+      "origin_time_ps": 29269800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/170673",
+      "origin_time_ps": 34134800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/194998",
+      "origin_time_ps": 38999800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/219323",
+      "origin_time_ps": 43864800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/243648",
+      "origin_time_ps": 48729800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/267973",
+      "origin_time_ps": 53594800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/292298",
+      "origin_time_ps": 58459800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/316623",
+      "origin_time_ps": 63324800,
+      "protein_group": "1FME",
+      "run_directory_name": "1FME-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/53895",
+      "origin_time_ps": 10779200,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/83068",
+      "origin_time_ps": 16613800,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/112241",
+      "origin_time_ps": 22448400,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/141414",
+      "origin_time_ps": 28283000,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/170586",
+      "origin_time_ps": 34117400,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/199759",
+      "origin_time_ps": 39952000,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/228932",
+      "origin_time_ps": 45786600,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/258105",
+      "origin_time_ps": 51621200,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/287277",
+      "origin_time_ps": 57455600,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/316450",
+      "origin_time_ps": 63290200,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/345623",
+      "origin_time_ps": 69124800,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/374796",
+      "origin_time_ps": 74959400,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/127281",
+      "origin_time_ps": 25456400,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/193266",
+      "origin_time_ps": 38653400,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/391220",
+      "origin_time_ps": 78244200,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/457205",
+      "origin_time_ps": 91441200,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/589175",
+      "origin_time_ps": 117835200,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/853114",
+      "origin_time_ps": 170623000,
+      "protein_group": "UVF",
+      "run_directory_name": "UVF-1-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/48863",
+      "origin_time_ps": 9772800,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/80517",
+      "origin_time_ps": 16103600,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/112171",
+      "origin_time_ps": 22434400,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/143824",
+      "origin_time_ps": 28765000,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/175478",
+      "origin_time_ps": 35095800,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/207132",
+      "origin_time_ps": 41426600,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/238785",
+      "origin_time_ps": 47757200,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/270439",
+      "origin_time_ps": 54088000,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/302093",
+      "origin_time_ps": 60418800,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/333746",
+      "origin_time_ps": 66749400,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/365400",
+      "origin_time_ps": 73080200,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein"
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/CLN025-0-protein/397054",
+      "origin_time_ps": 79411000,
+      "protein_group": "CLN025",
+      "run_directory_name": "CLN025-0-protein"
+    }
+  ],
+  "schema": "prism-FastFolding-neural-distance-transfer-v1",
+  "simulation_role": "three protein groups, four clock-linked sources; descriptive source-shift only; no target fit, tuning or calibration",
+  "source_shift": "ATLAS T04 is distance between residue atom centroids at selected contact pairs; FastFolding T01 uses two static sequence-fraction Ca atom pairs. Physical units are nm. T04 is a model distance type, T01 the evaluated task.",
+  "state": "target-only scalar, two persistent scalars for EMA and one for four_markov",
+  "training": "results/benchmark/atlas_neural_memory_v1",
+  "training_seeds": [
+    20261231,
+    20270101,
+    20270102
+  ],
+  "zero_shot_arms": [
+    "four_one",
+    "four_multi",
+    "four_markov",
+    "three_multi",
+    "frozen_linear"
+  ]
+}
