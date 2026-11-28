@@ -278,7 +278,7 @@ def observed_inputs(case, query):
 
 
 def physical_forecasts(identities, models, target, context, timings, *, family, model_group, steps,
-                       candidates, operator_conditioned=False):
+                       candidates, operator_conditioned=False, sample_blocks=1):
     """Free rollouts from the observed histories and seeded innovations only."""
     start_time = time.perf_counter()
     encoded = controls.encode(family, target[..., 0])
@@ -294,28 +294,34 @@ def physical_forecasts(identities, models, target, context, timings, *, family, 
         inputs = history[:, columns].reshape(n * len(columns), width, d + 1)
         routes.append((models[model_group, label], columns, inputs))
     ids = [int.from_bytes(sha256(json.dumps(key).encode()).digest()[:4], "little") for key in identities]
+    if sample_blocks < 1:
+        raise ValueError("forecast sampling requires at least one block of paths")
+    samples = sample_blocks * SAMPLES
     timings["assemble_model_inputs_s"] += time.perf_counter() - start_time
     for seed in SEEDS:
         start_time = time.perf_counter()
+        # Preserve the first registered block at every lead when adding paths.
         noise = np.stack([
-            np.random.default_rng(np.random.SeedSequence([seed, key])).normal(size=(steps, SAMPLES, d + 1))
+            np.random.default_rng(np.random.SeedSequence([seed, key]))
+            .normal(size=(sample_blocks, steps, SAMPLES, d + 1))
+            .transpose(0, 2, 1, 3).reshape(samples, steps, d + 1)
             for key in ids
-        ]).swapaxes(1, 2)
+        ])
         timings["sample_innovations_s"] += time.perf_counter() - start_time
         start_time = time.perf_counter()
         target_paths = target_model.generate_batch(encoded, noise[..., :d])
         timings["rollout_target_s"] += time.perf_counter() - start_time
         start_time = time.perf_counter()
-        candidate_paths = np.empty((n, k, SAMPLES, steps, d + 1))
+        candidate_paths = np.empty((n, k, samples, steps, d + 1))
         for model, columns, inputs in routes:
             count = len(columns)
             paths = model.generate_batch(inputs, np.repeat(noise, count, axis=0))
-            candidate_paths[:, columns] = paths.reshape(n, count, SAMPLES, steps, d + 1)
+            candidate_paths[:, columns] = paths.reshape(n, count, samples, steps, d + 1)
         timings["rollout_all_candidates_s"] += time.perf_counter() - start_time
         yield controls.decode(family, target_paths)[:, None], controls.decode(family, candidate_paths[..., :d])
 
 
-def measure(case, query, models, target, context, timings, *, operator_conditioned=False):
+def measure(case, query, models, target, context, timings, *, operator_conditioned=False, sample_blocks=1):
     identity = {field: case.metadata[field] for field in extension.KEY_FIELDS}
     rows = [dict(identity, origin=origin, family=query.family, query=query.task.id, kind=query.kind)
             for origin in query.starts]
@@ -329,6 +335,7 @@ def measure(case, query, models, target, context, timings, *, operator_condition
     for target_paths, candidate_paths in physical_forecasts(
         identifiers, models, target, context, timings, family=query.family, model_group=query.model_group,
         steps=query.task.horizon_frames, candidates=query.candidates, operator_conditioned=operator_conditioned,
+        sample_blocks=sample_blocks,
     ):
         tick = time.perf_counter()
         scores = score_ensembles(query.task, query.family, np.concatenate((target_paths, candidate_paths), axis=1), labels)
@@ -362,6 +369,11 @@ def fit_utility(records):
                    for name, entries in candidates.items()}
         fixed[kind] = sorted(candidates, key=lambda name: (-average[name], name))
     return rankers, fixed, scales
+
+
+def ranker_artifact(rankers):
+    return {name: {field: value.tolist() if isinstance(value, np.ndarray) else value
+                   for field, value in vars(ranker).items()} for name, ranker in rankers.items()}
 
 
 def decisions(case, query, indices, context, features, rankers, fixed, timings):
@@ -586,11 +598,8 @@ def run(atlas_root, cohort, archive, reference, folds, timings, *, refine_contac
     training = [dict(identities=rows, candidates=[c.name for c in q.candidates],
                      static=static.tolist(), full=full.tolist(), gain=gains.tolist())
                 for _, q, rows, static, full, gains in records]
-    learned = {name: {**vars(ranker),
-                      **{field: getattr(ranker, field).tolist() for field in ("mean", "scale", "coef")}}
-               for name, ranker in rankers.items()}
     return dict(training=training, layouts=layouts, rows=result), dict(
-        fold_dynamics=fold_fits, dynamics=fit, rankers=learned, scales=scales, fixed=fixed)
+        fold_dynamics=fold_fits, dynamics=fit, rankers=ranker_artifact(rankers), scales=scales, fixed=fixed)
 
 
 def main():

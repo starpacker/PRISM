@@ -42,6 +42,10 @@ def restore_model(state, ridge):
                            state["observed_frames"], state["decay"])
 
 
+def restore_ranker(state):
+    return GainRanker(**{name: np.asarray(value) if name != "intercept" else value for name, value in state.items()})
+
+
 def positional_task_description(task, topology):
     """Express the same addressed atoms through chain-relative topology positions."""
     def convert(node):
@@ -244,8 +248,7 @@ def main():
         raise FileExistsError(args.out)
     coverage._write(locked, contract)
     atlas_root = Path(tomllib.loads((coverage.ROOT / "configs/local.toml").read_text())["paths"]["atlas"])
-    ranker = GainRanker(**{name: np.asarray(value) if name != "intercept" else value
-                           for name, value in fitted["rankers"]["learned"].items()})
+    ranker = restore_ranker(fitted["rankers"]["learned"])
     models = {name: restore_model(state, parent["dynamics_ridge"]) for name, state in fitted["dynamics"].items()}
     results, failures = [], []
     for row in to_replay:

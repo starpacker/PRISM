@@ -349,3 +349,48 @@ def test_contact_measurement_records_the_event_lead_it_scores(monkeypatch):
 
     assert [row["event_lead"] for row in rows] == [3, None]
     np.testing.assert_array_equal(scores[:, 0, 0], [0.0, 1.0])
+
+
+def test_additional_training_paths_preserve_every_registered_innovation():
+    from scripts import v2_benchmark_atlas_context as trial
+
+    class Innovations:
+        def generate_batch(self, history, noise):
+            return noise
+
+    models = {("distance", label): Innovations() for label in ("target", "augmented")}
+    histories = (np.ones((2, 4, 1)), np.ones((2, 4, 2)))
+
+    def paths(blocks):
+        return list(trial.physical_forecasts(
+            [("first",), ("second",)], models, *histories, defaultdict(float),
+            family="T04", model_group="distance", steps=3, candidates=(), sample_blocks=blocks,
+        ))
+
+    registered, expanded = paths(1), paths(4)
+    assert len(registered) == len(expanded) == len(trial.SEEDS)
+    for (target_base, aux_base), (target_more, aux_more) in zip(registered, expanded, strict=True):
+        assert aux_more.shape[2] == 4 * trial.SAMPLES
+        np.testing.assert_array_equal(target_more[:, :, :trial.SAMPLES], target_base)
+        np.testing.assert_array_equal(aux_more[:, :, :trial.SAMPLES], aux_base)
+        np.testing.assert_array_equal(aux_more[:, :1], target_more)
+        assert not np.array_equal(aux_more[:, :, trial.SAMPLES:2 * trial.SAMPLES], aux_base)
+
+
+def test_training_sampling_stability_separates_ties_and_uses_held_seed():
+    from scripts.v2_benchmark_atlas_context_sampling import stability_counts
+
+    scores = np.array([
+        [[0.0] * 3, [0.5] * 3, [0.2, 0.3, 0.4], [0.8, 0.7, 0.6]],
+        [[0.0] * 3, [0.5] * 3, [0.0, 1.0, 0.0], [0.2] * 3],
+        [[0.0] * 3, [0.5] * 3, [0.5] * 3, [0.8] * 3],
+    ])
+
+    result = stability_counts(scores, np.array([0, 1, 2]), fixed=0)
+
+    assert result["windows"] == 3
+    assert result["nonfixed_pairs"] == 6
+    assert result["sign_flip_pairs"] == 1
+    assert result["unique_winner_windows"] == 2
+    assert result["same_unique_winner_windows"] == 1
+    assert result["held_minus_fixed_sum"] == pytest.approx((0.3 - 0.5) + (1.4 / 3 - 0.5))
