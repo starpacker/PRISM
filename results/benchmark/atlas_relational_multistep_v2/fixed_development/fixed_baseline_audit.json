@@ -1,0 +1,365 @@
+{
+  "comparisons": {
+    "validation_protein/T02": {
+      "mixed_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          -0.013597066171491801,
+          0.026683591943627034
+        ],
+        "clusters": 40,
+        "control": 0.2046565645979889,
+        "delta": 0.005194559824210859,
+        "n": 496,
+        "score": 0.20985112442219975
+      },
+      "single_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          -0.020939375471272212,
+          0.016595256500772697
+        ],
+        "clusters": 40,
+        "control": 0.2046565645979889,
+        "delta": -0.0033440087022204032,
+        "n": 496,
+        "score": 0.20131255589576852
+      }
+    },
+    "validation_protein/T04": {
+      "mixed_multi-minus-direct_hgb": {
+        "ci95": [
+          0.038961454285780905,
+          0.11318189589957635
+        ],
+        "clusters": 40,
+        "control": 0.19676123302056475,
+        "delta": 0.07585261472776379,
+        "n": 496,
+        "score": 0.27261384774832853
+      },
+      "mixed_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          0.007249199363823384,
+          0.030497293925903127
+        ],
+        "clusters": 40,
+        "control": 0.2528962831105165,
+        "delta": 0.019717564637812025,
+        "n": 496,
+        "score": 0.27261384774832853
+      },
+      "mixed_multi-minus-hgb_ema_rms3": {
+        "ci95": [
+          0.037260805013647286,
+          0.12160967565568805
+        ],
+        "clusters": 40,
+        "control": 0.19204644792716435,
+        "delta": 0.08056739982116419,
+        "n": 496,
+        "score": 0.27261384774832853
+      },
+      "single_multi-minus-direct_hgb": {
+        "ci95": [
+          0.0037768227612338594,
+          0.07197103840326223
+        ],
+        "clusters": 40,
+        "control": 0.19676123302056475,
+        "delta": 0.03592375260590851,
+        "n": 496,
+        "score": 0.23268498562647322
+      },
+      "single_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          -0.0318389954743562,
+          -0.007356570601835294
+        ],
+        "clusters": 40,
+        "control": 0.2528962831105165,
+        "delta": -0.02021129748404326,
+        "n": 496,
+        "score": 0.23268498562647322
+      },
+      "single_multi-minus-hgb_ema_rms3": {
+        "ci95": [
+          0.013454248663631723,
+          0.06800495630357614
+        ],
+        "clusters": 40,
+        "control": 0.19204644792716435,
+        "delta": 0.04063853769930891,
+        "n": 496,
+        "score": 0.23268498562647322
+      }
+    },
+    "validation_protein/T11": {
+      "mixed_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          -0.007582644658482913,
+          0.06690719371676507
+        ],
+        "clusters": 40,
+        "control": 0.04792584986759305,
+        "delta": 0.02525525555096258,
+        "n": 496,
+        "score": 0.07318110541855564
+      },
+      "single_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          -0.009874021635257033,
+          0.062357360699519776
+        ],
+        "clusters": 40,
+        "control": 0.04792584986759305,
+        "delta": 0.021839190127031508,
+        "n": 496,
+        "score": 0.06976503999462458
+      }
+    },
+    "validation_replica/T02": {
+      "mixed_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          -0.019756711149207615,
+          0.0312933634916869
+        ],
+        "clusters": 22,
+        "control": 0.2154254715909102,
+        "delta": 0.0020505237054399476,
+        "n": 226,
+        "score": 0.2174759952963502
+      },
+      "single_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          -0.025668974585292183,
+          0.01667476000357852
+        ],
+        "clusters": 22,
+        "control": 0.2154254715909102,
+        "delta": -0.00678053407827471,
+        "n": 226,
+        "score": 0.20864493751263546
+      }
+    },
+    "validation_replica/T04": {
+      "mixed_multi-minus-direct_hgb": {
+        "ci95": [
+          0.05668795576579123,
+          0.166357837192522
+        ],
+        "clusters": 22,
+        "control": 0.1574367497788032,
+        "delta": 0.10949833251864304,
+        "n": 226,
+        "score": 0.2669350822974462
+      },
+      "mixed_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          0.017360951550709852,
+          0.05277358753412625
+        ],
+        "clusters": 22,
+        "control": 0.2332744476709764,
+        "delta": 0.03366063462646974,
+        "n": 226,
+        "score": 0.2669350822974462
+      },
+      "mixed_multi-minus-hgb_ema_rms3": {
+        "ci95": [
+          0.030053696971025036,
+          0.17362481751452447
+        ],
+        "clusters": 22,
+        "control": 0.17075835970471961,
+        "delta": 0.09617672259272657,
+        "n": 226,
+        "score": 0.2669350822974462
+      },
+      "single_multi-minus-direct_hgb": {
+        "ci95": [
+          0.01537913761546822,
+          0.1099876592670305
+        ],
+        "clusters": 22,
+        "control": 0.1574367497788032,
+        "delta": 0.05926115136771007,
+        "n": 226,
+        "score": 0.21669790114651324
+      },
+      "single_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          -0.02598118923599066,
+          -0.007371324391994987
+        ],
+        "clusters": 22,
+        "control": 0.2332744476709764,
+        "delta": -0.016576546524463196,
+        "n": 226,
+        "score": 0.21669790114651324
+      },
+      "single_multi-minus-hgb_ema_rms3": {
+        "ci95": [
+          -0.011644896763196487,
+          0.10761004788917207
+        ],
+        "clusters": 22,
+        "control": 0.17075835970471961,
+        "delta": 0.04593954144179364,
+        "n": 226,
+        "score": 0.21669790114651324
+      }
+    },
+    "validation_replica/T11": {
+      "mixed_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          -0.01726387789029634,
+          0.051684356972916234
+        ],
+        "clusters": 22,
+        "control": 0.07881245091462284,
+        "delta": 0.014996103186111854,
+        "n": 226,
+        "score": 0.0938085541007347
+      },
+      "single_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          -0.017484569165681755,
+          0.05288365465540899
+        ],
+        "clusters": 22,
+        "control": 0.07881245091462284,
+        "delta": 0.014945473701182018,
+        "n": 226,
+        "score": 0.0937579246158049
+      }
+    },
+    "validation_replica_3/T02": {
+      "mixed_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          -0.019665291442384134,
+          0.020687030744531834
+        ],
+        "clusters": 23,
+        "control": 0.24577655021689668,
+        "delta": 0.0005629682283481032,
+        "n": 240,
+        "score": 0.24633951844524485
+      },
+      "single_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          -0.027137921283285,
+          0.012120230252391444
+        ],
+        "clusters": 23,
+        "control": 0.24577655021689668,
+        "delta": -0.0075844576164548795,
+        "n": 240,
+        "score": 0.23819209260044188
+      }
+    },
+    "validation_replica_3/T04": {
+      "mixed_multi-minus-direct_hgb": {
+        "ci95": [
+          -0.010507126897796785,
+          0.09753934969298168
+        ],
+        "clusters": 23,
+        "control": 0.2191668121278386,
+        "delta": 0.044555560910799145,
+        "n": 240,
+        "score": 0.26372237303863777
+      },
+      "mixed_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          -0.004135012502295517,
+          0.017679293029705584
+        ],
+        "clusters": 23,
+        "control": 0.2567251023433089,
+        "delta": 0.006997270695328897,
+        "n": 240,
+        "score": 0.26372237303863777
+      },
+      "mixed_multi-minus-hgb_ema_rms3": {
+        "ci95": [
+          0.02464110547597591,
+          0.11558781474066974
+        ],
+        "clusters": 23,
+        "control": 0.19559355060828457,
+        "delta": 0.0681288224303532,
+        "n": 240,
+        "score": 0.26372237303863777
+      },
+      "single_multi-minus-direct_hgb": {
+        "ci95": [
+          -0.01782725936471233,
+          0.08595494866824416
+        ],
+        "clusters": 23,
+        "control": 0.2191668121278386,
+        "delta": 0.034010391224155265,
+        "n": 240,
+        "score": 0.25317720335199384
+      },
+      "single_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          -0.024077229618584904,
+          0.024767259343728424
+        ],
+        "clusters": 23,
+        "control": 0.2567251023433089,
+        "delta": -0.003547898991314971,
+        "n": 240,
+        "score": 0.25317720335199384
+      },
+      "single_multi-minus-hgb_ema_rms3": {
+        "ci95": [
+          0.01564715449134611,
+          0.1069514397688279
+        ],
+        "clusters": 23,
+        "control": 0.19559355060828457,
+        "delta": 0.057583652743709336,
+        "n": 240,
+        "score": 0.25317720335199384
+      }
+    },
+    "validation_replica_3/T11": {
+      "mixed_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          -0.0004838418228800417,
+          0.07969078615286929
+        ],
+        "clusters": 23,
+        "control": 0.11008131747247452,
+        "delta": 0.03866574181818147,
+        "n": 240,
+        "score": 0.14874705929065596
+      },
+      "single_multi-minus-fixed_VAR_H": {
+        "ci95": [
+          0.004056069487248035,
+          0.08385970458995143
+        ],
+        "clusters": 23,
+        "control": 0.11008131747247452,
+        "delta": 0.04221481708253634,
+        "n": 240,
+        "score": 0.15229613455501087
+      }
+    }
+  },
+  "failures": [],
+  "helper_hashes": {
+    "compare_group": "71f1b2b095e1d49eebab20de355f6c3bf8a65a5cdf21ef94749f3d0fb86ad119",
+    "innovations": "e4998249c000bbd81c230f7dd9069b467189924a6245d8d0d6ff8cc8ccb43e50",
+    "raw_window": "1459d05cd3302bfff3076ca26df166f7de91574626dc1407c8d54279b4ffe08b",
+    "reference_case": "b5dea2eeb04bd13743ea4ebe66332a7d292bea160cb956ef0068887f5d54319d",
+    "static_data": "882c16cee40617f06e91ad16e8561f92743fd2f228ee1048e5bac911a4e0b654",
+    "translate": "50cebb1cb73f88e7663e9836b48b564869182989db329c8ee37bd882746cf1e6"
+  },
+  "max_abs_single_one_independent_score_error": 4.440892098500626e-16,
+  "native_comparison_seed_scores": 25974,
+  "provenance": "supplementary registered-window lookup of pre-existing strong references following the frozen primary analysis; no refit",
+  "reference_sha256": "e3e42b087499192fca4ed532d9c38e70ecdfdbaffbf9bea124a4b77e8c1457a6"
+}
