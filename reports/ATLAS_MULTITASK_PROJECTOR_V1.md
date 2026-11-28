@@ -1,5 +1,7 @@
 # ATLAS 局部与全链任务的同前缀 Projector 复验
 
+> **物理量更正（2026-11-28）**　本报告保存更正前的实验。旧 T02 扭转角和由其训练的共享排序器已撤回用于论文比较。原子身份与冻结起点可追溯，更正后的物理角、同窗对照和共训模型见[物理扭转角核验](ATLAS_T02_PHYSICAL_V2.md)及[重训结果](ATLAS_PHYSICAL_TORSION_PROJECTOR_V2.md)。
+
 ## 冻结任务和覆盖
 
 在已登记的 ATLAS T02 主链扭转和 T04 接触上接入 T11 质量加权回转半径首达。T11 保留原冻结尺度乘以 Cα 数的三次方根作为阈值，初始末帧未超过阈值才纳入风险集，越阈需两帧驻留。三项任务共用 **0.1 ns 采样、2 ns 观察和 5 ns 未来**。T02 用圆周能量分数，T04 用确认事件 Brier，T11 用 49 个可识别首达时点的平均 Brier。按系统、独立 replica 和起始帧配对。局部任务实例从该起点已符合资格的任务中由冻结种子与任务身份确定。未见蛋白的 496 个 T11 窗及 36 个已知事件逐窗与历史归档一致。[冻结协议](../results/benchmark/atlas_multitask_protocol_v1.config.json) · [原轨迹覆盖](../results/benchmark/atlas_multitask_protocol_v1.coverage.json)

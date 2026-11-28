@@ -1,5 +1,7 @@
 # ATLAS 同动态状态宽度的线性投影对照
 
+> **物理量更正（2026-11-28）**　本报告保存更正前的实验。旧 T02 扭转角和由其训练的共享排序器已撤回用于论文比较。原子身份与冻结起点可追溯，更正后的物理角、同窗对照和共训模型见[物理扭转角核验](ATLAS_T02_PHYSICAL_V2.md)及[重训结果](ATLAS_PHYSICAL_TORSION_PROJECTOR_V2.md)。
+
 在原 8,156 个 T02/T04 开发窗上加入 PCA、tICA 和 VAMP。三个对照从相同的查询局部候选库压缩一个标量，连同精确目标变量交给相同形式的流式推进器。候选库对齐到按名字定义的物理模板，缺失模板用其训练均值填充。投影只用原 30 个训练 R1 序列簇拟合。tICA 和 VAMP 的 lag 为 1 ns，协方差配对在每条训练轨迹内。三个推进器使用相同训练起点，T04 均沿用七个提前量的多步目标。目标量模型参数和逐种子参考评分与冻结归档一致。[对照配置](../results/benchmark/projector_atlas_linear_controls_v2.config.json) · [拟合参数](../results/benchmark/projector_atlas_linear_controls_v2.fit.json)
 
 各组都使用 21 帧合法前缀、0.1 ns 网格、5 ns 自由推进，每颗种子各 32 条路径。T02 和 T04 的持续状态各为 6 和 4 个标量。线性组合的支撑集为 9–13 个辅助 Cα，849 个查询的中位数为 12。学习排序生成端所保留的一个辅助变量使用 2–4 个 Cα。所有方法均可获得相同的原始坐标前缀，学习排序也能查看候选库的多个前缀值。[逐窗和支撑集](../results/benchmark/projector_atlas_linear_controls_v2.raw.json.gz)
