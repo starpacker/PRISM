@@ -1,0 +1,101 @@
+{
+  "arms": [
+    "four_one",
+    "four_multi",
+    "four_markov",
+    "three_multi",
+    "frozen_linear"
+  ],
+  "bootstrap_seed": 20261202,
+  "code_commit": "106a446891d6d05ad4758bc4f5d55cbc02d2c81f",
+  "draws": {
+    "T02": 32,
+    "T03": 32,
+    "T04": 32,
+    "T11": 64
+  },
+  "elapsed_s": 23.280130297876894,
+  "geometry": "native development replay into disjoint observed/target archives",
+  "metric_rows": {
+    "T02": 962,
+    "T03": 2961,
+    "T04": 962,
+    "T11": 962
+  },
+  "observation": "21 physical observations at 0.1 ns, independent sample noise, 50 future steps",
+  "parents": {
+    "/liuyutian/PRISM/results/benchmark/task_coverage_atlas_t02_t04_v2_config.json": "b4f4df9e085c23384f1406dc7136c234b9c16ccae546408b8f5dfaee7722c410",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "results/benchmark/atlas_equal_space_time_v1.raw.json.gz": "cd5e7e7e81c644da3027a53df0ea2e917364593e5969b112634aaa89c23e76cf",
+    "results/benchmark/atlas_equal_space_time_v1.summary.json": "ae6a6193c9db9d1f01c605ab0f89f81cd741812be95dd5d59a09a867f7710452",
+    "results/benchmark/atlas_multitask_foldwise_t11_v1.raw.json.gz": "744e0c07a98b4a6cf4c2a543d70e4d380a0d762283f4e6cd2364e16a8b42546c",
+    "results/benchmark/atlas_multitask_foldwise_t11_v1.summary.json": "57a6f8165a85848a65d014719763a522234e56db7b65b5bbb324246c816b0e4d",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.lineage.json": "10bd9b9a2c22b7b36422d546917acf9ea1abf62e5017054879947fef27317611",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.raw.json.gz": "78a82fb9dd8b94735451c4b084876fb9c4ab65591884d44e33cefc635a9d740b",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.summary.json": "c8d1390dbd999ab03c65cd888fc3123da9f09ab41bdb09623b452a7aea8338d3",
+    "results/benchmark/atlas_multitask_protocol_v1.config.json": "3619e61bb95a17df8db2894439aa079685b8abf977f6c36741a59f4c8a603f20",
+    "results/benchmark/atlas_multitask_protocol_v1.coverage.json": "8edc625198c4e8af545be5b849b1b98bae8ae032da4583d826c9b7c4d72be23b",
+    "results/benchmark/atlas_shared_noise_v1/config.json": "3072bb9c4ae4de064dfa2c04d25c64adc38c0424d9e9715ddebd2c4d5e8abfaf",
+    "results/benchmark/atlas_shared_noise_v1/fit.json": "7c232ab9d4f80c07f4d72a4eced6b3f0d43d1e690205e31bd6a3b7732fa8877f",
+    "results/benchmark/atlas_shared_noise_v1/raw.json.gz": "7c966d531d4f6937534701a23a5fac0d456fb838f82107ed6a35c6167f4d7f6e",
+    "results/benchmark/atlas_shared_noise_v1/replay.json": "f56a53b0fd07803c3ab62ffd2225e1f273148ffa74bff881635e8e4cee3009c7",
+    "results/benchmark/atlas_shared_noise_v1/summary.json": "4d9b118f0c4916d99b19992d0468b6fbc4980ab762a2e6494ea997886eb3e4ba",
+    "results/benchmark/atlas_t03_context_v1/config.json": "1f19c58ec74a802f3302a9a3a7bf5fa72f1225329fa92c978d5060c9acc6f163",
+    "results/benchmark/atlas_t03_context_v1/fit.joblib": "f7f93801be29f1ec838e8c22bc3fff342acef72678ba9c5d69886516a0f87c25",
+    "results/benchmark/atlas_t03_context_v1/forecast.json.gz": "dc5ab608f1467c759b3a24d228c4cfb91c114bddcf0964c9039e52291ae9ecb7",
+    "results/benchmark/atlas_t03_context_v1/oof.json.gz": "f38700f399f9ae35b1a6366f37630db1baa4ce3bd0398a567af248a779ee8da3",
+    "results/benchmark/atlas_t03_context_v1/raw.json.gz": "89a332397549e7d5414465ee4999b2f76de3baa18c4dc25fce29b8268efe2dfd",
+    "results/benchmark/atlas_t03_context_v1/replay.json": "761bd62dd7c4e224b7b67634800a9014e8a7a8790f8d56b450392dede4aa394a",
+    "results/benchmark/atlas_t03_context_v1/summary.json": "da42f0dee9266c108e81c92d472899443cb0c8dd718f2bcebd5b6605e72e228d",
+    "results/benchmark/atlas_t03_rotamer_v1/config.json": "d19def0b017c9719ddeabf902998a96dedd34af69b01490b5cb7b64e70522947",
+    "results/benchmark/atlas_t03_rotamer_v1/direct.joblib": "1ffc1b1374dbd2f494b074f7479afa3de7c75f727a23fef59a0b96ab32f0e270",
+    "results/benchmark/atlas_t03_rotamer_v1/fit.json": "10fdff3014b7887c7a008ccaadd9a6b5890493585bcb1c80d9d7eb8b48a9de0e",
+    "results/benchmark/atlas_t03_rotamer_v1/forecast.json.gz": "3f9e7d4dfbef54d74935df4871dab86690e8a78b1187fd94f91de56eff977a4f",
+    "results/benchmark/atlas_t03_rotamer_v1/raw.json.gz": "4c7effbe8037ec298e2dfc5c71f250b78b43e94de32f7b4218a476ce519902ad",
+    "results/benchmark/atlas_t03_rotamer_v1/replay.json": "0d3c3e4e8fe7b180b7357387826750fca6cf01c371ac79bebd0dcc666430f4e8",
+    "results/benchmark/atlas_t03_rotamer_v1/summary.json": "389954673e5de9b9beae4b6b99a25085b164f2ae1134dd09a2d4004ada65f7d9",
+    "results/benchmark/atlas_t03_taskspec_v1/config.json": "2812cf8e45c8b79c85548dd16bd1a314af70f0e803d2f3c26c2d266940bbb18d",
+    "results/benchmark/atlas_t03_taskspec_v1/forecasts.json.gz": "10757333289a8908153fa6b00574f9d560daf3876a5a6eb3162378ca670f717d",
+    "results/benchmark/atlas_t03_taskspec_v1/scores.json.gz": "e9fc4a508db8d4d818cc6558562ef8d80d9d39aa8cf360e94ae766c7baf6b1c8",
+    "results/benchmark/atlas_t03_taskspec_v1/summary.json": "b887d600caefe9b228662bc6af14d42dae6474838d6a4b3438a5c906196b771a",
+    "results/benchmark/atlas_t11_onset_memory_v1.config.json": "29e9dd9238540e4ee67ddc301fc367105c2a7a032b6208efd8c2c58ba0fda8dd",
+    "results/benchmark/atlas_t11_onset_memory_v1.fit.json": "3fd6655a5a229c0e1e2318ceb90ce15be0faabe521a4e18613612ef46c280eda",
+    "results/benchmark/atlas_t11_onset_memory_v1.raw.json.gz": "4783c0231b920db26b757a5484125e95c30b808ccde57b6510c79fde642a24af",
+    "results/benchmark/atlas_t11_onset_memory_v1.replay.json": "294b4974d019583b5da0d67013e835828937356f5e1516fb22ddcc3fe45a948c",
+    "results/benchmark/atlas_t11_onset_memory_v1.summary.json": "2d2a6e411d7f32ee6252d859e8c55c55169a39b6a334bca686387cfc9d7fe068",
+    "results/benchmark/projector_atlas_r3_v1.config.json": "7e932b1c628b16c675fc1ff04a3a36e4058d89b45806de811020bfa28b0a5c09"
+  },
+  "primary": {
+    "T02": "circular energy",
+    "T03": "49-lead circular first-passage CDF Brier",
+    "T04": "event Brier",
+    "T11": "49-lead expansion CDF Brier"
+  },
+  "replay": "one predeclared lexicographically first identity per family and track, fresh prefix and exact same seeded ensembles",
+  "sample_seeds": {
+    "T02": [
+      20261128,
+      20261129,
+      20261130
+    ],
+    "T03": [
+      20261128,
+      20261129,
+      20261130
+    ],
+    "T04": [
+      20261128,
+      20261129,
+      20261130
+    ],
+    "T11": [
+      20261127,
+      20261128,
+      20261129
+    ]
+  },
+  "schema": "prism-neural-four-family-development-v1",
+  "source_sha256": "ad246515fbb8b25662dddecfafece55a70045542fc944b2705a4d3fd0b8ac169",
+  "statistics": "mean sample seeds inside window, then mean matched training seeds, then mean windows per system, then equal sequence clusters by role; 5000 paired cluster draws; report each training seed",
+  "train_seeds": "all three seeds of all four frozen learned arms; three_multi has no T03 training"
+}
