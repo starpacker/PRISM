@@ -1,0 +1,100 @@
+{
+  "W_ns": 2.0,
+  "checkpoints": {
+    "results/benchmark/atlas_t04_passage_training_v1.config.json": "49085b2fb89fad6ca2e96226e8abb9974df32fac773dba3c3da9905baf68078a",
+    "results/benchmark/atlas_t04_passage_training_v1.fit.json": "39f38a1f13e4fed8b65fc7c87c23dbe9ac3726a6f905108d3170682eab231ea2",
+    "results/benchmark/atlas_t04_passage_training_v1.raw.json.gz": "c200e0ec9ecd77aad367195f5ece556466acc4a4b0bbb35c4c676c6a169f358e",
+    "results/benchmark/atlas_t04_passage_training_v1.summary.json": "a532a066e0530c1edc9dc362666f38e3d8f3b18474dc5e93719252828de519a3",
+    "results/benchmark/projector_atlas_r3_scored_v1.config.json": "fb8907a9b826489576a4904e37245bd66b5686a0f87b08e61bf53ee5de1818d9",
+    "results/benchmark/projector_atlas_r3_scored_v1.raw.json.gz": "ff933295a77d78480ebcbf8911f66a1452fb77c371b7caf253d4aa5c84c965c7",
+    "results/benchmark/projector_atlas_r3_scored_v1.summary.json": "5ea69c1eff911848e66975ccab9019e758a28b74ce77d7938e24914beddb79eb",
+    "results/benchmark/projector_atlas_r3_v1.config.json": "7e932b1c628b16c675fc1ff04a3a36e4058d89b45806de811020bfa28b0a5c09",
+    "results/benchmark/projector_atlas_r3_v1.coverage.json": "fc23e5a5a450d0a6533e6d6e66dfa73a9069fc33ff52c37a3e5a7062eb9f3ff7",
+    "results/benchmark/projector_atlas_utility_sampling_v1.config.json": "3b6b0ea4436f22d11cf1e12b3b8c33ea960d16befe7b98db418479a2f64c437c",
+    "results/benchmark/projector_atlas_utility_sampling_v1.fit.json": "6735ff7cc213ab8dae28d3170b3d7e8f260888831dd1494c368a4cfc5b7b20c5",
+    "results/benchmark/projector_atlas_utility_sampling_v1.raw.json.gz": "dd123b074360ce57a644a1a5b8e4c1230da067d942927b06dfd2d45cd227002a",
+    "results/benchmark/projector_atlas_utility_sampling_v1.summary.json": "1a78b6dd0d48550dd9664b0f426940885c4c29ba994e8c2c742ab9cd97ba084c"
+  },
+  "code_commit": "52fda26c8fa10fb8ae0bbb587f8d5d866dcdd384",
+  "code_sha256": {
+    "prism/data.py": "f17affa26acfe79ae68a7f66c790d7cd83b0f9f283ad918d90dac0da51441faa",
+    "prism/memory.py": "f3408a09eaaadb3613712de8cba3deb688d22afdc3087ffce0949d35c3f874ef",
+    "prism/v2/atlas.py": "1ec210a493f7d62fd8a8ce3e7752f7d06b55fcf22054d7b7bf7f8b2a8a9fa1cb",
+    "prism/v2/context_projector.py": "06cdccb90caa1619438be996fbf8b9d81a4280c93c56d0ac9ca05d310619503a",
+    "prism/v2/dynamics.py": "397711356e94592062f481b2565300feeaf418eb62a1c52d11fd6c9dfd26d46a",
+    "prism/v2/labels.py": "1e5267abf662c6034bdaa4ee267bcb576e279023d98652e08292406495eaa442",
+    "prism/v2/multistep_memory.py": "4eeb41d9be6927a7e4e6dc72f41df88a2a496cce8769fbee5ea5e5eb1935318d",
+    "prism/v2/operators.py": "fb7f607cfdde507f9498e1df826fbe6987c8f2cc15096429c38ad08d464ed955",
+    "prism/v2/passage_training.py": "7d0c150b0fbd0d8bc7907dfda669f540757e22f8f896df788dc694d8613e3457",
+    "prism/v2/query_projector.py": "824f69487932ddaf6cce0eb2f6b0f894d5d653e91f7ed5649d8cb767274b54fe",
+    "prism/v2/state_dependent_noise.py": "aa42e62eef77e37ed250a751dde2d410d401e6b8835cb3604abe77c7bc0c0dab",
+    "prism/v2/streaming_memory.py": "953e28596449b88440ecd5f086bf0cd4dd92be0c11b1751e6fbab759b545be09",
+    "prism/v2/taskspec.py": "07084f0d7ca1a8ea4e8f2a99881b43a0b647b9f57bcabf29eb3040502b617f02",
+    "prism/v2/volatility_memory.py": "34446a9b4db0f8e34a1687a15d3a9197add2ec2d079a109b23832cc81f617ae5",
+    "scripts/v2_benchmark_atlas_contact_memory.py": "e8832ca0789ffc0af1ea95795ab535b691554901ebfa97b7a6ecb922c5d53529",
+    "scripts/v2_benchmark_atlas_contact_volatility.py": "4b64a28223e9d16bc646e3ce32b2a86bb380a75928dabcbadfc8d17c7eb67955",
+    "scripts/v2_benchmark_atlas_context.py": "2ae21acc05fb873829d90467f1574bd388f085ac1006965db458d8f864f1b630",
+    "scripts/v2_benchmark_atlas_context_sampling.py": "c834a47a24e2798abca6187f4de6ce5757e432247ba3dcf5ea358033bdd0a367",
+    "scripts/v2_benchmark_atlas_controls.py": "a4edd82394dd33489793b569fa62d089531b2d7f00fd4accc2f89cfceba59fbb",
+    "scripts/v2_benchmark_atlas_passage.py": "476b5355991fe36d11d9f495c41efb86d4e8a2754b9ee444fc23a15b8361db68",
+    "scripts/v2_benchmark_atlas_passage_projector.py": "cb8ba533cb8c45686c9b3d14cef9ad9194dcea7030628e301f2f04c6a5d3425e",
+    "scripts/v2_benchmark_atlas_r3_scores.py": "008e1b46ccf95ce24d24ee00c37c30e519f3114b033a2cdb3ddb0bf29fce6346",
+    "scripts/v2_benchmark_task_coverage.py": "e990382f3e54f1c873854803f335972b7d53a6e8aac6ccc84a7aa47625a109c7",
+    "scripts/v2_benchmark_task_coverage_v2.py": "7ae442151d5afcb3fd83ddb94bbc04445a02df03ff6d85beb979a31a12bccabd",
+    "scripts/v2_replay_atlas_context.py": "39b6df41205a8319970c6ee8fdf9a9f1381361515fd30638d080fb117f20cb27"
+  },
+  "comparison": "same training ensemble and drift; constant refit versus fixed prefix power versus rolling generated power",
+  "metric": "frozen 5 ns strict T04 passage Brier and diagnostic distance CRPS",
+  "parents": {
+    "results/benchmark/atlas_controls_t02_t04_v1_config.json": "4896363a9ebac48ee562d1ac84ef8d5f1ff3ba863639bec9e4fcc339de69acdf",
+    "results/benchmark/atlas_controls_t02_t04_v1_raw.json": "fb78167c73ba30e2938e6e06186adc33c2f51a149c46457f89a9e994ec7fb305",
+    "results/benchmark/contact_memory_atlas_v1.config.json": "caca56c620703b00cb51a9573fbd99eb4f0f8cb2fcf1a960a67e82a9433f1b64",
+    "results/benchmark/contact_memory_atlas_v1.raw.json.gz": "3cd736354cbb15be9405c36d1f7d13c3c529ea51922637c00b48ab28b4b8dfaf",
+    "results/benchmark/contact_memory_atlas_v1.summary.json": "99debb5255d78c5472064d426a80c8e07bbd62700570c5ea59b209fe3be97da0",
+    "results/benchmark/task_coverage_atlas_t02_t04_v2_config.json": "b4f4df9e085c23384f1406dc7136c234b9c16ccae546408b8f5dfaee7722c410",
+    "results/benchmark/task_coverage_atlas_t02_t04_v2_raw.json": "067c2f74ab5bd58f7d41403cb0bec83befb3f5f442abf48466af60e82c38399c"
+  },
+  "persistent_scalars": {
+    "path_passage_a": 2,
+    "prefix_volatility": 3,
+    "refit_constant": 2,
+    "rolling_volatility": 3
+  },
+  "prediction_ns": 5.0,
+  "rollout_seeds": [
+    20261128,
+    20261129,
+    20261130
+  ],
+  "samples": 32,
+  "schema": "prism-atlas-t04-volatility-memory-v1",
+  "stride_ns": 0.1,
+  "train": {
+    "drift": "original path-passage A",
+    "event_leads": [
+      5,
+      10,
+      20,
+      35,
+      50
+    ],
+    "independent_pairs": 24,
+    "maxiter": 40,
+    "memory_decay": "same fixed decay as slow state",
+    "parameters": "noise shift and power slope",
+    "path_leads": [
+      1,
+      2,
+      5,
+      10,
+      20,
+      35,
+      50
+    ],
+    "reference_power": "median normalized squared increment in training prefixes",
+    "seed": 20261210,
+    "temperature": 0.01,
+    "track": "only R1 risk windows",
+    "warm_start": "path_passage_a"
+  }
+}

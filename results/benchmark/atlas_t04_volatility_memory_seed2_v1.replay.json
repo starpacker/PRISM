@@ -1,0 +1,271 @@
+{
+  "config_sha256": "19e4688e95d15b4c3d9d719bad8a7fafb46c06556ae41f17abc0e8f25680bb6a",
+  "failures": [],
+  "fit_sha256": "7505e6dc9018f36a85d1989aa92d8ae56b027056d6f6f8a6e272cbb6c324a24d",
+  "results": [
+    {
+      "distance_crps_max_delta": 0.0,
+      "identity": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica",
+        "T04_formation_52_65",
+        20
+      ],
+      "kind": "formation",
+      "loading_s": 0.09777004737406969,
+      "probability_max_delta": 0.0,
+      "timings_s": {
+        "innovations_s": 0.00034477002918720245,
+        "rollout_path_passage_a_s": 0.0026246728375554085,
+        "rollout_prefix_volatility_s": 0.002393128350377083,
+        "rollout_refit_constant_s": 0.00250950176268816,
+        "rollout_rolling_volatility_s": 0.0027803070843219757,
+        "rollout_target_stream_s": 0.002496742643415928
+      }
+    },
+    {
+      "distance_crps_max_delta": 0.0,
+      "identity": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica",
+        "T04_formation_52_65",
+        91
+      ],
+      "kind": "formation",
+      "loading_s": 0.10066071711480618,
+      "probability_max_delta": 0.0,
+      "timings_s": {
+        "innovations_s": 0.0003769034519791603,
+        "rollout_path_passage_a_s": 0.002680255100131035,
+        "rollout_prefix_volatility_s": 0.0024212654680013657,
+        "rollout_refit_constant_s": 0.0025518666952848434,
+        "rollout_rolling_volatility_s": 0.0028044236823916435,
+        "rollout_target_stream_s": 0.0025407634675502777
+      }
+    },
+    {
+      "distance_crps_max_delta": 0.0,
+      "identity": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica",
+        "T04_break_52_65",
+        730
+      ],
+      "kind": "break",
+      "loading_s": 0.10010580904781818,
+      "probability_max_delta": 0.0,
+      "timings_s": {
+        "innovations_s": 0.00036726612597703934,
+        "rollout_path_passage_a_s": 0.0026383325457572937,
+        "rollout_prefix_volatility_s": 0.002412080764770508,
+        "rollout_refit_constant_s": 0.002525939606130123,
+        "rollout_rolling_volatility_s": 0.002817275933921337,
+        "rollout_target_stream_s": 0.0025116000324487686
+      }
+    },
+    {
+      "distance_crps_max_delta": 0.0,
+      "identity": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica",
+        "T04_break_75_108",
+        162
+      ],
+      "kind": "break",
+      "loading_s": 0.10037308093160391,
+      "probability_max_delta": 0.0,
+      "timings_s": {
+        "innovations_s": 0.0003568921238183975,
+        "rollout_path_passage_a_s": 0.002651521936058998,
+        "rollout_prefix_volatility_s": 0.0024355920031666756,
+        "rollout_refit_constant_s": 0.002560012973845005,
+        "rollout_rolling_volatility_s": 0.0028440747410058975,
+        "rollout_target_stream_s": 0.002542446367442608
+      }
+    },
+    {
+      "distance_crps_max_delta": 0.0,
+      "identity": [
+        "1bgf_A",
+        "ATLAS:1bgf_A",
+        1,
+        "validation_protein",
+        "T04_formation_47_52",
+        20
+      ],
+      "kind": "formation",
+      "loading_s": 0.09144604299217463,
+      "probability_max_delta": 0.0,
+      "timings_s": {
+        "innovations_s": 0.00036214664578437805,
+        "rollout_path_passage_a_s": 0.0026707248762249947,
+        "rollout_prefix_volatility_s": 0.0024129189550876617,
+        "rollout_refit_constant_s": 0.0025561880320310593,
+        "rollout_rolling_volatility_s": 0.0028457213193178177,
+        "rollout_target_stream_s": 0.00253899022936821
+      }
+    },
+    {
+      "distance_crps_max_delta": 0.0,
+      "identity": [
+        "1bgf_A",
+        "ATLAS:1bgf_A",
+        1,
+        "validation_protein",
+        "T04_formation_47_52",
+        91
+      ],
+      "kind": "formation",
+      "loading_s": 0.0944239217787981,
+      "probability_max_delta": 0.0,
+      "timings_s": {
+        "innovations_s": 0.00035920459777116776,
+        "rollout_path_passage_a_s": 0.002656077966094017,
+        "rollout_prefix_volatility_s": 0.0024045053869485855,
+        "rollout_refit_constant_s": 0.0025390861555933952,
+        "rollout_rolling_volatility_s": 0.0028080465272068977,
+        "rollout_target_stream_s": 0.002514163963496685
+      }
+    },
+    {
+      "distance_crps_max_delta": 0.0,
+      "identity": [
+        "1bgf_A",
+        "ATLAS:1bgf_A",
+        1,
+        "validation_protein",
+        "T04_break_66_70",
+        91
+      ],
+      "kind": "break",
+      "loading_s": 0.09243932459503412,
+      "probability_max_delta": 0.0,
+      "timings_s": {
+        "innovations_s": 0.00037702638655900955,
+        "rollout_path_passage_a_s": 0.0026465915143489838,
+        "rollout_prefix_volatility_s": 0.0024167196825146675,
+        "rollout_refit_constant_s": 0.002522035501897335,
+        "rollout_rolling_volatility_s": 0.0027952026575803757,
+        "rollout_target_stream_s": 0.0024971766397356987
+      }
+    },
+    {
+      "distance_crps_max_delta": 0.0,
+      "identity": [
+        "1bgf_A",
+        "ATLAS:1bgf_A",
+        1,
+        "validation_protein",
+        "T04_break_66_70",
+        162
+      ],
+      "kind": "break",
+      "loading_s": 0.09433009847998619,
+      "probability_max_delta": 0.0,
+      "timings_s": {
+        "innovations_s": 0.000370626337826252,
+        "rollout_path_passage_a_s": 0.002644754946231842,
+        "rollout_prefix_volatility_s": 0.0024189408868551254,
+        "rollout_refit_constant_s": 0.0025317827239632607,
+        "rollout_rolling_volatility_s": 0.0027895234525203705,
+        "rollout_target_stream_s": 0.0025200340896844864
+      }
+    },
+    {
+      "distance_crps_max_delta": 0.0,
+      "identity": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        3,
+        "validation_replica_3",
+        "T04_formation_52_65",
+        91
+      ],
+      "kind": "formation",
+      "loading_s": 0.08996682893484831,
+      "probability_max_delta": 0.0,
+      "timings_s": {
+        "innovations_s": 0.0003791246563196182,
+        "rollout_path_passage_a_s": 0.0026762383058667183,
+        "rollout_prefix_volatility_s": 0.0024205055087804794,
+        "rollout_refit_constant_s": 0.002544200047850609,
+        "rollout_rolling_volatility_s": 0.0028178589418530464,
+        "rollout_target_stream_s": 0.002527453936636448
+      }
+    },
+    {
+      "distance_crps_max_delta": 0.0,
+      "identity": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        3,
+        "validation_replica_3",
+        "T04_formation_52_65",
+        162
+      ],
+      "kind": "formation",
+      "loading_s": 0.09011311084032059,
+      "probability_max_delta": 0.0,
+      "timings_s": {
+        "innovations_s": 0.0003965422511100769,
+        "rollout_path_passage_a_s": 0.0027985451743006706,
+        "rollout_prefix_volatility_s": 0.0024847574532032013,
+        "rollout_refit_constant_s": 0.002688123844563961,
+        "rollout_rolling_volatility_s": 0.002924226224422455,
+        "rollout_target_stream_s": 0.0025936029851436615
+      }
+    },
+    {
+      "distance_crps_max_delta": 0.0,
+      "identity": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        3,
+        "validation_replica_3",
+        "T04_break_52_65",
+        20
+      ],
+      "kind": "break",
+      "loading_s": 0.08947131410241127,
+      "probability_max_delta": 0.0,
+      "timings_s": {
+        "innovations_s": 0.00037872884422540665,
+        "rollout_path_passage_a_s": 0.002695131115615368,
+        "rollout_prefix_volatility_s": 0.0024253735318779945,
+        "rollout_refit_constant_s": 0.002581109292805195,
+        "rollout_rolling_volatility_s": 0.002821669913828373,
+        "rollout_target_stream_s": 0.002530273050069809
+      }
+    },
+    {
+      "distance_crps_max_delta": 0.0,
+      "identity": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        3,
+        "validation_replica_3",
+        "T04_break_52_65",
+        517
+      ],
+      "kind": "break",
+      "loading_s": 0.09036222379654646,
+      "probability_max_delta": 0.0,
+      "timings_s": {
+        "innovations_s": 0.0003668079152703285,
+        "rollout_path_passage_a_s": 0.0026419730857014656,
+        "rollout_prefix_volatility_s": 0.002414974384009838,
+        "rollout_refit_constant_s": 0.00252463947981596,
+        "rollout_rolling_volatility_s": 0.0028138533234596252,
+        "rollout_target_stream_s": 0.002518201246857643
+      }
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "config_sha256": "19e4688e95d15b4c3d9d719bad8a7fafb46c06556ae41f17abc0e8f25680bb6a",
+  "dynamics": {
+    "path_passage_a": {
+      "coef": [
+        [
+          0.3575345772562997
+        ],
+        [
+          0.6338570746055766
+        ],
+        [
+          0.0038082042107734646
+        ]
+      ],
+      "decays": [
+        0.9330329915368074
+      ],
+      "history": 2,
+      "mean": [
+        -0.18928035796379966
+      ],
+      "noise": [
+        [
+          0.23880115754566933
+        ]
+      ],
+      "observed_frames": 21,
+      "persistent_scalars": 2,
+      "ridge": 0.0001,
+      "scale": [
+        0.16239623822237503
+      ],
+      "spectral_radius": 0.9986648703978597
+    },
+    "refit_constant": {
+      "coef": [
+        [
+          0.3575345772562997
+        ],
+        [
+          0.6338570746055766
+        ],
+        [
+          0.0038082042107734646
+        ]
+      ],
+      "decays": [
+        0.9330329915368074
+      ],
+      "history": 2,
+      "mean": [
+        -0.18928035796379966
+      ],
+      "noise": [
+        [
+          0.23690912093717373
+        ]
+      ],
+      "observed_frames": 21,
+      "persistent_scalars": 2,
+      "ridge": 0.0001,
+      "scale": [
+        0.16239623822237503
+      ],
+      "spectral_radius": 0.9986648703978597
+    },
+    "target_stream": {
+      "coef": [
+        [
+          0.4152348267123719
+        ],
+        [
+          0.5750258290204922
+        ],
+        [
+          0.00022284929693810844
+        ]
+      ],
+      "decays": [
+        0.9330329915368074
+      ],
+      "history": 2,
+      "mean": [
+        -0.18928035796379966
+      ],
+      "noise": [
+        [
+          0.3044529734211564
+        ]
+      ],
+      "observed_frames": 21,
+      "persistent_scalars": 2,
+      "ridge": 0.0001,
+      "scale": [
+        0.16239623822237503
+      ],
+      "spectral_radius": 0.9986706092985728
+    }
+  },
+  "volatility": {
+    "event_multiplier": 0.266674565434809,
+    "initial_log_crps": 0.043060896173077456,
+    "initial_soft_brier": 0.16147357774022167,
+    "prefix_volatility": {
+      "accepted": true,
+      "coefficients": [
+        -0.011897772822086091,
+        0.9221778994939835
+      ],
+      "converged": true,
+      "evaluations": 30,
+      "final_log_crps": 0.04161960199637156,
+      "final_soft_brier": 0.1442911696711028,
+      "iterations": 9,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+    },
+    "reference_power": 0.14490182894898865,
+    "refit_constant": {
+      "accepted": true,
+      "coefficients": [
+        -0.00573810638035764
+      ],
+      "converged": true,
+      "evaluations": 10,
+      "final_log_crps": 0.04308243231036286,
+      "final_soft_brier": 0.16138584227666422,
+      "iterations": 4,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+    },
+    "rolling_volatility": {
+      "accepted": true,
+      "coefficients": [
+        0.16636728001915993,
+        0.9327545253192538
+      ],
+      "converged": true,
+      "evaluations": 42,
+      "final_log_crps": 0.041547215919079665,
+      "final_soft_brier": 0.14521957584679737,
+      "iterations": 9,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+    }
+  }
+}

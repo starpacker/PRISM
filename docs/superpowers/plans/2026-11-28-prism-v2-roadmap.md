@@ -10,7 +10,7 @@
 
 近期的固定映射实验支持保留紧凑线性推进器。T07 紧凑记忆在独立 replica 的 320 K 轨和未见蛋白的 450 K 轨有开发收益，各轨仍与直接对照单独比较。FastFolding 的 0.2 ns 距离轨道已有 ATLAS 训练的跨源推进对照。见 [ATLAS 消融](../../../reports/CONTACT_NOISE_V1.md)、[T07 复验](../../../reports/MDCATH_T07_CONTROLS_V1.md) 和 [T01 迁移](../../../reports/FASTFOLDING_T01_TRANSFER_V1.md)。
 
-Projector 已在 8,156 个开发窗比较物理候选、固定模板、任务错配及同动态状态宽度的 PCA、tICA、VAMP。扩大训练采样后，T04 在 R2 的正确任务相对错配任务有小幅收益，未见蛋白和新注册的独立 R3 仍待复制。R3 上将种子概率先平均后，距直接 HGB 的 Brier 仍高 0.02631。近期优先在固定目标映射和现有历史预算下细化生成路径的首达概率，检查形成和断裂的误差与生成稳定性。推进器改善后复用当前选择器和静态模板，再决定是否测试两变量组合。确认仍使用各自冻结的评估轨道。见 [训练采样](../../../reports/CONTEXT_PROJECTOR_SAMPLING_V1.md)、[线性投影对照](../../../reports/ATLAS_LINEAR_CONTEXT_BASELINES_V1.md) 和 [独立 R3 复验](../../../reports/ATLAS_PROJECTOR_R3_V1.md)。
+Projector 已在 8,156 个开发窗比较物理候选、固定模板、任务错配及同动态状态宽度的 PCA、tICA、VAMP。扩大训练采样后，T04 正确任务相对错配任务的收益出现在 R2。随后两组首达修正都改善固定目标推进器和冻结 Projector 的未见蛋白与 R3 分数。三标量滚动波动进一步降低事件 Brier 和距离 CRPS。下一阶段把波动状态接入耦合推进器，逐轨比较正确任务、错配任务、固定模板、纯目标和同前缀 HGB。并行检验波动记忆在 mdCATH T07 与 FastFolding T01 的可迁移性，保留既有任务标签、时距和独立性规则。见 [训练采样](../../../reports/CONTEXT_PROJECTOR_SAMPLING_V1.md)、[线性投影对照](../../../reports/ATLAS_LINEAR_CONTEXT_BASELINES_V1.md) 和 [T04 首达训练与记忆](../../../reports/ATLAS_T04_PASSAGE_MEMORY_V1.md)。
 
 ## 与现有实现的关系
 

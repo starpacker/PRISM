@@ -1,0 +1,201 @@
+{
+  "config_sha256": "49085b2fb89fad6ca2e96226e8abb9974df32fac773dba3c3da9905baf68078a",
+  "diagnostics": {
+    "path_passage_a": {
+      "accepted": true,
+      "converged": true,
+      "event_multiplier": 1.561701189696872,
+      "final_log_distance_crps": 0.04300130532576566,
+      "final_soft_brier": 0.16187616288102935,
+      "independent_pairs": 32,
+      "initial_log_distance_crps": 0.0426192861813974,
+      "initial_soft_brier": 0.16804758107004064,
+      "iterations": 13,
+      "lead_weights": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.5
+      ],
+      "message": "Optimization terminated successfully",
+      "n_windows": 1320,
+      "spectral_radius": 0.9986648703978597,
+      "training_seed": 20261208
+    },
+    "path_passage_b": {
+      "accepted": true,
+      "converged": true,
+      "event_multiplier": 1.571065741353725,
+      "final_log_distance_crps": 0.04302272977564819,
+      "final_soft_brier": 0.1604796704015225,
+      "independent_pairs": 32,
+      "initial_log_distance_crps": 0.0426192861813974,
+      "initial_soft_brier": 0.1670459105400833,
+      "iterations": 14,
+      "lead_weights": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.5
+      ],
+      "message": "Optimization terminated successfully",
+      "n_windows": 1320,
+      "spectral_radius": 0.9986521448894423,
+      "training_seed": 20261209
+    },
+    "risk_path": {
+      "accepted": true,
+      "converged": true,
+      "event_multiplier": 0.0,
+      "final_log_distance_crps": 0.04261237583302404,
+      "final_soft_brier": 0.16942537555805154,
+      "independent_pairs": 32,
+      "initial_log_distance_crps": 0.0426192861813974,
+      "initial_soft_brier": 0.16804758107004064,
+      "iterations": 11,
+      "lead_weights": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.5
+      ],
+      "message": "Optimization terminated successfully",
+      "n_windows": 1320,
+      "spectral_radius": 0.998537828071562,
+      "training_seed": 20261208
+    }
+  },
+  "dynamics": {
+    "path_passage_a": {
+      "coef": [
+        [
+          0.3575345772562997
+        ],
+        [
+          0.6338570746055766
+        ],
+        [
+          0.0038082042107734646
+        ]
+      ],
+      "decays": [
+        0.9330329915368074
+      ],
+      "history": 2,
+      "mean": [
+        -0.18928035796379966
+      ],
+      "noise": [
+        [
+          0.23880115754566933
+        ]
+      ],
+      "observed_frames": 21,
+      "persistent_scalars": 2,
+      "ridge": 0.0001,
+      "scale": [
+        0.16239623822237503
+      ],
+      "spectral_radius": 0.9986648703978597
+    },
+    "path_passage_b": {
+      "coef": [
+        [
+          0.3342687249694173
+        ],
+        [
+          0.6575173482590818
+        ],
+        [
+          0.0037620032757267954
+        ]
+      ],
+      "decays": [
+        0.9330329915368074
+      ],
+      "history": 2,
+      "mean": [
+        -0.18928035796379966
+      ],
+      "noise": [
+        [
+          0.23428741540379408
+        ]
+      ],
+      "observed_frames": 21,
+      "persistent_scalars": 2,
+      "ridge": 0.0001,
+      "scale": [
+        0.16239623822237503
+      ],
+      "spectral_radius": 0.9986521448894423
+    },
+    "risk_path": {
+      "coef": [
+        [
+          0.42497512924878916
+        ],
+        [
+          0.5640765793674227
+        ],
+        [
+          -0.0004475475283026824
+        ]
+      ],
+      "decays": [
+        0.9330329915368074
+      ],
+      "history": 2,
+      "mean": [
+        -0.18928035796379966
+      ],
+      "noise": [
+        [
+          0.3139011969127284
+        ]
+      ],
+      "observed_frames": 21,
+      "persistent_scalars": 2,
+      "ridge": 0.0001,
+      "scale": [
+        0.16239623822237503
+      ],
+      "spectral_radius": 0.998537828071562
+    },
+    "target_stream": {
+      "coef": [
+        [
+          0.4152348267123719
+        ],
+        [
+          0.5750258290204922
+        ],
+        [
+          0.00022284929693810844
+        ]
+      ],
+      "decays": [
+        0.9330329915368074
+      ],
+      "history": 2,
+      "mean": [
+        -0.18928035796379966
+      ],
+      "noise": [
+        [
+          0.3044529734211564
+        ]
+      ],
+      "observed_frames": 21,
+      "persistent_scalars": 2,
+      "ridge": 0.0001,
+      "scale": [
+        0.16239623822237503
+      ],
+      "spectral_radius": 0.9986706092985728
+    }
+  }
+}

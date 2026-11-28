@@ -1,0 +1,145 @@
+{
+  "config_sha256": "273ab40b3e5b437d2191ed3247775b18efd10dc88d9f77c10b5109a0b03ff814",
+  "dynamics": {
+    "path_passage_a": {
+      "coef": [
+        [
+          0.3575345772562997
+        ],
+        [
+          0.6338570746055766
+        ],
+        [
+          0.0038082042107734646
+        ]
+      ],
+      "decays": [
+        0.9330329915368074
+      ],
+      "history": 2,
+      "mean": [
+        -0.18928035796379966
+      ],
+      "noise": [
+        [
+          0.23880115754566933
+        ]
+      ],
+      "observed_frames": 21,
+      "persistent_scalars": 2,
+      "ridge": 0.0001,
+      "scale": [
+        0.16239623822237503
+      ],
+      "spectral_radius": 0.9986648703978597
+    },
+    "refit_constant": {
+      "coef": [
+        [
+          0.3575345772562997
+        ],
+        [
+          0.6338570746055766
+        ],
+        [
+          0.0038082042107734646
+        ]
+      ],
+      "decays": [
+        0.9330329915368074
+      ],
+      "history": 2,
+      "mean": [
+        -0.18928035796379966
+      ],
+      "noise": [
+        [
+          0.2356171204835457
+        ]
+      ],
+      "observed_frames": 21,
+      "persistent_scalars": 2,
+      "ridge": 0.0001,
+      "scale": [
+        0.16239623822237503
+      ],
+      "spectral_radius": 0.9986648703978597
+    },
+    "target_stream": {
+      "coef": [
+        [
+          0.4152348267123719
+        ],
+        [
+          0.5750258290204922
+        ],
+        [
+          0.00022284929693810844
+        ]
+      ],
+      "decays": [
+        0.9330329915368074
+      ],
+      "history": 2,
+      "mean": [
+        -0.18928035796379966
+      ],
+      "noise": [
+        [
+          0.3044529734211564
+        ]
+      ],
+      "observed_frames": 21,
+      "persistent_scalars": 2,
+      "ridge": 0.0001,
+      "scale": [
+        0.16239623822237503
+      ],
+      "spectral_radius": 0.9986706092985728
+    }
+  },
+  "volatility": {
+    "event_multiplier": 0.2672526329729977,
+    "initial_log_crps": 0.042873125791833305,
+    "initial_soft_brier": 0.1604217152695557,
+    "prefix_volatility": {
+      "accepted": true,
+      "coefficients": [
+        -0.015515967729339972,
+        0.9319387004269081
+      ],
+      "converged": true,
+      "evaluations": 27,
+      "final_log_crps": 0.04143064135937529,
+      "final_soft_brier": 0.14272351769626623,
+      "iterations": 7,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+    },
+    "reference_power": 0.14490182894898865,
+    "refit_constant": {
+      "accepted": true,
+      "coefficients": [
+        -0.009683031267850764
+      ],
+      "converged": true,
+      "evaluations": 10,
+      "final_log_crps": 0.042910697565862146,
+      "final_soft_brier": 0.1602605047729734,
+      "iterations": 4,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+    },
+    "rolling_volatility": {
+      "accepted": true,
+      "coefficients": [
+        0.16036100072049314,
+        0.9206600777210007
+      ],
+      "converged": true,
+      "evaluations": 45,
+      "final_log_crps": 0.04129118787295486,
+      "final_soft_brier": 0.1434728182158469,
+      "iterations": 9,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    }
+  }
+}
