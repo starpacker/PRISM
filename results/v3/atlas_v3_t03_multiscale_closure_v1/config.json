@@ -1,0 +1,2384 @@
+{
+  "arms": [
+    "base",
+    "extra",
+    "permuted"
+  ],
+  "auxiliary": "CA distance to closest supported same-chain nonlocal residue (sequence separation \u22654)",
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 261131,
+  "capacities": [
+    "linear",
+    "mlp"
+  ],
+  "code_commit": "84e37bc3d2a3a67d54a7fe959ba2f8c750c6cf06",
+  "discarded_context": "C\u03b1 bend at the target and selected discarded angle/distance history, no coordinates after origin",
+  "epochs": 22,
+  "fit_seed": 261129,
+  "lags": [
+    1,
+    5,
+    20
+  ],
+  "layouts": {
+    "pair_h3_h1": [
+      3,
+      1
+    ],
+    "target_h3": [
+      3,
+      0
+    ],
+    "target_h4": [
+      4,
+      0
+    ]
+  },
+  "limitation": "Window-level representation closure diagnosis for fixed candidate layouts and sampled context. No physical threshold for a closure certificate or long free-rollout result is registered.",
+  "native_grid_ns": 0.1,
+  "original_task_horizon_ns": 5.0,
+  "permutation_seed": 261130,
+  "physical_scoring": "NLL with a fixed -\u03c0 angular PIT cut and Jacobian for the distance; report signed paired cluster bootstrap intervals, absolute NLL and PIT calibration for each field.",
+  "prediction": "Independent conditional densities with R1-only feature centering/scale; initial prefix tensors only. Single mixture of three von Mises components in absolute \u03c71 and one log-normal physical distance marginal when present.",
+  "prefix_frames": 21,
+  "real_queries": 2961,
+  "schema": "atlas-v3-t03-physical-multiscale-closure-v1",
+  "selection": "The native T03 eligibility predicate gates the roster; its initial basin is recorded for audit and excluded from all probe inputs.",
+  "snapshots": {
+    "/liuyutian/PRISM/prism/v3/multiscale_closure.py": "1c81fc78bafc13dcd171958ebae14351739f1add54529ac1fd666777216f64b9",
+    "/liuyutian/PRISM/scripts/v2_benchmark_atlas_rotamer.py": "75b3de12555426e638199920fe0ab2ae3277bed440478069f287b979c9271e8b",
+    "/liuyutian/PRISM/scripts/v2_evaluate_deployed_prism.py": "662d2701b5c06d8f96cb4ad276c2357f09ed7820e2f4df89813ea21504033c9a",
+    "/liuyutian/PRISM/scripts/v2_rollout_proposed_t03.py": "fc46c925bb2976d4ca92b1fe63b09d1c479fe42ac3d2c2bb44edde7fc8b28404",
+    "/liuyutian/PRISM/scripts/v3_score_t03_critics.py": "b14284ba096285dd9eaea18731096ca8bbefbf66d1a3260d0d10f56ecbafd576",
+    "/liuyutian/PRISM/scripts/v3_t03_multiscale_closure.py": "958f228c4728349e00ac82cd53bbcff3785617da9c9f309aedcb89975111521f",
+    "data/splits/global_canonical.json": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+    "prism/v2/atlas.py": "1ec210a493f7d62fd8a8ce3e7752f7d06b55fcf22054d7b7bf7f8b2a8a9fa1cb",
+    "prism/v2/labels.py": "aafb4c1c8122ed4bbbb719a49106a07202850d9018fd1750afb943fd9be5ae41",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "results/benchmark/atlas_proposed_t03_rollout_v1/config.json": "5c82e9073d801590cc818d4cc099ebc4cb896dab98f9f1ffe51c90927053a362",
+    "results/benchmark/atlas_proposed_t03_rollout_v1/forecasts.json.gz": "57f86fe62c74eecc602d56fbe3a305b396d3e804228b23ea3fa835ab56dbd8d3",
+    "results/benchmark/atlas_t03_rotamer_v1/config.json": "d19def0b017c9719ddeabf902998a96dedd34af69b01490b5cb7b64e70522947",
+    "results/benchmark/atlas_v3_t03_critics_v1/config.json": "e1c3de56eff4f10ed4d6bb50f5b40117abf54de21407fae3c299193d7109ce4c"
+  },
+  "sources": {
+    "development": [
+      {
+        "cluster": "ATLAS:1a62_A",
+        "replica": 2,
+        "system": "1a62_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1686329961000000000,
+          "size": 97039216
+        }
+      },
+      {
+        "cluster": "ATLAS:1ail_A",
+        "replica": 2,
+        "system": "1ail_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1669998470000000000,
+          "size": 55425080
+        }
+      },
+      {
+        "cluster": "ATLAS:1b2s_E",
+        "replica": 2,
+        "system": "1b2s_E",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1670006093000000000,
+          "size": 68058680
+        }
+      },
+      {
+        "cluster": "ATLAS:1bxy_A",
+        "replica": 2,
+        "system": "1bxy_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1686766471000000000,
+          "size": 47515312
+        }
+      },
+      {
+        "cluster": "ATLAS:1by2_A",
+        "replica": 2,
+        "system": "1by2_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1670014278000000000,
+          "size": 80921576
+        }
+      },
+      {
+        "cluster": "ATLAS:1ctf_A",
+        "replica": 2,
+        "system": "1ctf_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1686714821000000000,
+          "size": 51615280
+        }
+      },
+      {
+        "cluster": "ATLAS:1bgf_A",
+        "replica": 1,
+        "system": "1bgf_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1670007936000000000,
+          "size": 96461764
+        }
+      },
+      {
+        "cluster": "ATLAS:1dk8_A",
+        "replica": 1,
+        "system": "1dk8_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1670041215000000000,
+          "size": 110025832
+        }
+      },
+      {
+        "cluster": "ATLAS:1h02_B",
+        "replica": 1,
+        "system": "1h02_B",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1670150442000000000,
+          "size": 49552988
+        }
+      },
+      {
+        "cluster": "ATLAS:3mwz_A",
+        "replica": 1,
+        "system": "3mwz_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1671794759000000000,
+          "size": 81966568
+        }
+      },
+      {
+        "cluster": "ATLAS:2jdd_A",
+        "replica": 1,
+        "system": "2jdd_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1671073017000000000,
+          "size": 109108764
+        }
+      },
+      {
+        "cluster": "ATLAS:1pch_A",
+        "replica": 1,
+        "system": "1pch_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1670551864000000000,
+          "size": 62495272
+        }
+      },
+      {
+        "cluster": "ATLAS:2pag_A",
+        "replica": 1,
+        "system": "2pag_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1671132558000000000,
+          "size": 100267196
+        }
+      },
+      {
+        "cluster": "ATLAS:4eo1_A",
+        "replica": 1,
+        "system": "4eo1_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1672041560000000000,
+          "size": 47058868
+        }
+      },
+      {
+        "cluster": "ATLAS:7ead_A",
+        "replica": 1,
+        "system": "7ead_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1672691332000000000,
+          "size": 98307172
+        }
+      },
+      {
+        "cluster": "ATLAS:4oe9_B",
+        "replica": 1,
+        "system": "4oe9_B",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1681892430000000000,
+          "size": 88495980
+        }
+      },
+      {
+        "cluster": "ATLAS:5yrv_I",
+        "replica": 1,
+        "system": "5yrv_I",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1672545262000000000,
+          "size": 103464664
+        }
+      },
+      {
+        "cluster": "ATLAS:2x5g_A",
+        "replica": 1,
+        "system": "2x5g_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686244014000000000,
+          "size": 75054228
+        }
+      },
+      {
+        "cluster": "ATLAS:2vac_A",
+        "replica": 1,
+        "system": "2vac_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1671271284000000000,
+          "size": 99928248
+        }
+      },
+      {
+        "cluster": "ATLAS:3ov5_A",
+        "replica": 1,
+        "system": "3ov5_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1671858178000000000,
+          "size": 59444924
+        }
+      },
+      {
+        "cluster": "ATLAS:5b3p_A",
+        "replica": 1,
+        "system": "5b3p_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1672313826000000000,
+          "size": 102406536
+        }
+      },
+      {
+        "cluster": "ATLAS:3ofg_B",
+        "replica": 1,
+        "system": "3ofg_B",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1681909598000000000,
+          "size": 71836980
+        }
+      },
+      {
+        "cluster": "ATLAS:1rlk_A",
+        "replica": 1,
+        "system": "1rlk_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1670595031000000000,
+          "size": 87888676
+        }
+      },
+      {
+        "cluster": "ATLAS:6dlm_A",
+        "replica": 1,
+        "system": "6dlm_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686776963000000000,
+          "size": 61032664
+        }
+      },
+      {
+        "cluster": "ATLAS:6odd_B",
+        "replica": 1,
+        "system": "6odd_B",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686243500000000000,
+          "size": 59901452
+        }
+      },
+      {
+        "cluster": "ATLAS:2y39_A",
+        "replica": 1,
+        "system": "2y39_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686467086000000000,
+          "size": 87663088
+        }
+      },
+      {
+        "cluster": "ATLAS:2pw8_I",
+        "replica": 1,
+        "system": "2pw8_I",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686279256000000000,
+          "size": 43539560
+        }
+      },
+      {
+        "cluster": "ATLAS:1krn_A",
+        "replica": 1,
+        "system": "1krn_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1670449374000000000,
+          "size": 62107400
+        }
+      },
+      {
+        "cluster": "ATLAS:6jpt_A",
+        "replica": 1,
+        "system": "6jpt_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686388993000000000,
+          "size": 88913552
+        }
+      },
+      {
+        "cluster": "ATLAS:4a56_A",
+        "replica": 1,
+        "system": "4a56_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1671981384000000000,
+          "size": 67675732
+        }
+      },
+      {
+        "cluster": "ATLAS:3jtz_A",
+        "replica": 1,
+        "system": "3jtz_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686686405000000000,
+          "size": 67917088
+        }
+      },
+      {
+        "cluster": "ATLAS:2p9x_D",
+        "replica": 1,
+        "system": "2p9x_D",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686505395000000000,
+          "size": 74641112
+        }
+      },
+      {
+        "cluster": "ATLAS:1o4k_A",
+        "replica": 1,
+        "system": "1o4k_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1670524551000000000,
+          "size": 81400492
+        }
+      },
+      {
+        "cluster": "ATLAS:3fp5_A",
+        "replica": 1,
+        "system": "3fp5_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1671569239000000000,
+          "size": 80645972
+        }
+      },
+      {
+        "cluster": "ATLAS:3txs_C",
+        "replica": 1,
+        "system": "3txs_C",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686407594000000000,
+          "size": 71428468
+        }
+      },
+      {
+        "cluster": "ATLAS:1qdd_A",
+        "replica": 1,
+        "system": "1qdd_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1670563331000000000,
+          "size": 103110824
+        }
+      },
+      {
+        "cluster": "ATLAS:5wfy_A",
+        "replica": 1,
+        "system": "5wfy_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1672537897000000000,
+          "size": 104534732
+        }
+      },
+      {
+        "cluster": "ATLAS:2wcu_A",
+        "replica": 1,
+        "system": "2wcu_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1671322284000000000,
+          "size": 110692736
+        }
+      },
+      {
+        "cluster": "ATLAS:1vcc_A",
+        "replica": 1,
+        "system": "1vcc_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686803405000000000,
+          "size": 59552628
+        }
+      },
+      {
+        "cluster": "ATLAS:4wlr_B",
+        "replica": 1,
+        "system": "4wlr_B",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686175091000000000,
+          "size": 70483284
+        }
+      },
+      {
+        "cluster": "ATLAS:5bnh_A",
+        "replica": 1,
+        "system": "5bnh_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686321779000000000,
+          "size": 88853652
+        }
+      },
+      {
+        "cluster": "ATLAS:2vm5_A",
+        "replica": 1,
+        "system": "2vm5_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1671299454000000000,
+          "size": 80173188
+        }
+      },
+      {
+        "cluster": "ATLAS:6anz_A",
+        "replica": 1,
+        "system": "6anz_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686724031000000000,
+          "size": 111471640
+        }
+      },
+      {
+        "cluster": "ATLAS:3rjs_A",
+        "replica": 1,
+        "system": "3rjs_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1671907749000000000,
+          "size": 67432392
+        }
+      },
+      {
+        "cluster": "ATLAS:3luu_A",
+        "replica": 1,
+        "system": "3luu_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1671761020000000000,
+          "size": 74063256
+        }
+      },
+      {
+        "cluster": "ATLAS:1yoc_B",
+        "replica": 1,
+        "system": "1yoc_B",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1670802289000000000,
+          "size": 104782440
+        }
+      },
+      {
+        "cluster": "ATLAS:3d7a_B",
+        "replica": 1,
+        "system": "3d7a_B",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1671473569000000000,
+          "size": 107756640
+        }
+      },
+      {
+        "cluster": "ATLAS:4q0y_A",
+        "replica": 1,
+        "system": "4q0y_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686339548000000000,
+          "size": 102279108
+        }
+      },
+      {
+        "cluster": "ATLAS:1ve0_A",
+        "replica": 1,
+        "system": "1ve0_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686448978000000000,
+          "size": 100004112
+        }
+      },
+      {
+        "cluster": "ATLAS:3pkz_A",
+        "replica": 1,
+        "system": "3pkz_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686679348000000000,
+          "size": 95944548
+        }
+      },
+      {
+        "cluster": "ATLAS:1wna_A",
+        "replica": 1,
+        "system": "1wna_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1670753956000000000,
+          "size": 95856688
+        }
+      },
+      {
+        "cluster": "ATLAS:1sei_A",
+        "replica": 1,
+        "system": "1sei_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1670615802000000000,
+          "size": 99635912
+        }
+      },
+      {
+        "cluster": "ATLAS:3nuf_A",
+        "replica": 1,
+        "system": "3nuf_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1671828743000000000,
+          "size": 85650544
+        }
+      },
+      {
+        "cluster": "ATLAS:3fyb_A",
+        "replica": 1,
+        "system": "3fyb_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1671571886000000000,
+          "size": 77282956
+        }
+      },
+      {
+        "cluster": "ATLAS:1wq6_A",
+        "replica": 1,
+        "system": "1wq6_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686729957000000000,
+          "size": 58411956
+        }
+      },
+      {
+        "cluster": "ATLAS:3ajf_A",
+        "replica": 1,
+        "system": "3ajf_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1686290948000000000,
+          "size": 73411324
+        }
+      },
+      {
+        "cluster": "ATLAS:7fd1_A",
+        "replica": 1,
+        "system": "7fd1_A",
+        "track": "validation_protein",
+        "xtc_stat": {
+          "mtime_ns": 1672692414000000000,
+          "size": 76438432
+        }
+      },
+      {
+        "cluster": "ATLAS:2xdg_A",
+        "replica": 2,
+        "system": "2xdg_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1671355249000000000,
+          "size": 63358920
+        }
+      },
+      {
+        "cluster": "ATLAS:2p6v_A",
+        "replica": 2,
+        "system": "2p6v_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1686424180000000000,
+          "size": 82987480
+        }
+      },
+      {
+        "cluster": "ATLAS:2qhq_B",
+        "replica": 2,
+        "system": "2qhq_B",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1671197704000000000,
+          "size": 89075476
+        }
+      },
+      {
+        "cluster": "ATLAS:2wzo_A",
+        "replica": 2,
+        "system": "2wzo_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1671341097000000000,
+          "size": 103871448
+        }
+      },
+      {
+        "cluster": "ATLAS:2g7o_A",
+        "replica": 2,
+        "system": "2g7o_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1670986486000000000,
+          "size": 52164072
+        }
+      },
+      {
+        "cluster": "ATLAS:3zfn_A",
+        "replica": 2,
+        "system": "3zfn_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1686692797000000000,
+          "size": 108658504
+        }
+      },
+      {
+        "cluster": "ATLAS:3kde_C",
+        "replica": 2,
+        "system": "3kde_C",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1671704423000000000,
+          "size": 58100772
+        }
+      },
+      {
+        "cluster": "ATLAS:4qb0_A",
+        "replica": 2,
+        "system": "4qb0_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1672189073000000000,
+          "size": 78123620
+        }
+      },
+      {
+        "cluster": "ATLAS:1fk5_A",
+        "replica": 2,
+        "system": "1fk5_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1670090037000000000,
+          "size": 58385040
+        }
+      },
+      {
+        "cluster": "ATLAS:1upt_D",
+        "replica": 2,
+        "system": "1upt_D",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1686766042000000000,
+          "size": 47830084
+        }
+      },
+      {
+        "cluster": "ATLAS:1g2r_A",
+        "replica": 2,
+        "system": "1g2r_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1670102378000000000,
+          "size": 77862664
+        }
+      },
+      {
+        "cluster": "ATLAS:7bwf_B",
+        "replica": 2,
+        "system": "7bwf_B",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1672684655000000000,
+          "size": 67566344
+        }
+      },
+      {
+        "cluster": "ATLAS:4jmu_A",
+        "replica": 2,
+        "system": "4jmu_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1672106791000000000,
+          "size": 84945560
+        }
+      },
+      {
+        "cluster": "ATLAS:1y0n_A",
+        "replica": 2,
+        "system": "1y0n_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1686327668000000000,
+          "size": 58204992
+        }
+      },
+      {
+        "cluster": "ATLAS:6cka_B",
+        "replica": 2,
+        "system": "6cka_B",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1681856819000000000,
+          "size": 53445668
+        }
+      },
+      {
+        "cluster": "ATLAS:2zfz_D",
+        "replica": 2,
+        "system": "2zfz_D",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1681879254000000000,
+          "size": 54164880
+        }
+      },
+      {
+        "cluster": "ATLAS:1vr8_A",
+        "replica": 2,
+        "system": "1vr8_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1670735863000000000,
+          "size": 109317192
+        }
+      },
+      {
+        "cluster": "ATLAS:2i9x_A",
+        "replica": 2,
+        "system": "2i9x_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1671049205000000000,
+          "size": 65009084
+        }
+      },
+      {
+        "cluster": "ATLAS:2qsk_A",
+        "replica": 2,
+        "system": "2qsk_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1671222692000000000,
+          "size": 59810772
+        }
+      },
+      {
+        "cluster": "ATLAS:5dje_B",
+        "replica": 2,
+        "system": "5dje_B",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1686351334000000000,
+          "size": 108883800
+        }
+      },
+      {
+        "cluster": "ATLAS:3fn2_B",
+        "replica": 2,
+        "system": "3fn2_B",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1671566139000000000,
+          "size": 81892096
+        }
+      },
+      {
+        "cluster": "ATLAS:3zzo_A",
+        "replica": 2,
+        "system": "3zzo_A",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1671979475000000000,
+          "size": 66966072
+        }
+      },
+      {
+        "cluster": "ATLAS:3o0g_D",
+        "replica": 2,
+        "system": "3o0g_D",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1671843373000000000,
+          "size": 112713904
+        }
+      },
+      {
+        "cluster": "ATLAS:6fub_B",
+        "replica": 2,
+        "system": "6fub_B",
+        "track": "validation_replica",
+        "xtc_stat": {
+          "mtime_ns": 1672587205000000000,
+          "size": 69845436
+        }
+      },
+      {
+        "cluster": "ATLAS:1a62_A",
+        "replica": 3,
+        "system": "1a62_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1686330256000000000,
+          "size": 97012084
+        }
+      },
+      {
+        "cluster": "ATLAS:1ail_A",
+        "replica": 3,
+        "system": "1ail_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1669998684000000000,
+          "size": 55430896
+        }
+      },
+      {
+        "cluster": "ATLAS:1b2s_E",
+        "replica": 3,
+        "system": "1b2s_E",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1670006347000000000,
+          "size": 68096136
+        }
+      },
+      {
+        "cluster": "ATLAS:1bxy_A",
+        "replica": 3,
+        "system": "1bxy_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1686766617000000000,
+          "size": 47504304
+        }
+      },
+      {
+        "cluster": "ATLAS:1by2_A",
+        "replica": 3,
+        "system": "1by2_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1670014588000000000,
+          "size": 81097620
+        }
+      },
+      {
+        "cluster": "ATLAS:1ctf_A",
+        "replica": 3,
+        "system": "1ctf_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1686714993000000000,
+          "size": 51615956
+        }
+      },
+      {
+        "cluster": "ATLAS:2xdg_A",
+        "replica": 3,
+        "system": "2xdg_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1671355514000000000,
+          "size": 63366852
+        }
+      },
+      {
+        "cluster": "ATLAS:2p6v_A",
+        "replica": 3,
+        "system": "2p6v_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1686424434000000000,
+          "size": 82904380
+        }
+      },
+      {
+        "cluster": "ATLAS:2qhq_B",
+        "replica": 3,
+        "system": "2qhq_B",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1671198053000000000,
+          "size": 89029436
+        }
+      },
+      {
+        "cluster": "ATLAS:2wzo_A",
+        "replica": 3,
+        "system": "2wzo_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1671341479000000000,
+          "size": 103864976
+        }
+      },
+      {
+        "cluster": "ATLAS:2g7o_A",
+        "replica": 3,
+        "system": "2g7o_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1670986688000000000,
+          "size": 52154052
+        }
+      },
+      {
+        "cluster": "ATLAS:3zfn_A",
+        "replica": 3,
+        "system": "3zfn_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1686693125000000000,
+          "size": 108685048
+        }
+      },
+      {
+        "cluster": "ATLAS:3kde_C",
+        "replica": 3,
+        "system": "3kde_C",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1671704649000000000,
+          "size": 58123260
+        }
+      },
+      {
+        "cluster": "ATLAS:4qb0_A",
+        "replica": 3,
+        "system": "4qb0_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1672189367000000000,
+          "size": 78164820
+        }
+      },
+      {
+        "cluster": "ATLAS:1fk5_A",
+        "replica": 3,
+        "system": "1fk5_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1670090263000000000,
+          "size": 58361288
+        }
+      },
+      {
+        "cluster": "ATLAS:1upt_D",
+        "replica": 3,
+        "system": "1upt_D",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1686766194000000000,
+          "size": 47851608
+        }
+      },
+      {
+        "cluster": "ATLAS:1g2r_A",
+        "replica": 3,
+        "system": "1g2r_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1670102665000000000,
+          "size": 77969888
+        }
+      },
+      {
+        "cluster": "ATLAS:7bwf_B",
+        "replica": 3,
+        "system": "7bwf_B",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1672684923000000000,
+          "size": 67536528
+        }
+      },
+      {
+        "cluster": "ATLAS:4jmu_A",
+        "replica": 3,
+        "system": "4jmu_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1672107100000000000,
+          "size": 84893620
+        }
+      },
+      {
+        "cluster": "ATLAS:1y0n_A",
+        "replica": 3,
+        "system": "1y0n_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1686327846000000000,
+          "size": 58218612
+        }
+      },
+      {
+        "cluster": "ATLAS:6cka_B",
+        "replica": 3,
+        "system": "6cka_B",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1681856978000000000,
+          "size": 53437548
+        }
+      },
+      {
+        "cluster": "ATLAS:2zfz_D",
+        "replica": 3,
+        "system": "2zfz_D",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1681879431000000000,
+          "size": 54165664
+        }
+      },
+      {
+        "cluster": "ATLAS:1vr8_A",
+        "replica": 3,
+        "system": "1vr8_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1670736285000000000,
+          "size": 109198308
+        }
+      },
+      {
+        "cluster": "ATLAS:2i9x_A",
+        "replica": 3,
+        "system": "2i9x_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1671049458000000000,
+          "size": 65023740
+        }
+      },
+      {
+        "cluster": "ATLAS:2qsk_A",
+        "replica": 3,
+        "system": "2qsk_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1671222926000000000,
+          "size": 59778796
+        }
+      },
+      {
+        "cluster": "ATLAS:5dje_B",
+        "replica": 3,
+        "system": "5dje_B",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1686351696000000000,
+          "size": 108823692
+        }
+      },
+      {
+        "cluster": "ATLAS:3fn2_B",
+        "replica": 3,
+        "system": "3fn2_B",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1671566451000000000,
+          "size": 81851456
+        }
+      },
+      {
+        "cluster": "ATLAS:3zzo_A",
+        "replica": 3,
+        "system": "3zzo_A",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1671979721000000000,
+          "size": 66981160
+        }
+      },
+      {
+        "cluster": "ATLAS:3o0g_D",
+        "replica": 3,
+        "system": "3o0g_D",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1671843821000000000,
+          "size": 112737336
+        }
+      },
+      {
+        "cluster": "ATLAS:6fub_B",
+        "replica": 3,
+        "system": "6fub_B",
+        "track": "validation_replica_3",
+        "xtc_stat": {
+          "mtime_ns": 1672587462000000000,
+          "size": 69813528
+        }
+      }
+    ],
+    "train": [
+      {
+        "cluster": "ATLAS:1a62_A",
+        "replica": 1,
+        "system": "1a62_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686329667000000000,
+          "size": 97008012
+        }
+      },
+      {
+        "cluster": "ATLAS:1ail_A",
+        "replica": 1,
+        "system": "1ail_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1669998239000000000,
+          "size": 55411580
+        }
+      },
+      {
+        "cluster": "ATLAS:1b2s_E",
+        "replica": 1,
+        "system": "1b2s_E",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670005832000000000,
+          "size": 68083872
+        }
+      },
+      {
+        "cluster": "ATLAS:1bxy_A",
+        "replica": 1,
+        "system": "1bxy_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686766331000000000,
+          "size": 47513176
+        }
+      },
+      {
+        "cluster": "ATLAS:1by2_A",
+        "replica": 1,
+        "system": "1by2_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670013951000000000,
+          "size": 80972720
+        }
+      },
+      {
+        "cluster": "ATLAS:1ctf_A",
+        "replica": 1,
+        "system": "1ctf_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686714651000000000,
+          "size": 51585840
+        }
+      },
+      {
+        "cluster": "ATLAS:2xdg_A",
+        "replica": 1,
+        "system": "2xdg_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671355016000000000,
+          "size": 63394676
+        }
+      },
+      {
+        "cluster": "ATLAS:2p6v_A",
+        "replica": 1,
+        "system": "2p6v_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686423930000000000,
+          "size": 83003928
+        }
+      },
+      {
+        "cluster": "ATLAS:2qhq_B",
+        "replica": 1,
+        "system": "2qhq_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671197360000000000,
+          "size": 89115984
+        }
+      },
+      {
+        "cluster": "ATLAS:2wzo_A",
+        "replica": 1,
+        "system": "2wzo_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671340708000000000,
+          "size": 103866212
+        }
+      },
+      {
+        "cluster": "ATLAS:2g7o_A",
+        "replica": 1,
+        "system": "2g7o_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670986271000000000,
+          "size": 52161044
+        }
+      },
+      {
+        "cluster": "ATLAS:3zfn_A",
+        "replica": 1,
+        "system": "3zfn_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686692457000000000,
+          "size": 108628972
+        }
+      },
+      {
+        "cluster": "ATLAS:3kde_C",
+        "replica": 1,
+        "system": "3kde_C",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671704207000000000,
+          "size": 58115160
+        }
+      },
+      {
+        "cluster": "ATLAS:4qb0_A",
+        "replica": 1,
+        "system": "4qb0_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1672188787000000000,
+          "size": 78130020
+        }
+      },
+      {
+        "cluster": "ATLAS:1fk5_A",
+        "replica": 1,
+        "system": "1fk5_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670089814000000000,
+          "size": 58374640
+        }
+      },
+      {
+        "cluster": "ATLAS:1upt_D",
+        "replica": 1,
+        "system": "1upt_D",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686765892000000000,
+          "size": 47859588
+        }
+      },
+      {
+        "cluster": "ATLAS:1g2r_A",
+        "replica": 1,
+        "system": "1g2r_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670102070000000000,
+          "size": 77946776
+        }
+      },
+      {
+        "cluster": "ATLAS:7bwf_B",
+        "replica": 1,
+        "system": "7bwf_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1672684387000000000,
+          "size": 67462812
+        }
+      },
+      {
+        "cluster": "ATLAS:4jmu_A",
+        "replica": 1,
+        "system": "4jmu_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1672106482000000000,
+          "size": 84912364
+        }
+      },
+      {
+        "cluster": "ATLAS:1y0n_A",
+        "replica": 1,
+        "system": "1y0n_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686327491000000000,
+          "size": 58166756
+        }
+      },
+      {
+        "cluster": "ATLAS:6cka_B",
+        "replica": 1,
+        "system": "6cka_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1681856660000000000,
+          "size": 53425716
+        }
+      },
+      {
+        "cluster": "ATLAS:2zfz_D",
+        "replica": 1,
+        "system": "2zfz_D",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1681879076000000000,
+          "size": 54177336
+        }
+      },
+      {
+        "cluster": "ATLAS:1vr8_A",
+        "replica": 1,
+        "system": "1vr8_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670735436000000000,
+          "size": 109371468
+        }
+      },
+      {
+        "cluster": "ATLAS:2i9x_A",
+        "replica": 1,
+        "system": "2i9x_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671048964000000000,
+          "size": 65048340
+        }
+      },
+      {
+        "cluster": "ATLAS:2qsk_A",
+        "replica": 1,
+        "system": "2qsk_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671222461000000000,
+          "size": 59808316
+        }
+      },
+      {
+        "cluster": "ATLAS:5dje_B",
+        "replica": 1,
+        "system": "5dje_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686350984000000000,
+          "size": 108803408
+        }
+      },
+      {
+        "cluster": "ATLAS:3fn2_B",
+        "replica": 1,
+        "system": "3fn2_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671565850000000000,
+          "size": 81957616
+        }
+      },
+      {
+        "cluster": "ATLAS:3zzo_A",
+        "replica": 1,
+        "system": "3zzo_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671979229000000000,
+          "size": 66970692
+        }
+      },
+      {
+        "cluster": "ATLAS:3o0g_D",
+        "replica": 1,
+        "system": "3o0g_D",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671842963000000000,
+          "size": 112691568
+        }
+      },
+      {
+        "cluster": "ATLAS:6fub_B",
+        "replica": 1,
+        "system": "6fub_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1672586939000000000,
+          "size": 69823048
+        }
+      },
+      {
+        "cluster": "ATLAS:4ksn_C",
+        "replica": 1,
+        "system": "4ksn_C",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686338112000000000,
+          "size": 57848168
+        }
+      },
+      {
+        "cluster": "ATLAS:1yu5_X",
+        "replica": 1,
+        "system": "2rjw_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671242359000000000,
+          "size": 51048412
+        }
+      },
+      {
+        "cluster": "ATLAS:1ok0_A",
+        "replica": 1,
+        "system": "1ok0_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670545336000000000,
+          "size": 50720304
+        }
+      },
+      {
+        "cluster": "ATLAS:3g28_A",
+        "replica": 1,
+        "system": "3g28_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671573938000000000,
+          "size": 56645668
+        }
+      },
+      {
+        "cluster": "ATLAS:1z7k_B",
+        "replica": 1,
+        "system": "1z7k_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670820606000000000,
+          "size": 42362032
+        }
+      },
+      {
+        "cluster": "ATLAS:1egw_B",
+        "replica": 1,
+        "system": "1egw_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1681904638000000000,
+          "size": 61349932
+        }
+      },
+      {
+        "cluster": "ATLAS:2bw3_B",
+        "replica": 1,
+        "system": "2bw3_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686753168000000000,
+          "size": 62158336
+        }
+      },
+      {
+        "cluster": "ATLAS:2ad6_A",
+        "replica": 1,
+        "system": "2ad6_D",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670851294000000000,
+          "size": 50698760
+        }
+      },
+      {
+        "cluster": "ATLAS:4myy_A",
+        "replica": 1,
+        "system": "4myy_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686414756000000000,
+          "size": 63033044
+        }
+      },
+      {
+        "cluster": "ATLAS:4jo7_A",
+        "replica": 1,
+        "system": "4jo7_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686442238000000000,
+          "size": 68655808
+        }
+      },
+      {
+        "cluster": "ATLAS:1u07_A",
+        "replica": 1,
+        "system": "1u07_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670656177000000000,
+          "size": 67682332
+        }
+      },
+      {
+        "cluster": "ATLAS:5cyz_C",
+        "replica": 1,
+        "system": "5cyz_C",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1681925834000000000,
+          "size": 83106908
+        }
+      },
+      {
+        "cluster": "ATLAS:4u5h_G",
+        "replica": 1,
+        "system": "4u5h_G",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686793525000000000,
+          "size": 60709888
+        }
+      },
+      {
+        "cluster": "ATLAS:3agn_A",
+        "replica": 1,
+        "system": "3agn_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671405017000000000,
+          "size": 76211076
+        }
+      },
+      {
+        "cluster": "ATLAS:5w82_E",
+        "replica": 1,
+        "system": "5w82_E",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1672536675000000000,
+          "size": 77548052
+        }
+      },
+      {
+        "cluster": "ATLAS:1mk0_A",
+        "replica": 1,
+        "system": "1mk0_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670485413000000000,
+          "size": 75464836
+        }
+      },
+      {
+        "cluster": "ATLAS:1m9z_A",
+        "replica": 1,
+        "system": "1m9z_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670483265000000000,
+          "size": 79137636
+        }
+      },
+      {
+        "cluster": "ATLAS:1x6i_A",
+        "replica": 1,
+        "system": "1x6j_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686154655000000000,
+          "size": 70170788
+        }
+      },
+      {
+        "cluster": "ATLAS:3ueb_E",
+        "replica": 1,
+        "system": "3ueb_E",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686669542000000000,
+          "size": 84997204
+        }
+      },
+      {
+        "cluster": "ATLAS:3b4q_B",
+        "replica": 1,
+        "system": "3b4q_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671411895000000000,
+          "size": 64750880
+        }
+      },
+      {
+        "cluster": "ATLAS:3po8_A",
+        "replica": 1,
+        "system": "3po8_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686494042000000000,
+          "size": 71605268
+        }
+      },
+      {
+        "cluster": "ATLAS:2ftx_A",
+        "replica": 1,
+        "system": "2ftx_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670982017000000000,
+          "size": 65039960
+        }
+      },
+      {
+        "cluster": "ATLAS:1njh_A",
+        "replica": 1,
+        "system": "1njh_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670502843000000000,
+          "size": 88119352
+        }
+      },
+      {
+        "cluster": "ATLAS:3ga3_A",
+        "replica": 1,
+        "system": "3ga3_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671582017000000000,
+          "size": 102519712
+        }
+      },
+      {
+        "cluster": "ATLAS:2y7b_A",
+        "replica": 1,
+        "system": "2y7b_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671372240000000000,
+          "size": 103195240
+        }
+      },
+      {
+        "cluster": "ATLAS:2fyg_A",
+        "replica": 1,
+        "system": "2fyg_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670982771000000000,
+          "size": 87756312
+        }
+      },
+      {
+        "cluster": "ATLAS:6c0h_A",
+        "replica": 1,
+        "system": "6c0h_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686174278000000000,
+          "size": 90103212
+        }
+      },
+      {
+        "cluster": "ATLAS:5btz_A",
+        "replica": 1,
+        "system": "5btz_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1672315981000000000,
+          "size": 101746220
+        }
+      },
+      {
+        "cluster": "ATLAS:1ijt_A",
+        "replica": 1,
+        "system": "1ijt_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670187297000000000,
+          "size": 95078868
+        }
+      },
+      {
+        "cluster": "ATLAS:1doi_A",
+        "replica": 1,
+        "system": "1doi_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670046607000000000,
+          "size": 89705604
+        }
+      },
+      {
+        "cluster": "ATLAS:5b1n_A",
+        "replica": 1,
+        "system": "5b1n_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686432952000000000,
+          "size": 50960864
+        }
+      },
+      {
+        "cluster": "ATLAS:1j2l_A",
+        "replica": 1,
+        "system": "1j2l_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670208497000000000,
+          "size": 47250736
+        }
+      },
+      {
+        "cluster": "ATLAS:3zrg_B",
+        "replica": 1,
+        "system": "3zrg_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1681915611000000000,
+          "size": 50199224
+        }
+      },
+      {
+        "cluster": "ATLAS:2e6x_A",
+        "replica": 1,
+        "system": "2e6x_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686708124000000000,
+          "size": 54687720
+        }
+      },
+      {
+        "cluster": "ATLAS:3bpj_B",
+        "replica": 1,
+        "system": "3bpj_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1681910285000000000,
+          "size": 61675664
+        }
+      },
+      {
+        "cluster": "ATLAS:1pcf_C",
+        "replica": 1,
+        "system": "1pcf_C",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1681889519000000000,
+          "size": 51909728
+        }
+      },
+      {
+        "cluster": "ATLAS:3hgl_A",
+        "replica": 1,
+        "system": "3hgl_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1681887337000000000,
+          "size": 61795676
+        }
+      },
+      {
+        "cluster": "ATLAS:3bqp_B",
+        "replica": 1,
+        "system": "3bqp_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1681883619000000000,
+          "size": 58276976
+        }
+      },
+      {
+        "cluster": "ATLAS:1wqj_B",
+        "replica": 1,
+        "system": "1wqj_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670757603000000000,
+          "size": 54351312
+        }
+      },
+      {
+        "cluster": "ATLAS:3tbn_A",
+        "replica": 1,
+        "system": "3tbn_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671931760000000000,
+          "size": 59364964
+        }
+      },
+      {
+        "cluster": "ATLAS:4ftf_A",
+        "replica": 1,
+        "system": "4ftf_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1672064194000000000,
+          "size": 81052876
+        }
+      },
+      {
+        "cluster": "ATLAS:3fpn_A",
+        "replica": 1,
+        "system": "3fpn_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686362600000000000,
+          "size": 90100928
+        }
+      },
+      {
+        "cluster": "ATLAS:5v0m_A",
+        "replica": 1,
+        "system": "5v0m_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686766762000000000,
+          "size": 71500672
+        }
+      },
+      {
+        "cluster": "ATLAS:1f3u_G",
+        "replica": 1,
+        "system": "1f3u_G",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670072144000000000,
+          "size": 84866720
+        }
+      },
+      {
+        "cluster": "ATLAS:3hms_A",
+        "replica": 1,
+        "system": "3hms_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671620786000000000,
+          "size": 78377944
+        }
+      },
+      {
+        "cluster": "ATLAS:2qwo_B",
+        "replica": 1,
+        "system": "2qwo_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1681898213000000000,
+          "size": 71434532
+        }
+      },
+      {
+        "cluster": "ATLAS:2gib_B",
+        "replica": 1,
+        "system": "2gib_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670997681000000000,
+          "size": 75319696
+        }
+      },
+      {
+        "cluster": "ATLAS:2o4t_A",
+        "replica": 1,
+        "system": "2o4t_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686331006000000000,
+          "size": 72735224
+        }
+      },
+      {
+        "cluster": "ATLAS:2b1y_A",
+        "replica": 1,
+        "system": "2b1y_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670876094000000000,
+          "size": 77954780
+        }
+      },
+      {
+        "cluster": "ATLAS:1wq8_A",
+        "replica": 1,
+        "system": "1wq8_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670756602000000000,
+          "size": 82153096
+        }
+      },
+      {
+        "cluster": "ATLAS:4ebg_A",
+        "replica": 1,
+        "system": "4ebg_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686321092000000000,
+          "size": 79068680
+        }
+      },
+      {
+        "cluster": "ATLAS:5n6y_C",
+        "replica": 1,
+        "system": "5n6y_C",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1672451233000000000,
+          "size": 86986004
+        }
+      },
+      {
+        "cluster": "ATLAS:2cwy_A",
+        "replica": 1,
+        "system": "2cwy_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1681900197000000000,
+          "size": 73643420
+        }
+      },
+      {
+        "cluster": "ATLAS:3omd_B",
+        "replica": 1,
+        "system": "3omd_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686244679000000000,
+          "size": 109932124
+        }
+      },
+      {
+        "cluster": "ATLAS:1g6g_A",
+        "replica": 1,
+        "system": "1g6g_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670106965000000000,
+          "size": 93872632
+        }
+      },
+      {
+        "cluster": "ATLAS:4cv4_A",
+        "replica": 1,
+        "system": "4cv4_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1672024452000000000,
+          "size": 97700404
+        }
+      },
+      {
+        "cluster": "ATLAS:4wrp_A",
+        "replica": 1,
+        "system": "4wrp_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686255563000000000,
+          "size": 95096540
+        }
+      },
+      {
+        "cluster": "ATLAS:3a7l_A",
+        "replica": 1,
+        "system": "3klr_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671704879000000000,
+          "size": 89775596
+        }
+      },
+      {
+        "cluster": "ATLAS:6l4p_B",
+        "replica": 1,
+        "system": "6l4p_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686800608000000000,
+          "size": 106875296
+        }
+      },
+      {
+        "cluster": "ATLAS:2lis_A",
+        "replica": 1,
+        "system": "2lis_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671086072000000000,
+          "size": 109121496
+        }
+      },
+      {
+        "cluster": "ATLAS:1vbw_A",
+        "replica": 1,
+        "system": "1vbw_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670708396000000000,
+          "size": 49896092
+        }
+      },
+      {
+        "cluster": "ATLAS:1dtd_B",
+        "replica": 1,
+        "system": "1dtd_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1681908459000000000,
+          "size": 42461096
+        }
+      },
+      {
+        "cluster": "ATLAS:2oxl_B",
+        "replica": 1,
+        "system": "2oxl_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686279697000000000,
+          "size": 47764452
+        }
+      },
+      {
+        "cluster": "ATLAS:3l9a_X",
+        "replica": 1,
+        "system": "3l9a_X",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671733139000000000,
+          "size": 68245632
+        }
+      },
+      {
+        "cluster": "ATLAS:3ipf_A",
+        "replica": 1,
+        "system": "3ipf_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671672602000000000,
+          "size": 53590948
+        }
+      },
+      {
+        "cluster": "ATLAS:1l2p_A",
+        "replica": 1,
+        "system": "1l2p_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686416290000000000,
+          "size": 48092932
+        }
+      },
+      {
+        "cluster": "ATLAS:2xeu_A",
+        "replica": 1,
+        "system": "2xeu_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671355762000000000,
+          "size": 47205268
+        }
+      },
+      {
+        "cluster": "ATLAS:2i5u_A",
+        "replica": 1,
+        "system": "2i5u_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686792955000000000,
+          "size": 62471248
+        }
+      },
+      {
+        "cluster": "ATLAS:1utg_A",
+        "replica": 1,
+        "system": "1utg_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686390100000000000,
+          "size": 52689784
+        }
+      },
+      {
+        "cluster": "ATLAS:5b5i_B",
+        "replica": 1,
+        "system": "5b5i_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1681894751000000000,
+          "size": 54255120
+        }
+      },
+      {
+        "cluster": "ATLAS:1tov_A",
+        "replica": 1,
+        "system": "1tov_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670652735000000000,
+          "size": 69683400
+        }
+      },
+      {
+        "cluster": "ATLAS:2nqw_A",
+        "replica": 1,
+        "system": "2nqw_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671090164000000000,
+          "size": 69972416
+        }
+      },
+      {
+        "cluster": "ATLAS:2oy9_B",
+        "replica": 1,
+        "system": "2oy9_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686447385000000000,
+          "size": 75881420
+        }
+      },
+      {
+        "cluster": "ATLAS:3emi_A",
+        "replica": 1,
+        "system": "3emi_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671538775000000000,
+          "size": 79568712
+        }
+      },
+      {
+        "cluster": "ATLAS:3c0f_B",
+        "replica": 1,
+        "system": "3c0f_B",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671451192000000000,
+          "size": 68586764
+        }
+      },
+      {
+        "cluster": "ATLAS:3wx4_A",
+        "replica": 1,
+        "system": "3wx4_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671972975000000000,
+          "size": 78670140
+        }
+      },
+      {
+        "cluster": "ATLAS:1i4m_A",
+        "replica": 1,
+        "system": "3o79_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1681886638000000000,
+          "size": 79124184
+        }
+      },
+      {
+        "cluster": "ATLAS:1z21_A",
+        "replica": 1,
+        "system": "1z21_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670818439000000000,
+          "size": 84142832
+        }
+      },
+      {
+        "cluster": "ATLAS:1qau_A",
+        "replica": 1,
+        "system": "1qau_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670558320000000000,
+          "size": 81715440
+        }
+      },
+      {
+        "cluster": "ATLAS:4xqm_A",
+        "replica": 1,
+        "system": "4xqm_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1672258436000000000,
+          "size": 68644292
+        }
+      },
+      {
+        "cluster": "ATLAS:4gn0_A",
+        "replica": 1,
+        "system": "4gn0_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686807864000000000,
+          "size": 76608604
+        }
+      },
+      {
+        "cluster": "ATLAS:1kpt_A",
+        "replica": 1,
+        "system": "1kpt_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670448543000000000,
+          "size": 70064412
+        }
+      },
+      {
+        "cluster": "ATLAS:3onj_A",
+        "replica": 1,
+        "system": "3onj_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686169278000000000,
+          "size": 72194876
+        }
+      },
+      {
+        "cluster": "ATLAS:2d28_C",
+        "replica": 1,
+        "system": "2d28_C",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670925931000000000,
+          "size": 111450256
+        }
+      },
+      {
+        "cluster": "ATLAS:6o2v_A",
+        "replica": 1,
+        "system": "6o2v_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1686395499000000000,
+          "size": 98997544
+        }
+      },
+      {
+        "cluster": "ATLAS:4rr9_A",
+        "replica": 1,
+        "system": "4rr9_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1672200365000000000,
+          "size": 100142760
+        }
+      },
+      {
+        "cluster": "ATLAS:3ino_A",
+        "replica": 1,
+        "system": "3ino_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671666421000000000,
+          "size": 107677620
+        }
+      },
+      {
+        "cluster": "ATLAS:1m8s_A",
+        "replica": 1,
+        "system": "1m8s_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670482272000000000,
+          "size": 86426084
+        }
+      },
+      {
+        "cluster": "ATLAS:3e9v_A",
+        "replica": 1,
+        "system": "3e9v_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1671514510000000000,
+          "size": 89185284
+        }
+      },
+      {
+        "cluster": "ATLAS:1jif_A",
+        "replica": 1,
+        "system": "1jif_A",
+        "track": "train",
+        "xtc_stat": {
+          "mtime_ns": 1670214371000000000,
+          "size": 85066848
+        }
+      }
+    ]
+  },
+  "synthetic_epochs": 24,
+  "synthetic_minimum_gain": 0.1,
+  "synthetic_seed": 261132,
+  "synthetic_test_groups": 12,
+  "synthetic_train_groups": 24
+}
