@@ -1,0 +1,72 @@
+{
+  "all_seed_oracle": "minimum three-seed mean per window; near-tied alternatives evenly weighted for seed-level breakdown",
+  "alternatives": "pure target (index 0) plus all registered physical auxiliaries in original bank order (indices 1..K)",
+  "code_commit": "c1cee6bce786af6f3690c0a33e92f78d111acb3f",
+  "development": {
+    "T02": {
+      "paths": 32,
+      "seeds": [
+        20261128,
+        20261129,
+        20261130
+      ]
+    },
+    "T04": {
+      "paths": 32,
+      "seeds": [
+        20261128,
+        20261129,
+        20261130
+      ]
+    },
+    "T11": {
+      "paths": 64,
+      "seeds": [
+        20261127,
+        20261128,
+        20261129
+      ]
+    }
+  },
+  "held_seed_oracle": "for each of the three draws, select using two other draws and the same realized future, then score the withheld draw",
+  "paired_cluster_bootstrap": {
+    "draws": 5000,
+    "pointwise": 0.95,
+    "seed": 20261202
+  },
+  "parents": {
+    "results/benchmark/atlas_multitask_foldwise_t11_v1.config.json": "7f5b4d5ab043c9101c46a7e3f8d4c5ef0c4669072b1880e064732b8a8ea0484c",
+    "results/benchmark/atlas_multitask_foldwise_t11_v1.fit.json": "0d2331b730542f7bd953cff758a448666f5a21d51d73d4c709953f40f71ec7a8",
+    "results/benchmark/atlas_multitask_foldwise_t11_v1.fold_replay.json": "b667fdd20b9b8753622bad52e8327b67d3d69305ed084857d80d5dd42e9b8466",
+    "results/benchmark/atlas_multitask_foldwise_t11_v1.raw.json.gz": "744e0c07a98b4a6cf4c2a543d70e4d380a0d762283f4e6cd2364e16a8b42546c",
+    "results/benchmark/atlas_multitask_foldwise_t11_v1.replay.json": "4c9daf9adb97145dccf5465a0c2b8c0020d0835ec874106515b918880f56ac56",
+    "results/benchmark/atlas_multitask_foldwise_t11_v1.summary.json": "57a6f8165a85848a65d014719763a522234e56db7b65b5bbb324246c816b0e4d",
+    "results/benchmark/atlas_t11_onset_memory_v1.config.json": "29e9dd9238540e4ee67ddc301fc367105c2a7a032b6208efd8c2c58ba0fda8dd",
+    "results/benchmark/atlas_t11_onset_memory_v1.fit.json": "3fd6655a5a229c0e1e2318ceb90ce15be0faabe521a4e18613612ef46c280eda",
+    "results/benchmark/atlas_t11_onset_memory_v1.raw.json.gz": "4783c0231b920db26b757a5484125e95c30b808ccde57b6510c79fde642a24af",
+    "results/benchmark/atlas_t11_onset_memory_v1.replay.json": "294b4974d019583b5da0d67013e835828937356f5e1516fb22ddcc3fe45a948c",
+    "results/benchmark/atlas_t11_onset_memory_v1.summary.json": "2d2a6e411d7f32ee6252d859e8c55c55169a39b6a334bca686387cfc9d7fe068"
+  },
+  "precondition": "outcome-informed diagnostic on the same native future only",
+  "schema": "prism-atlas-candidate-potential-v1",
+  "source_sha256": "8c759d25300c441f1196fcbe645d3675c10ad0d5b2f8b1a3699ee79171bcede8",
+  "subsets": {
+    "full": true,
+    "ordering": "sort physical proposal names, rank by seeded permutation of system/replica/origin, nest without replacement; STOP always present",
+    "repeats": 32,
+    "seed": 20261221,
+    "sizes": [
+      1,
+      4,
+      8
+    ]
+  },
+  "ties": {
+    "abs_tolerance": 1e-12,
+    "score_rule": "uniform mixture over tied indices; no preference for STOP, proposal order or task"
+  },
+  "training": {
+    "folds": "held R1 folds",
+    "paths_per_seed": 128
+  }
+}
