@@ -36,3 +36,11 @@ def test_fastfolding_persistence_scores_each_query_from_last_observed_frame():
     future = [[1., 4.], [4., 5.], [1., 3.]]
 
     np.testing.assert_allclose(persistence_crps(observed, future), [1., 2.])
+
+
+def test_expanded_clock_windows_use_prespecified_interior_nonoverlapping_origins():
+    from scripts.v2_fastfolding_expand_distance import interior_windows
+
+    assert interior_windows(100, 500, count=3, frames=91) == [200, 300, 400]
+    with pytest.raises(ValueError, match="nonoverlapping"):
+        interior_windows(100, 450, count=3, frames=91)
