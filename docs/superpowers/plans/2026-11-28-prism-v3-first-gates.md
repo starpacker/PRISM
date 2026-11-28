@@ -17,6 +17,7 @@
 - [x] Replay identical frozen ADD weights and shared dynamics on all registered T04 development windows with the original terminal Brier and matched histories. Archive the operator concentration and counterfactual controls.
 - [x] Fit and separately score multi-horizon physical closure probes and a hidden-driver sensitivity control. Test a task-independent circular phase model and archive both its improvement and remaining T03 rank reversals.
 - [x] Replay the two frozen T03 torsion layouts with a causal dwell/activity state and a factorized departure hazard. Verify unchanged physics under task substitution and separately ablate the gap hazard. The original rank gate remains open.
+- [x] Replay the wrong-support T03 paths under three frozen engines. Isolate the static and temporal contributions of the original bridge, and audit that bridge on native wrong-support projections after sealing. Preserve the original rank test. [Readout audit](../../../reports/ATLAS_V3_T03_READOUT_AUDIT_V1.md)
 - [x] Separate operator choice from region ranking with R1 cluster-fold offers. Evaluate both registered task families with matched-history and same-operator counterfactuals.
 - [x] Integrate the circular transition into a bidirectional mixed-layout generator and evaluate a fixed-layout two-message ablation on native T03 development.
 - [x] Cross the factorized T03 layouts with the frozen bidirectional kernel. Replay both direct history baselines and evaluate operator, same-operator region and same-layout message interventions.
