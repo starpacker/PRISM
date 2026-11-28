@@ -1,5 +1,6 @@
 """Propose executable physical context and learn its marginal forecast utility."""
 
+from collections import Counter
 from dataclasses import dataclass, replace
 from itertools import combinations
 
@@ -97,11 +98,82 @@ def _group_context(reference, bound, anchors, *, expanded):
     return tuple(candidates)
 
 
+def _sidechain_context(reference, bound, anchor, *, expanded):
+    """Build local packing variables around an exactly resolved N–CA–CB–X torsion."""
+    operands = bound.operand_atom_indices
+    if len(operands) != 4 or any(len(group) != 1 for group in operands):
+        return ()
+    n, ca, cb, tip = (group[0] for group in operands)
+    names, residues = reference.atom_name, reference.residue_index
+    if (ca != anchor or tuple(names[[n, ca, cb]]) != ("N", "CA", "CB")
+            or names[tip] not in {"CG", "CG1", "OG", "OG1", "SG"}):
+        return ()
+
+    chain = str(reference.chain_id[ca])
+    site = int(residues[ca])
+    chain_atoms = np.flatnonzero(reference.chain_id == chain)
+    counts = Counter(zip(residues[chain_atoms], names[chain_atoms], strict=True))
+    unique = {(int(residues[i]), str(names[i])): int(i) for i in chain_atoms
+              if counts[residues[i], names[i]] == 1}
+    if any(unique.get((site, str(names[i]))) != i for i in (n, ca, cb, tip)):
+        return ()
+
+    # Compare packing against other protein sites. Rank heavy side-chain atoms
+    # in the static reference, taking one atom from each of two distinct sites.
+    protein_sites = [r for r in dict.fromkeys(residues[chain_atoms]) if (int(r), "CA") in unique]
+    ca_order = {r: j for j, r in enumerate(protein_sites)}
+    coords = reference.xyz_nm[0]
+    nearby = [i for (res, name), i in unique.items()
+              if res in ca_order and abs(ca_order[res] - ca_order[site]) >= 2
+              and name not in {"N", "CA", "C", "O", "OXT"} and reference.element[i] not in {"H", "D"}]
+    nearest = {}
+    for i in sorted(nearby, key=lambda i: (np.linalg.norm(coords[tip] - coords[i]), i)):
+        nearest.setdefault(int(residues[i]), i)
+        if len(nearest) == 2:
+            break
+    neighbors = list(nearest.values())
+
+    def point(i):
+        return atom(chain=chain, resseq=int(residues[i]), name=str(names[i]))
+
+    candidates = []
+
+    def add_distance(name, i, j, library="base"):
+        candidates.append(ContextCandidate(name, tuple(sorted((i, j))),
+                                           distance(point(i), point(j), quantize=-1), library))
+
+    def matched_angle(name, i, j, k):
+        add_distance(f"{name}_distance", i, k, "distance_extension")
+        candidates.append(ContextCandidate(name, tuple(sorted((i, j, k))),
+                                           angle(point(i), point(j), point(k)), "typed_extension"))
+
+    if (site, "O") in unique:
+        add_distance("chi_tip_carbonyl", tip, unique[site, "O"])
+    if neighbors:
+        add_distance("chi_tip_spatial", tip, neighbors[0])
+        add_distance("chi_cb_spatial", cb, neighbors[0])
+    if expanded:
+        if neighbors:
+            matched_angle("chi_packing_bend", ca, cb, neighbors[0])
+        if (site, "C") in unique:
+            matched_angle("chi_backbone_bend", n, ca, unique[site, "C"])
+        if len(neighbors) == 2:
+            other = neighbors[1]
+            add_distance("chi_neighbor_contact_distance", tip, other, "distance_extension")
+            candidates.append(ContextCandidate("chi_neighbor_contact", tuple(sorted((tip, other))),
+                contact_fraction(point(tip), point(other), cutoff_nm=.8, softness_nm=.15), "typed_extension"))
+        values = measure_context(reference, candidates)[0]
+        candidates = [replace(c, reference_value=float(v)) for c, v in zip(candidates, values, strict=True)]
+    return tuple(candidates)
+
+
 def propose_context(reference, bound: QueryProjection, *, expanded=False):
     """Build a bounded library around a local or group-supported observable."""
     if reference.n_frames != 1:
         raise ValueError("candidate construction requires one static reference frame")
     anchors = _anchor_cas(reference, bound)
+    if bound.mapping.variables[0].node.op == "torsion" and len(anchors) == 1:
+        return _sidechain_context(reference, bound, anchors[0], expanded=expanded)
     if (bound.mapping.variables[0].node.op == "gyration" or len(anchors) != 2
             or reference.chain_id[anchors[0]] != reference.chain_id[anchors[1]]):
         return _group_context(reference, bound, anchors, expanded=expanded)
