@@ -1,0 +1,57 @@
+{
+  "checks": {
+    "all_original_risk_windows": 2646,
+    "all_rolling_terminal_draw_estimates": 15876,
+    "native_path_seed_hashes": 7887
+  },
+  "chronological_replays": [
+    {
+      "allocation_queries": 5,
+      "cluster": "ATLAS:1a62_A"
+    },
+    {
+      "allocation_queries": 5,
+      "cluster": "ATLAS:1a62_A"
+    }
+  ],
+  "exact_replays": [
+    {
+      "cluster": "ATLAS:1a62_A",
+      "labels": [
+        {
+          "event_lead": 4,
+          "origin": 20,
+          "target": 0.7835232416634094,
+          "task": "T04_break_0_37"
+        },
+        {
+          "event_lead": 39,
+          "origin": 20,
+          "target": 0.8665444534747717,
+          "task": "T04_formation_52_65"
+        }
+      ],
+      "track": "validation_replica",
+      "windows": 38
+    },
+    {
+      "cluster": "ATLAS:1a62_A",
+      "labels": [
+        {
+          "event_lead": null,
+          "origin": 20,
+          "target": 0.6938899865376424,
+          "task": "T04_break_0_37"
+        },
+        {
+          "event_lead": 21,
+          "origin": 91,
+          "target": 0.8575988995172641,
+          "task": "T04_formation_52_65"
+        }
+      ],
+      "track": "validation_replica_3",
+      "windows": 41
+    }
+  ]
+}
