@@ -1,0 +1,1479 @@
+{
+  "predictions_sha256": "10f150edc422e7521bea26474213b24062e52f5607bf2b7c5cdec9c177f74463",
+  "scores_sha256": "96068739a62c73c7208af4a4c2595d3ed5cd2eec2c6b5a071df9bba5d4168715",
+  "tracks": {
+    "320/pooled": {
+      "actions": {
+        "STOP": 81,
+        "[2, 1]/helix_i_plus_4": 528,
+        "[2, 1]/target_N_contact": 2102,
+        "[2, 1]/target_N_span": 3701,
+        "[2, 1]/target_O_contact": 1119,
+        "[2, 1]/target_O_span": 2025
+      },
+      "contrasts": {
+        "additional_32_bytes-target_tuned": {
+          "ci": [
+            -0.006057990356271204,
+            0.0005054486110525272
+          ],
+          "delta": -0.0027087339321611517,
+          "interval": 0.95
+        },
+        "finite-target_tuned": {
+          "ci": [
+            0.0016265063402095322,
+            0.011988091048907286
+          ],
+          "delta": 0.006344382412419567,
+          "interval": 0.95
+        },
+        "fixed/helix_i_plus_4-target_tuned": {
+          "ci": [
+            0.00033258278774595353,
+            0.009919382440793477
+          ],
+          "delta": 0.00450994235639063,
+          "interval": 0.95
+        },
+        "fixed/target_N_contact-target_tuned": {
+          "ci": [
+            -0.0008800746514316691,
+            0.006471705930032702
+          ],
+          "delta": 0.0025712730085491885,
+          "interval": 0.95
+        },
+        "fixed/target_N_span-target_tuned": {
+          "ci": [
+            0.00042386491668262307,
+            0.008779041756962869
+          ],
+          "delta": 0.004525114734539826,
+          "interval": 0.95
+        },
+        "fixed/target_O_contact-target_tuned": {
+          "ci": [
+            0.0016909555251474818,
+            0.011020438929884763
+          ],
+          "delta": 0.005915058032328468,
+          "interval": 0.95
+        },
+        "fixed/target_O_span-target_tuned": {
+          "ci": [
+            -0.0007456156269067448,
+            0.011532487886855016
+          ],
+          "delta": 0.004386202287740714,
+          "interval": 0.95
+        },
+        "global_rg-target_tuned": {
+          "ci": [
+            0.004282261557891449,
+            0.011647458527292005
+          ],
+          "delta": 0.00781273981657288,
+          "interval": 0.95
+        },
+        "learned-finite": {
+          "ci": [
+            -0.005399970930868615,
+            0.0031093402249347487
+          ],
+          "delta": -0.0011069823903305763,
+          "interval": 0.95
+        },
+        "learned-global_rg": {
+          "ci": [
+            -0.007679541817422856,
+            0.002642963915144322
+          ],
+          "delta": -0.0025753397944838895,
+          "interval": 0.95
+        },
+        "learned-static_only": {
+          "ci": [
+            -0.00580036348693695,
+            0.00024314700709391433
+          ],
+          "delta": -0.002528155160941141,
+          "interval": 0.95
+        },
+        "learned-swap": {
+          "ci": [
+            -0.005200543137914987,
+            0.0010425745405459894
+          ],
+          "delta": -0.0017952551683440392,
+          "interval": 0.95
+        },
+        "learned-target_tuned": {
+          "ci": [
+            7.144204203752149e-05,
+            0.011198458527132832
+          ],
+          "delta": 0.005237400022088993,
+          "interval": 0.9833333333333333
+        },
+        "static_only-target_tuned": {
+          "ci": [
+            0.0028775941026083483,
+            0.013478096780367217
+          ],
+          "delta": 0.007765555183030133,
+          "interval": 0.95
+        },
+        "swap-target_tuned": {
+          "ci": [
+            0.002020738436579373,
+            0.012849408408436125
+          ],
+          "delta": 0.007032655190433032,
+          "interval": 0.95
+        },
+        "target3-target_tuned": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0,
+          "interval": 0.95
+        }
+      },
+      "coverage": {
+        "clusters": 96,
+        "mapped": 9475,
+        "positive_clusters": 82,
+        "positive_episodes": 517,
+        "positives": 962,
+        "windows": 9556
+      },
+      "means": {
+        "additional_32_bytes": 0.09248252802174357,
+        "finite": 0.10153564436632434,
+        "fixed/helix_i_plus_4": 0.0997012043102954,
+        "fixed/target_N_contact": 0.09776253496245395,
+        "fixed/target_N_span": 0.09971637668844462,
+        "fixed/target_O_contact": 0.1011063199862333,
+        "fixed/target_O_span": 0.09957746424164549,
+        "global_rg": 0.10300400177047765,
+        "learned": 0.1004286619759938,
+        "static_only": 0.1029568171369349,
+        "swap": 0.1022239171443378,
+        "target3": 0.09519126195390482,
+        "target_tuned": 0.09519126195390482
+      }
+    },
+    "320/replica0": {
+      "actions": {
+        "STOP": 35,
+        "[2, 1]/helix_i_plus_4": 252,
+        "[2, 1]/target_N_contact": 1047,
+        "[2, 1]/target_N_span": 1860,
+        "[2, 1]/target_O_contact": 566,
+        "[2, 1]/target_O_span": 1039
+      },
+      "contrasts": {
+        "additional_32_bytes-target_tuned": {
+          "ci": [
+            -0.006935138533680711,
+            0.0004096404803560712
+          ],
+          "delta": -0.003271685699264028,
+          "interval": 0.95
+        },
+        "finite-target_tuned": {
+          "ci": [
+            0.0030976959809552,
+            0.015230524069932737
+          ],
+          "delta": 0.008541242279546245,
+          "interval": 0.95
+        },
+        "fixed/helix_i_plus_4-target_tuned": {
+          "ci": [
+            0.0007633499581281948,
+            0.011679023108226593
+          ],
+          "delta": 0.005494140825389516,
+          "interval": 0.95
+        },
+        "fixed/target_N_contact-target_tuned": {
+          "ci": [
+            -0.0015182199468568751,
+            0.007790189802255469
+          ],
+          "delta": 0.0029830760769772725,
+          "interval": 0.95
+        },
+        "fixed/target_N_span-target_tuned": {
+          "ci": [
+            0.0015136173867476936,
+            0.01230102287730008
+          ],
+          "delta": 0.0067215624978387714,
+          "interval": 0.95
+        },
+        "fixed/target_O_contact-target_tuned": {
+          "ci": [
+            0.002297539193892321,
+            0.02016596727086396
+          ],
+          "delta": 0.009835192540516508,
+          "interval": 0.95
+        },
+        "fixed/target_O_span-target_tuned": {
+          "ci": [
+            0.001178027880836616,
+            0.019995213633528616
+          ],
+          "delta": 0.008604089624341362,
+          "interval": 0.95
+        },
+        "global_rg-target_tuned": {
+          "ci": [
+            0.004913674779317995,
+            0.01528754799406173
+          ],
+          "delta": 0.009881093934766036,
+          "interval": 0.95
+        },
+        "learned-finite": {
+          "ci": [
+            -0.0066480412175908355,
+            0.0018121907155279028
+          ],
+          "delta": -0.002375165637492824,
+          "interval": 0.95
+        },
+        "learned-global_rg": {
+          "ci": [
+            -0.010619623986643153,
+            0.003407173643448555
+          ],
+          "delta": -0.003715017292712614,
+          "interval": 0.95
+        },
+        "learned-static_only": {
+          "ci": [
+            -0.0142052177745605,
+            -0.0007637890951058968
+          ],
+          "delta": -0.0060163769054504546,
+          "interval": 0.95
+        },
+        "learned-swap": {
+          "ci": [
+            -0.011394509449174807,
+            -0.0006363874594342557
+          ],
+          "delta": -0.0049799296029092825,
+          "interval": 0.95
+        },
+        "learned-target_tuned": {
+          "ci": [
+            0.0007984561369959994,
+            0.012002875247483561
+          ],
+          "delta": 0.0061660766420534195,
+          "interval": 0.95
+        },
+        "static_only-target_tuned": {
+          "ci": [
+            0.004232067509604145,
+            0.02397419220473317
+          ],
+          "delta": 0.012182453547503871,
+          "interval": 0.95
+        },
+        "swap-target_tuned": {
+          "ci": [
+            0.00393713732345799,
+            0.021093996498790162
+          ],
+          "delta": 0.011146006244962701,
+          "interval": 0.95
+        },
+        "target3-target_tuned": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0,
+          "interval": 0.95
+        }
+      },
+      "coverage": {
+        "clusters": 96,
+        "mapped": 4764,
+        "positive_clusters": 71,
+        "positive_episodes": 264,
+        "positives": 496,
+        "windows": 4799
+      },
+      "means": {
+        "additional_32_bytes": 0.09079733059968526,
+        "finite": 0.10261025857849553,
+        "fixed/helix_i_plus_4": 0.09956315712433883,
+        "fixed/target_N_contact": 0.09705209237592659,
+        "fixed/target_N_span": 0.10079057879678799,
+        "fixed/target_O_contact": 0.10390420883946576,
+        "fixed/target_O_span": 0.10267310592329058,
+        "global_rg": 0.10395011023371524,
+        "learned": 0.10023509294100268,
+        "static_only": 0.10625146984645308,
+        "swap": 0.10521502254391196,
+        "target3": 0.09406901629894925,
+        "target_tuned": 0.09406901629894925
+      }
+    },
+    "320/replica1": {
+      "actions": {
+        "STOP": 46,
+        "[2, 1]/helix_i_plus_4": 276,
+        "[2, 1]/target_N_contact": 1055,
+        "[2, 1]/target_N_span": 1841,
+        "[2, 1]/target_O_contact": 553,
+        "[2, 1]/target_O_span": 986
+      },
+      "contrasts": {
+        "additional_32_bytes-target_tuned": {
+          "ci": [
+            -0.006313676116501616,
+            0.0015026181881115479
+          ],
+          "delta": -0.00213166051918484,
+          "interval": 0.95
+        },
+        "finite-target_tuned": {
+          "ci": [
+            -0.0011698029064728707,
+            0.010472732209084104
+          ],
+          "delta": 0.004379592479072689,
+          "interval": 0.95
+        },
+        "fixed/helix_i_plus_4-target_tuned": {
+          "ci": [
+            -0.0015446829952000818,
+            0.009700726288012928
+          ],
+          "delta": 0.0037763817410898844,
+          "interval": 0.95
+        },
+        "fixed/target_N_contact-target_tuned": {
+          "ci": [
+            -0.0016245707941476538,
+            0.006830311631890404
+          ],
+          "delta": 0.0024193339369059422,
+          "interval": 0.95
+        },
+        "fixed/target_N_span-target_tuned": {
+          "ci": [
+            -0.0017283256979161677,
+            0.0065840215446878216
+          ],
+          "delta": 0.0024528414763907544,
+          "interval": 0.95
+        },
+        "fixed/target_O_contact-target_tuned": {
+          "ci": [
+            -0.0005288199495707718,
+            0.007868997723922112
+          ],
+          "delta": 0.003506035906040568,
+          "interval": 0.95
+        },
+        "fixed/target_O_span-target_tuned": {
+          "ci": [
+            -0.003222311587563259,
+            0.007828109006319297
+          ],
+          "delta": 0.0017238320320266834,
+          "interval": 0.95
+        },
+        "global_rg-target_tuned": {
+          "ci": [
+            0.00014480968555248718,
+            0.010434605074424163
+          ],
+          "delta": 0.0052052563256130184,
+          "interval": 0.95
+        },
+        "learned-finite": {
+          "ci": [
+            -0.004931240672114127,
+            0.005880611889911782
+          ],
+          "delta": 0.0004626491632401506,
+          "interval": 0.95
+        },
+        "learned-global_rg": {
+          "ci": [
+            -0.006679621720512137,
+            0.00594136065358009
+          ],
+          "delta": -0.00036301468330018053,
+          "interval": 0.95
+        },
+        "learned-static_only": {
+          "ci": [
+            -0.00486029667663854,
+            0.0024047940172088433
+          ],
+          "delta": -0.0007198344918134253,
+          "interval": 0.95
+        },
+        "learned-swap": {
+          "ci": [
+            -0.003837992913108889,
+            0.0039599488807030726
+          ],
+          "delta": 0.00029376295973960646,
+          "interval": 0.95
+        },
+        "learned-target_tuned": {
+          "ci": [
+            0.00036102042956013744,
+            0.009630066942323899
+          ],
+          "delta": 0.00484224164231284,
+          "interval": 0.95
+        },
+        "static_only-target_tuned": {
+          "ci": [
+            0.000346068525363949,
+            0.01119415174468356
+          ],
+          "delta": 0.005562076134126264,
+          "interval": 0.95
+        },
+        "swap-target_tuned": {
+          "ci": [
+            -0.0013985490293842346,
+            0.010848265565329649
+          ],
+          "delta": 0.004548478682573233,
+          "interval": 0.95
+        },
+        "target3-target_tuned": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0,
+          "interval": 0.95
+        }
+      },
+      "coverage": {
+        "clusters": 96,
+        "mapped": 4711,
+        "positive_clusters": 70,
+        "positive_episodes": 253,
+        "positives": 466,
+        "windows": 4757
+      },
+      "means": {
+        "additional_32_bytes": 0.09477158381055846,
+        "finite": 0.1012828368088159,
+        "fixed/helix_i_plus_4": 0.10067962607083308,
+        "fixed/target_N_contact": 0.09932257826664916,
+        "fixed/target_N_span": 0.09935608580613407,
+        "fixed/target_O_contact": 0.10040928023578381,
+        "fixed/target_O_span": 0.09862707636176994,
+        "global_rg": 0.1021085006553563,
+        "learned": 0.10174548597205606,
+        "static_only": 0.10246532046386947,
+        "swap": 0.10145172301231647,
+        "target3": 0.09690324432974322,
+        "target_tuned": 0.09690324432974322
+      }
+    },
+    "413/pooled": {
+      "actions": {
+        "STOP": 51,
+        "[1, 2]/target_N_contact": 185,
+        "[1, 2]/target_O_contact": 208,
+        "[1, 2]/target_O_span": 997,
+        "[2, 1]/target_N_contact": 129,
+        "[2, 1]/target_N_span": 2615,
+        "[2, 1]/target_O_contact": 209,
+        "[2, 1]/target_O_span": 2652
+      },
+      "contrasts": {
+        "additional_32_bytes-target_tuned": {
+          "ci": [
+            -0.0023217284440422326,
+            0.007647795419500676
+          ],
+          "delta": 0.0025472589484581416,
+          "interval": 0.95
+        },
+        "finite-target_tuned": {
+          "ci": [
+            0.0009280780153291411,
+            0.016690120375125607
+          ],
+          "delta": 0.00841361570656562,
+          "interval": 0.95
+        },
+        "fixed/helix_i_plus_4-target_tuned": {
+          "ci": [
+            0.0007080393002052477,
+            0.013124667509534074
+          ],
+          "delta": 0.00651736752351318,
+          "interval": 0.95
+        },
+        "fixed/target_N_contact-target_tuned": {
+          "ci": [
+            -8.019192788573752e-05,
+            0.013402082542391953
+          ],
+          "delta": 0.006369690929193564,
+          "interval": 0.95
+        },
+        "fixed/target_N_span-target_tuned": {
+          "ci": [
+            -0.0014229925326408174,
+            0.01298420481013888
+          ],
+          "delta": 0.005385670472105215,
+          "interval": 0.95
+        },
+        "fixed/target_O_contact-target_tuned": {
+          "ci": [
+            0.0007545129118309762,
+            0.015622200468692218
+          ],
+          "delta": 0.007721968465931313,
+          "interval": 0.95
+        },
+        "fixed/target_O_span-target_tuned": {
+          "ci": [
+            0.00038806878962075554,
+            0.010885202001620667
+          ],
+          "delta": 0.005505525327914348,
+          "interval": 0.95
+        },
+        "global_rg-target_tuned": {
+          "ci": [
+            -0.00530376546314242,
+            0.010675822214426313
+          ],
+          "delta": 0.002939185648488533,
+          "interval": 0.95
+        },
+        "learned-finite": {
+          "ci": [
+            -0.0033664011423138883,
+            0.009705621858172349
+          ],
+          "delta": 0.00312583058021436,
+          "interval": 0.95
+        },
+        "learned-global_rg": {
+          "ci": [
+            -0.001716268313871125,
+            0.019864729234914943
+          ],
+          "delta": 0.008600260638291444,
+          "interval": 0.95
+        },
+        "learned-static_only": {
+          "ci": [
+            -0.008885333446330107,
+            0.0005868466218312132
+          ],
+          "delta": -0.003634713256849154,
+          "interval": 0.95
+        },
+        "learned-swap": {
+          "ci": [
+            -0.004197893762680642,
+            0.001211333249172701
+          ],
+          "delta": -0.0012478046758766716,
+          "interval": 0.95
+        },
+        "learned-target_tuned": {
+          "ci": [
+            0.0030949012418204705,
+            0.021093540119625095
+          ],
+          "delta": 0.011539446286779978,
+          "interval": 0.9833333333333333
+        },
+        "static_only-target_tuned": {
+          "ci": [
+            0.007639146065950678,
+            0.023446889589148878
+          ],
+          "delta": 0.015174159543629133,
+          "interval": 0.95
+        },
+        "swap-target_tuned": {
+          "ci": [
+            0.005653324315714258,
+            0.020613534586495553
+          ],
+          "delta": 0.012787250962656649,
+          "interval": 0.95
+        },
+        "target3-target_tuned": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0,
+          "interval": 0.95
+        }
+      },
+      "coverage": {
+        "clusters": 96,
+        "mapped": 6995,
+        "positive_clusters": 94,
+        "positive_episodes": 900,
+        "positives": 1755,
+        "windows": 7046
+      },
+      "means": {
+        "additional_32_bytes": 0.1887068514559551,
+        "finite": 0.19457320821406257,
+        "fixed/helix_i_plus_4": 0.19267696003101017,
+        "fixed/target_N_contact": 0.1925292834366906,
+        "fixed/target_N_span": 0.1915452629796022,
+        "fixed/target_O_contact": 0.19388156097342826,
+        "fixed/target_O_span": 0.19166511783541137,
+        "global_rg": 0.18909877815598555,
+        "learned": 0.19769903879427705,
+        "static_only": 0.20133375205112616,
+        "swap": 0.19894684347015376,
+        "target3": 0.18615959250749703,
+        "target_tuned": 0.18615959250749703
+      }
+    },
+    "413/replica0": {
+      "actions": {
+        "STOP": 23,
+        "[1, 2]/target_N_contact": 91,
+        "[1, 2]/target_O_contact": 108,
+        "[1, 2]/target_O_span": 503,
+        "[2, 1]/target_N_contact": 69,
+        "[2, 1]/target_N_span": 1347,
+        "[2, 1]/target_O_contact": 103,
+        "[2, 1]/target_O_span": 1332
+      },
+      "contrasts": {
+        "additional_32_bytes-target_tuned": {
+          "ci": [
+            -0.007376422944826814,
+            0.005359564219107124
+          ],
+          "delta": -0.0007917233768127499,
+          "interval": 0.95
+        },
+        "finite-target_tuned": {
+          "ci": [
+            -0.0005855833940928068,
+            0.01597281049025096
+          ],
+          "delta": 0.00748244628743277,
+          "interval": 0.95
+        },
+        "fixed/helix_i_plus_4-target_tuned": {
+          "ci": [
+            0.0022056946911616724,
+            0.01641419358440074
+          ],
+          "delta": 0.008942269172265203,
+          "interval": 0.95
+        },
+        "fixed/target_N_contact-target_tuned": {
+          "ci": [
+            0.0005870304868433861,
+            0.015739879841650695
+          ],
+          "delta": 0.00770879685519586,
+          "interval": 0.95
+        },
+        "fixed/target_N_span-target_tuned": {
+          "ci": [
+            -0.0007839612974550265,
+            0.015745303889139525
+          ],
+          "delta": 0.0070622581036536005,
+          "interval": 0.95
+        },
+        "fixed/target_O_contact-target_tuned": {
+          "ci": [
+            0.002016559596711452,
+            0.01940713183012031
+          ],
+          "delta": 0.010060275386045729,
+          "interval": 0.95
+        },
+        "fixed/target_O_span-target_tuned": {
+          "ci": [
+            0.0010918645387745871,
+            0.01505292832983971
+          ],
+          "delta": 0.007784474848612585,
+          "interval": 0.95
+        },
+        "global_rg-target_tuned": {
+          "ci": [
+            -0.0028780471938413374,
+            0.01736362843298061
+          ],
+          "delta": 0.007534981650342234,
+          "interval": 0.95
+        },
+        "learned-finite": {
+          "ci": [
+            -0.0033417481452312535,
+            0.010661534505660302
+          ],
+          "delta": 0.0031418765991564367,
+          "interval": 0.95
+        },
+        "learned-global_rg": {
+          "ci": [
+            -0.009269850357106514,
+            0.016597263476140035
+          ],
+          "delta": 0.0030893412362469745,
+          "interval": 0.95
+        },
+        "learned-static_only": {
+          "ci": [
+            -0.008167062756919698,
+            0.00012466686251155057
+          ],
+          "delta": -0.0036963046709005748,
+          "interval": 0.95
+        },
+        "learned-swap": {
+          "ci": [
+            -0.0033904301225547865,
+            0.0016184963317624694
+          ],
+          "delta": -0.0008885799624704444,
+          "interval": 0.95
+        },
+        "learned-target_tuned": {
+          "ci": [
+            0.002476558266090702,
+            0.019729108828125484
+          ],
+          "delta": 0.010624322886589209,
+          "interval": 0.95
+        },
+        "static_only-target_tuned": {
+          "ci": [
+            0.005317188760688856,
+            0.024393516801372066
+          ],
+          "delta": 0.014320627557489786,
+          "interval": 0.95
+        },
+        "swap-target_tuned": {
+          "ci": [
+            0.003016481319692991,
+            0.020657874665103916
+          ],
+          "delta": 0.011512902849059651,
+          "interval": 0.95
+        },
+        "target3-target_tuned": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0,
+          "interval": 0.95
+        }
+      },
+      "coverage": {
+        "clusters": 95,
+        "mapped": 3553,
+        "positive_clusters": 89,
+        "positive_episodes": 432,
+        "positives": 831,
+        "windows": 3576
+      },
+      "means": {
+        "additional_32_bytes": 0.18529737602101218,
+        "finite": 0.19357154568525772,
+        "fixed/helix_i_plus_4": 0.19503136857009024,
+        "fixed/target_N_contact": 0.1937978962530209,
+        "fixed/target_N_span": 0.19315135750147855,
+        "fixed/target_O_contact": 0.19614937478387068,
+        "fixed/target_O_span": 0.1938735742464376,
+        "global_rg": 0.19362408104816722,
+        "learned": 0.1967134222844142,
+        "static_only": 0.20040972695531487,
+        "swap": 0.19760200224688462,
+        "target3": 0.18608909939782506,
+        "target_tuned": 0.18608909939782506
+      }
+    },
+    "413/replica1": {
+      "actions": {
+        "STOP": 28,
+        "[1, 2]/target_N_contact": 94,
+        "[1, 2]/target_O_contact": 100,
+        "[1, 2]/target_O_span": 494,
+        "[2, 1]/target_N_contact": 60,
+        "[2, 1]/target_N_span": 1268,
+        "[2, 1]/target_O_contact": 106,
+        "[2, 1]/target_O_span": 1320
+      },
+      "contrasts": {
+        "additional_32_bytes-target_tuned": {
+          "ci": [
+            -0.00400410391303432,
+            0.008417400840803198
+          ],
+          "delta": 0.002278990004218486,
+          "interval": 0.95
+        },
+        "finite-target_tuned": {
+          "ci": [
+            0.0007656088316312374,
+            0.019743218388644117
+          ],
+          "delta": 0.009766140814801925,
+          "interval": 0.95
+        },
+        "fixed/helix_i_plus_4-target_tuned": {
+          "ci": [
+            -0.0016329076868995694,
+            0.015596511420468901
+          ],
+          "delta": 0.00628732732895616,
+          "interval": 0.95
+        },
+        "fixed/target_N_contact-target_tuned": {
+          "ci": [
+            -0.00014655300260977929,
+            0.014698629421194669
+          ],
+          "delta": 0.006975974953087205,
+          "interval": 0.95
+        },
+        "fixed/target_N_span-target_tuned": {
+          "ci": [
+            -0.0037337379463387188,
+            0.013577496083773264
+          ],
+          "delta": 0.00467019754774738,
+          "interval": 0.95
+        },
+        "fixed/target_O_contact-target_tuned": {
+          "ci": [
+            -0.002295623420772194,
+            0.01386649025990497
+          ],
+          "delta": 0.005586716341199563,
+          "interval": 0.95
+        },
+        "fixed/target_O_span-target_tuned": {
+          "ci": [
+            -0.003543719508701647,
+            0.008391138056270927
+          ],
+          "delta": 0.0022688734098936987,
+          "interval": 0.95
+        },
+        "global_rg-target_tuned": {
+          "ci": [
+            -0.014091571823612363,
+            0.005480217235985152
+          ],
+          "delta": -0.003686294704648591,
+          "interval": 0.95
+        },
+        "learned-finite": {
+          "ci": [
+            -0.009002788411922272,
+            0.010021391421884901
+          ],
+          "delta": 0.0012706354625235355,
+          "interval": 0.95
+        },
+        "learned-global_rg": {
+          "ci": [
+            0.00284075816357907,
+            0.02761753926135153
+          ],
+          "delta": 0.01472307098197405,
+          "interval": 0.95
+        },
+        "learned-static_only": {
+          "ci": [
+            -0.016898398384623745,
+            -3.8661517800718625e-05
+          ],
+          "delta": -0.007288331246384883,
+          "interval": 0.95
+        },
+        "learned-swap": {
+          "ci": [
+            -0.007248941491601397,
+            0.0006542702698358372
+          ],
+          "delta": -0.002775616555791146,
+          "interval": 0.95
+        },
+        "learned-target_tuned": {
+          "ci": [
+            0.002857728589054331,
+            0.01948351576055283
+          ],
+          "delta": 0.011036776277325461,
+          "interval": 0.95
+        },
+        "static_only-target_tuned": {
+          "ci": [
+            0.00949790617484739,
+            0.02824448666977866
+          ],
+          "delta": 0.018325107523710343,
+          "interval": 0.95
+        },
+        "swap-target_tuned": {
+          "ci": [
+            0.006132715573175858,
+            0.021936541181003258
+          ],
+          "delta": 0.013812392833116605,
+          "interval": 0.95
+        },
+        "target3-target_tuned": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0,
+          "interval": 0.95
+        }
+      },
+      "coverage": {
+        "clusters": 96,
+        "mapped": 3442,
+        "positive_clusters": 90,
+        "positive_episodes": 468,
+        "positives": 924,
+        "windows": 3470
+      },
+      "means": {
+        "additional_32_bytes": 0.19716230898057072,
+        "finite": 0.20464945979115415,
+        "fixed/helix_i_plus_4": 0.20117064630530831,
+        "fixed/target_N_contact": 0.20185929392943933,
+        "fixed/target_N_span": 0.19955351652409947,
+        "fixed/target_O_contact": 0.20047003531755173,
+        "fixed/target_O_span": 0.1971521923862459,
+        "global_rg": 0.19119702427170351,
+        "learned": 0.20592009525367772,
+        "static_only": 0.21320842650006247,
+        "swap": 0.20869571180946878,
+        "target3": 0.19488331897635205,
+        "target_tuned": 0.19488331897635205
+      }
+    },
+    "450/pooled": {
+      "actions": {
+        "STOP": 24,
+        "[2, 1]/helix_i_plus_4": 195,
+        "[2, 1]/target_N_contact": 1346,
+        "[2, 1]/target_N_span": 1300,
+        "[2, 1]/target_O_contact": 590,
+        "[2, 1]/target_O_span": 1539
+      },
+      "contrasts": {
+        "additional_32_bytes-target_tuned": {
+          "ci": [
+            -0.009554653679864586,
+            0.006111428361993416
+          ],
+          "delta": -0.0016649793972652056,
+          "interval": 0.95
+        },
+        "finite-target_tuned": {
+          "ci": [
+            -0.0033160588804388635,
+            0.015965665693621907
+          ],
+          "delta": 0.00620778030611845,
+          "interval": 0.95
+        },
+        "fixed/helix_i_plus_4-target_tuned": {
+          "ci": [
+            -0.005097961724561484,
+            0.006160347315623586
+          ],
+          "delta": 0.0005991623875879968,
+          "interval": 0.95
+        },
+        "fixed/target_N_contact-target_tuned": {
+          "ci": [
+            0.002754588491021136,
+            0.02058305665121907
+          ],
+          "delta": 0.011037804532533974,
+          "interval": 0.95
+        },
+        "fixed/target_N_span-target_tuned": {
+          "ci": [
+            -0.00857297677701376,
+            0.007807845989780108
+          ],
+          "delta": -0.00044348907343057817,
+          "interval": 0.95
+        },
+        "fixed/target_O_contact-target_tuned": {
+          "ci": [
+            -0.004059747278166383,
+            0.016593574095387
+          ],
+          "delta": 0.00625719023179156,
+          "interval": 0.95
+        },
+        "fixed/target_O_span-target_tuned": {
+          "ci": [
+            -0.0032979637098028876,
+            0.010691744342111308
+          ],
+          "delta": 0.0035168126239770656,
+          "interval": 0.95
+        },
+        "global_rg-target_tuned": {
+          "ci": [
+            -0.0026944840777950803,
+            0.015618115424198307
+          ],
+          "delta": 0.0064245730616229015,
+          "interval": 0.95
+        },
+        "learned-finite": {
+          "ci": [
+            -0.005092354130394466,
+            0.008246126783908458
+          ],
+          "delta": 0.0014916403405036576,
+          "interval": 0.95
+        },
+        "learned-global_rg": {
+          "ci": [
+            -0.010578963505273507,
+            0.013234650996292511
+          ],
+          "delta": 0.001274847584999207,
+          "interval": 0.95
+        },
+        "learned-static_only": {
+          "ci": [
+            -0.008769168521004133,
+            -0.00023534920965728902
+          ],
+          "delta": -0.0043153705263068885,
+          "interval": 0.95
+        },
+        "learned-swap": {
+          "ci": [
+            -0.005767949919359074,
+            0.0016247397548573037
+          ],
+          "delta": -0.0019086817433324708,
+          "interval": 0.95
+        },
+        "learned-target_tuned": {
+          "ci": [
+            -0.002679314111644499,
+            0.01895993330273187
+          ],
+          "delta": 0.0076994206466221085,
+          "interval": 0.9833333333333333
+        },
+        "static_only-target_tuned": {
+          "ci": [
+            0.0028434460682573645,
+            0.02171830386903657
+          ],
+          "delta": 0.012014791172928996,
+          "interval": 0.95
+        },
+        "swap-target_tuned": {
+          "ci": [
+            0.0008343918532583417,
+            0.018723123827427718
+          ],
+          "delta": 0.009608102389954581,
+          "interval": 0.95
+        },
+        "target3-target_tuned": {
+          "ci": [
+            -0.005585767635081412,
+            -0.00021568567655116946
+          ],
+          "delta": -0.002500562663136505,
+          "interval": 0.95
+        }
+      },
+      "coverage": {
+        "clusters": 94,
+        "mapped": 4970,
+        "positive_clusters": 93,
+        "positive_episodes": 936,
+        "positives": 1731,
+        "windows": 4994
+      },
+      "means": {
+        "additional_32_bytes": 0.21455988066479725,
+        "finite": 0.2224326403681809,
+        "fixed/helix_i_plus_4": 0.21682402244965043,
+        "fixed/target_N_contact": 0.22726266459459638,
+        "fixed/target_N_span": 0.21578137098863187,
+        "fixed/target_O_contact": 0.2224820502938541,
+        "fixed/target_O_span": 0.21974167268603956,
+        "global_rg": 0.2226494331236853,
+        "learned": 0.22392428070868453,
+        "static_only": 0.22823965123499143,
+        "swap": 0.22583296245201703,
+        "target3": 0.21372429739892587,
+        "target_tuned": 0.21622486006206237
+      }
+    },
+    "450/replica0": {
+      "actions": {
+        "STOP": 8,
+        "[2, 1]/helix_i_plus_4": 99,
+        "[2, 1]/target_N_contact": 719,
+        "[2, 1]/target_N_span": 669,
+        "[2, 1]/target_O_contact": 292,
+        "[2, 1]/target_O_span": 802
+      },
+      "contrasts": {
+        "additional_32_bytes-target_tuned": {
+          "ci": [
+            -0.011139687906939335,
+            0.0052980895551433755
+          ],
+          "delta": -0.0030833665761527056,
+          "interval": 0.95
+        },
+        "finite-target_tuned": {
+          "ci": [
+            -0.0038062119799833244,
+            0.017498046362964592
+          ],
+          "delta": 0.006576509555929838,
+          "interval": 0.95
+        },
+        "fixed/helix_i_plus_4-target_tuned": {
+          "ci": [
+            -0.006016238895323116,
+            0.00875887626197183
+          ],
+          "delta": 0.0013484518727756316,
+          "interval": 0.95
+        },
+        "fixed/target_N_contact-target_tuned": {
+          "ci": [
+            0.001225977664200323,
+            0.021992093572583922
+          ],
+          "delta": 0.01113965719382464,
+          "interval": 0.95
+        },
+        "fixed/target_N_span-target_tuned": {
+          "ci": [
+            -0.010478643250209375,
+            0.00911333417592661
+          ],
+          "delta": -0.0005376953381133365,
+          "interval": 0.95
+        },
+        "fixed/target_O_contact-target_tuned": {
+          "ci": [
+            -0.004167549224550575,
+            0.019327574923164934
+          ],
+          "delta": 0.00730881093221443,
+          "interval": 0.95
+        },
+        "fixed/target_O_span-target_tuned": {
+          "ci": [
+            -0.003701782802687403,
+            0.015705818680271908
+          ],
+          "delta": 0.005813638603440399,
+          "interval": 0.95
+        },
+        "global_rg-target_tuned": {
+          "ci": [
+            -0.0008341585707476758,
+            0.02069957724964711
+          ],
+          "delta": 0.009614616132695226,
+          "interval": 0.95
+        },
+        "learned-finite": {
+          "ci": [
+            -0.008010569948058694,
+            0.0072080136770057346
+          ],
+          "delta": -0.00044605629766203745,
+          "interval": 0.95
+        },
+        "learned-global_rg": {
+          "ci": [
+            -0.017022142517402833,
+            0.009823297239494485
+          ],
+          "delta": -0.003484162874427428,
+          "interval": 0.95
+        },
+        "learned-static_only": {
+          "ci": [
+            -0.008944883450126721,
+            0.0014193448260843566
+          ],
+          "delta": -0.0036919691132360683,
+          "interval": 0.95
+        },
+        "learned-swap": {
+          "ci": [
+            -0.005343580953461612,
+            0.0030399588629381404
+          ],
+          "delta": -0.0011958680027110728,
+          "interval": 0.95
+        },
+        "learned-target_tuned": {
+          "ci": [
+            -0.0044070513398823,
+            0.016836662807889247
+          ],
+          "delta": 0.006130453258267799,
+          "interval": 0.95
+        },
+        "static_only-target_tuned": {
+          "ci": [
+            -0.0012292595615105999,
+            0.021570326571627534
+          ],
+          "delta": 0.009822422371503867,
+          "interval": 0.95
+        },
+        "swap-target_tuned": {
+          "ci": [
+            -0.003446374119762556,
+            0.018245538763187758
+          ],
+          "delta": 0.0073263212609788715,
+          "interval": 0.95
+        },
+        "target3-target_tuned": {
+          "ci": [
+            -0.004243121898727775,
+            0.0003564993193606922
+          ],
+          "delta": -0.0017453943090336497,
+          "interval": 0.95
+        }
+      },
+      "coverage": {
+        "clusters": 93,
+        "mapped": 2581,
+        "positive_clusters": 90,
+        "positive_episodes": 473,
+        "positives": 879,
+        "windows": 2589
+      },
+      "means": {
+        "additional_32_bytes": 0.21352513538841286,
+        "finite": 0.22318501152049536,
+        "fixed/helix_i_plus_4": 0.2179569538373412,
+        "fixed/target_N_contact": 0.22774815915839028,
+        "fixed/target_N_span": 0.2160708066264522,
+        "fixed/target_O_contact": 0.22391731289678002,
+        "fixed/target_O_span": 0.22242214056800613,
+        "global_rg": 0.22622311809726084,
+        "learned": 0.2227389552228334,
+        "static_only": 0.2264309243360695,
+        "swap": 0.2239348232255445,
+        "target3": 0.21486310765553185,
+        "target_tuned": 0.21660850196456546
+      }
+    },
+    "450/replica1": {
+      "actions": {
+        "STOP": 16,
+        "[2, 1]/helix_i_plus_4": 96,
+        "[2, 1]/target_N_contact": 627,
+        "[2, 1]/target_N_span": 631,
+        "[2, 1]/target_O_contact": 298,
+        "[2, 1]/target_O_span": 737
+      },
+      "contrasts": {
+        "additional_32_bytes-target_tuned": {
+          "ci": [
+            -0.017134023405564327,
+            0.004861678840301453
+          ],
+          "delta": -0.005928443430268386,
+          "interval": 0.95
+        },
+        "finite-target_tuned": {
+          "ci": [
+            -0.012206657725022439,
+            0.012166493745274256
+          ],
+          "delta": -5.474104799608921e-05,
+          "interval": 0.95
+        },
+        "fixed/helix_i_plus_4-target_tuned": {
+          "ci": [
+            -0.014559708996018706,
+            0.0031306610057341457
+          ],
+          "delta": -0.0051663273174412955,
+          "interval": 0.95
+        },
+        "fixed/target_N_contact-target_tuned": {
+          "ci": [
+            -0.0012753154970490102,
+            0.0188383055120991
+          ],
+          "delta": 0.008405209446775074,
+          "interval": 0.95
+        },
+        "fixed/target_N_span-target_tuned": {
+          "ci": [
+            -0.018288644681019556,
+            0.0033863991531781173
+          ],
+          "delta": -0.0072948949906841195,
+          "interval": 0.95
+        },
+        "fixed/target_O_contact-target_tuned": {
+          "ci": [
+            -0.010993457034255843,
+            0.014477754713510812
+          ],
+          "delta": 0.0018184878377568961,
+          "interval": 0.95
+        },
+        "fixed/target_O_span-target_tuned": {
+          "ci": [
+            -0.013058787264224107,
+            0.006373768672171749
+          ],
+          "delta": -0.0032111419953922654,
+          "interval": 0.95
+        },
+        "global_rg-target_tuned": {
+          "ci": [
+            -0.013735743160274901,
+            0.011065298651293768
+          ],
+          "delta": -0.001138564296252023,
+          "interval": 0.95
+        },
+        "learned-finite": {
+          "ci": [
+            -0.006652059412012795,
+            0.009674302514962428
+          ],
+          "delta": 0.0015309123095825637,
+          "interval": 0.95
+        },
+        "learned-global_rg": {
+          "ci": [
+            -0.01162176841393049,
+            0.016698647114692072
+          ],
+          "delta": 0.0026147355578385,
+          "interval": 0.95
+        },
+        "learned-static_only": {
+          "ci": [
+            -0.010409289070926019,
+            -0.0011418548758804856
+          ],
+          "delta": -0.005458681007293046,
+          "interval": 0.95
+        },
+        "learned-swap": {
+          "ci": [
+            -0.007515508826536369,
+            0.0009138996910470876
+          ],
+          "delta": -0.0029312273649175994,
+          "interval": 0.95
+        },
+        "learned-target_tuned": {
+          "ci": [
+            -0.010211679404283368,
+            0.012868223263633643
+          ],
+          "delta": 0.0014761712615864757,
+          "interval": 0.95
+        },
+        "static_only-target_tuned": {
+          "ci": [
+            -0.003980199541101618,
+            0.017653960032690163
+          ],
+          "delta": 0.006934852268879523,
+          "interval": 0.95
+        },
+        "swap-target_tuned": {
+          "ci": [
+            -0.006366712388694461,
+            0.015083775668873015
+          ],
+          "delta": 0.004407398626504075,
+          "interval": 0.95
+        },
+        "target3-target_tuned": {
+          "ci": [
+            -0.011873963267795605,
+            -0.0005675190486553904
+          ],
+          "delta": -0.005265523701728556,
+          "interval": 0.95
+        }
+      },
+      "coverage": {
+        "clusters": 93,
+        "mapped": 2389,
+        "positive_clusters": 90,
+        "positive_episodes": 463,
+        "positives": 852,
+        "windows": 2405
+      },
+      "means": {
+        "additional_32_bytes": 0.21727405933810787,
+        "finite": 0.2231477617203802,
+        "fixed/helix_i_plus_4": 0.21803617545093498,
+        "fixed/target_N_contact": 0.23160771221515128,
+        "fixed/target_N_span": 0.21590760777769216,
+        "fixed/target_O_contact": 0.225020990606133,
+        "fixed/target_O_span": 0.21999136077298395,
+        "global_rg": 0.22206393847212413,
+        "learned": 0.2246786740299627,
+        "static_only": 0.2301373550372557,
+        "swap": 0.2276099013948802,
+        "target3": 0.21793697906664755,
+        "target_tuned": 0.2232025027683761
+      }
+    }
+  }
+}
