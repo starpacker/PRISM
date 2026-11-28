@@ -1,0 +1,76 @@
+{
+  "config_sha256": "d59f8deb35ae62c61aa111de12dbab1be65fb03ec4d10cfa6a9da60d123588ff",
+  "max_peak_allocated_bytes": 9438309888,
+  "past_failure_records": {},
+  "path_count": 4,
+  "rows": [
+    {
+      "draw": 0,
+      "elapsed_seconds": 15.937871212139726,
+      "frame0_ca_rmsd_no_align_nm": 0.005476550664752722,
+      "full_path": "results/benchmark/mdgen_native_atlas_250f_v1/7ead_A_0020_s0.full.npz",
+      "full_sha256": "50bc2f336420ca9727a0d2181338282e6d8a5ddb1821ebcd22525b265a8ba1f3",
+      "index": 0,
+      "origin": 20,
+      "parent_draw_sha256": "b76704cfbad7837934a1c553442e4f3ac83c6a883ce761d40649af6a09210137",
+      "path": "results/benchmark/mdgen_native_atlas_250f_v1/7ead_A_0020_s0.npz",
+      "peak_allocated_bytes": 9417287680,
+      "seed": 1414127136,
+      "session": 1795863009939852025,
+      "sha256": "cf781e867d8df958e702abdd8319e3492fe496614fead5498d328c528ea088f5",
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "elapsed_seconds": 13.36460012383759,
+      "frame0_ca_rmsd_no_align_nm": 0.006454429589211941,
+      "full_path": "results/benchmark/mdgen_native_atlas_250f_v1/6jpt_A_0020_s0.full.npz",
+      "full_sha256": "9c0301b69264fa06f3c7f57f94f1550c289ff838470fc54f555027d0c9698b9f",
+      "index": 0,
+      "origin": 20,
+      "parent_draw_sha256": "4e08d5e540c791b7115ce38b94b017e064c81f0762b4a0d44e0dda33c5ec77b3",
+      "path": "results/benchmark/mdgen_native_atlas_250f_v1/6jpt_A_0020_s0.npz",
+      "peak_allocated_bytes": 8541144576,
+      "seed": 4131013968,
+      "session": 1795863009939852025,
+      "sha256": "0f2639a3eeac8e842a3eb66d69bf31e79eeb9d03fe200e09ec8d23f0d71b34fb",
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 1,
+      "elapsed_seconds": 15.636574755422771,
+      "frame0_ca_rmsd_no_align_nm": 0.005740738939493895,
+      "full_path": "results/benchmark/mdgen_native_atlas_250f_v1/7ead_A_0020_s1.full.npz",
+      "full_sha256": "425885b8cdcc7d55c73e074aa3114a1d245b9926e8091af6559a69e3bc6d5a00",
+      "index": 0,
+      "origin": 20,
+      "parent_draw_sha256": "e262e99162372f79367c091e3366709d1ea794b48a15411cf7892ed15595b52b",
+      "path": "results/benchmark/mdgen_native_atlas_250f_v1/7ead_A_0020_s1.npz",
+      "peak_allocated_bytes": 9438309888,
+      "seed": 3047278802,
+      "session": 1795863009939852025,
+      "sha256": "7f43e558e556a925f779d349662206aef5c1955c789d9aea128f23ace99be76d",
+      "system": "7ead_A"
+    },
+    {
+      "draw": 1,
+      "elapsed_seconds": 14.742668475024402,
+      "frame0_ca_rmsd_no_align_nm": 0.0038591609336435795,
+      "full_path": "results/benchmark/mdgen_native_atlas_250f_v1/6jpt_A_0020_s1.full.npz",
+      "full_sha256": "1f0f412069164254bf3e61a6930b0b0a486a12c724984622d74c38942a1ccfa4",
+      "index": 0,
+      "origin": 20,
+      "parent_draw_sha256": "4a1baaf3a9297139b612a9245fed6f4eea0d8380deaf357172a91e6131e19c68",
+      "path": "results/benchmark/mdgen_native_atlas_250f_v1/6jpt_A_0020_s1.npz",
+      "peak_allocated_bytes": 8544074240,
+      "seed": 3943932086,
+      "session": 1795863009939852025,
+      "sha256": "6acb01d7dd3dadc0bbd9e10500ac263bfacf78a25eb1e67b1926e9cd376a34fb",
+      "system": "6jpt_A"
+    }
+  ],
+  "sessions": {
+    "session_1795863009939852025.json": "345e593dfc9c1b6862971bfafe9a3f77faf07f4b89e970ed2ad50155d76f5a1c"
+  },
+  "total_inference_seconds": 59.68171456642449
+}
