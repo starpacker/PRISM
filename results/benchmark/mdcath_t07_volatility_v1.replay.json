@@ -1,0 +1,96 @@
+{
+  "config_sha256": "bd5fc435cb3d4b7281013b2af432d298fb7363f89faa147b0252b83ab4f6ba29",
+  "failures": [],
+  "fit_sha256": "8fd7a7f0928aefc4e579578c5b0dca8dff4e26528aeace52845a7b09bfe734fd",
+  "timings_s": {
+    "innovations_s": 0.001450168900191784,
+    "prepare_prefix_s": 0.0010370835661888123,
+    "rollout_readout_prefix_volatility_20261214_s": 0.006675606593489647,
+    "rollout_readout_prefix_volatility_20261215_s": 0.005945864133536816,
+    "rollout_readout_refit_constant_20261214_s": 0.00663403794169426,
+    "rollout_readout_refit_constant_20261215_s": 0.00621488131582737,
+    "rollout_readout_rolling_volatility_20261214_s": 0.006776653230190277,
+    "rollout_readout_rolling_volatility_20261215_s": 0.006583624519407749,
+    "rollout_readout_target_stream2_refined_s": 0.006302071735262871
+  },
+  "windows": [
+    {
+      "max_delta": 0.0,
+      "probabilities": 21,
+      "window": [
+        "validation_protein",
+        "mdCATH:2x4mB00",
+        "2x4mB00",
+        320,
+        3,
+        "regional_instability/E254-278",
+        2
+      ]
+    },
+    {
+      "max_delta": 0.0,
+      "probabilities": 21,
+      "window": [
+        "validation_protein",
+        "mdCATH:2x4mB00",
+        "2x4mB00",
+        413,
+        3,
+        "regional_instability/E254-278",
+        2
+      ]
+    },
+    {
+      "max_delta": 0.0,
+      "probabilities": 21,
+      "window": [
+        "validation_protein",
+        "mdCATH:2x4mB00",
+        "2x4mB00",
+        450,
+        3,
+        "regional_instability/E254-278",
+        2
+      ]
+    },
+    {
+      "max_delta": 0.0,
+      "probabilities": 21,
+      "window": [
+        "validation_replica",
+        "mdCATH:4lrzE01",
+        "4lrzE01",
+        320,
+        2,
+        "regional_instability/H38-53",
+        2
+      ]
+    },
+    {
+      "max_delta": 0.0,
+      "probabilities": 21,
+      "window": [
+        "validation_replica",
+        "mdCATH:4lrzE01",
+        "4lrzE01",
+        413,
+        2,
+        "regional_instability/H38-53",
+        2
+      ]
+    },
+    {
+      "max_delta": 0.0,
+      "probabilities": 21,
+      "window": [
+        "validation_replica",
+        "mdCATH:4lrzE01",
+        "4lrzE01",
+        450,
+        2,
+        "regional_instability/H38-53",
+        2
+      ]
+    }
+  ]
+}

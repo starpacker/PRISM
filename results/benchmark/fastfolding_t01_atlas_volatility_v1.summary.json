@@ -1,0 +1,126 @@
+{
+  "config_sha256": "d6ca4f7294f53a43e8cd0b7bd513efaee8ac3dd5748a7059228ff68b2fe7ae9a",
+  "elapsed_s": 126.61996641010046,
+  "equal_protein_mean": {
+    "persistence": 0.15318581813445467,
+    "prefix_volatility_20261212": 0.11355426656221228,
+    "prefix_volatility_20261213": 0.1135131560003247,
+    "refit_constant_20261212": 0.12036326018929411,
+    "refit_constant_20261213": 0.12040345700123538,
+    "rolling_volatility_20261212": 0.1142341092893482,
+    "rolling_volatility_20261213": 0.11421854763891992,
+    "stream2": 0.11724265963479956,
+    "stream2_refined": 0.12026184640348438,
+    "var1": 0.1565483177006521,
+    "var11": 0.11633910435290822
+  },
+  "failures": [],
+  "fit_sha256": "90cf14bee7a33e2839f64bb8a77d6ea23245d6afa9d6a1c5d2e0e7f5493b53a8",
+  "per_protein": {
+    "1FME": {
+      "persistence": 0.22070201256627442,
+      "prefix_volatility_20261212": 0.1655769192401451,
+      "prefix_volatility_20261213": 0.16550424002605643,
+      "refit_constant_20261212": 0.17621406632802672,
+      "refit_constant_20261213": 0.17627139422686125,
+      "rolling_volatility_20261212": 0.16649482628421894,
+      "rolling_volatility_20261213": 0.16646951041509628,
+      "stream2": 0.1715743627419493,
+      "stream2_refined": 0.1761549104581787,
+      "var1": 0.18682830960915695,
+      "var11": 0.1688662394274327
+    },
+    "CLN025": {
+      "persistence": 0.1041539391309088,
+      "prefix_volatility_20261212": 0.08437956013710479,
+      "prefix_volatility_20261213": 0.08436546618177448,
+      "refit_constant_20261212": 0.08691062278470611,
+      "refit_constant_20261213": 0.08692506422816881,
+      "rolling_volatility_20261212": 0.08465069617894827,
+      "rolling_volatility_20261213": 0.08467084109393637,
+      "stream2": 0.0857396419110597,
+      "stream2_refined": 0.08631621578237934,
+      "var1": 0.15860187376258614,
+      "var11": 0.08700597546596985
+    },
+    "UVF": {
+      "persistence": 0.1347015027061808,
+      "prefix_volatility_20261212": 0.09070632030938695,
+      "prefix_volatility_20261213": 0.0906697617931432,
+      "refit_constant_20261212": 0.0979650914551495,
+      "refit_constant_20261213": 0.09801391254867606,
+      "rolling_volatility_20261212": 0.09155680540487736,
+      "rolling_volatility_20261213": 0.09151529140772716,
+      "stream2": 0.09441397425138964,
+      "stream2_refined": 0.09831441296989511,
+      "var1": 0.1242147697302132,
+      "var11": 0.09314509816532207
+    }
+  },
+  "per_source": {
+    "1FME-1-protein": {
+      "persistence": 0.22070201256627442,
+      "prefix_volatility_20261212": 0.1655769192401451,
+      "prefix_volatility_20261213": 0.16550424002605643,
+      "refit_constant_20261212": 0.17621406632802672,
+      "refit_constant_20261213": 0.17627139422686125,
+      "rolling_volatility_20261212": 0.16649482628421894,
+      "rolling_volatility_20261213": 0.16646951041509628,
+      "stream2": 0.1715743627419493,
+      "stream2_refined": 0.1761549104581787,
+      "var1": 0.18682830960915695,
+      "var11": 0.1688662394274327
+    },
+    "CLN025-0-protein": {
+      "persistence": 0.1041539391309088,
+      "prefix_volatility_20261212": 0.08437956013710479,
+      "prefix_volatility_20261213": 0.08436546618177448,
+      "refit_constant_20261212": 0.08691062278470611,
+      "refit_constant_20261213": 0.08692506422816881,
+      "rolling_volatility_20261212": 0.08465069617894827,
+      "rolling_volatility_20261213": 0.08467084109393637,
+      "stream2": 0.0857396419110597,
+      "stream2_refined": 0.08631621578237934,
+      "var1": 0.15860187376258614,
+      "var11": 0.08700597546596985
+    },
+    "UVF-0-protein": {
+      "persistence": 0.11325629590565171,
+      "prefix_volatility_20261212": 0.07731358180966864,
+      "prefix_volatility_20261213": 0.07729545055872913,
+      "refit_constant_20261212": 0.08197017856598342,
+      "refit_constant_20261213": 0.08200780719272915,
+      "rolling_volatility_20261212": 0.07849018976295073,
+      "rolling_volatility_20261213": 0.07847626214194238,
+      "stream2": 0.07932149210708038,
+      "stream2_refined": 0.08189302758676507,
+      "var1": 0.1178104156285517,
+      "var11": 0.08117221213290733
+    },
+    "UVF-1-protein": {
+      "persistence": 0.15614670950670992,
+      "prefix_volatility_20261212": 0.10409905880910526,
+      "prefix_volatility_20261213": 0.10404407302755726,
+      "refit_constant_20261212": 0.1139600043443156,
+      "refit_constant_20261213": 0.11402001790462295,
+      "rolling_volatility_20261212": 0.10462342104680399,
+      "rolling_volatility_20261213": 0.10455432067351193,
+      "stream2": 0.1095064563956989,
+      "stream2_refined": 0.11473579835302515,
+      "var1": 0.1306191238318747,
+      "var11": 0.10511798419773681
+    }
+  },
+  "raw_sha256": "932e1d243653bcd8a6618774154bcc242993e6c9dcdc7bb07aa3c703b95df981",
+  "replay_sha256": "583062ebc79fba88268ebd2f41ec4bfdaefc9334a53c875addd3ee3a1697f9c1",
+  "task_instances": 84,
+  "timings_s": {
+    "fit_dynamics_s": 0.18111590202897787,
+    "fit_volatility_20261212_s": 64.45167423039675,
+    "fit_volatility_20261213_s": 49.38120133150369,
+    "reference_read_and_score_s": 0.07930709328502417,
+    "rollout_all_arms_s": 2.7574727572500706,
+    "train_projection_s": 6.876747189089656
+  },
+  "windows": 42
+}

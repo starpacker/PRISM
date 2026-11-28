@@ -1,0 +1,84 @@
+{
+  "code_commit": "939af6c8e2b9becafbebec329f2914261cc43167",
+  "evaluation_samples": 32,
+  "evaluation_seeds": [
+    20261128,
+    20261129,
+    20261130
+  ],
+  "forecast_frames": 16,
+  "label": {
+    "dwell_frames": 3,
+    "event": "loss >= 0.25 for three consecutive future samples",
+    "loss": "fraction of residues no longer in their static DSSP regular class (H/G/I versus E/B)",
+    "origin": "complete, finite past boundary and future; loss strictly below 0.25 at origin",
+    "query": "longest runs interleaved helix and strand; last region held out, as registered",
+    "reference": "static embedded PDB and frozen same-chain helical/strand runs, length >= 3",
+    "threshold": 0.25
+  },
+  "metric": "window Brier",
+  "observed_frames": 3,
+  "parents": {
+    "results/benchmark/mdcath_t07_compact_memory_v1.config.json": "d6174b53f9f04950f23a9ff58be083538eae96d97bda4ab80746187e0c918c81",
+    "results/benchmark/mdcath_t07_compact_memory_v1.direct.joblib": "9302d2fbad0af04debee6ff55d36216fa58326d93caf797a65884e0ea199582c",
+    "results/benchmark/mdcath_t07_compact_memory_v1.fit.json": "f3c77781081af9ea2fc26d60ad80f44f7c15236edffe76ac8de20a7247f6f7de",
+    "results/benchmark/mdcath_t07_compact_memory_v1.raw.json.gz": "4518c0a7349db02e95df8e58e8657fb0d3d7e110f122e6692ab71717e2cc1206",
+    "results/benchmark/mdcath_t07_compact_memory_v1.summary.json": "eb920df27875cf34dcff9ed99c8d15077e965fe4de798e5ad97688f72ab1f108",
+    "results/benchmark/mdcath_t07_coverage_v2_config.json": "088e1a2f3b75d8f8e1612cfe0afcf7a3bcd1c563fb98312f1278a32e80407a62",
+    "results/benchmark/mdcath_t07_coverage_v2_raw.json": "770c02eacb7a38184b23d957e89a4e1e050419c8f5d698838ddb244269a2fef5",
+    "results/benchmark/mdcath_t07_replica_v2.config.json": "86c8f125e3414edebb979887936f00b5b11c88c9419dba58dd67ae312c816f4b",
+    "results/benchmark/mdcath_t07_replica_v2.coverage.json": "f930c84da08a5aca7aaefdcee5f0ed4ef82f9fd9a6e9d0feb3c46f034d7fdbd2",
+    "results/benchmark/mdcath_t07_replica_v2.raw.json.gz": "a3bbed7ecf689962ff6589f5c14a6e59f276439d664fb536f8e2c65b98da8ee1",
+    "results/benchmark/mdcath_t07_replica_v2.summary.json": "04ae33e9bc7da12c9ebc85963cd99f484ce66355f5a3003c9380051a638a4cac"
+  },
+  "role": "native DSSP coverage protocol; train index 0/1; held index 2 and unseen proteins scored separately",
+  "schema": "prism-mdcath-t07-volatility-v1",
+  "source_sha256": {
+    "prism/instability_data.py": "68e5b038ed090c84c02b37a55d6731e19aef2292c94c8767621e37a5b474ad5d",
+    "prism/v2/dynamics.py": "397711356e94592062f481b2565300feeaf418eb62a1c52d11fd6c9dfd26d46a",
+    "prism/v2/multistep_memory.py": "4eeb41d9be6927a7e4e6dc72f41df88a2a496cce8769fbee5ea5e5eb1935318d",
+    "prism/v2/rollout_training.py": "b5e54bf1ddedbb8d078e05cf457c846c39dc9708e5215fbd3ae4fa24c87b1d1d",
+    "prism/v2/state_dependent_noise.py": "aa42e62eef77e37ed250a751dde2d410d401e6b8835cb3604abe77c7bc0c0dab",
+    "prism/v2/streaming_memory.py": "953e28596449b88440ecd5f086bf0cd4dd92be0c11b1751e6fbab759b545be09",
+    "prism/v2/volatility_memory.py": "e25246e1f0da7df177416a9a2f46e75544d638472892fd211a30333961747089",
+    "scripts/v2_benchmark_atlas_contact_memory.py": "e8832ca0789ffc0af1ea95795ab535b691554901ebfa97b7a6ecb922c5d53529",
+    "scripts/v2_benchmark_fastfolding_transfer.py": "03989b33a5c0f12d42a6c0e590ff03e1702a8422f61550964031f77aef0496d4",
+    "scripts/v2_benchmark_mdcath_t07.py": "aa5acc4dfdf8312fc5d20f10759eaae842f838514d1b54f2d740573b17ee37ab",
+    "scripts/v2_benchmark_mdcath_t07_controls.py": "7d2a55c3e09e9a28b11df3cff604144ab9460f4bb9fe4b20658c6097ea63dc7a",
+    "scripts/v2_benchmark_mdcath_t07_replica.py": "bb86902b89f3da455b0e2fe8a594755052958cc8f7c2426a07210831c68d3691",
+    "scripts/v2_benchmark_mdcath_t07_volatility.py": "c85b8c2bc733e18c5f471b54099cfc1b90fa1dc3c1cc4b84dfe1502243bb411d"
+  },
+  "state_scalars": {
+    "prefix_volatility": 3,
+    "refit_constant": 2,
+    "rolling_volatility": 3
+  },
+  "stride_ns": 1.0,
+  "train": {
+    "event_boundary": "region-specific encoded boundary between consecutive residue counts",
+    "event_leads": [
+      3,
+      4,
+      8,
+      12,
+      16
+    ],
+    "maxiter": 32,
+    "pairs": 16,
+    "path_leads": [
+      1,
+      2,
+      4,
+      8,
+      12,
+      16
+    ],
+    "temperature": 0.12,
+    "training_seeds": [
+      20261214,
+      20261215
+    ],
+    "warm_start": "target_stream2_refined"
+  },
+  "workers": 4
+}
