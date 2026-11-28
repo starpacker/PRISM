@@ -1,0 +1,106 @@
+{
+  "bundle_relative_h5_selection_and_held": {
+    "T01": {
+      "cluster_median_delta": 0.0001243656700333157,
+      "clusters_positive": 56,
+      "held_delta": -0.011874152217058299,
+      "leave_one_cluster_delta_span": [
+        -0.012380130623175462,
+        -0.0018476814169990218
+      ],
+      "selection_delta": -0.014627520076544165
+    },
+    "T02": {
+      "cluster_median_delta": -0.006323301748197492,
+      "clusters_positive": 97,
+      "held_delta": -0.007921898197010013,
+      "leave_one_cluster_delta_span": [
+        -0.008764346362479884,
+        -0.007075307636899295
+      ],
+      "selection_delta": -0.016668179129169357
+    },
+    "T03": {
+      "cluster_median_delta": 0.0,
+      "clusters_positive": 50,
+      "held_delta": 0.006423605602195241,
+      "leave_one_cluster_delta_span": [
+        0.005045578570209443,
+        0.008449285225478187
+      ],
+      "selection_delta": -0.050159545035718685
+    },
+    "T04": {
+      "cluster_median_delta": 0.0030324324242675003,
+      "clusters_positive": 51,
+      "held_delta": -0.006063263214884507,
+      "leave_one_cluster_delta_span": [
+        -0.008181275282039352,
+        -0.0019559906126458844
+      ],
+      "selection_delta": -0.09547470932268383
+    },
+    "T11": {
+      "cluster_median_delta": 0.0,
+      "clusters_positive": 9,
+      "held_delta": 0.0012062492346135362,
+      "leave_one_cluster_delta_span": [
+        -0.001316170254169086,
+        0.003831655077817538
+      ],
+      "selection_delta": -0.0207979523125659
+    }
+  },
+  "candidate_evaluations": {
+    "T01": {
+      "joint": 6720,
+      "single": 38778
+    },
+    "T02": {
+      "joint": 13440,
+      "single": 77483
+    },
+    "T03": {
+      "joint": 6720,
+      "single": 38538
+    },
+    "T04": {
+      "joint": 14140,
+      "single": 81160
+    },
+    "T11": {
+      "joint": 2268,
+      "single": 13258
+    }
+  },
+  "checks": {
+    "hard_layouts": 13914,
+    "other_family_query_exact_parity": 1800,
+    "scored_queries": 1503,
+    "scored_window_arm_pairs": 803079
+  },
+  "distinct_cluster_origins": {
+    "T01": 7920,
+    "T02": 7920,
+    "T03": 7906,
+    "T04": 7851,
+    "T11": 4745
+  },
+  "raw_native_replay": [
+    {
+      "cluster": "ATLAS:1a62_A",
+      "queries": 17,
+      "windows": 668
+    },
+    {
+      "cluster": "ATLAS:5b1n_A",
+      "queries": 17,
+      "windows": 672
+    },
+    {
+      "cluster": "ATLAS:1jif_A",
+      "queries": 17,
+      "windows": 825
+    }
+  ]
+}
