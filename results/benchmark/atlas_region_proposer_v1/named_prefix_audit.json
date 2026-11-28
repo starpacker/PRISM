@@ -1,0 +1,3174 @@
+{
+  "config_sha256": "cb6a2e68c6412516f98fc3237818d3b18b82153bd401295bee98fa0e49f01ef6",
+  "fit_sha256": "95a5e889f3942d086a54fb7dfdc11359fd0c3d4795d058893d701e8bef7dcaf0",
+  "measurements": [
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1499,
+          1515,
+          1534
+        ],
+        "atoms": [
+          [
+            " ",
+            90,
+            "CA"
+          ],
+          [
+            " ",
+            91,
+            "CA"
+          ],
+          [
+            " ",
+            92,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.23149602350789833,
+        "program_name": "backbone_bend"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T01",
+      "legacy_task_sha256": "4355a49a3d289d2cdfcabebf938f78859b093ba162224fabc0a2836a6fd8ce94",
+      "mapping_sha256": "107d366e737c11328f77e87c4c4480e89714751a90ac1b86d0f23976045e8722",
+      "named_task_sha256": "6d3790c52fb6319a98d4820e1ea953390c61ec8b809f7e00f9709604c264c956",
+      "positional_task_sha256": "2c05c8964c00bbbc201e075362fdac70ff33fe79352dc048ad494f28b7ed44c5",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "0b91d640d43a1ab44dfd4b802a5ef6b484bcd57fb64997cc1aba889da5e85c7f"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1624,
+          1640,
+          1652
+        ],
+        "atoms": [
+          [
+            " ",
+            98,
+            "CA"
+          ],
+          [
+            " ",
+            99,
+            "CA"
+          ],
+          [
+            " ",
+            100,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.18892984924370007,
+        "program_name": "backbone_bend"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T01",
+      "legacy_task_sha256": "a1c04f4a27e65d7fd38b2512cd49f4831a1095c85e47f0ddf717e645960974bd",
+      "mapping_sha256": "f658c1b5990be90ab9ff5d66624e88d0164d7595968cded6b5a66231130acf98",
+      "named_task_sha256": "249809469c66c2ab3518c6cec0ad01f52aea715655e80a094e6b44da21bf0bcf",
+      "positional_task_sha256": "9fda87919aefa2ccda143efa23d25267a172c89ff4eaabd76ab3285fc7b39da1",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "c2ec9b7b3e091b82c5ac5b929445e02201ede212d7ccfc99e87b51bbd27ddf3b"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1978,
+          2033
+        ],
+        "atoms": [
+          [
+            " ",
+            120,
+            "CA"
+          ],
+          [
+            " ",
+            124,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.230248080724195,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T02",
+      "legacy_task_sha256": "8bef777c1696c31f158243b54e1b2197fe1032bff5a85f34ab4a20247cd08f6b",
+      "mapping_sha256": "9a7378ed00a712b1a7a98456cc24628797605e9bd1401e5c0985a0f45e3486ef",
+      "named_task_sha256": "c27c7c0fa41c827fbb26308bdcb2bd97c46d0a58dadab897093bfccf0fb04122",
+      "positional_task_sha256": "7410f1e524465249dc85cf4e17b0bfdceb8f93ffc68c89e189ee69356d5e721e",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "39b9fd7ed1537582610eb5ed21847e18d531a436ff7e2b05b86d3def409dde90"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1978,
+          2033
+        ],
+        "atoms": [
+          [
+            " ",
+            120,
+            "CA"
+          ],
+          [
+            " ",
+            124,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.20879534447229242,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T02",
+      "legacy_task_sha256": "e830ce9ba454cd8c901b01ed40d8654d318b9bd00bd128b9de6ebcd30bbe72dc",
+      "mapping_sha256": "9a7378ed00a712b1a7a98456cc24628797605e9bd1401e5c0985a0f45e3486ef",
+      "named_task_sha256": "a6d4cd5faf4a02462697d1e091b4f62b256899cbd22272809704c4e089daa974",
+      "positional_task_sha256": "a6924a41342ca6df4e37f9646851a0832448f0e834dea205d56daf35e4662890",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "39b9fd7ed1537582610eb5ed21847e18d531a436ff7e2b05b86d3def409dde90"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1978,
+          2033
+        ],
+        "atoms": [
+          [
+            " ",
+            120,
+            "CA"
+          ],
+          [
+            " ",
+            124,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.23208286635289677,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T02",
+      "legacy_task_sha256": "d1b79be467b4778763373e4a53723fdf46a50f2cd72bcfca773999f78e7a5eba",
+      "mapping_sha256": "9a7378ed00a712b1a7a98456cc24628797605e9bd1401e5c0985a0f45e3486ef",
+      "named_task_sha256": "e2e70cabee0443e0fd5739ea3d4280d6b9822cca1e92f6eb4a60e8764f5f2d23",
+      "positional_task_sha256": "9bdd7567533e50e54aed2fa1cc7bc4cfef147e45be73d8c3ce9617237cc1adc8",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "39b9fd7ed1537582610eb5ed21847e18d531a436ff7e2b05b86d3def409dde90"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1978,
+          2033
+        ],
+        "atoms": [
+          [
+            " ",
+            120,
+            "CA"
+          ],
+          [
+            " ",
+            124,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.20979383926246764,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T02",
+      "legacy_task_sha256": "5ae1baa6310a560066be3e39b25c60e07507445daef60a6de9accd6e3f65c936",
+      "mapping_sha256": "9a7378ed00a712b1a7a98456cc24628797605e9bd1401e5c0985a0f45e3486ef",
+      "named_task_sha256": "4381de4155b4005c6d5654071e83602c99fed18ff1dad12d87c9983d62119b3d",
+      "positional_task_sha256": "505a04a6b5b5b1109076c55348f0573aabb14a276f2f54a442003cbf4fb43bcb",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "39b9fd7ed1537582610eb5ed21847e18d531a436ff7e2b05b86d3def409dde90"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1978,
+          2033
+        ],
+        "atoms": [
+          [
+            " ",
+            120,
+            "CA"
+          ],
+          [
+            " ",
+            124,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.230563968282446,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T04",
+      "legacy_task_sha256": "64874de9b74a4b9c4181e9ad3903d3022cec6febebd13b97023cd24bd1591dbf",
+      "mapping_sha256": "9a7378ed00a712b1a7a98456cc24628797605e9bd1401e5c0985a0f45e3486ef",
+      "named_task_sha256": "6052e497bac8515e86fb37d98217de01b715b23d666f1770d5b58d24aa365267",
+      "positional_task_sha256": "b1a3860e0ec6687747e0a252551b5f214e70e72a4b1ecce889f68ce57f64c17b",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "39b9fd7ed1537582610eb5ed21847e18d531a436ff7e2b05b86d3def409dde90"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1968,
+          1978,
+          1988,
+          2021,
+          2033
+        ],
+        "atoms": [
+          [
+            " ",
+            119,
+            "CA"
+          ],
+          [
+            " ",
+            120,
+            "CA"
+          ],
+          [
+            " ",
+            121,
+            "CA"
+          ],
+          [
+            " ",
+            123,
+            "CA"
+          ],
+          [
+            " ",
+            124,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.3184887095117788,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T04",
+      "legacy_task_sha256": "f62e3053f4db80863a1a0926fd056cc464d11085acd7a27504bb845c0a010be9",
+      "mapping_sha256": "3ae7acef5af284e91dbf504368579908046ca5fdaac1521b8add103778062e7f",
+      "named_task_sha256": "436edec6ec2df28c205aa59627bb2e33b17ea888212ee2b046022172eee48776",
+      "positional_task_sha256": "c8bf611b455c6064355570d9231a47b1abc8a2ea89c08d1c7f859167c1946d70",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "c7b1c0affaa9ca9e4b3c9862ccf04c977de7801ed8136fbd44a781e321bd62d5"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1080,
+          1138
+        ],
+        "atoms": [
+          [
+            " ",
+            67,
+            "CA"
+          ],
+          [
+            " ",
+            71,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.30198752719694105,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T04",
+      "legacy_task_sha256": "0154be27fc2660c7110bb1216a9a507db12a0981da2a34c864a5e27e8db60f4d",
+      "mapping_sha256": "f4416547dc4d4ed7225a2bc303a519fa9a6a51c0e02ef14ab0dc4d5a75e1232e",
+      "named_task_sha256": "6c119494cd58e8ebe4406b399b43a908a23d30f9baccd865a6ed7e3b203f6cc4",
+      "positional_task_sha256": "beeab74a12a11607b0f97d8eb268cdb7c59a0f04237e133c475ad329a8ebb7d1",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "327d5ed236aa81ab6b089930c4677344dd60ecaba8b9cf6a740b68b36a21ddc4"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1968,
+          1978,
+          1988,
+          2021,
+          2033
+        ],
+        "atoms": [
+          [
+            " ",
+            119,
+            "CA"
+          ],
+          [
+            " ",
+            120,
+            "CA"
+          ],
+          [
+            " ",
+            121,
+            "CA"
+          ],
+          [
+            " ",
+            123,
+            "CA"
+          ],
+          [
+            " ",
+            124,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.29603883296470856,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T04",
+      "legacy_task_sha256": "fad5e7ec338d1a9b61b3958a0202c8e6294fa881698bdace60b32e286da81767",
+      "mapping_sha256": "3ae7acef5af284e91dbf504368579908046ca5fdaac1521b8add103778062e7f",
+      "named_task_sha256": "fd78a3aa577c21251a94f38bfb42740d9c36be4a01b76b95c2f237ec8d7c4aad",
+      "positional_task_sha256": "613c8a9e25d79cdc3c62e9810e16029fc01baae3abaa824547d3f9795d2bf54d",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "c7b1c0affaa9ca9e4b3c9862ccf04c977de7801ed8136fbd44a781e321bd62d5"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1978,
+          2033
+        ],
+        "atoms": [
+          [
+            " ",
+            120,
+            "CA"
+          ],
+          [
+            " ",
+            124,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.22345976264556702,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T04",
+      "legacy_task_sha256": "3879a6019e7e12775de2e6d3d980a584647b22868e603b98b5583eeeeaab7573",
+      "mapping_sha256": "9a7378ed00a712b1a7a98456cc24628797605e9bd1401e5c0985a0f45e3486ef",
+      "named_task_sha256": "84b244ceeaaf9fe55f05ee05a10f1c27e02bde9a1e46d8daba328160fcdd05a1",
+      "positional_task_sha256": "219e5bc30b282287a349e3520368ce0c3af95644b733b4e0919e189b4dcb61ad",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "39b9fd7ed1537582610eb5ed21847e18d531a436ff7e2b05b86d3def409dde90"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1968,
+          1978,
+          1988,
+          2021,
+          2033
+        ],
+        "atoms": [
+          [
+            " ",
+            119,
+            "CA"
+          ],
+          [
+            " ",
+            120,
+            "CA"
+          ],
+          [
+            " ",
+            121,
+            "CA"
+          ],
+          [
+            " ",
+            123,
+            "CA"
+          ],
+          [
+            " ",
+            124,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.3404970615353461,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T04",
+      "legacy_task_sha256": "8bff36cfa3aa42559c29433d35b331915c48551b07bc116b767b46310861cde3",
+      "mapping_sha256": "3ae7acef5af284e91dbf504368579908046ca5fdaac1521b8add103778062e7f",
+      "named_task_sha256": "d967b16d6380796cd7535927107788d4ea8ac66306ec19c5e154cd9f3da3ac3d",
+      "positional_task_sha256": "18e3e66622c525f16e596400cedf9541e865a314af44e8b22099424bab5a7f0f",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "c7b1c0affaa9ca9e4b3c9862ccf04c977de7801ed8136fbd44a781e321bd62d5"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1978,
+          2033
+        ],
+        "atoms": [
+          [
+            " ",
+            120,
+            "CA"
+          ],
+          [
+            " ",
+            124,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.22226841103214726,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T04",
+      "legacy_task_sha256": "7925c97931c376187a619a687ba609ce6f1e5451eba5e77bc5ae4299aaffbbc5",
+      "mapping_sha256": "9a7378ed00a712b1a7a98456cc24628797605e9bd1401e5c0985a0f45e3486ef",
+      "named_task_sha256": "dfacc7e01487bc3018bd496dce29313ab7236aead56da4ba8d787066b29d093e",
+      "positional_task_sha256": "222fb2ef97b542ad8e2effbb5dbcc017a9ad9b87533247ea195354a0ae46b3d8",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "39b9fd7ed1537582610eb5ed21847e18d531a436ff7e2b05b86d3def409dde90"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1968,
+          1978,
+          1988,
+          2021,
+          2033
+        ],
+        "atoms": [
+          [
+            " ",
+            119,
+            "CA"
+          ],
+          [
+            " ",
+            120,
+            "CA"
+          ],
+          [
+            " ",
+            121,
+            "CA"
+          ],
+          [
+            " ",
+            123,
+            "CA"
+          ],
+          [
+            " ",
+            124,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.351087940572566,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T04",
+      "legacy_task_sha256": "99e9fe7721b45981426b51a8f64e673207abe1515c2636bac8724508b6e3f030",
+      "mapping_sha256": "3ae7acef5af284e91dbf504368579908046ca5fdaac1521b8add103778062e7f",
+      "named_task_sha256": "4b0bbf5f8d174355653970fafd37b5c66e714d77fd77e4582d7d0b507ab575f4",
+      "positional_task_sha256": "9b58106fa4b07b7628abe75d8afa954fab73183e5eb9c81be4be7e212bf91078",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "c7b1c0affaa9ca9e4b3c9862ccf04c977de7801ed8136fbd44a781e321bd62d5"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1978,
+          2033
+        ],
+        "atoms": [
+          [
+            " ",
+            120,
+            "CA"
+          ],
+          [
+            " ",
+            124,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.1928540058572092,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T03",
+      "legacy_task_sha256": "c7cfa90678e497825d4b647649480b9bbd1583678f45c824bcf1f4d4ff9f7e51",
+      "mapping_sha256": "9a7378ed00a712b1a7a98456cc24628797605e9bd1401e5c0985a0f45e3486ef",
+      "named_task_sha256": "d945b28277cfceb8fa9d6043351379b663f2df5010f9337b40ab21b630f1dfab",
+      "positional_task_sha256": "f6067f9bc5666c1ef647ffb671614a86dbd54f620c5a94aa5444cc9b6117c9a3",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "39b9fd7ed1537582610eb5ed21847e18d531a436ff7e2b05b86d3def409dde90"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1978,
+          2033
+        ],
+        "atoms": [
+          [
+            " ",
+            120,
+            "CA"
+          ],
+          [
+            " ",
+            124,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.20185697408332492,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T03",
+      "legacy_task_sha256": "4503aaf010a9f4897843074dce3607d8e5859574850b7cac2e89155954d1f9d0",
+      "mapping_sha256": "9a7378ed00a712b1a7a98456cc24628797605e9bd1401e5c0985a0f45e3486ef",
+      "named_task_sha256": "86af7f08c68f268c1761f8c0768df06801003c8d89b38bed10b08638756e3cc1",
+      "positional_task_sha256": "f76de1c90f18ccf0eaf4d18b22da293cadf063e1bb80628055e1e36c1a490f1d",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "39b9fd7ed1537582610eb5ed21847e18d531a436ff7e2b05b86d3def409dde90"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1978,
+          2033
+        ],
+        "atoms": [
+          [
+            " ",
+            120,
+            "CA"
+          ],
+          [
+            " ",
+            124,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.19588233257143692,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1bgf_A",
+      "family": "T11",
+      "legacy_task_sha256": "5cb25f241dcff11dd085e9ec363dbe5b191f8708b8d29abb5e79b2600ac7e8aa",
+      "mapping_sha256": "9a7378ed00a712b1a7a98456cc24628797605e9bd1401e5c0985a0f45e3486ef",
+      "named_task_sha256": "5cb25f241dcff11dd085e9ec363dbe5b191f8708b8d29abb5e79b2600ac7e8aa",
+      "positional_task_sha256": "c008cf93557627154f3d7b2230690bdb4b9153c61022bd5907f0f9cabf0e7aa3",
+      "system": "1bgf_A",
+      "variable_prefix_sha256": "39b9fd7ed1537582610eb5ed21847e18d531a436ff7e2b05b86d3def409dde90"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          584,
+          594,
+          606
+        ],
+        "atoms": [
+          [
+            " ",
+            39,
+            "CA"
+          ],
+          [
+            " ",
+            40,
+            "CA"
+          ],
+          [
+            " ",
+            41,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.2168656402071843,
+        "program_name": "backbone_bend"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T01",
+      "legacy_task_sha256": "cd512fc2f8fea2e309ffdcbfdc57b553e3397c231242029c1b9e892effcce826",
+      "mapping_sha256": "f97848fd701d87cde3ebebceb81ceabfbc94422a001d447f254668396e7289ef",
+      "named_task_sha256": "ea873127cb856b9cd8daf4a421d027b7374e20ddbdb7c001d1cd76fda593f03b",
+      "positional_task_sha256": "04a6058ea6b7ee45c2cf8bab31f9e177d930e0181677c6caf9ea275d52e16a2c",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "8388e214507a3aedbadbade397cc5c88cffbde04db9306b1664cea308d086f33"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1859,
+          1876,
+          1886
+        ],
+        "atoms": [
+          [
+            " ",
+            117,
+            "CA"
+          ],
+          [
+            " ",
+            118,
+            "CA"
+          ],
+          [
+            " ",
+            119,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.1550564891858065,
+        "program_name": "backbone_bend"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T01",
+      "legacy_task_sha256": "8f89c1e8bfe17862f9f6d0d5823c9dc167a4688ff3e38543a7bd1613eb7cc103",
+      "mapping_sha256": "2adecfc990a0330abdc875ae7d0843ba5fb0a7181aa2694958ac6b8b4d87297d",
+      "named_task_sha256": "6867015a8ffc0556571d34e8c5c36edbd6cd5708f822985126cefdba5b8ddd31",
+      "positional_task_sha256": "d106221642ff689f03dba346461fd95cd6879524122d0e69f981c2c00b7d777c",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "c5b68e5f2d8f01a5810cb21d8227225d25792d01067bb5a336e00d74ee8586a8"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          2270,
+          2332
+        ],
+        "atoms": [
+          [
+            " ",
+            143,
+            "CA"
+          ],
+          [
+            " ",
+            147,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.21880976194384738,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T02",
+      "legacy_task_sha256": "d2bef4cf098bce4f2cd5c8b1c17dbfa2ea63fdccc30e1a3cb51b28fac7594510",
+      "mapping_sha256": "ac348162b06887b006444697d85e44cc84be3a83dedf363c24e494f03453e852",
+      "named_task_sha256": "3c28f9f2cb4b02ec78bb61badf9f5a83fe251b472dbffcdc4c916ab3e825f0c7",
+      "positional_task_sha256": "5bc2e62297a17d21117686ec2a552b2a255036948132b9e14a3f6e6884f0dfb8",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "4118090484b4a6a8d8856d686e4abaeb1d853928edd1a4b49d0fe8a7e7ba79e4"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          2270,
+          2332
+        ],
+        "atoms": [
+          [
+            " ",
+            143,
+            "CA"
+          ],
+          [
+            " ",
+            147,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.18868435625103594,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T02",
+      "legacy_task_sha256": "249268765a423d57701c5c784114affe25824f9f9a83ba7e295836a488cd4282",
+      "mapping_sha256": "ac348162b06887b006444697d85e44cc84be3a83dedf363c24e494f03453e852",
+      "named_task_sha256": "7e0333d4057911e000f57bb66586e26812e889d25e8586487e5593e4746201cd",
+      "positional_task_sha256": "b5ee3bf688953f0254ac49128daac01e78a5821143b5224864556dbc7e806bb0",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "4118090484b4a6a8d8856d686e4abaeb1d853928edd1a4b49d0fe8a7e7ba79e4"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          2270,
+          2332
+        ],
+        "atoms": [
+          [
+            " ",
+            143,
+            "CA"
+          ],
+          [
+            " ",
+            147,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.22084928955690183,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T02",
+      "legacy_task_sha256": "5ebe9e0145726ba8697f93d83f0cbb0c6f115e7dd0d395abc3de68fad4354c23",
+      "mapping_sha256": "ac348162b06887b006444697d85e44cc84be3a83dedf363c24e494f03453e852",
+      "named_task_sha256": "0a100205dc04270b49bb4c21346559019944efc3221476b09020a7733dbd02e3",
+      "positional_task_sha256": "97acb87b1c998e6119f2678a02a6e70abef340d4c059d7ed95778aab62e63eaf",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "4118090484b4a6a8d8856d686e4abaeb1d853928edd1a4b49d0fe8a7e7ba79e4"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          2270,
+          2332
+        ],
+        "atoms": [
+          [
+            " ",
+            143,
+            "CA"
+          ],
+          [
+            " ",
+            147,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.188359261146387,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T02",
+      "legacy_task_sha256": "c5efb1821cbd83cedda4e511f0c0967238512633359ca19d1a3e37604695f7a1",
+      "mapping_sha256": "ac348162b06887b006444697d85e44cc84be3a83dedf363c24e494f03453e852",
+      "named_task_sha256": "7c37a8668c147ba7b327530d528c919b0df2f1beb6fcbed5f3a044c413b45d46",
+      "positional_task_sha256": "e0c45ddb0e6b873ae54ba0ff1750d536dbc949749630329d14795043f7b83d2d",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "4118090484b4a6a8d8856d686e4abaeb1d853928edd1a4b49d0fe8a7e7ba79e4"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          4,
+          11,
+          32,
+          45,
+          57
+        ],
+        "atoms": [
+          [
+            " ",
+            1,
+            "CA"
+          ],
+          [
+            " ",
+            2,
+            "CA"
+          ],
+          [
+            " ",
+            4,
+            "CA"
+          ],
+          [
+            " ",
+            5,
+            "CA"
+          ],
+          [
+            " ",
+            6,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.3264436195271519,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T04",
+      "legacy_task_sha256": "4cd9974e028d203dd1fea85c935cf21cd365f5fb5acbf597e245d176cddb0306",
+      "mapping_sha256": "8735ed409102f20e336ceb0d4a775945b8d206691d1a28029d5502ad32a43730",
+      "named_task_sha256": "c54bf21ae43d653a98f51fdcb24abda8494b5894c4b75e7fcb6456bbad2250db",
+      "positional_task_sha256": "0455e1154e1dc3ccd3c6267b35948eca8cfc9b1991389b78797deac91c7da26c",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "d44282ca576d9ff31d1c1b8d2c945d088fcf79bad3d800baf099646eb71b68c6"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          584,
+          594,
+          606
+        ],
+        "atoms": [
+          [
+            " ",
+            39,
+            "CA"
+          ],
+          [
+            " ",
+            40,
+            "CA"
+          ],
+          [
+            " ",
+            41,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.2206407146494937,
+        "program_name": "backbone_bend"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T04",
+      "legacy_task_sha256": "ad4d75f039da6bdee6d6e3b6c00c1a8df0b1425ac136ed4ab50878f577004765",
+      "mapping_sha256": "f97848fd701d87cde3ebebceb81ceabfbc94422a001d447f254668396e7289ef",
+      "named_task_sha256": "2a958774b9e57f152ea3ba1ce61342fb0b49c7b99ac53d251428bb15a1608fbb",
+      "positional_task_sha256": "95c536fe09bcd8f39b96fdf0548553cfd11231a569a4bede08d71d9f0b4cef17",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "8388e214507a3aedbadbade397cc5c88cffbde04db9306b1664cea308d086f33"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          4,
+          11,
+          32,
+          45,
+          57
+        ],
+        "atoms": [
+          [
+            " ",
+            1,
+            "CA"
+          ],
+          [
+            " ",
+            2,
+            "CA"
+          ],
+          [
+            " ",
+            4,
+            "CA"
+          ],
+          [
+            " ",
+            5,
+            "CA"
+          ],
+          [
+            " ",
+            6,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.324961412023913,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T04",
+      "legacy_task_sha256": "72fb4af6665f526b3ba607553f74b439660e0b9afa96dff05b067e1ee4a07224",
+      "mapping_sha256": "8735ed409102f20e336ceb0d4a775945b8d206691d1a28029d5502ad32a43730",
+      "named_task_sha256": "5c3747c7b89063054440a16e4ca69b7ad38e452cc05098c858646bc2a1cdc188",
+      "positional_task_sha256": "58d87807cf1f7acd33806c37ec1113a81d49bfd1a6cdf86643ec9c60ae6c6380",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "d44282ca576d9ff31d1c1b8d2c945d088fcf79bad3d800baf099646eb71b68c6"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1249,
+          1261,
+          1275
+        ],
+        "atoms": [
+          [
+            " ",
+            78,
+            "CA"
+          ],
+          [
+            " ",
+            79,
+            "CA"
+          ],
+          [
+            " ",
+            80,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.20352206646635376,
+        "program_name": "backbone_bend"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T04",
+      "legacy_task_sha256": "f839d4937891489f848e6f69ccd935df4def94c7c3adc793856c9394c980986d",
+      "mapping_sha256": "191e2469ab5063fde54c72afbf5cc21f81333ab782ee5c54091ebcac25fc0af0",
+      "named_task_sha256": "60b474be347846b373ab2cf97d55dbd0a799540b32d7109d706bcea3cd33a37d",
+      "positional_task_sha256": "518c19299ff9e718f7e4567fba0aa976f12beb6381b4986d25327b6e6b871941",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "f1d8c516d0101b4a9437ec766cc300fc5fa4ffeed0aa968e43708a0c7ff97fde"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          4,
+          11,
+          32,
+          45,
+          57
+        ],
+        "atoms": [
+          [
+            " ",
+            1,
+            "CA"
+          ],
+          [
+            " ",
+            2,
+            "CA"
+          ],
+          [
+            " ",
+            4,
+            "CA"
+          ],
+          [
+            " ",
+            5,
+            "CA"
+          ],
+          [
+            " ",
+            6,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.33440839389949706,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T04",
+      "legacy_task_sha256": "8913d68c7e4744c22e2dc7c0d408dedbe060cb26958adb53e2544e7aa5fa3c10",
+      "mapping_sha256": "8735ed409102f20e336ceb0d4a775945b8d206691d1a28029d5502ad32a43730",
+      "named_task_sha256": "e0b8faf48c5ebde3c3fb0d119cf8ab834d575619033dad17c091840a5761439d",
+      "positional_task_sha256": "9d60004eb641045c1185e8485c1a48092f26759115ace76aa6fdf1afdb077666",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "d44282ca576d9ff31d1c1b8d2c945d088fcf79bad3d800baf099646eb71b68c6"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          2270,
+          2332
+        ],
+        "atoms": [
+          [
+            " ",
+            143,
+            "CA"
+          ],
+          [
+            " ",
+            147,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.2355465719539851,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T04",
+      "legacy_task_sha256": "12eaeef068e138a7d6790d8817a5ab4410d22c4a35dfb035c4335e91674caec8",
+      "mapping_sha256": "ac348162b06887b006444697d85e44cc84be3a83dedf363c24e494f03453e852",
+      "named_task_sha256": "376d98bfbcd698f7d5b4eebfb6cad4c89a648561efe306fa268b6c1290be1552",
+      "positional_task_sha256": "10e543c5d3c8d840553dd39bc6debaedf405b35443dfe13368602a34395cb357",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "4118090484b4a6a8d8856d686e4abaeb1d853928edd1a4b49d0fe8a7e7ba79e4"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          4,
+          11,
+          32,
+          45,
+          57
+        ],
+        "atoms": [
+          [
+            " ",
+            1,
+            "CA"
+          ],
+          [
+            " ",
+            2,
+            "CA"
+          ],
+          [
+            " ",
+            4,
+            "CA"
+          ],
+          [
+            " ",
+            5,
+            "CA"
+          ],
+          [
+            " ",
+            6,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.3292919032893495,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T04",
+      "legacy_task_sha256": "90e7a930d096de111feba94f60c0b1f079a08830f92d3270e31f387bc03fc982",
+      "mapping_sha256": "8735ed409102f20e336ceb0d4a775945b8d206691d1a28029d5502ad32a43730",
+      "named_task_sha256": "ab779504ee1d94930641393b9da3bc95a47eb33e8d9ceb7ac314ad958aebaa06",
+      "positional_task_sha256": "29a736584bef2b133094d58cabec423144521d284cefce5b166acee27622b15c",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "d44282ca576d9ff31d1c1b8d2c945d088fcf79bad3d800baf099646eb71b68c6"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          1249,
+          1261,
+          1275
+        ],
+        "atoms": [
+          [
+            " ",
+            78,
+            "CA"
+          ],
+          [
+            " ",
+            79,
+            "CA"
+          ],
+          [
+            " ",
+            80,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.19459734934891998,
+        "program_name": "backbone_bend"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T04",
+      "legacy_task_sha256": "bdc3da3e44b81e1928f107cdcbfef108c82f2f53d445ed968a2be0062bb28f0e",
+      "mapping_sha256": "191e2469ab5063fde54c72afbf5cc21f81333ab782ee5c54091ebcac25fc0af0",
+      "named_task_sha256": "59c085cfa414ff3cacbcfff4926bc9204ad1d33abc477e83d48b38ec02eb858c",
+      "positional_task_sha256": "e0bb21a1f54d9be817912be9d623ccb1788dbbf18cffdc0f3f09702037321156",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "f1d8c516d0101b4a9437ec766cc300fc5fa4ffeed0aa968e43708a0c7ff97fde"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          2270,
+          2332
+        ],
+        "atoms": [
+          [
+            " ",
+            143,
+            "CA"
+          ],
+          [
+            " ",
+            147,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.23331268329277247,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T03",
+      "legacy_task_sha256": "2aeddc17b8919c674f6a5919fe6f4e2da1177b23c5512ffaa2c9f65dcc2b40ba",
+      "mapping_sha256": "ac348162b06887b006444697d85e44cc84be3a83dedf363c24e494f03453e852",
+      "named_task_sha256": "268a2b25d2ca095ba1ae0839e2351dad163738d9a18ccd1d407fb8c05f50311c",
+      "positional_task_sha256": "66d283e139b93bad2f909d1a40a490ba0cf69487797043a86614f6a95dfa96b6",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "4118090484b4a6a8d8856d686e4abaeb1d853928edd1a4b49d0fe8a7e7ba79e4"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          2270,
+          2332
+        ],
+        "atoms": [
+          [
+            " ",
+            143,
+            "CA"
+          ],
+          [
+            " ",
+            147,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.24954403594244562,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T03",
+      "legacy_task_sha256": "ace5a9fad911d424bd9007c0e573cec5cb39f73792ea04e32a42d2fd3740fdf9",
+      "mapping_sha256": "ac348162b06887b006444697d85e44cc84be3a83dedf363c24e494f03453e852",
+      "named_task_sha256": "2ae84c97bb4b90beac0c22a8914d946581693ea6a1b86de73ad016d29840b4fd",
+      "positional_task_sha256": "ceb6ed4798c7301d89363f092a0abbe53b46e90e3e13ff273b16c1ee039c8b63",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "4118090484b4a6a8d8856d686e4abaeb1d853928edd1a4b49d0fe8a7e7ba79e4"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          2270,
+          2332
+        ],
+        "atoms": [
+          [
+            " ",
+            143,
+            "CA"
+          ],
+          [
+            " ",
+            147,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.2362631425906095,
+        "program_name": "packing_span"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1dk8_A",
+      "family": "T11",
+      "legacy_task_sha256": "aae3b5b3fde88f334683964d05d2b9fa0b371681c4f059ad2ece32ca850178ca",
+      "mapping_sha256": "ac348162b06887b006444697d85e44cc84be3a83dedf363c24e494f03453e852",
+      "named_task_sha256": "aae3b5b3fde88f334683964d05d2b9fa0b371681c4f059ad2ece32ca850178ca",
+      "positional_task_sha256": "a640605342e7f77254693e4db042c76b06c2f1d3a5fa8a2179ea0109a0e828e6",
+      "system": "1dk8_A",
+      "variable_prefix_sha256": "4118090484b4a6a8d8856d686e4abaeb1d853928edd1a4b49d0fe8a7e7ba79e4"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          415,
+          429,
+          436,
+          1026,
+          1037
+        ],
+        "atoms": [
+          [
+            " ",
+            29,
+            "CA"
+          ],
+          [
+            " ",
+            30,
+            "CA"
+          ],
+          [
+            " ",
+            31,
+            "CA"
+          ],
+          [
+            " ",
+            69,
+            "CA"
+          ],
+          [
+            " ",
+            70,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.6678239037506072,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T01",
+      "legacy_task_sha256": "d2c33743cbc9f71e6dcd459a37bdefb1dcdd9ef04fd22fbac3bbd0525ad14822",
+      "mapping_sha256": "117ac7badc0d1836db6a4bb1b93cf9c0dced20877a309a72b2b9c40cb267a341",
+      "named_task_sha256": "d611c8e3aab0c02f25f916048bc66404628a8c2cb52bb34f47d39142122663b5",
+      "positional_task_sha256": "e6774e3adfc58516af9f2506765cc20a8f629d77e9ff0e2d15a146866b7f568c",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "07dbc69a0952182463427ff1248d79cfb4c70dfc7cf66791c75f9f2fe65dc6be"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          415,
+          429,
+          436,
+          1026,
+          1037
+        ],
+        "atoms": [
+          [
+            " ",
+            29,
+            "CA"
+          ],
+          [
+            " ",
+            30,
+            "CA"
+          ],
+          [
+            " ",
+            31,
+            "CA"
+          ],
+          [
+            " ",
+            69,
+            "CA"
+          ],
+          [
+            " ",
+            70,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.7810275175104963,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T01",
+      "legacy_task_sha256": "dfbb9859398c662ca445584a9b21632c3a152770c59e3ae44493354abe5ef8fc",
+      "mapping_sha256": "117ac7badc0d1836db6a4bb1b93cf9c0dced20877a309a72b2b9c40cb267a341",
+      "named_task_sha256": "b6e360cf74202edb62667f6306b44cefc56b7cad30ad2e37ecf6c33b2fa64c85",
+      "positional_task_sha256": "a03751f1ed4df6e38cc60b564076098378fcc37b77c72b1bda030c30fde6d892",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "07dbc69a0952182463427ff1248d79cfb4c70dfc7cf66791c75f9f2fe65dc6be"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          415,
+          429,
+          436,
+          1026,
+          1037
+        ],
+        "atoms": [
+          [
+            " ",
+            29,
+            "CA"
+          ],
+          [
+            " ",
+            30,
+            "CA"
+          ],
+          [
+            " ",
+            31,
+            "CA"
+          ],
+          [
+            " ",
+            69,
+            "CA"
+          ],
+          [
+            " ",
+            70,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.5977960457558545,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T02",
+      "legacy_task_sha256": "eedcf39450fa7160dd996c522f4a6fafa57016fcf337053fdf19a58b191da7b2",
+      "mapping_sha256": "117ac7badc0d1836db6a4bb1b93cf9c0dced20877a309a72b2b9c40cb267a341",
+      "named_task_sha256": "1ebc94446e8659b2c0bc7419b97741aa4c2f928269dc1aa0a3110c5d2e1064cc",
+      "positional_task_sha256": "cc9a5ab587f72785ad6e047a9c9a1e8de762421e72c31b0274859ef7c9298633",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "07dbc69a0952182463427ff1248d79cfb4c70dfc7cf66791c75f9f2fe65dc6be"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          415,
+          429,
+          436,
+          1026,
+          1037
+        ],
+        "atoms": [
+          [
+            " ",
+            29,
+            "CA"
+          ],
+          [
+            " ",
+            30,
+            "CA"
+          ],
+          [
+            " ",
+            31,
+            "CA"
+          ],
+          [
+            " ",
+            69,
+            "CA"
+          ],
+          [
+            " ",
+            70,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.5664167935811897,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T02",
+      "legacy_task_sha256": "b91707711f258e2e252b6dbb8fd86250b85c3dd0a3d8693773e77bee5313314b",
+      "mapping_sha256": "117ac7badc0d1836db6a4bb1b93cf9c0dced20877a309a72b2b9c40cb267a341",
+      "named_task_sha256": "ca44a5084f34bd9ea53a712331861e8762c202c5efc3fc87f8054e52ba2f4209",
+      "positional_task_sha256": "e012d0bd6c8af0dc0917e198596de663b25b9f990338ce38f35c5ff6013a7ee1",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "07dbc69a0952182463427ff1248d79cfb4c70dfc7cf66791c75f9f2fe65dc6be"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          415,
+          429,
+          436,
+          1026,
+          1037
+        ],
+        "atoms": [
+          [
+            " ",
+            29,
+            "CA"
+          ],
+          [
+            " ",
+            30,
+            "CA"
+          ],
+          [
+            " ",
+            31,
+            "CA"
+          ],
+          [
+            " ",
+            69,
+            "CA"
+          ],
+          [
+            " ",
+            70,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.6046307743698077,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T02",
+      "legacy_task_sha256": "2a9cf1d19197d8957e252a280889beb78f5cdcbbfd92dc8bcc636e4e59b44fa1",
+      "mapping_sha256": "117ac7badc0d1836db6a4bb1b93cf9c0dced20877a309a72b2b9c40cb267a341",
+      "named_task_sha256": "0eb9331b1cc73212fccc0fb9b07c1e3dd2c536b0ba58e5be69d19278cc9beb18",
+      "positional_task_sha256": "b7f963d6e202e9ce82d429d55bbc9c6ae3d500e034e6fa7b8a9f03d46607c8e5",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "07dbc69a0952182463427ff1248d79cfb4c70dfc7cf66791c75f9f2fe65dc6be"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          415,
+          429,
+          436,
+          1026,
+          1037
+        ],
+        "atoms": [
+          [
+            " ",
+            29,
+            "CA"
+          ],
+          [
+            " ",
+            30,
+            "CA"
+          ],
+          [
+            " ",
+            31,
+            "CA"
+          ],
+          [
+            " ",
+            69,
+            "CA"
+          ],
+          [
+            " ",
+            70,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.5719467941795983,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T02",
+      "legacy_task_sha256": "b0f1227f54d04f4cf97dc1676a428cfe1131f3b2fc88a478d71a43472d3e3b9e",
+      "mapping_sha256": "117ac7badc0d1836db6a4bb1b93cf9c0dced20877a309a72b2b9c40cb267a341",
+      "named_task_sha256": "113e699966d290e3099adc4a76f49ad321e766a5a8d4b1933c923a1a393a653e",
+      "positional_task_sha256": "78eeda46a85fbe399f11a95021c1e844decac0814fd13ca9f064d58cda7ffabe",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "07dbc69a0952182463427ff1248d79cfb4c70dfc7cf66791c75f9f2fe65dc6be"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          415,
+          429,
+          436,
+          1026,
+          1037
+        ],
+        "atoms": [
+          [
+            " ",
+            29,
+            "CA"
+          ],
+          [
+            " ",
+            30,
+            "CA"
+          ],
+          [
+            " ",
+            31,
+            "CA"
+          ],
+          [
+            " ",
+            69,
+            "CA"
+          ],
+          [
+            " ",
+            70,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.7334947785482469,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T04",
+      "legacy_task_sha256": "caca6186f9adb4169db54a20327d655241e4dfe0dce24a523b8889d0c43aeb5f",
+      "mapping_sha256": "117ac7badc0d1836db6a4bb1b93cf9c0dced20877a309a72b2b9c40cb267a341",
+      "named_task_sha256": "a40c815a5132a2ea840a89bec43e5700bd1003b4f8f9da8aed3d4a4025b26f79",
+      "positional_task_sha256": "37e11278b38522293514b1c37de324e9c3fc723ff0da3192f7e83f4afcbc17c9",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "07dbc69a0952182463427ff1248d79cfb4c70dfc7cf66791c75f9f2fe65dc6be"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          596,
+          598,
+          600,
+          603
+        ],
+        "atoms": [
+          [
+            " ",
+            41,
+            "C"
+          ],
+          [
+            " ",
+            42,
+            "N"
+          ],
+          [
+            " ",
+            42,
+            "CA"
+          ],
+          [
+            " ",
+            42,
+            "C"
+          ]
+        ],
+        "estimated_utility": 0.5456647406738322,
+        "program_name": "backbone_phi"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T04",
+      "legacy_task_sha256": "6817e23db197ef79831126123072dca8f886530eb67a488e30765c5e9e14b492",
+      "mapping_sha256": "60da2a2697c90dfcab037c17813edbc1979737f91649912e6975b6f514c51b65",
+      "named_task_sha256": "1e6a07259c7c80da17a3c60e9159b01f0404bf8774b856cc310576da0774583a",
+      "positional_task_sha256": "bdc78afb845bfd375cdcab65d8034b4c0df292fdd4fc0ca6deedcae6fa5601b5",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "794cd3269d7f96a0809787f9abb076956bf018897e6b2365f0b8c9a3508b67ca"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          415,
+          429,
+          436,
+          1026,
+          1037
+        ],
+        "atoms": [
+          [
+            " ",
+            29,
+            "CA"
+          ],
+          [
+            " ",
+            30,
+            "CA"
+          ],
+          [
+            " ",
+            31,
+            "CA"
+          ],
+          [
+            " ",
+            69,
+            "CA"
+          ],
+          [
+            " ",
+            70,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.6813331431246916,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T04",
+      "legacy_task_sha256": "a5043c5777063d993fa7e39a73cd0074253c93b5722e619d26c2de2d6d60a147",
+      "mapping_sha256": "117ac7badc0d1836db6a4bb1b93cf9c0dced20877a309a72b2b9c40cb267a341",
+      "named_task_sha256": "8f0e1f6eecac969167269726f96dfde08e1f9f4ca982bf60ba5367d830766107",
+      "positional_task_sha256": "c7e91b2aefb7f165142c73830b86d61a514649a2af79f591f3b215281d26256d",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "07dbc69a0952182463427ff1248d79cfb4c70dfc7cf66791c75f9f2fe65dc6be"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          596,
+          598,
+          600,
+          603
+        ],
+        "atoms": [
+          [
+            " ",
+            41,
+            "C"
+          ],
+          [
+            " ",
+            42,
+            "N"
+          ],
+          [
+            " ",
+            42,
+            "CA"
+          ],
+          [
+            " ",
+            42,
+            "C"
+          ]
+        ],
+        "estimated_utility": 0.5712519297897368,
+        "program_name": "backbone_phi"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T04",
+      "legacy_task_sha256": "3e25fee1b5ca47d43e01f42dd8f7cd2c638bd46e9fe26ea7a67b2b8e9c07e61c",
+      "mapping_sha256": "60da2a2697c90dfcab037c17813edbc1979737f91649912e6975b6f514c51b65",
+      "named_task_sha256": "38e406376b784c19686431144217024c40068151d1913b08b19e3f74baecb589",
+      "positional_task_sha256": "c9da8ac23e432468b01a7aced241c4a8532be40fe6ae6149dc0e3180b4838224",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "794cd3269d7f96a0809787f9abb076956bf018897e6b2365f0b8c9a3508b67ca"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          415,
+          429,
+          436,
+          1026,
+          1037
+        ],
+        "atoms": [
+          [
+            " ",
+            29,
+            "CA"
+          ],
+          [
+            " ",
+            30,
+            "CA"
+          ],
+          [
+            " ",
+            31,
+            "CA"
+          ],
+          [
+            " ",
+            69,
+            "CA"
+          ],
+          [
+            " ",
+            70,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.6951094082374464,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T04",
+      "legacy_task_sha256": "e42424eee7949e2b5654929050a310e4d368935f27fdb34d6c6b4afcbe716be1",
+      "mapping_sha256": "117ac7badc0d1836db6a4bb1b93cf9c0dced20877a309a72b2b9c40cb267a341",
+      "named_task_sha256": "2b5929ab9aecacd57653147c53ca02ddfe7c88df5e7ec236f707f45cb883defd",
+      "positional_task_sha256": "e06ce8d20181352b42379924d142c7efae616e70c19ee0473750241d63f32204",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "07dbc69a0952182463427ff1248d79cfb4c70dfc7cf66791c75f9f2fe65dc6be"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          596,
+          598,
+          600,
+          603
+        ],
+        "atoms": [
+          [
+            " ",
+            41,
+            "C"
+          ],
+          [
+            " ",
+            42,
+            "N"
+          ],
+          [
+            " ",
+            42,
+            "CA"
+          ],
+          [
+            " ",
+            42,
+            "C"
+          ]
+        ],
+        "estimated_utility": 0.5221183346444743,
+        "program_name": "backbone_phi"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T04",
+      "legacy_task_sha256": "544d94ed8c68a7a374adf211ca07355cbb429eb8ddb1da801ae53e3dcf4bda1f",
+      "mapping_sha256": "60da2a2697c90dfcab037c17813edbc1979737f91649912e6975b6f514c51b65",
+      "named_task_sha256": "f1d84c400e3a9bc6d218f3739c6d35ee4cf58b1e78ef50067d256932806ade22",
+      "positional_task_sha256": "a6dc11e6df5d1ebcc8df4a2a33c14b2c50d8d1fc9c448166fd7c0dfcc14d5b29",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "794cd3269d7f96a0809787f9abb076956bf018897e6b2365f0b8c9a3508b67ca"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          415,
+          429,
+          436,
+          1026,
+          1037
+        ],
+        "atoms": [
+          [
+            " ",
+            29,
+            "CA"
+          ],
+          [
+            " ",
+            30,
+            "CA"
+          ],
+          [
+            " ",
+            31,
+            "CA"
+          ],
+          [
+            " ",
+            69,
+            "CA"
+          ],
+          [
+            " ",
+            70,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.6825952315819305,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T04",
+      "legacy_task_sha256": "a1757d02c5ad3c77dca54d226a08ded773af0f32d47cea393f55988b3324bab5",
+      "mapping_sha256": "117ac7badc0d1836db6a4bb1b93cf9c0dced20877a309a72b2b9c40cb267a341",
+      "named_task_sha256": "724230c3212cf8050b6e0de4d774daaae2b77dd12dd64d4471c8a81dded2c049",
+      "positional_task_sha256": "cc3ed664e45393da5f19372d57866320530e856798ca0f5f259da01e0028bc3d",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "07dbc69a0952182463427ff1248d79cfb4c70dfc7cf66791c75f9f2fe65dc6be"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          596,
+          598,
+          600,
+          603
+        ],
+        "atoms": [
+          [
+            " ",
+            41,
+            "C"
+          ],
+          [
+            " ",
+            42,
+            "N"
+          ],
+          [
+            " ",
+            42,
+            "CA"
+          ],
+          [
+            " ",
+            42,
+            "C"
+          ]
+        ],
+        "estimated_utility": 0.5816799631942483,
+        "program_name": "backbone_phi"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T04",
+      "legacy_task_sha256": "a159a7fc1e2d5ba719288276d192cf3a06531b789a91c56422f685404e04cf2f",
+      "mapping_sha256": "60da2a2697c90dfcab037c17813edbc1979737f91649912e6975b6f514c51b65",
+      "named_task_sha256": "6df5fb8aff36994449361d1ccf2b4be88dfffe1cb3cfd76912889e0be472300e",
+      "positional_task_sha256": "000b01f0b747cd6f40c9f2410af6aa3685d8ad83546a880426185528acc78a37",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "794cd3269d7f96a0809787f9abb076956bf018897e6b2365f0b8c9a3508b67ca"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          415,
+          429,
+          436,
+          1026,
+          1037
+        ],
+        "atoms": [
+          [
+            " ",
+            29,
+            "CA"
+          ],
+          [
+            " ",
+            30,
+            "CA"
+          ],
+          [
+            " ",
+            31,
+            "CA"
+          ],
+          [
+            " ",
+            69,
+            "CA"
+          ],
+          [
+            " ",
+            70,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.5063597931445853,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T03",
+      "legacy_task_sha256": "ff00712294e780d15c88f41bff81a0840577f843e2d63cd6d662f723012a9144",
+      "mapping_sha256": "117ac7badc0d1836db6a4bb1b93cf9c0dced20877a309a72b2b9c40cb267a341",
+      "named_task_sha256": "4a501bebd278ebd816f26a129d409283e3c9071606933da3e56e6e51d11b7db4",
+      "positional_task_sha256": "9354a2b9e845a0e0d49638e90a05d2072b9e8a7809ed63925879e4e723bf1d20",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "07dbc69a0952182463427ff1248d79cfb4c70dfc7cf66791c75f9f2fe65dc6be"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          415,
+          429,
+          436,
+          1026,
+          1037
+        ],
+        "atoms": [
+          [
+            " ",
+            29,
+            "CA"
+          ],
+          [
+            " ",
+            30,
+            "CA"
+          ],
+          [
+            " ",
+            31,
+            "CA"
+          ],
+          [
+            " ",
+            69,
+            "CA"
+          ],
+          [
+            " ",
+            70,
+            "CA"
+          ]
+        ],
+        "estimated_utility": 0.5066415620096956,
+        "program_name": "packing_contact"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T03",
+      "legacy_task_sha256": "855af1011d2ac0d0e685c109b1357f785625917f360580b9473d92a1600f72c0",
+      "mapping_sha256": "117ac7badc0d1836db6a4bb1b93cf9c0dced20877a309a72b2b9c40cb267a341",
+      "named_task_sha256": "d642c8fcf7d0721bc2e36892f6990a2965b562e270210e58f6f2c94fb28875cc",
+      "positional_task_sha256": "9289a042d1de5ec7c0835f2ec4aeee4bb068e5aaeffe8f199a2f319ac0a68a68",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "07dbc69a0952182463427ff1248d79cfb4c70dfc7cf66791c75f9f2fe65dc6be"
+    },
+    {
+      "candidate_program": {
+        "atom_indices": [
+          596,
+          598,
+          600,
+          603
+        ],
+        "atoms": [
+          [
+            " ",
+            41,
+            "C"
+          ],
+          [
+            " ",
+            42,
+            "N"
+          ],
+          [
+            " ",
+            42,
+            "CA"
+          ],
+          [
+            " ",
+            42,
+            "C"
+          ]
+        ],
+        "estimated_utility": 0.2712016887844211,
+        "program_name": "backbone_phi"
+      },
+      "clock_ns": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "cluster": "ATLAS:1h02_B",
+      "family": "T11",
+      "legacy_task_sha256": "3a41e7d49c5f6a35378e52391f87533ace33b8d66162f651dcb50e29ed287c40",
+      "mapping_sha256": "60da2a2697c90dfcab037c17813edbc1979737f91649912e6975b6f514c51b65",
+      "named_task_sha256": "3a41e7d49c5f6a35378e52391f87533ace33b8d66162f651dcb50e29ed287c40",
+      "positional_task_sha256": "023cabf69a1023da1a56e25144f55cca29c022ea6654306b46de8fb46e439d99",
+      "system": "1h02_B",
+      "variable_prefix_sha256": "794cd3269d7f96a0809787f9abb076956bf018897e6b2365f0b8c9a3508b67ca"
+    }
+  ],
+  "reference_future_coordinates_read": 0,
+  "tasks": 51,
+  "trajectories": 3
+}
