@@ -1,0 +1,134 @@
+{
+  "elapsed_s": 4.585571643896401,
+  "failures": [],
+  "implementation": "mdgen_250_eigh_chunked",
+  "origins": 14,
+  "proteins": 1,
+  "raw_sha256": "9251fd0bd2a017f6c26c373ab2fbf79250ef366276f97e8ea71b459da3e5450e",
+  "scores": {
+    "T02": {
+      "macro": {
+        "draw0": {
+          "fixed_auxiliary": 0.42103736172893386,
+          "mdgen_250_eigh_chunked": 0.19325095104152215,
+          "persistence": 0.17642286688395223,
+          "static_projector": 0.42103736172893386,
+          "target_only": 0.4044631119336208
+        },
+        "ensemble": {
+          "fixed_auxiliary": 0.2964417903892515,
+          "mdgen_250_eigh_chunked": 0.13417380681036392,
+          "persistence": 0.17642286688395226,
+          "static_projector": 0.2964417903892515,
+          "target_only": 0.3267265305564351
+        }
+      },
+      "origins": {
+        "6oz1_A": 14
+      },
+      "per_protein": {
+        "draw0": {
+          "6oz1_A": {
+            "fixed_auxiliary": 0.42103736172893386,
+            "mdgen_250_eigh_chunked": 0.19325095104152215,
+            "persistence": 0.17642286688395223,
+            "static_projector": 0.42103736172893386,
+            "target_only": 0.4044631119336208
+          }
+        },
+        "ensemble": {
+          "6oz1_A": {
+            "fixed_auxiliary": 0.2964417903892515,
+            "mdgen_250_eigh_chunked": 0.13417380681036392,
+            "persistence": 0.17642286688395226,
+            "static_projector": 0.2964417903892515,
+            "target_only": 0.3267265305564351
+          }
+        }
+      }
+    },
+    "T04": {
+      "macro": {
+        "draw0": {
+          "fixed_auxiliary": 0.18773009219539352,
+          "mdgen_250_eigh_chunked": 0.0945219927006465,
+          "persistence": 0.062375214258170934,
+          "static_projector": 0.18773009219539352,
+          "target_only": 0.17896201060304096
+        },
+        "ensemble": {
+          "fixed_auxiliary": 0.13543347950637682,
+          "mdgen_250_eigh_chunked": 0.07112021493492651,
+          "persistence": 0.062375214258170934,
+          "static_projector": 0.13543347950637682,
+          "target_only": 0.16879399384284907
+        }
+      },
+      "origins": {
+        "6oz1_A": 14
+      },
+      "per_protein": {
+        "draw0": {
+          "6oz1_A": {
+            "fixed_auxiliary": 0.18773009219539352,
+            "mdgen_250_eigh_chunked": 0.0945219927006465,
+            "persistence": 0.062375214258170934,
+            "static_projector": 0.18773009219539352,
+            "target_only": 0.17896201060304096
+          }
+        },
+        "ensemble": {
+          "6oz1_A": {
+            "fixed_auxiliary": 0.13543347950637682,
+            "mdgen_250_eigh_chunked": 0.07112021493492651,
+            "persistence": 0.062375214258170934,
+            "static_projector": 0.13543347950637682,
+            "target_only": 0.16879399384284907
+          }
+        }
+      }
+    },
+    "T11": {
+      "macro": {
+        "draw0": {
+          "fixed_auxiliary": 0.07140057774535137,
+          "mdgen_250_eigh_chunked": 0.016617251136759267,
+          "persistence": 0.016653610197283533,
+          "static_projector": 0.07140057774535137,
+          "target_only": 0.06432864259855854
+        },
+        "ensemble": {
+          "fixed_auxiliary": 0.04974183274838273,
+          "mdgen_250_eigh_chunked": 0.015455325295735787,
+          "persistence": 0.016653610197283533,
+          "static_projector": 0.04974183274838273,
+          "target_only": 0.055215115080382994
+        }
+      },
+      "origins": {
+        "6oz1_A": 14
+      },
+      "per_protein": {
+        "draw0": {
+          "6oz1_A": {
+            "fixed_auxiliary": 0.07140057774535137,
+            "mdgen_250_eigh_chunked": 0.016617251136759267,
+            "persistence": 0.016653610197283533,
+            "static_projector": 0.07140057774535137,
+            "target_only": 0.06432864259855854
+          }
+        },
+        "ensemble": {
+          "6oz1_A": {
+            "fixed_auxiliary": 0.04974183274838273,
+            "mdgen_250_eigh_chunked": 0.015455325295735787,
+            "persistence": 0.016653610197283533,
+            "static_projector": 0.04974183274838273,
+            "target_only": 0.055215115080382994
+          }
+        }
+      }
+    }
+  },
+  "task_windows": 42
+}
