@@ -1,0 +1,227 @@
+{
+  "cases": [
+    {
+      "clock_frames": 21,
+      "draws": 96,
+      "fold": 2,
+      "identity": {
+        "cluster": "ATLAS:2wzo_A",
+        "family": "T11",
+        "kind": "gyration",
+        "origin": 162,
+        "query": "atlas-t11-expanded-dev/0",
+        "replica": 1,
+        "system": "2wzo_A",
+        "track": "train"
+      },
+      "max_target_probe_error": 0.0,
+      "model_sha256": "224008828177704e5cd61d5ba9a3373c67a9822a2c36195be9dd625902b3569b",
+      "path": "49ab1fec584b9414f262b84a+2660b34c0006fa8d6a6aa645",
+      "path_sha256": "2fe332b22348dc13476baab1c217873ba616544faa96140d0259e3fc93a69d30",
+      "retained_frames": [
+        2,
+        1,
+        1
+      ],
+      "trace": [
+        {
+          "action": "BUNDLE",
+          "gain": 0.4795500378370869,
+          "greedy_gain": 0.4612371170769911,
+          "supported_pairs": 30,
+          "threshold": 0.3,
+          "variables": [
+            {
+              "atoms": [
+                4,
+                239,
+                474,
+                732,
+                1469,
+                1686,
+                1933,
+                2197
+              ],
+              "name": "terminal_contact",
+              "operator": "soft_contact"
+            },
+            {
+              "atoms": [
+                859,
+                873,
+                884,
+                1698,
+                1718,
+                1738
+              ],
+              "name": "regional_span",
+              "operator": "distance"
+            }
+          ]
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    },
+    {
+      "clock_frames": 21,
+      "draws": 96,
+      "fold": 2,
+      "identity": {
+        "cluster": "ATLAS:2wzo_A",
+        "family": "T11",
+        "kind": "gyration",
+        "origin": 517,
+        "query": "atlas-t11-expanded-dev/0",
+        "replica": 1,
+        "system": "2wzo_A",
+        "track": "train"
+      },
+      "max_target_probe_error": 0.0,
+      "model_sha256": "224008828177704e5cd61d5ba9a3373c67a9822a2c36195be9dd625902b3569b",
+      "path": "e14011f241313cde12b03c22+2507a7c6cfbf19bf6ec31c5d",
+      "path_sha256": "8de5c0139000c570de0356cb7fc12d20996b5d11382663dfcc5df9d4f12b9d3e",
+      "retained_frames": [
+        2,
+        1,
+        1
+      ],
+      "trace": [
+        {
+          "action": "BUNDLE",
+          "gain": 0.3104703586260427,
+          "greedy_gain": 0,
+          "supported_pairs": 30,
+          "threshold": 0.3,
+          "variables": [
+            {
+              "atoms": [
+                4,
+                11,
+                37,
+                49,
+                65,
+                87,
+                99,
+                118,
+                125,
+                144,
+                151,
+                158,
+                177,
+                191,
+                207,
+                228,
+                239,
+                258,
+                265,
+                280,
+                299,
+                318,
+                332,
+                344,
+                370,
+                382,
+                389,
+                409,
+                426,
+                438,
+                453,
+                464,
+                474,
+                493,
+                516,
+                528,
+                544,
+                551,
+                572,
+                583,
+                594,
+                608,
+                632,
+                651,
+                672,
+                682,
+                693,
+                710,
+                732,
+                745,
+                757,
+                769,
+                786,
+                808,
+                819,
+                838,
+                859,
+                873,
+                884,
+                901,
+                920,
+                942,
+                954,
+                961,
+                968,
+                984,
+                1003,
+                1015,
+                1032,
+                1052,
+                1067,
+                1086,
+                1104,
+                1116,
+                1131,
+                1143,
+                1157,
+                1169,
+                1186,
+                1200,
+                1210,
+                1229,
+                1245,
+                1256,
+                1267,
+                1278,
+                1288,
+                1300,
+                1310,
+                1321,
+                1338,
+                1348,
+                1363,
+                1382,
+                1401,
+                1425,
+                1439,
+                1458
+              ],
+              "name": "span_first_middle",
+              "operator": "distance"
+            },
+            {
+              "atoms": [
+                1776,
+                1795,
+                1807,
+                2165,
+                2185,
+                2197
+              ],
+              "name": "regional_contact",
+              "operator": "soft_contact"
+            }
+          ]
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    }
+  ],
+  "config_sha256": "86f84f2ff92a573dd0b0f81331becc42fdecfaf5b5e648569ab6b5f775e5cd38",
+  "fit_sha256": "7bf8716968584b4de3f96603c71fb77fb43b95bddb4ca57c59d7e955abf61d09",
+  "reference_future_reads": 0
+}

@@ -1,0 +1,37 @@
+{
+  "input_sha256": {
+    "model": "8b0e6f7c8f092fa61b19702860f90ed2b37ad24a5c243294756d0b167a1cc53b",
+    "pdb": "d56a7954c054dde2ed052758fad61d60a40b703c44807ecefff5fd5a576da8c3",
+    "policy": "7bf8716968584b4de3f96603c71fb77fb43b95bddb4ca57c59d7e955abf61d09",
+    "prefix": "d979508f36c6d07cb4d3e89816618ade6299a7a1b8220dce0645faa466976711",
+    "task": "569d843ef28802a41a7f8b24969e8921aa25f6d8fa5836f51764b29004c0666e"
+  },
+  "path_sha256": "3feda410c07e315fb264470901db7758b2faae5c1c94d915e701b47316b311b0",
+  "paths_shape": [
+    32,
+    50,
+    1
+  ],
+  "retained_frames": [
+    3
+  ],
+  "scope": "Public CLI replay with the fitted all-R1 package, one preexisting 1ptq_A development site. No new truth read or scored.",
+  "seed": 20270111,
+  "task_sha256": "11420ff41a408e85f5596cdabaf2fa5a02cbb46c7c7a1d26d49b9a22594bf4b4",
+  "trace": [
+    {
+      "action": "STOP",
+      "atoms": [
+        189,
+        215
+      ],
+      "gain": 0.002590617964958214,
+      "name": "left_backward",
+      "operator": "distance",
+      "proposed": 6,
+      "reason": "estimated_gain",
+      "supported": 6,
+      "threshold": 1.0
+    }
+  ]
+}

@@ -8,6 +8,8 @@
 
 在同样的未见开发簇上，更强的滚动波动生成器把接触 Brier 做到 0.18019，按物理类型建模噪声的专用推进器把回转半径首达做到 0.03688。强对照已在四项原任务的 5,847 个开发窗用可部署接口重放。作者 VAMP-CG 的四珠和 2ERL 算例也已完成；经验 VAMP-2 的同候选蛋白适配单列。[强对照原分数核验](results/benchmark/atlas_strong_baselines_v1/verification/summary.json) · [作者复现与同窗方法](reports/BASELINE_STATUS.md)
 
+**渐进 BUNDLE。** 已按 v2.0 加入直接评估双变量组合的动作。原 ATLAS 687 个任务窗的训练折外诊断中，组合动作改变了两个决定，来自同一个蛋白。原任务上未见相对贪心策略的增益，两个触发均已用原生前缀重放。[训练与重放](reports/ATLAS_BUNDLE_PROJECTOR_V1.md)
+
 **单帧距离的外部比较。** 两个 mdCATH 开发域、四个已登记起点上，BioEmu2 连续推进 10 ns，等蛋白平均距离 CRPS 为 0.09874 nm，持久性为 0.09896 nm，ATLAS 训练的单帧 PRISM 为 0.21306 nm。BioEmu2 使用本地 MSA，预训练重叠未知。这个样本支持单帧部署对照，完整历史模型另行比较。[原生传播、实测成本与独立核分](reports/MDCATH_BIOEMU2_SINGLE_FRAME_V1.md)
 
 **早期四任务共享训练。** 四任务共享推进器在 30 个 ATLAS R1 簇完成三种子训练。未见蛋白的主链扭转和全局扩张接近强固定对照，接触与侧链换态仍落后于专项模型。侧链换态的注册任务已有 111 条开发轨、2,961 个风险窗、1,033 个事件。把 χ1 专用 EMA 恢复后，未见首达 Brier 从共享模型的 0.18720 回到 0.13453，另加首达训练为 0.13395。专用配方的收益有伴随代价：优化换盆概率会损失部分连续角路径精度。嵌套 30、60、120 簇的实验也表明，增加训练蛋白的收益因任务而异。[四任务共享训练](reports/ATLAS_NEURAL_MEMORY_FOUR_TASK_V1.md) · [χ1 动力学与损失](reports/ATLAS_CHI1_COUPLED_PASSAGE_V1.md) · [注册任务重放](reports/ATLAS_T03_TASKSPEC_V1.md) · [训练规模](reports/ATLAS_CLUSTER_SCALING_V1.md)
