@@ -32,4 +32,14 @@ MDGen 的 ATLAS 发布 checkpoint 在本地以单张 A800 运行。56 条默认�
 
 ## 643 残基的独立兼容协议
 
-把轮换对齐使用的 4×4 特征分解按 8,192 个矩阵分批，保留 checkpoint、643 残基全链、250 帧和原始种子。相同 58 残基控制例的 250 帧全坐标与未修改实现逐位相同。6oz1_A 第一条完整路径耗时 95.85 s，峰值分配 15.65 GB，保存前 13 帧及完整输出哈希。已经为 14 个原起点、每起点 2 条路径预先登记独立兼容组；首个起点两条路径已完成。完整分母的均值以该组实际完成后的记录为准。这一组单列，未修改模型的 1 次失败和 27 条未运行仍计入上一节覆盖。[控制例](../results/benchmark/mdgen_eigh_compat_atlas_v1/control.json) · [全长首条](../results/benchmark/mdgen_eigh_compat_atlas_v1/long.json) · [预注册的完整队列](../results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/config.json) · [首个起点双样本比较](../results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/readout_first/summary.json)
+6oz1_A 的 14 个预登记起点各完成两颗种子，共 28 条全链、250 帧的兼容轨迹。局部实现把旋转转四元数使用的独立 4×4 特征分解按 8,192 个矩阵分批。输入单帧、权重、原始链长及时间网格沿用原协议。在 58 残基对照上，相同种子的全部 250 帧坐标与未修改实现逐位相同。未修改实现仍按前节登记为扩展组 74 条申请中 46 条成功、1 条真实失败、27 条同形状未运行。[实现与对照](../results/benchmark/mdgen_eigh_compat_atlas_v1/control.json) · [兼容组预注册](../results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/config.json) · [未修改实现的分母](../results/benchmark/mdgen_native_atlas_external_v1/summary.json)
+
+| 6oz1_A，14 个起点等权，双样本分数 | 持久性 | 单帧 PRISM 纯目标 | 固定辅助 / 静态 Projector | MDGen 兼容实现 |
+|---|---:|---:|---:|---:|
+| 主链扭转 | 0.17642 | 0.32673 | 0.29644 | **0.13417** |
+| 局部重原子质心距离，nm | **0.06238** | 0.16879 | 0.13543 | 0.07112 |
+| 全链重原子回转半径，nm | 0.01665 | 0.05522 | 0.04974 | **0.01546** |
+
+三项的单帧 PRISM 分数都高于兼容 MDGen。持久性在局部距离上得分最低。这个分母只有一个蛋白，14 个起点反映同一蛋白内的变化。每条路径归档前 13 帧及全长坐标哈希，仅在 0.4 至 4.8 ns 的 12 个正时间点计分。独立读取 4,956 个共同重原子，42 个任务窗重放 420 个主分数和单样本分数、504 个参考提前量。单独用 MDTraj 和显式几何公式核查兼容轨迹的 84 个分数，最大绝对差 3.4×10⁻⁸。[双样本与第一颗种子分数](../results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/readout_all/summary.json) · [逐窗预测及独立核验](../results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/readout_all/replay.json)
+
+单张 A800 的 28 次生成调用合计 2,792.84 秒，单条 86.06 至 118.92 秒，峰值张量分配 15.67 GB，分配器峰值预留 23.33 GB。首条实际结果按 SHA256 复用，新增 27 条调用合计 2,696.99 秒。每条生成 99.6 ns 的重原子路径，供三个任务共同读出。同 42 个任务窗的单帧 PRISM 投影与随机数准备合计 1.938 秒，纯目标、固定辅助和静态 Projector 各自的双路径低维生成分别合计 0.0094、0.0083、0.0074 秒。[逐条生成与显存实测](../results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/summary.json) · [逐窗 PRISM 成本](../results/benchmark/atlas_external_expansion_v1/forecast.json)
