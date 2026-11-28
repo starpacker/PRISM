@@ -1,0 +1,30 @@
+{
+  "additional_parents": {},
+  "code_commit": "a033d2b31bbce845784e64893211175d92abe5ba",
+  "command": [
+    "/opt/conda/bin/python",
+    "-m",
+    "scripts.v2_benchmark_atlas_multitask",
+    "--out",
+    "results/benchmark/atlas_multitask_physical_torsion_v2",
+    "--workers",
+    "4",
+    "--selector",
+    "results/benchmark/projector_atlas_utility_sampling_v1",
+    "--r3-registry",
+    "results/benchmark/projector_atlas_r3_v1",
+    "--protocol",
+    "results/benchmark/atlas_multitask_protocol_v1",
+    "--contact-reference",
+    "results/benchmark/atlas_t04_volatility_projector_v1"
+  ],
+  "correction_commit": "0a391b1a613bb44824a3d8c6318773b2c64c971b",
+  "forbidden": "no archived T02 target values, circular energy scores, paths, dynamics coefficients or ranker weights reused",
+  "physical_operator_sha256": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+  "primary_source": "native sampled Cartesian coordinates, static target atom binding and unchanged origin registry",
+  "refit": "all four physical transition groups and VAR21 on R1 for warm; rolling transfers existing T04-specific scalar fits into warm physical groups; both stages fit fresh fold-excluded shared, static and per-family utility rankers",
+  "reused": "historical membership and query/atom identities; only T04 event and T11 controls can use pre-correction scores",
+  "runner_sha256": "8793637385e0c412a1aa84e912c2af4d0182aaf5e08eb9aaaa99c275e554865e",
+  "stage": "warm",
+  "stage_source_sha256": "093cd66e50504ae9ec0ff2faa2a55a5ed556f820572a5fae592c006cf7f110ca"
+}
