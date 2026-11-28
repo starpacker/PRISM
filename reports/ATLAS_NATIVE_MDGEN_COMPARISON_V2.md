@@ -1,0 +1,17 @@
+# ATLAS 同初态原生 MDGen 与单帧 PRISM 的比较
+
+在 ATLAS 已冻结的三任务未见开发轨中，有 28 个起点、两个蛋白通过 MDGen 发布训练与验证序列簇的重叠筛查。每个起点使用同一个 float16 Å Atom14 单帧，PRISM 的选择器也把它用作初始几何参考。每个方法有两个固定随机种子。双方都在起点后的 0.4、0.8、…、4.8 ns 共 12 个时间点计分；生成的第零帧仅用于检查条件结构的重建。MDGen 发布数据的档案可核验，原 checkpoint 的完整历史训练日志仍缺失。[来源筛查](../results/benchmark/mdgen_atlas_multitask_overlap_v1.json) · [补充协议](../configs/mdgen_atlas_native_comparison_v2.toml)
+
+这里比较的三个连续物理量为指定主链四原子的二面角、指定残基两组共同重原子的几何质心距离、全部共同重原子的质量加权回转半径。按每个真实结构和生成结构相同的 Atom14 具名集合计算，省去氢及 Atom14 未定义的终端氧。扭转用圆周能量分数，另两项用 nm 表示的 CRPS。已有 ATLAS 2 ns 观察、5 ns 预测的 T04 接触事件与 T11 首达 Brier 仍在各自的正式协议中报告。[独立物理读出与逐窗预测](../results/benchmark/mdgen_native_atlas_250f_full_v1/length_readout/raw.json) · [主任务矩阵](ATLAS_PHYSICAL_TORSION_PROJECTOR_V2.md)
+
+| 2 条路径的经验分数，越低越好 | 持久性 | 单帧 PRISM 纯目标 | 固定辅助 | 静态任务 Projector | MDGen 作者默认 250 帧 | MDGen 短片段 13 帧 |
+|---|---:|---:|---:|---:|---:|---:|
+| 主链扭转 | 0.19791 | 0.31303 | 0.31886 | 0.31886 | **0.18423** | 0.58002 |
+| 局部重原子质心距离，nm | **0.05076** | 0.07461 | 0.07590 | 0.07590 | 0.07050 | 0.56189 |
+| 全链重原子回转半径，nm | **0.01579** | 0.02508 | 0.02995 | 0.02995 | 0.02059 | 0.17951 |
+
+先在每个蛋白内部对起点等权，再对两个蛋白等权。默认 MDGen 在两蛋白的扭转分数均优于持久性，局部距离在两蛋白均落后于持久性。Rg 在 6jpt_A 上两者接近，在 7ead_A 上持久性更好。单帧 PRISM 在三个指标上均落后于默认 MDGen；静态 Projector 与固定辅助的宏平均相同。这条轨道用于如实检验单帧部署和外部模型适配，两个统计簇不足以推断一般蛋白上的胜率。[PRISM 各臂逐蛋白分数](../results/benchmark/atlas_native_comparison_v2/summary.json) · [MDGen 两种原生片段](../results/benchmark/mdgen_native_atlas_250f_full_v1/length_readout/summary.json)
+
+MDGen 的 ATLAS 发布 checkpoint 在本地以单张 A800 运行。56 条默认长度轨迹各生成 99.6 ns 后截取前 4.8 ns，生成调用合计 806.86 s，峰值约 9.44 GB。56 条独立的短片段仅生成 4.8 ns，合计 109.78 s。两组耗时差包括不同的生成物理时长。单帧 PRISM 的 30 个 R1 系统拟合约 3.89 s，84 个任务窗的候选投影及采样准备约 0.49 s，静态辅助的纯推进约 0.013 s（一次同时产生两条 12 步路径）。PRISM 为每个物理问题生成低维坐标，MDGen 一次生成全部重原子并供三项任务读出。预训练成本、本地拟合成本和指标各自记录。[MDGen 默认生成清单](../results/benchmark/mdgen_native_atlas_250f_full_v1/summary.json) · [短片段清单](../results/benchmark/mdgen_native_atlas_v1/summary.json) · [PRISM 成本](../results/benchmark/atlas_native_comparison_v2/summary.json)
+
+新物理扭转角在原 141 条轨迹上已与 MDTraj 对照。在本补充协议，84 个任务窗从独立的原生轨迹及保存的初态重新评分，两个评估实现对 1,008 个参考提前量、2,016 个共同生成读出和 336 个共同统计量逐值一致。默认长度加独立实现的单个扭转读出最大差为 5.63 × 10⁻⁶ rad。更正前的旧分数及撤回原因单列保留。[独立匹配审计](../results/benchmark/mdgen_native_atlas_250f_full_v1/length_readout/main_parity.json) · [原代码结果撤回](../results/benchmark/atlas_native_comparison_v1/withdrawal.json)
