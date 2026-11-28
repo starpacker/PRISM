@@ -161,3 +161,14 @@ def test_volatility_fit_can_use_path_crps_without_event_labels():
     assert trace["rolling_volatility"]["final_soft_brier"] is None
     assert trace["rolling_volatility"]["final_log_crps"] <= trace["refit_constant"]["final_log_crps"] + 1e-12
     assert models["rolling_volatility"].cached_scalars == 3
+
+
+def test_t07_soft_boundary_corresponds_to_original_count_labels():
+    from scripts.v2_benchmark_mdcath_t07 import THRESHOLD
+    from scripts.v2_benchmark_mdcath_t07_controls import encode_loss
+    from scripts.v2_benchmark_mdcath_t07_volatility import soft_count_boundary
+
+    for size in range(3, 37):
+        fraction = np.arange(size + 1) / size
+        encoded = encode_loss(fraction, size)
+        np.testing.assert_array_equal(encoded > soft_count_boundary(size), fraction >= THRESHOLD)

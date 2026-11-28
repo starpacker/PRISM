@@ -162,7 +162,16 @@ def fit_volatility_noise(base, observed, future, confirmations=None, directions=
             raise ValueError("event labels require event leads")
         passage = None
     loc, scale = base.transition.mean[0], base.transition.scale[0]
-    reference = float(max(np.median(_power((observed - loc) / scale)), 1e-12))
+    powers = _power((observed - loc) / scale)
+    reference = np.median(powers)
+    reference_source = "all_training_prefixes"
+    if reference == 0:
+        positive = powers[powers > 0]
+        if len(positive):
+            reference, reference_source = np.median(positive), "positive_training_prefixes"
+        else:
+            reference, reference_source = base.transition.noise[0, 0]**2, "base_innovation"
+    reference = float(max(reference, 1e-12))
     noise = np.random.default_rng(seed).normal(size=(n, 2 * pairs, horizon, 1))
     path_indices = np.asarray(path_leads) - 1
     targets = future[:, None, path_indices, 0]
@@ -197,5 +206,5 @@ def fit_volatility_noise(base, observed, future, confirmations=None, directions=
     prefix, static = optimize(lambda p: VolatilityMemory(base, tuple(p), reference, False), warm)
     rolling, recursive = optimize(lambda p: VolatilityMemory(base, tuple(p), reference, True), warm)
     return dict(refit_constant=constant, prefix_volatility=prefix, rolling_volatility=rolling), dict(
-        reference_power=reference, initial_log_crps=initial_distance, initial_soft_brier=initial_event,
+        reference_power=reference, reference_source=reference_source, initial_log_crps=initial_distance, initial_soft_brier=initial_event,
         event_multiplier=multiplier, refit_constant=baseline, prefix_volatility=static, rolling_volatility=recursive)
