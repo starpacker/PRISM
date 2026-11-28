@@ -135,24 +135,24 @@ def evaluate(cases, reference, models, timings):
     return rows, parity
 
 
-def report(rows):
+def report(rows, *, names=("target_stream", *TRAIN_ARMS), comparisons=None):
     scores = controls.summarize(rows)
     rng = np.random.default_rng(controls.BOOTSTRAP_SEED)
     paired, profiles = {}, {}
+    if comparisons is None:
+        comparisons = [(name, other) for name in TRAIN_ARMS for other in ("target_stream", "target_history_var", "direct_hgb")]
+        comparisons.extend((name, "risk_path") for name in ("path_passage_a", "path_passage_b"))
     for track, groups in sorted(scores.items()):
         paired[track], profiles[track] = {}, {}
         for family, arms in sorted(groups.items()):
             n = arms["target_stream"]["clusters"]
             draws = rng.integers(n, size=(5000, n))
-            pairs = [(name, other) for name in TRAIN_ARMS for other in ("target_stream", "target_history_var", "direct_hgb")]
-            pairs.extend((name, "risk_path") for name in ("path_passage_a", "path_passage_b"))
             paired[track][family] = {}
-            for name, other in pairs:
+            for name, other in comparisons:
                 delta = np.asarray(arms[name]["cluster_scores"]) - arms[other]["cluster_scores"]
                 paired[track][family][f"{name}-{other}"] = dict(mean=float(delta.mean()),
                     ci95=np.quantile(delta[draws].mean(axis=1), [.025, .975]).tolist())
             grouped = defaultdict(lambda: defaultdict(list))
-            names = ("target_stream", *TRAIN_ARMS)
             for row in rows:
                 if row["track"] != track or family not in ("T04", f"T04_{row['kind']}"):
                     continue

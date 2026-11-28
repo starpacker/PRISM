@@ -82,3 +82,27 @@ def test_passage_transfer_matches_the_raw_target_correction_and_keeps_auxiliary_
     np.testing.assert_array_equal(result.transition.coef[[1, 3], 0], transition.coef[[1, 3], 0])
     np.testing.assert_allclose(result.transition.noise[0], transition.noise[0] * .75)
     np.testing.assert_array_equal(result.transition.noise[1], transition.noise[1])
+
+
+def test_rolling_volatility_updates_after_each_generated_increment():
+    from prism.v2.dynamics import TokenDynamics
+    from prism.v2.state_dependent_noise import LOG_SCALE_LIMIT
+    from prism.v2.streaming_memory import StreamingMemory
+    from prism.v2.volatility_memory import VolatilityMemory
+
+    transition = TokenDynamics(2, np.array([0.]), np.array([1.]), np.array([[0.], [.5], [0.]]), np.array([[.25]]))
+    base = StreamingMemory(transition, 3, 0.5)
+    history = np.array([[[0.], [1.], [2.]]])
+    innovations = np.ones((1, 1, 2, 1))
+    prefix = VolatilityMemory(base, (0., .4), reference_power=1., rolling=False)
+    rolling = VolatilityMemory(base, (0., .4), reference_power=1., rolling=True)
+
+    a = prefix.generate_batch(history, innovations)[0, 0, :, 0]
+    b = rolling.generate_batch(history, innovations)[0, 0, :, 0]
+
+    assert prefix.cached_scalars == rolling.cached_scalars == 3
+    assert a[0] == b[0] == 1.25
+    power = .5 * 1. + .5 * (1.25 - 2.)**2
+    expected = .5 * 1.25 + .25 * np.exp(LOG_SCALE_LIMIT * np.tanh(.4 * ((power - 1.) / (power + 1.))))
+    assert b[1] == pytest.approx(expected)
+    assert a[1] == .5 * 1.25 + .25
