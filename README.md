@@ -40,3 +40,7 @@ M3 先导 checkpoint 只在 ATLAS 300 K、0.1 ns 网格上训练。部署所支�
 ## v2 开发基准
 
 [测评与数据准入](reports/BENCHMARK_V1.md) 记录 ATLAS、mdCATH、FastFolding 的冻结开发轨道、覆盖和基线结果。[流式记忆实验](reports/MEMORY_DEVELOPMENT_V1.md) 记录固定物理映射后的长短历史和多步拟合比较。[查询投影对照](reports/QUERY_PROJECTOR_V1.md) 记录 TaskSpec 到可执行变量与原子支持的核验。各报告提供本地复算命令，输出采用新文件名。
+
+## 从新蛋白生成物理路径
+
+用 `python -m scripts.v2_forecast` 提供单构象 PDB、只含许可帧的 XTC、任务 DSL、冻结模型与预算，可直接得到带物理时钟的采样路径、具名原子、逐变量记忆长度与开销。两处预登记的新位点已用该命令重放。[可运行的示例、输入单位和输出字段](reports/NEW_PDB_FORECAST_CLI_V1.md)
