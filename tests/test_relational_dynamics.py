@@ -64,3 +64,14 @@ def test_separately_sampled_set_losses_produce_real_shared_and_relational_effect
     model, run = fit_parameters(x, kinds, y, np.ones(n))
     assert model.drift[8] > .2
     assert run["n_rows"] == n and np.isfinite(run["final_gaussian_nll"])
+
+
+def test_fold_access_rejects_held_trajectory_even_when_present_in_archive():
+    from scripts.v2_train_relational_dynamics_folds import TrainingOnly, partition
+    cases = [{"cluster": f"c{i}", "system": f"s{i}"} for i in range(30)]
+    folds = {c["cluster"]: i%5 for i,c in enumerate(cases)}
+    allowed, held = partition(cases,folds,2)
+    view = TrainingOnly({"s0":17,"s2":float("nan")},allowed)
+    assert len(allowed) == 24 and len(held) == 6 and view["s0"] == 17
+    with pytest.raises(ValueError,match="withheld"):
+        _ = view["s2"]
