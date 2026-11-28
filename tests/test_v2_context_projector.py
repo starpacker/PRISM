@@ -224,6 +224,20 @@ def test_held_seed_oracle_never_uses_the_innovation_draw_being_scored():
     np.testing.assert_array_equal(held_seed_oracle(scores, np.array([0, 1])), [0.9])
 
 
+def test_positional_task_description_resolves_index_gaps_without_changing_atom_support():
+    from scripts.v2_replay_atlas_context import positional_task_description
+
+    reference = replace(_structure(), residue_index=30 + 2 * np.arange(24))
+    task = _task(40, 56)
+    equivalent = positional_task_description(task, reference)
+    assert equivalent.hash != task.hash
+    assert equivalent.raw["observable"]["a"]["select"]["positions"] == [5]
+    assert equivalent.raw["observable"]["b"]["select"]["positions"] == [13]
+    original, aliased = project_query(task, reference), project_query(equivalent, reference)
+    assert original.operand_atom_indices == aliased.operand_atom_indices == ((5,), (13,))
+    np.testing.assert_array_equal(original.values, aliased.values)
+
+
 def test_contact_refinement_uses_matched_training_targets_for_all_candidates(monkeypatch):
     from scripts import v2_benchmark_atlas_context as trial
 

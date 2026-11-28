@@ -22,7 +22,7 @@ from prism.v2.context_projector import (
 )
 from prism.v2.dynamics import TokenDynamics
 from prism.v2.labels import label_future
-from prism.v2.operators import execute
+from prism.v2.operators import execute, parse_selector
 from prism.v2.query_projector import project_query
 from prism.v2.streaming_memory import StreamingMemory
 from prism.v2.taskspec import parse_task
@@ -40,6 +40,58 @@ def restore_model(state, ridge):
     mean, scale, coef, noise = (np.asarray(state[name], dtype=float) for name in ("mean", "scale", "coef", "noise"))
     return StreamingMemory(TokenDynamics(2, mean, scale, coef, noise, ridge),
                            state["observed_frames"], state["decay"])
+
+
+def positional_task_description(task, topology):
+    """Express the same addressed atoms through chain-relative topology positions."""
+    def convert(node):
+        if not isinstance(node, dict):
+            return node
+        converted = {key: convert(value) for key, value in node.items()}
+        if node.get("op") not in {"center", "mass_center"}:
+            return converted
+        selector = parse_selector(node)
+        chains = np.isin(topology.chain_id, selector.chains) if selector.chains else slice(None)
+        order = tuple(dict.fromkeys(zip(topology.chain_id[chains], topology.residue_index[chains], strict=True)))
+        selected = selector.mask(topology)
+        addressed = set(zip(topology.chain_id[selected], topology.residue_index[selected], strict=True))
+        positions = [i for i, key in enumerate(order) if key in addressed]
+        if not positions:
+            raise ValueError("the equivalent description has no supported positions")
+        for key in ("select", "atoms", "region"):
+            converted.pop(key, None)
+        converted["select"] = dict(chains=list(selector.chains), positions=positions,
+                                   names=list(selector.names), elements=list(selector.elements))
+        return converted
+
+    description = dict(task.raw, id=f"{task.id}_by_position", observable=convert(task.raw["observable"]))
+    return parse_task(json.dumps({"task": description}))
+
+
+def audit_descriptions(task, wrong, reference, observed, ranker, original):
+    """Check equivalent syntax and a genuinely different target on the same prefix."""
+    def support(mapping):
+        return tuple(mapping.provenance.get("target_atoms", mapping.provenance.get("atom_indices", ())))
+
+    alias = positional_task_description(task, reference)
+    mapping, values = original
+    alias_mapping, alias_values = ranker.project(alias, reference, observed, allow_stop=False, bank="typed")
+    delta = float(np.max(np.abs(values - alias_values)))
+    if (support(mapping) != support(alias_mapping)
+            or mapping.provenance.get("context_atoms") != alias_mapping.provenance.get("context_atoms")
+            or mapping.provenance.get("context_operator") != alias_mapping.provenance.get("context_operator")
+            or delta > 1e-12):
+        raise ValueError("equivalent task address changed the selected mapping or observations")
+    wrong_task = parse_task(wrong["task"])
+    swapped, _ = ranker.project(wrong_task, reference, observed, allow_stop=False, bank="typed")
+    if support(swapped) != tuple(sorted(wrong["atom_indices"])) or support(swapped) == support(mapping):
+        raise ValueError("a different physical query did not bind its own registered atoms")
+    return dict(equivalent_task_sha256=alias.hash, max_projected_value_delta=delta,
+                exact_target_atoms=support(mapping), equivalent_target_atoms=support(alias_mapping),
+                chosen_context_atoms=mapping.provenance.get("context_atoms"),
+                equivalent_context_atoms=alias_mapping.provenance.get("context_atoms"),
+                wrong_query=wrong_task.id, wrong_target_atoms=support(swapped),
+                wrong_context_atoms=swapped.provenance.get("context_atoms"))
 
 
 def select_routes(reference, observed, task, kind, ranker, fixed, *, expanded=False):
@@ -116,6 +168,11 @@ def replay_case(atlas_root, case, row, layout, config, models, ranker, fixed):
         timings[mode]["three_seed_rollout_and_readout_s"] = time.perf_counter() - started
         evidence[mode] = dict(choice=choice, state_scalars=model.cached_scalars, mapping_sha256=mapping.hash)
 
+    descriptions = None
+    if "expanded_context" in config:
+        wrong = next(q for q in case["queries"] if q["task"]["id"] == layout["swapped_query"])
+        descriptions = audit_descriptions(task, wrong, reference, obs, ranker, routes["learned_rank"])
+
     # The evaluator is the first code path that requests post-origin frames.
     truth = atlas.build_structure(replica, np.arange(origin + 1, origin + steps + 1) * stride)
     truth_values = execute(task.observable, truth)
@@ -129,8 +186,11 @@ def replay_case(atlas_root, case, row, layout, config, models, ranker, fixed):
         if delta > 1e-10:
             raise ValueError(f"restored rollout scores changed: {identity} {mode} delta={delta}")
         evidence[mode].update(scores=scores.tolist(), max_archived_delta=delta, **timings[mode])
-    return dict(identity=identity, track=row["track"], family=family, kind=desc["kind"],
-                observed_frames=width, future_frames=steps, load_prefix_s=load_s, arms=evidence)
+    result = dict(identity=identity, track=row["track"], family=family, kind=desc["kind"],
+                  observed_frames=width, future_frames=steps, load_prefix_s=load_s, arms=evidence)
+    if descriptions is not None:
+        result["description_audit"] = descriptions
+    return result
 
 
 def main():
