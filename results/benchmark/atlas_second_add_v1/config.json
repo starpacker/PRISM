@@ -1,0 +1,134 @@
+{
+  "W": 21,
+  "cap": {
+    "T02": 6,
+    "T04": 4,
+    "T11": 4
+  },
+  "code_sha256": "24d873f820ba5af1e3a3167e180cd04ca775c92efe68ce85625c30aa0a6b85c3",
+  "commit": "21c654aa4f3a4ff38ddb18d3e3ff37190f59600d",
+  "dynamic_state": "previous and current target (sin/cos for T02), two current auxiliaries, exact 6/4/4 scalar runtime states; one-step ridge using same predicted times; append one independent seeded innovation to existing common array",
+  "eligibility": "two auxiliary supports must be disjoint and original task budget must compile the three-variable MappingSpec; a model is estimated only using geometrically available pairs in R1 nonbreak target traces; unsupported slots fall back to STOP",
+  "first_step": [
+    "target_long",
+    "bend_2",
+    "contact_2",
+    "span_2"
+  ],
+  "fixed": "R1 equal clusters by family choose most beneficial pair relative to the fixed pure long target on all common origins; unavailable actions route to target_long",
+  "folds": {
+    "ATLAS:1a62_A": 0,
+    "ATLAS:1ail_A": 4,
+    "ATLAS:1b2s_E": 3,
+    "ATLAS:1bxy_A": 4,
+    "ATLAS:1by2_A": 3,
+    "ATLAS:1ctf_A": 1,
+    "ATLAS:1fk5_A": 3,
+    "ATLAS:1g2r_A": 0,
+    "ATLAS:1upt_D": 0,
+    "ATLAS:1vr8_A": 4,
+    "ATLAS:1y0n_A": 1,
+    "ATLAS:2g7o_A": 2,
+    "ATLAS:2i9x_A": 2,
+    "ATLAS:2p6v_A": 1,
+    "ATLAS:2qhq_B": 4,
+    "ATLAS:2qsk_A": 1,
+    "ATLAS:2wzo_A": 2,
+    "ATLAS:2xdg_A": 4,
+    "ATLAS:2zfz_D": 2,
+    "ATLAS:3fn2_B": 3,
+    "ATLAS:3kde_C": 4,
+    "ATLAS:3o0g_D": 2,
+    "ATLAS:3zfn_A": 3,
+    "ATLAS:3zzo_A": 2,
+    "ATLAS:4jmu_A": 0,
+    "ATLAS:4qb0_A": 1,
+    "ATLAS:5dje_B": 1,
+    "ATLAS:6cka_B": 0,
+    "ATLAS:6fub_B": 3,
+    "ATLAS:7bwf_B": 0
+  },
+  "forecast_ns": 5,
+  "greedy": "first choose target-long STOP or best singleton, then compare STOP against every feasible pair containing that accepted singleton",
+  "joint": "maximum over same full-state singletons and all available disjoint pairs, and emit zero, one or two ADDs",
+  "pairs": [
+    "bend+contact",
+    "bend+span",
+    "contact+span"
+  ],
+  "parents": {
+    "results/benchmark/atlas_joint_retention_v1/config.json": "1808ba20a6bfefa337d53c8b9d906108361165fb4c985866c1e882da1f65501d",
+    "results/benchmark/atlas_joint_retention_v1/fit.json": "032975f9e72bc4d0f4cce9a0e3971de53f94ceb48ab52d7240f7c0d054a728ce",
+    "results/benchmark/atlas_joint_retention_v1/oof.json.gz": "b42379f3f73d385a5a21fc9d1071a60d7d018fcc3f9fecfb96bce95de2a7a6c6",
+    "results/benchmark/atlas_joint_retention_v1/raw.json.gz": "e3e42b087499192fca4ed532d9c38e70ecdfdbaffbf9bea124a4b77e8c1457a6",
+    "results/benchmark/atlas_joint_retention_v1/summary.json": "d41097883a7c4989767d17d9fef94d8ba74f1135b0c4622bd8b9374bbb07b8ca"
+  },
+  "primary": "same cohort, metrics, seeds and bootstrap as parent; full denominators, per-family eligible subsets and ADD/STOP, no confirmation or retuning",
+  "replay_origins": [
+    {
+      "origin": 943,
+      "record": {
+        "cluster": "ATLAS:1a62_A",
+        "replica": 2,
+        "system": "1a62_A",
+        "track": "validation_replica"
+      }
+    },
+    {
+      "origin": 20,
+      "record": {
+        "cluster": "ATLAS:1b2s_E",
+        "replica": 2,
+        "system": "1b2s_E",
+        "track": "validation_replica"
+      }
+    },
+    {
+      "origin": 20,
+      "record": {
+        "cluster": "ATLAS:3mwz_A",
+        "replica": 1,
+        "system": "3mwz_A",
+        "track": "validation_protein"
+      }
+    },
+    {
+      "origin": 20,
+      "record": {
+        "cluster": "ATLAS:2jdd_A",
+        "replica": 1,
+        "system": "2jdd_A",
+        "track": "validation_protein"
+      }
+    },
+    {
+      "origin": 91,
+      "record": {
+        "cluster": "ATLAS:1a62_A",
+        "replica": 3,
+        "system": "1a62_A",
+        "track": "validation_replica_3"
+      }
+    },
+    {
+      "origin": 20,
+      "record": {
+        "cluster": "ATLAS:1b2s_E",
+        "replica": 3,
+        "system": "1b2s_E",
+        "track": "validation_replica_3"
+      }
+    }
+  ],
+  "same_origins": {
+    "train": 229,
+    "validation_protein": 496,
+    "validation_replica": 226,
+    "validation_replica_3": 240
+  },
+  "schema": "prism-atlas-second-add-v1",
+  "selection": "reuse frozen singleton gains; learn paired gains versus same target_1 baseline using five fold-excluded R1 utilities and identical frozen W descriptors, ridge and family scale",
+  "stride_ns": 0.1,
+  "swapped": "apply other task's joint program to recipient; if infeasible after checking actual atom support and training availability use recipient target_long STOP and record",
+  "training_oracle": "outcome-aware fixed-target, best single, best pair, best legal greedy successor, joint best-of-library on each OOF training outcome; separate from deployable policies"
+}
