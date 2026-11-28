@@ -1,0 +1,35 @@
+{
+  "arms": {
+    "backbone": {
+      "expanded": false,
+      "matched_weight": 0.0
+    },
+    "backbone_matched": {
+      "expanded": false,
+      "matched_weight": 0.5
+    },
+    "expanded": {
+      "expanded": true,
+      "matched_weight": 0.0
+    },
+    "expanded_matched": {
+      "expanded": true,
+      "matched_weight": 0.5
+    }
+  },
+  "bootstrap_samples": 5000,
+  "closure": "Keep each source's original eight candidate coordinates as additional probe context for both banks.",
+  "commit": "bd19b8c870cafb14fc48dc3371a9c5e67fc07ead",
+  "contrast": "Group by matched observable, task family, event rule, duration and torsion type. Pair adjacent distinct targets in canonical ordering, including the wraparound; fit differences of centered utilities at the same candidate index.",
+  "inherited_config_sha256": "cb6a2e68c6412516f98fc3237818d3b18b82153bd401295bee98fa0e49f01ef6",
+  "registration": "Same 120 R1, 51 development protein R1, and 30 each R2 and R3. Reused development diagnostics.",
+  "sample": "Original real task labels, 2 ns initialization, and disjoint temporal probe blocks. Fit current observable, future task, and conditional dynamics with the original three physical samples.",
+  "seed": 20261128,
+  "sources": {
+    "/liuyutian/PRISM/scripts/v2_train_sidechain_proposer.py": "2959393f381c8c941c9e409293ab8c3d519efcae0294196d5afe98449f54fe9d",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "prism/v2/sidechain_proposer.py": "4932c71807964471a7326c505f8539964a6879d1f529e9877ef7754fa335223f",
+    "results/benchmark/atlas_region_proposer_v1/config.json": "cb6a2e68c6412516f98fc3237818d3b18b82153bd401295bee98fa0e49f01ef6",
+    "scripts/v2_audit_region_task_swap.py": "e0260f1f67db8dc1a945c5b7e155e644e713142dbb4cec4c84977182c830a0b6"
+  }
+}
