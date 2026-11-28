@@ -127,7 +127,8 @@ def _validate_inputs(task, reference, observed, times_ns):
     return float(times[-1])
 
 
-def prepare_forecast(task, reference, observed, times_ns, *, policy, state_budget, selection_task=None, max_adds=2):
+def prepare_forecast(task, reference, observed, times_ns, *, policy, state_budget, selection_task=None,
+                     max_adds=2, history_policy=None):
     """Select physical variables from the supplied prefix. The true target always stays first.
 
     For a task-swap control only auxiliary definitions transfer. The true task's
@@ -160,6 +161,14 @@ def prepare_forecast(task, reference, observed, times_ns, *, policy, state_budge
             except InfeasibleMapping as exc:
                 projection = materialize(task, reference, observed, (), state_budget=state_budget)
                 trace += (dict(action="STOP", reason="infeasible_transferred_mapping", detail=str(exc)),)
+    if history_policy is not None:
+        previous = projection
+        projection = history_policy.project(task, reference, observed, previous.auxiliaries, state_budget=state_budget)
+        if projection.mapping.hash != previous.mapping.hash:
+            raise ValueError("the history policy changed the fixed executable mapping")
+        trace += tuple(projection.trace)
+        trace += (dict(action="SET_HISTORY", previous_frames=previous.retained_frames,
+                       retained_frames=projection.retained_frames),)
     mapping = projection.mapping
     histories = tuple(np.array(x, dtype=float, copy=True) for x in
                       (projection.target_history, *projection.auxiliary_histories))

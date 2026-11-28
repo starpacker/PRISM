@@ -127,3 +127,22 @@ def test_cli_reads_only_a_short_xtc_and_exports_replayable_physical_paths(tmp_pa
                   time=[5000.,5100.,5200.,5300.]).save_xtc(str(clip), force_overwrite=True)
     with pytest.raises(ValueError, match="prefix"):
         main([*args, "--out", str(tmp_path / "bad.npz")])
+
+
+def test_separate_history_policy_changes_retention_with_the_same_executable_target(tmp_path):
+    from prism.v2.deployment import prepare_forecast
+    from prism.v2.progressive_projector import materialize
+
+    class OneFrame:
+        def project(self, task, reference, observed, auxiliaries, *, state_budget):
+            return materialize(task, reference, observed, auxiliaries, state_budget=1)
+
+    static, observed = prefix(tmp_path)
+    options = dict(policy=None, state_budget=3, max_adds=0)
+    full = prepare_forecast(contact_task(), static, observed, [.1,.2,.3], **options)
+    short = prepare_forecast(contact_task(), static, observed, [.1,.2,.3], history_policy=OneFrame(), **options)
+    assert short.mapping.hash == full.mapping.hash
+    assert full.retained_frames == (3,) and short.retained_frames == (1,)
+    assert short.histories[0][0] == full.histories[0][-1]
+    assert short.state_budget == 3 and short.state_scalars == short.persistent_scalars == 1
+    assert any(row["action"] == "SET_HISTORY" for row in short.trace)

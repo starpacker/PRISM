@@ -52,6 +52,7 @@ def main(argv=None):
     parser.add_argument("--prefix", type=Path, required=True, help="only the permitted observed frames, XTC times in ps")
     parser.add_argument("--task", type=Path, required=True, help="YAML or JSON TaskSpec using PDB residue numbers or positions")
     parser.add_argument("--policy", type=Path, help="frozen progressive projector fit.json")
+    parser.add_argument("--history-policy", type=Path, help="optional frozen selector for per-variable retained frames")
     parser.add_argument("--model", type=Path, required=True, help="trained relational kernel checkpoint JSON")
     parser.add_argument("--max-adds", type=int, choices=(0, 1, 2), default=2)
     parser.add_argument("--state-budget", type=int, required=True, help="historical encoded scalar budget across variables")
@@ -74,10 +75,15 @@ def main(argv=None):
     if args.policy is not None:
         files["policy"] = args.policy
         policy = ProgressiveProjector.from_state(json.loads(args.policy.read_text())["policy"])
+    history_policy = None
+    if args.history_policy is not None:
+        from prism.v2.conditional_history import ConditionalHistoryPolicy
+        files["history_policy"] = args.history_policy
+        history_policy = ConditionalHistoryPolicy.from_state(json.loads(args.history_policy.read_text())["policy"])
     model = load_model(args.model)
     load_seconds = perf_counter() - start
     prepared = prepare_forecast(task, reference, observed, times, policy=policy, state_budget=args.state_budget,
-                                max_adds=args.max_adds)
+                                max_adds=args.max_adds, history_policy=history_policy)
     start = perf_counter()
     paths = generate_forecasts(model, [prepared], seed=args.seed, draws=args.draws)[0]
     generate_seconds = perf_counter() - start

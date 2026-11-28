@@ -43,4 +43,6 @@ M3 先导 checkpoint 只在 ATLAS 300 K、0.1 ns 网格上训练。部署所支�
 
 ## 从新蛋白生成物理路径
 
-用 `python -m scripts.v2_forecast` 提供单构象 PDB、只含许可帧的 XTC、任务 DSL、冻结模型与预算，可直接得到带物理时钟的采样路径、具名原子、逐变量记忆长度与开销。两处预登记的新位点已用该命令重放。[可运行的示例、输入单位和输出字段](reports/NEW_PDB_FORECAST_CLI_V1.md)
+用 `python -m scripts.v2_forecast` 提供单构象 PDB、只含许可帧的 XTC、任务 DSL、冻结模型与预算，可直接得到带物理时钟的采样路径、具名原子、逐变量记忆长度与开销。两处预登记的新位点已用该命令重放。[可运行的示例、输入单位和输出字段](reports/NEW_PDB_FORECAST_CLI_V1.md) · [多步模型及同窗开发结果](reports/DEPLOYED_PRISM_ATLAS_V2.md)
+
+可用 `--history-policy results/benchmark/atlas_conditional_history_v1/fit.json` 在空间变量选定后分配各自的保留帧数。输出同时记录编解码预算、实际持久标量和字节数。[两个位点的端到端重放](results/benchmark/forecast_cli_conditional_history_v1/audit.json)
