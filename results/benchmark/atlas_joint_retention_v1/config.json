@@ -1,0 +1,306 @@
+{
+  "W": 21,
+  "action_shapes": {
+    "T02": {
+      "bend_1": [
+        1,
+        3
+      ],
+      "bend_2": [
+        2,
+        3
+      ],
+      "contact_1": [
+        1,
+        3
+      ],
+      "contact_2": [
+        2,
+        3
+      ],
+      "span_1": [
+        1,
+        3
+      ],
+      "span_2": [
+        2,
+        3
+      ],
+      "target_1": [
+        1,
+        2
+      ],
+      "target_2": [
+        2,
+        2
+      ],
+      "target_long": [
+        3,
+        2
+      ]
+    },
+    "T04": {
+      "bend_1": [
+        1,
+        2
+      ],
+      "bend_2": [
+        2,
+        2
+      ],
+      "contact_1": [
+        1,
+        2
+      ],
+      "contact_2": [
+        2,
+        2
+      ],
+      "span_1": [
+        1,
+        2
+      ],
+      "span_2": [
+        2,
+        2
+      ],
+      "target_1": [
+        1,
+        1
+      ],
+      "target_2": [
+        2,
+        1
+      ],
+      "target_long": [
+        4,
+        1
+      ]
+    },
+    "T11": {
+      "bend_1": [
+        1,
+        2
+      ],
+      "bend_2": [
+        2,
+        2
+      ],
+      "contact_1": [
+        1,
+        2
+      ],
+      "contact_2": [
+        2,
+        2
+      ],
+      "span_1": [
+        1,
+        2
+      ],
+      "span_2": [
+        2,
+        2
+      ],
+      "target_1": [
+        1,
+        1
+      ],
+      "target_2": [
+        2,
+        1
+      ],
+      "target_long": [
+        4,
+        1
+      ]
+    }
+  },
+  "bootstrap_seed": 20261202,
+  "cohort": "frozen ATLAS registered same-origin T02 T04 T11; developer tracks only; unopened confirmation excluded",
+  "commit": "604e3dd8522c6550f0f700c83925631a21a7f4d4",
+  "common_origins": {
+    "train": 229,
+    "validation_protein": 496,
+    "validation_replica": 226,
+    "validation_replica_3": 240
+  },
+  "confirmatory_tuning": false,
+  "dev_draws": {
+    "T02": [
+      [
+        20261128,
+        20261129,
+        20261130
+      ],
+      1
+    ],
+    "T04": [
+      [
+        20261128,
+        20261129,
+        20261130
+      ],
+      1
+    ],
+    "T11": [
+      [
+        20261127,
+        20261128,
+        20261129
+      ],
+      2
+    ]
+  },
+  "draws_per_block": 32,
+  "fit_hop": 5,
+  "fixed": "mean normalized out-of-fold R1 loss, equal families, within-family equal clusters then windows",
+  "folds": {
+    "ATLAS:1a62_A": 0,
+    "ATLAS:1ail_A": 4,
+    "ATLAS:1b2s_E": 3,
+    "ATLAS:1bxy_A": 4,
+    "ATLAS:1by2_A": 3,
+    "ATLAS:1ctf_A": 1,
+    "ATLAS:1fk5_A": 3,
+    "ATLAS:1g2r_A": 0,
+    "ATLAS:1upt_D": 0,
+    "ATLAS:1vr8_A": 4,
+    "ATLAS:1y0n_A": 1,
+    "ATLAS:2g7o_A": 2,
+    "ATLAS:2i9x_A": 2,
+    "ATLAS:2p6v_A": 1,
+    "ATLAS:2qhq_B": 4,
+    "ATLAS:2qsk_A": 1,
+    "ATLAS:2wzo_A": 2,
+    "ATLAS:2xdg_A": 4,
+    "ATLAS:2zfz_D": 2,
+    "ATLAS:3fn2_B": 3,
+    "ATLAS:3kde_C": 4,
+    "ATLAS:3o0g_D": 2,
+    "ATLAS:3zfn_A": 3,
+    "ATLAS:3zzo_A": 2,
+    "ATLAS:4jmu_A": 0,
+    "ATLAS:4qb0_A": 1,
+    "ATLAS:5dje_B": 1,
+    "ATLAS:6cka_B": 0,
+    "ATLAS:6fub_B": 3,
+    "ATLAS:7bwf_B": 0
+  },
+  "horizon_ns": 5,
+  "joint": "maximum among all nine fitted gains; STOP gain set to zero; ties use published action order",
+  "physical_actions": [
+    "target_1",
+    "target_2",
+    "target_long",
+    "bend_1",
+    "bend_2",
+    "contact_1",
+    "contact_2",
+    "span_1",
+    "span_2"
+  ],
+  "physical_stride_ns": 0.1,
+  "policy_arms": [
+    "fixed_global",
+    "fixed_family",
+    "sequential",
+    "joint",
+    "local_short",
+    "target_long",
+    "stop",
+    "swapped_next",
+    "swapped_previous",
+    "joint_full_cap",
+    "sequential_full_cap",
+    "fixed_family_full_cap"
+  ],
+  "primary": "joint minus sequential, 9 track/family cells. For exploratory interval 5000 paired sequence-cluster draws; global superiority requires negative upper bounds on all 3 unseen task families and same direction on both replicas",
+  "replay_origins": [
+    {
+      "origin": 943,
+      "record": {
+        "cluster": "ATLAS:1a62_A",
+        "replica": 2,
+        "system": "1a62_A",
+        "track": "validation_replica"
+      }
+    },
+    {
+      "origin": 20,
+      "record": {
+        "cluster": "ATLAS:1b2s_E",
+        "replica": 2,
+        "system": "1b2s_E",
+        "track": "validation_replica"
+      }
+    },
+    {
+      "origin": 20,
+      "record": {
+        "cluster": "ATLAS:3mwz_A",
+        "replica": 1,
+        "system": "3mwz_A",
+        "track": "validation_protein"
+      }
+    },
+    {
+      "origin": 20,
+      "record": {
+        "cluster": "ATLAS:2jdd_A",
+        "replica": 1,
+        "system": "2jdd_A",
+        "track": "validation_protein"
+      }
+    },
+    {
+      "origin": 91,
+      "record": {
+        "cluster": "ATLAS:1a62_A",
+        "replica": 3,
+        "system": "1a62_A",
+        "track": "validation_replica_3"
+      }
+    },
+    {
+      "origin": 20,
+      "record": {
+        "cluster": "ATLAS:1b2s_E",
+        "replica": 3,
+        "system": "1b2s_E",
+        "track": "validation_replica_3"
+      }
+    }
+  ],
+  "schema": "prism-atlas-joint-observation-retention-v1",
+  "selector_ridge": 0.1,
+  "sequential": "choose spatial action at H=1 then best permitted H for that spatial action using identical fitted gains",
+  "source_sha256": {
+    "prism/v2/context_projector.py": "b372365c56f1e9c3ddcf6bdc30c794835bcb68d21572baf18bf0f902d87acf6f",
+    "prism/v2/dynamics.py": "397711356e94592062f481b2565300feeaf418eb62a1c52d11fd6c9dfd26d46a",
+    "prism/v2/labels.py": "c6c437af344342a21260d7aff0032f8f4bd492d8a769fc8e6564756072f3bce8",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "prism/v2/query_projector.py": "1de9f753369163425cc367443304724cf44664a63d4d95de80f206a18f3ab67a",
+    "prism/v2/taskspec.py": "b4df9c58e764dc4a742992471181e72adc303a526368821738383db131f4b6c8",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.lineage.json": "10bd9b9a2c22b7b36422d546917acf9ea1abf62e5017054879947fef27317611",
+    "results/benchmark/atlas_multitask_protocol_v1.config.json": "3619e61bb95a17df8db2894439aa079685b8abf977f6c36741a59f4c8a603f20",
+    "results/benchmark/atlas_multitask_protocol_v1.coverage.json": "8edc625198c4e8af545be5b849b1b98bae8ae032da4583d826c9b7c4d72be23b",
+    "results/benchmark/atlas_observation_retention_v1/config.json": "ffce774fd1e62786c229e9065104c72b2fb6d121a2a48ef1cc137167868577c9",
+    "scripts/v2_benchmark_atlas_context.py": "e07c5cefd689bf767c4203f12b3d00ed95883bae864cc2669ebd465225d897d2",
+    "scripts/v2_benchmark_atlas_controls.py": "4a00ae7866438d1e1d650acccdcae8d03708909bfc0dae3bde14f9c7d0255673",
+    "scripts/v2_benchmark_atlas_joint_retention.py": "4ca4021ed98d2d2bf62d290b2ac130c66a5d0bcee4a435961fede581b04725fe",
+    "scripts/v2_benchmark_atlas_multitask.py": "83bcb300a9e17e64724ae0bbfda41dae5cb528f2c03b1b9d49c50935d9ba7af0",
+    "scripts/v2_benchmark_atlas_space_time.py": "8ff5dc562bcd99574acabb5fa3bc4e61ab463734d0a1552552761e7dad437e53"
+  },
+  "spatial_programs": "static shared bank, first registered bend, first soft contact, first/last CA-group span",
+  "state_cap": {
+    "T02": 6,
+    "T04": 4,
+    "T11": 4
+  },
+  "swapping": "apply the other family's chosen action from the same origin, resolving target_long within recipient cap",
+  "train": "per model group phi/psi/distance/gyration, channel and H AR(H) established TokenDynamics one-step ridge; only R1 non-break distinct target trajectories with aligned common target times starting at frame 4",
+  "train_draws": "each registered seed and original 128 draws",
+  "transition_ridge": 0.0001,
+  "utility": "five frozen leave-cluster-fold-out R1 fits, score all 9 legal actions with paired noise, train one weighted ridge for each action's gain over target_1; scale by weighted family average loss of target_1. Features are prior prefix_gate descriptors of target and three fixed physical programs."
+}
