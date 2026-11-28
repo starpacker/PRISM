@@ -1,0 +1,132 @@
+{
+  "code_commit": "44b195d803ff3285ee62059d2f4767da982a0863",
+  "code_sha256": {
+    "prism/v2/context_projector.py": "5298bb7e98faccff98f95429ca1eb3aa4efaaf25083a4b7f062bf32e5ceb1dfd",
+    "prism/v2/dynamics.py": "397711356e94592062f481b2565300feeaf418eb62a1c52d11fd6c9dfd26d46a",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "prism/v2/streaming_memory.py": "953e28596449b88440ecd5f086bf0cd4dd92be0c11b1751e6fbab759b545be09",
+    "scripts/v2_benchmark_atlas_context.py": "e07c5cefd689bf767c4203f12b3d00ed95883bae864cc2669ebd465225d897d2",
+    "scripts/v2_benchmark_atlas_multitask.py": "83bcb300a9e17e64724ae0bbfda41dae5cb528f2c03b1b9d49c50935d9ba7af0",
+    "scripts/v2_benchmark_atlas_space_time.py": "8ff5dc562bcd99574acabb5fa3bc4e61ab463734d0a1552552761e7dad437e53"
+  },
+  "diagnostics": "same seeds and common random innovation coordinates; exclusive route additionally timed and scored",
+  "metrics": {
+    "T02": "circular energy",
+    "T04": "confirmed event Brier",
+    "T11": {
+      "lead_count": 49,
+      "name": "onset_brier",
+      "semantics": "mean time-dependent Brier score for cumulative event probability on leads 1 through 49 (last identifiable onset); aggregate seeds/windows within protein then equal-weight proteins separately by track"
+    }
+  },
+  "parent": {
+    "results/benchmark/atlas_multitask_physical_torsion_v2.audit.json": "1b73f842232b594a53d522ab0dad79f43902d300dd4a7dc107270af18a281432",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.config.json": "eae48d9f240699665fb48be9ace5a72550f586d22ecf00c76445f780bbc6ff96",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.fit.json": "1f0847e23ca12aef43a93ded5f0e33b5f3dcb93eb88ba73ddb882a6ca60347d5",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.lineage.json": "10bd9b9a2c22b7b36422d546917acf9ea1abf62e5017054879947fef27317611",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.raw.json.gz": "78a82fb9dd8b94735451c4b084876fb9c4ab65591884d44e33cefc635a9d740b",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.summary.json": "c8d1390dbd999ab03c65cd888fc3123da9f09ab41bdb09623b452a7aea8338d3"
+  },
+  "physical_grid": {
+    "forecast_ns": 5,
+    "history_ns": 2,
+    "stride_ns": 0.1
+  },
+  "prefix_gate": "task operator, direction, target increment/drift, EMA disagreement, event margin, span drift, span variation and target-span correlation; no IDs or future values",
+  "sampling": {
+    "development": {
+      "T02": {
+        "paths": 32,
+        "seeds": [
+          20261128,
+          20261129,
+          20261130
+        ]
+      },
+      "T04": {
+        "paths": 32,
+        "seeds": [
+          20261128,
+          20261129,
+          20261130
+        ]
+      },
+      "T11": {
+        "paths": 64,
+        "seeds": [
+          20261127,
+          20261128,
+          20261129
+        ]
+      }
+    },
+    "train_paths": 128
+  },
+  "schema": "prism-atlas-space-time-equal-state-v1",
+  "source_folds": {
+    "ATLAS:1a62_A": 0,
+    "ATLAS:1ail_A": 4,
+    "ATLAS:1b2s_E": 3,
+    "ATLAS:1bxy_A": 4,
+    "ATLAS:1by2_A": 3,
+    "ATLAS:1ctf_A": 1,
+    "ATLAS:1fk5_A": 3,
+    "ATLAS:1g2r_A": 0,
+    "ATLAS:1upt_D": 0,
+    "ATLAS:1vr8_A": 4,
+    "ATLAS:1y0n_A": 1,
+    "ATLAS:2g7o_A": 2,
+    "ATLAS:2i9x_A": 2,
+    "ATLAS:2p6v_A": 1,
+    "ATLAS:2qhq_B": 4,
+    "ATLAS:2qsk_A": 1,
+    "ATLAS:2wzo_A": 2,
+    "ATLAS:2xdg_A": 4,
+    "ATLAS:2zfz_D": 2,
+    "ATLAS:3fn2_B": 3,
+    "ATLAS:3kde_C": 4,
+    "ATLAS:3o0g_D": 2,
+    "ATLAS:3zfn_A": 3,
+    "ATLAS:3zzo_A": 2,
+    "ATLAS:4jmu_A": 0,
+    "ATLAS:4qb0_A": 1,
+    "ATLAS:5dje_B": 1,
+    "ATLAS:6cka_B": 0,
+    "ATLAS:6fub_B": 3,
+    "ATLAS:7bwf_B": 0
+  },
+  "space": "target and static first/last group C-alpha span; current plus 1 ns EMA",
+  "temporal": {
+    "half_lives_ns": {
+      "T02": [
+        0.25,
+        1.0
+      ],
+      "T04": [
+        0.25,
+        0.5,
+        1.0
+      ],
+      "T11": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    "persistent_scalars": {
+      "T02": 6,
+      "T04": 4,
+      "T11": 4
+    }
+  },
+  "training": {
+    "gate_ridge": 0.1,
+    "hop": 5,
+    "objective": "training R1 one-step ridge, identical target windows",
+    "positive_gain_routes_to": "extra temporal memory",
+    "ridge": 0.0001,
+    "tie": "fixed span",
+    "weights": "equal families, clusters within family, and windows within cluster"
+  },
+  "workers": 4
+}

@@ -1,0 +1,673 @@
+{
+  "config_sha256": "46f1a330bc363dc35d373efd45083b9fbd2142d781b4d066ecff28c725fa64e1",
+  "failures": [],
+  "fit_sha256": "f7bd9a5c49b9654fc40c2c2efc1e2b362f03b97962c4b0c037c38d0934703d82",
+  "results": [
+    {
+      "case": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica"
+      ],
+      "legal_prefix_frames": 21,
+      "origin": 943,
+      "results": [
+        {
+          "choose_memory": true,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T02",
+          "query": "T02_phi_44",
+          "seeded": {
+            "family_gate": [
+              0.16785056871008763,
+              0.1641840984893705,
+              0.18082190085271674
+            ],
+            "fixed_memory": [
+              0.16785056871008763,
+              0.1641840984893705,
+              0.18082190085271674
+            ],
+            "fixed_space": [
+              0.1719116964258947,
+              0.1663709359987438,
+              0.16332916427440722
+            ],
+            "prefix_gate": [
+              0.16785056871008763,
+              0.1641840984893705,
+              0.18082190085271674
+            ]
+          }
+        },
+        {
+          "choose_memory": true,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T04",
+          "query": "T04_formation_0_37",
+          "seeded": {
+            "family_gate": [
+              0.2197265625,
+              0.140625,
+              0.2197265625
+            ],
+            "fixed_memory": [
+              0.2197265625,
+              0.140625,
+              0.2197265625
+            ],
+            "fixed_space": [
+              0.19140625,
+              0.25,
+              0.19140625
+            ],
+            "prefix_gate": [
+              0.2197265625,
+              0.140625,
+              0.2197265625
+            ]
+          }
+        },
+        {
+          "choose_memory": false,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T11",
+          "query": "atlas-t11-expanded-dev/0",
+          "seeded": {
+            "family_gate": [
+              0.06330217633928571,
+              0.061025191326530615,
+              0.03997927295918367
+            ],
+            "fixed_memory": [
+              0.06154834980867347,
+              0.03975506218112245,
+              0.08153798628826531
+            ],
+            "fixed_space": [
+              0.06330217633928571,
+              0.061025191326530615,
+              0.03997927295918367
+            ],
+            "prefix_gate": [
+              0.06330217633928571,
+              0.061025191326530615,
+              0.03997927295918367
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "case": [
+        "1b2s_E",
+        "ATLAS:1b2s_E",
+        2,
+        "validation_replica"
+      ],
+      "legal_prefix_frames": 21,
+      "origin": 20,
+      "results": [
+        {
+          "choose_memory": true,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T02",
+          "query": "T02_phi_30",
+          "seeded": {
+            "family_gate": [
+              0.14986496075433695,
+              0.14546792314045337,
+              0.15648318881480416
+            ],
+            "fixed_memory": [
+              0.14986496075433695,
+              0.14546792314045337,
+              0.15648318881480416
+            ],
+            "fixed_space": [
+              0.1445483825380987,
+              0.1494923846183706,
+              0.1502627520280773
+            ],
+            "prefix_gate": [
+              0.14986496075433695,
+              0.14546792314045337,
+              0.15648318881480416
+            ]
+          }
+        },
+        {
+          "choose_memory": true,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T04",
+          "query": "T04_formation_17_34",
+          "seeded": {
+            "family_gate": [
+              0.0478515625,
+              0.0625,
+              0.0791015625
+            ],
+            "fixed_memory": [
+              0.0478515625,
+              0.0625,
+              0.0791015625
+            ],
+            "fixed_space": [
+              0.2197265625,
+              0.47265625,
+              0.4306640625
+            ],
+            "prefix_gate": [
+              0.0478515625,
+              0.0625,
+              0.0791015625
+            ]
+          }
+        },
+        {
+          "choose_memory": true,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T11",
+          "query": "atlas-t11-expanded-dev/0",
+          "seeded": {
+            "family_gate": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fixed_memory": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fixed_space": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "prefix_gate": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "case": [
+        "3mwz_A",
+        "ATLAS:3mwz_A",
+        1,
+        "validation_protein"
+      ],
+      "legal_prefix_frames": 21,
+      "origin": 20,
+      "results": [
+        {
+          "choose_memory": false,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T02",
+          "query": "T02_phi_77",
+          "seeded": {
+            "family_gate": [
+              0.1369428673949246,
+              0.13857442986937224,
+              0.14691482759125454
+            ],
+            "fixed_memory": [
+              0.1369428673949246,
+              0.13857442986937224,
+              0.14691482759125454
+            ],
+            "fixed_space": [
+              0.12587104403519433,
+              0.12797779754392133,
+              0.13737113257878258
+            ],
+            "prefix_gate": [
+              0.12587104403519433,
+              0.12797779754392133,
+              0.13737113257878258
+            ]
+          }
+        },
+        {
+          "choose_memory": true,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T04",
+          "query": "T04_formation_93_112",
+          "seeded": {
+            "family_gate": [
+              0.5625,
+              0.5166015625,
+              0.5625
+            ],
+            "fixed_memory": [
+              0.5625,
+              0.5166015625,
+              0.5625
+            ],
+            "fixed_space": [
+              0.765625,
+              0.5625,
+              0.765625
+            ],
+            "prefix_gate": [
+              0.5625,
+              0.5166015625,
+              0.5625
+            ]
+          }
+        },
+        {
+          "choose_memory": true,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T11",
+          "query": "atlas-t11-expanded-dev/0",
+          "seeded": {
+            "family_gate": [
+              0.0,
+              0.0,
+              9.964923469387754e-06
+            ],
+            "fixed_memory": [
+              7.971938775510203e-05,
+              5.480707908163265e-05,
+              6.477200255102041e-05
+            ],
+            "fixed_space": [
+              0.0,
+              0.0,
+              9.964923469387754e-06
+            ],
+            "prefix_gate": [
+              7.971938775510203e-05,
+              5.480707908163265e-05,
+              6.477200255102041e-05
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "case": [
+        "2jdd_A",
+        "ATLAS:2jdd_A",
+        1,
+        "validation_protein"
+      ],
+      "legal_prefix_frames": 21,
+      "origin": 20,
+      "results": [
+        {
+          "choose_memory": false,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T02",
+          "query": "T02_psi_96",
+          "seeded": {
+            "family_gate": [
+              0.07592777534193412,
+              0.07802122959321149,
+              0.08120687090734033
+            ],
+            "fixed_memory": [
+              0.07592777534193412,
+              0.07802122959321149,
+              0.08120687090734033
+            ],
+            "fixed_space": [
+              0.07306923471966463,
+              0.07416177568385962,
+              0.07468140558492968
+            ],
+            "prefix_gate": [
+              0.07306923471966463,
+              0.07416177568385962,
+              0.07468140558492968
+            ]
+          }
+        },
+        {
+          "choose_memory": true,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T04",
+          "query": "T04_formation_57_100",
+          "seeded": {
+            "family_gate": [
+              0.5166015625,
+              0.47265625,
+              0.2822265625
+            ],
+            "fixed_memory": [
+              0.5166015625,
+              0.47265625,
+              0.2822265625
+            ],
+            "fixed_space": [
+              0.25,
+              0.19140625,
+              0.390625
+            ],
+            "prefix_gate": [
+              0.5166015625,
+              0.47265625,
+              0.2822265625
+            ]
+          }
+        },
+        {
+          "choose_memory": false,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T11",
+          "query": "atlas-t11-expanded-dev/0",
+          "seeded": {
+            "family_gate": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fixed_memory": [
+              4.48421556122449e-05,
+              0.0,
+              0.0
+            ],
+            "fixed_space": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "prefix_gate": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "case": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        3,
+        "validation_replica_3"
+      ],
+      "legal_prefix_frames": 21,
+      "origin": 91,
+      "results": [
+        {
+          "choose_memory": false,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T02",
+          "query": "T02_phi_44",
+          "seeded": {
+            "family_gate": [
+              0.18595799898013574,
+              0.19829127117116588,
+              0.19099492927614645
+            ],
+            "fixed_memory": [
+              0.18595799898013574,
+              0.19829127117116588,
+              0.19099492927614645
+            ],
+            "fixed_space": [
+              0.20068591734787913,
+              0.2071322614835848,
+              0.20613920245478795
+            ],
+            "prefix_gate": [
+              0.20068591734787913,
+              0.2071322614835848,
+              0.20613920245478795
+            ]
+          }
+        },
+        {
+          "choose_memory": true,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T04",
+          "query": "T04_formation_75_108",
+          "seeded": {
+            "family_gate": [
+              0.09765625,
+              0.25,
+              0.0791015625
+            ],
+            "fixed_memory": [
+              0.09765625,
+              0.25,
+              0.0791015625
+            ],
+            "fixed_space": [
+              0.09765625,
+              0.0625,
+              0.09765625
+            ],
+            "prefix_gate": [
+              0.09765625,
+              0.25,
+              0.0791015625
+            ]
+          }
+        },
+        {
+          "choose_memory": false,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T11",
+          "query": "atlas-t11-expanded-dev/0",
+          "seeded": {
+            "family_gate": [
+              0.006781130420918368,
+              0.007428850446428571,
+              0.003288424744897959
+            ],
+            "fixed_memory": [
+              0.01697524713010204,
+              0.016058474170918366,
+              0.014145208864795918
+            ],
+            "fixed_space": [
+              0.006781130420918368,
+              0.007428850446428571,
+              0.003288424744897959
+            ],
+            "prefix_gate": [
+              0.006781130420918368,
+              0.007428850446428571,
+              0.003288424744897959
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "case": [
+        "1b2s_E",
+        "ATLAS:1b2s_E",
+        3,
+        "validation_replica_3"
+      ],
+      "legal_prefix_frames": 21,
+      "origin": 20,
+      "results": [
+        {
+          "choose_memory": false,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T02",
+          "query": "T02_phi_30",
+          "seeded": {
+            "family_gate": [
+              0.12465985724953793,
+              0.1266480300610766,
+              0.1300864569913616
+            ],
+            "fixed_memory": [
+              0.12465985724953793,
+              0.1266480300610766,
+              0.1300864569913616
+            ],
+            "fixed_space": [
+              0.12034613683663761,
+              0.12955713518625847,
+              0.1336627377540256
+            ],
+            "prefix_gate": [
+              0.12034613683663761,
+              0.12955713518625847,
+              0.1336627377540256
+            ]
+          }
+        },
+        {
+          "choose_memory": true,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T04",
+          "query": "T04_formation_0_25",
+          "seeded": {
+            "family_gate": [
+              0.0009765625,
+              0.0087890625,
+              0.0
+            ],
+            "fixed_memory": [
+              0.0009765625,
+              0.0087890625,
+              0.0
+            ],
+            "fixed_space": [
+              0.140625,
+              0.19140625,
+              0.2197265625
+            ],
+            "prefix_gate": [
+              0.0009765625,
+              0.0087890625,
+              0.0
+            ]
+          }
+        },
+        {
+          "choose_memory": true,
+          "delta": {
+            "family_gate": 0.0,
+            "fixed_memory": 0.0,
+            "fixed_space": 0.0,
+            "prefix_gate": 0.0
+          },
+          "family": "T11",
+          "query": "atlas-t11-expanded-dev/0",
+          "seeded": {
+            "family_gate": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fixed_memory": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fixed_space": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "prefix_gate": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
