@@ -8,6 +8,8 @@
 
 **跨来源与确认。** 冻结的 ATLAS 模型在 FastFolding 三个蛋白上的距离 CRPS 为 0.11225 nm，强波动基线为 0.11351 nm。mdCATH 320 K 的 T01/T11 同观察三帧下，均未建立对短历史强对照的优势。ATLAS 新登记的 128 个来源成分与 mdCATH 预留的 120 个簇分别封存；ATLAS 目前只有静态任务与样本身份，确认轨迹尚未打开。强基线、带版本的部署模型及统计规则锁定后再计最终分数。[FastFolding 迁移](reports/FASTFOLDING_NEURAL_DISTANCE_V1.md) · [mdCATH 迁移](reports/MDCATH_NEURAL_PHYSICAL_TRANSFER_V1.md) · [ATLAS 确认名册](reports/ATLAS_CONFIRMATION_ROSTER_V1.md)
 
+单帧外部对照已覆盖两组各两个独立开发蛋白，默认长度 MDGen 的三项连续量宏平均均优于单帧 PRISM。另一个 643 残基蛋白的未修改实现因本机特征分解上限失败；分批特征分解的单列兼容组已完成 14 个起点、28 条全链路径与 42 个配对任务窗。该蛋白上 MDGen 的扭转、局部重原子距离及回转半径分数均优于单帧 PRISM；局部距离仍以持久性更好。[对照条件、失败分母与实测成本](reports/ATLAS_NATIVE_MDGEN_COMPARISON_V2.md) · [兼容组独立配对](results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/readout_all/summary.json)
+
 M0–M3 第一阶段先导及证据核验完成。早期阶段判定和实验背景见 [综合研究报告](reports/M0_M3_SYNTHESIS.md)。
 
 **2026-11-28 更新。** ATLAS 的旧 T02 算子混用了单位归一化，已从原坐标重算 141 条轨迹、564,564 个主链扭转角，恢复了正确的弧度尺度。旧 T02 值及由此共训的排序器退出论文比较。修正后用 30 个 R1 簇重训五折选择器，T04 滚动推进相对 21 帧 VAR 在三个开发轨的点估计均有改善，未见轨和 R3 的配对区间低于零。18 组正确与错配描述比较的逐项区间均跨零。mdCATH 新增 128 个未见开发簇，三个温度均达到原定事件覆盖门槛，固定目标的两标量多步推进在三档温度都改善三帧 VAR。确认集保持封存。[物理角核验](reports/ATLAS_T02_PHYSICAL_V2.md) · [三任务重训](reports/ATLAS_PHYSICAL_TORSION_PROJECTOR_V2.md) · [mdCATH 新队列](reports/MDCATH_T07_UNSEEN_EXPANSION_V1.md)
