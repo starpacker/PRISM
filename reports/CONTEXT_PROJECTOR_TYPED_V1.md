@@ -40,3 +40,31 @@ T04 未见蛋白的事后分数从复用评分种子的 0.17823 变为留种子�
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m scripts.v2_benchmark_atlas_context --expanded-context --out results/benchmark/projector_atlas_typed_v1_repeat
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m scripts.v2_replay_atlas_context --artifact results/benchmark/projector_atlas_typed_v1 --out results/benchmark/projector_atlas_typed_v1_replay_repeat.json
 ```
+
+## 分算子推进
+
+固定候选库、目标量推进器、时间网格、状态宽度、交叉拟合折和随机流。距离、角度、软接触各拟合一套辅助推进参数，推理按候选的静态算子选参数。每条运行路径的状态大小仍相同，各目标类型的辅助参数表由一套增为三套。固定模板和学习排序都重新用训练交叉拟合得分估计，主对比的所有策略共用这张参数表。T04 四个全量多步拟合及五折中的对应拟合均成功。[分算子配置](../results/benchmark/projector_atlas_typed_operator_v2.config.json) · [拟合参数](../results/benchmark/projector_atlas_typed_operator_v2.fit.json)
+
+| 轨道 | 固定新算子模板 | 等宽固定距离 | 学习排序 | 错配任务 | 留种子事后最优 | 21 帧 VAR | 直接 HGB |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| T02 未见蛋白 | 0.11098 | 0.11146 | 0.11120 | 0.11116 | 0.11064 | 0.11050 | — |
+| T02 独立 R2 | 0.11764 | 0.11798 | 0.11784 | 0.11781 | 0.11711 | 0.11685 | — |
+| T04 未见蛋白 | 0.17873 | 0.18090 | 0.18030 | 0.18011 | 0.17939 | 0.17965 | 0.17155 |
+| T04 独立 R2 | 0.17942 | 0.17952 | 0.17888 | 0.17901 | 0.17875 | 0.17566 | 0.16699 |
+
+含新算子的固定模板相对等宽固定距离在未见蛋白上有改善，T02 的配对差为 **−0.000471 [−0.000724, −0.000231]**，T04 为 **−0.002175 [−0.003954, −0.000357]**。独立 R2 的两条区间均跨零。保持分算子研究在训练中选出的同一个固定映射，用两种推进器重算，T02 未见蛋白的分算子减共用推进差为 **−0.000423 [−0.000646, −0.000215]**，T04 的区间跨零。这个对照逐窗保留同名候选和种子，再按序列簇重采样。
+
+学习排序相对错配任务的四条配对区间仍均跨零。在未见开发组，学习排序的 T02 与 T04 点估计分别比固定新算子模板高 0.00022 和 0.00157。T04 用相同种子挑选并评分时，含新算子的事后 Brier 为 0.16394 和 0.16367。将用于评分的种子留出后，分别为 **0.17939 和 0.17875**，均高于对应直接 HGB 的点估计。T02 的留种子事后点估计仍高于 VAR。T04 两个固定模板选不同候选时，三个独立种子中的分差在未见蛋白 1,037/2,217 个窗、独立 R2 598/1,266 个窗同时出现正值和负值。[分算子统计](../results/benchmark/projector_atlas_typed_operator_v2.summary.json) · [逐窗归档](../results/benchmark/projector_atlas_typed_operator_v2.raw.json.gz)
+
+## 事件覆盖核对与下一轮
+
+早期 Projector 归档的汇总事件计数缺少标签字段。冻结风险窗中，T04 未见蛋白有 999 个阳性窗口，其中形成 548 个、断裂 451 个。独立 R2 有 702 个阳性窗口，其中形成 432 个、断裂 270 个。窗口可以重叠，计数仍使用原任务注册。更新版逐窗写入实际评分使用的首达 lead，并与同窗冻结对照逐一匹配。批量生成只接收截取后的目标历史、辅助历史和所需静态字段。[冻结同窗对照](../results/benchmark/atlas_controls_t02_t04_v1_raw.json)
+
+收紧批量接口和补录事件后，全量新跑的模型参数、候选选择和逐种子评分都与分算子初跑一致。此次全量耗时 **211.28 s**，五折推进器拟合 **32.74 s**、全量拟合 **8.55 s**、收益排序拟合 **0.060 s**。独立部署重放再核对 16 个前缀的 288 个分数，最大差 **5.55×10⁻¹⁶**，零失败。等价地址的变量值差为零。固定模板和学习排序的单查询投影中位数为 **4.03、5.43 ms**，三种子生成和读出分别为 **3.46、3.38 ms**。[重放配置](../results/benchmark/projector_atlas_typed_operator_v2.replay.config.json) · [重放结果](../results/benchmark/projector_atlas_typed_operator_v2.replay.json)
+
+下一轮保留当前固定模板与强历史基线。在训练折内把候选收益估计从每颗种子 32 条路径提高到 128 条做首轮验证，报告留种子的收益符号一致性、候选排序、与固定模板的分差及增量计算时间，再决定排序器的投入。原登记主评分继续使用冻结的采样、风险窗和时距。
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m scripts.v2_benchmark_atlas_context --operator-conditioned-dynamics --out results/benchmark/projector_atlas_typed_operator_v2_repeat
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m scripts.v2_replay_atlas_context --artifact results/benchmark/projector_atlas_typed_operator_v2 --out results/benchmark/projector_atlas_typed_operator_v2_replay_repeat.json
+```
