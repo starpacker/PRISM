@@ -1,0 +1,5343 @@
+{
+  "analysis": "Retrospective training-only check on the sealed free paths. For each query, choose an action on its first seven outcome windows and score the disjoint last seven. This consumes same-trajectory labels. The best_late arms are optimistic endpoints selected using outcomes being scored.",
+  "attempted": 240,
+  "clusters": 120,
+  "difference_vs_memory3": {
+    "best_late_any": {
+      "ci95": [
+        -0.009646654546637828,
+        -0.006634711666508075
+      ],
+      "delta": -0.008046367255905724
+    },
+    "best_late_space": {
+      "ci95": [
+        -0.008333852939804296,
+        -0.005275916235330491
+      ],
+      "delta": -0.006712783358209447
+    },
+    "early_any": {
+      "ci95": [
+        -0.0029431657756389994,
+        0.0012093932600047343
+      ],
+      "delta": -0.000957111321386869
+    },
+    "early_space": {
+      "ci95": [
+        -0.002564245793010149,
+        0.001849279374569789
+      ],
+      "delta": -0.0003993651396426483
+    },
+    "space": {
+      "ci95": [
+        -0.001294097768559078,
+        0.002088070927735453
+      ],
+      "delta": 0.00031984303800787625
+    },
+    "time": {
+      "ci95": [
+        -0.0023022015309336593,
+        -0.0009289094093462665
+      ],
+      "delta": -0.0016046485764906573
+    }
+  },
+  "finite": 240,
+  "predictions": "317dab4c4a4f303f63dd6397b251a7f27d78b568ec908be70f410778686ae71e",
+  "rows": [
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:2xdg_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.13568196656078993,
+        "best_late_space": 0.13673685939409785,
+        "early_any": 0.15222902675114064,
+        "early_space": 0.15222902675114064,
+        "memory3": 0.13568196656078993,
+        "space": 0.13673685939409785,
+        "time": 0.13636638578178703
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:2xdg_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.23542301018961806,
+        "best_late_space": 0.23542301018961806,
+        "early_any": 0.29442880666380206,
+        "early_space": 0.29442880666380206,
+        "memory3": 0.2703529735827004,
+        "space": 0.26734641530561315,
+        "time": 0.27008048058674833
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3zfn_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2746194068178715,
+        "best_late_space": 0.2746194068178715,
+        "early_any": 0.27467237190943944,
+        "early_space": 0.27467237190943944,
+        "memory3": 0.280726901153359,
+        "space": 0.2806823884526392,
+        "time": 0.28035369326816695
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3zfn_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.30952322975037644,
+        "best_late_space": 0.30952322975037644,
+        "early_any": 0.30952322975037644,
+        "early_space": 0.30952322975037644,
+        "memory3": 0.3135499451837309,
+        "space": 0.31493826459983504,
+        "time": 0.3141300175087674
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1g2r_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.29329383592636893,
+        "best_late_space": 0.29329383592636893,
+        "early_any": 0.29856782356635,
+        "early_space": 0.29856782356635,
+        "memory3": 0.29783535218732277,
+        "space": 0.298274445438046,
+        "time": 0.2977249064860024
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "native_soft",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:1g2r_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.12698063081025332,
+        "best_late_space": 0.1273989991481565,
+        "early_any": 0.1273989991481565,
+        "early_space": 0.1273989991481565,
+        "memory3": 0.12738277545247925,
+        "space": 0.1273989991481565,
+        "time": 0.12698063081025332
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2zfz_D",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.15353071355254824,
+        "best_late_space": 0.15353071355254824,
+        "early_any": 0.15353071355254824,
+        "early_space": 0.15353071355254824,
+        "memory3": 0.16887625309787638,
+        "space": 0.1688322378811292,
+        "time": 0.17001410899039407
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "memory3",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:2zfz_D",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.14722261332286377,
+        "best_late_space": 0.14865768654924613,
+        "early_any": 0.14722261332286377,
+        "early_space": 0.14865768654924613,
+        "memory3": 0.14722261332286377,
+        "space": 0.14865768654924613,
+        "time": 0.14748476372632288
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3fn2_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1787374371038386,
+        "best_late_space": 0.1787374371038386,
+        "early_any": 0.1931040712863222,
+        "early_space": 0.1931040712863222,
+        "memory3": 0.1896921917475942,
+        "space": 0.18766344673126845,
+        "time": 0.1873726530990479
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3fn2_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1959172630567533,
+        "best_late_space": 0.1959172630567533,
+        "early_any": 0.197887086812645,
+        "early_space": 0.197887086812645,
+        "memory3": 0.20991189042807604,
+        "space": 0.20994800800267543,
+        "time": 0.20965035200118076
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3g28_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1962484252941217,
+        "best_late_space": 0.1962484252941217,
+        "early_any": 0.1962484252941217,
+        "early_space": 0.1962484252941217,
+        "memory3": 0.2183848624758393,
+        "space": 0.21929535532530844,
+        "time": 0.21770570574293824
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3g28_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.09921507986473099,
+        "best_late_space": 0.09921507986473099,
+        "early_any": 0.09921507986473099,
+        "early_space": 0.09921507986473099,
+        "memory3": 0.1072842685773067,
+        "space": 0.10933011651478476,
+        "time": 0.10624325688884946
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_soft",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:2bw3_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2082466771886258,
+        "best_late_space": 0.2082466771886258,
+        "early_any": 0.22803941009596482,
+        "early_space": 0.22803941009596482,
+        "memory3": 0.22781202285844382,
+        "space": 0.22803941009596482,
+        "time": 0.22782458096468403
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:2bw3_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.27738838292690443,
+        "best_late_space": 0.2789352924473891,
+        "early_any": 0.34338951924816624,
+        "early_space": 0.34338951924816624,
+        "memory3": 0.27738838292690443,
+        "space": 0.2789352924473891,
+        "time": 0.27833276047808314
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2ad6_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.26560390998308797,
+        "best_late_space": 0.26560390998308797,
+        "early_any": 0.26560390998308797,
+        "early_space": 0.26560390998308797,
+        "memory3": 0.37076102945978323,
+        "space": 0.36890498617330875,
+        "time": 0.3740280916342226
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "memory3",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:2ad6_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.37925506134196146,
+        "best_late_space": 0.38588525359655096,
+        "early_any": 0.37925506134196146,
+        "early_space": 0.38588525359655096,
+        "memory3": 0.37925506134196146,
+        "space": 0.38588525359655096,
+        "time": 0.38422120480911787
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_soft",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:5cyz_C",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.20325355860438013,
+        "best_late_space": 0.20325355860438013,
+        "early_any": 0.20348114607292536,
+        "early_space": 0.20325355860438013,
+        "memory3": 0.20443341141490637,
+        "space": 0.20325355860438013,
+        "time": 0.20348114607292536
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:5cyz_C",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.35693835787077144,
+        "best_late_space": 0.35693835787077144,
+        "early_any": 0.3631874536692546,
+        "early_space": 0.3633707924695646,
+        "memory3": 0.36364191004022955,
+        "space": 0.3633707924695646,
+        "time": 0.3631874536692546
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "memory3",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:3po8_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2719556940568997,
+        "best_late_space": 0.2719556940568997,
+        "early_any": 0.2865881936962148,
+        "early_space": 0.2847531310734211,
+        "memory3": 0.2865881936962148,
+        "space": 0.2847531310734211,
+        "time": 0.288583145515229
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3po8_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.3221098546138277,
+        "best_late_space": 0.3221098546138277,
+        "early_any": 0.33412269775357917,
+        "early_space": 0.33412269775357917,
+        "memory3": 0.32424717663931,
+        "space": 0.32224553613172624,
+        "time": 0.3249983492155255
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3ga3_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.26722154490141237,
+        "best_late_space": 0.26722154490141237,
+        "early_any": 0.2728902021845799,
+        "early_space": 0.2728902021845799,
+        "memory3": 0.2772357247204679,
+        "space": 0.27760585920196884,
+        "time": 0.2767295865103201
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3ga3_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2820867552314113,
+        "best_late_space": 0.2820867552314113,
+        "early_any": 0.28376205295255374,
+        "early_space": 0.28376205295255374,
+        "memory3": 0.2858853782422168,
+        "space": 0.2855582302643639,
+        "time": 0.28543462255525986
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1pcf_C",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2048728607766397,
+        "best_late_space": 0.2048728607766397,
+        "early_any": 0.21818763147648124,
+        "early_space": 0.21818763147648124,
+        "memory3": 0.22212235031698904,
+        "space": 0.2236109498229991,
+        "time": 0.2216032165514389
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:1pcf_C",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1587634571982006,
+        "best_late_space": 0.1587634571982006,
+        "early_any": 0.16536943237791965,
+        "early_space": 0.1663491547831898,
+        "memory3": 0.16540336981828813,
+        "space": 0.1663491547831898,
+        "time": 0.16536943237791965
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:5v0m_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.265268721872641,
+        "best_late_space": 0.265268721872641,
+        "early_any": 0.265268721872641,
+        "early_space": 0.265268721872641,
+        "memory3": 0.27346080109919696,
+        "space": 0.27341899515522894,
+        "time": 0.2717141433773542
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:5v0m_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.25693713282806013,
+        "best_late_space": 0.25693713282806013,
+        "early_any": 0.26943870630559413,
+        "early_space": 0.26943870630559413,
+        "memory3": 0.2596951330386708,
+        "space": 0.26107314779672214,
+        "time": 0.2600208392757211
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3hms_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.14501632049115415,
+        "best_late_space": 0.14501632049115415,
+        "early_any": 0.14501632049115415,
+        "early_space": 0.14501632049115415,
+        "memory3": 0.155298819245129,
+        "space": 0.1559852380248533,
+        "time": 0.15458857685702299
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3hms_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2383588517253095,
+        "best_late_space": 0.2383588517253095,
+        "early_any": 0.2383588517253095,
+        "early_space": 0.2383588517253095,
+        "memory3": 0.2402628620934796,
+        "space": 0.23933772133501532,
+        "time": 0.2392328290053912
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_soft",
+        "best_late_space": "native_soft",
+        "early_any": "native_soft",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:2gib_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.3154811955116486,
+        "best_late_space": 0.3154811955116486,
+        "early_any": 0.3154811955116486,
+        "early_space": 0.3154811955116486,
+        "memory3": 0.3163152983305726,
+        "space": 0.3154811955116486,
+        "time": 0.3166413515736735
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_soft",
+        "best_late_space": "native_soft",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2gib_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.22704790807631584,
+        "best_late_space": 0.22704790807631584,
+        "early_any": 0.22905971999801503,
+        "early_space": 0.22905971999801503,
+        "memory3": 0.22905964949124344,
+        "space": 0.22704790807631584,
+        "time": 0.22807023873164634
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1wq8_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1514419192006242,
+        "best_late_space": 0.1514419192006242,
+        "early_any": 0.1514419192006242,
+        "early_space": 0.1514419192006242,
+        "memory3": 0.16592210036153057,
+        "space": 0.16626928768842417,
+        "time": 0.16558664880157015
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1wq8_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.16111121285597277,
+        "best_late_space": 0.16111121285597277,
+        "early_any": 0.16663017469669916,
+        "early_space": 0.16663017469669916,
+        "memory3": 0.16841812265609354,
+        "space": 0.1694727537347236,
+        "time": 0.1678300694129271
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:5n6y_C",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.23616874074808522,
+        "best_late_space": 0.23616874074808522,
+        "early_any": 0.24228261824997985,
+        "early_space": 0.24228261824997985,
+        "memory3": 0.24891049063490386,
+        "space": 0.25104110555646797,
+        "time": 0.2489759321902633
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:5n6y_C",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2633760185131686,
+        "best_late_space": 0.2633760185131686,
+        "early_any": 0.2633760185131686,
+        "early_space": 0.2633760185131686,
+        "memory3": 0.2729992937505481,
+        "space": 0.274874818776601,
+        "time": 0.2729282578441811
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_soft",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:2lis_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2181469828032673,
+        "best_late_space": 0.2181469828032673,
+        "early_any": 0.22362963872248928,
+        "early_space": 0.22362963872248928,
+        "memory3": 0.22411123025715818,
+        "space": 0.22362963872248928,
+        "time": 0.22455169103236508
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2lis_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2311941708603995,
+        "best_late_space": 0.2311941708603995,
+        "early_any": 0.23190181889133332,
+        "early_space": 0.23190181889133332,
+        "memory3": 0.23575408180396853,
+        "space": 0.23601915904595086,
+        "time": 0.2349801788419894
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_soft",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:1vbw_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.15468598813290296,
+        "best_late_space": 0.15468598813290296,
+        "early_any": 0.15925388966721446,
+        "early_space": 0.15468598813290296,
+        "memory3": 0.15615241757588064,
+        "space": 0.15468598813290296,
+        "time": 0.15925388966721446
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_soft",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:1vbw_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.17835125083514472,
+        "best_late_space": 0.17835125083514472,
+        "early_any": 0.18567611688217456,
+        "early_space": 0.18567611688217456,
+        "memory3": 0.1839285114773432,
+        "space": 0.18567611688217456,
+        "time": 0.18349423324667744
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3ipf_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1648559998723922,
+        "best_late_space": 0.1648559998723922,
+        "early_any": 0.1657816424095713,
+        "early_space": 0.1657816424095713,
+        "memory3": 0.1779993613201359,
+        "space": 0.18020811560213143,
+        "time": 0.17782213008144285
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3ipf_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2195177060877104,
+        "best_late_space": 0.21969339406986108,
+        "early_any": 0.23748555645518485,
+        "early_space": 0.23748555645518485,
+        "memory3": 0.221335418390434,
+        "space": 0.21969339406986108,
+        "time": 0.2195177060877104
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:2xeu_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2810896173840935,
+        "best_late_space": 0.2834704989840117,
+        "early_any": 0.28529256335904335,
+        "early_space": 0.28529256335904335,
+        "memory3": 0.2837497499275093,
+        "space": 0.2834704989840117,
+        "time": 0.2810896173840935
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_soft",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:2xeu_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.32596650819294926,
+        "best_late_space": 0.32596650819294926,
+        "early_any": 0.3267016162138246,
+        "early_space": 0.3267016162138246,
+        "memory3": 0.3291262068090097,
+        "space": 0.3267016162138246,
+        "time": 0.3293871809413184
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:2i5u_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.20603419373179369,
+        "best_late_space": 0.20734809292884035,
+        "early_any": 0.20603419373179369,
+        "early_space": 0.20734809292884035,
+        "memory3": 0.20611423430622725,
+        "space": 0.20734809292884035,
+        "time": 0.20603419373179369
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:2i5u_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.15919527417828355,
+        "best_late_space": 0.15919527417828355,
+        "early_any": 0.15919527417828355,
+        "early_space": 0.15919527417828355,
+        "memory3": 0.16679307559174397,
+        "space": 0.170147381682369,
+        "time": 0.16638112039281866
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_margin",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:2nqw_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.13632890936862171,
+        "best_late_space": 0.13813079261176184,
+        "early_any": 0.13632890936862171,
+        "early_space": 0.13973558051992677,
+        "memory3": 0.13993972167502403,
+        "space": 0.13973558051992677,
+        "time": 0.13632890936862171
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2nqw_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.20196194000864845,
+        "best_late_space": 0.20196194000864845,
+        "early_any": 0.20224433273407424,
+        "early_space": 0.20224433273407424,
+        "memory3": 0.20812948528135042,
+        "space": 0.20662007207927635,
+        "time": 0.208043351393007
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:2oy9_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1295845931624409,
+        "best_late_space": 0.1295845931624409,
+        "early_any": 0.1334338609163167,
+        "early_space": 0.13413159290986482,
+        "memory3": 0.1343375993449395,
+        "space": 0.13413159290986482,
+        "time": 0.1334338609163167
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "native_soft",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:2oy9_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.23736397087118358,
+        "best_late_space": 0.23813359216228425,
+        "early_any": 0.23813359216228425,
+        "early_space": 0.23813359216228425,
+        "memory3": 0.23736397087118358,
+        "space": 0.23813359216228425,
+        "time": 0.23854492759346976
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1bxy_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.21409549748897708,
+        "best_late_space": 0.21409549748897708,
+        "early_any": 0.21594617831580512,
+        "early_space": 0.21594617831580512,
+        "memory3": 0.21721454695835554,
+        "space": 0.21594617831580512,
+        "time": 0.21633126643840528
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1bxy_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1738332326599595,
+        "best_late_space": 0.1738332326599595,
+        "early_any": 0.18207098530603538,
+        "early_space": 0.18207098530603538,
+        "memory3": 0.17656343678221206,
+        "space": 0.1738332326599595,
+        "time": 0.17626963381057914
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_soft",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:1by2_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.21971349851852548,
+        "best_late_space": 0.21971349851852548,
+        "early_any": 0.22878998385765423,
+        "early_space": 0.22878998385765423,
+        "memory3": 0.22918803359718684,
+        "space": 0.21971349851852548,
+        "time": 0.22832569003515016
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1by2_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.377572145541935,
+        "best_late_space": 0.377572145541935,
+        "early_any": 0.377572145541935,
+        "early_space": 0.377572145541935,
+        "memory3": 0.43340926161542387,
+        "space": 0.4220724601820444,
+        "time": 0.43285503190489916
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1ctf_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.21149068261785284,
+        "best_late_space": 0.21149068261785284,
+        "early_any": 0.21149068261785284,
+        "early_space": 0.21149068261785284,
+        "memory3": 0.2160367426989124,
+        "space": 0.21149068261785284,
+        "time": 0.21197298884400007
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:1ctf_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.24680990378275158,
+        "best_late_space": 0.2499334187165901,
+        "early_any": 0.2492224507820943,
+        "early_space": 0.2499334187165901,
+        "memory3": 0.24680990378275158,
+        "space": 0.257813767697102,
+        "time": 0.2492224507820943
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "memory3",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:2p6v_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.20792400053572632,
+        "best_late_space": 0.20792400053572632,
+        "early_any": 0.2154763842581462,
+        "early_space": 0.21650520630887105,
+        "memory3": 0.2154763842581462,
+        "space": 0.20792400053572632,
+        "time": 0.21292569289106714
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2p6v_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.0970977092169633,
+        "best_late_space": 0.0970977092169633,
+        "early_any": 0.09995299902362444,
+        "early_space": 0.09995299902362444,
+        "memory3": 0.10088553527396692,
+        "space": 0.0970977092169633,
+        "time": 0.10030161320285992
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3kde_C",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.25411560861564375,
+        "best_late_space": 0.2567027945633495,
+        "early_any": 0.2949058704023539,
+        "early_space": 0.2949058704023539,
+        "memory3": 0.25574617131383975,
+        "space": 0.2599201082033857,
+        "time": 0.25411560861564375
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3kde_C",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.18699389351503193,
+        "best_late_space": 0.18699389351503193,
+        "early_any": 0.1900490054616127,
+        "early_space": 0.1900490054616127,
+        "memory3": 0.18914708747911627,
+        "space": 0.1900490054616127,
+        "time": 0.18757656288406122
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:7bwf_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.17363296646940304,
+        "best_late_space": 0.17363296646940304,
+        "early_any": 0.17363296646940304,
+        "early_space": 0.17363296646940304,
+        "memory3": 0.17711233838408968,
+        "space": 0.17663151890042236,
+        "time": 0.17636152072820935
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:7bwf_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2532986192493251,
+        "best_late_space": 0.2532986192493251,
+        "early_any": 0.26468527706224393,
+        "early_space": 0.26468527706224393,
+        "memory3": 0.25955242968969905,
+        "space": 0.2532986192493251,
+        "time": 0.2628243258225088
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1vr8_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.24911566172264946,
+        "best_late_space": 0.24911566172264946,
+        "early_any": 0.24911566172264946,
+        "early_space": 0.24911566172264946,
+        "memory3": 0.2510174323969368,
+        "space": 0.24911566172264946,
+        "time": 0.25280855240963235
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1vr8_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.27265782331339655,
+        "best_late_space": 0.27273682417134704,
+        "early_any": 0.2734790224528442,
+        "early_space": 0.2734790224528442,
+        "memory3": 0.27397770567089075,
+        "space": 0.27324274429175,
+        "time": 0.27265782331339655
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3zzo_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2260271227775974,
+        "best_late_space": 0.2260271227775974,
+        "early_any": 0.2260271227775974,
+        "early_space": 0.2260271227775974,
+        "memory3": 0.22694572290634926,
+        "space": 0.2260271227775974,
+        "time": 0.22868664902139027
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_soft",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:3zzo_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1946643294977538,
+        "best_late_space": 0.1946643294977538,
+        "early_any": 0.19940574233468378,
+        "early_space": 0.19940574233468378,
+        "memory3": 0.20021604816793528,
+        "space": 0.1946643294977538,
+        "time": 0.19694142255601785
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:4ksn_C",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.4178294876918453,
+        "best_late_space": 0.4178294876918453,
+        "early_any": 0.4178294876918453,
+        "early_space": 0.4178294876918453,
+        "memory3": 0.4329765239036365,
+        "space": 0.4178294876918453,
+        "time": 0.42329386871226077
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:4ksn_C",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.3899753685255776,
+        "best_late_space": 0.3902204206713879,
+        "early_any": 0.3967070905261158,
+        "early_space": 0.4033630427614387,
+        "memory3": 0.3899753685255776,
+        "space": 0.4033630427614387,
+        "time": 0.3967070905261158
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:4myy_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.3521381679750104,
+        "best_late_space": 0.356074230191777,
+        "early_any": 0.36385064733185796,
+        "early_space": 0.36385064733185796,
+        "memory3": 0.3540285058113228,
+        "space": 0.36385064733185796,
+        "time": 0.3521381679750104
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:4myy_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2166409558334262,
+        "best_late_space": 0.2166409558334262,
+        "early_any": 0.2166409558334262,
+        "early_space": 0.2166409558334262,
+        "memory3": 0.2177829233096115,
+        "space": 0.2166409558334262,
+        "time": 0.21906876297904557
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3agn_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1784210132295204,
+        "best_late_space": 0.1784210132295204,
+        "early_any": 0.1784210132295204,
+        "early_space": 0.1784210132295204,
+        "memory3": 0.17994332181691508,
+        "space": 0.1784210132295204,
+        "time": 0.18163411303537735
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3agn_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.16944336540023772,
+        "best_late_space": 0.16944336540023772,
+        "early_any": 0.18050132763951013,
+        "early_space": 0.18050132763951013,
+        "memory3": 0.17367304211711154,
+        "space": 0.18050132763951013,
+        "time": 0.17330833691375833
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:5w82_E",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.18785712806793978,
+        "best_late_space": 0.18785712806793978,
+        "early_any": 0.20972055732306435,
+        "early_space": 0.206721781917962,
+        "memory3": 0.20631994154525965,
+        "space": 0.206721781917962,
+        "time": 0.20972055732306435
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_soft",
+        "best_late_space": "native_soft",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:5w82_E",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.17724655580913803,
+        "best_late_space": 0.17724655580913803,
+        "early_any": 0.1969554366028974,
+        "early_space": 0.1969554366028974,
+        "memory3": 0.18667975020630004,
+        "space": 0.20864202479586239,
+        "time": 0.18869078516582025
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3ueb_E",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.20499168635647314,
+        "best_late_space": 0.20499168635647314,
+        "early_any": 0.20499168635647314,
+        "early_space": 0.20499168635647314,
+        "memory3": 0.20641502591012426,
+        "space": 0.20499168635647314,
+        "time": 0.20573772462056342
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:3ueb_E",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.21398295472123827,
+        "best_late_space": 0.2154492187090321,
+        "early_any": 0.21398295472123827,
+        "early_space": 0.2181662615198506,
+        "memory3": 0.21485450628366856,
+        "space": 0.2154492187090321,
+        "time": 0.21398295472123827
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:3b4q_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.13902952577161037,
+        "best_late_space": 0.13902952577161037,
+        "early_any": 0.13917820404755488,
+        "early_space": 0.14131743843445163,
+        "memory3": 0.14284856526518322,
+        "space": 0.13902952577161037,
+        "time": 0.13917820404755488
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3b4q_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.24853540670347307,
+        "best_late_space": 0.25207818308627056,
+        "early_any": 0.24853540670347307,
+        "early_space": 0.2578237914194629,
+        "memory3": 0.25170624809778364,
+        "space": 0.27307728072604825,
+        "time": 0.24853540670347307
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:2ftx_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.13716462370950258,
+        "best_late_space": 0.13716462370950258,
+        "early_any": 0.1467140368750048,
+        "early_space": 0.14499571950839774,
+        "memory3": 0.14555745026674807,
+        "space": 0.13716462370950258,
+        "time": 0.1467140368750048
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2ftx_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.16223163308670596,
+        "best_late_space": 0.16223163308670596,
+        "early_any": 0.16761923045502983,
+        "early_space": 0.16761923045502983,
+        "memory3": 0.1675329153666277,
+        "space": 0.16223163308670596,
+        "time": 0.16705553692544653
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:6c0h_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.4299580727477453,
+        "best_late_space": 0.43117232459427474,
+        "early_any": 0.4299580727477453,
+        "early_space": 0.43117232459427474,
+        "memory3": 0.436622783135844,
+        "space": 0.44102169134385333,
+        "time": 0.4299580727477453
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:6c0h_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.29973375127583957,
+        "best_late_space": 0.29973375127583957,
+        "early_any": 0.29973375127583957,
+        "early_space": 0.29973375127583957,
+        "memory3": 0.312691483523217,
+        "space": 0.335485371235621,
+        "time": 0.31193166411183254
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3bpj_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2689179447106373,
+        "best_late_space": 0.2689179447106373,
+        "early_any": 0.2689179447106373,
+        "early_space": 0.2689179447106373,
+        "memory3": 0.2753225211520888,
+        "space": 0.2752517658033553,
+        "time": 0.2733749734337696
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3bpj_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2468386226526754,
+        "best_late_space": 0.2468386226526754,
+        "early_any": 0.25206905948738073,
+        "early_space": 0.25206905948738073,
+        "memory3": 0.2530272741262652,
+        "space": 0.2468386226526754,
+        "time": 0.2494684458612023
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:4ebg_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.15530423763931003,
+        "best_late_space": 0.15530423763931003,
+        "early_any": 0.15530423763931003,
+        "early_space": 0.15530423763931003,
+        "memory3": 0.16527282694562886,
+        "space": 0.15887259925594963,
+        "time": 0.16328099807731686
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:4ebg_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.24606409943019905,
+        "best_late_space": 0.24606409943019905,
+        "early_any": 0.24606409943019905,
+        "early_space": 0.24606409943019905,
+        "memory3": 0.26672884240968264,
+        "space": 0.2766017753710633,
+        "time": 0.26685401125784736
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3omd_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.18843115231442661,
+        "best_late_space": 0.18843115231442661,
+        "early_any": 0.18843115231442661,
+        "early_space": 0.18843115231442661,
+        "memory3": 0.19415208353196256,
+        "space": 0.2011224551674975,
+        "time": 0.1917327248807679
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3omd_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.19510685263519348,
+        "best_late_space": 0.19888381416255285,
+        "early_any": 0.20744873135920003,
+        "early_space": 0.20744873135920003,
+        "memory3": 0.1983803398503605,
+        "space": 0.20744873135920003,
+        "time": 0.19510685263519348
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1g6g_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.22168624616948285,
+        "best_late_space": 0.22168624616948285,
+        "early_any": 0.2316708803679688,
+        "early_space": 0.2316708803679688,
+        "memory3": 0.23015718524501913,
+        "space": 0.22168624616948285,
+        "time": 0.23172525073960692
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1g6g_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1960629886291528,
+        "best_late_space": 0.1960629886291528,
+        "early_any": 0.19788860929275345,
+        "early_space": 0.19788860929275345,
+        "memory3": 0.19832574956292723,
+        "space": 0.1960629886291528,
+        "time": 0.19644362686571662
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3a7l_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.20693861280006906,
+        "best_late_space": 0.20693861280006906,
+        "early_any": 0.20693861280006906,
+        "early_space": 0.20693861280006906,
+        "memory3": 0.21681995140470045,
+        "space": 0.20693861280006906,
+        "time": 0.21627946560633637
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_soft",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:3a7l_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1375719124755003,
+        "best_late_space": 0.1375719124755003,
+        "early_any": 0.14295923281153608,
+        "early_space": 0.1375719124755003,
+        "memory3": 0.1419020419939949,
+        "space": 0.13881224446864318,
+        "time": 0.14295923281153608
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_soft",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:5b5i_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2546227182323053,
+        "best_late_space": 0.2546227182323053,
+        "early_any": 0.26365837028807837,
+        "early_space": 0.26365837028807837,
+        "memory3": 0.25978541678276873,
+        "space": 0.26365837028807837,
+        "time": 0.2582416951989366
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "memory3",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:5b5i_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.23048433967591944,
+        "best_late_space": 0.2305743060102913,
+        "early_any": 0.23503930069545742,
+        "early_space": 0.270999037815312,
+        "memory3": 0.23503930069545742,
+        "space": 0.2305743060102913,
+        "time": 0.23048433967591944
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1i4m_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.09546342983651701,
+        "best_late_space": 0.09546342983651701,
+        "early_any": 0.11065098805265326,
+        "early_space": 0.11065098805265326,
+        "memory3": 0.10051081333020691,
+        "space": 0.11065098805265326,
+        "time": 0.10000135276720874
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1i4m_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.13204611493945348,
+        "best_late_space": 0.13204611493945348,
+        "early_any": 0.13204611493945348,
+        "early_space": 0.13204611493945348,
+        "memory3": 0.13310337078523743,
+        "space": 0.13204611493945348,
+        "time": 0.1321004077515362
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1jif_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1803018222479339,
+        "best_late_space": 0.18103116534438335,
+        "early_any": 0.18103116534438335,
+        "early_space": 0.18103116534438335,
+        "memory3": 0.1839189480695702,
+        "space": 0.19031643540831045,
+        "time": 0.1803018222479339
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1jif_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.22863591024119476,
+        "best_late_space": 0.22863591024119476,
+        "early_any": 0.22863591024119476,
+        "early_space": 0.22863591024119476,
+        "memory3": 0.23773490610397027,
+        "space": 0.23596443409371215,
+        "time": 0.2363606105242471
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1ail_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2527420005436973,
+        "best_late_space": 0.25649644164477364,
+        "early_any": 0.26035889195015827,
+        "early_space": 0.26035889195015827,
+        "memory3": 0.2572970354363555,
+        "space": 0.2622092183112425,
+        "time": 0.2527420005436973
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:1ail_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.17978176563629153,
+        "best_late_space": 0.1848979729984435,
+        "early_any": 0.17978176563629153,
+        "early_space": 0.1848979729984435,
+        "memory3": 0.18996378001963468,
+        "space": 0.19592050208110137,
+        "time": 0.17978176563629153
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2qhq_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.16229419553852956,
+        "best_late_space": 0.16657074201226285,
+        "early_any": 0.21205480031509383,
+        "early_space": 0.21205480031509383,
+        "memory3": 0.169027640177663,
+        "space": 0.16657074201226285,
+        "time": 0.16229419553852956
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2qhq_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.20274283938172488,
+        "best_late_space": 0.20274283938172488,
+        "early_any": 0.20274283938172488,
+        "early_space": 0.20274283938172488,
+        "memory3": 0.20817651846088084,
+        "space": 0.2094171157529933,
+        "time": 0.21312365508079
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:4qb0_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.14193427531489525,
+        "best_late_space": 0.14193427531489525,
+        "early_any": 0.14193427531489525,
+        "early_space": 0.14193427531489525,
+        "memory3": 0.15192046096959086,
+        "space": 0.15391265567907553,
+        "time": 0.1492470018005498
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:4qb0_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1552553622236581,
+        "best_late_space": 0.16416915030467455,
+        "early_any": 0.1552553622236581,
+        "early_space": 0.16416915030467455,
+        "memory3": 0.1625171027975758,
+        "space": 0.1670083238666895,
+        "time": 0.1552553622236581
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_soft",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:4jmu_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.24452069098804444,
+        "best_late_space": 0.24452069098804444,
+        "early_any": 0.2467541286122953,
+        "early_space": 0.2467541286122953,
+        "memory3": 0.25090391814521723,
+        "space": 0.24452069098804444,
+        "time": 0.24781932126881437
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_soft",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:4jmu_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.22111030503616455,
+        "best_late_space": 0.22111030503616455,
+        "early_any": 0.22582755969711943,
+        "early_space": 0.22582755969711943,
+        "memory3": 0.22624286044002018,
+        "space": 0.22922053020393254,
+        "time": 0.22596623302920546
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:2i9x_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.28765864613339137,
+        "best_late_space": 0.28924128738601446,
+        "early_any": 0.2907942020723216,
+        "early_space": 0.2907942020723216,
+        "memory3": 0.28993606346663375,
+        "space": 0.2907942020723216,
+        "time": 0.28765864613339137
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:2i9x_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.12207507715725152,
+        "best_late_space": 0.12207507715725152,
+        "early_any": 0.13090614972699924,
+        "early_space": 0.13172365166421734,
+        "memory3": 0.13547108820873308,
+        "space": 0.12207507715725152,
+        "time": 0.13090614972699924
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3o0g_D",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2163224868450482,
+        "best_late_space": 0.2207255394506453,
+        "early_any": 0.22088721186496887,
+        "early_space": 0.22088721186496887,
+        "memory3": 0.22006894612151415,
+        "space": 0.22088721186496887,
+        "time": 0.2163224868450482
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:3o0g_D",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.22761582731465202,
+        "best_late_space": 0.23812707314012002,
+        "early_any": 0.22761582731465202,
+        "early_space": 0.23812707314012002,
+        "memory3": 0.2354964800088365,
+        "space": 0.24004742761256112,
+        "time": 0.22761582731465202
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_soft",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:1yu5_X",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.3439696092735823,
+        "best_late_space": 0.3439696092735823,
+        "early_any": 0.37517148473209555,
+        "early_space": 0.37517148473209555,
+        "memory3": 0.3743954544564126,
+        "space": 0.3439696092735823,
+        "time": 0.3707520702893505
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1yu5_X",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.20439726902890024,
+        "best_late_space": 0.2080936580919037,
+        "early_any": 0.2080936580919037,
+        "early_space": 0.2080936580919037,
+        "memory3": 0.21175549414196274,
+        "space": 0.21290089247213484,
+        "time": 0.20439726902890024
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1z7k_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.4165780518005943,
+        "best_late_space": 0.4165780518005943,
+        "early_any": 0.4165780518005943,
+        "early_space": 0.4165780518005943,
+        "memory3": 0.4304627178648308,
+        "space": 0.4189038266121135,
+        "time": 0.4246746555302014
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1z7k_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.26080481922345644,
+        "best_late_space": 0.2619145143826353,
+        "early_any": 0.26782620047461086,
+        "early_space": 0.26782620047461086,
+        "memory3": 0.26222858732727455,
+        "space": 0.26715781450098547,
+        "time": 0.26080481922345644
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_soft",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1x6i_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.13807814806880536,
+        "best_late_space": 0.13807814806880536,
+        "early_any": 0.14686845183766825,
+        "early_space": 0.14686845183766825,
+        "memory3": 0.14577178480550854,
+        "space": 0.14686845183766825,
+        "time": 0.14866805111636908
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1x6i_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.16452776782794712,
+        "best_late_space": 0.16452776782794712,
+        "early_any": 0.16622037863692074,
+        "early_space": 0.16622037863692074,
+        "memory3": 0.17402640665477642,
+        "space": 0.16622037863692074,
+        "time": 0.17103215647236036
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2fyg_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.19953957768352817,
+        "best_late_space": 0.19953957768352817,
+        "early_any": 0.19953957768352817,
+        "early_space": 0.19953957768352817,
+        "memory3": 0.20740308605048474,
+        "space": 0.20376325832084405,
+        "time": 0.20619463314839623
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:2fyg_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.257703828425559,
+        "best_late_space": 0.2665623915350638,
+        "early_any": 0.257703828425559,
+        "early_space": 0.28190520185842644,
+        "memory3": 0.2669545355405507,
+        "space": 0.28190520185842644,
+        "time": 0.257703828425559
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:5b1n_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2589461885728681,
+        "best_late_space": 0.27609126917508575,
+        "early_any": 0.2800014816437757,
+        "early_space": 0.2800014816437757,
+        "memory3": 0.2732504569390533,
+        "space": 0.2800014816437757,
+        "time": 0.2589461885728681
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:5b1n_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.3187920027616194,
+        "best_late_space": 0.31889410700256654,
+        "early_any": 0.321945771586655,
+        "early_space": 0.321945771586655,
+        "memory3": 0.3187920027616194,
+        "space": 0.321945771586655,
+        "time": 0.3200541242838901
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3bqp_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.17511794658028845,
+        "best_late_space": 0.17511794658028845,
+        "early_any": 0.17511794658028845,
+        "early_space": 0.17511794658028845,
+        "memory3": 0.18409434379780043,
+        "space": 0.17863909097287486,
+        "time": 0.1826463655144734
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_soft",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3bqp_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.16425512895974445,
+        "best_late_space": 0.16425512895974445,
+        "early_any": 0.16719748808795407,
+        "early_space": 0.16719748808795407,
+        "memory3": 0.16449417140427464,
+        "space": 0.16719748808795407,
+        "time": 0.16592027613162094
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "memory3",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:1f3u_G",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.18134337392651947,
+        "best_late_space": 0.18234453495366953,
+        "early_any": 0.18134337392651947,
+        "early_space": 0.18234453495366953,
+        "memory3": 0.18134337392651947,
+        "space": 0.1885280139584606,
+        "time": 0.18177850204168045
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1f3u_G",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.24261319954920238,
+        "best_late_space": 0.24831275295730024,
+        "early_any": 0.24261319954920238,
+        "early_space": 0.2580538214163428,
+        "memory3": 0.24584224338617874,
+        "space": 0.24831275295730024,
+        "time": 0.24261319954920238
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2qwo_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.20807887159439312,
+        "best_late_space": 0.20956122554991255,
+        "early_any": 0.20956122554991255,
+        "early_space": 0.20956122554991255,
+        "memory3": 0.2100735562257734,
+        "space": 0.21525682536455693,
+        "time": 0.20807887159439312
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2qwo_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.22509097974226341,
+        "best_late_space": 0.22509097974226341,
+        "early_any": 0.22509097974226341,
+        "early_space": 0.22509097974226341,
+        "memory3": 0.2389840396828007,
+        "space": 0.23711004708176805,
+        "time": 0.24263773012849557
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_soft",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2b1y_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.3055553555726572,
+        "best_late_space": 0.3055553555726572,
+        "early_any": 0.31693895210361006,
+        "early_space": 0.314005524436516,
+        "memory3": 0.30932563194848967,
+        "space": 0.3217965169710994,
+        "time": 0.31693895210361006
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "memory3",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:2b1y_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.3186735003137169,
+        "best_late_space": 0.3186735003137169,
+        "early_any": 0.41611767547967676,
+        "early_space": 0.3186735003137169,
+        "memory3": 0.41611767547967676,
+        "space": 0.3186735003137169,
+        "time": 0.44245590685460573
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2cwy_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2252941225862878,
+        "best_late_space": 0.2252941225862878,
+        "early_any": 0.23021482660021456,
+        "early_space": 0.2252941225862878,
+        "memory3": 0.22850031049441918,
+        "space": 0.23462941560571607,
+        "time": 0.23021482660021456
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:2cwy_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.19208292029779628,
+        "best_late_space": 0.19208292029779628,
+        "early_any": 0.2002187344032339,
+        "early_space": 0.19694824256984234,
+        "memory3": 0.19924233548538461,
+        "space": 0.19694824256984234,
+        "time": 0.2002187344032339
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:6l4p_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.27566983077043683,
+        "best_late_space": 0.2889217747011974,
+        "early_any": 0.27566983077043683,
+        "early_space": 0.2974166958453217,
+        "memory3": 0.285076823774235,
+        "space": 0.2974166958453217,
+        "time": 0.27566983077043683
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:6l4p_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.23771762793767684,
+        "best_late_space": 0.23924848406082458,
+        "early_any": 0.23771762793767684,
+        "early_space": 0.24052772340176856,
+        "memory3": 0.23900730495580194,
+        "space": 0.24052772340176856,
+        "time": 0.23771762793767684
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:2oxl_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.19629723750044117,
+        "best_late_space": 0.20370689188902577,
+        "early_any": 0.19629723750044117,
+        "early_space": 0.2055576731570898,
+        "memory3": 0.20713203595790586,
+        "space": 0.20370689188902577,
+        "time": 0.19629723750044117
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:2oxl_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.21066882738415257,
+        "best_late_space": 0.2149925122872756,
+        "early_any": 0.21066882738415257,
+        "early_space": 0.2149925122872756,
+        "memory3": 0.21917297526652876,
+        "space": 0.2149925122872756,
+        "time": 0.21066882738415257
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3c0f_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1857105174386299,
+        "best_late_space": 0.18764771512428088,
+        "early_any": 0.1894756434731908,
+        "early_space": 0.1894756434731908,
+        "memory3": 0.1857105174386299,
+        "space": 0.18780399551567417,
+        "time": 0.18982012050352629
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3c0f_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2066669564628698,
+        "best_late_space": 0.20733059185159275,
+        "early_any": 0.2110105464390529,
+        "early_space": 0.2110105464390529,
+        "memory3": 0.20858683518148213,
+        "space": 0.2110105464390529,
+        "time": 0.2066669564628698
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:1z21_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2232762804170926,
+        "best_late_space": 0.2232762804170926,
+        "early_any": 0.22610550412765065,
+        "early_space": 0.23225822520697945,
+        "memory3": 0.2260048868531782,
+        "space": 0.22613071637113902,
+        "time": 0.22610550412765065
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1z21_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1368999710209439,
+        "best_late_space": 0.1369042257100064,
+        "early_any": 0.1368999710209439,
+        "early_space": 0.1369042257100064,
+        "memory3": 0.13880402364677222,
+        "space": 0.1369042257100064,
+        "time": 0.1368999710209439
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3onj_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.23630058211296204,
+        "best_late_space": 0.23630058211296204,
+        "early_any": 0.24182579088568498,
+        "early_space": 0.24182579088568498,
+        "memory3": 0.251987773519389,
+        "space": 0.24182579088568498,
+        "time": 0.2502127569412545
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3onj_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.17684313112650094,
+        "best_late_space": 0.17711818993611209,
+        "early_any": 0.17684313112650094,
+        "early_space": 0.17841953466219018,
+        "memory3": 0.1801015762972569,
+        "space": 0.17841953466219018,
+        "time": 0.17684313112650094
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:2d28_C",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2365480863695534,
+        "best_late_space": 0.23718720767426915,
+        "early_any": 0.24295774376822318,
+        "early_space": 0.24295774376822318,
+        "memory3": 0.23953265710148117,
+        "space": 0.24295774376822318,
+        "time": 0.2365480863695534
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_margin",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2d28_C",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.24663289496264537,
+        "best_late_space": 0.25771377665725864,
+        "early_any": 0.24663289496264537,
+        "early_space": 0.25771377665725864,
+        "memory3": 0.25907176374254043,
+        "space": 0.2731081159399433,
+        "time": 0.24663289496264537
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:6o2v_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2453134579513873,
+        "best_late_space": 0.24558845042764768,
+        "early_any": 0.24663979936203137,
+        "early_space": 0.24663979936203137,
+        "memory3": 0.2470756562486538,
+        "space": 0.24558845042764768,
+        "time": 0.2453134579513873
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:6o2v_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.33235450020045776,
+        "best_late_space": 0.33235450020045776,
+        "early_any": 0.33235450020045776,
+        "early_space": 0.33235450020045776,
+        "memory3": 0.33776860990274776,
+        "space": 0.3352292176285247,
+        "time": 0.3384383874410388
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:4rr9_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.28441164244956135,
+        "best_late_space": 0.28441164244956135,
+        "early_any": 0.28441164244956135,
+        "early_space": 0.28441164244956135,
+        "memory3": 0.29071827668990174,
+        "space": 0.2928462616558618,
+        "time": 0.2988793360987215
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:4rr9_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.24500479453767632,
+        "best_late_space": 0.24500479453767632,
+        "early_any": 0.24500479453767632,
+        "early_space": 0.24500479453767632,
+        "memory3": 0.2558781432454751,
+        "space": 0.2479524570263972,
+        "time": 0.2511775321615581
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_soft",
+        "best_late_space": "native_soft",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1a62_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2536337170595229,
+        "best_late_space": 0.2536337170595229,
+        "early_any": 0.2622102554984868,
+        "early_space": 0.2622102554984868,
+        "memory3": 0.25376092063325545,
+        "space": 0.2622102554984868,
+        "time": 0.25658312618715967
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1a62_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1806917710318174,
+        "best_late_space": 0.18934240867452237,
+        "early_any": 0.1927409889166318,
+        "early_space": 0.1927409889166318,
+        "memory3": 0.18991264145164835,
+        "space": 0.19154065933667486,
+        "time": 0.1806917710318174
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2wzo_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.24954957313452844,
+        "best_late_space": 0.24954957313452844,
+        "early_any": 0.2512878058611473,
+        "early_space": 0.24954957313452844,
+        "memory3": 0.2540447607345954,
+        "space": 0.24954957313452844,
+        "time": 0.2512878058611473
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:2wzo_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.23243530478161936,
+        "best_late_space": 0.23942277240978319,
+        "early_any": 0.23243530478161936,
+        "early_space": 0.24196840237873318,
+        "memory3": 0.23954105818289947,
+        "space": 0.2475745684492133,
+        "time": 0.23243530478161936
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1fk5_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.14354650027220764,
+        "best_late_space": 0.14689337902499516,
+        "early_any": 0.14354650027220764,
+        "early_space": 0.14864967892902461,
+        "memory3": 0.1493690847596307,
+        "space": 0.14864967892902461,
+        "time": 0.14354650027220764
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1fk5_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1832761533502719,
+        "best_late_space": 0.18331407894582327,
+        "early_any": 0.18792043298248248,
+        "early_space": 0.18792043298248248,
+        "memory3": 0.1832761533502719,
+        "space": 0.18792043298248248,
+        "time": 0.18610931743907363
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1y0n_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.21383670774099287,
+        "best_late_space": 0.21663475381388542,
+        "early_any": 0.21383670774099287,
+        "early_space": 0.22630908558341953,
+        "memory3": 0.22235527758994267,
+        "space": 0.22630908558341953,
+        "time": 0.21383670774099287
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1y0n_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.3563860688884131,
+        "best_late_space": 0.36676148853202245,
+        "early_any": 0.36864685804651603,
+        "early_space": 0.36864685804651603,
+        "memory3": 0.3692138249057444,
+        "space": 0.36864685804651603,
+        "time": 0.3563860688884131
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:2qsk_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.248213839367336,
+        "best_late_space": 0.2490649762444073,
+        "early_any": 0.2490649762444073,
+        "early_space": 0.2490649762444073,
+        "memory3": 0.248213839367336,
+        "space": 0.2622302883523354,
+        "time": 0.24968142711644503
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:2qsk_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2608679918658923,
+        "best_late_space": 0.2608679918658923,
+        "early_any": 0.2615360242294148,
+        "early_space": 0.2615360242294148,
+        "memory3": 0.26695751451240174,
+        "space": 0.2608679918658923,
+        "time": 0.26246863568950435
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "memory3",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:6fub_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.26935910655643075,
+        "best_late_space": 0.26935910655643075,
+        "early_any": 0.3147333014189548,
+        "early_space": 0.3176761089588831,
+        "memory3": 0.3147333014189548,
+        "space": 0.3060591633925962,
+        "time": 0.316034987847784
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_soft",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:6fub_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1562123615129022,
+        "best_late_space": 0.1562123615129022,
+        "early_any": 0.16179350102239057,
+        "early_space": 0.16179350102239057,
+        "memory3": 0.15822043218654955,
+        "space": 0.16310209551673882,
+        "time": 0.15944848043752324
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1u07_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2065083434327876,
+        "best_late_space": 0.20745750573599456,
+        "early_any": 0.20745750573599456,
+        "early_space": 0.20745750573599456,
+        "memory3": 0.20967838279849058,
+        "space": 0.20907584386514375,
+        "time": 0.2065083434327876
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1u07_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.23534061576499177,
+        "best_late_space": 0.23570236017141877,
+        "early_any": 0.23534061576499177,
+        "early_space": 0.23570236017141877,
+        "memory3": 0.23834703560790363,
+        "space": 0.23600110075275751,
+        "time": 0.23534061576499177
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:4u5h_G",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.16489108725112414,
+        "best_late_space": 0.16489108725112414,
+        "early_any": 0.16489108725112414,
+        "early_space": 0.16489108725112414,
+        "memory3": 0.17625833121833676,
+        "space": 0.16708542649432065,
+        "time": 0.1738375459615605
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:4u5h_G",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.285347150079003,
+        "best_late_space": 0.285347150079003,
+        "early_any": 0.3086416493394644,
+        "early_space": 0.34251219546911793,
+        "memory3": 0.3041703880503005,
+        "space": 0.285347150079003,
+        "time": 0.3086416493394644
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2y7b_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.20474519772382996,
+        "best_late_space": 0.20474519772382996,
+        "early_any": 0.21201106534665196,
+        "early_space": 0.20989559004482303,
+        "memory3": 0.20891281267615888,
+        "space": 0.20989559004482303,
+        "time": 0.21201106534665196
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2y7b_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.21230757183235915,
+        "best_late_space": 0.21230757183235915,
+        "early_any": 0.21230757183235915,
+        "early_space": 0.21230757183235915,
+        "memory3": 0.22165875979554187,
+        "space": 0.21230757183235915,
+        "time": 0.22529200865696972
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1ijt_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.21999929243492386,
+        "best_late_space": 0.21999929243492386,
+        "early_any": 0.21999929243492386,
+        "early_space": 0.21999929243492386,
+        "memory3": 0.22619750964817217,
+        "space": 0.21999929243492386,
+        "time": 0.22710260689671524
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1ijt_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.3188100955039845,
+        "best_late_space": 0.3188100955039845,
+        "early_any": 0.3258329178080454,
+        "early_space": 0.3188100955039845,
+        "memory3": 0.3198698840504675,
+        "space": 0.3199996156042979,
+        "time": 0.3258329178080454
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1doi_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.3454549973433933,
+        "best_late_space": 0.3454549973433933,
+        "early_any": 0.3498634045950389,
+        "early_space": 0.3454549973433933,
+        "memory3": 0.353325481227684,
+        "space": 0.3454549973433933,
+        "time": 0.3498634045950389
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1doi_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.28850557210794586,
+        "best_late_space": 0.29294336534681603,
+        "early_any": 0.3041698381068754,
+        "early_space": 0.3041698381068754,
+        "memory3": 0.2939226543544744,
+        "space": 0.3041698381068754,
+        "time": 0.28850557210794586
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1j2l_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.18864039660722598,
+        "best_late_space": 0.18864039660722598,
+        "early_any": 0.1928484390152185,
+        "early_space": 0.1928484390152185,
+        "memory3": 0.20214923663161014,
+        "space": 0.1928484390152185,
+        "time": 0.20019104849366223
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1j2l_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.19266746599571602,
+        "best_late_space": 0.19266746599571602,
+        "early_any": 0.20380607465315412,
+        "early_space": 0.20380607465315412,
+        "memory3": 0.21439196160249355,
+        "space": 0.20380607465315412,
+        "time": 0.2086604703186008
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:3tbn_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.17520651801259846,
+        "best_late_space": 0.1773911018487857,
+        "early_any": 0.17520651801259846,
+        "early_space": 0.1808648801002032,
+        "memory3": 0.1802008432626958,
+        "space": 0.18128473566966444,
+        "time": 0.17520651801259846
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3tbn_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2760982040300917,
+        "best_late_space": 0.27668603843967937,
+        "early_any": 0.30374940959663554,
+        "early_space": 0.30374940959663554,
+        "memory3": 0.2802075143419828,
+        "space": 0.2776701830041763,
+        "time": 0.2760982040300917
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:4ftf_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.17920395967746713,
+        "best_late_space": 0.17920395967746713,
+        "early_any": 0.17920395967746713,
+        "early_space": 0.17920395967746713,
+        "memory3": 0.18310993146683532,
+        "space": 0.17920395967746713,
+        "time": 0.17959422349564522
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:4ftf_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2637819706776426,
+        "best_late_space": 0.2637819706776426,
+        "early_any": 0.2637819706776426,
+        "early_space": 0.2637819706776426,
+        "memory3": 0.26982983701422786,
+        "space": 0.2662661605104475,
+        "time": 0.2683601036967181
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3fpn_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.20036423985578988,
+        "best_late_space": 0.20036423985578988,
+        "early_any": 0.20681115420144944,
+        "early_space": 0.20681115420144944,
+        "memory3": 0.20666084126117132,
+        "space": 0.20036423985578988,
+        "time": 0.20120172090554336
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3fpn_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.26891853298340174,
+        "best_late_space": 0.26891853298340174,
+        "early_any": 0.26891853298340174,
+        "early_space": 0.26891853298340174,
+        "memory3": 0.271815989388498,
+        "space": 0.2709736523944377,
+        "time": 0.26984182482227276
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:4wrp_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2546215707393958,
+        "best_late_space": 0.2564235209569776,
+        "early_any": 0.259681639439952,
+        "early_space": 0.259681639439952,
+        "memory3": 0.2546215707393958,
+        "space": 0.26240801004499453,
+        "time": 0.25820217884814506
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:4wrp_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.13262364125648285,
+        "best_late_space": 0.13284862805997985,
+        "early_any": 0.13262364125648285,
+        "early_space": 0.13284862805997985,
+        "memory3": 0.14085595124514347,
+        "space": 0.1476394406838246,
+        "time": 0.13262364125648285
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1dtd_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.3458860029005164,
+        "best_late_space": 0.34842948687204295,
+        "early_any": 0.3750411016272351,
+        "early_space": 0.3750411016272351,
+        "memory3": 0.3491810345639285,
+        "space": 0.3750411016272351,
+        "time": 0.3458860029005164
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1dtd_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.15354689589883172,
+        "best_late_space": 0.15354689589883172,
+        "early_any": 0.15354689589883172,
+        "early_space": 0.15354689589883172,
+        "memory3": 0.1564337224680018,
+        "space": 0.15754501941097415,
+        "time": 0.15373678456004422
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:3l9a_X",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.36178411320296755,
+        "best_late_space": 0.36457026457307956,
+        "early_any": 0.36178411320296755,
+        "early_space": 0.36457026457307956,
+        "memory3": 0.3643596032685162,
+        "space": 0.37129950357844405,
+        "time": 0.36178411320296755
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:3l9a_X",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.37754293159025215,
+        "best_late_space": 0.37783274671715433,
+        "early_any": 0.37807829523228226,
+        "early_space": 0.37783274671715433,
+        "memory3": 0.37754293159025215,
+        "space": 0.3780594137565738,
+        "time": 0.37807829523228226
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1l2p_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.28491838579724166,
+        "best_late_space": 0.30207461643342914,
+        "early_any": 0.3178909945116673,
+        "early_space": 0.3178909945116673,
+        "memory3": 0.30157632494951625,
+        "space": 0.3178909945116673,
+        "time": 0.28491838579724166
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1l2p_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2338252542561067,
+        "best_late_space": 0.254310097442991,
+        "early_any": 0.2338252542561067,
+        "early_space": 0.254310097442991,
+        "memory3": 0.2660706989075741,
+        "space": 0.30048571379852307,
+        "time": 0.2338252542561067
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1tov_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2941602247706841,
+        "best_late_space": 0.2941602247706841,
+        "early_any": 0.2941602247706841,
+        "early_space": 0.2941602247706841,
+        "memory3": 0.29911237015648157,
+        "space": 0.2941602247706841,
+        "time": 0.29653729091955733
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1tov_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.293377124189663,
+        "best_late_space": 0.293377124189663,
+        "early_any": 0.293377124189663,
+        "early_space": 0.293377124189663,
+        "memory3": 0.30436122971618934,
+        "space": 0.31636443722760044,
+        "time": 0.30691605499672675
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3wx4_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.11513846062448974,
+        "best_late_space": 0.11513846062448974,
+        "early_any": 0.11581509196309665,
+        "early_space": 0.1162494857903623,
+        "memory3": 0.11669262406172014,
+        "space": 0.1162494857903623,
+        "time": 0.11581509196309665
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:3wx4_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.24831814190699864,
+        "best_late_space": 0.24831814190699864,
+        "early_any": 0.2609936521727332,
+        "early_space": 0.26471175158938215,
+        "memory3": 0.2648088908656628,
+        "space": 0.24832311319563574,
+        "time": 0.2609936521727332
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_soft",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:1kpt_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.20176915717608512,
+        "best_late_space": 0.20176915717608512,
+        "early_any": 0.21464051671375942,
+        "early_space": 0.21464051671375942,
+        "memory3": 0.21324777298059935,
+        "space": 0.20176915717608512,
+        "time": 0.21879000953320094
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1kpt_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.26004705558983077,
+        "best_late_space": 0.26004705558983077,
+        "early_any": 0.260568367494314,
+        "early_space": 0.260568367494314,
+        "memory3": 0.2615804965297106,
+        "space": 0.26004705558983077,
+        "time": 0.26217545366166994
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "memory3",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1m8s_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.264508320810893,
+        "best_late_space": 0.264508320810893,
+        "early_any": 0.2710022015804195,
+        "early_space": 0.264508320810893,
+        "memory3": 0.2710022015804195,
+        "space": 0.2664956294094533,
+        "time": 0.2704769364982504
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1m8s_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2935785686680327,
+        "best_late_space": 0.2935785686680327,
+        "early_any": 0.30634764970756323,
+        "early_space": 0.2935785686680327,
+        "memory3": 0.3031530792094194,
+        "space": 0.2939710128777346,
+        "time": 0.30634764970756323
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3e9v_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.26608407728918543,
+        "best_late_space": 0.26608407728918543,
+        "early_any": 0.2725564345343861,
+        "early_space": 0.26608407728918543,
+        "memory3": 0.2720896153050053,
+        "space": 0.26608407728918543,
+        "time": 0.2725564345343861
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3e9v_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.21869055280690938,
+        "best_late_space": 0.21869055280690938,
+        "early_any": 0.21916014647172558,
+        "early_space": 0.21869055280690938,
+        "memory3": 0.2223232530422952,
+        "space": 0.21869055280690938,
+        "time": 0.21916014647172558
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1b2s_E",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.19525321308153276,
+        "best_late_space": 0.19525321308153276,
+        "early_any": 0.19826375053318498,
+        "early_space": 0.19525321308153276,
+        "memory3": 0.19825455619731333,
+        "space": 0.19525321308153276,
+        "time": 0.19826375053318498
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1b2s_E",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.10338424702947312,
+        "best_late_space": 0.1053076991248869,
+        "early_any": 0.1088521271720967,
+        "early_space": 0.1088521271720967,
+        "memory3": 0.10562982860237886,
+        "space": 0.10647234098874837,
+        "time": 0.10338424702947312
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "memory3",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:2g7o_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.13166778107773616,
+        "best_late_space": 0.1390096030122252,
+        "early_any": 0.13603017276371143,
+        "early_space": 0.1390096030122252,
+        "memory3": 0.13603017276371143,
+        "space": 0.15901683679489143,
+        "time": 0.13166778107773616
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2g7o_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.25825278188900974,
+        "best_late_space": 0.25825278188900974,
+        "early_any": 0.27466553975688557,
+        "early_space": 0.25825278188900974,
+        "memory3": 0.2603958334220537,
+        "space": 0.25825278188900974,
+        "time": 0.27466553975688557
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "native_soft",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:1upt_D",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2515049158298566,
+        "best_late_space": 0.25672446150828304,
+        "early_any": 0.25672446150828304,
+        "early_space": 0.25672446150828304,
+        "memory3": 0.26694670413546184,
+        "space": 0.2582583913912482,
+        "time": 0.2515049158298566
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1upt_D",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.10663010214509165,
+        "best_late_space": 0.10691260049922857,
+        "early_any": 0.1152116573749636,
+        "early_space": 0.1152116573749636,
+        "memory3": 0.11105274023297608,
+        "space": 0.1152116573749636,
+        "time": 0.10663010214509165
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:6cka_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.16386311991052718,
+        "best_late_space": 0.16399461285292055,
+        "early_any": 0.16777996754207924,
+        "early_space": 0.16777996754207924,
+        "memory3": 0.1680509059483896,
+        "space": 0.16777996754207924,
+        "time": 0.16386311991052718
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_soft",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:6cka_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.21189908720320694,
+        "best_late_space": 0.21189908720320694,
+        "early_any": 0.22559877743221188,
+        "early_space": 0.22559877743221188,
+        "memory3": 0.21548291967173042,
+        "space": 0.21466640659740743,
+        "time": 0.21743862037432604
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:5dje_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.11836549848553139,
+        "best_late_space": 0.11885119063886318,
+        "early_any": 0.11836549848553139,
+        "early_space": 0.11885119063886318,
+        "memory3": 0.11929308467803412,
+        "space": 0.12617456095828475,
+        "time": 0.11836549848553139
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:5dje_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1620569403421205,
+        "best_late_space": 0.16342358188674147,
+        "early_any": 0.1620569403421205,
+        "early_space": 0.16342358188674147,
+        "memory3": 0.16217480507124124,
+        "space": 0.17492722986888398,
+        "time": 0.1620569403421205
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_soft",
+        "best_late_space": "native_soft",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1ok0_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2813396230920997,
+        "best_late_space": 0.2813396230920997,
+        "early_any": 0.3126270714802413,
+        "early_space": 0.3126270714802413,
+        "memory3": 0.28509428771705836,
+        "space": 0.3126270714802413,
+        "time": 0.2903929169153307
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1ok0_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2496279397051484,
+        "best_late_space": 0.26136557524533105,
+        "early_any": 0.26136557524533105,
+        "early_space": 0.26136557524533105,
+        "memory3": 0.26463296046393087,
+        "space": 0.26136557524533105,
+        "time": 0.2496279397051484
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1egw_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.34727449623530376,
+        "best_late_space": 0.34727449623530376,
+        "early_any": 0.4421561428976563,
+        "early_space": 0.4421561428976563,
+        "memory3": 0.3588675343694859,
+        "space": 0.4421561428976563,
+        "time": 0.3538039123945888
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1egw_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.39606981578703654,
+        "best_late_space": 0.3978643371578949,
+        "early_any": 0.44466544294683413,
+        "early_space": 0.44466544294683413,
+        "memory3": 0.39606981578703654,
+        "space": 0.44466544294683413,
+        "time": 0.4069425847968528
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:4jo7_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.23810906764178064,
+        "best_late_space": 0.23944743965780554,
+        "early_any": 0.2433706445749575,
+        "early_space": 0.23944743965780554,
+        "memory3": 0.23810906764178064,
+        "space": 0.2644693920977384,
+        "time": 0.2433706445749575
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:4jo7_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.15039692930306722,
+        "best_late_space": 0.15039692930306722,
+        "early_any": 0.15039692930306722,
+        "early_space": 0.15039692930306722,
+        "memory3": 0.1715010206119456,
+        "space": 0.15039692930306722,
+        "time": 0.15710341846692202
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1mk0_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.29555448376005966,
+        "best_late_space": 0.29555448376005966,
+        "early_any": 0.2966133304674659,
+        "early_space": 0.3016794236141403,
+        "memory3": 0.29941003071724076,
+        "space": 0.29555448376005966,
+        "time": 0.2966133304674659
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1mk0_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.10885585085098419,
+        "best_late_space": 0.10885585085098419,
+        "early_any": 0.1104927191396392,
+        "early_space": 0.1104927191396392,
+        "memory3": 0.11557815659086747,
+        "space": 0.1104927191396392,
+        "time": 0.11327625862991508
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1m9z_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.26654821147927804,
+        "best_late_space": 0.26654821147927804,
+        "early_any": 0.26654821147927804,
+        "early_space": 0.26654821147927804,
+        "memory3": 0.27526019797205853,
+        "space": 0.26654821147927804,
+        "time": 0.2783973980322043
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1m9z_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.33549837846485725,
+        "best_late_space": 0.3374605475085975,
+        "early_any": 0.3381638398100466,
+        "early_space": 0.3381638398100466,
+        "memory3": 0.33549837846485725,
+        "space": 0.3398766007989475,
+        "time": 0.33723975236434417
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1njh_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.16305894288538111,
+        "best_late_space": 0.16323526425228796,
+        "early_any": 0.16305894288538111,
+        "early_space": 0.164784099680094,
+        "memory3": 0.16467155148394694,
+        "space": 0.164784099680094,
+        "time": 0.16305894288538111
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_soft",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1njh_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.25532453100732655,
+        "best_late_space": 0.25532453100732655,
+        "early_any": 0.257987521745932,
+        "early_space": 0.257987521745932,
+        "memory3": 0.25766597285616843,
+        "space": 0.26450342475127364,
+        "time": 0.26095079331727006
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:5btz_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2733445498841563,
+        "best_late_space": 0.2733445498841563,
+        "early_any": 0.2744474969879046,
+        "early_space": 0.2744474969879046,
+        "memory3": 0.28115666740127426,
+        "space": 0.2744474969879046,
+        "time": 0.275455262965352
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:5btz_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.20928528137344235,
+        "best_late_space": 0.21774831019671992,
+        "early_any": 0.20928528137344235,
+        "early_space": 0.21774831019671992,
+        "memory3": 0.21741504370633893,
+        "space": 0.2180715685414719,
+        "time": 0.20928528137344235
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3zrg_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.18236750127088078,
+        "best_late_space": 0.18291496313150982,
+        "early_any": 0.18291496313150982,
+        "early_space": 0.18291496313150982,
+        "memory3": 0.19309485350045288,
+        "space": 0.18291496313150982,
+        "time": 0.18236750127088078
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3zrg_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2945473726063963,
+        "best_late_space": 0.2945473726063963,
+        "early_any": 0.3156682486996701,
+        "early_space": 0.3156682486996701,
+        "memory3": 0.2978090577291991,
+        "space": 0.2945473726063963,
+        "time": 0.3011770170547791
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2e6x_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1649150441036855,
+        "best_late_space": 0.16874275208160117,
+        "early_any": 0.16874275208160117,
+        "early_space": 0.16874275208160117,
+        "memory3": 0.1708848466997417,
+        "space": 0.16874275208160117,
+        "time": 0.1649150441036855
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2e6x_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.13036656344644662,
+        "best_late_space": 0.13036656344644662,
+        "early_any": 0.1321722956542027,
+        "early_space": 0.1321722956542027,
+        "memory3": 0.14458140258106866,
+        "space": 0.1321722956542027,
+        "time": 0.1457442127510289
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3hgl_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.21934112212464493,
+        "best_late_space": 0.2200968531027653,
+        "early_any": 0.22711474517488175,
+        "early_space": 0.22711474517488175,
+        "memory3": 0.2215559567105143,
+        "space": 0.22703389953204903,
+        "time": 0.21934112212464493
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:3hgl_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.282587759763772,
+        "best_late_space": 0.282587759763772,
+        "early_any": 0.282587759763772,
+        "early_space": 0.282587759763772,
+        "memory3": 0.30555444372991375,
+        "space": 0.3102327600060822,
+        "time": 0.29808327070684487
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1wqj_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2097953592375462,
+        "best_late_space": 0.2097953592375462,
+        "early_any": 0.2177543926947174,
+        "early_space": 0.2177543926947174,
+        "memory3": 0.22754064183200243,
+        "space": 0.2177543926947174,
+        "time": 0.2161777037143446
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1wqj_B",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.25299903548733554,
+        "best_late_space": 0.25299903548733554,
+        "early_any": 0.25299903548733554,
+        "early_space": 0.25299903548733554,
+        "memory3": 0.25355907084881996,
+        "space": 0.25299903548733554,
+        "time": 0.2538404659061934
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:2o4t_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2275859787880216,
+        "best_late_space": 0.2275859787880216,
+        "early_any": 0.2275859787880216,
+        "early_space": 0.2275859787880216,
+        "memory3": 0.23337451544856436,
+        "space": 0.2275859787880216,
+        "time": 0.2331019194459348
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:2o4t_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1524252865411754,
+        "best_late_space": 0.16243159259376969,
+        "early_any": 0.2608888937082104,
+        "early_space": 0.2608888937082104,
+        "memory3": 0.16000372800526722,
+        "space": 0.1875382632379182,
+        "time": 0.1524252865411754
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:4cv4_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2795496435406935,
+        "best_late_space": 0.2849403902768692,
+        "early_any": 0.28680744559606447,
+        "early_space": 0.28680744559606447,
+        "memory3": 0.28485085281656547,
+        "space": 0.2849403902768692,
+        "time": 0.2795496435406935
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "time",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:4cv4_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.27250204871647227,
+        "best_late_space": 0.280295794599779,
+        "early_any": 0.27250204871647227,
+        "early_space": 0.280295794599779,
+        "memory3": 0.2804980902815489,
+        "space": 0.2861787311526291,
+        "time": 0.27250204871647227
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1utg_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.09530981795593174,
+        "best_late_space": 0.09745935644541621,
+        "early_any": 0.11148896114795333,
+        "early_space": 0.11148896114795333,
+        "memory3": 0.09732782113192574,
+        "space": 0.09791425620881807,
+        "time": 0.09530981795593174
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "memory3",
+        "best_late_space": "native_soft",
+        "early_any": "native_soft",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:1utg_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.18164732608612275,
+        "best_late_space": 0.18223380953414295,
+        "early_any": 0.18223380953414295,
+        "early_space": 0.18223380953414295,
+        "memory3": 0.18164732608612275,
+        "space": 0.19064779055048864,
+        "time": 0.1843258571274391
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3emi_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.26989340699107456,
+        "best_late_space": 0.26989340699107456,
+        "early_any": 0.3305278160321452,
+        "early_space": 0.3305278160321452,
+        "memory3": 0.37551686894018155,
+        "space": 0.3305278160321452,
+        "time": 0.36447524170116813
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3emi_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.18669802204511607,
+        "best_late_space": 0.18669802204511607,
+        "early_any": 0.1930292616124912,
+        "early_space": 0.1930292616124912,
+        "memory3": 0.1898614271171117,
+        "space": 0.1930292616124912,
+        "time": 0.19148050604091083
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:1qau_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.22768596898752044,
+        "best_late_space": 0.22768596898752044,
+        "early_any": 0.22768596898752044,
+        "early_space": 0.22768596898752044,
+        "memory3": 0.23394103822954457,
+        "space": 0.22921856737802657,
+        "time": 0.2336119592595741
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:1qau_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.2226884477517335,
+        "best_late_space": 0.2226884477517335,
+        "early_any": 0.2226884477517335,
+        "early_space": 0.2226884477517335,
+        "memory3": 0.23254328654248688,
+        "space": 0.2226884477517335,
+        "time": 0.23998575513234988
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_margin",
+        "early_any": "extra_margin",
+        "early_space": "extra_margin"
+      },
+      "cluster": "ATLAS:4xqm_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.17159224808873227,
+        "best_late_space": 0.17227911407232788,
+        "early_any": 0.17252220453754488,
+        "early_space": 0.17252220453754488,
+        "memory3": 0.17327139232488323,
+        "space": 0.17227911407232788,
+        "time": 0.17159224808873227
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:4xqm_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.23922011744146088,
+        "best_late_space": 0.23922011744146088,
+        "early_any": 0.23922011744146088,
+        "early_space": 0.23922011744146088,
+        "memory3": 0.2474272496555178,
+        "space": 0.23922011744146088,
+        "time": 0.24661319223653136
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "native_soft",
+        "early_space": "native_soft"
+      },
+      "cluster": "ATLAS:4gn0_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.1734194162772494,
+        "best_late_space": 0.1734194162772494,
+        "early_any": 0.17553854743520533,
+        "early_space": 0.17553854743520533,
+        "memory3": 0.17576292041068062,
+        "space": 0.17989029021155098,
+        "time": 0.17753380125894438
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "native_margin",
+        "best_late_space": "native_margin",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:4gn0_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.15244384360254845,
+        "best_late_space": 0.15244384360254845,
+        "early_any": 0.15244384360254845,
+        "early_space": 0.15244384360254845,
+        "memory3": 0.16004869706190147,
+        "space": 0.15244384360254845,
+        "time": 0.15863592697578324
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    },
+    {
+      "chosen": {
+        "best_late_any": "time",
+        "best_late_space": "native_soft",
+        "early_any": "native_margin",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3ino_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.28317060772314834,
+        "best_late_space": 0.2850449777519237,
+        "early_any": 0.28581387590752944,
+        "early_space": 0.28581387590752944,
+        "memory3": 0.28622333060511057,
+        "space": 0.28581387590752944,
+        "time": 0.28317060772314834
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.0"
+    },
+    {
+      "chosen": {
+        "best_late_any": "extra_margin",
+        "best_late_space": "extra_margin",
+        "early_any": "time",
+        "early_space": "native_margin"
+      },
+      "cluster": "ATLAS:3ino_A",
+      "earliest": 20,
+      "late_score": {
+        "best_late_any": 0.28319812156076646,
+        "best_late_space": 0.28319812156076646,
+        "early_any": 0.2864375717457732,
+        "early_space": 0.2864274126270408,
+        "memory3": 0.2864585596880612,
+        "space": 0.2864274126270408,
+        "time": 0.2864375717457732
+      },
+      "later_first": 517,
+      "status": "scored",
+      "task": "Q3.1"
+    }
+  ],
+  "score": "Original Q3 W1+ACF on each window half and seed, no changes to registered full-window scoring.",
+  "scores": {
+    "best_late_any": 0.22588926399506304,
+    "best_late_space": 0.2272228478927593,
+    "early_any": 0.2329785199295819,
+    "early_space": 0.2335362661113262,
+    "memory3": 0.23393563125096878,
+    "space": 0.23425547428897672,
+    "time": 0.23233098267447813
+  }
+}
