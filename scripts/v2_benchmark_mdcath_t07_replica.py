@@ -88,7 +88,7 @@ def forecast_before_labels(values, starts, width, horizon, predict):
     eligible = history[:, -1] < coverage.THRESHOLD
     origins, history = complete[eligible], history[eligible]
     predictions = predict(origins, history) if len(origins) else {}
-    labels = coverage.event_labels(values, starts, horizon)
+    labels = coverage.event_labels(values, starts.tolist(), horizon)
     if origins.tolist() != labels["eligible_origins"]:
         raise ValueError("the held-replica eligibility differs from the registered Brier labeler")
     onset_frames = dict(labels["positive_onset_frames"])
@@ -181,17 +181,17 @@ def main():
             row["coverage_gate_met"] = (row["positive_clusters"] >= gate["min_positive_clusters"]
                                         and row["distinct_region_episodes"] >= gate["min_distinct_region_episodes"])
         summary = controls.summarize(scores, counts, protocol["temperatures"], track=TRACK)
+        coverage._write(paths["coverage"], dict(config_sha256=digest, rows=coverage_rows, summary=counts))
+        with paths["raw"].open("xb") as stream:
+            with gzip.GzipFile(fileobj=stream, mode="wb", mtime=0) as writer:
+                writer.write(json.dumps(scores, allow_nan=False, separators=(",", ":")).encode())
+        coverage._write(paths["summary"], dict(config_sha256=digest, coverage_sha256=coverage._digest(paths["coverage"]),
+            raw_sha256=coverage._digest(paths["raw"]), elapsed_s=perf_counter() - start, failures=[],
+            fitted_on_evaluation=False, timings_s=dict(timings), by_temperature=summary))
     except Exception:
         coverage._write(paths["failure"], dict(config_sha256=digest, error=traceback.format_exc(),
                                              elapsed_s=perf_counter() - start, timings_s=dict(timings)))
         raise
-    coverage._write(paths["coverage"], dict(config_sha256=digest, rows=coverage_rows, summary=counts))
-    with paths["raw"].open("xb") as stream:
-        with gzip.GzipFile(fileobj=stream, mode="wb", mtime=0) as writer:
-            writer.write(json.dumps(scores, allow_nan=False, separators=(",", ":")).encode())
-    coverage._write(paths["summary"], dict(config_sha256=digest, coverage_sha256=coverage._digest(paths["coverage"]),
-        raw_sha256=coverage._digest(paths["raw"]), elapsed_s=perf_counter() - start, failures=[],
-        fitted_on_evaluation=False, timings_s=dict(timings), by_temperature=summary))
     for temp, group in summary.items():
         print(temp, group["coverage"], {k: round(v["macro_score"], 6) for k, v in group["scores"]["T07"].items()})
 

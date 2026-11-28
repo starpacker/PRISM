@@ -1,3 +1,5 @@
+import json
+
 import numpy as np
 import pytest
 
@@ -46,3 +48,4 @@ def test_holdout_forecast_precedes_label_extraction_and_uses_only_permitted_hist
     assert onsets == [3]
     assert history.shape == (len(origins), 3)
     np.testing.assert_array_equal(probabilities["arm"], [[.3]])
+    assert json.loads(json.dumps(labelled))["positive_onset_frames"] == [[2, 3]]
