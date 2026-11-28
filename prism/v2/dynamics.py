@@ -114,12 +114,17 @@ class TokenDynamics:
         h = history[None] if single else history
         if h.ndim != 3 or h.shape[1:] != (self.history, self.mean.size):
             raise ValueError("history shape does not match the model")
-        z = (h - self.mean) / self.scale
-        x = _lag_inputs(z)
-        mean = x @ self.coef
-        noise = rng.normal(size=(len(x), self.mean.size)) @ self.noise.T
-        out = (mean + noise) * self.scale + self.mean
+        out = self.step_with_innovation(h, rng.normal(size=(len(h), self.mean.size)))
         return out[0] if single else out
+
+    def step_with_innovation(self, histories: np.ndarray, innovation: np.ndarray) -> np.ndarray:
+        """Advance a batch with supplied standard-normal increments."""
+        if (histories.ndim != 3 or histories.shape[1:] != (self.history, self.mean.size)
+                or innovation.shape != (len(histories), self.mean.size)):
+            raise ValueError("history or innovation shape does not match the model")
+        z = (histories - self.mean) / self.scale
+        mean = _lag_inputs(z) @ self.coef
+        return (mean + innovation @ self.noise.T) * self.scale + self.mean
 
 
 def _lag_inputs(z: np.ndarray) -> np.ndarray:

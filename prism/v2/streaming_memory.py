@@ -50,3 +50,25 @@ class StreamingMemory:
             state[:, 0] = self.decay * state[:, 0] + (1 - self.decay) * state[:, 1]
             state[:, 1] = paths[:, t]
         return paths
+
+    def generate_batch(self, observed, innovations):
+        """Roll out independent prefixes with explicit (batch, samples, steps, d) noise."""
+        observed, innovations = (np.asarray(x, dtype=float) for x in (observed, innovations))
+        d = self.transition.mean.size
+        if (observed.ndim != 3 or observed.shape[1:] != (self.observed_frames, d)
+                or not np.isfinite(observed).all()):
+            raise ValueError("rollout requires exactly the declared initial history")
+        if (innovations.ndim != 4 or innovations.shape[0] != len(observed) or innovations.shape[3] != d
+                or min(innovations.shape) < 1 or not np.isfinite(innovations).all()):
+            raise ValueError("expected finite batch/sample/step innovations")
+        batch, samples, steps, _ = innovations.shape
+        summary = discounted_past(observed.swapaxes(0, 1), self.decay)[-1]
+        initial = np.stack((summary, observed[:, -1]), axis=1)
+        state = np.broadcast_to(initial[:, None], (batch, samples, 2, d)).copy().reshape(-1, 2, d)
+        paths = np.empty((batch, samples, steps, d))
+        for t in range(steps):
+            following = self.transition.step_with_innovation(state, innovations[:, :, t].reshape(-1, d))
+            state[:, 0] = self.decay * state[:, 0] + (1.0 - self.decay) * state[:, 1]
+            state[:, 1] = following
+            paths[:, :, t] = following.reshape(batch, samples, d)
+        return paths

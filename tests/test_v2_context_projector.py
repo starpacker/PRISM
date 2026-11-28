@@ -1,0 +1,163 @@
+from dataclasses import replace
+
+import numpy as np
+import pytest
+
+from prism.v2.operators import Structure
+from prism.v2.query_projector import project_query
+from prism.v2.taskspec import parse_task
+
+
+def _structure():
+    index = np.arange(24)
+    xyz = np.column_stack((index * 0.3, np.sin(index), np.cos(index)))
+    return Structure(
+        xyz_nm=xyz[None], mass=np.ones(24), residue_index=index,
+        residue_name=np.full(24, "ALA"), atom_name=np.full(24, "CA"),
+        chain_id=np.full(24, "A"), element=np.full(24, "C"),
+    )
+
+
+def _task(left, right, direction="above"):
+    def point(residue):
+        return {"op": "center", "select": {"residues": [residue], "names": ["CA"]}}
+
+    return parse_task({
+        "id": f"distance_{left}_{right}_{direction}",
+        "observable": {"op": "distance", "a": point(left), "b": point(right), "quantize": -1},
+        "prediction": {
+            "type": "first_passage", "unit": "nm", "threshold": 0.8,
+            "direction": direction, "horizon_ns": 1.0, "dwell_ns": 0.2,
+        },
+        "protocol": {"observed_history_ns": 0.4, "stride_ns": 0.1},
+    })
+
+
+def test_candidates_follow_bound_atoms_and_exclude_exact_target():
+    from prism.v2.context_projector import propose_context
+
+    structure = _structure()
+    left = _task(5, 13)
+    right = _task(10, 21)
+    options = propose_context(structure, project_query(left, structure))
+    changed = propose_context(structure, project_query(right, structure))
+    by_name = {option.name: option.atoms for option in options}
+    assert by_name["left_backward"] == (3, 5)
+    assert by_name["right_forward"] == (13, 15)
+    assert by_name["bridge_backward"] == (5, 11)
+    assert (5, 13) not in by_name.values()
+    assert by_name != {option.name: option.atoms for option in changed}
+    assert set(by_name["remote"]).isdisjoint({5, 13})
+
+
+def test_context_features_change_on_query_swap_but_require_legal_prefix():
+    from prism.v2.context_projector import context_features, measure_context, propose_context
+
+    static = _structure()
+    task = _task(5, 13)
+    other = _task(10, 21)
+    bound, swapped = project_query(task, static), project_query(other, static)
+    pool = propose_context(static, bound)
+    xyz = np.repeat(static.xyz_nm, 5, axis=0)
+    xyz[-1, 5, 0] += 0.09
+    history = replace(static, xyz_nm=xyz)
+    target = project_query(task, history).values
+    context = measure_context(history, pool)
+    static_inputs, full_inputs = context_features(task, static, bound, pool, target, context)
+    swapped_inputs, _ = context_features(other, static, swapped, pool,
+                                         project_query(other, history).values, context)
+    assert static_inputs.shape[0] == len(pool)
+    assert full_inputs.shape[1] > static_inputs.shape[1]
+    assert not np.array_equal(static_inputs, swapped_inputs)
+    np.testing.assert_allclose(context[:, 0], np.linalg.norm(xyz[:, 3] - xyz[:, 5], axis=1))
+    with pytest.raises(ValueError, match="history"):
+        context_features(task, static, bound, pool, target[:-1], context[:-1])
+
+
+def test_gain_ranker_selects_positive_context_and_stops_on_negative_gain():
+    from prism.v2.context_projector import GainRanker
+
+    features = np.array([[-2.0], [-1.0], [1.0], [2.0]])
+    ranker = GainRanker.fit(features, features[:, 0], np.ones(4), ridge=0.01)
+    assert ranker.choose(np.array([[-2.0], [1.5]]), allow_stop=True) == 1
+    assert ranker.choose(np.array([[-2.0], [-1.0]]), allow_stop=True) == -1
+    assert ranker.choose(np.array([[-2.0], [-1.0]]), allow_stop=False) == 1
+
+
+def test_deployed_projector_keeps_exact_target_when_program_budget_excludes_context():
+    from prism.v2.context_projector import GainRanker
+
+    static = _structure()
+    task = _task(5, 13)
+    task = replace(task, budget=replace(task.budget, max_program_nodes=task.observable.n_nodes))
+    observed = replace(static, xyz_nm=np.repeat(static.xyz_nm, 5, axis=0))
+    ranker = GainRanker(np.zeros(44), np.ones(44), np.zeros(44), 1.0)
+    mapping, values = ranker.project(task, static, observed, allow_stop=False)
+    assert mapping.dim == 1
+    np.testing.assert_allclose(values[:, 0], 2.8374284251091213)
+
+
+def test_deployed_projector_rejects_a_reference_with_a_different_atom_order():
+    from prism.v2.context_projector import GainRanker
+
+    static = _structure()
+    task = _task(5, 13)
+    observed = replace(static, xyz_nm=np.repeat(static.xyz_nm, 5, axis=0))
+    reordered = replace(static, residue_index=static.residue_index[::-1])
+    ranker = GainRanker(np.zeros(44), np.ones(44), np.zeros(44), 1.0)
+    with pytest.raises(ValueError, match="atom order"):
+        ranker.project(task, reordered, observed)
+
+
+def test_stream_batch_uses_explicit_noise_and_matches_serial_rollout():
+    from prism.v2.dynamics import make_windows
+    from prism.v2.streaming_memory import StreamingMemory
+
+    rng = np.random.default_rng(7)
+    series = rng.normal(size=(80, 2))
+    histories, futures = make_windows(series, 6)
+    model = StreamingMemory.fit(histories, futures, half_life_ns=1.0, stride_ns=0.1)
+    seed, steps, samples = 91, 7, 4
+    innovations = np.random.default_rng(seed).normal(size=(steps, samples, 2)).transpose(1, 0, 2)
+    full = model.generate_batch(histories[:2], np.broadcast_to(innovations, (2, *innovations.shape)))
+    reference = np.stack([model.generate(x, steps, samples, seed) for x in histories[:2]])
+    np.testing.assert_allclose(full, reference, atol=2e-15, rtol=1e-14)
+    with pytest.raises(ValueError, match="history"):
+        model.generate_batch(histories[:2, :-1], np.broadcast_to(innovations, (2, *innovations.shape)))
+
+
+def test_batched_projector_scores_preserve_the_registered_metrics():
+    from prism.v2.benchmark_scores import score_paths
+    from prism.v2.labels import FutureLabel, label_future
+    from scripts.v2_benchmark_atlas_context import score_ensembles
+    from scripts.v2_benchmark_task_coverage import circular_energy
+
+    rng = np.random.default_rng(24)
+    paths = rng.uniform(-np.pi, np.pi, size=(2, 3, 8, 10))
+    truth = rng.uniform(-np.pi, np.pi, size=(2, 10))
+    label = [FutureLabel(4, 10, values=future) for future in truth]
+    actual = score_ensembles(None, "T02", paths, label)
+    expected = [[circular_energy(p, truth[i]) for p in batch] for i, batch in enumerate(paths)]
+    np.testing.assert_allclose(actual, expected, atol=1e-14)
+
+    task = _task(5, 13)
+    paths = np.abs(paths) / np.pi
+    labels = [label_future(task, np.r_[np.full(5, 0.1), future], 4)
+              for future in (np.full(10, .80), np.full(10, .81))]
+    actual = score_ensembles(task, "T04", paths, labels)
+    expected = [[score_paths(task, p, labels[i]) for p in batch] for i, batch in enumerate(paths)]
+    np.testing.assert_allclose(actual, expected, atol=1e-14)
+
+
+def test_training_folds_cannot_assign_development_or_split_a_sequence_group():
+    from scripts.v2_benchmark_atlas_context import fold_assignment
+
+    rows = [{"system": system, "cluster": cluster, "track": "train"}
+            for system, cluster in (("a", "groupAB"), ("b", "groupAB"), ("c", "groupC"), ("d", "groupD"))]
+    split = fold_assignment(rows, folds=3, seed=4)
+    assert sorted(split) == ["groupAB", "groupC", "groupD"]
+    assert sorted(split.values()) == [0, 1, 2]
+    assert split == fold_assignment(rows[::-1], folds=3, seed=4)
+    with pytest.raises(ValueError, match="training"):
+        fold_assignment([*rows, {"system": "e", "cluster": "groupE", "track": "validation_protein"}],
+                        folds=3, seed=4)

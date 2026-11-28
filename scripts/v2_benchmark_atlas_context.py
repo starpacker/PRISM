@@ -1,0 +1,511 @@
+"""Train and evaluate a query-conditioned context projector on frozen ATLAS tracks."""
+
+from argparse import ArgumentParser
+from collections import defaultdict
+from dataclasses import dataclass, replace
+import gzip
+from hashlib import sha256
+import json
+from pathlib import Path
+import subprocess
+import time
+import tomllib
+import traceback
+
+import mdtraj as md
+import numpy as np
+from numpy.lib.stride_tricks import sliding_window_view
+
+from prism import data
+from prism.v2 import atlas
+from prism.v2.context_projector import (
+    GainRanker, context_features, context_mapping, measure_context, propose_context,
+)
+from prism.v2.labels import in_state, label_future
+from prism.v2.operators import execute
+from prism.v2.query_projector import project_query
+from prism.v2.streaming_memory import StreamingMemory
+from prism.v2.taskspec import parse_task
+from scripts import v2_benchmark_atlas_controls as controls
+from scripts import v2_benchmark_task_coverage as coverage
+from scripts import v2_benchmark_task_coverage_v2 as extension
+
+
+ROOT = coverage.ROOT
+REFERENCE = coverage.DEST / "atlas_controls_t02_t04_v1_raw.json"
+REFERENCE_CONFIG = coverage.DEST / "atlas_controls_t02_t04_v1_config.json"
+REFERENCE_SHA256 = "fb78167c73ba30e2938e6e06186adc33c2f51a149c46457f89a9e994ec7fb305"
+REFERENCE_CONFIG_SHA256 = "4896363a9ebac48ee562d1ac84ef8d5f1ff3ba863639bec9e4fcc339de69acdf"
+HALF_LIFE_NS = 1.0
+GAIN_RIDGE = 0.1
+FOLDS = 5
+FOLD_SEED = 20261203
+SEEDS = controls.SEEDS
+SAMPLES = controls.ROLLOUT_SAMPLES
+POLICIES = ("fixed_by_kind", "uniform", "static_rank", "learned_rank",
+            "learned_stop", "task_swap", "oracle")
+
+
+@dataclass(frozen=True)
+class QueryTrace:
+    task: object
+    family: str
+    kind: str
+    bound: object
+    target: np.ndarray
+    candidates: tuple
+    context: np.ndarray
+    maps: tuple
+    starts: tuple
+
+    @property
+    def model_group(self):
+        return self.kind if self.family == "T02" else "distance"
+
+
+@dataclass(frozen=True)
+class Case:
+    metadata: dict
+    reference: object
+    queries: tuple[QueryTrace, ...]
+
+
+def fold_assignment(rows, *, folds, seed):
+    if any(row["track"] != "train" for row in rows):
+        raise ValueError("utility folds require training cases only")
+    groups = {row["cluster"] for row in rows}
+    if folds < 2 or len(groups) < folds:
+        raise ValueError("too few independent training clusters")
+    ordered = sorted(groups, key=lambda group: (sha256(f"{seed}:{group}".encode()).digest(), group))
+    return {key: i % folds for i, key in enumerate(ordered)}
+
+
+def load_inputs():
+    paths = (controls.FROZEN_CONFIG, controls.FROZEN_RAW, REFERENCE_CONFIG, REFERENCE)
+    cohort, archive, reference_config, reference = (json.loads(p.read_bytes()) for p in paths)
+    hashes = {p: coverage._digest(p) for p in paths}
+    if (hashes[paths[0]] != controls.FROZEN_CONFIG_HASH or hashes[paths[1]] != controls.FROZEN_RAW_HASH
+            or hashes[REFERENCE] != REFERENCE_SHA256 or hashes[REFERENCE_CONFIG] != REFERENCE_CONFIG_SHA256
+            or archive["protocol_sha256"] != hashes[paths[0]] or archive["failures"]
+            or reference_config["cohort_sha256"] != hashes[paths[0]]
+            or reference_config["label_archive_sha256"] != hashes[paths[1]]
+            or reference["config_sha256"] != hashes[paths[2]] or reference["failures"]):
+        raise ValueError("frozen ATLAS cohort, labels or matched controls changed")
+    groups = defaultdict(set)
+    for case, row in zip(cohort["cases"], archive["rows"], strict=True):
+        extension.validate_reused_row(case, row)
+        groups[case["track"]].add(case["cluster"])
+    if (set(groups) != controls.TRACKS or groups["train"] & groups["validation_protein"]
+            or groups["train"] != groups["validation_replica"]):
+        raise ValueError("inconsistent cohort or independent replica assignment")
+    return cohort, archive, reference, {str(p.relative_to(ROOT)): h for p, h in hashes.items()}
+
+
+def project_case(atlas_root, case, archive):
+    pdb = atlas_root / case["pdb"]
+    xtc = atlas_root / case["xtc"]
+    if coverage._digest(pdb) != case["pdb_sha256"] or coverage._tag(xtc) != case["xtc_stat"]:
+        raise ValueError(f"{case['system']} source changed")
+    replica = data.inspect_atlas(pdb, case["replica"])
+    if sha256(replica.sequence.encode()).hexdigest() != case["seq_hash"]:
+        raise ValueError(f"{case['system']} sequence changed")
+    stride = round(coverage.STRIDE_NS / replica.dt_ns)
+    if stride < 1 or not np.isclose(stride * replica.dt_ns, coverage.STRIDE_NS, rtol=0, atol=1e-8):
+        raise ValueError("source grid differs from the frozen benchmark")
+    observed = atlas.build_structure(replica, np.arange(0, replica.n_frames, stride))
+    if observed.n_frames != archive["sampled_frames"] or coverage._tag(replica.path) != case["xtc_stat"]:
+        raise ValueError(f"{case['system']} source changed during projection")
+    reference = replace(observed, xyz_nm=md.load_pdb(str(pdb)).xyz.astype(float))
+    queries = []
+    for description, windows in zip(case["queries"], archive["queries"], strict=True):
+        task = parse_task(description["task"])
+        bound = project_query(task, reference)
+        if bound.atom_indices != tuple(sorted(description["atom_indices"])):
+            raise ValueError(f"target support changed: {task.id}")
+        candidates = propose_context(reference, bound)
+        maps = tuple(context_mapping(task, bound, candidate).hash for candidate in candidates)
+        target = execute(task.observable, observed)
+        context = measure_context(observed, candidates)
+        if not np.isfinite(target).all():
+            raise ValueError(f"invalid target measurement: {task.id}")
+        origins = coverage.window_origins(len(target), task.protocol.history_frames, task.horizon_frames)
+        if description["family"] == "T02":
+            if list(origins) != windows["eligible_starts"]:
+                raise ValueError(f"torsion windows changed: {task.id}")
+            starts = tuple(origins)
+        else:
+            risk = coverage.contact_windows(target, origins, task)
+            if risk != windows["risk_windows"]:
+                raise ValueError(f"contact labels changed: {task.id}")
+            starts = tuple(row["start"] for row in risk)
+        queries.append(QueryTrace(task, description["family"], description["kind"], bound,
+                                  target, candidates, context, maps, starts))
+    return Case(case, reference, tuple(queries))
+
+
+def fit_dynamics(cases):
+    target_blocks = defaultdict(list)
+    augmented_blocks = defaultdict(list)
+    for case in cases:
+        if case.metadata["track"] != "train":
+            raise ValueError("dynamics must only fit training replicas")
+        for query in case.queries:
+            if query.kind == "break":
+                continue
+            width = query.task.protocol.history_frames
+            target = controls.encode(query.family, query.target)
+            context = np.log(query.context)
+            starts = np.arange(0, len(target) - width, controls.FIT_HOP)
+            indices = starts[:, None] + np.arange(width)
+            x, y = target[indices], target[starts + width]
+            target_blocks[query.model_group].append((x, y[:, None]))
+            x_context = context[indices].swapaxes(1, 2)[..., None]
+            y_context = context[starts + width, :, None]
+            n, k = x_context.shape[:2]
+            augmented_x = np.concatenate((np.broadcast_to(x[:, None], (n, k, *x.shape[1:])),
+                                          x_context), axis=-1)
+            augmented_y = np.concatenate((np.broadcast_to(y[:, None], (n, k, y.shape[-1])),
+                                          y_context), axis=-1)
+            augmented_blocks[query.model_group].append((
+                augmented_x.reshape(-1, width, target.shape[-1] + 1),
+                augmented_y.reshape(-1, 1, target.shape[-1] + 1),
+            ))
+    models, counts = {}, {}
+    for label, blocks in (("target", target_blocks), ("augmented", augmented_blocks)):
+        for group, items in blocks.items():
+            x, y = (np.concatenate([item[i] for item in items]) for i in (0, 1))
+            models[group, label] = StreamingMemory.fit(x, y, half_life_ns=HALF_LIFE_NS,
+                                                     stride_ns=coverage.STRIDE_NS, ridge=controls.RIDGE)
+            counts[f"{group}:{label}"] = len(x)
+    return models, counts
+
+
+def score_ensembles(task, family, paths, labels):
+    """Apply the registered metrics to (windows, candidates, samples, leads)."""
+    if paths.ndim != 4 or len(paths) != len(labels) or not np.isfinite(paths).all():
+        raise ValueError("invalid batched physical forecasts or reference windows")
+    if family == "T02":
+        truth = np.stack([label.values for label in labels])
+        # For signed angles on [-pi, pi], sorted half-angle differences have
+        # nonnegative sine. The prefix sums compute exactly the pair term.
+        angles = np.sort(paths, axis=2) * 0.5
+        sine, cosine = np.sin(angles), np.cos(angles)
+        pair_sum = (sine * np.cumsum(cosine, axis=2) - cosine * np.cumsum(sine, axis=2)).sum(axis=2)
+        spread = 2 * pair_sum.mean(axis=-1) / paths.shape[2]**2
+        error = 2 * np.abs(np.sin((paths - truth[:, None, None, :]) / 2)).mean(axis=(-1, -2))
+        return error - spread
+    if family != "T04":
+        raise ValueError(f"unsupported score family: {family}")
+    states = in_state(paths, task.prediction.threshold, task.prediction.direction)
+    hit = sliding_window_view(states, task.dwell_frames, axis=-1).all(axis=-1).any(axis=-1)
+    probability = hit.mean(axis=-1)
+    observed = np.array([label.event for label in labels], dtype=bool)
+    return (probability - observed[:, None]) ** 2
+
+
+def observed_inputs(case, query):
+    width = query.task.protocol.history_frames
+    indices = np.asarray(query.starts)[:, None] - width + 1 + np.arange(width)
+    target, context = query.target[indices, None], query.context[indices]
+    features = context_features(query.task, case.reference, query.bound, query.candidates, target, context)
+    return indices, target, context, features
+
+
+def physical_forecasts(identities, models, query, target, context, timings):
+    """Free rollouts from the observed histories and seeded innovations only."""
+    start_time = time.perf_counter()
+    encoded = controls.encode(query.family, target[..., 0])
+    context = np.log(context)
+    n, width, k = context.shape
+    d = encoded.shape[-1]
+    history = np.concatenate((np.broadcast_to(encoded[:, None], (n, k, width, d)),
+                              context.swapaxes(1, 2)[..., None]), axis=-1).reshape(n * k, width, d + 1)
+    target_model = models[query.model_group, "target"]
+    context_model = models[query.model_group, "augmented"]
+    ids = [int.from_bytes(sha256(json.dumps(key).encode()).digest()[:4], "little") for key in identities]
+    steps = query.task.horizon_frames
+    timings["assemble_model_inputs_s"] += time.perf_counter() - start_time
+    for seed in SEEDS:
+        start_time = time.perf_counter()
+        noise = np.stack([
+            np.random.default_rng(np.random.SeedSequence([seed, key])).normal(size=(steps, SAMPLES, d + 1))
+            for key in ids
+        ]).swapaxes(1, 2)
+        timings["sample_innovations_s"] += time.perf_counter() - start_time
+        start_time = time.perf_counter()
+        target_paths = target_model.generate_batch(encoded, noise[..., :d])
+        timings["rollout_target_s"] += time.perf_counter() - start_time
+        start_time = time.perf_counter()
+        aux_noise = np.repeat(noise, k, axis=0)
+        candidate_paths = context_model.generate_batch(history, aux_noise)
+        timings["rollout_all_candidates_s"] += time.perf_counter() - start_time
+        candidate_paths = candidate_paths.reshape(n, k, SAMPLES, steps, d + 1)
+        yield controls.decode(query.family, target_paths)[:, None], controls.decode(query.family, candidate_paths[..., :d])
+
+
+def measure(case, query, models, target, context, timings):
+    identity = {field: case.metadata[field] for field in extension.KEY_FIELDS}
+    rows = [dict(identity, origin=origin, family=query.family, query=query.task.id, kind=query.kind)
+            for origin in query.starts]
+    identifiers = [controls._window_key(row) for row in rows]
+    # Future labels are used here, after the predictor has received separate histories.
+    labels = [label_future(query.task, query.target, origin) for origin in query.starts]
+    per_seed = []
+    for target_paths, candidate_paths in physical_forecasts(identifiers, models, query, target, context, timings):
+        tick = time.perf_counter()
+        scores = score_ensembles(query.task, query.family, np.concatenate((target_paths, candidate_paths), axis=1), labels)
+        per_seed.append(scores)
+        timings["score_s"] += time.perf_counter() - tick
+    return rows, np.stack(per_seed, axis=-1)
+
+
+def fit_utility(records):
+    groups = defaultdict(int)
+    for case, query, _, static, full, gains in records:
+        groups[case.metadata["cluster"], query.family] += len(gains)
+    blocks, deviations, baseline = [], defaultdict(list), defaultdict(lambda: defaultdict(list))
+    for case, query, _, static, full, gains in records:
+        n, k = gains.shape
+        weight = 1 / (groups[case.metadata["cluster"], query.family] * k)
+        block = (query, static.reshape(n * k, -1), full.reshape(n * k, -1), gains.ravel(), np.full(n * k, weight))
+        blocks.append(block)
+        deviations[query.family].append((np.abs(gains).ravel(), np.full(n * k, weight)))
+        for i, candidate in enumerate(query.candidates):
+            baseline[query.kind][candidate.name].append((float(gains[:, i].sum()) * weight, n * weight))
+    scales = {family: max(sum(float(x @ w) for x, w in items) / sum(float(w.sum()) for _, w in items), 1e-12)
+              for family, items in deviations.items()}
+    gain = np.concatenate([values / scales[query.family] for query, _, _, values, _ in blocks])
+    weights = np.concatenate([weights for _, _, _, _, weights in blocks])
+    rankers = {label: GainRanker.fit(np.concatenate([b[i] for b in blocks]), gain, weights, ridge=GAIN_RIDGE)
+               for label, i in (("static", 1), ("learned", 2))}
+    fixed = {}
+    for kind, candidates in baseline.items():
+        average = {name: sum(g for g, _ in entries) / sum(w for _, w in entries)
+                   for name, entries in candidates.items()}
+        fixed[kind] = sorted(candidates, key=lambda name: (-average[name], name))
+    return rankers, fixed, scales
+
+
+def decisions(case, query, indices, context, features, rankers, fixed, timings):
+    tick = time.perf_counter()
+    static, full = features
+    k, n = len(query.candidates), len(query.starts)
+    names = [candidate.name for candidate in query.candidates]
+    fixed_index = next(names.index(name) for name in fixed[query.kind] if name in names)
+    random = [int.from_bytes(sha256(f"{FOLD_SEED}:{case.metadata['system']}:{case.metadata['replica']}:"
+                                   f"{query.task.id}:{start}".encode()).digest()[:8], "little") % k
+              for start in query.starts]
+    options = dict(fixed_by_kind=np.full(n, fixed_index), uniform=np.asarray(random),
+                   static_rank=rankers["static"].choose(static, allow_stop=False),
+                   learned_rank=rankers["learned"].choose(full, allow_stop=False),
+                   learned_stop=rankers["learned"].choose(full, allow_stop=True))
+    timings["rank_and_fixed_choices_s"] += time.perf_counter() - tick
+    tick = time.perf_counter()
+    swapped = next(
+        other for other in case.queries if other.kind == query.kind and other.bound.atom_indices != query.bound.atom_indices
+    )
+    _, swapped_features = context_features(swapped.task, case.reference, swapped.bound, query.candidates,
+                                            swapped.target[indices, None], context)
+    options["task_swap"] = rankers["learned"].choose(swapped_features, allow_stop=False)
+    timings["counterfactual_query_s"] += time.perf_counter() - tick
+    return options, swapped.task.id
+
+
+def dynamics_artifact(models, counts):
+    result = {}
+    for (group, label), model in models.items():
+        key = f"{group}:{label}"
+        transition = model.transition
+        d = transition.mean.size
+        drift = np.block([[np.eye(d) * model.decay, np.eye(d) * (1 - model.decay)],
+                          [transition.coef[:d].T, transition.coef[d:2*d].T]])
+        result[key] = dict(
+            observed_frames=model.observed_frames, decay=model.decay, persistent_scalars=model.cached_scalars,
+            spectral_radius=float(np.max(np.abs(np.linalg.eigvals(drift)))), training_windows=counts[key],
+            mean=transition.mean.tolist(), scale=transition.scale.tolist(),
+            coef=transition.coef.tolist(), noise=transition.noise.tolist(),
+        )
+    return result
+
+
+def paired_summary(rows):
+    table = controls.summarize(rows)
+    rng = np.random.default_rng(controls.BOOTSTRAP_SEED)
+    differences = {}
+    for track, groups in sorted(table.items()):
+        differences[track] = {}
+        for group, arms in sorted(groups.items()):
+            refs = {"learned_rank": ("fixed_by_kind", "static_rank", "task_swap", "uniform",
+                                    "target_stream", "target_history_var"),
+                    "learned_stop": ("target_stream", "target_history_var"),
+                    "oracle": ("fixed_by_kind", "target_stream", "target_history_var")}
+            n = arms["target_stream"]["clusters"]
+            draws = rng.integers(0, n, size=(5000, n))
+            comparisons = {}
+            for method, alternatives in refs.items():
+                scores = np.array(arms[method]["cluster_scores"])
+                for other in alternatives:
+                    d = scores - arms[other]["cluster_scores"]
+                    comparisons[f"{method}-{other}"] = dict(mean=float(d.mean()),
+                         ci95=np.quantile(d[draws].mean(axis=1), [.025, .975]).tolist())
+            differences[track][group] = comparisons
+    choices = {}
+    for track in sorted(table):
+        choices[track] = {}
+        for family in ("T02", "T04"):
+            cases = [r for r in rows if (r["track"], r["family"]) == (track, family)]
+            chosen = [r["choices"] for r in cases]
+            choices[track][family] = dict(
+                windows=len(cases), same_selection_after_task_swap=sum(c["learned_rank"] == c["task_swap"] for c in chosen),
+                stops=sum(c["learned_stop"] == "stop" for c in chosen),
+                shapes={method: {name: sum(c[method] == name for c in chosen)
+                                 for name in sorted({c[method] for c in chosen})} for method in POLICIES},
+            )
+    return dict(scores=table, paired=differences, choices=choices)
+
+
+def run(atlas_root, cohort, archive, reference, folds, timings):
+    def cases(training):
+        for case, archived in zip(cohort["cases"], archive["rows"], strict=True):
+            if (case["track"] == "train") == training:
+                tick = time.perf_counter()
+                projected = project_case(atlas_root, case, archived)
+                timings["train_projection_s" if training else "dev_projection_s"] += time.perf_counter() - tick
+                yield projected
+
+    train = list(cases(True))
+    records, fold_fits = [], {}
+    for fold in sorted(set(folds.values())):
+        tick = time.perf_counter()
+        models, counts = fit_dynamics([case for case in train if folds[case.metadata["cluster"]] != fold])
+        fold_fits[str(fold)] = dynamics_artifact(models, counts)
+        timings["crossfit_dynamics_s"] += time.perf_counter() - tick
+        for case in train:
+            if folds[case.metadata["cluster"]] != fold:
+                continue
+            for q in case.queries:
+                if q.starts:
+                    _, target, context, (static, full) = observed_inputs(case, q)
+                    identities, scores = measure(case, q, models, target, context, timings)
+                    gains = scores[:, :1].mean(axis=-1) - scores[:, 1:].mean(axis=-1)
+                    records.append((case, q, identities, static, full, gains))
+        print(f"OOF fold {fold}: {sum(len(item[2]) for item in records)} cumulative windows", flush=True)
+    tick = time.perf_counter()
+    rankers, fixed, scales = fit_utility(records)
+    timings["ranker_fit_s"] += time.perf_counter() - tick
+    tick = time.perf_counter()
+    models, counts = fit_dynamics(train)
+    fit = dynamics_artifact(models, counts)
+    timings["full_dynamics_fit_s"] += time.perf_counter() - tick
+
+    references = {controls._window_key(r): r["scores"] for r in reference["rows"]}
+    if len(references) != len(reference["rows"]):
+        raise ValueError("comparator archive has duplicate window identities")
+    result, layouts = [], []
+    for case in cases(False):
+        for q in case.queries:
+            if not q.starts:
+                continue
+            tick = time.perf_counter()
+            indices, target, context, features = observed_inputs(case, q)
+            timings["legal_prefix_features_s"] += time.perf_counter() - tick
+            choice, swapped = decisions(case, q, indices, context, features, rankers, fixed, timings)
+            rows, scores = measure(case, q, models, target, context, timings)
+            means = scores.mean(axis=-1)
+            choice["oracle"] = means[:, 1:].argmin(axis=1)  # outcome-dependent diagnostic only
+            layouts.append(dict(
+                record={field: case.metadata[field] for field in extension.KEY_FIELDS},
+                query=q.task.id, task_sha256=q.task.hash, target_atoms=q.bound.atom_indices,
+                full_coordinates_supplied=case.reference.n_atoms * 3 * q.task.protocol.history_frames,
+                candidate_atoms={c.name: c.atoms for c in q.candidates},
+                candidate_mapping_sha256={c.name: v for c, v in zip(q.candidates, q.maps, strict=True)},
+                swapped_query=swapped,
+            ))
+            names = ["stop", *(candidate.name for candidate in q.candidates)]
+            for i, row in enumerate(rows):
+                reference_scores = references.pop(controls._window_key(row))
+                report_scores = dict(reference_scores, target_stream=float(means[i, 0]))
+                by_policy = {policy: names[choice[policy][i] + 1] for policy in POLICIES}
+                report_scores.update((policy, float(means[i, choice[policy][i] + 1])) for policy in POLICIES)
+                row.update(scores=report_scores, choices=by_policy,
+                           candidate_scores_seeded=dict(zip(names, scores[i].tolist(), strict=True)))
+                result.append(row)
+        print(f"{case.metadata['track']}/{case.metadata['system']}: {len(result)} cumulative windows", flush=True)
+    if references:
+        raise ValueError(f"{len(references)} unmatched registered comparator windows")
+    training = [dict(identities=rows, candidates=[c.name for c in q.candidates],
+                     static=static.tolist(), full=full.tolist(), gain=gains.tolist())
+                for _, q, rows, static, full, gains in records]
+    learned = {name: {**vars(ranker),
+                      **{field: getattr(ranker, field).tolist() for field in ("mean", "scale", "coef")}}
+               for name, ranker in rankers.items()}
+    return dict(training=training, layouts=layouts, rows=result), dict(
+        fold_dynamics=fold_fits, dynamics=fit, rankers=learned, scales=scales, fixed=fixed)
+
+
+def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--out", type=Path, required=True, help="new artifact name prefix")
+    args = parser.parse_args()
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    config_path = args.out.with_suffix(".config.json")
+    raw_path = args.out.with_suffix(".raw.json.gz")
+    fit_path = args.out.with_suffix(".fit.json")
+    summary_path = args.out.with_suffix(".summary.json")
+    failure_path = args.out.with_suffix(".failure.json")
+    if any(path.exists() for path in (config_path, raw_path, fit_path, summary_path, failure_path)):
+        raise FileExistsError(args.out)
+    cohort, archive, reference, parents = load_inputs()
+    atlas_root = Path(tomllib.loads((ROOT / "configs/local.toml").read_text())["paths"]["atlas"])
+    folds = fold_assignment([case for case in cohort["cases"] if case["track"] == "train"],
+                            folds=FOLDS, seed=FOLD_SEED)
+    code_paths = (
+        "scripts/v2_benchmark_atlas_context.py", "scripts/v2_benchmark_atlas_controls.py",
+        "scripts/v2_benchmark_task_coverage.py", "scripts/v2_benchmark_task_coverage_v2.py",
+        "prism/v2/context_projector.py", "prism/v2/query_projector.py", "prism/v2/streaming_memory.py",
+        "prism/v2/atlas.py", "prism/v2/dynamics.py", "prism/v2/operators.py",
+        "prism/v2/taskspec.py", "prism/v2/labels.py", "prism/data.py", "prism/memory.py",
+    )
+    config = dict(schema="prism-atlas-context-v1", scope="frozen training, independent R2, unseen development proteins",
+        parents=parents, code_commit=subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
+        code_sha256={name: coverage._digest(ROOT / name) for name in code_paths},
+        training_cluster_folds=folds, fold_seed=FOLD_SEED, rollout_seeds=SEEDS, samples=SAMPLES,
+        policies=POLICIES, W_ns=coverage.HISTORY_NS, stride_ns=coverage.STRIDE_NS,
+        prediction_ns=coverage.HORIZON_NS, memory_half_life_ns=HALF_LIFE_NS, dynamics_fit_hop=controls.FIT_HOP,
+        dynamics_ridge=controls.RIDGE, utility_ridge=GAIN_RIDGE,
+        fit_rule="train cluster crossfit path scores; gain target-only minus auxiliary; cluster × family weights",
+        selector_inputs="static physical query + allowed histories, no query ID or future inputs",
+        paired_control="same fitted auxiliary dynamics and innovations; one auxiliary scalar unless STOP",
+        policies_scope={"task_swap": "change to another same-kind query with different support, keep original pool and target",
+                        "oracle": "best auxiliary in hindsight for diagnosis only"},
+        metric={"T02": "time-mean circular energy", "T04": "window Brier for registered first passage"},
+        persistent_scalars={"T02_target": 4, "T02_augmented": 6, "T04_target": 2, "T04_augmented": 4},
+        bootstrap_seed=controls.BOOTSTRAP_SEED)
+    coverage._write(config_path, config)
+    config_hash = coverage._digest(config_path)
+    print(config_path, config_hash, flush=True)
+    tick = time.perf_counter()
+    timings = defaultdict(float)
+    try:
+        raw, fit = run(atlas_root, cohort, archive, reference, folds, timings)
+        result = paired_summary(raw["rows"])
+    except Exception:
+        coverage._write(failure_path, dict(config_sha256=config_hash, error=traceback.format_exc(),
+                                           elapsed_s=time.perf_counter() - tick, timings_s=dict(timings)))
+        raise
+    with raw_path.open("xb") as stream:
+        with gzip.GzipFile(fileobj=stream, mode="wb", mtime=0) as compressed:
+            compressed.write(json.dumps(raw, allow_nan=False, separators=(",", ":")).encode())
+    coverage._write(fit_path, dict(config_sha256=config_hash, **fit))
+    summary = dict(config_sha256=config_hash, raw_sha256=coverage._digest(raw_path),
+                   fit_sha256=coverage._digest(fit_path), failures=[], elapsed_s=time.perf_counter() - tick,
+                   timings_s=dict(timings), **result)
+    coverage._write(summary_path, summary)
+    print(summary_path, coverage._digest(summary_path))
+    for track, groups in summary["scores"].items():
+        for group in ("T02", "T04"):
+            print(track, group, {name: row["macro_score"] for name, row in groups[group].items()})
+
+
+if __name__ == "__main__":
+    main()
