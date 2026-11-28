@@ -22,6 +22,7 @@ from prism.v2.context_projector import (
     GainRanker, context_features, context_mapping, measure_context, propose_context,
 )
 from prism.v2.labels import in_state, label_future
+from prism.v2.multistep_memory import refine_coupled_target, refine_streaming
 from prism.v2.operators import execute
 from prism.v2.query_projector import project_query
 from prism.v2.streaming_memory import StreamingMemory
@@ -36,6 +37,13 @@ REFERENCE = coverage.DEST / "atlas_controls_t02_t04_v1_raw.json"
 REFERENCE_CONFIG = coverage.DEST / "atlas_controls_t02_t04_v1_config.json"
 REFERENCE_SHA256 = "fb78167c73ba30e2938e6e06186adc33c2f51a149c46457f89a9e994ec7fb305"
 REFERENCE_CONFIG_SHA256 = "4896363a9ebac48ee562d1ac84ef8d5f1ff3ba863639bec9e4fcc339de69acdf"
+CONTACT_REFERENCE_CONFIG = coverage.DEST / "contact_memory_atlas_v1.config.json"
+CONTACT_REFERENCE_RAW = coverage.DEST / "contact_memory_atlas_v1.raw.json.gz"
+CONTACT_REFERENCE_SUMMARY = coverage.DEST / "contact_memory_atlas_v1.summary.json"
+CONTACT_CONFIG_SHA256 = "caca56c620703b00cb51a9573fbd99eb4f0f8cb2fcf1a960a67e82a9433f1b64"
+CONTACT_SUMMARY_SHA256 = "99debb5255d78c5472064d426a80c8e07bbd62700570c5ea59b209fe3be97da0"
+CONTACT_REFINE_LEADS = (1, 2, 5, 10, 20, 35, 50)
+CONTACT_REFINE_MAXITER = 70
 HALF_LIFE_NS = 1.0
 GAIN_RIDGE = 0.1
 FOLDS = 5
@@ -101,6 +109,31 @@ def load_inputs():
     return cohort, archive, reference, {str(p.relative_to(ROOT)): h for p, h in hashes.items()}
 
 
+def add_direct_comparator(reference, parents):
+    paths = (CONTACT_REFERENCE_CONFIG, CONTACT_REFERENCE_SUMMARY, CONTACT_REFERENCE_RAW)
+    hashes = {p: coverage._digest(p) for p in paths}
+    config, summary = (json.loads(p.read_bytes()) for p in paths[:2])
+    if (hashes[paths[0]] != CONTACT_CONFIG_SHA256 or hashes[paths[1]] != CONTACT_SUMMARY_SHA256
+            or summary["config_sha256"] != hashes[paths[0]] or summary["raw_sha256"] != hashes[paths[2]]
+            or summary["failures"] or config["parents"] != parents):
+        raise ValueError("the matched direct comparator archive differs from its frozen provenance")
+    with gzip.open(paths[2], "rt") as reader:
+        direct_rows = json.load(reader)
+    keyed = {controls._window_key(row): row for row in direct_rows}
+    if len(keyed) != len(direct_rows):
+        raise ValueError("the direct comparator has duplicate window identities")
+    for row in reference["rows"]:
+        if row["family"] == "T04":
+            direct = keyed.pop(controls._window_key(row))
+            if (row["family"], row["kind"], row["event_lead"]) != (
+                    direct["family"], direct["kind"], direct["event_lead"]):
+                raise ValueError("the direct comparator changed the registered risk set or label")
+            row["scores"]["direct_hgb"] = direct["scores"]["direct_hgb"]
+    if keyed:
+        raise ValueError("the direct comparator contains unmatched contact windows")
+    parents.update({str(p.relative_to(ROOT)): h for p, h in hashes.items()})
+
+
 def project_case(atlas_root, case, archive):
     pdb = atlas_root / case["pdb"]
     xtc = atlas_root / case["xtc"]
@@ -143,7 +176,7 @@ def project_case(atlas_root, case, archive):
     return Case(case, reference, tuple(queries))
 
 
-def fit_dynamics(cases):
+def fit_dynamics(cases, *, refine_contact=False):
     target_blocks = defaultdict(list)
     augmented_blocks = defaultdict(list)
     for case in cases:
@@ -155,12 +188,16 @@ def fit_dynamics(cases):
             width = query.task.protocol.history_frames
             target = controls.encode(query.family, query.target)
             context = np.log(query.context)
-            starts = np.arange(0, len(target) - width, controls.FIT_HOP)
+            refine = refine_contact and query.family == "T04"
+            horizon = query.task.horizon_frames if refine else 1
+            starts = np.arange(0, len(target) - width - horizon + 1, controls.FIT_HOP)
             indices = starts[:, None] + np.arange(width)
-            x, y = target[indices], target[starts + width]
-            target_blocks[query.model_group].append((x, y[:, None]))
+            following = starts + width
+            x, y = target[indices], target[following]
+            future = target[following[:, None] + np.arange(horizon)] if refine else None
+            target_blocks[query.model_group].append((x, y[:, None], future))
             x_context = context[indices].swapaxes(1, 2)[..., None]
-            y_context = context[starts + width, :, None]
+            y_context = context[following, :, None]
             n, k = x_context.shape[:2]
             augmented_x = np.concatenate((np.broadcast_to(x[:, None], (n, k, *x.shape[1:])),
                                           x_context), axis=-1)
@@ -169,15 +206,25 @@ def fit_dynamics(cases):
             augmented_blocks[query.model_group].append((
                 augmented_x.reshape(-1, width, target.shape[-1] + 1),
                 augmented_y.reshape(-1, 1, target.shape[-1] + 1),
+                np.repeat(future[:, :, 0], k, axis=0) if refine else None,
             ))
-    models, counts = {}, {}
+    models, counts, diagnostics = {}, {}, {}
     for label, blocks in (("target", target_blocks), ("augmented", augmented_blocks)):
         for group, items in blocks.items():
             x, y = (np.concatenate([item[i] for item in items]) for i in (0, 1))
-            models[group, label] = StreamingMemory.fit(x, y, half_life_ns=HALF_LIFE_NS,
-                                                     stride_ns=coverage.STRIDE_NS, ridge=controls.RIDGE)
-            counts[f"{group}:{label}"] = len(x)
-    return models, counts
+            model = StreamingMemory.fit(x, y, half_life_ns=HALF_LIFE_NS,
+                                        stride_ns=coverage.STRIDE_NS, ridge=controls.RIDGE)
+            key = f"{group}:{label}"
+            if refine_contact and group == "distance":
+                future = np.concatenate([item[2] for item in items])
+                options = dict(leads=CONTACT_REFINE_LEADS, maxiter=CONTACT_REFINE_MAXITER)
+                if label == "target":
+                    model, diagnostics[key] = refine_streaming(model, x, future, **options)
+                else:
+                    model, diagnostics[key] = refine_coupled_target(model, x, future, target=0, **options)
+            models[group, label] = model
+            counts[key] = len(x)
+    return models, counts, diagnostics
 
 
 def score_ensembles(task, family, paths, labels):
@@ -311,7 +358,7 @@ def decisions(case, query, indices, context, features, rankers, fixed, timings):
     return options, swapped.task.id
 
 
-def dynamics_artifact(models, counts):
+def dynamics_artifact(models, counts, diagnostics):
     result = {}
     for (group, label), model in models.items():
         key = f"{group}:{label}"
@@ -325,6 +372,8 @@ def dynamics_artifact(models, counts):
             mean=transition.mean.tolist(), scale=transition.scale.tolist(),
             coef=transition.coef.tolist(), noise=transition.noise.tolist(),
         )
+        if key in diagnostics:
+            result[key]["multistep_fit"] = diagnostics[key]
     return result
 
 
@@ -337,8 +386,12 @@ def paired_summary(rows):
         for group, arms in sorted(groups.items()):
             refs = {"learned_rank": ("fixed_by_kind", "static_rank", "task_swap", "uniform",
                                     "target_stream", "target_history_var"),
+                    "fixed_by_kind": ("target_stream", "target_history_var"),
                     "learned_stop": ("target_stream", "target_history_var"),
                     "oracle": ("fixed_by_kind", "target_stream", "target_history_var")}
+            if "direct_hgb" in arms:
+                refs["target_stream"] = ()
+                refs = {method: (*alternatives, "direct_hgb") for method, alternatives in refs.items()}
             n = arms["target_stream"]["clusters"]
             draws = rng.integers(0, n, size=(5000, n))
             comparisons = {}
@@ -364,7 +417,7 @@ def paired_summary(rows):
     return dict(scores=table, paired=differences, choices=choices)
 
 
-def run(atlas_root, cohort, archive, reference, folds, timings):
+def run(atlas_root, cohort, archive, reference, folds, timings, *, refine_contact=False):
     def cases(training):
         for case, archived in zip(cohort["cases"], archive["rows"], strict=True):
             if (case["track"] == "train") == training:
@@ -377,8 +430,9 @@ def run(atlas_root, cohort, archive, reference, folds, timings):
     records, fold_fits = [], {}
     for fold in sorted(set(folds.values())):
         tick = time.perf_counter()
-        models, counts = fit_dynamics([case for case in train if folds[case.metadata["cluster"]] != fold])
-        fold_fits[str(fold)] = dynamics_artifact(models, counts)
+        models, counts, diagnostics = fit_dynamics(
+            [case for case in train if folds[case.metadata["cluster"]] != fold], refine_contact=refine_contact)
+        fold_fits[str(fold)] = dynamics_artifact(models, counts, diagnostics)
         timings["crossfit_dynamics_s"] += time.perf_counter() - tick
         for case in train:
             if folds[case.metadata["cluster"]] != fold:
@@ -394,8 +448,8 @@ def run(atlas_root, cohort, archive, reference, folds, timings):
     rankers, fixed, scales = fit_utility(records)
     timings["ranker_fit_s"] += time.perf_counter() - tick
     tick = time.perf_counter()
-    models, counts = fit_dynamics(train)
-    fit = dynamics_artifact(models, counts)
+    models, counts, diagnostics = fit_dynamics(train, refine_contact=refine_contact)
+    fit = dynamics_artifact(models, counts, diagnostics)
     timings["full_dynamics_fit_s"] += time.perf_counter() - tick
 
     references = {controls._window_key(r): r["scores"] for r in reference["rows"]}
@@ -446,6 +500,8 @@ def run(atlas_root, cohort, archive, reference, folds, timings):
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True, help="new artifact name prefix")
+    parser.add_argument("--refine-contact", action="store_true",
+                        help="cross-fit contact models with a common multi-step target objective")
     args = parser.parse_args()
     args.out.parent.mkdir(parents=True, exist_ok=True)
     config_path = args.out.with_suffix(".config.json")
@@ -456,6 +512,8 @@ def main():
     if any(path.exists() for path in (config_path, raw_path, fit_path, summary_path, failure_path)):
         raise FileExistsError(args.out)
     cohort, archive, reference, parents = load_inputs()
+    if args.refine_contact:
+        add_direct_comparator(reference, parents)
     atlas_root = Path(tomllib.loads((ROOT / "configs/local.toml").read_text())["paths"]["atlas"])
     folds = fold_assignment([case for case in cohort["cases"] if case["track"] == "train"],
                             folds=FOLDS, seed=FOLD_SEED)
@@ -465,8 +523,10 @@ def main():
         "prism/v2/context_projector.py", "prism/v2/query_projector.py", "prism/v2/streaming_memory.py",
         "prism/v2/atlas.py", "prism/v2/dynamics.py", "prism/v2/operators.py",
         "prism/v2/taskspec.py", "prism/v2/labels.py", "prism/data.py", "prism/memory.py",
+        "prism/v2/multistep_memory.py",
     )
-    config = dict(schema="prism-atlas-context-v1", scope="frozen training, independent R2, unseen development proteins",
+    config = dict(schema="prism-atlas-context-refined-v2" if args.refine_contact else "prism-atlas-context-v1",
+        scope="frozen training, independent R2, unseen development proteins",
         parents=parents, code_commit=subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
         code_sha256={name: coverage._digest(ROOT / name) for name in code_paths},
         training_cluster_folds=folds, fold_seed=FOLD_SEED, rollout_seeds=SEEDS, samples=SAMPLES,
@@ -481,13 +541,21 @@ def main():
         metric={"T02": "time-mean circular energy", "T04": "window Brier for registered first passage"},
         persistent_scalars={"T02_target": 4, "T02_augmented": 6, "T04_target": 2, "T04_augmented": 4},
         bootstrap_seed=controls.BOOTSTRAP_SEED)
+    if args.refine_contact:
+        config["contact_refinement"] = dict(
+            leads=CONTACT_REFINE_LEADS, maxiter=CONTACT_REFINE_MAXITER,
+            objective="Gaussian free-rollout marginal CRPS of the log target distance",
+            training_origins="complete 5 ns futures; same origins for target and all auxiliary candidates",
+            augmented_fit="update target drift and innovation scale alone; retain the one-step auxiliary equation",
+            direct_reference="same-window direct event HGB, target history only",
+        )
     coverage._write(config_path, config)
     config_hash = coverage._digest(config_path)
     print(config_path, config_hash, flush=True)
     tick = time.perf_counter()
     timings = defaultdict(float)
     try:
-        raw, fit = run(atlas_root, cohort, archive, reference, folds, timings)
+        raw, fit = run(atlas_root, cohort, archive, reference, folds, timings, refine_contact=args.refine_contact)
         result = paired_summary(raw["rows"])
     except Exception:
         coverage._write(failure_path, dict(config_sha256=config_hash, error=traceback.format_exc(),

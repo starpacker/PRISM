@@ -161,3 +161,42 @@ def test_training_folds_cannot_assign_development_or_split_a_sequence_group():
     with pytest.raises(ValueError, match="training"):
         fold_assignment([*rows, {"system": "e", "cluster": "groupE", "track": "validation_protein"}],
                         folds=3, seed=4)
+
+
+def test_contact_refinement_uses_matched_training_targets_for_all_candidates(monkeypatch):
+    from scripts import v2_benchmark_atlas_context as trial
+
+    task = _task(5, 13)
+    task = replace(task, prediction=replace(task.prediction, horizon_ns=5.0))
+    target = np.exp(np.arange(76) / 100)
+    context = np.column_stack((target + 0.3, target + 0.7))
+    query = trial.QueryTrace(task, "T04", "formation", None, target, (), context, (), ())
+    case = trial.Case({"track": "train"}, None, (query, replace(query, kind="break")))
+    captured = {}
+
+    def target_refinement(model, observed, future, **kwargs):
+        captured["target"] = observed, future, kwargs
+        return model, {}
+
+    def coupled_refinement(model, observed, future, **kwargs):
+        captured["coupled"] = observed, future, kwargs
+        return model, {}
+
+    monkeypatch.setattr(trial, "refine_streaming", target_refinement)
+    monkeypatch.setattr(trial, "refine_coupled_target", coupled_refinement)
+    models, counts, _ = trial.fit_dynamics([case], refine_contact=True)
+    hx, hy, target_options = captured["target"]
+    ax, ay, aux_options = captured["coupled"]
+    width, horizon = task.protocol.history_frames, task.horizon_frames
+    starts = np.arange(0, len(target) - width - horizon + 1, trial.controls.FIT_HOP)
+    expected = np.log(target[starts[:, None] + width + np.arange(horizon)])
+    np.testing.assert_array_equal(hy[:, :, 0], expected)
+    np.testing.assert_array_equal(ay, np.repeat(expected, 2, axis=0))
+    np.testing.assert_array_equal(ax[:, :, 0], np.repeat(hx[:, :, 0], 2, axis=0))
+    np.testing.assert_array_equal(ax[1, :, 1], np.log(context[:width, 1]))
+    assert aux_options["target"] == 0 and aux_options["leads"] == target_options["leads"]
+    assert counts == {"distance:target": len(starts), "distance:augmented": 2 * len(starts)}
+    assert models["distance", "target"].cached_scalars == 2
+    assert models["distance", "augmented"].cached_scalars == 4
+    with pytest.raises(ValueError, match="training"):
+        trial.fit_dynamics([replace(case, metadata={"track": "validation_protein"})], refine_contact=True)
