@@ -2,7 +2,7 @@
 
 | 方法 | 来源与本地版本 | 原生设置和当前证据 |
 | --- | --- | --- |
-| MDGen | bjing2016/mdgen，Aevum 版本 `81482a403b91c5a8437046da1d8d321ba97089cc`，MIT。ATLAS 权重 SHA-256 `bc90c66e7539f52c9d0514aeddd96c552061150a1eef3b10c120bc3aaff08015` | 单帧条件、重原子、0.4 ns。PRISM 已实际生成 3 帧。完成 ATLAS 三任务队列与发布清单的序列重叠审计，共同初态匹配及配对真实 rollout 待运行。 |
+| MDGen | bjing2016/mdgen，Aevum 版本 `81482a403b91c5a8437046da1d8d321ba97089cc`，MIT。ATLAS 权重 SHA-256 `bc90c66e7539f52c9d0514aeddd96c552061150a1eef3b10c120bc3aaff08015` | 单帧条件、重原子、0.4 ns。PRISM 已实际生成 3 帧。完成 ATLAS 三任务队列的发布清单审计及 28 个共同初态的 Atom14 编码。配对 rollout 待运行。 |
 | BioEmu2 | microsoft/bioemu2 本地源码 `6d1ca744fa8ed285edafae7b98da65205bf00fd3`，MIT，2.05 GB 本地 cache，独立 Python 环境，已有本地 MSA。实际 checkpoint SHA-256 为 `3b4ba9236b7b458f47b40b694847b6bb4110c744becd6d2c53de7b1d04c07a81`。 | 本地 mdCATH 1c7sA02 单帧连续传播两步，1 ns/步，每帧 926 个原子，均有限。训练重叠未知，ATLAS 共同初态和 observable 仍待核验。 |
 | ConfRover | ByteDance-Seed/ConfRover `30af5c3bfaee8497f8dfdf7f1c16097e843a0246`，Apache-2.0，本地 Aevum Python 3.10 环境。权重 SHA-256 `4ba22c4a83c21fc139b689cfb63ff48bbf451346ff3995d658cf158907f4c4c6`。 | PRISM 已从复用的本地作者 forward 示例生成两帧，原生示例 1.2 ns 间隔，1,079 重原子，GPU 约 143.5 s。ATLAS 匹配输入未运行。 |
 | SPIB | tiwarylab/State-Predictive-Information-Bottleneck。相邻项目的 `baselines/spib.py` 实现 VAMP-2 加熵正则。 | 已离线安装核验后的 SPIB 1.1.0。M1 原生拟合和原生 lag 状态 rollout 完成。ATLAS 四系统中，一个原生 fit 和 latent rollout 成功，三个状态塌缩。本地重实现和 Task-SPIB 适配已在 4 系统独立 rollout。官方代码复现、原生 state/MSM kinetics 与训练 lag 网格仍缺证据。 |
@@ -12,3 +12,5 @@
 | AA reference、固定 CG、persistence | 原始 ATLAS、PRISM 固定映射与冻结读出。 | E0 已在 8 个蛋白实测。AA–AA 参考误差基线已对 12 个系统测量。 |
 
 MDGen 稳定运行的本地 checkpoint 对应的源码版本发布了 1,266 个训练系统、39 个验证系统和 82 个测试系统。三份清单的系统标识及序列哈希全部与 PRISM 的 canonical 分组对应。ATLAS 三任务未见开发轨的 496 个共同起点中，454 个落在发布训练系统，14 个落在发布验证系统，28 个来自训练与验证序列簇之外的两个蛋白。独立 R2 的 226 个窗及 R3 的 240 个窗全部落在训练或验证系统。该结果核对了发布的清单，checkpoint 的完整历史训练日志尚未获得。原 0.1 ns 主轨和 2 ns 前缀单独保留。MDGen 实际比较需要按原生单帧和 0.4 ns 输出登记同初态协议。[逐系统重叠审计](../results/benchmark/mdgen_atlas_multitask_overlap_v1.json)
+
+28 个筛查后的初态从 7ead_A 与 6jpt_A 的已登记原轨迹只读提取，每个起点仅读取当前帧。按上游 Atom14 定义绑定 1,057 和 916 个重原子，使用其 Å 单位及 float16 存储。编码后的逐坐标最大误差约为 0.00155 nm。原子数组、起始帧和来源哈希均已归档，配对生成用各起点相对的 0.4 ns 网格。[初态配置](../results/benchmark/mdgen_atlas_multitask_anchors_v1.config.json) · [编码核验](../results/benchmark/mdgen_atlas_multitask_anchors_v1.summary.json)

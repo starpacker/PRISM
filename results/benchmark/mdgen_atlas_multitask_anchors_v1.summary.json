@@ -1,0 +1,72 @@
+{
+  "archive_sha256": "1e36dc5b3fdd18e5a27eccb86f5e61f7e9452086b755cd256e1711b77eddc32e",
+  "config_sha256": "0e58dfded84249a298161b83b7e6f2d4c4f995027ae5ed8d34571db975b7f5b9",
+  "failures": [],
+  "results": [
+    {
+      "anchor_sha256": "3a881b47b38ec2c57231fb7c7de6a40f708d3a71b342768e7cc306f3d76afbb3",
+      "cluster": "ATLAS:7ead_A",
+      "mapped_heavy_atoms": 1057,
+      "max_coordinate_error_nm": 0.0015502929687496447,
+      "origins": [
+        20,
+        91,
+        162,
+        233,
+        304,
+        375,
+        446,
+        517,
+        588,
+        659,
+        730,
+        801,
+        872,
+        943
+      ],
+      "replica": 1,
+      "retained_history_frames": 1,
+      "shape": [
+        14,
+        135,
+        14,
+        3
+      ],
+      "source_dt_ns": 0.01,
+      "system": "7ead_A"
+    },
+    {
+      "anchor_sha256": "0886cbc98b9f57dee4ba44fe981140be1bae74eb56dd40d883683f4c3ef8df93",
+      "cluster": "ATLAS:6jpt_A",
+      "mapped_heavy_atoms": 916,
+      "max_coordinate_error_nm": 0.0015502929687496447,
+      "origins": [
+        20,
+        91,
+        162,
+        233,
+        304,
+        375,
+        446,
+        517,
+        588,
+        659,
+        730,
+        801,
+        872,
+        943
+      ],
+      "replica": 1,
+      "retained_history_frames": 1,
+      "shape": [
+        14,
+        122,
+        14,
+        3
+      ],
+      "source_dt_ns": 0.01,
+      "system": "6jpt_A"
+    }
+  ],
+  "status": "native anchors packed; external rollout pending"
+}

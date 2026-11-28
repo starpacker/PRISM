@@ -1,0 +1,58 @@
+{
+  "code_commit": "c730aa7559e1bb75193bc1383fc81d38608c1e7e",
+  "code_sha256": "1bf96709a235984c3a1c6ffb23697072d3d33fbd039744ff2d5161261ddfa595",
+  "history_frames": 1,
+  "native_stride_ns": 0.4,
+  "parents": {
+    "results/benchmark/atlas_multitask_protocol_v1.config.json": "3619e61bb95a17df8db2894439aa079685b8abf977f6c36741a59f4c8a603f20",
+    "results/benchmark/atlas_multitask_protocol_v1.coverage.json": "8edc625198c4e8af545be5b849b1b98bae8ae032da4583d826c9b7c4d72be23b",
+    "results/benchmark/mdgen_atlas_multitask_overlap_v1.json": "3af98cc57550690ef6bf1f7a01f7e6a02e7aea249aae8e505a8115baa00ce37d"
+  },
+  "rc_sha256": "2d047616bee3fadfbeacbdb6434497fd3bbcd4cae8da64428bd37bff4e46f5be",
+  "representation": "Atom14 float16 Angstrom",
+  "schema": "prism-mdgen-atlas-anchor-v1",
+  "selection": [
+    {
+      "origins": [
+        20,
+        91,
+        162,
+        233,
+        304,
+        375,
+        446,
+        517,
+        588,
+        659,
+        730,
+        801,
+        872,
+        943
+      ],
+      "replica": 1,
+      "system": "7ead_A"
+    },
+    {
+      "origins": [
+        20,
+        91,
+        162,
+        233,
+        304,
+        375,
+        446,
+        517,
+        588,
+        659,
+        730,
+        801,
+        872,
+        943
+      ],
+      "replica": 1,
+      "system": "6jpt_A"
+    }
+  ],
+  "source_evaluation_stride_ns": 0.1,
+  "upstream_commit": "81482a403b91c5a8437046da1d8d321ba97089cc"
+}
