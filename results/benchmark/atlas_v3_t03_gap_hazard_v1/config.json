@@ -1,0 +1,26 @@
+{
+  "commit": "02884f7f23bfb9ed2fb1ea1ee4e61afd3eb82360",
+  "design": "From the already exposed development physical-state diagnostic, fix one failure mode: leaving a gap. Fit a binary gap exit classifier from only original R1 physical gap states. Core hazard, angular emission, destination, history size, rank criteria, random draws and scoring all remain fixed.",
+  "files": {
+    "prism/v3/angular_gap.py": "7b65b9e8fbba6b8772411b11a90fd81a456589b1d37355718df451e2a5096aa0",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/config.json": "2688b5dfed9e944b1a28efd964fb7198c300abce850ed0d9a53909370229a488",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/fit.json": "3788db4261e58acc63c48fef722c5e23ba48f34268420e8b708de81845e8d8bb",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/forecasts.json.gz": "8409a89f321639fb55c651c6d946c07ea212038eb950f92681246952100fe4b3",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/model.joblib": "56915968f718a97a0ff133851f30483c18077587eb686c483c1958e2a75f5b0d",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/one_step_reference_audit.json": "4e20e43fd632a1478b632ab85ecde8f639fde450aa27f9fee8519c0d8b67ad70",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/prefixes.json.gz": "e67dbe775f303d11670ab01f66af0f2e271f53e0093648c2a783d9bdf0c04332",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/scores.json.gz": "3f4f2a9e7e28864066fb6df827a0b0e95d6ef6c9ee105c10e82095c86e8b9774",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/train_blocks.json.gz": "a7ac7a26f5fe3b2395e779e20e7e9a12541fcf37f766cacfefe54fb18f68c644",
+    "scripts/v3_score_t03_gap_hazard.py": "0db19e5139916f8234405e2e9a86d9803768e15a42001b326dd572fff0b9c78e"
+  },
+  "fit": {
+    "early_stopping": false,
+    "l2_regularization": 5.0,
+    "learning_rate": 0.1,
+    "max_iter": 40,
+    "max_leaf_nodes": 12,
+    "min_samples_leaf": 24,
+    "random_state": 20261128
+  },
+  "scope": "Mechanism ablation on existing development tracks. Final confirmation and mixed-layout selection remain sealed."
+}
