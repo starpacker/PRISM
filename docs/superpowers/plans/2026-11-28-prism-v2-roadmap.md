@@ -25,6 +25,8 @@ Projector 已在 8,156 个开发窗比较物理候选、固定模板、任务错
 
 当前 T02 已按原子四元组核对 **564,564 个 MDTraj 角度**，七千余个旧持久性分数均须更正。修正后三任务数据保留相同 229 个训练、962 个开发共同起点。mdCATH 增加 128 个序列簇后，320、413、450 K 均满足原事件覆盖门槛。FastFolding 本地仍只有一条已核实的 CLN025 原始母轨。[物理扭转角](../../../reports/ATLAS_T02_PHYSICAL_V2.md) · [重新训练的任务交换](../../../reports/ATLAS_PHYSICAL_TORSION_PROJECTOR_V2.md) · [多温度事件](../../../reports/MDCATH_T07_UNSEEN_EXPANSION_V1.md) · [折叠来源](../../../reports/FASTFOLDING_MOTHER_SOURCES_V1.md)
 
+**先做什么。** 三族训练增至 3,231 个合格 R1 窗后，未见接触任务在 496 窗中选择额外原子的次数从 257 升至 493，Brier 的变化区间仍包含零。相同 21 帧前缀与等持续标量预算下，T04 固定时间配置优于固定空间配置；T02 和 T11 的门控相对按族策略在未见蛋白有信号，九格中仍缺少门控同时战胜两个固定配置的证据。下一次训练优先检验可见前缀是否足以判断增加哪一类变量有益，保留 STOP、固定时间、固定空间三项对照，按实际初始化原子数和实测成本复核。T11 无事件训练窗有 141/193 个窗所有候选完全并列，应保留并列信息并测量不确定性。T04 的全种子回看最优与留一种子估计差 0.02129，新增候选须在独立随机流中显示可复验的增量。仅两个系统通过的 MDGen 初次队列已有新系统前瞻复验。[扩大训练窗](../../../reports/ATLAS_ALL_R1_UTILITY_V1.md) · [等预算空间与时间](../../../reports/ATLAS_EQUAL_SPACE_TIME_V1.md) · [候选可选空间](../../../reports/ATLAS_CANDIDATE_POTENTIAL_V1.md) · [原生生成对照](../../../reports/ATLAS_NATIVE_MDGEN_COMPARISON_V2.md)
+
 **投稿定位取决于最终验证支持的主张。** 若同预算联合学习空间变量与记忆能跨蛋白、任务和来源稳定超过强固定方法，ICML 的方法或应用驱动方向符合该贡献。若主要证据集中在有限记忆、噪声标定、真实蛋白路径和可复现的比较，JCTC 对分子动力学计算方法更直接，Machine Learning: Science and Technology 也明确接收原子与粗粒化模拟。这些是拟投方向，当前仍处在开发验证。[ICML 官方征稿](https://icml.cc/Conferences/2027/CallForPapers) · [JCTC 官方范围](https://pubs.acs.org/page/jctcce/about.html) · [MLST 官方范围](https://publishingsupport.iopscience.iop.org/journals/machine-learning-science-and-technology/about-machine-learning-science-technology/)
 
 
