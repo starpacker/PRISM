@@ -3,7 +3,6 @@ import argparse
 import ast
 import csv
 from hashlib import sha256
-import io
 import json
 import os
 from pathlib import Path
@@ -46,10 +45,20 @@ def manifest(out, anchor):
     files = subprocess.check_output(["git", "-C", str(UPSTREAM_REPO), "ls-tree", "-r", "--name-only", UPSTREAM],
                                     text=True).splitlines()
     hashes = {}
+    compatibility = {}
     for name in files:
         if name in ("sim_inference.py", "README.md", "splits/atlas_test.csv") or (
                 name.startswith("mdgen/") and name.endswith(".py")):
             src = subprocess.check_output(["git", "-C", str(UPSTREAM_REPO), "show", f"{UPSTREAM}:{name}"])
+            if name == "mdgen/tensor_utils.py":
+                # Existing local PyTorch compatibility fix converts a multidimensional
+                # indexing list to a tuple. Verify the entire file against this one edit.
+                original = b"    return data[ranges]\n"
+                if src.count(original) != 1:
+                    raise ValueError("unrecognized native batched_gather implementation")
+                compatibility[name] = dict(upstream_sha256=sha256(src).hexdigest(),
+                    edit="return data[ranges] becomes return data[tuple(ranges)]", reason="local PyTorch multidimensional indexing")
+                src = src.replace(original, b"    return data[tuple(ranges)]\n")
             digest = sha256(src).hexdigest()
             if checksum(SOURCE / name) != digest:
                 raise ValueError(f"deployed native source differs from registered commit at {name}")
@@ -79,7 +88,7 @@ def manifest(out, anchor):
     if len(jobs) != len({j["seed"] for j in jobs}):
         raise ValueError("duplicate per-path seed")
     return dict(schema="prism-mdgen-native-atlas-v1", checkpoint_path=str(WEIGHTS), checkpoint_sha256=CHECKPOINT,
-                native_source=str(SOURCE), upstream_commit=UPSTREAM, deployment_files=hashes, parents=parents,
+                native_source=str(SOURCE), upstream_commit=UPSTREAM, deployment_files=hashes, compatibility=compatibility, parents=parents,
                 anchor_archive=str(array_path), systems=systems, jobs=jobs, num_frames=N_FRAMES,
                 native_dt_ns=DT_NS, history_frames=1, num_rollouts_per_call=1, draws_per_origin=2, fit_here=False,
                 nominal_leads_ns=[round(i * DT_NS, 1) for i in range(N_FRAMES)],
