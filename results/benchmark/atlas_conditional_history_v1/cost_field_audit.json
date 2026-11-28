@@ -1,0 +1,720 @@
+{
+  "assay_sha256": "f804260e96da6c909dc59c38829e38e3959fd0c7a00b9b0c1456deacb4d74da0",
+  "failures": [],
+  "nominal_sources": {
+    "commit": "bcee932cc0b7dace541af6e37bb8432dfdee5cb5",
+    "current": "2e409a0c776f619cfca4c2fc053a858c62ab984ed47617fe4dd12e4af24608c5",
+    "original": "2cf87c4ce7b52325c5a368a4e7be22bceeee7a8dd35d496e91c5377abeefc242"
+  },
+  "origin": 20,
+  "results": [
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "learned",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        3
+      ],
+      "runtime": 3
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        3
+      ],
+      "runtime": 3
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "legacy",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        3
+      ],
+      "runtime": 3
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "learned",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        2,
+        2
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        2,
+        2
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "legacy",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        2,
+        2
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "learned",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "legacy",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "learned",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        3
+      ],
+      "runtime": 3
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        3
+      ],
+      "runtime": 3
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "legacy",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        3
+      ],
+      "runtime": 3
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "H1x3",
+      "encoded": 5,
+      "family": "T02",
+      "mode": "learned",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        1,
+        3
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        2,
+        2
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "legacy",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        2,
+        2
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "learned",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 6,
+      "family": "T02",
+      "mode": "legacy",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "learned",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        4
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        4
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "legacy",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        4
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "target_priority",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "learned",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        3,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "target_priority",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        3,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "legacy",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        2,
+        2
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "learned",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "legacy",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "learned",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        4
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        4
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "legacy",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        4
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "H3x1",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "learned",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        3,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "H3x1",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        3,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "legacy",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        2,
+        2
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "learned",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T04",
+      "mode": "legacy",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "learned",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        4
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        4
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "legacy",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        4
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "target_priority",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "learned",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        3,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "target_priority",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        3,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "legacy",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        2,
+        2
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "learned",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "legacy",
+      "protocol": "atlas_conditional_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "learned",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        4
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        4
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 0,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "legacy",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        4
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "H3x1",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "learned",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        3,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "H3x1",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        3,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 1,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "legacy",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        2,
+        2
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "learned",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "mapping_fixed",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    },
+    {
+      "auxiliaries": 2,
+      "chosen": "legacy",
+      "encoded": 4,
+      "family": "T11",
+      "mode": "legacy",
+      "protocol": "atlas_runtime_matched_history_v1",
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "runtime": 4
+    }
+  ],
+  "runtime_sources": {
+    "commit": "cf6912314845c170e3e1bd6345095ba61a2d0365",
+    "current": "113fc4d64f6497746987eb033e4152a50eab9cfefd0bbb5d230bc33aee4e53a9",
+    "original": "3de10a5d673ad069226770adf01ecbdc036893418aed11ca7fd8257c9c662db0"
+  },
+  "source_record": "1krn_A"
+}

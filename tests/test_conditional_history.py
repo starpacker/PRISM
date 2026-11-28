@@ -41,3 +41,23 @@ def test_features_distinguish_allocations_and_prefix_dynamics_at_fixed_mapping()
     flip=history_feature_batch(task,(a,),[y,np.flip(x,axis=1)],(1,3),(2,2),4)
     longer=history_feature_batch(task,(a,),[y,x],(3,1),(2,2),4)
     assert not np.array_equal(f,flip) and not np.array_equal(f,longer)
+
+
+def test_same_physical_mapping_chooses_a_different_h_for_a_mobile_legal_prefix():
+    from prism.v2.conditional_history import scope
+    task,ref,observed=fixture()
+    quiet=replace(observed,xyz_nm=np.repeat(ref.xyz_nm,observed.n_frames,axis=0))
+    xyz=quiet.xyz_nm.copy()
+    xyz[:,9,0]+=np.arange(observed.n_frames)*.2
+    moving=replace(quiet,xyz_nm=xyz)
+    # The target's volatility times proposed H change is the 23rd registered critic feature.
+    coef=np.zeros(60)
+    coef[22]=-1.
+    ranker=dict(mean=np.zeros(60),scale=np.ones(60),coef=coef,intercept=0.)
+    cfg=dict(schema=1,ranker=ranker,threshold=.07,fixed={},family_fixed={},supported=[scope(task,())])
+    policy=ConditionalHistoryPolicy.from_state(cfg)
+    a=policy.project(task,ref,quiet,(),state_budget=4)
+    b=policy.project(task,ref,moving,(),state_budget=4)
+    assert a.mapping.variables==b.mapping.variables
+    assert a.retained_frames==(4,) and b.retained_frames==(1,)
+    assert b.target_history.size==b.state_scalars==1
