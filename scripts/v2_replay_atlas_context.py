@@ -137,7 +137,9 @@ def main():
             or expected["fit_sha256"] != coverage._digest(fit)
             or expected["raw_sha256"] != coverage._digest(raw) or expected["failures"]):
         raise ValueError("saved projector artifact changed")
-    cohort, _, _, parents = context_trial.load_inputs()
+    cohort, _, reference, parents = context_trial.load_inputs()
+    if "contact_refinement" in parent:
+        context_trial.add_direct_comparator(reference, parents)
     if parent["parents"] != parents:
         raise ValueError("registered cohort changed since fitting")
     with gzip.open(raw, "rt") as reader:
