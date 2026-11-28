@@ -1,0 +1,7 @@
+{
+  "config_sha256": "59a914a8ee2ded9ca7b40545222679992cc13aa5bfa7468c43431503df7f258b",
+  "error": "Traceback (most recent call last):\n  File \"/liuyutian/PRISM/scripts/v2_benchmark_atlas_context_rolling.py\", line 198, in main\n    rankers, fixed, scales, utility, folds = crossfit(atlas_root, registered, config, checkpoint,\n                                             ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                                                     training[\"training\"], timings)\n                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/liuyutian/PRISM/scripts/v2_benchmark_atlas_context_rolling.py\", line 81, in crossfit\n    models, fits[str(fold)] = refit(checkpoint[\"fold_dynamics\"][str(fold)], inputs, config[\"dynamics_ridge\"])\n                              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/liuyutian/PRISM/scripts/v2_benchmark_atlas_context_rolling.py\", line 60, in refit\n    states = trial.dynamics_artifact(base, {key: source[\":\".join(key)][\"training_windows\"] for key in base}, {})\n  File \"/liuyutian/PRISM/scripts/v2_benchmark_atlas_context.py\", line 442, in dynamics_artifact\n    spectral_radius=float(np.max(np.abs(np.linalg.eigvals(drift)))), training_windows=counts[key],\n                                                                                      ~~~~~~^^^^^\nKeyError: 'distance:augmented_angle'\n",
+  "timings_s": {
+    "train_projection_s": 10.369622560217977
+  }
+}

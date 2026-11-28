@@ -57,7 +57,9 @@ def refit(source, inputs, ridge):
             for key, model in warm.items() if key != TARGET}
     base[TARGET] = refined
     models = {key: rolling if key == TARGET else rolling.transfer_to(model) for key, model in base.items()}
-    states = trial.dynamics_artifact(base, {key: source[":".join(key)]["training_windows"] for key in base}, {})
+    counts = {name: state["training_windows"] for name, state in source.items() if name.startswith("distance:")}
+    counts[":".join(TARGET)] = len(windows)
+    states = trial.dynamics_artifact(base, counts, {})
     for key, model in models.items():
         states[":".join(key)].update(persistent_scalars=model.cached_scalars,
             volatility=dict(coefficients=model.coefficients, reference_power=model.reference_power, rolling=model.rolling))
