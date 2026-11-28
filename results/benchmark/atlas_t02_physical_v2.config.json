@@ -1,0 +1,74 @@
+{
+  "bootstrap": {
+    "draws": 5000,
+    "seed": 20261202,
+    "unit": "canonical cluster"
+  },
+  "code_commit": "39ce54cde59b20b842c84cc163ce1e90e78a864d",
+  "code_sha256": {
+    "prism/data.py": "f17affa26acfe79ae68a7f66c790d7cd83b0f9f283ad918d90dac0da51441faa",
+    "prism/v2/atlas.py": "1ec210a493f7d62fd8a8ce3e7752f7d06b55fcf22054d7b7bf7f8b2a8a9fa1cb",
+    "prism/v2/dynamics.py": "397711356e94592062f481b2565300feeaf418eb62a1c52d11fd6c9dfd26d46a",
+    "prism/v2/labels.py": "1e5267abf662c6034bdaa4ee267bcb576e279023d98652e08292406495eaa442",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "prism/v2/query_projector.py": "824f69487932ddaf6cce0eb2f6b0f894d5d653e91f7ed5649d8cb767274b54fe",
+    "prism/v2/taskspec.py": "07084f0d7ca1a8ea4e8f2a99881b43a0b647b9f57bcabf29eb3040502b617f02",
+    "scripts/v2_benchmark_atlas_context.py": "674f620ca4734e0a0e5d122fcdd672d47d9cffbbcd09e493c45e10ffa8f10060",
+    "scripts/v2_benchmark_atlas_controls.py": "4a00ae7866438d1e1d650acccdcae8d03708909bfc0dae3bde14f9c7d0255673",
+    "scripts/v2_benchmark_atlas_t02_physical.py": "5d3ae31ea2e0d4e7223876441d1e1fa6d7362ff4606837fd94ec9e6ec5b093ce",
+    "scripts/v2_benchmark_task_coverage.py": "e990382f3e54f1c873854803f335972b7d53a6e8aac6ccc84a7aa47625a109c7"
+  },
+  "common_expected": {
+    "train": 229,
+    "validation_protein": 496,
+    "validation_replica": 226,
+    "validation_replica_3": 240
+  },
+  "design": "preserve task, metric, ordered atoms, splits and all eligible origins; replace numerical dihedral values",
+  "fit": {
+    "hop": 5,
+    "parameter_groups": [
+      "phi",
+      "psi"
+    ],
+    "ridge": 0.0001,
+    "source": "30 training R1 only"
+  },
+  "independent_reference": {
+    "library": "mdtraj",
+    "method": "compute_dihedrals periodic=False, ordered original PDB atoms",
+    "version": "1.11.2"
+  },
+  "native_roles": {
+    "train": 30,
+    "validation_protein": 51,
+    "validation_replica": 30,
+    "validation_replica_3": 30
+  },
+  "parents": {
+    "results/benchmark/atlas_controls_t02_t04_v1_config.json": "4896363a9ebac48ee562d1ac84ef8d5f1ff3ba863639bec9e4fcc339de69acdf",
+    "results/benchmark/atlas_controls_t02_t04_v1_raw.json": "fb78167c73ba30e2938e6e06186adc33c2f51a149c46457f89a9e994ec7fb305",
+    "results/benchmark/atlas_multitask_protocol_v1.config.json": "3619e61bb95a17df8db2894439aa079685b8abf977f6c36741a59f4c8a603f20",
+    "results/benchmark/atlas_multitask_protocol_v1.coverage.json": "8edc625198c4e8af545be5b849b1b98bae8ae032da4583d826c9b7c4d72be23b",
+    "results/benchmark/projector_atlas_r3_v1.config.json": "7e932b1c628b16c675fc1ff04a3a36e4058d89b45806de811020bfa28b0a5c09",
+    "results/benchmark/projector_atlas_r3_v1.coverage.json": "fc23e5a5a450d0a6533e6d6e66dfa73a9069fc33ff52c37a3e5a7062eb9f3ff7",
+    "results/benchmark/task_coverage_atlas_t02_t04_v2_config.json": "b4f4df9e085c23384f1406dc7136c234b9c16ccae546408b8f5dfaee7722c410",
+    "results/benchmark/task_coverage_atlas_t02_t04_v2_raw.json": "067c2f74ab5bd58f7d41403cb0bec83befb3f5f442abf48466af60e82c38399c"
+  },
+  "rollout": {
+    "forecast_ns": 5,
+    "full": "original target VAR consumes 2-dimensional draws",
+    "history_ns": 2,
+    "matched": "joint VAR consumes first 2 of 3-dimensional draws",
+    "samples": 32,
+    "seeds": [
+      20261128,
+      20261129,
+      20261130
+    ],
+    "stride_ns": 0.1
+  },
+  "schema": "prism-atlas-t02-physical-v2",
+  "tolerance_rad": 3e-06,
+  "workers": 4
+}

@@ -1,5 +1,7 @@
 # ATLAS 三任务 Projector 接入 T04 滚动记忆
 
+**历史版本。** 本次运行采用了修复前的扭转算子。T02 的弧度、训练标签和评分均已失效，三任务共训的排序结果只能描述这份历史 checkpoint。T04 接触距离、纯目标滚动基线及其逐窗复核仍成立。修正后的物理 T02 登记另行保存。[T02 物理标签与基线](ATLAS_T02_PHYSICAL_V2.md)
+
 同一套 T04 接触任务和 5 ns 预测预算下，换用滚动记忆显著改善了三条开发轨上的总分。在同一滚动推进器中重新训练选择器后，未见蛋白上的接触预测弱于冻结选择器。这组实验支持推进器的收益，Projector 仍需独立验证。[逐窗原始结果](../results/benchmark/atlas_multitask_rolling_v1.raw.json.gz) · [配对统计](../results/benchmark/atlas_multitask_rolling_v1.summary.json)
 
 ## 同一前缀上的比较
