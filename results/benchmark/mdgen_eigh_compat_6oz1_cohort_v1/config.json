@@ -1,0 +1,329 @@
+{
+  "code_commit": "cc6547c2af608370a9687ec8e8a90be59d2b746f",
+  "code_sha256": "f4bfe3a3d9fd0d15c253ecb8d1920851810f01fcc8510ac6c9a34a8d20f2dc5d",
+  "decode_output": "store unrounded first 13 frames in nm and the SHA256 of all 250 float32 nm frames in C order",
+  "device": 0,
+  "fit_here": false,
+  "forecast_dt_ns": 0.4,
+  "helper_sha256": {
+    "/liuyutian/PRISM/scripts/v2_run_mdgen_eigh_compat.py": "d9d6a62a30aaf333191d27222cccaa33690e659b7bef1f0bc2c7ac8f5995318e",
+    "/liuyutian/PRISM/scripts/v2_run_mdgen_native.py": "9129a8a5b78bf420c5c065d6afd9aa1f4e60290d25bd14d975209800960f21c4"
+  },
+  "history_frames": 1,
+  "implementation": "Separate compatibility implementation; 8192 independent float32 4x4 CUDA eigh matrices per chunk inside upstream rot_to_quat. Original 643 residues, 250 frames and weights.",
+  "jobs": [
+    {
+      "draw": 0,
+      "index": 0,
+      "origin": 20,
+      "path": "results/benchmark/mdgen_eigh_compat_atlas_v1/6oz1_A_0020_s0.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0020_s0.json",
+      "reused": true,
+      "seed": 2249760630,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 1,
+      "index": 0,
+      "origin": 20,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0020_s1.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0020_s1.json",
+      "reused": false,
+      "seed": 3425755923,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 0,
+      "index": 1,
+      "origin": 91,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0091_s0.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0091_s0.json",
+      "reused": false,
+      "seed": 3279215272,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 1,
+      "index": 1,
+      "origin": 91,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0091_s1.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0091_s1.json",
+      "reused": false,
+      "seed": 4199224022,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 0,
+      "index": 2,
+      "origin": 162,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0162_s0.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0162_s0.json",
+      "reused": false,
+      "seed": 4082946452,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 1,
+      "index": 2,
+      "origin": 162,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0162_s1.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0162_s1.json",
+      "reused": false,
+      "seed": 3944138109,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 0,
+      "index": 3,
+      "origin": 233,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0233_s0.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0233_s0.json",
+      "reused": false,
+      "seed": 861907065,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 1,
+      "index": 3,
+      "origin": 233,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0233_s1.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0233_s1.json",
+      "reused": false,
+      "seed": 2151243408,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 0,
+      "index": 4,
+      "origin": 304,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0304_s0.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0304_s0.json",
+      "reused": false,
+      "seed": 684065062,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 1,
+      "index": 4,
+      "origin": 304,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0304_s1.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0304_s1.json",
+      "reused": false,
+      "seed": 2500932024,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 0,
+      "index": 5,
+      "origin": 375,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0375_s0.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0375_s0.json",
+      "reused": false,
+      "seed": 2897103683,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 1,
+      "index": 5,
+      "origin": 375,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0375_s1.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0375_s1.json",
+      "reused": false,
+      "seed": 1559539468,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 0,
+      "index": 6,
+      "origin": 446,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0446_s0.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0446_s0.json",
+      "reused": false,
+      "seed": 271583931,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 1,
+      "index": 6,
+      "origin": 446,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0446_s1.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0446_s1.json",
+      "reused": false,
+      "seed": 2860282928,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 0,
+      "index": 7,
+      "origin": 517,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0517_s0.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0517_s0.json",
+      "reused": false,
+      "seed": 95658490,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 1,
+      "index": 7,
+      "origin": 517,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0517_s1.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0517_s1.json",
+      "reused": false,
+      "seed": 3878541594,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 0,
+      "index": 8,
+      "origin": 588,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0588_s0.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0588_s0.json",
+      "reused": false,
+      "seed": 4230475165,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 1,
+      "index": 8,
+      "origin": 588,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0588_s1.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0588_s1.json",
+      "reused": false,
+      "seed": 1438303866,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 0,
+      "index": 9,
+      "origin": 659,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0659_s0.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0659_s0.json",
+      "reused": false,
+      "seed": 444850938,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 1,
+      "index": 9,
+      "origin": 659,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0659_s1.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0659_s1.json",
+      "reused": false,
+      "seed": 835562009,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 0,
+      "index": 10,
+      "origin": 730,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0730_s0.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0730_s0.json",
+      "reused": false,
+      "seed": 1412642813,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 1,
+      "index": 10,
+      "origin": 730,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0730_s1.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0730_s1.json",
+      "reused": false,
+      "seed": 647988194,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 0,
+      "index": 11,
+      "origin": 801,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0801_s0.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0801_s0.json",
+      "reused": false,
+      "seed": 2646358073,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 1,
+      "index": 11,
+      "origin": 801,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0801_s1.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0801_s1.json",
+      "reused": false,
+      "seed": 3050810113,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 0,
+      "index": 12,
+      "origin": 872,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0872_s0.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0872_s0.json",
+      "reused": false,
+      "seed": 444873744,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 1,
+      "index": 12,
+      "origin": 872,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0872_s1.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0872_s1.json",
+      "reused": false,
+      "seed": 4202248228,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 0,
+      "index": 13,
+      "origin": 943,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0943_s0.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0943_s0.json",
+      "reused": false,
+      "seed": 2984364912,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 1,
+      "index": 13,
+      "origin": 943,
+      "path": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/6oz1_A_0943_s1.npz",
+      "record": "results/benchmark/mdgen_eigh_compat_6oz1_cohort_v1/records/6oz1_A_0943_s1.json",
+      "reused": false,
+      "seed": 1649495764,
+      "system": "6oz1_A"
+    }
+  ],
+  "observation": "Only signed one-frame Atom14 and sequence passed to simulation",
+  "parents": {
+    "results/benchmark/atlas_external_expansion_v1/anchors.npz": "c090e04322b43c9a7bce32a704957a16c24a37c3dc680b15503ce52d26425930",
+    "results/benchmark/atlas_external_expansion_v1/forecast.json": "4d35014af5b03c1a6af56a76872c475005594b15a674e9c6b3ee73c1ad59be3d",
+    "results/benchmark/atlas_external_expansion_v1/paired/raw.json": "c1618fa311ea2805770e95cbbb1b61421fce6f52c97339baf4230d1f41645e18",
+    "results/benchmark/atlas_external_expansion_v1/paired/replay.json": "6fbc7aae9154c894a0880870f4f4ed62bac1a3f2c985c377d3c9e63b1f24d73e",
+    "results/benchmark/atlas_external_expansion_v1/paired/summary.json": "b7b33e825323e4feff61f71679a6e552b77c1b8d3aa46e292a6f18dfcd62eef7",
+    "results/benchmark/mdgen_eigh_compat_atlas_v1/config.json": "4d7c12d92d1190283e4533958b9bc4e9695733490a8cd7b60a95d0db1fe5f4ed",
+    "results/benchmark/mdgen_eigh_compat_atlas_v1/control.json": "7c78b592d3d12b646d9045a8da1cd80977501642da2ce980b104bd9d2ddb66cb",
+    "results/benchmark/mdgen_eigh_compat_atlas_v1/long.json": "f64a3e4cb1f1690cd223401e5aca459ba064e2ed0b631e25203880bb0afbf1bc",
+    "results/benchmark/mdgen_native_atlas_external_v1/config.json": "10012ba8f67a5a0dcbfccb1bfcfe4b6012e142034f6f8b0e68a97af6061f552b",
+    "results/benchmark/mdgen_native_atlas_external_v1/summary.json": "b4c9ef9bdc4547c77c16ae43f0bd01bb6006c6db828558eaec85215970c057e1"
+  },
+  "schema": "prism-mdgen-full-chain-eigh-compat-cohort-v1",
+  "score": "Frozen same-Atom14 circular chord energy or nm CRPS at 12 leads, 2 draws and draw0 diagnostic; compare all archived PRISM arms and exact anchor persistence for this protein.",
+  "score_leads": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "source_clock_ns": 0.1,
+  "source_weights_sha256": "bc90c66e7539f52c9d0514aeddd96c552061150a1eef3b10c120bc3aaff08015",
+  "system": "6oz1_A",
+  "upstream": "81482a403b91c5a8437046da1d8d321ba97089cc"
+}
