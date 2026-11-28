@@ -151,7 +151,9 @@ def collect(cfg):
             if family=="T11":
                 task=task_for(protocol,0,registered["n_ca"],300)
                 group="gyration"
-                expected=tuple(registered["target_atoms"])
+                if registered["target_atoms"] != observed.n_atoms:
+                    raise ValueError("registered global target has a different number of atoms")
+                expected=tuple(range(observed.n_atoms))
             else:
                 task=parse_task(local[name]["task"]);group=local[name]["kind"] if family=="T02" else "distance"
                 expected=tuple(sorted(local[name]["atom_indices"]))

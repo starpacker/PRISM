@@ -1,0 +1,4 @@
+{
+  "config_sha256": "05414e29771ec3c8fb2d5e70a97cbe4507b2e50849c394822941b7ae5a577bc6",
+  "traceback": "Traceback (most recent call last):\n  File \"/liuyutian/PRISM/scripts/v2_audit_atlas_retained_projection.py\", line 273, in main\n    rows,arrays,costs=collect(cfg)\n                      ~~~~~~~^^^^^\n  File \"/liuyutian/PRISM/scripts/v2_audit_atlas_retained_projection.py\", line 154, in collect\n    expected=tuple(registered[\"target_atoms\"])\nTypeError: 'int' object is not iterable\n"
+}

@@ -1,0 +1,99 @@
+{
+  "code_commit": "85c438393d2ed28bf1529ead7185319b8b0eea19",
+  "code_sha256": {
+    "prism/v2/context_projector.py": "b372365c56f1e9c3ddcf6bdc30c794835bcb68d21572baf18bf0f902d87acf6f",
+    "prism/v2/dynamics.py": "397711356e94592062f481b2565300feeaf418eb62a1c52d11fd6c9dfd26d46a",
+    "prism/v2/labels.py": "c6c437af344342a21260d7aff0032f8f4bd492d8a769fc8e6564756072f3bce8",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "prism/v2/query_projector.py": "1de9f753369163425cc367443304724cf44664a63d4d95de80f206a18f3ab67a",
+    "prism/v2/streaming_memory.py": "953e28596449b88440ecd5f086bf0cd4dd92be0c11b1751e6fbab759b545be09",
+    "prism/v2/taskspec.py": "b4df9c58e764dc4a742992471181e72adc303a526368821738383db131f4b6c8",
+    "scripts/v2_audit_atlas_retained_projection.py": "64f4b1198bae879c79f295bb8681b8c8defcc86fd30829325a6f97c2ca2cb6ce"
+  },
+  "costs": "Raw stored dimensions and byte counts, structural atoms/selection support, canonical serialized mapping bytes, encoded coordinates and actual recurrent-state scalars are distinct; measured projection and rollout wall seconds.",
+  "generator": "Same R1 one-step transition, scale, innovation laws and decay for every H. Initialize its recurrent state from only the returned physical suffix. The historical code comparator selects on W with its admitted history budget, then explicitly discards all but the last H values before running the same kernel.",
+  "initial_observed_ns": 2,
+  "legacy_commit": "c5f440022994513c7b4e8500825d97b9f4df239a",
+  "legacy_sha256": {
+    "prism/v2/context_projector.py": "94d89a63c8c30382b901232ebe47364f9c06a90e444a582939299593b4076834",
+    "prism/v2/query_projector.py": "edc9495ae77c9439af8603bad247ff91a383ae50c3adc88f5d58933f7a828a96"
+  },
+  "metrics": "Signed-angle circular energy (T02), terminal event Brier (T04), equal weight on 49 onset leads (T11). Every original seeded H=21 pure-target score must be reproduced.",
+  "parents": {
+    "/liuyutian/PRISM/results/benchmark/task_coverage_atlas_t02_t04_v2_config.json": "b4f4df9e085c23384f1406dc7136c234b9c16ccae546408b8f5dfaee7722c410",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.config.json": "eae48d9f240699665fb48be9ace5a72550f586d22ecf00c76445f780bbc6ff96",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.fit.json": "1f0847e23ca12aef43a93ded5f0e33b5f3dcb93eb88ba73ddb882a6ca60347d5",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.replay.json": "4642ef388915a1102940df737db23212e7c7430028ad1468d7515698920c946e",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.summary.json": "c8d1390dbd999ab03c65cd888fc3123da9f09ab41bdb09623b452a7aea8338d3",
+    "results/benchmark/atlas_multitask_protocol_v1.config.json": "3619e61bb95a17df8db2894439aa079685b8abf977f6c36741a59f4c8a603f20",
+    "results/benchmark/atlas_multitask_protocol_v1.coverage.json": "8edc625198c4e8af545be5b849b1b98bae8ae032da4583d826c9b7c4d72be23b",
+    "results/benchmark/projector_atlas_r3_v1.config.json": "7e932b1c628b16c675fc1ff04a3a36e4058d89b45806de811020bfa28b0a5c09"
+  },
+  "prediction_ns": 5,
+  "prefixes": [
+    {
+      "origin": 943,
+      "record": {
+        "cluster": "ATLAS:1a62_A",
+        "replica": 2,
+        "system": "1a62_A",
+        "track": "validation_replica"
+      }
+    },
+    {
+      "origin": 20,
+      "record": {
+        "cluster": "ATLAS:1b2s_E",
+        "replica": 2,
+        "system": "1b2s_E",
+        "track": "validation_replica"
+      }
+    },
+    {
+      "origin": 20,
+      "record": {
+        "cluster": "ATLAS:3mwz_A",
+        "replica": 1,
+        "system": "3mwz_A",
+        "track": "validation_protein"
+      }
+    },
+    {
+      "origin": 20,
+      "record": {
+        "cluster": "ATLAS:2jdd_A",
+        "replica": 1,
+        "system": "2jdd_A",
+        "track": "validation_protein"
+      }
+    },
+    {
+      "origin": 91,
+      "record": {
+        "cluster": "ATLAS:1a62_A",
+        "replica": 3,
+        "system": "1a62_A",
+        "track": "validation_replica_3"
+      }
+    },
+    {
+      "origin": 20,
+      "record": {
+        "cluster": "ATLAS:1b2s_E",
+        "replica": 3,
+        "system": "1b2s_E",
+        "track": "validation_replica_3"
+      }
+    }
+  ],
+  "retained_frames": [
+    1,
+    2,
+    21
+  ],
+  "sampled_dt_ns": 0.1,
+  "sampled_history_frames": 21,
+  "schema": "prism-observed-W-retained-H-audit-v1",
+  "selection": "all six pre-existing R2, R3 and unseen development native replay prefixes, two per track; no new model fitting",
+  "selector": "R1-trained semantic utility ranker; public project API; original query-relative typed bank, forced one auxiliary"
+}
