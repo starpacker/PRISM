@@ -38,3 +38,16 @@ def test_passage_sensitivities_match_numeric_free_rollout_gradient():
 
     _, analytic = objective(theta)
     np.testing.assert_allclose(analytic, approx_fprime(theta, lambda x: objective(x)[0], 1e-7), atol=2e-7)
+
+
+def test_memory_probe_reads_the_exact_two_scalar_generator_state():
+    from prism.v2.streaming_memory import _encode
+    from scripts.v2_benchmark_atlas_contact_memory_probe import memory_features
+
+    history = np.array([[[1.0], [5.0], [3.0]], [[4.0], [2.0], [0.0]]])
+    features = memory_features(history, 0.5)
+
+    np.testing.assert_array_equal(features["hgb_ema2"], _encode(history, (0.5,))[:, :, 0])
+    np.testing.assert_array_equal(features["hgb_velocity2"], [[3.0, -2.0], [0.0, -2.0]])
+    np.testing.assert_allclose(features["hgb_ema_rms3"][:, -1], [np.sqrt(10), 2.0])
+    np.testing.assert_array_equal(features["direct_hgb"], history[:, :, 0])
