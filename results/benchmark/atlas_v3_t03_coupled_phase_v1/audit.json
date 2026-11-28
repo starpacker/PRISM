@@ -1,0 +1,30 @@
+{
+  "forecasts_sha256": "a48ee6c9539eadcb32e0e2e01c711b03c8ed359515e72650d3c709f473542712",
+  "rule": "Only sealed generated artifacts. Compare paired seeds directly within each window, compare equal-layout attention with pooled/blind/finite/swap. No outcome archive inputs.",
+  "tracks": {
+    "validation_protein": {
+      "blocked_changed_cdf": 116,
+      "blocked_changed_joint_path_digest": 4041,
+      "blocked_changed_target_physical_statistics": 452,
+      "same_layout_joint_path_mismatches": 0,
+      "same_layout_seed_pair_checks": 9105,
+      "seed_windows": 4041
+    },
+    "validation_replica": {
+      "blocked_changed_cdf": 69,
+      "blocked_changed_joint_path_digest": 2445,
+      "blocked_changed_target_physical_statistics": 258,
+      "same_layout_joint_path_mismatches": 0,
+      "same_layout_seed_pair_checks": 5166,
+      "seed_windows": 2445
+    },
+    "validation_replica_3": {
+      "blocked_changed_cdf": 68,
+      "blocked_changed_joint_path_digest": 2397,
+      "blocked_changed_target_physical_statistics": 236,
+      "same_layout_joint_path_mismatches": 0,
+      "same_layout_seed_pair_checks": 4944,
+      "seed_windows": 2397
+    }
+  }
+}
