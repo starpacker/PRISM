@@ -106,3 +106,38 @@ def test_rolling_volatility_updates_after_each_generated_increment():
     expected = .5 * 1.25 + .25 * np.exp(LOG_SCALE_LIMIT * np.tanh(.4 * ((power - 1.) / (power + 1.))))
     assert b[1] == pytest.approx(expected)
     assert a[1] == .5 * 1.25 + .25
+
+
+def test_coupled_volatility_rescales_only_the_target_innovation_after_unit_conversion():
+    from prism.v2.dynamics import TokenDynamics
+    from prism.v2.state_dependent_noise import LOG_SCALE_LIMIT
+    from prism.v2.streaming_memory import StreamingMemory, _encode
+    from prism.v2.volatility_memory import VolatilityMemory
+
+    source = StreamingMemory(TokenDynamics(2, np.array([2.]), np.array([3.]),
+        np.array([[.1], [.5], [0.]]), np.array([[.2]])), 3, .5)
+    transition = TokenDynamics(2, np.array([4., -1.]), np.array([2., 5.]),
+        np.array([[.12, .03], [0., .08], [.40, .06], [.04, .52], [.02, -.01]]),
+        np.array([[.25, .11], [.18, .32]]))
+    coupled = StreamingMemory(transition, 3, .5)
+    history = np.array([[[3., -2.], [3.5, 1.], [5.5, 2.]]])
+    draws = np.array([[[[.70, -.35], [-.83, .92]]]])
+    model = VolatilityMemory(source, (.1, .4), reference_power=.25, rolling=True).transfer_to(coupled)
+
+    prefix = (history - transition.mean) / transition.scale
+    memory, current = _encode(prefix, (.5,))[0]
+    power = np.diff(prefix[0, :, 0]).dot(np.diff(prefix[0, :, 0])) / 2
+    reference = .25 * (3. / 2.)**2
+    expected = []
+    for normal in draws[0, 0]:
+        innovation = transition.noise @ normal
+        activity = (power - reference) / (power + reference)
+        innovation[0] *= np.exp(LOG_SCALE_LIMIT * np.tanh(.1 + .4 * activity))
+        following = np.r_[memory, current, 1.] @ transition.coef + innovation
+        expected.append(following * transition.scale + transition.mean)
+        power = .5 * power + .5 * (following[0] - current[0])**2
+        memory, current = .5 * (memory + current), following
+
+    assert model.cached_scalars == 5
+    assert model.reference_power == reference
+    np.testing.assert_allclose(model.generate_batch(history, draws)[0, 0], expected, rtol=0., atol=1e-14)

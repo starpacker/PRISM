@@ -13,6 +13,7 @@ import traceback
 import numpy as np
 
 from prism.v2.passage_training import transfer_scalar_refinement
+from prism.v2.volatility_memory import VolatilityMemory
 from scripts import v2_benchmark_atlas_context as trial
 from scripts import v2_benchmark_atlas_controls as controls
 from scripts import v2_benchmark_task_coverage as coverage
@@ -23,6 +24,7 @@ from scripts.v2_replay_atlas_context import EXPANDED_MODES, replay_case, restore
 
 
 VARIANTS = ("path_passage_a", "path_passage_b")
+ROLLING_VARIANTS = ("rolling_a", "rolling_b")
 POLICIES = ("target_stream", "fixed_by_kind", "learned_rank", "task_swap", "learned_stop",
             "fixed_matched_distance", "learned_matched_distance")
 
@@ -40,13 +42,13 @@ def load_scalar_trial(prefix, checkpoints):
     return fit, rows, hashes
 
 
-def model_table(fitted, scalar, ridge):
+def model_table(fitted, scalar, ridge, *, variants=VARIANTS):
     source = {tuple(key.split(":")): restore_model(state, ridge)
               for key, state in fitted["dynamics"].items() if key.startswith("distance:")}
     target = "distance", "target"
     base = source[target]
     models, states = {}, {}
-    for name in VARIANTS:
+    for name in variants:
         raw = scalar["dynamics"][name]
         refined = restore_model(dict(raw, decay=raw["decays"][0]), raw["ridge"])
         models[name] = {key: transfer_scalar_refinement(base, refined, model)
@@ -59,9 +61,56 @@ def model_table(fitted, scalar, ridge):
     return models, states
 
 
-def evaluate(atlas_root, cohort, archive, reference, scalar_rows, fitted, models, rankers, timings):
+def rolling_model_table(fitted, scalar, volatility_fits, ridge):
+    models, states = model_table(fitted, scalar, ridge, variants=("path_passage_a",))
+    base = models["path_passage_a"]
+    saved = states["path_passage_a"]
+    rolling_models, rolling_states = {}, {}
+    for name, trained in zip(ROLLING_VARIANTS, volatility_fits, strict=True):
+        if trained["dynamics"]["path_passage_a"] != scalar["dynamics"]["path_passage_a"]:
+            raise ValueError("volatility was trained with a different scalar warm start")
+        fit = trained["volatility"]
+        initial = VolatilityMemory(base["distance", "target"], tuple(fit["rolling_volatility"]["coefficients"]),
+                                   fit["reference_power"], True)
+        routes = {key: initial if model is initial.base else initial.transfer_to(model) for key, model in base.items()}
+        rolling_models[name] = routes
+        rolling_states[name] = {":".join(key): dict(saved[":".join(key)],
+            volatility=dict(coefficients=model.coefficients, reference_power=model.reference_power, rolling=model.rolling),
+            persistent_scalars=model.cached_scalars) for key, model in routes.items()}
+    return rolling_models, rolling_states
+
+
+def load_matching_memory_probe(prefix):
+    config, summary, raw = [prefix.with_suffix(f".{s}") for s in ("config.json", "summary.json", "raw.json.gz")]
+    hashes = {str(p): coverage._digest(p) for p in (config, summary, raw)}
+    stats = json.loads(summary.read_bytes())
+    if (stats["failures"] or stats["config_sha256"] != hashes[str(config)] or stats["raw_sha256"] != hashes[str(raw)]
+            or stats["full_history_score_max_delta"] > 1e-10):
+        raise ValueError("the matched three-statistic HGB archive changed")
+    with gzip.open(raw, "rt") as stream:
+        rows = json.load(stream)["rows"]
+    return rows, hashes
+
+
+def pair_scalar_rolling(scalar_runs):
+    left, right = scalar_runs
+    a, b = ({controls._window_key(row): row for row in rows} for rows in (left, right))
+    if len(a) != len(left) or len(b) != len(right) or a.keys() != b.keys():
+        raise ValueError("the two scalar volatility trials disagree on windows")
+    matched = []
+    for key, row in a.items():
+        other = b[key]
+        if row["event_lead"] != other["event_lead"]:
+            raise ValueError("the two scalar volatility trials disagree on labels")
+        matched.append(dict(row, seeded_cumulative={name: arm["seeded_cumulative"]["rolling_volatility"]
+            for name, arm in zip(ROLLING_VARIANTS, (row, other), strict=True)}))
+    return matched
+
+
+def evaluate(atlas_root, cohort, archive, reference, scalar_rows, fitted, models, rankers, timings, *, probe_rows=()):
     reference = {controls._window_key(r): r for r in reference if r["family"] == "T04"}
     scalar = {controls._window_key(r): r for r in scalar_rows}
+    probe = {controls._window_key(r): r for r in probe_rows}
     rows, layouts = [], []
     for case, labels in zip(cohort["cases"], archive["rows"], strict=True):
         if case["track"] == "train":
@@ -96,7 +145,13 @@ def evaluate(atlas_root, cohort, archive, reference, scalar_rows, fitted, models
                     raise ValueError("unchanged Projector did not recover the registered route or risk label")
                 values = {name: earlier["scores"][name] for name in (*POLICIES, "train_climatology",
                           "target_history_var", "direct_hgb")}
-                for variant in VARIANTS:
+                if probe_rows:
+                    same_statistics = probe.pop(key)
+                    if (same_statistics["event_lead"] != row["event_lead"]
+                            or abs(values["direct_hgb"] - same_statistics["scores"]["direct_hgb"]) > 1e-12):
+                        raise ValueError("the three-statistic HGB archive does not match frozen laws or labels")
+                    values["hgb_ema_rms3"] = same_statistics["scores"]["hgb_ema_rms3"]
+                for variant in models:
                     # The scalar-only route must be exactly the standalone first-passage checkpoint.
                     actual = variants[variant][i, 0]
                     baseline = (np.asarray(target_only["seeded_cumulative"][variant])[:, -1]
@@ -107,12 +162,12 @@ def evaluate(atlas_root, cohort, archive, reference, scalar_rows, fitted, models
                         values[f"{variant}_{policy}"] = float(variants[variant][i, selected[policy][i] + 1].mean())
                 rows.append(dict(row, choices=choice, scores=values, candidate_scores={
                     variant: dict(zip(names, v[i].tolist(), strict=True)) for variant, v in variants.items()}))
-    if reference or scalar:
+    if reference or scalar or probe:
         raise ValueError("the transfer experiment missed registered contact windows")
     return rows, layouts
 
 
-def summarize(rows):
+def summarize(rows, *, variants=VARIANTS):
     scores = controls.summarize(rows)
     rng = np.random.default_rng(controls.BOOTSTRAP_SEED)
     pairs = {}
@@ -122,12 +177,15 @@ def summarize(rows):
             pairs[track][group] = {}
             n = arms["target_stream"]["clusters"]
             draws = rng.integers(n, size=(5000, n))
-            for variant in VARIANTS:
+            for variant in variants:
                 comparisons = [(f"{variant}_{p}", p) for p in POLICIES]
                 comparisons += [(f"{variant}_learned_rank", f"{variant}_{p}")
                                 for p in ("fixed_by_kind", "task_swap", "target_stream", "learned_matched_distance")]
                 comparisons += [(f"{variant}_{p}", other) for p in ("learned_rank", "fixed_by_kind")
                                 for other in ("target_history_var", "direct_hgb")]
+                if "hgb_ema_rms3" in arms:
+                    comparisons += [(f"{variant}_{p}", "hgb_ema_rms3")
+                                    for p in ("target_stream", "learned_rank", "fixed_by_kind", "learned_stop")]
                 for arm, other in comparisons:
                     d = np.asarray(arms[arm]["cluster_scores"]) - arms[other]["cluster_scores"]
                     pairs[track][group][f"{arm}-{other}"] = dict(mean=float(d.mean()),
@@ -136,7 +194,11 @@ def summarize(rows):
 
 
 def replay(atlas_root, cohort, rows, layouts, states, config, ranker, fixed):
-    models = {name: {key: restore_model(state, config["dynamics_ridge"]) for key, state in v.items()}
+    def restore(state):
+        base = restore_model(state, config["dynamics_ridge"])
+        return VolatilityMemory(base, **state["volatility"]) if "volatility" in state else base
+
+    models = {name: {key: restore(state) for key, state in v.items()}
               for name, v in states.items()}
     cases = {controls._case_key(case): case for case in cohort["cases"]}
     layout_index = {(*controls._case_key(layout["record"]), layout["query"]): layout for layout in layouts}
@@ -147,7 +209,7 @@ def replay(atlas_root, cohort, rows, layouts, states, config, ranker, fixed):
             continue
         counts[bucket] += 1
         key = controls._case_key(row)
-        for name in VARIANTS:
+        for name in models:
             result = replay_case(atlas_root, cases[key], dict(row, candidate_scores_seeded=row["candidate_scores"][name]),
                                  layout_index[(*key, row["query"])], config, models[name], ranker, fixed)
             if set(result["arms"]) != set(EXPANDED_MODES):
@@ -162,6 +224,8 @@ def main():
     parser.add_argument("--r3-registry", type=Path, required=True)
     parser.add_argument("--r3-scores", type=Path, required=True)
     parser.add_argument("--passage", type=Path, required=True)
+    parser.add_argument("--volatility", nargs=2, type=Path, metavar=("FIRST_FIT", "REPLICATE_FIT"))
+    parser.add_argument("--memory-probe", type=Path)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     paths = {name: args.out.with_suffix(f".{ext}") for name, ext in (("config", "config.json"),
@@ -172,7 +236,24 @@ def main():
     parent, fitted, _, raw, checkpoint = load_checkpoint(args.source)
     lock, labels, registry = load_registry(args.r3_registry, checkpoint)
     r3_rows, r3 = load_r3_scores(args.r3_scores, registry, checkpoint)
-    scalar, scalar_rows, passage = load_scalar_trial(args.passage, {**checkpoint, **registry, **r3})
+    parents_of_scalar = {**checkpoint, **registry, **r3}
+    scalar, scalar_rows, passage = load_scalar_trial(args.passage, parents_of_scalar)
+    checkpoints = {**parents_of_scalar, **passage}
+    if bool(args.volatility) != bool(args.memory_probe):
+        parser.error("--volatility and --memory-probe must be given together")
+    variants, probe_rows, volatility_fits = VARIANTS, (), []
+    if args.volatility:
+        trials = [load_scalar_trial(prefix, checkpoints) for prefix in args.volatility]
+        seeds = {json.loads(p.with_suffix(".config.json").read_bytes())["train"]["seed"] for p in args.volatility}
+        if len(seeds) != len(ROLLING_VARIANTS):
+            raise ValueError("volatility transfer needs distinct training seeds")
+        volatility_fits = [fit for fit, _, _ in trials]
+        scalar_rows = pair_scalar_rolling([rows for _, rows, _ in trials])
+        probe_rows, probe = load_matching_memory_probe(args.memory_probe)
+        checkpoints.update(probe)
+        for _, _, hashes in trials:
+            checkpoints.update(hashes)
+        variants = ROLLING_VARIANTS
     cohort, archive, reference, parents = trial.load_inputs()
     trial.add_direct_comparator(reference, parents)
     if parents != parent["parents"] or parents != lock["parents"]:
@@ -181,26 +262,33 @@ def main():
     archive["rows"] += labels["rows"]
     atlas_root = Path(tomllib.loads((coverage.ROOT / "configs/local.toml").read_text())["paths"]["atlas"])
     code = dict.fromkeys((*parent["code_sha256"], "scripts/v2_benchmark_atlas_passage_projector.py",
-                          "prism/v2/passage_training.py", "scripts/v2_benchmark_atlas_passage.py",
+                          "prism/v2/passage_training.py", "prism/v2/volatility_memory.py", "scripts/v2_benchmark_atlas_passage.py",
                           "scripts/v2_benchmark_atlas_r3_scores.py"))
-    config = dict(parent, schema="prism-atlas-t04-passage-projector-transfer-v1", checkpoints={
-        **checkpoint, **registry, **r3, **passage}, code_commit=subprocess.check_output(
+    config = dict(parent, schema="prism-atlas-t04-passage-projector-transfer-v2", checkpoints=checkpoints,
+        code_commit=subprocess.check_output(
             ["git", "rev-parse", "HEAD"], text=True).strip(),
         code_sha256={file: coverage._digest(coverage.ROOT / file) for file in code},
         metric="registered T04 5 ns strictly confirmed first passage Brier",
         comparison="apply raw target drift correction and target innovation ratio; keep all choices and auxiliary equations",
-        transfer_variants=VARIANTS, transfer_policies=POLICIES)
+        transfer_variants=variants, transfer_policies=POLICIES)
+    if volatility_fits:
+        config["volatility_transfer"] = dict(training_seeds=sorted(seeds),
+            mechanism="same target log-distance increment power and scale rule; convert reference between model coordinates",
+            persistent_scalars=dict(target_only=3, target_and_auxiliary=5))
     coverage._write(paths["config"], config)
     digest = coverage._digest(paths["config"])
     print(paths["config"], digest, flush=True)
     start = time.perf_counter()
-    timings = defaultdict(float, {name: defaultdict(float) for name in VARIANTS})
+    timings = defaultdict(float, {name: defaultdict(float) for name in variants})
     try:
-        models, states = model_table(fitted, scalar, parent["dynamics_ridge"])
+        if volatility_fits:
+            models, states = rolling_model_table(fitted, scalar, volatility_fits, parent["dynamics_ridge"])
+        else:
+            models, states = model_table(fitted, scalar, parent["dynamics_ridge"])
         rankers = {name: restore_ranker(value) for name, value in fitted["rankers"].items()}
         rows, layouts = evaluate(atlas_root, cohort, archive, [*raw["rows"], *r3_rows], scalar_rows,
-                                 fitted, models, rankers, timings)
-        stats = summarize(rows)
+                                 fitted, models, rankers, timings, probe_rows=probe_rows)
+        stats = summarize(rows, variants=variants)
         coverage._write(paths["fit"], dict(config_sha256=digest, models=states, rankers=fitted["rankers"], fixed=fitted["fixed"]))
         restored = json.loads(paths["fit"].read_bytes())
         evidence = replay(atlas_root, cohort, rows, layouts, restored["models"], config,
