@@ -1,0 +1,80 @@
+{
+  "bank_half_lives_ns": {
+    "fast_and_slow": [
+      0.1,
+      1.0
+    ],
+    "last_frame_and_slow": [
+      0.0,
+      1.0
+    ]
+  },
+  "code_commit": "ca29c8cfe5bce07abd76e935175b505af72adc4a",
+  "code_sha256": {
+    "prism/data.py": "f17affa26acfe79ae68a7f66c790d7cd83b0f9f283ad918d90dac0da51441faa",
+    "prism/memory.py": "f3408a09eaaadb3613712de8cba3deb688d22afdc3087ffce0949d35c3f874ef",
+    "prism/v2/atlas.py": "1ec210a493f7d62fd8a8ce3e7752f7d06b55fcf22054d7b7bf7f8b2a8a9fa1cb",
+    "prism/v2/dynamics.py": "397711356e94592062f481b2565300feeaf418eb62a1c52d11fd6c9dfd26d46a",
+    "prism/v2/labels.py": "1e5267abf662c6034bdaa4ee267bcb576e279023d98652e08292406495eaa442",
+    "prism/v2/multistep_memory.py": "f57c364a34ba7d34013f05853ed4c1e8bd2df6fffabc172c8757407235f96e65",
+    "prism/v2/operators.py": "fb7f607cfdde507f9498e1df826fbe6987c8f2cc15096429c38ad08d464ed955",
+    "prism/v2/streaming_memory.py": "953e28596449b88440ecd5f086bf0cd4dd92be0c11b1751e6fbab759b545be09",
+    "prism/v2/taskspec.py": "07084f0d7ca1a8ea4e8f2a99881b43a0b647b9f57bcabf29eb3040502b617f02",
+    "scripts/v2_benchmark_atlas_contact_memory.py": "8adc5bc5b353ffa44bb55e1a6dbec97d7867ef631c40ac92bad370ecfd0284b9",
+    "scripts/v2_benchmark_atlas_context.py": "99c8c214fd9fece1936e221b76fbfe32eaf1e9c05e15c5900462246ea2055125",
+    "scripts/v2_benchmark_atlas_controls.py": "a4edd82394dd33489793b569fa62d089531b2d7f00fd4accc2f89cfceba59fbb",
+    "scripts/v2_benchmark_task_coverage.py": "e990382f3e54f1c873854803f335972b7d53a6e8aac6ccc84a7aa47625a109c7"
+  },
+  "direct": {
+    "early_stopping": false,
+    "fits": "registered eligible train windows per direction",
+    "l2_regularization": 1.0,
+    "learning_rate": 0.07,
+    "max_iter": 128,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 20,
+    "random_state": 20261204
+  },
+  "forecast_ns": 5.0,
+  "lags": [
+    3,
+    8,
+    21
+  ],
+  "metric": "hard event Brier on the identical registered eligibility set",
+  "observed_frames": 21,
+  "parents": {
+    "results/benchmark/atlas_controls_t02_t04_v1_config.json": "4896363a9ebac48ee562d1ac84ef8d5f1ff3ba863639bec9e4fcc339de69acdf",
+    "results/benchmark/atlas_controls_t02_t04_v1_raw.json": "fb78167c73ba30e2938e6e06186adc33c2f51a149c46457f89a9e994ec7fb305",
+    "results/benchmark/task_coverage_atlas_t02_t04_v2_config.json": "b4f4df9e085c23384f1406dc7136c234b9c16ccae546408b8f5dfaee7722c410",
+    "results/benchmark/task_coverage_atlas_t02_t04_v2_raw.json": "067c2f74ab5bd58f7d41403cb0bec83befb3f5f442abf48466af60e82c38399c"
+  },
+  "refine": {
+    "leads": [
+      1,
+      2,
+      5,
+      10,
+      20,
+      35,
+      50
+    ],
+    "maxiter": 70,
+    "target": "Gaussian marginal CRPS in log distance"
+  },
+  "ridge": 0.0001,
+  "samples": 32,
+  "scope": "T04 train R1, held R2, unseen development, sealed confirmation excluded",
+  "seeds": [
+    20261128,
+    20261129,
+    20261130
+  ],
+  "single_half_lives_ns": {
+    "single_fast": 0.1,
+    "single_slow": 1.0
+  },
+  "stride_ns": 0.1,
+  "training": "all physical arms fit identical complete W and future origins, direction pair deduplicated",
+  "training_hop": 5
+}
