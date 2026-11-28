@@ -1,0 +1,64 @@
+{
+  "banks": [
+    "typed",
+    "size_matched_distance"
+  ],
+  "checks": [
+    "ordered named atoms",
+    "MDTraj dihedral/angle/distance; sigmoid of native distance for contact",
+    "topology-position alias",
+    "same-prefix site intervention",
+    "dimension-one budget",
+    "optional STOP",
+    "same-endpoint distance comparator to each typed extension",
+    "historical native 18-description regression"
+  ],
+  "code_commit": "f52f4bc8041eafab4f91ba4e0d9804e1bbc7309f",
+  "code_sha256": {
+    "prism/data.py": "f17affa26acfe79ae68a7f66c790d7cd83b0f9f283ad918d90dac0da51441faa",
+    "prism/v2/atlas.py": "1ec210a493f7d62fd8a8ce3e7752f7d06b55fcf22054d7b7bf7f8b2a8a9fa1cb",
+    "prism/v2/context_projector.py": "94d89a63c8c30382b901232ebe47364f9c06a90e444a582939299593b4076834",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "prism/v2/query_projector.py": "edc9495ae77c9439af8603bad247ff91a383ae50c3adc88f5d58933f7a828a96",
+    "prism/v2/taskspec.py": "07084f0d7ca1a8ea4e8f2a99881b43a0b647b9f57bcabf29eb3040502b617f02",
+    "scripts/v2_audit_atlas_chi1_projector.py": "a47458163eed91163b0a6c0758524b6613c4824cb4240c91130ba9d6b898066c",
+    "scripts/v2_audit_atlas_multitask_descriptions.py": "565993644ddb962e728412d920f139429324d1a6abab86a2986223cfde12c4a2",
+    "scripts/v2_replay_atlas_context.py": "39b6df41205a8319970c6ee8fdf9a9f1381361515fd30638d080fb117f20cb27"
+  },
+  "cohort": {
+    "validation_protein": 51,
+    "validation_replica": 30,
+    "validation_replica_3": 30
+  },
+  "deterministic": true,
+  "draws": 0,
+  "new_fit": false,
+  "observation": {
+    "span_ns": 2,
+    "stride_ns": 0.1,
+    "width": 21
+  },
+  "parents": {
+    "results/benchmark/atlas_multitask_physical_torsion_descriptions_v2.json": "6d10c998d4b2d9ee5d7a74af17439979e29f8f7cff790f19dea864c3864106b9",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.config.json": "eae48d9f240699665fb48be9ace5a72550f586d22ecf00c76445f780bbc6ff96",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.fit.json": "1f0847e23ca12aef43a93ded5f0e33b5f3dcb93eb88ba73ddb882a6ca60347d5",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.lineage.json": "10bd9b9a2c22b7b36422d546917acf9ea1abf62e5017054879947fef27317611",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.replay.json": "4642ef388915a1102940df737db23212e7c7430028ad1468d7515698920c946e",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.summary.json": "c8d1390dbd999ab03c65cd888fc3123da9f09ab41bdb09623b452a7aea8338d3",
+    "results/benchmark/atlas_t03_rotamer_v1/config.json": "d19def0b017c9719ddeabf902998a96dedd34af69b01490b5cb7b64e70522947"
+  },
+  "ranker": "corrected warm/static, 30 R1 clusters",
+  "schema": "prism-atlas-chi1-projector-geometry-v1",
+  "seeds": [],
+  "sites": "both named frozen T03 quartets per development case; first 21 samples only, irrespective of basin",
+  "task": {
+    "horizon_ns": 5.0,
+    "type": "path",
+    "unit": "rad"
+  },
+  "trained_on": [
+    "T02",
+    "T04",
+    "T11"
+  ]
+}
