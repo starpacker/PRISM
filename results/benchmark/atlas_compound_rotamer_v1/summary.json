@@ -1,0 +1,34 @@
+{
+  "by_role": {
+    "train": {
+      "eligible": 1547,
+      "positive": 160,
+      "positive_clusters": 56,
+      "registered": 1680,
+      "trajectories": 120
+    },
+    "validation_protein": {
+      "eligible": 634,
+      "positive": 68,
+      "positive_clusters": 25,
+      "registered": 714,
+      "trajectories": 51
+    },
+    "validation_replica": {
+      "eligible": 395,
+      "positive": 43,
+      "positive_clusters": 14,
+      "registered": 420,
+      "trajectories": 30
+    },
+    "validation_replica_3": {
+      "eligible": 380,
+      "positive": 71,
+      "positive_clusters": 18,
+      "registered": 420,
+      "trajectories": 30
+    }
+  },
+  "config_sha256": "5cf1b46edb1541e5023efdf69a79e3aab2d46a6338c64ce4451c4a318c3e7450",
+  "rows_sha256": "652e7c88d554dc0b5898a39efdc9d04b411cd75ab521d43c7936675ba831e522"
+}
