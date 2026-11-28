@@ -1,0 +1,4687 @@
+{
+  "arms": [
+    "joint_energy",
+    "joint_passage",
+    "diagonal_energy",
+    "diagonal_passage"
+  ],
+  "bootstrap_seed": 20261202,
+  "code_commit": "7945fcee82f60b6c42ce5a9f2b83fb75a4983470",
+  "controls": [
+    "historical coupled target EMA",
+    "refit uncoupled target EMA",
+    "original VAR21",
+    "HGB",
+    "rotamer spatial and temporal controls",
+    "four-task shared neural one- and multi-step checkpoints"
+  ],
+  "evaluation": "main: all 2961 frozen T03 windows with original 3 sampling seeds and 32 paths; retain hard 49-lead and terminal Brier, secondary circular path energy. Zero-shot transfer to 962 unchanged T02 windows, without T02 fitting. Report all three development roles and paired cluster bootstrap; no confirmation data.",
+  "factorial": "joint original two-channel lag matrices and residual covariance versus two independently refit scalar R1 lag regressions and independent innovations; identical per-component correction architecture and update schedule",
+  "model": "two observed and two 1 ns EMA state scalars; physical angle from atan2(sin,cos); unconstrained internal vector length as in original EMA. Per-component calibrated drift and log innovation scale with four shared-form features and no new cross-component signal.",
+  "n_bootstrap": 5000,
+  "objective": "paired-draw proper circular energy on 7 leads; passage arms additionally minimize the equally weighted 49-lead squared CDF error with independent halves of an eight-draw ensemble. Training membership is sigmoid((cosine_to_core-cos(pi/4))/.06); multiply consecutive same-core memberships, max over the two alternative cores and cumulative max over time. Development uses the original hard event.",
+  "optim": {
+    "adam": true,
+    "batch": 60,
+    "circular_energy_leads": [
+      1,
+      2,
+      5,
+      10,
+      20,
+      35,
+      50
+    ],
+    "clip": 1.0,
+    "lr": 0.009,
+    "passage_loss_coefficient": 1.0,
+    "paths": 8,
+    "regularization": 0.002,
+    "temperature": 0.06,
+    "updates": 96
+  },
+  "samples": "all R1 site windows with 21 observed + 50 future frames at hop 5; risk requires the same non-gap core in the final two observed frames. Cycle 30 clusters twice per update; choose eligible R1 windows uniformly in each cluster without replacement until exhaustion; same training windows and shocks in every factorial arm, fixed final step, no development fitting or model selection",
+  "schema": "prism-chi1-coupled-passage-factorial-v1",
+  "seeds": [
+    20261231,
+    20270101,
+    20270102
+  ],
+  "sources": {
+    "prism/v2/benchmark_scores.py": "ab802a0cdf2ec25fc00443481f7141bd4f733345e8455de3e0588e71f20d62c2",
+    "prism/v2/dynamics.py": "397711356e94592062f481b2565300feeaf418eb62a1c52d11fd6c9dfd26d46a",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "prism/v2/streaming_memory.py": "953e28596449b88440ecd5f086bf0cd4dd92be0c11b1751e6fbab759b545be09",
+    "results/benchmark/atlas_neural_memory_eval_v1/combined.json.gz": "0b176dcfcfde422d880d9fb3c83938b3dfc504967706c5c6020204fb8dcb13df",
+    "results/benchmark/atlas_neural_memory_eval_v1/registry.json": "c9d4b19207b06534dfda9f754596a47acdede760eac671f7039c70242b158d56",
+    "results/benchmark/atlas_neural_memory_eval_v1/summary.json": "9750ec9485912b65dc75b7a0abf8f9be7b12a961c097f12bebfaf9978f930bb3",
+    "results/benchmark/atlas_t03_context_v1/config.json": "1f19c58ec74a802f3302a9a3a7bf5fa72f1225329fa92c978d5060c9acc6f163",
+    "results/benchmark/atlas_t03_context_v1/fit.joblib": "f7f93801be29f1ec838e8c22bc3fff342acef72678ba9c5d69886516a0f87c25",
+    "results/benchmark/atlas_t03_context_v1/summary.json": "da42f0dee9266c108e81c92d472899443cb0c8dd718f2bcebd5b6605e72e228d",
+    "results/benchmark/atlas_t03_rotamer_v1/config.json": "d19def0b017c9719ddeabf902998a96dedd34af69b01490b5cb7b64e70522947",
+    "results/benchmark/atlas_t03_taskspec_v1/config.json": "2812cf8e45c8b79c85548dd16bd1a314af70f0e803d2f3c26c2d266940bbb18d",
+    "scripts/v2_train_atlas_chi1_coupled.py": "a27f58713db5526b4244ab61b4aceedd870055ae672ea6e5a6c7efef495dda79"
+  },
+  "training": [
+    {
+      "cluster": "ATLAS:1a62_A",
+      "pdb": "1a62_A/1a62_A.pdb",
+      "pdb_sha256": "895e1b285104395d06bf19261632e8596bfc8faa8784c0208580454677725893",
+      "queries": [
+        {
+          "atom_indices": [
+            675,
+            677,
+            679,
+            683
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_41",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  41
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  41
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  41
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  41
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            683,
+            691
+          ],
+          "reference_nm": 0.338037169404795,
+          "residue": 41,
+          "residue_name": "HIS"
+        },
+        {
+          "atom_indices": [
+            1350,
+            1352,
+            1354,
+            1357
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_87",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  87
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  87
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  87
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  87
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            1357,
+            1373
+          ],
+          "reference_nm": 0.3517174428258114,
+          "residue": 87,
+          "residue_name": "ARG"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "0df3e4f4d4b698b4bd0a36850c5e2a3597670b6fb3e3d26b0a87e151abda9a7d",
+      "system": "1a62_A",
+      "track": "train",
+      "xtc": "1a62_A/1a62_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1686329667000000000,
+        "size": 97008012
+      }
+    },
+    {
+      "cluster": "ATLAS:1ail_A",
+      "pdb": "1ail_A/1ail_A.pdb",
+      "pdb_sha256": "e0b53d0c32144c63467387b6e17e5c761569717b7f480a8a5d54d46d0af4affe",
+      "queries": [
+        {
+          "atom_indices": [
+            343,
+            345,
+            347,
+            349
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG1"
+          ],
+          "id": "T03_chi1_21",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  21
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  21
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  21
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG1"
+                ],
+                "residues": [
+                  21
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            349,
+            358
+          ],
+          "reference_nm": 0.3161597501842605,
+          "residue": 21,
+          "residue_name": "VAL"
+        },
+        {
+          "atom_indices": [
+            766,
+            768,
+            770,
+            773
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "OG"
+          ],
+          "id": "T03_chi1_47",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  47
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  47
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  47
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "OG"
+                ],
+                "residues": [
+                  47
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            773,
+            776
+          ],
+          "reference_nm": 0.4331848470078204,
+          "residue": 47,
+          "residue_name": "SER"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "151429e00d80012dea492086244fde3a18877175d07a12dc0b3ce913f18d89f5",
+      "system": "1ail_A",
+      "track": "train",
+      "xtc": "1ail_A/1ail_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1669998239000000000,
+        "size": 55411580
+      }
+    },
+    {
+      "cluster": "ATLAS:1b2s_E",
+      "pdb": "1b2s_E/1b2s_E.pdb",
+      "pdb_sha256": "a3c803e91323f1aea81cae80faebfd2539469857bd791d1ff287c74a8eb1b035",
+      "queries": [
+        {
+          "atom_indices": [
+            479,
+            481,
+            483,
+            486
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_29",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  29
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  29
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  29
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  29
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            486,
+            499
+          ],
+          "reference_nm": 0.36001116734246985,
+          "residue": 29,
+          "residue_name": "TYR"
+        },
+        {
+          "atom_indices": [
+            976,
+            978,
+            980,
+            983
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "OG"
+          ],
+          "id": "T03_chi1_59",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  59
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  59
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  59
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "OG"
+                ],
+                "residues": [
+                  59
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            983,
+            986
+          ],
+          "reference_nm": 0.35832098177447225,
+          "residue": 59,
+          "residue_name": "SER"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "a014502804fd3538eb83e2984404e8dae6739cf05a2e774e1427b255076ced93",
+      "system": "1b2s_E",
+      "track": "train",
+      "xtc": "1b2s_E/1b2s_E_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1670005832000000000,
+        "size": 68083872
+      }
+    },
+    {
+      "cluster": "ATLAS:1bxy_A",
+      "pdb": "1bxy_A/1bxy_A.pdb",
+      "pdb_sha256": "2beefdd9e8a23d6f07abf0cb5b8a8640570789d9ae1b82a47710f6871601c942",
+      "queries": [
+        {
+          "atom_indices": [
+            313,
+            315,
+            317,
+            320
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_18",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  18
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  18
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  18
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  18
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            320,
+            329
+          ],
+          "reference_nm": 0.45163688160473736,
+          "residue": 18,
+          "residue_name": "GLN"
+        },
+        {
+          "atom_indices": [
+            670,
+            672,
+            674,
+            676
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "OG1"
+          ],
+          "id": "T03_chi1_39",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  39
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  39
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  39
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "OG1"
+                ],
+                "residues": [
+                  39
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            676,
+            683
+          ],
+          "reference_nm": 0.3332956833916784,
+          "residue": 39,
+          "residue_name": "THR"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "d8cbedf3ef2adc843d9e0f7c0c161efe24d6094a99ad9fa316383f7eebded20d",
+      "system": "1bxy_A",
+      "track": "train",
+      "xtc": "1bxy_A/1bxy_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1686766331000000000,
+        "size": 47513176
+      }
+    },
+    {
+      "cluster": "ATLAS:1by2_A",
+      "pdb": "1by2_A/1by2_A.pdb",
+      "pdb_sha256": "46fc4395c2d35abbc28baf788025da75b4973ecd76a47d84fb973d9de314b13e",
+      "queries": [
+        {
+          "atom_indices": [
+            589,
+            591,
+            593,
+            596
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_40",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  40
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  40
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  40
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  40
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            596,
+            607
+          ],
+          "reference_nm": 0.34232278449229814,
+          "residue": 40,
+          "residue_name": "LEU"
+        },
+        {
+          "atom_indices": [
+            1195,
+            1197,
+            1199,
+            1202
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "OG"
+          ],
+          "id": "T03_chi1_84",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  84
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  84
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  84
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "OG"
+                ],
+                "residues": [
+                  84
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            1202,
+            1205
+          ],
+          "reference_nm": 0.3917168090285448,
+          "residue": 84,
+          "residue_name": "SER"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "3a964ff8df32950f3e9f55d4e9a037eb87fb092a1fcb8059644c15a83ead0a9a",
+      "system": "1by2_A",
+      "track": "train",
+      "xtc": "1by2_A/1by2_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1670013951000000000,
+        "size": 80972720
+      }
+    },
+    {
+      "cluster": "ATLAS:1ctf_A",
+      "pdb": "1ctf_A/1ctf_A.pdb",
+      "pdb_sha256": "fa72232d6aeb913575715e4fa411b5951076eafb6bcc116c96d90c6d01eb1202",
+      "queries": [
+        {
+          "atom_indices": [
+            377,
+            379,
+            381,
+            383
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG1"
+          ],
+          "id": "T03_chi1_25",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG1"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            383,
+            392
+          ],
+          "reference_nm": 0.3211651611042229,
+          "residue": 25,
+          "residue_name": "VAL"
+        },
+        {
+          "atom_indices": [
+            749,
+            751,
+            753,
+            755
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG1"
+          ],
+          "id": "T03_chi1_51",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  51
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  51
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  51
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG1"
+                ],
+                "residues": [
+                  51
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            755,
+            764
+          ],
+          "reference_nm": 0.4810581873397951,
+          "residue": 51,
+          "residue_name": "VAL"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "068338b1883385d54fba253debf64270d25d45e2802add7af2c1430f95203dcb",
+      "system": "1ctf_A",
+      "track": "train",
+      "xtc": "1ctf_A/1ctf_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1686714651000000000,
+        "size": 51585840
+      }
+    },
+    {
+      "cluster": "ATLAS:2xdg_A",
+      "pdb": "2xdg_A/2xdg_A.pdb",
+      "pdb_sha256": "3251d5923848b8d36be4941828b97b501629788917f668a0f1de7b75fa8d2c36",
+      "queries": [
+        {
+          "atom_indices": [
+            463,
+            465,
+            467,
+            470
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "SG"
+          ],
+          "id": "T03_chi1_32",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  32
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  32
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  32
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "SG"
+                ],
+                "residues": [
+                  32
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            470,
+            472
+          ],
+          "reference_nm": 0.3642445085906735,
+          "residue": 32,
+          "residue_name": "CYS"
+        },
+        {
+          "atom_indices": [
+            913,
+            915,
+            917,
+            920
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_63",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  63
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  63
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  63
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  63
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            920,
+            924
+          ],
+          "reference_nm": 0.45144761925023236,
+          "residue": 63,
+          "residue_name": "ASP"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "bb63220a1a34e56472a764c4ebc9613d41a2d90d56580a47593277385f422df1",
+      "system": "2xdg_A",
+      "track": "train",
+      "xtc": "2xdg_A/2xdg_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1671355016000000000,
+        "size": 63394676
+      }
+    },
+    {
+      "cluster": "ATLAS:2p6v_A",
+      "pdb": "2p6v_A/2p6v_A.pdb",
+      "pdb_sha256": "1f929aa39892c3e61bc5b020cc747c6f4dec62ad80f4024a2ac331de7423e72a",
+      "queries": [
+        {
+          "atom_indices": [
+            575,
+            577,
+            579,
+            581
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "OG1"
+          ],
+          "id": "T03_chi1_39",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  39
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  39
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  39
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "OG1"
+                ],
+                "residues": [
+                  39
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            581,
+            588
+          ],
+          "reference_nm": 0.38139869686838956,
+          "residue": 39,
+          "residue_name": "THR"
+        },
+        {
+          "atom_indices": [
+            1169,
+            1171,
+            1173,
+            1176
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_77",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  77
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  77
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  77
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  77
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            1176,
+            1189
+          ],
+          "reference_nm": 0.42733816310657907,
+          "residue": 77,
+          "residue_name": "TYR"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "aa6079a9919245cd5bd682c86d1bb91fcd483a4aa96b22e52b2a6a0d154ab2e9",
+      "system": "2p6v_A",
+      "track": "train",
+      "xtc": "2p6v_A/2p6v_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1686423930000000000,
+        "size": 83003928
+      }
+    },
+    {
+      "cluster": "ATLAS:2qhq_B",
+      "pdb": "2qhq_B/2qhq_B.pdb",
+      "pdb_sha256": "9332edee74ec3cd18f3fb6ab027ec82553bba042e79095f7faf7b4576d4d4a02",
+      "queries": [
+        {
+          "atom_indices": [
+            625,
+            627,
+            629,
+            632
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_41",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  41
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  41
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  41
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  41
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            632,
+            636
+          ],
+          "reference_nm": 0.454886759510545,
+          "residue": 41,
+          "residue_name": "ASP"
+        },
+        {
+          "atom_indices": [
+            1270,
+            1272,
+            1274,
+            1277
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_86",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  86
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  86
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  86
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  86
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            1277,
+            1289
+          ],
+          "reference_nm": 0.4495953676260201,
+          "residue": 86,
+          "residue_name": "PHE"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "1f834cf74a6615e7f1d4d7776d27be37dee2dcfeb0229e90ee3dbd124d6f0d65",
+      "system": "2qhq_B",
+      "track": "train",
+      "xtc": "2qhq_B/2qhq_B_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1671197360000000000,
+        "size": 89115984
+      }
+    },
+    {
+      "cluster": "ATLAS:2wzo_A",
+      "pdb": "2wzo_A/2wzo_A.pdb",
+      "pdb_sha256": "d000ec22000a47c42a26171d9575bf52144ae78c29c5c4ce056609a34cc48672",
+      "queries": [
+        {
+          "atom_indices": [
+            755,
+            757,
+            759,
+            762
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_50",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  50
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  50
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  50
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  50
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            762,
+            766
+          ],
+          "reference_nm": 0.37915039454886346,
+          "residue": 50,
+          "residue_name": "ASP"
+        },
+        {
+          "atom_indices": [
+            1456,
+            1458,
+            1460,
+            1463
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "OG"
+          ],
+          "id": "T03_chi1_97",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  97
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  97
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  97
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "OG"
+                ],
+                "residues": [
+                  97
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            1463,
+            1466
+          ],
+          "reference_nm": 0.4329908621178566,
+          "residue": 97,
+          "residue_name": "SER"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "ec7c69e3e6eb9f9011bfba76091c8f358f1982bcf36a3fd3948652913c60a947",
+      "system": "2wzo_A",
+      "track": "train",
+      "xtc": "2wzo_A/2wzo_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1671340708000000000,
+        "size": 103866212
+      }
+    },
+    {
+      "cluster": "ATLAS:2g7o_A",
+      "pdb": "2g7o_A/2g7o_A.pdb",
+      "pdb_sha256": "840197c7a91b30c892249abbff3ffd0bc97b4121376d69831dac7901498b17c6",
+      "queries": [
+        {
+          "atom_indices": [
+            353,
+            355,
+            357,
+            360
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "OG"
+          ],
+          "id": "T03_chi1_22",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  22
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  22
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  22
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "OG"
+                ],
+                "residues": [
+                  22
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            360,
+            363
+          ],
+          "reference_nm": 0.44552554635936625,
+          "residue": 22,
+          "residue_name": "SER"
+        },
+        {
+          "atom_indices": [
+            741,
+            743,
+            745,
+            747
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG1"
+          ],
+          "id": "T03_chi1_48",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  48
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  48
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  48
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG1"
+                ],
+                "residues": [
+                  48
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            747,
+            756
+          ],
+          "reference_nm": 0.35273354633223375,
+          "residue": 48,
+          "residue_name": "VAL"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "ca87edd40c9a6152b38bca7f4f4d28098918de05a5145d97a59a3d9bc5bdaa95",
+      "system": "2g7o_A",
+      "track": "train",
+      "xtc": "2g7o_A/2g7o_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1670986271000000000,
+        "size": 52161044
+      }
+    },
+    {
+      "cluster": "ATLAS:3zfn_A",
+      "pdb": "3zfn_A/3zfn_A.pdb",
+      "pdb_sha256": "5a82dda3a9fee90e151ba94f10ffa524764b151d8dc8a6d05cd461dbf5b5be2e",
+      "queries": [
+        {
+          "atom_indices": [
+            764,
+            766,
+            768,
+            771
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_49",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  49
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  49
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  49
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  49
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            771,
+            787
+          ],
+          "reference_nm": 0.3130063506417685,
+          "residue": 49,
+          "residue_name": "ARG"
+        },
+        {
+          "atom_indices": [
+            1576,
+            1578,
+            1580,
+            1582
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG1"
+          ],
+          "id": "T03_chi1_100",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  100
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  100
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  100
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG1"
+                ],
+                "residues": [
+                  100
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            1582,
+            1591
+          ],
+          "reference_nm": 0.4728351257841034,
+          "residue": 100,
+          "residue_name": "VAL"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "9e24545155ab0ceb09f09ce94e091102e740af1670848028c03c72ee6d0170bf",
+      "system": "3zfn_A",
+      "track": "train",
+      "xtc": "3zfn_A/3zfn_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1686692457000000000,
+        "size": 108628972
+      }
+    },
+    {
+      "cluster": "ATLAS:3kde_C",
+      "pdb": "3kde_C/3kde_C.pdb",
+      "pdb_sha256": "3baf8fbae8bb1f1ce186fa6846b566d647010781abfe80318a910dffb04eb762",
+      "queries": [
+        {
+          "atom_indices": [
+            413,
+            415,
+            417,
+            420
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_25",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            420,
+            436
+          ],
+          "reference_nm": 0.3199921404052539,
+          "residue": 25,
+          "residue_name": "ARG"
+        },
+        {
+          "atom_indices": [
+            783,
+            785,
+            787,
+            790
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_49",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  49
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  49
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  49
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  49
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            790,
+            794
+          ],
+          "reference_nm": 0.4414317371003596,
+          "residue": 49,
+          "residue_name": "ASP"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "cab02dc730dfa4d30bb6bad666a0d279e9cf4a3207aaa76029b31d82dbc02fd6",
+      "system": "3kde_C",
+      "track": "train",
+      "xtc": "3kde_C/3kde_C_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1671704207000000000,
+        "size": 58115160
+      }
+    },
+    {
+      "cluster": "ATLAS:4qb0_A",
+      "pdb": "4qb0_A/4qb0_A.pdb",
+      "pdb_sha256": "7a8f9a03063fc0327919ab09d513bef46c0fca9e13e4b185e99415094d95e898",
+      "queries": [
+        {
+          "atom_indices": [
+            577,
+            579,
+            581,
+            584
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_36",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  36
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  36
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  36
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  36
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            584,
+            588
+          ],
+          "reference_nm": 0.30966761621415934,
+          "residue": 36,
+          "residue_name": "ASP"
+        },
+        {
+          "atom_indices": [
+            1087,
+            1089,
+            1091,
+            1094
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_69",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  69
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  69
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  69
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  69
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            1094,
+            1103
+          ],
+          "reference_nm": 0.43973626298909757,
+          "residue": 69,
+          "residue_name": "MET"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "6843896743297a1d992b911462a6269b1dfbea5688186d3cbf2e1cbe08a53c58",
+      "system": "4qb0_A",
+      "track": "train",
+      "xtc": "4qb0_A/4qb0_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1672188787000000000,
+        "size": 78130020
+      }
+    },
+    {
+      "cluster": "ATLAS:1fk5_A",
+      "pdb": "1fk5_A/1fk5_A.pdb",
+      "pdb_sha256": "ef10ca3cf8dbdb39ebf4f7122045bce7377dfe00b676df0aa76770c6253e51db",
+      "queries": [
+        {
+          "atom_indices": [
+            430,
+            432,
+            434,
+            437
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "OG"
+          ],
+          "id": "T03_chi1_34",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  34
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  34
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  34
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "OG"
+                ],
+                "residues": [
+                  34
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            437,
+            440
+          ],
+          "reference_nm": 0.3379628664701618,
+          "residue": 34,
+          "residue_name": "SER"
+        },
+        {
+          "atom_indices": [
+            905,
+            907,
+            909,
+            915
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG1"
+          ],
+          "id": "T03_chi1_70",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  70
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  70
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  70
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG1"
+                ],
+                "residues": [
+                  70
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            915,
+            923
+          ],
+          "reference_nm": 0.4456612830202121,
+          "residue": 70,
+          "residue_name": "ILE"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "36dc9ce6bcb56036b40afbb94b7fda9ca6a7fcd2eafb3478e2c5715b5b682957",
+      "system": "1fk5_A",
+      "track": "train",
+      "xtc": "1fk5_A/1fk5_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1670089814000000000,
+        "size": 58374640
+      }
+    },
+    {
+      "cluster": "ATLAS:1upt_D",
+      "pdb": "1upt_D/1upt_D.pdb",
+      "pdb_sha256": "dac56b0ef4fbc24b666661228337f4492b276704d420de9d9af80158b844e920",
+      "queries": [
+        {
+          "atom_indices": [
+            337,
+            339,
+            341,
+            344
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_20",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  20
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  20
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  20
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  20
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            344,
+            360
+          ],
+          "reference_nm": 0.45261988064532843,
+          "residue": 20,
+          "residue_name": "ARG"
+        },
+        {
+          "atom_indices": [
+            670,
+            672,
+            674,
+            676
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "OG1"
+          ],
+          "id": "T03_chi1_40",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  40
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  40
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  40
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "OG1"
+                ],
+                "residues": [
+                  40
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            676,
+            683
+          ],
+          "reference_nm": 0.4547207693967971,
+          "residue": 40,
+          "residue_name": "THR"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "d9ff7c7584506a5b2baf15b86845c00b198d465869008ede84927f280b95a487",
+      "system": "1upt_D",
+      "track": "train",
+      "xtc": "1upt_D/1upt_D_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1686765892000000000,
+        "size": 47859588
+      }
+    },
+    {
+      "cluster": "ATLAS:1g2r_A",
+      "pdb": "1g2r_A/1g2r_A.pdb",
+      "pdb_sha256": "869686399cfc93919986d9971927f8ab0fe6572c3846b7a5686fc6c19a7b3be1",
+      "queries": [
+        {
+          "atom_indices": [
+            519,
+            521,
+            523,
+            526
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_30",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  30
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  30
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  30
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  30
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            526,
+            540
+          ],
+          "reference_nm": 0.3459319533871127,
+          "residue": 30,
+          "residue_name": "LYS"
+        },
+        {
+          "atom_indices": [
+            1122,
+            1124,
+            1126,
+            1129
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_68",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  68
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  68
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  68
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  68
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            1129,
+            1135
+          ],
+          "reference_nm": 0.4643155062531328,
+          "residue": 68,
+          "residue_name": "ASN"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "75ff2c049c7c1d3eb24648bc7ae6daac0a85f652a44eb8449f120c0cc551b4cd",
+      "system": "1g2r_A",
+      "track": "train",
+      "xtc": "1g2r_A/1g2r_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1670102070000000000,
+        "size": 77946776
+      }
+    },
+    {
+      "cluster": "ATLAS:7bwf_B",
+      "pdb": "7bwf_B/7bwf_B.pdb",
+      "pdb_sha256": "9bb81e9170242eb74778c449f3790b8e125be7ae8f3729e644e7e6866eee5bb5",
+      "queries": [
+        {
+          "atom_indices": [
+            514,
+            516,
+            518,
+            521
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "OG"
+          ],
+          "id": "T03_chi1_32",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  32
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  32
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  32
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "OG"
+                ],
+                "residues": [
+                  32
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            521,
+            524
+          ],
+          "reference_nm": 0.41652511592856045,
+          "residue": 32,
+          "residue_name": "SER"
+        },
+        {
+          "atom_indices": [
+            925,
+            927,
+            929,
+            932
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_60",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  60
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  60
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  60
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  60
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            932,
+            943
+          ],
+          "reference_nm": 0.4498442726252069,
+          "residue": 60,
+          "residue_name": "LEU"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "149155f6f5c2304d27f08d202efa4d40f834cea07a21ff5343d634cc467bc5df",
+      "system": "7bwf_B",
+      "track": "train",
+      "xtc": "7bwf_B/7bwf_B_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1672684387000000000,
+        "size": 67462812
+      }
+    },
+    {
+      "cluster": "ATLAS:4jmu_A",
+      "pdb": "4jmu_A/4jmu_A.pdb",
+      "pdb_sha256": "b277e29b78f293430cc1ef0c6d93f01f129be40a5e39231fb68237b672a292e3",
+      "queries": [
+        {
+          "atom_indices": [
+            667,
+            669,
+            671,
+            674
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_40",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  40
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  40
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  40
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  40
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            674,
+            681
+          ],
+          "reference_nm": 0.457037205210434,
+          "residue": 40,
+          "residue_name": "GLU"
+        },
+        {
+          "atom_indices": [
+            1237,
+            1239,
+            1241,
+            1244
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "OG"
+          ],
+          "id": "T03_chi1_77",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  77
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  77
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  77
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "OG"
+                ],
+                "residues": [
+                  77
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            1244,
+            1247
+          ],
+          "reference_nm": 0.44750868137399474,
+          "residue": 77,
+          "residue_name": "SER"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "acb5f2e681bceef272e1041268116a2b65c55a0080fb21c5791545c3d01f6368",
+      "system": "4jmu_A",
+      "track": "train",
+      "xtc": "4jmu_A/4jmu_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1672106482000000000,
+        "size": 84912364
+      }
+    },
+    {
+      "cluster": "ATLAS:1y0n_A",
+      "pdb": "1y0n_A/1y0n_A.pdb",
+      "pdb_sha256": "5777a389f49ffb0cd08291414c040c7c492a019959f826f6b1f7d228bed7edb8",
+      "queries": [
+        {
+          "atom_indices": [
+            399,
+            401,
+            403,
+            406
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_25",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            406,
+            413
+          ],
+          "reference_nm": 0.4517842357183597,
+          "residue": 25,
+          "residue_name": "GLU"
+        },
+        {
+          "atom_indices": [
+            844,
+            846,
+            848,
+            851
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_54",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  54
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  54
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  54
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  54
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            851,
+            862
+          ],
+          "reference_nm": 0.45996190272010934,
+          "residue": 54,
+          "residue_name": "LEU"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "57cddb09d7c5a11e7b4556442f268589669a5574050212e1c71a08c51078d687",
+      "system": "1y0n_A",
+      "track": "train",
+      "xtc": "1y0n_A/1y0n_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1686327491000000000,
+        "size": 58166756
+      }
+    },
+    {
+      "cluster": "ATLAS:6cka_B",
+      "pdb": "6cka_B/6cka_B.pdb",
+      "pdb_sha256": "11820e7c896ec0c01bb6b4626831e116498600127e0579cd33b663239a1d2a4d",
+      "queries": [
+        {
+          "atom_indices": [
+            409,
+            411,
+            413,
+            416
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_25",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            416,
+            430
+          ],
+          "reference_nm": 0.4490590178565062,
+          "residue": 25,
+          "residue_name": "LYS"
+        },
+        {
+          "atom_indices": [
+            774,
+            776,
+            778,
+            780
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG1"
+          ],
+          "id": "T03_chi1_47",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  47
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  47
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  47
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG1"
+                ],
+                "residues": [
+                  47
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            780,
+            789
+          ],
+          "reference_nm": 0.35939953692987864,
+          "residue": 47,
+          "residue_name": "VAL"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "999c036686a4b17072f89752b0b9e41f2d0dda7354608ef4ed91645b493cfb77",
+      "system": "6cka_B",
+      "track": "train",
+      "xtc": "6cka_B/6cka_B_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1681856660000000000,
+        "size": 53425716
+      }
+    },
+    {
+      "cluster": "ATLAS:2zfz_D",
+      "pdb": "2zfz_D/2zfz_D.pdb",
+      "pdb_sha256": "86792e94cc07d24f011305092ab8613dbe49c3a437592c159b9907624025a35d",
+      "queries": [
+        {
+          "atom_indices": [
+            357,
+            359,
+            361,
+            364
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_25",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  25
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            364,
+            375
+          ],
+          "reference_nm": 0.44516178850001165,
+          "residue": 25,
+          "residue_name": "LEU"
+        },
+        {
+          "atom_indices": [
+            771,
+            773,
+            775,
+            778
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_54",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  54
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  54
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  54
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  54
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            778,
+            782
+          ],
+          "reference_nm": 0.376571348244956,
+          "residue": 54,
+          "residue_name": "ASP"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "76d6abd78757f3730e1aec1039b645da1d417dc5628c31e7a31958f25510a893",
+      "system": "2zfz_D",
+      "track": "train",
+      "xtc": "2zfz_D/2zfz_D_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1681879076000000000,
+        "size": 54177336
+      }
+    },
+    {
+      "cluster": "ATLAS:1vr8_A",
+      "pdb": "1vr8_A/1vr8_A.pdb",
+      "pdb_sha256": "7c789f36f95515a78331553ffda0ca74975c8378b8f7d81b5a53cb37d965b24c",
+      "queries": [
+        {
+          "atom_indices": [
+            709,
+            711,
+            713,
+            716
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_45",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  45
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  45
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  45
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  45
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            716,
+            723
+          ],
+          "reference_nm": 0.3795416758978071,
+          "residue": 45,
+          "residue_name": "GLU"
+        },
+        {
+          "atom_indices": [
+            1529,
+            1531,
+            1533,
+            1536
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_95",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  95
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  95
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  95
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  95
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            1536,
+            1545
+          ],
+          "reference_nm": 0.33398952657874986,
+          "residue": 95,
+          "residue_name": "MET"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "ae147c8af3763980bc2c6f22df860a118ac90e48b092568f52c9656c09aec229",
+      "system": "1vr8_A",
+      "track": "train",
+      "xtc": "1vr8_A/1vr8_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1670735436000000000,
+        "size": 109371468
+      }
+    },
+    {
+      "cluster": "ATLAS:2i9x_A",
+      "pdb": "2i9x_A/2i9x_A.pdb",
+      "pdb_sha256": "c8fd00ba8589033484a80a25ab878390128d498ec892ee326f7ed9c28d049b9b",
+      "queries": [
+        {
+          "atom_indices": [
+            463,
+            465,
+            467,
+            470
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_28",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  28
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  28
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  28
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  28
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            470,
+            474
+          ],
+          "reference_nm": 0.4290000183599028,
+          "residue": 28,
+          "residue_name": "ASP"
+        },
+        {
+          "atom_indices": [
+            931,
+            933,
+            935,
+            938
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_59",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  59
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  59
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  59
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  59
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            938,
+            950
+          ],
+          "reference_nm": 0.46048358105564935,
+          "residue": 59,
+          "residue_name": "PHE"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "524a1fe5a4fe6e81a90543c4510759fa2f311d161bd02d2985b92c9dd65be15d",
+      "system": "2i9x_A",
+      "track": "train",
+      "xtc": "2i9x_A/2i9x_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1671048964000000000,
+        "size": 65048340
+      }
+    },
+    {
+      "cluster": "ATLAS:2qsk_A",
+      "pdb": "2qsk_A/2qsk_A.pdb",
+      "pdb_sha256": "4e74bb98d77766a5e2632892918e1fd49ddb893d54cb34bddfc8fda5afa56c13",
+      "queries": [
+        {
+          "atom_indices": [
+            422,
+            424,
+            426,
+            429
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "SG"
+          ],
+          "id": "T03_chi1_31",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  31
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  31
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  31
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "SG"
+                ],
+                "residues": [
+                  31
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            429,
+            431
+          ],
+          "reference_nm": 0.3949102926347371,
+          "residue": 31,
+          "residue_name": "CYS"
+        },
+        {
+          "atom_indices": [
+            829,
+            831,
+            833,
+            836
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_60",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  60
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  60
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  60
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  60
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            836,
+            842
+          ],
+          "reference_nm": 0.4777541759074955,
+          "residue": 60,
+          "residue_name": "ASN"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "ef0e3bb89e4b84dd15a3ac0240869dc24509f81814bde38cb296c872e2712882",
+      "system": "2qsk_A",
+      "track": "train",
+      "xtc": "2qsk_A/2qsk_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1671222461000000000,
+        "size": 59808316
+      }
+    },
+    {
+      "cluster": "ATLAS:5dje_B",
+      "pdb": "5dje_B/5dje_B.pdb",
+      "pdb_sha256": "05fab91af75ef3ebf1f7d689eebd4c88f3f4154119ebc09d2debf40e1aec2fba",
+      "queries": [
+        {
+          "atom_indices": [
+            739,
+            741,
+            743,
+            746
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_50",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  50
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  50
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  50
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  50
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            746,
+            760
+          ],
+          "reference_nm": 0.3337124005915901,
+          "residue": 50,
+          "residue_name": "LYS"
+        },
+        {
+          "atom_indices": [
+            1490,
+            1492,
+            1494,
+            1497
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_93",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  93
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  93
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  93
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  93
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            1497,
+            1503
+          ],
+          "reference_nm": 0.3992364992022983,
+          "residue": 93,
+          "residue_name": "ASN"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "93f6eeecc2662994c568569db8488b8106b7ad35448e95e9cf2b40aaf856f131",
+      "system": "5dje_B",
+      "track": "train",
+      "xtc": "5dje_B/5dje_B_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1686350984000000000,
+        "size": 108803408
+      }
+    },
+    {
+      "cluster": "ATLAS:3fn2_B",
+      "pdb": "3fn2_B/3fn2_B.pdb",
+      "pdb_sha256": "1d5353cd73b1c60515e5bbc1aebdb5bd67d913b4717d8405c80c77876f9dbad9",
+      "queries": [
+        {
+          "atom_indices": [
+            564,
+            566,
+            568,
+            571
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "OG"
+          ],
+          "id": "T03_chi1_35",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  35
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  35
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  35
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "OG"
+                ],
+                "residues": [
+                  35
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            571,
+            574
+          ],
+          "reference_nm": 0.45039203486438883,
+          "residue": 35,
+          "residue_name": "SER"
+        },
+        {
+          "atom_indices": [
+            1151,
+            1153,
+            1155,
+            1158
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_71",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  71
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  71
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  71
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  71
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            1158,
+            1172
+          ],
+          "reference_nm": 0.47611434971083205,
+          "residue": 71,
+          "residue_name": "LYS"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "4978d8a0a1c9400be830fb20a31987c16e4be68d45cf2f1f5e7284aed0aca301",
+      "system": "3fn2_B",
+      "track": "train",
+      "xtc": "3fn2_B/3fn2_B_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1671565850000000000,
+        "size": 81957616
+      }
+    },
+    {
+      "cluster": "ATLAS:3zzo_A",
+      "pdb": "3zzo_A/3zzo_A.pdb",
+      "pdb_sha256": "daf15e831cc452a3d9264666679af6114c23d0bbbd44ae0a4303d86d9615255a",
+      "queries": [
+        {
+          "atom_indices": [
+            454,
+            456,
+            458,
+            461
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "SG"
+          ],
+          "id": "T03_chi1_30",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  30
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  30
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  30
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "SG"
+                ],
+                "residues": [
+                  30
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            461,
+            463
+          ],
+          "reference_nm": 0.4729417878797669,
+          "residue": 30,
+          "residue_name": "CYS"
+        },
+        {
+          "atom_indices": [
+            911,
+            913,
+            915,
+            918
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_67",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  67
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  67
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  67
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  67
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            918,
+            934
+          ],
+          "reference_nm": 0.49993684540348293,
+          "residue": 67,
+          "residue_name": "TRP"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "7f89e855e1d3416823cae9fcd4368f3ccc2ee1991d3894a4f592cfe6de133c6b",
+      "system": "3zzo_A",
+      "track": "train",
+      "xtc": "3zzo_A/3zzo_A_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1671979229000000000,
+        "size": 66970692
+      }
+    },
+    {
+      "cluster": "ATLAS:3o0g_D",
+      "pdb": "3o0g_D/3o0g_D.pdb",
+      "pdb_sha256": "288e4d8dad765e52289444244fe38649a7a90e954ae54e61d8311200f5f27aa6",
+      "queries": [
+        {
+          "atom_indices": [
+            824,
+            826,
+            828,
+            831
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_50",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  50
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  50
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  50
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  50
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            831,
+            843
+          ],
+          "reference_nm": 0.31972169028109976,
+          "residue": 50,
+          "residue_name": "PHE"
+        },
+        {
+          "atom_indices": [
+            1606,
+            1608,
+            1610,
+            1613
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_100",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  100
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  100
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  100
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  100
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            1613,
+            1624
+          ],
+          "reference_nm": 0.3288190512832879,
+          "residue": 100,
+          "residue_name": "LEU"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "67bc03afb12c26b58794f6a14257080f18fc9da88c613b41e5fe8b8502001cc8",
+      "system": "3o0g_D",
+      "track": "train",
+      "xtc": "3o0g_D/3o0g_D_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1671842963000000000,
+        "size": 112691568
+      }
+    },
+    {
+      "cluster": "ATLAS:6fub_B",
+      "pdb": "6fub_B/6fub_B.pdb",
+      "pdb_sha256": "48120ff544c0f7ca0e28a1abf34a8954cf6c71a59195ca75613495e2c76dfd9f",
+      "queries": [
+        {
+          "atom_indices": [
+            486,
+            488,
+            490,
+            492
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG1"
+          ],
+          "id": "T03_chi1_30",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  30
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  30
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  30
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG1"
+                ],
+                "residues": [
+                  30
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            492,
+            501
+          ],
+          "reference_nm": 0.3592408762830809,
+          "residue": 30,
+          "residue_name": "VAL"
+        },
+        {
+          "atom_indices": [
+            983,
+            987,
+            989,
+            992
+          ],
+          "atom_names": [
+            "N",
+            "CA",
+            "CB",
+            "CG"
+          ],
+          "id": "T03_chi1_61",
+          "observable": {
+            "a": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "N"
+                ],
+                "residues": [
+                  61
+                ]
+              }
+            },
+            "b": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CA"
+                ],
+                "residues": [
+                  61
+                ]
+              }
+            },
+            "c": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CB"
+                ],
+                "residues": [
+                  61
+                ]
+              }
+            },
+            "d": {
+              "op": "center",
+              "select": {
+                "names": [
+                  "CG"
+                ],
+                "residues": [
+                  61
+                ]
+              }
+            },
+            "op": "torsion"
+          },
+          "packing_atoms": [
+            992,
+            996
+          ],
+          "reference_nm": 0.45544256717758075,
+          "residue": 61,
+          "residue_name": "PRO"
+        }
+      ],
+      "replica": 1,
+      "seq_hash": "5ed580384d69e4afe7be88779dff17f2f0b243aea43eab7736177097fddcc367",
+      "system": "6fub_B",
+      "track": "train",
+      "xtc": "6fub_B/6fub_B_prod_R1_fit.xtc",
+      "xtc_stat": {
+        "mtime_ns": 1672586939000000000,
+        "size": 69823048
+      }
+    }
+  ]
+}
