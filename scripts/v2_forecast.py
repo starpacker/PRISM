@@ -46,6 +46,19 @@ def _save(path, arrays):
             os.unlink(name)
 
 
+def load_history_policy(path):
+    from prism.v2.conditional_history import ConditionalHistoryPolicy
+    from prism.v2.runtime_matched_history import RuntimeMatchedHistoryPolicy
+
+    checkpoint = json.loads(path.read_text())
+    classes = {cls.__module__ + "." + cls.__name__: cls
+               for cls in (ConditionalHistoryPolicy, RuntimeMatchedHistoryPolicy)}
+    name = checkpoint.get("class_name", "prism.v2.conditional_history.ConditionalHistoryPolicy")
+    if name not in classes:
+        raise ValueError(f"unknown history policy class {name!r}")
+    return classes[name].from_state(checkpoint["policy"])
+
+
 def main(argv=None):
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--pdb", type=Path, required=True, help="single-model static PDB in the XTC atom order")
@@ -77,9 +90,8 @@ def main(argv=None):
         policy = ProgressiveProjector.from_state(json.loads(args.policy.read_text())["policy"])
     history_policy = None
     if args.history_policy is not None:
-        from prism.v2.conditional_history import ConditionalHistoryPolicy
         files["history_policy"] = args.history_policy
-        history_policy = ConditionalHistoryPolicy.from_state(json.loads(args.history_policy.read_text())["policy"])
+        history_policy = load_history_policy(args.history_policy)
     model = load_model(args.model)
     load_seconds = perf_counter() - start
     prepared = prepare_forecast(task, reference, observed, times, policy=policy, state_budget=args.state_budget,

@@ -1,0 +1,57 @@
+{
+  "archive_sha256": "9d4364841b8c462edebd0bb7dc67f10b62d68c7fd93363d9112f9f3ba8a7e3e3",
+  "command": [
+    "/opt/conda/bin/python",
+    "-m",
+    "scripts.v2_forecast",
+    "--pdb",
+    "/liuyutian/protein_jepa/datasets/ATLAS/1ptq_A/1ptq_A.pdb",
+    "--prefix",
+    "results/benchmark/forecast_cli_novel_atlas_v1/observed.xtc",
+    "--task",
+    "results/benchmark/forecast_cli_novel_atlas_v1/site_1_name.json",
+    "--policy",
+    "results/benchmark/atlas_open_relational_projector_v2/fit.json",
+    "--history-policy",
+    "results/benchmark/atlas_runtime_matched_history_v1/fit.json",
+    "--model",
+    "results/benchmark/atlas_relational_multistep_v2/seed_20261231.json",
+    "--state-budget",
+    "6",
+    "--draws",
+    "32",
+    "--seed",
+    "20270111",
+    "--out",
+    "results/benchmark/forecast_cli_conditional_history_v1/site_1_runtime.npz"
+  ],
+  "inputs": {
+    "history_policy": "f5a212b566d3ec55c0e836bf1a8a90aeafffda030c4a2be362087a7db3d91b61",
+    "model": "8b0e6f7c8f092fa61b19702860f90ed2b37ad24a5c243294756d0b167a1cc53b",
+    "pdb": "d56a7954c054dde2ed052758fad61d60a40b703c44807ecefff5fd5a576da8c3",
+    "policy": "ca28ea07849b320d8605e42a19dffd742f9ebaba92dd5b3466b4531291a5c13d",
+    "prefix": "d979508f36c6d07cb4d3e89816618ade6299a7a1b8220dce0645faa466976711",
+    "task": "569d843ef28802a41a7f8b24969e8921aa25f6d8fa5836f51764b29004c0666e"
+  },
+  "physical_paths_sha256": "3feda410c07e315fb264470901db7758b2faae5c1c94d915e701b47316b311b0",
+  "scope": "Restore the actual-storage-matched allocator on a registered pure torsion, with one feasible allocation and identical sampled paths.",
+  "trace": {
+    "action": "ALLOCATE_HISTORY",
+    "chosen": "legacy",
+    "comparison": "legacy",
+    "encoded_history_scalars": 6,
+    "mode": "learned",
+    "options": {
+      "legacy": [
+        3
+      ]
+    },
+    "persistent_scalars": 3,
+    "physical_runtime_bytes": 24,
+    "physical_runtime_scalars": 3,
+    "predicted_gain": {
+      "legacy": 0.0
+    },
+    "threshold": 0.0
+  }
+}

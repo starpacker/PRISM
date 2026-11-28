@@ -146,3 +146,23 @@ def test_separate_history_policy_changes_retention_with_the_same_executable_targ
     assert short.histories[0][0] == full.histories[0][-1]
     assert short.state_budget == 3 and short.state_scalars == short.persistent_scalars == 1
     assert any(row["action"] == "SET_HISTORY" for row in short.trace)
+
+
+def test_history_checkpoint_restores_the_trained_allocation_rule(tmp_path):
+    import json
+    from prism.v2.conditional_history import ConditionalHistoryPolicy
+    from prism.v2.runtime_matched_history import RuntimeMatchedHistoryPolicy
+    from scripts.v2_forecast import load_history_policy
+
+    path = tmp_path / "fit.json"
+    state = dict(schema=1, fixed={}, family_fixed={}, supported=[], threshold=0.)
+    doc = dict(policy=state)
+    path.write_text(json.dumps(doc))
+    assert type(load_history_policy(path)) is ConditionalHistoryPolicy
+    doc["class_name"] = "prism.v2.runtime_matched_history.RuntimeMatchedHistoryPolicy"
+    path.write_text(json.dumps(doc))
+    assert type(load_history_policy(path)) is RuntimeMatchedHistoryPolicy
+    doc["class_name"] = "unknown.policy"
+    path.write_text(json.dumps(doc))
+    with pytest.raises(ValueError, match="history policy class"):
+        load_history_policy(path)

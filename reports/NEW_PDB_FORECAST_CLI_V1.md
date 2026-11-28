@@ -29,3 +29,5 @@ python -m scripts.v2_forecast \
 同一条命令可将 `--model` 设为 `results/benchmark/atlas_relational_multistep_v2/seed_20261231.json`、`--policy` 设为 `results/benchmark/atlas_open_relational_projector_v2/fit.json`，并增加 `--history-policy results/benchmark/atlas_conditional_history_v1/fit.json`。记忆策略收到当前任务、固定的物理变量、静态结构及许可前缀，返回逐变量帧数。运行记录分别给出动作、编码预算和实际持久存储。[公共部署实现](../prism/v2/deployment.py) · [多步核开发比较](DEPLOYED_PRISM_ATLAS_V2.md)
 
 在上述两个位点、两种等价地址上，用多步核与两份学习策略各生成 32 条 5 ns 路径，同位点两种地址得到完全相同的物理路径。两处均选取纯目标并保留三个角度，实际占 24 字节，按原正余弦协议计六个编码标量。初次运行遇到动作日志将编码成本误标为实际量，修正后逐值核对了四份完整路径；输入、决策和采样结果都可由归档命令重放。该项验证只使用截断前缀，用于检查部署接口。[命令、输入哈希与每个输出的核验](../results/benchmark/forecast_cli_conditional_history_v1/audit.json)
+
+若采用严格匹配实际存储的训练版本，可将 `--history-policy` 指向 `results/benchmark/atlas_runtime_matched_history_v1/fit.json`。入口从权重文件读取所用的历史分配规则。在第一处纯扭转目标上，严格等存储只允许 H=3，实测 32 条路径与同 H 的主策略逐值一致。[严格等存储命令及输出核对](../results/benchmark/forecast_cli_conditional_history_v1/runtime_matched.audit.json)
