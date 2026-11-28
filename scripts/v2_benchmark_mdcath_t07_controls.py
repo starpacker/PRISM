@@ -19,6 +19,8 @@ from scipy.special import expit
 from sklearn.ensemble import HistGradientBoostingClassifier
 
 from prism.v2.dynamics import TokenDynamics, generate_batch
+from prism.v2.multistep_memory import refine_streaming
+from prism.v2.streaming_memory import StreamingMemory
 from scripts import v2_benchmark_atlas_controls as scoring
 from scripts import v2_benchmark_mdcath_t07 as coverage
 
@@ -27,9 +29,16 @@ COVERAGE_CONFIG = coverage.DEST / "mdcath_t07_coverage_v2_config.json"
 COVERAGE_RESULT = coverage.DEST / "mdcath_t07_coverage_v2_raw.json"
 PARENT_HASHES = ("088e1a2f3b75d8f8e1612cfe0afcf7a3bcd1c563fb98312f1278a32e80407a62",
                  "770c02eacb7a38184b23d957e89a4e1e050419c8f5d698838ddb244269a2fef5")
+CONTROL_PREFIX = coverage.DEST / "mdcath_t07_controls_v1"
+CONTROL_HASHES = ("056b2b9a7f32f4a29d0a2a70b1cb8073ff026ba8564b6edfd409a1bd4f87c9cf",
+                  "aada371686ee63077f100941b45391e721cc1443292273c8e794542a98363d34")
 IDENTITY = ("track", "cluster", "system", "temperature_k", "replica")
 DEVELOPMENT = "validation_protein"
 LAGS = (1, 3)
+STREAMS = ("stream2", "stream2_refined")
+REFINE_LEADS = (1, 2, 4, 8, 12, 16)
+HALF_LIFE_NS = 1.0
+REFINE_ITERATIONS = 70
 SEEDS = scoring.SEEDS
 SAMPLES = scoring.ROLLOUT_SAMPLES
 RIDGE = scoring.RIDGE
@@ -57,6 +66,40 @@ def load_inputs():
         if domain["cluster"] not in groups[domain["track"]]:
             raise ValueError("a T07 domain changed split")
     return protocol, registered, {str(p.relative_to(coverage.ROOT)): h for p, h in zip(paths, hashes, strict=True)}
+
+
+def load_control_reference(parents):
+    config, summary, raw = (CONTROL_PREFIX.with_suffix(ext) for ext in (".config.json", ".summary.json", ".raw.json.gz"))
+    config_doc, summary_doc = (json.loads(p.read_bytes()) for p in (config, summary))
+    hashes = {path: coverage._digest(path) for path in (config, summary, raw)}
+    if ((hashes[config], hashes[summary]) != CONTROL_HASHES or summary_doc["config_sha256"] != hashes[config]
+            or summary_doc["raw_sha256"] != hashes[raw] or summary_doc["failures"]
+            or config_doc["parents"] != parents):
+        raise ValueError("the archived T07 scored controls do not match the frozen coverage protocol")
+    parents.update({str(p.relative_to(coverage.ROOT)): h for p, h in hashes.items()})
+    with gzip.open(raw, "rt") as stream:
+        return json.load(stream)
+
+
+def verify_control_reference(rows, archived):
+    def key(row):
+        return tuple(row[field] for field in (*IDENTITY, "query", "origin"))
+
+    prior = {key(row): row for row in archived}
+    if len(prior) != len(archived):
+        raise ValueError("duplicate archived T07 score identity")
+    max_delta = 0.
+    for row in rows:
+        expected = prior.pop(key(row))
+        if (row["event_lead"], row["region_size"], row["history"]) != (
+                expected["event_lead"], expected["region_size"], expected["history"]):
+            raise ValueError("T07 event, region or observed prefix changed")
+        for arm, probability in expected["probabilities"].items():
+            delta = np.asarray(probability) - row["probabilities"][arm]
+            max_delta = max(max_delta, float(np.max(np.abs(delta))))
+    if prior or max_delta > 1e-12:
+        raise ValueError("T07 control scores or denominator changed")
+    return max_delta
 
 
 def encode_loss(loss, region_size):
@@ -133,26 +176,39 @@ def direct_features(history, size, code, lag):
     return np.concatenate((history[:, -lag:], static), axis=1)
 
 
-def fit_models(examples, width, timings):
+def fit_models(examples, width, timings, *, compact_memory=False, horizon=1, stride_ns=1.):
     blocks, candidates, outcomes = defaultdict(list), defaultdict(list), defaultdict(list)
+    length = horizon if compact_memory else 1
     for source, region, values, starts, (_, history, onsets) in examples:
         if source["track"] != "train":
             raise ValueError("T07 fits may only use training series")
         temp, code, size = source["temperature_k"], region["code"], len(region["residues"])
         z = encode_loss(values, size)
-        indices = starts[:, None] - width + 1 + np.arange(width + 1)
+        indices = starts[:, None] - width + 1 + np.arange(width + length)
         blocks[temp, code].append(z[indices, None])
         candidates[temp].append(direct_features(history, size, code, width))
         outcomes[temp, code].extend(o is not None for o in onsets)
         outcomes[temp].extend(o is not None for o in onsets)
 
-    rollout, direct, climatology, counts = {}, {}, {}, {}
+    rollout, direct, climatology, counts, refinements = {}, {}, {}, {}, {}
     for (temp, code), samples in sorted(blocks.items()):
         block = np.concatenate(samples)
+        history, future = block[:, :width], block[:, width:]
         for lag in LAGS:
             tick = perf_counter()
-            rollout[temp, code, lag] = TokenDynamics.fit(block[:, -lag-1:-1], block[:, -1:], ridge=RIDGE)
+            rollout[temp, code, lag] = TokenDynamics.fit(history[:, -lag:], future, ridge=RIDGE)
             timings[f"fit_var{lag}_s"] += perf_counter() - tick
+        if compact_memory:
+            tick = perf_counter()
+            stream = StreamingMemory.fit(history, future, half_life_ns=HALF_LIFE_NS, stride_ns=stride_ns, ridge=RIDGE)
+            rollout[temp, code, STREAMS[0]] = stream
+            timings["fit_stream2_s"] += perf_counter() - tick
+            tick = perf_counter()
+            refined, diagnostics = refine_streaming(stream, history, future,
+                                                    leads=REFINE_LEADS, maxiter=REFINE_ITERATIONS)
+            rollout[temp, code, STREAMS[1]] = refined
+            refinements[f"{temp}:{code}"] = diagnostics
+            timings["fit_stream2_refined_s"] += perf_counter() - tick
         climatology[temp, code] = float(np.mean(outcomes[temp, code]))
         counts[f"var:{temp}:{code}"] = len(block)
     for temp, samples in sorted(candidates.items()):
@@ -165,7 +221,7 @@ def fit_models(examples, width, timings):
             direct[temp, lag] = HistGradientBoostingClassifier(**HGB).fit(features[:, -(lag + 2):], target)
             timings[f"fit_hgb{lag}_s"] += perf_counter() - tick
         counts[f"direct:{temp}"] = len(target)
-    return rollout, direct, climatology, counts
+    return rollout, direct, climatology, counts, refinements
 
 
 def forecast(history, size, code, temp, window_keys, *, horizon, rollout, direct, climatology, timings):
@@ -173,6 +229,7 @@ def forecast(history, size, code, temp, window_keys, *, horizon, rollout, direct
     tick = perf_counter()
     encoded = encode_loss(history, size)[..., None]
     keys = [int.from_bytes(sha256(json.dumps(key).encode()).digest()[:4], "little") for key in window_keys]
+    streams = [(name, rollout[temp, code, name]) for name in STREAMS if (temp, code, name) in rollout]
     timings["prepare_inference_s"] += perf_counter() - tick
     probabilities = defaultdict(list)
     for seed in SEEDS:
@@ -185,6 +242,11 @@ def forecast(history, size, code, temp, window_keys, *, horizon, rollout, direct
             paths = generate_batch(rollout[temp, code, lag], encoded[:, -lag:], noise)
             probabilities[f"target_var{lag}"].append(event_probabilities(paths, size))
             timings[f"rollout_readout_var{lag}_s"] += perf_counter() - tick
+        for name, model in streams:
+            tick = perf_counter()
+            paths = model.generate_batch(encoded, noise)
+            probabilities[f"target_{name}"].append(event_probabilities(paths, size))
+            timings[f"rollout_readout_{name}_s"] += perf_counter() - tick
     for lag in LAGS:
         tick = perf_counter()
         probability = direct[temp, lag].predict_proba(direct_features(history, size, code, lag))[:, 1]
@@ -233,6 +295,9 @@ def summarize(rows, archive_summary, temperatures):
         contrasts = {}
         pairs = [(arm, "train_climatology") for arm in ("target_var3", "direct_hgb3")]
         pairs += [("target_var3", "target_var1"), ("direct_hgb3", "direct_hgb1"), ("target_var3", "direct_hgb3")]
+        if "target_stream2_refined" in cluster_scores:
+            pairs += [("target_stream2_refined", other) for other in
+                      ("target_stream2", "target_var3", "train_climatology", "direct_hgb3")]
         for method, other in pairs:
             delta = cluster_scores[method] - cluster_scores[other]
             contrasts[f"{method}-{other}"] = dict(mean=float(delta.mean()),
@@ -245,6 +310,7 @@ def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--workers", type=int, choices=range(1, 5), default=2)
+    parser.add_argument("--compact-memory", action="store_true", help="add two-scalar multi-step streaming controls")
     args = parser.parse_args()
     paths = {name: args.out.with_suffix(suffix) for name, suffix in (
         ("config", ".config.json"), ("fit", ".fit.json"), ("direct", ".direct.joblib"),
@@ -253,12 +319,15 @@ def main():
     if any(p.exists() for p in paths.values()):
         raise FileExistsError(args.out)
     protocol, registered, parents = load_inputs()
+    reference = load_control_reference(parents) if args.compact_memory else None
     root = Path(tomllib.loads((coverage.ROOT / "configs/local.toml").read_text())["paths"]["mdcath"])
     width, horizon = coverage.window_grid(protocol)
     names = ("scripts/v2_benchmark_mdcath_t07_controls.py", "scripts/v2_benchmark_mdcath_t07.py",
              "scripts/v2_benchmark_atlas_controls.py", "scripts/v2_benchmark_task_coverage.py",
-             "prism/v2/dynamics.py", "prism/data.py", "prism/instability_data.py")
-    config = dict(schema="prism-mdcath-t07-controls-v1", parents=parents,
+             "prism/v2/dynamics.py", "prism/v2/streaming_memory.py", "prism/v2/multistep_memory.py",
+             "prism/memory.py", "prism/data.py", "prism/instability_data.py")
+    config = dict(schema="prism-mdcath-t07-compact-v1" if args.compact_memory else "prism-mdcath-t07-controls-v1",
+        parents=parents,
         code_commit=subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
         source_sha256={n: coverage._digest(coverage.ROOT / n) for n in names},
         scope="frozen T07 unseen development domains; no independent-replica or confirmation evaluation",
@@ -271,6 +340,11 @@ def main():
         direct_fit="eligible training windows only, per temperature; history, static class and log region length",
         climatology_fit="eligible training windows per temperature and static class", direct_hgb=HGB,
         bootstrap_seed=scoring.BOOTSTRAP_SEED)
+    if args.compact_memory:
+        config["compact_memory"] = dict(persistent_scalars=2, half_life_ns=HALF_LIFE_NS,
+            observed_frames=width, leads=REFINE_LEADS, maxiter=REFINE_ITERATIONS,
+            objective="Gaussian marginal CRPS in the count-logit space on free paths",
+            comparison="same W, split, projection and complete train origins as VAR controls")
     coverage._write(paths["config"], config)
     digest = coverage._digest(paths["config"])
     print(paths["config"], digest, flush=True)
@@ -278,28 +352,35 @@ def main():
     start = perf_counter()
     try:
         train = cases(root, protocol, registered, track="train", workers=args.workers, timings=timings)
-        rollout, direct, climatology, train_counts = fit_models(train, width, timings)
+        rollout, direct, climatology, train_counts, refinements = fit_models(train, width, timings,
+            compact_memory=args.compact_memory, horizon=horizon, stride_ns=protocol["stride_ns"])
         print("frozen T07 training complete", train_counts, flush=True)
         dev = cases(root, protocol, registered, track=DEVELOPMENT, workers=args.workers, timings=timings)
         rows = evaluate(dev, horizon, rollout, direct, climatology, timings)
         summary = summarize(rows, registered["summary"], protocol["temperatures"])
+        replay = None if reference is None else verify_control_reference(rows, reference)
     except Exception:
         coverage._write(paths["failure"], dict(config_sha256=digest, error=traceback.format_exc(),
                                              elapsed_s=perf_counter() - start, timings_s=dict(timings)))
         raise
     joblib.dump(direct, paths["direct"], compress=3)
-    latent = {f"{temp}:{code}:{lag}": {k: v.tolist() if isinstance(v, np.ndarray) else v
-                                       for k, v in vars(model).items()}
-              for (temp, code, lag), model in rollout.items()}
+    latent = {}
+    for (temp, code, lag), model in rollout.items():
+        transition = model.transition if isinstance(model, StreamingMemory) else model
+        record = {k: v.tolist() if isinstance(v, np.ndarray) else v for k, v in vars(transition).items()}
+        if isinstance(model, StreamingMemory):
+            record.update(observed_frames=model.observed_frames, decay=model.decay, persistent_scalars=model.cached_scalars)
+        latent[f"{temp}:{code}:{lag}"] = record
     coverage._write(paths["fit"], dict(config_sha256=digest, train_counts=train_counts, dynamics=latent,
         direct_sha256=coverage._digest(paths["direct"]),
-        train_climatology={f"{temp}:{code}": rate for (temp, code), rate in climatology.items()}))
+        train_climatology={f"{temp}:{code}": rate for (temp, code), rate in climatology.items()},
+        refinements=refinements))
     with paths["raw"].open("xb") as stream:
         with gzip.GzipFile(fileobj=stream, mode="wb", mtime=0) as writer:
             writer.write(json.dumps(rows, allow_nan=False, separators=(",", ":")).encode())
     coverage._write(paths["summary"], dict(config_sha256=digest, fit_sha256=coverage._digest(paths["fit"]),
         raw_sha256=coverage._digest(paths["raw"]), failures=[], elapsed_s=perf_counter() - start,
-        timings_s=dict(timings), by_temperature=summary))
+        timings_s=dict(timings), reference_max_probability_delta=replay, by_temperature=summary))
     for temp, group in summary.items():
         print(temp, {k: round(v["macro_score"], 6) for k, v in group["scores"]["T07"].items()})
 
