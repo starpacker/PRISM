@@ -1,0 +1,69 @@
+{
+  "alternatives": "all positive ordered allocations with the same number of actual chart slots and existing nominal/source-time bounds. For T02/one auxiliary allow H=(2,2),(1,3). For T02/two auxiliaries allow (2,1,1),(1,2,1),(1,1,2). Pure target has only legacy at matched cost.",
+  "cap": {
+    "T02": 6,
+    "T04": 4,
+    "T11": 4
+  },
+  "code_commit": "cf6912314845c170e3e1bd6345095ba61a2d0365",
+  "counts": {
+    "train": 229,
+    "validation_protein": 496,
+    "validation_replica": 226,
+    "validation_replica_3": 240
+  },
+  "metric": "same physical tasks, same 229 training + 962 development origins, 3 MC seeds x32, same prefix and per-variable paired innovations; per-task and protocol statistics, exact budget verification and native replay",
+  "parents": {
+    "prism/v2/conditional_history.py": "2cf87c4ce7b52325c5a368a4e7be22bceeee7a8dd35d496e91c5377abeefc242",
+    "prism/v2/runtime_matched_history.py": "3de10a5d673ad069226770adf01ecbdc036893418aed11ca7fd8257c9c662db0",
+    "results/benchmark/atlas_conditional_history_v1/config.json": "1ea34dc8db65896cb824bd60e216efddb3b7aea62dbff901076877115998018f",
+    "results/benchmark/atlas_conditional_history_v1/fit.json": "a218e070132f316ed6ff050e82e400fa22e4c18beba31cbc0d975f5ada049cda",
+    "scripts/v2_train_conditional_history.py": "69da2a5968471b8b871a88e3bf3acc730cb5411b46fb7fcb4ad7038dd20d34ca",
+    "scripts/v2_train_open_relational_projector.py": "bb9a524d4cb676bbfb6217835617bcf429a377811fcb9587c2891589d2ce84f9",
+    "scripts/v2_train_runtime_matched_history.py": "78becb22ac41fb0df1fbf6a0d5a402ab55520589b64889868121611356df2042"
+  },
+  "refit": "reuse only same program, same exact H tuple and same settled ensemble where available; compute missing H variants on original held R1 kernels. Refit adaptive critic, strong typed M fallback and all inner scales on train before new development scores.",
+  "roles": [
+    "target",
+    "static_single",
+    "static_pair",
+    "open_calibrated",
+    "open_raw"
+  ],
+  "schema": "prism-atlas-exact-chart-queue-history-v1",
+  "stored_state": "The relational kernel stores one float per retained physical timepoint of each active variable, including tangent-chart torsions. Keep sum(H_i) exactly equal to the frozen legacy allocation for every M, and satisfy its original 6/4 encoded allowance.",
+  "timing": "same-M nominal-budget protocol and train H fit were available, development execution was running or finished; developer primary scores not examined before registering this sensitivity",
+  "training_cluster_folds": {
+    "ATLAS:1a62_A": 0,
+    "ATLAS:1ail_A": 4,
+    "ATLAS:1b2s_E": 3,
+    "ATLAS:1bxy_A": 4,
+    "ATLAS:1by2_A": 3,
+    "ATLAS:1ctf_A": 1,
+    "ATLAS:1fk5_A": 3,
+    "ATLAS:1g2r_A": 0,
+    "ATLAS:1upt_D": 0,
+    "ATLAS:1vr8_A": 4,
+    "ATLAS:1y0n_A": 1,
+    "ATLAS:2g7o_A": 2,
+    "ATLAS:2i9x_A": 2,
+    "ATLAS:2p6v_A": 1,
+    "ATLAS:2qhq_B": 4,
+    "ATLAS:2qsk_A": 1,
+    "ATLAS:2wzo_A": 2,
+    "ATLAS:2xdg_A": 4,
+    "ATLAS:2zfz_D": 2,
+    "ATLAS:3fn2_B": 3,
+    "ATLAS:3kde_C": 4,
+    "ATLAS:3o0g_D": 2,
+    "ATLAS:3zfn_A": 3,
+    "ATLAS:3zzo_A": 2,
+    "ATLAS:4jmu_A": 0,
+    "ATLAS:4qb0_A": 1,
+    "ATLAS:5dje_B": 1,
+    "ATLAS:6cka_B": 0,
+    "ATLAS:6fub_B": 3,
+    "ATLAS:7bwf_B": 0
+  },
+  "workers": 8
+}
