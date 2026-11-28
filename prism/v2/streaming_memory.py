@@ -5,7 +5,29 @@ from dataclasses import dataclass
 import numpy as np
 
 from prism.memory import discounted_past
-from prism.v2.dynamics import TokenDynamics
+from prism.v2.dynamics import TokenDynamics, _batch_inputs
+
+
+def _encode(histories, decays):
+    past = histories.swapaxes(0, 1)
+    summaries = [discounted_past(past, decay)[-1] for decay in decays]
+    return np.stack((*summaries, histories[:, -1]), axis=1)
+
+
+def _generate_batch(transition, observed, innovations, observed_frames, decays):
+    observed, innovations = _batch_inputs(observed, innovations, observed_frames, transition.mean.size)
+    batch, samples, steps, d = innovations.shape
+    initial = _encode(observed, decays)
+    state = np.broadcast_to(initial[:, None], (batch, samples, len(decays) + 1, d)).copy()
+    state = state.reshape(batch * samples, len(decays) + 1, d)
+    decays = np.asarray(decays)[None, :, None]
+    paths = np.empty_like(innovations)
+    for t in range(steps):
+        following = transition.step_with_innovation(state, innovations[:, :, t].reshape(-1, d))
+        state[:, :-1] = decays * state[:, :-1] + (1.0 - decays) * state[:, -1:]
+        state[:, -1] = following
+        paths[:, :, t] = following.reshape(batch, samples, d)
+    return paths
 
 
 @dataclass(frozen=True)
@@ -26,8 +48,7 @@ class StreamingMemory:
         decay = float(2 ** (-stride_ns / half_life_ns))
         if not 0 < decay < 1:
             raise ValueError("memory times are too different for a finite-precision decay")
-        summary = discounted_past(histories.swapaxes(0, 1), decay)[-1]
-        compressed = np.stack((summary, histories[:, -1]), axis=1)
+        compressed = _encode(histories, (decay,))
         return cls(TokenDynamics.fit(compressed, futures, ridge=ridge), histories.shape[1], decay)
 
     @property
@@ -53,22 +74,36 @@ class StreamingMemory:
 
     def generate_batch(self, observed, innovations):
         """Roll out independent prefixes with explicit (batch, samples, steps, d) noise."""
-        observed, innovations = (np.asarray(x, dtype=float) for x in (observed, innovations))
-        d = self.transition.mean.size
-        if (observed.ndim != 3 or observed.shape[1:] != (self.observed_frames, d)
-                or not np.isfinite(observed).all()):
-            raise ValueError("rollout requires exactly the declared initial history")
-        if (innovations.ndim != 4 or innovations.shape[0] != len(observed) or innovations.shape[3] != d
-                or min(innovations.shape) < 1 or not np.isfinite(innovations).all()):
-            raise ValueError("expected finite batch/sample/step innovations")
-        batch, samples, steps, _ = innovations.shape
-        summary = discounted_past(observed.swapaxes(0, 1), self.decay)[-1]
-        initial = np.stack((summary, observed[:, -1]), axis=1)
-        state = np.broadcast_to(initial[:, None], (batch, samples, 2, d)).copy().reshape(-1, 2, d)
-        paths = np.empty((batch, samples, steps, d))
-        for t in range(steps):
-            following = self.transition.step_with_innovation(state, innovations[:, :, t].reshape(-1, d))
-            state[:, 0] = self.decay * state[:, 0] + (1.0 - self.decay) * state[:, 1]
-            state[:, 1] = following
-            paths[:, :, t] = following.reshape(batch, samples, d)
-        return paths
+        return _generate_batch(self.transition, observed, innovations, self.observed_frames, (self.decay,))
+
+
+@dataclass(frozen=True)
+class MultiTimescaleMemory:
+    """Current coordinates and a bank of fixed exponential summaries."""
+
+    transition: TokenDynamics
+    observed_frames: int
+    decays: tuple[float, ...]
+
+    @classmethod
+    def fit(cls, histories, futures, *, half_lives_ns, stride_ns, ridge=1e-4):
+        histories = np.asarray(histories, dtype=float)
+        if histories.ndim != 3 or histories.shape[1] < 2 or not len(histories):
+            raise ValueError("training requires a batch of complete observed histories")
+        half_lives = tuple(half_lives_ns)
+        if (not np.isfinite(stride_ns) or stride_ns <= 0 or not half_lives
+                or any(not np.isfinite(h) or h < 0 for h in half_lives)):
+            raise ValueError("memory times must be finite and nonnegative, with positive stride")
+        # Zero half-life retains precisely the preceding frame.
+        decays = tuple(2 ** (-stride_ns / h) if h else 0.0 for h in half_lives)
+        if any(d >= 1 for d in decays) or len(set(decays)) != len(decays):
+            raise ValueError("memory times must yield distinct, representable decays")
+        transition = TokenDynamics.fit(_encode(histories, decays), futures, ridge=ridge)
+        return cls(transition, histories.shape[1], decays)
+
+    @property
+    def cached_scalars(self):
+        return (1 + len(self.decays)) * self.transition.mean.size
+
+    def generate_batch(self, observed, innovations):
+        return _generate_batch(self.transition, observed, innovations, self.observed_frames, self.decays)

@@ -165,6 +165,33 @@ def generate(model: TokenDynamics, observed: np.ndarray, steps: int,
     return out
 
 
+def _batch_inputs(observed, innovations, history, dimension):
+    observed, innovations = (np.asarray(x, dtype=float) for x in (observed, innovations))
+    if (observed.ndim != 3 or observed.shape[1:] != (history, dimension)
+            or not np.isfinite(observed).all()):
+        raise ValueError("rollout requires exactly the declared initial history")
+    if (innovations.ndim != 4 or innovations.shape[0] != len(observed)
+            or innovations.shape[3] != dimension
+            or min(innovations.shape) < 1 or not np.isfinite(innovations).all()):
+        raise ValueError("expected finite batch/sample/step innovations")
+    return observed, innovations
+
+
+def generate_batch(model: TokenDynamics, observed, innovations):
+    """Roll out finite lag models with explicit (batch, samples, steps, d) noise."""
+    observed, innovations = _batch_inputs(observed, innovations, model.history, model.mean.size)
+    batch, samples, steps, d = innovations.shape
+    queue = np.broadcast_to(observed[:, None], (batch, samples, model.history, d)).copy()
+    queue = queue.reshape(batch * samples, model.history, d)
+    paths = np.empty_like(innovations)
+    for t in range(steps):
+        following = model.step_with_innovation(queue, innovations[:, :, t].reshape(-1, d))
+        queue[:, :-1] = queue[:, 1:]
+        queue[:, -1] = following
+        paths[:, :, t] = following.reshape(batch, samples, d)
+    return paths
+
+
 # --------------------------------------------------------------------------
 # Task readout
 # --------------------------------------------------------------------------
