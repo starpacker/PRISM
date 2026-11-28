@@ -1,0 +1,96 @@
+{
+  "different_binding_sensitivity": {
+    "validation_protein": {
+      "fixed_type": {
+        "ci95": [
+          -0.0002047491272240713,
+          0.00015385668855366912
+        ],
+        "clusters": 51,
+        "delta": -2.752330742441262e-05,
+        "windows": 965
+      },
+      "legacy_attention": {
+        "ci95": [
+          -0.00017061715184511132,
+          0.00011809341029005476
+        ],
+        "clusters": 51,
+        "delta": -2.868695424615022e-05,
+        "windows": 1184
+      },
+      "region_swapped": {
+        "ci95": [
+          -5.190437792862377e-05,
+          3.1153325473249024e-05
+        ],
+        "clusters": 51,
+        "delta": -9.807839207715235e-06,
+        "windows": 817
+      }
+    },
+    "validation_replica": {
+      "fixed_type": {
+        "ci95": [
+          -0.0003362763999586834,
+          0.00024344307477419043
+        ],
+        "clusters": 30,
+        "delta": -2.853327041797011e-05,
+        "windows": 534
+      },
+      "legacy_attention": {
+        "ci95": [
+          -0.00013060223858740852,
+          0.0002303736942069458
+        ],
+        "clusters": 30,
+        "delta": 5.119996811383187e-05,
+        "windows": 712
+      },
+      "region_swapped": {
+        "ci95": [
+          -0.00015157178736105263,
+          -1.3700400938717805e-07
+        ],
+        "clusters": 30,
+        "delta": -6.883365216399097e-05,
+        "windows": 542
+      }
+    },
+    "validation_replica_3": {
+      "fixed_type": {
+        "ci95": [
+          -0.0002936801612895931,
+          0.00011536708101323675
+        ],
+        "clusters": 30,
+        "delta": -8.148897796488304e-05,
+        "windows": 558
+      },
+      "legacy_attention": {
+        "ci95": [
+          -0.00021868324359134057,
+          0.00010037335548814289
+        ],
+        "clusters": 30,
+        "delta": -5.196842283270441e-05,
+        "windows": 684
+      },
+      "region_swapped": {
+        "ci95": [
+          -0.00014969638502551977,
+          1.6693533897382418e-06
+        ],
+        "clusters": 29,
+        "delta": -6.614949417974169e-05,
+        "windows": 551
+      }
+    }
+  },
+  "forecast_sha256": "e66ed296a4fe087cbf76954ad460804cc8935fc5ded4140c0bf299b5aa1ad9aa",
+  "same_physical_baseline_replays": {
+    "target3": 2961,
+    "target4": 2961
+  }
+}
