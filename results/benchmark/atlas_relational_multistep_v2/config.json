@@ -1,7 +1,7 @@
 {
-  "commit": "ddad78a4282d5fe39e03886cf72d365c447c02cf",
+  "commit": "30f41faa03c173978dc79f70c6fd545e7498d949",
   "controls": "retain fixed baseline (1,1), best sigma-only with message fixed, best message-only with sigma fixed, and best full grid. Ties in preregistered grid order.",
-  "data": "same canonical 30 R1 sources and four native physical families as one-step initialization. Candidate origins hop five with H21 and all 50 future physical frames. Sample only by observable prefix risk when available; retain path loss only when an entire cluster/family has no risk windows.",
+  "data": "same canonical 30 R1 sources and four native physical families as one-step initialization. Candidate origins hop five with H21 and all 50 future physical frames. Prefer unique eligible windows; when fewer than 12 exist retain all such windows and fill from unique ineligible origins for path loss only. Event scores always respect per-window original risk.",
   "dev": "frozen 962 common T02/T04/T11 origins, old native steps and draws/seeds; two physically identical representations for each checkpoint. Report target score, cluster-paired uncertainty, costs and native replay. All confirmation sealed.",
   "draws": 16,
   "dynamics": "each seed starts at its own one-step fit; sigma multiplies all innovation SDs, message scales only incoming relational terms in drift and log variance. Simultaneous noise and history recurrences identical.",
@@ -52,7 +52,7 @@
     20270102
   ],
   "sources": {
-    "/liuyutian/PRISM/scripts/v2_train_relational_multistep.py": "90cad55fb76f0c9e82ccb21b5fe3dba549c42bdc9770b7ea68aee0034112e354",
+    "/liuyutian/PRISM/scripts/v2_train_relational_multistep.py": "d5f3e5a4f8a1a8be96ea424ff7ab26f85f58446c3fb75584a50aada36b11a999",
     "prism/v2/labels.py": "c6c437af344342a21260d7aff0032f8f4bd492d8a769fc8e6564756072f3bce8",
     "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
     "prism/v2/relational_dynamics.py": "78d374c36978ec9b3ba69031772de1b2763db9a336afad97ff70c3489b594fbb",
