@@ -1,0 +1,607 @@
+{
+  "anchor_archive": "results/benchmark/mdgen_atlas_multitask_anchors_v1.anchors.npz",
+  "checkpoint_path": "/liuyutian/mdgen_run/weights/atlas.ckpt",
+  "checkpoint_sha256": "bc90c66e7539f52c9d0514aeddd96c552061150a1eef3b10c120bc3aaff08015",
+  "code_commit": "cf34000deded838252ea4d8dc63de211a16ee770",
+  "code_sha256": "9129a8a5b78bf420c5c065d6afd9aa1f4e60290d25bd14d975209800960f21c4",
+  "compatibility": {
+    "mdgen/tensor_utils.py": {
+      "edit": "return data[ranges] becomes return data[tuple(ranges)]",
+      "reason": "local PyTorch multidimensional indexing",
+      "upstream_sha256": "faafc6f9eb8d4c619c7bbe073db6b397da18384ac859f33ac06007784248b9f5"
+    }
+  },
+  "deployment_files": {
+    "README.md": "8e3c791f7ac3d3ac312781954f5e39f11af09078c9a2e615afb0d2a95d3b450a",
+    "mdgen/analysis.py": "13bbab20d352971682c7c89a50b356e4c3f99570d7a01bbfa6a6348fdd1629be",
+    "mdgen/dataset.py": "807923a6c95f2dcffa470466dcb821298e816b257b5a5e8cef12afba22d247ca",
+    "mdgen/ema.py": "6be0ae7e79c2e622bac5d65bfd873a311222f5342986cdd253d5c3c55d263888",
+    "mdgen/geometry.py": "d94835d537b354ca0fb58a8c0edf9e82fa3490ea09bac35a09eb4837d2ed52f2",
+    "mdgen/logger.py": "3443dd4c6354fd7d4ea90bbcc8eacf6b90e4112775743be4333b3440d693f97d",
+    "mdgen/model/ipa.py": "1cb762b17540cff802035c8918fd73ece01d7f59eada4082714da3b657d610e1",
+    "mdgen/model/latent_model.py": "12b9cdc9cbcf84bde326d51fafce2921afae170a40e6c8902e1fb4bf6ba80e11",
+    "mdgen/model/layers.py": "fc6d4a7624fd60b80a2a924234d173625de331b225d61c82aac8b3f7c3a38ee2",
+    "mdgen/model/mha.py": "a7c4d93bc48fe657513d94cf3bd946d1c8e5df8be3f6bc3fd891d6a122b41c91",
+    "mdgen/model/primitives.py": "fc2c4a4f3b4a9d3d8fd0d03cdb325e3a8cecb79366b9e4877799b4618dc7e83b",
+    "mdgen/model/standalone_hyena.py": "fa8f64ba3bad557ebd05ed6c2e6f1b475b3314a67798ae392504871f56e4e05c",
+    "mdgen/parsing.py": "7fec1a34246a66868434edbb510f8d9e17cfa1190df396a3357168f3baef5ba0",
+    "mdgen/protein.py": "ecc0ad83352c430813333935cb0e61ed98422a15f3815fbf53d98b625aed70d0",
+    "mdgen/residue_constants.py": "2d047616bee3fadfbeacbdb6434497fd3bbcd4cae8da64428bd37bff4e46f5be",
+    "mdgen/rigid_utils.py": "73a75840b2c9be855643a10af06641ea737d96412d853edb02aee2db2c292514",
+    "mdgen/tensor_utils.py": "bd39e2d2b5e8fb872ca49aabc6189643f389311081a084873e95fda14354d411",
+    "mdgen/transport/integrators.py": "62cb55a2528f0b1b26399a41c2783a5b288309738b0894f256c6b2e24dd7b0e5",
+    "mdgen/transport/path.py": "93c7ac97b4b69b618e626a25acd12bbe1ca727864cc8b428dbf24ef1b854a423",
+    "mdgen/transport/transport.py": "3a73c5af20ec88261dfbf2d494b16ea9bdbfe0781a5dabfc12b77c5163b19de7",
+    "mdgen/utils.py": "e5924ca5cbe7f9e7a476ff0948b8bf31cfd101a2fe9dd52f0d73590e92eb0a3a",
+    "mdgen/wrapper.py": "fd2656b364bf6406b371705e2cd3c7fa948569729ccd572dba9698b702ea6c72",
+    "sim_inference.py": "51a762521c7490757ac6d0cda439448dc2de6a64c3afffbd55357e6485dd286b",
+    "splits/atlas_test.csv": "c5029649db0b7ff6ba41be6094341dde1ecd3036f07b011df4fe05ba2b305a9c"
+  },
+  "draws_per_origin": 2,
+  "evaluation_frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "fit_here": false,
+  "frame_zero": "Model reconstructs conditioned index 0. Score only subsequent generated frames.",
+  "generation": "Unmodified upstream get_batch, DataLoader batch size 1, rollout, ODE defaults. Archive the returned tensor before PDB rounding. Re-seed torch before DataLoader per call.",
+  "history_frames": 1,
+  "jobs": [
+    {
+      "draw": 0,
+      "index": 0,
+      "origin": 20,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0020_s0.npz",
+      "seed": 1414127136,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "index": 0,
+      "origin": 20,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0020_s0.npz",
+      "seed": 4131013968,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 0,
+      "index": 1,
+      "origin": 91,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0091_s0.npz",
+      "seed": 2019374782,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "index": 1,
+      "origin": 91,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0091_s0.npz",
+      "seed": 2936581441,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 0,
+      "index": 2,
+      "origin": 162,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0162_s0.npz",
+      "seed": 3874878274,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "index": 2,
+      "origin": 162,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0162_s0.npz",
+      "seed": 2336987402,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 0,
+      "index": 3,
+      "origin": 233,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0233_s0.npz",
+      "seed": 2290241648,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "index": 3,
+      "origin": 233,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0233_s0.npz",
+      "seed": 1235612494,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 0,
+      "index": 4,
+      "origin": 304,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0304_s0.npz",
+      "seed": 2926356621,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "index": 4,
+      "origin": 304,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0304_s0.npz",
+      "seed": 554639594,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 0,
+      "index": 5,
+      "origin": 375,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0375_s0.npz",
+      "seed": 349513248,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "index": 5,
+      "origin": 375,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0375_s0.npz",
+      "seed": 1400071925,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 0,
+      "index": 6,
+      "origin": 446,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0446_s0.npz",
+      "seed": 688159810,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "index": 6,
+      "origin": 446,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0446_s0.npz",
+      "seed": 3326550996,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 0,
+      "index": 7,
+      "origin": 517,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0517_s0.npz",
+      "seed": 3606909565,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "index": 7,
+      "origin": 517,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0517_s0.npz",
+      "seed": 1631703684,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 0,
+      "index": 8,
+      "origin": 588,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0588_s0.npz",
+      "seed": 15707515,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "index": 8,
+      "origin": 588,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0588_s0.npz",
+      "seed": 3801741081,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 0,
+      "index": 9,
+      "origin": 659,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0659_s0.npz",
+      "seed": 3490049235,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "index": 9,
+      "origin": 659,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0659_s0.npz",
+      "seed": 709279632,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 0,
+      "index": 10,
+      "origin": 730,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0730_s0.npz",
+      "seed": 677957638,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "index": 10,
+      "origin": 730,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0730_s0.npz",
+      "seed": 1740303150,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 0,
+      "index": 11,
+      "origin": 801,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0801_s0.npz",
+      "seed": 1657600415,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "index": 11,
+      "origin": 801,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0801_s0.npz",
+      "seed": 1665992743,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 0,
+      "index": 12,
+      "origin": 872,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0872_s0.npz",
+      "seed": 3483599699,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "index": 12,
+      "origin": 872,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0872_s0.npz",
+      "seed": 4043211347,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 0,
+      "index": 13,
+      "origin": 943,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0943_s0.npz",
+      "seed": 1138829412,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "index": 13,
+      "origin": 943,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0943_s0.npz",
+      "seed": 3558847205,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 1,
+      "index": 0,
+      "origin": 20,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0020_s1.npz",
+      "seed": 3047278802,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 1,
+      "index": 0,
+      "origin": 20,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0020_s1.npz",
+      "seed": 3943932086,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 1,
+      "index": 1,
+      "origin": 91,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0091_s1.npz",
+      "seed": 1216306120,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 1,
+      "index": 1,
+      "origin": 91,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0091_s1.npz",
+      "seed": 2217514409,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 1,
+      "index": 2,
+      "origin": 162,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0162_s1.npz",
+      "seed": 465795430,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 1,
+      "index": 2,
+      "origin": 162,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0162_s1.npz",
+      "seed": 424344029,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 1,
+      "index": 3,
+      "origin": 233,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0233_s1.npz",
+      "seed": 375655425,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 1,
+      "index": 3,
+      "origin": 233,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0233_s1.npz",
+      "seed": 3551299997,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 1,
+      "index": 4,
+      "origin": 304,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0304_s1.npz",
+      "seed": 2485521154,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 1,
+      "index": 4,
+      "origin": 304,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0304_s1.npz",
+      "seed": 2971593095,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 1,
+      "index": 5,
+      "origin": 375,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0375_s1.npz",
+      "seed": 265383921,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 1,
+      "index": 5,
+      "origin": 375,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0375_s1.npz",
+      "seed": 1130340128,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 1,
+      "index": 6,
+      "origin": 446,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0446_s1.npz",
+      "seed": 2998165395,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 1,
+      "index": 6,
+      "origin": 446,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0446_s1.npz",
+      "seed": 894203596,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 1,
+      "index": 7,
+      "origin": 517,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0517_s1.npz",
+      "seed": 3762289440,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 1,
+      "index": 7,
+      "origin": 517,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0517_s1.npz",
+      "seed": 1809056011,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 1,
+      "index": 8,
+      "origin": 588,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0588_s1.npz",
+      "seed": 1925871330,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 1,
+      "index": 8,
+      "origin": 588,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0588_s1.npz",
+      "seed": 2594290988,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 1,
+      "index": 9,
+      "origin": 659,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0659_s1.npz",
+      "seed": 4030965711,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 1,
+      "index": 9,
+      "origin": 659,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0659_s1.npz",
+      "seed": 2279180780,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 1,
+      "index": 10,
+      "origin": 730,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0730_s1.npz",
+      "seed": 3197489691,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 1,
+      "index": 10,
+      "origin": 730,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0730_s1.npz",
+      "seed": 1682051969,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 1,
+      "index": 11,
+      "origin": 801,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0801_s1.npz",
+      "seed": 3698779316,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 1,
+      "index": 11,
+      "origin": 801,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0801_s1.npz",
+      "seed": 3327510843,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 1,
+      "index": 12,
+      "origin": 872,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0872_s1.npz",
+      "seed": 1483748348,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 1,
+      "index": 12,
+      "origin": 872,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0872_s1.npz",
+      "seed": 503235401,
+      "system": "6jpt_A"
+    },
+    {
+      "draw": 1,
+      "index": 13,
+      "origin": 943,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0943_s1.npz",
+      "seed": 4173260732,
+      "system": "7ead_A"
+    },
+    {
+      "draw": 1,
+      "index": 13,
+      "origin": 943,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0943_s1.npz",
+      "seed": 3160052891,
+      "system": "6jpt_A"
+    }
+  ],
+  "native_dt_ns": 0.4,
+  "native_source": "/liuyutian/Aevum/.venv/mdgen/mdgen_source_81482a4",
+  "nominal_leads_ns": [
+    0.0,
+    0.4,
+    0.8,
+    1.2,
+    1.6,
+    2.0,
+    2.4,
+    2.8,
+    3.2,
+    3.6,
+    4.0,
+    4.4,
+    4.8
+  ],
+  "num_frames": 13,
+  "num_rollouts_per_call": 1,
+  "original_cli_reference": "ATLAS README uses 250 frames. This native CLI parameter is set to 13 frames.",
+  "parents": {
+    "results/benchmark/mdgen_atlas_multitask_anchors_v1.anchors.npz": "1e36dc5b3fdd18e5a27eccb86f5e61f7e9452086b755cd256e1711b77eddc32e",
+    "results/benchmark/mdgen_atlas_multitask_anchors_v1.config.json": "0e58dfded84249a298161b83b7e6f2d4c4f995027ae5ed8d34571db975b7f5b9",
+    "results/benchmark/mdgen_atlas_multitask_anchors_v1.summary.json": "f4445b28c507e464e5ef1f88018aa5abb052238a2d182fd8e057c2732a7d20a3"
+  },
+  "representation": "Atom14 float32 nm in residue_constants order",
+  "schema": "prism-mdgen-native-atlas-v1",
+  "seed_rule": "little-endian first 4 bytes of SHA256(20261220|system|origin|draw)",
+  "sources": "Only one copied anchor frame, its sequence and the frozen model are supplied to inference.",
+  "systems": {
+    "6jpt_A": {
+      "anchor_sha256": "0886cbc98b9f57dee4ba44fe981140be1bae74eb56dd40d883683f4c3ef8df93",
+      "cluster": "ATLAS:6jpt_A",
+      "mapped_heavy_atoms": 916,
+      "max_coordinate_error_nm": 0.0015502929687496447,
+      "origins": [
+        20,
+        91,
+        162,
+        233,
+        304,
+        375,
+        446,
+        517,
+        588,
+        659,
+        730,
+        801,
+        872,
+        943
+      ],
+      "replica": 1,
+      "retained_history_frames": 1,
+      "sequence": "MEDTPLVISKQKTEVVCGVPTQVVCTAFSSHILVVVTQFGKMGTLVSLEPSSVASDVSKPVLTTKVLLGQDEPLIHVFAKNLVAFVSQEAGNRAVLLAVAVKDKSMEGLKALREVIRVCQVW",
+      "shape": [
+        14,
+        122,
+        14,
+        3
+      ],
+      "source_dt_ns": 0.01,
+      "system": "6jpt_A"
+    },
+    "7ead_A": {
+      "anchor_sha256": "3a881b47b38ec2c57231fb7c7de6a40f708d3a71b342768e7cc306f3d76afbb3",
+      "cluster": "ATLAS:7ead_A",
+      "mapped_heavy_atoms": 1057,
+      "max_coordinate_error_nm": 0.0015502929687496447,
+      "origins": [
+        20,
+        91,
+        162,
+        233,
+        304,
+        375,
+        446,
+        517,
+        588,
+        659,
+        730,
+        801,
+        872,
+        943
+      ],
+      "replica": 1,
+      "retained_history_frames": 1,
+      "sequence": "GLPYPEGYRFWTHVKSMELKPGHPLYESFGGLHHIYVNPTGLRTYLEGKKAPFPKGTVIVFDLLEAKVEGNALLEGPRKLIGVMAKDPGRYPDTGGWGYYAFGPDKKPLAIDPKACHACHQGAANTDYVFSAFRP",
+      "shape": [
+        14,
+        135,
+        14,
+        3
+      ],
+      "source_dt_ns": 0.01,
+      "system": "7ead_A"
+    }
+  },
+  "upstream_commit": "81482a403b91c5a8437046da1d8d321ba97089cc"
+}

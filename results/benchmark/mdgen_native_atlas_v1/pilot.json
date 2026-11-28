@@ -1,0 +1,39 @@
+{
+  "config_sha256": "8874420d4382b75d15e529a2b832ecf3a9e1135d1d2b4378b5f35f0ca638690f",
+  "max_peak_allocated_bytes": 623053824,
+  "past_failure_records": {},
+  "path_count": 2,
+  "rows": [
+    {
+      "draw": 0,
+      "elapsed_seconds": 2.463327607139945,
+      "frame0_ca_rmsd_no_align_nm": 0.020089544355869293,
+      "index": 0,
+      "origin": 20,
+      "path": "results/benchmark/mdgen_native_atlas_v1/7ead_A_0020_s0.npz",
+      "peak_allocated_bytes": 623053824,
+      "seed": 1414127136,
+      "session": "session_1795862745063786860.json",
+      "sha256": "b76704cfbad7837934a1c553442e4f3ac83c6a883ce761d40649af6a09210137",
+      "system": "7ead_A"
+    },
+    {
+      "draw": 0,
+      "elapsed_seconds": 2.2837089532986283,
+      "frame0_ca_rmsd_no_align_nm": 0.0257768165320158,
+      "index": 0,
+      "origin": 20,
+      "path": "results/benchmark/mdgen_native_atlas_v1/6jpt_A_0020_s0.npz",
+      "peak_allocated_bytes": 585512448,
+      "seed": 4131013968,
+      "session": "session_1795862745063786860.json",
+      "sha256": "4e08d5e540c791b7115ce38b94b017e064c81f0762b4a0d44e0dda33c5ec77b3",
+      "system": "6jpt_A"
+    }
+  ],
+  "sessions": {
+    "session_1795862745063786860.json": "369aa7a84792a0b1c43ca22a76f92628ee08e932c16d9e39b0dfb99580fbb828"
+  },
+  "stage": "pilot",
+  "total_inference_seconds": 4.747036560438573
+}
