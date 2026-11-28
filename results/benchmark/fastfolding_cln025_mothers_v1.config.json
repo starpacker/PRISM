@@ -1,0 +1,90 @@
+{
+  "alias_pattern": "cln025|chignolin|5awl|2rvd|1uao",
+  "code_commit": "1b2606dfbd6be1290d07a3f439e50ffce142449f",
+  "filename_extensions": [
+    "xtc",
+    "dcd",
+    "trr",
+    "nc",
+    "dtr",
+    "tng",
+    "h5"
+  ],
+  "history_ns": 2,
+  "local_only": true,
+  "parents": {
+    "canonical": {
+      "bytes": 1597946,
+      "path": "/liuyutian/PRISM/data/splits/global_canonical.json",
+      "sha256": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679"
+    },
+    "design": {
+      "bytes": 39579,
+      "path": "/liuyutian/PRISM/PRISM_Research_Design_v2.0.md",
+      "sha256": "a122be8add99ec741f66dd0b5239f397a25770ab2f3330f77b4de459d72cbedb"
+    },
+    "earlier": {
+      "bytes": 125321,
+      "path": "/liuyutian/PRISM/results/benchmark/fastfolding_readiness.json",
+      "sha256": "6d2c1ac1a68aced0b8bd96df324718ec1fb8f1c1203041f62aa63379f90011f6"
+    },
+    "long": {
+      "bytes": 4867,
+      "path": "/liuyutian/PRISM/results/benchmark/fastfolding_cln025_long_v1.config.json",
+      "sha256": "5944155d58ae13e8b7da1c169d820e7230738ea9be5989e5a8a43ff93c2d6478"
+    },
+    "t01": {
+      "bytes": 1252,
+      "path": "/liuyutian/PRISM/results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.summary.json",
+      "sha256": "fa57b67f416fe16177123688ea94d18006d95387a6ef3abccb47b0c137f8a0b5"
+    },
+    "tasks": {
+      "bytes": 7136,
+      "path": "/liuyutian/PRISM/prism/v2/registry.py",
+      "sha256": "8c0b26110a640474b64fa2dce2077a4ee7eb791306ec0787a04334927570913d"
+    },
+    "timed": {
+      "bytes": 10689,
+      "path": "/liuyutian/PRISM/results/benchmark/fastfolding_cln025_long_v1.summary.json",
+      "sha256": "56ba82c578dd573e76ef84141289ebc0b002ba63cdc7d87f6a4026191b00e753"
+    }
+  },
+  "pruned_directory_names": [
+    ".git",
+    ".venv",
+    "node_modules",
+    "datasets",
+    "weights",
+    ".cache"
+  ],
+  "roots": [
+    "/liuyutian/folding",
+    "/liuyutian/Physloom",
+    "/liuyutian/BFM",
+    "/liuyutian/weiyan",
+    "/liuyutian/Aevum",
+    "/liuyutian/protein_jepa",
+    "/liuyutian/protein_jepa_frame",
+    "/liuyutian/mdgen_run",
+    "/liuyutian/mdgen_src",
+    "/liuyutian/PRISM",
+    "/liuyutian/ctmp",
+    "/liuyutian/tmp",
+    "/liuyutian/tmp2",
+    "/liuyutian/results",
+    "/liuyutian/codex_repo"
+  ],
+  "schema": "prism-fastfolding-cln025-source-screen-v1",
+  "scope": "index original source PDBs, local aliases, sequence registry, named archived simulation and model trajectory paths",
+  "screen_horizons_ns": [
+    20,
+    100
+  ],
+  "selection": "use provenance, sequence, and clocks before reading event data; skip previous 8 and 42 windows",
+  "sequence": "YYDPETGTWY",
+  "source": {
+    "bytes": 10730,
+    "path": "/liuyutian/PRISM/scripts/v2_audit_fastfolding_mothers.py",
+    "sha256": "28b775ec09c42525d96d0e7281b9712773b2b363ac9f42cb239333c3fb70a010"
+  }
+}

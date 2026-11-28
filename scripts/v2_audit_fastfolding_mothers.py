@@ -140,10 +140,41 @@ def check_sources(cfg, inputs):
             "then count eligible transition paths on separate mothers."])
 
 
+
+def crosscheck_simulation_inputs(prefix):
+    """Check every registered simulation start, including systems without name aliases."""
+    summary = prefix.with_suffix(".summary.json")
+    archive = json.loads(summary.read_bytes())
+    known = {r["manifest"]["path"] for r in archive["candidates"]["physical"]}
+    matches, inputs = [], []
+    roots = tuple(AEVUM/"data"/name for name in ("reference", "openmm"))
+    manifests = sorted(p for root in roots for p in root.rglob("manifest.json"))
+    for manifest in manifests:
+        config = json.loads(manifest.read_bytes())
+        pdb = manifest.with_name("input.pdb")
+        digest = audit._digest(pdb)
+        if digest != config["input_sha256"]:
+            raise ValueError("simulation input disagrees with the run manifest")
+        sequences = md.load_topology(str(pdb)).to_fasta()
+        if SEQ in sequences:
+            matches.append(str(manifest))
+        inputs.append(dict(manifest=str(manifest), manifest_sha256=audit._digest(manifest),
+                           input_sha256=digest, sequence_sha256=[sha256(s.encode()).hexdigest() for s in sequences]))
+    if set(matches) != known:
+        raise ValueError("additional physical starts found; review their trajectories before admitting windows")
+    output = prefix.with_suffix(".input-index.json")
+    audit._write(output, dict(parent=file_record(summary), roots=list(map(str, roots)), target=SEQ,
+                             source=file_record(Path(__file__).resolve()), inputs=inputs, matches=matches))
+    print(output, len(inputs), "simulation manifests", len(matches), "matching starts", flush=True)
+
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--crosscheck-simulation-inputs", action="store_true")
     args = parser.parse_args()
+    if args.crosscheck_simulation_inputs:
+        crosscheck_simulation_inputs(args.out)
+        return
     config = args.out.with_suffix(".config.json")
     result = args.out.with_suffix(".summary.json")
     if config.exists() or result.exists():

@@ -1,0 +1,728 @@
+{
+  "additional_eligible_mothers": 0,
+  "additional_hairpin_windows_evaluated": 0,
+  "alias_duplicate_anchors": [
+    {
+      "aliases": [
+        {
+          "bytes": 15985,
+          "path": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin/protein_frame27200_3440200ps.pkl",
+          "sha256": "82bc0eccead2fbaf7b72d3089e27492a0fa9bc907c0fb9a594f8a250edbde634"
+        },
+        {
+          "bytes": 15985,
+          "path": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin_340K_106ms/protein_frame27200_3440200ps.pkl",
+          "sha256": "82bc0eccead2fbaf7b72d3089e27492a0fa9bc907c0fb9a594f8a250edbde634"
+        }
+      ],
+      "raw_frame": 17200
+    },
+    {
+      "aliases": [
+        {
+          "bytes": 15985,
+          "path": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin/protein_frame319907_61981600ps.pkl",
+          "sha256": "770898133ed4a00288919e994b53e13fde416dd6b3b05476f7adf98c39863d98"
+        },
+        {
+          "bytes": 15985,
+          "path": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin_340K_106ms/protein_frame319907_61981600ps.pkl",
+          "sha256": "770898133ed4a00288919e994b53e13fde416dd6b3b05476f7adf98c39863d98"
+        }
+      ],
+      "raw_frame": 309907
+    }
+  ],
+  "candidates": {
+    "model_output": [
+      "/liuyutian/Aevum/data/normalized/bioemu2/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261122T142339Z_560642464402/trajectory.xtc",
+      "/liuyutian/Aevum/data/normalized/bioemu2/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261122T142717Z_213062c8009d/trajectory.xtc",
+      "/liuyutian/Aevum/data/normalized/bioemu2/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261122T143101Z_a1c1da63c916/trajectory.xtc",
+      "/liuyutian/Aevum/data/normalized/bioemu2/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261122T143423Z_fbfa6e2b5782/trajectory.xtc",
+      "/liuyutian/Aevum/data/normalized/confrover/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261122T150010Z_5a3f76fd7380/trajectory.xtc",
+      "/liuyutian/Aevum/data/normalized/confrover/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261122T150621Z_6ff966fe22d8/trajectory.xtc",
+      "/liuyutian/Aevum/data/normalized/confrover/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261122T152655Z_d5674fd582f6/trajectory.xtc",
+      "/liuyutian/Aevum/data/normalized/confrover/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261122T153210Z_71716c13f2ba/trajectory.xtc",
+      "/liuyutian/Aevum/data/normalized/mdgen/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261123T064027Z_75ed3ac8b22c/trajectory.xtc",
+      "/liuyutian/Aevum/data/normalized/mdgen/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261123T064039Z_d668af272d66/trajectory.xtc",
+      "/liuyutian/Aevum/data/normalized/tempo/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261123T064450Z_26f6d3886b60/trajectory.xtc",
+      "/liuyutian/Aevum/data/normalized/tempo/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261123T064458Z_151308d54684/trajectory.xtc",
+      "/liuyutian/Aevum/data/raw/bioemu2/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261122T142339Z_560642464402/original/samples.xtc",
+      "/liuyutian/Aevum/data/raw/bioemu2/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261122T142717Z_213062c8009d/original/samples.xtc",
+      "/liuyutian/Aevum/data/raw/bioemu2/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261122T143101Z_a1c1da63c916/original/samples.xtc",
+      "/liuyutian/Aevum/data/raw/bioemu2/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261122T143423Z_fbfa6e2b5782/original/samples.xtc",
+      "/liuyutian/Aevum/data/raw/confrover/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261122T150010Z_5a3f76fd7380/original/cln025_apo_5awl_A_v1/cln025_apo_5awl_A_v1_sample0.xtc",
+      "/liuyutian/Aevum/data/raw/confrover/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261122T150621Z_6ff966fe22d8/original/cln025_apo_5awl_A_v1/cln025_apo_5awl_A_v1_sample0.xtc",
+      "/liuyutian/Aevum/data/raw/confrover/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261122T152655Z_d5674fd582f6/original/cln025_apo_5awl_A_v1/cln025_apo_5awl_A_v1_sample0.xtc",
+      "/liuyutian/Aevum/data/raw/confrover/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261122T153210Z_71716c13f2ba/original/cln025_apo_5awl_A_v1/cln025_apo_5awl_A_v1_sample0.xtc",
+      "/liuyutian/Aevum/data/raw/mdgen/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261123T064027Z_75ed3ac8b22c/original/trajectory_export.xtc",
+      "/liuyutian/Aevum/data/raw/mdgen/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261123T064039Z_d668af272d66/original/trajectory_export.xtc",
+      "/liuyutian/Aevum/data/raw/tempo/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261123T064450Z_26f6d3886b60/original/trajectory_export.xtc",
+      "/liuyutian/Aevum/data/raw/tempo/cln025_apo_5awl_A_v1/x0_8b1691418721b5d0ac02/20261123T064458Z_151308d54684/original/trajectory_export.xtc",
+      "/liuyutian/Aevum/logs/part3_matrix/atmos/20261124/part3_seed_20261124_20261123_064114/aevum_export/cln025_apo_5awl_a_v1_0/trajectory.xtc",
+      "/liuyutian/Aevum/logs/part3_matrix/atmos/20261125/part3_seed_20261125_20261123_064803/aevum_export/cln025_apo_5awl_a_v1_0/trajectory.xtc"
+    ],
+    "physical": [
+      {
+        "clock": {
+          "first_time_ns": 0.0,
+          "frames": 11,
+          "last_time_ns": 0.005,
+          "native_dt_ns": 0.0005
+        },
+        "complete_for_requested_horizons": {
+          "100": false,
+          "20": false
+        },
+        "ensemble": "NPT",
+        "files": {
+          "input.pdb": {
+            "bytes": 7355,
+            "path": "/liuyutian/Aevum/data/openmm/cln025_cuda_smoke_v2/input.pdb",
+            "sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f"
+          },
+          "times_ns.npy": {
+            "bytes": 216,
+            "path": "/liuyutian/Aevum/data/openmm/cln025_cuda_smoke_v2/times_ns.npy",
+            "sha256": "0705005181c1cee3c6d29782ff1ca1587a958e3b795c9ccf63c67ca287939639"
+          },
+          "topology.pdb": {
+            "bytes": 318779,
+            "path": "/liuyutian/Aevum/data/openmm/cln025_cuda_smoke_v2/topology.pdb",
+            "sha256": "8063d05ecd815bc590f71bee1e95aa90beb45c63c08e8ce79c67feac6fbaa207"
+          },
+          "trajectory.xtc": {
+            "bytes": 152040,
+            "path": "/liuyutian/Aevum/data/openmm/cln025_cuda_smoke_v2/trajectory.xtc",
+            "sha256": "ffd09e7d8c8d19d869c8cba1365767288ea0af03da6df1d508ae0a90518aa9ac"
+          }
+        },
+        "force_field": [
+          "amber14/protein.ff14SB.xml",
+          "amber14/tip3p.xml"
+        ],
+        "frame_zero": "after minimization and equilibration",
+        "future_available_after_history_ns": 0.0,
+        "manifest": {
+          "bytes": 1829,
+          "path": "/liuyutian/Aevum/data/openmm/cln025_cuda_smoke_v2/manifest.json",
+          "sha256": "1713fec40cc4b6eeaa8f4e48bb84fa54e3793b19cf1d38beb46d5c35f80aaae6"
+        },
+        "sequence": "YYDPETGTWY",
+        "source_input_sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f",
+        "temperature_K": 300,
+        "velocity_seed": 2029
+      },
+      {
+        "clock": {
+          "first_time_ns": 0.0,
+          "frames": 101,
+          "last_time_ns": 0.1,
+          "native_dt_ns": 0.001
+        },
+        "complete_for_requested_horizons": {
+          "100": false,
+          "20": false
+        },
+        "ensemble": "NPT",
+        "files": {
+          "input.pdb": {
+            "bytes": 7355,
+            "path": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/cln025_r01/input.pdb",
+            "sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f"
+          },
+          "times_ns.npy": {
+            "bytes": 936,
+            "path": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/cln025_r01/times_ns.npy",
+            "sha256": "725c2e716d53777207dd3a4a18ea3ec95efa26edce89892fdd75ec266dcb8056"
+          },
+          "topology.pdb": {
+            "bytes": 319265,
+            "path": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/cln025_r01/topology.pdb",
+            "sha256": "15a279321edbec90e251f4c6f56d55e60ed7f9fe01ac3e9445749c354e4fa01d"
+          },
+          "trajectory.xtc": {
+            "bytes": 1394068,
+            "path": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/cln025_r01/trajectory.xtc",
+            "sha256": "e5ff797500901927a670218bad4c78f7dd1af749e144698bf9662c9b9be688d0"
+          }
+        },
+        "force_field": [
+          "amber14/protein.ff14SB.xml",
+          "amber14/tip3p.xml"
+        ],
+        "frame_zero": "after minimization and equilibration",
+        "future_available_after_history_ns": 0.0,
+        "manifest": {
+          "bytes": 1848,
+          "path": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/cln025_r01/manifest.json",
+          "sha256": "a8fbec99218b384e41a6f12b61eb515e69f278198aa5c91c9720ca3d60b0dc9c"
+        },
+        "sequence": "YYDPETGTWY",
+        "source_input_sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f",
+        "temperature_K": 300,
+        "velocity_seed": 81261114
+      },
+      {
+        "clock": {
+          "first_time_ns": 0.0,
+          "frames": 101,
+          "last_time_ns": 0.1,
+          "native_dt_ns": 0.001
+        },
+        "complete_for_requested_horizons": {
+          "100": false,
+          "20": false
+        },
+        "ensemble": "NPT",
+        "files": {
+          "input.pdb": {
+            "bytes": 7355,
+            "path": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/cln025_r02/input.pdb",
+            "sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f"
+          },
+          "times_ns.npy": {
+            "bytes": 936,
+            "path": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/cln025_r02/times_ns.npy",
+            "sha256": "725c2e716d53777207dd3a4a18ea3ec95efa26edce89892fdd75ec266dcb8056"
+          },
+          "topology.pdb": {
+            "bytes": 321209,
+            "path": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/cln025_r02/topology.pdb",
+            "sha256": "b5377b2c8572c428532e4129eafe0dbd24c1c157a3a0f790f5da2f41053b5dc0"
+          },
+          "trajectory.xtc": {
+            "bytes": 1402152,
+            "path": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/cln025_r02/trajectory.xtc",
+            "sha256": "bfe8761c39e3d029b65c1eedec85b818acf82c64204f115990a48893a957f5b7"
+          }
+        },
+        "force_field": [
+          "amber14/protein.ff14SB.xml",
+          "amber14/tip3p.xml"
+        ],
+        "frame_zero": "after minimization and equilibration",
+        "future_available_after_history_ns": 0.0,
+        "manifest": {
+          "bytes": 1848,
+          "path": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/cln025_r02/manifest.json",
+          "sha256": "a2cb2feb64092e41d0aa4bde133d46e843459b334581dc3131f1c4b67f418eaf"
+        },
+        "sequence": "YYDPETGTWY",
+        "source_input_sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f",
+        "temperature_K": 300,
+        "velocity_seed": 81261124
+      },
+      {
+        "clock": {
+          "first_time_ns": 0.0,
+          "frames": 2001,
+          "last_time_ns": 20.0,
+          "native_dt_ns": 0.01
+        },
+        "complete_for_requested_horizons": {
+          "100": false,
+          "20": false
+        },
+        "ensemble": "NPT",
+        "files": {
+          "input.pdb": {
+            "bytes": 7355,
+            "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6501/input.pdb",
+            "sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f"
+          },
+          "times_ns.npy": {
+            "bytes": 16136,
+            "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6501/times_ns.npy",
+            "sha256": "88e8ad5df26b44cca1dff2d215dcb53aecdf810d4f8cc845f5acd4e98f3b80b5"
+          },
+          "topology.pdb": {
+            "bytes": 330362,
+            "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6501/topology.pdb",
+            "sha256": "0a2dba9a23233df5a4fd0e18fc632f378d75fd45a7a883155deceb98e1e8514f"
+          },
+          "trajectory.xtc": {
+            "bytes": 32493256,
+            "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6501/trajectory.xtc",
+            "sha256": "c0d7800988ce3173e22c6b8fe01eb1613a6f2470015f4559a3be3d9b06423fb9"
+          }
+        },
+        "force_field": [
+          "amber14/protein.ff14SB.xml",
+          "amber14/tip3p.xml"
+        ],
+        "frame_zero": "before unrestrained production",
+        "future_available_after_history_ns": 18.0,
+        "manifest": {
+          "bytes": 2869,
+          "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6501/manifest.json",
+          "sha256": "38a4ac80fca57f5a2108e9203e4fd77d1fc2a89be52aa1ab249eefabdfb88741"
+        },
+        "sequence": "YYDPETGTWY",
+        "source_input_sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f",
+        "temperature_K": 300,
+        "velocity_seed": 6504
+      },
+      {
+        "clock": {
+          "first_time_ns": 0.0,
+          "frames": 2001,
+          "last_time_ns": 20.0,
+          "native_dt_ns": 0.01
+        },
+        "complete_for_requested_horizons": {
+          "100": false,
+          "20": false
+        },
+        "ensemble": "NPT",
+        "files": {
+          "input.pdb": {
+            "bytes": 7355,
+            "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6502/input.pdb",
+            "sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f"
+          },
+          "times_ns.npy": {
+            "bytes": 16136,
+            "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6502/times_ns.npy",
+            "sha256": "88e8ad5df26b44cca1dff2d215dcb53aecdf810d4f8cc845f5acd4e98f3b80b5"
+          },
+          "topology.pdb": {
+            "bytes": 320237,
+            "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6502/topology.pdb",
+            "sha256": "02f40d599cf9889c5e25fbe6025e1491c150c2f244952f1d446e54ebe6e1bf12"
+          },
+          "trajectory.xtc": {
+            "bytes": 31466068,
+            "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6502/trajectory.xtc",
+            "sha256": "2ce5458508d2733f9aa90967eb3fe8cf3efc676770121df47b1d928b02957f3f"
+          }
+        },
+        "force_field": [
+          "amber14/protein.ff14SB.xml",
+          "amber14/tip3p.xml"
+        ],
+        "frame_zero": "before unrestrained production",
+        "future_available_after_history_ns": 18.0,
+        "manifest": {
+          "bytes": 2869,
+          "path": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6502/manifest.json",
+          "sha256": "05efa93a95b8306d04f0963a6b7005ee003963a822d9e2b97dd8b48f809fac4f"
+        },
+        "sequence": "YYDPETGTWY",
+        "source_input_sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f",
+        "temperature_K": 300,
+        "velocity_seed": 6505
+      }
+    ],
+    "selection": [
+      {
+        "assembly": {
+          "bytes": 1797,
+          "path": "/liuyutian/weiyan/set/CLN025/traj.py",
+          "sha256": "e8fb8b0c84995c6caa7ce75cf0ffde331c55ef14b00583d690d19929217321a6"
+        },
+        "distinct_source_frames": 1632,
+        "distinct_xtc_steps": 1,
+        "distinct_xtc_timestamps": 1,
+        "file": {
+          "bytes": 1163836,
+          "path": "/liuyutian/weiyan/set/CLN025/CLN025-0-protein.xtc",
+          "sha256": "da65573f9d01d9e57a76c547bce691a8d206f363d5ea017d5e9fa8d72eaa0398"
+        },
+        "first_source_frame": 1082,
+        "frames": 1632,
+        "identity": "selection from registered CLN025-0-protein",
+        "last_source_frame": 534574,
+        "mother_directories": [
+          "CLN025-0-protein"
+        ],
+        "nonconsecutive_source_steps": 301,
+        "source_index": {
+          "bytes": 157958,
+          "path": "/liuyutian/weiyan/set/CLN025/raw_path_CLN025-0-protein.txt",
+          "sha256": "ee48eb8960852561b92b0aee1dadefeea95ff3068fb056558eb2c3699e807c3e"
+        }
+      },
+      {
+        "assembly": {
+          "bytes": 1797,
+          "path": "/liuyutian/weiyan/set/CLN025/traj.py",
+          "sha256": "e8fb8b0c84995c6caa7ce75cf0ffde331c55ef14b00583d690d19929217321a6"
+        },
+        "distinct_source_frames": 5000,
+        "distinct_xtc_steps": 1,
+        "distinct_xtc_timestamps": 1,
+        "file": {
+          "bytes": 3565640,
+          "path": "/liuyutian/weiyan/set/CLN025/CLN025-0-protein_5000.xtc",
+          "sha256": "29f9cfef472676cf52da29a88e7c47401e43f4b6e6e545752656946605aa1a11"
+        },
+        "first_source_frame": 1082,
+        "frames": 5000,
+        "identity": "selection from registered CLN025-0-protein",
+        "last_source_frame": 534576,
+        "mother_directories": [
+          "CLN025-0-protein"
+        ],
+        "nonconsecutive_source_steps": 3667,
+        "source_index": {
+          "bytes": 478975,
+          "path": "/liuyutian/weiyan/set/CLN025/expand_path_5000_frames.txt",
+          "sha256": "603e12dc6fc28ef9874c5c0f07afe07021d9963797bb28b5da73c13d6ccf331a"
+        }
+      }
+    ],
+    "unclassified": []
+  },
+  "clock_aliases": [
+    "chignolin",
+    "chignolin_340K_106ms"
+  ],
+  "config_sha256": "6a55d297f8fefb604023e82139eee51f0c5978f6361730ea64d08ecdfd96e85b",
+  "distinct_openmm_input_structures": 1,
+  "elapsed_s": 3.4549447344616055,
+  "exact_sequence_mothers": [
+    "CLN025-0-protein"
+  ],
+  "feature_folders": [
+    "/liuyutian/folddata/preprocessed/preprocessed_Fastfolding/CLN025-0-protein",
+    "/liuyutian/folddata/preprocessed/preprocessed_Fastfolding_k3/CLN025-0-protein",
+    "/liuyutian/folddata/preprocessed/preprocessed_Fastfolding_medium/CLN025-0-protein",
+    "/liuyutian/folddata/preprocessed/preprocessed_Fastfolding_mini/CLN025-0-protein"
+  ],
+  "formal_T17_T18_status": "coverage_unestablished",
+  "historical_archive_mounted": false,
+  "independent_velocity_seeds": 5,
+  "indexed_other_datasets": {
+    "exact_sequence_matches": [],
+    "indexed": {
+      "ATLAS": 1389,
+      "mdCATH": 5398
+    },
+    "lookup_sequence_sha256": "f609fa0969c762f6dcfca00a744c3418b8e343e8e0ce4bc7915f65a412ac877f",
+    "source": {
+      "bytes": 1597946,
+      "path": "/liuyutian/PRISM/data/splits/global_canonical.json",
+      "sha256": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679"
+    }
+  },
+  "next_requirements": [
+    "Independent time-stamped CLN025 sources with topology, unique source identities and initial conditions.",
+    "The 2 ns history needs at least 22 ns including the 20 ns historical candidate event. A 100 ns T17 forecast requires at least 102 ns and enough transitions in disjoint training sources for horizon selection.",
+    "Freeze T18 subevent definitions, basin exits and entrances, atom mappings and the time range on training paths, then count eligible transition paths on separate mothers."
+  ],
+  "original_topologies": [
+    {
+      "directory": "1FME-0-protein",
+      "exact_match": false,
+      "sequences": [
+        "EQYTAKYKGRTFRNEKELRDFIEKFKGR"
+      ],
+      "topology": {
+        "bytes": 52078,
+        "path": "/liuyutian/folddata/FastFolding/1FME-0-protein/1FME-0-protein_ref.pdb",
+        "sha256": "5c178ec77bbe566d996287881e02e71bbceab6fade181406614bc36e82a5802e"
+      }
+    },
+    {
+      "directory": "1FME-1-protein",
+      "exact_match": false,
+      "sequences": [
+        "EQYTAKYKGRTFRNEKELRDFIEKFKGR"
+      ],
+      "topology": {
+        "bytes": 52078,
+        "path": "/liuyutian/folddata/FastFolding/1FME-1-protein/1FME-1-protein_ref.pdb",
+        "sha256": "9c6c5469aad5977a54d39b6495a53c582dc7229c60b1c9b41e051f0ba3d6c4a9"
+      }
+    },
+    {
+      "directory": "2F4K-0-protein",
+      "exact_match": false,
+      "sequences": [
+        "LSDEDFKAVFGMTRSAFANLPLWLQQHLLKEKGLFLSDEDFKAVFGMTRSAFANLPLWLQQHLLKEKGLF"
+      ],
+      "topology": {
+        "bytes": 59627,
+        "path": "/liuyutian/folddata/FastFolding/2F4K-0-protein/2F4K-0-protein_ref.pdb",
+        "sha256": "e389943f3e8dca3bd5ab4ca1a498e1dd138e2633d334d6c6504c6c3751aa8c0c"
+      }
+    },
+    {
+      "directory": "2JOF-0-protein",
+      "exact_match": false,
+      "sequences": [
+        "DAYAQWLADGGPSSGRPPPS"
+      ],
+      "topology": {
+        "bytes": 28202,
+        "path": "/liuyutian/folddata/FastFolding/2JOF-0-protein/2JOF-0-protein_ref.pdb",
+        "sha256": "efe2afcca7dc582228de3b47e73f13959d065c6745ce598910987fe5de67b5ae"
+      }
+    },
+    {
+      "directory": "2WAV-0-protein",
+      "exact_match": false,
+      "sequences": [
+        "GSQNNDALSPAIRRLLAEWNLDASAIKGTGVGGRLTREDVEKHLAKAH"
+      ],
+      "topology": {
+        "bytes": 73286,
+        "path": "/liuyutian/folddata/FastFolding/2WAV-0-protein/2WAV-0-protein_ref.pdb",
+        "sha256": "0fcfaf011afa5c03da27ddb5a380073372ba5543847b02eaaed2fbdcf1e418b4"
+      }
+    },
+    {
+      "directory": "2WAV-1-protein",
+      "exact_match": false,
+      "sequences": [
+        "GSQNNDALSPAIRRLLAEWNLDASAIKGTGVGGRLTREDVEKHLAKAH"
+      ],
+      "topology": {
+        "bytes": 73286,
+        "path": "/liuyutian/folddata/FastFolding/2WAV-1-protein/2WAV-1-protein_ref.pdb",
+        "sha256": "e53350900da1a967ec3171b8a33509ad6e7f36d83bb1d9ff190a3c2dca02359c"
+      }
+    },
+    {
+      "directory": "A3D-0-protein",
+      "exact_match": false,
+      "sequences": [
+        "MGSWAEFKQRLAAIKTRLQALGGSEAELAAFEKEIAAFESELQAYKGKGNPEVEALRKEAAAIRDELQAYRHN"
+      ],
+      "topology": {
+        "bytes": 117626,
+        "path": "/liuyutian/folddata/FastFolding/A3D-0-protein/A3D-0-protein_ref.pdb",
+        "sha256": "899470d62587f57b1793886fb128670da5046e74aa59c93435947b1470f95911"
+      }
+    },
+    {
+      "directory": "A3D-1-protein",
+      "exact_match": false,
+      "sequences": [
+        "MGSWAEFKQRLAAIKTRLQALGGSEAELAAFEKEIAAFESELQAYKGKGNPEVEALRKEAAAIRDELQAYRHN"
+      ],
+      "topology": {
+        "bytes": 117626,
+        "path": "/liuyutian/folddata/FastFolding/A3D-1-protein/A3D-1-protein_ref.pdb",
+        "sha256": "5933116ff56e530562446caf94d71413a1b9ca4b786cdcee5cdeb97cc0d2fcca"
+      }
+    },
+    {
+      "directory": "CLN025-0-protein",
+      "exact_match": true,
+      "sequences": [
+        "YYDPETGTWY"
+      ],
+      "topology": {
+        "bytes": 17274,
+        "path": "/liuyutian/folddata/FastFolding/CLN025-0-protein/CLN025-0-protein_ref.pdb",
+        "sha256": "42e8603ad55aac6b2d29ea35062aab965c82d48e8418a26240d0b6c4bb01ef61"
+      }
+    },
+    {
+      "directory": "GTT-0-protein",
+      "exact_match": false,
+      "sequences": [
+        "GSKLPPGWEKRMSRDGRVYYFNHITGTTQFERPSGGTT"
+      ],
+      "topology": {
+        "bytes": 58102,
+        "path": "/liuyutian/folddata/FastFolding/GTT-0-protein/GTT-0-protein_ref.pdb",
+        "sha256": "eb91f80c57e6c500fefa861d111b90aa520cd41674a6965ceaca3659f1ecd6c0"
+      }
+    },
+    {
+      "directory": "GTT-1-protein",
+      "exact_match": false,
+      "sequences": [
+        "GSKLPPGWEKRMSRDGRVYYFNHITGTTQFERPSGGTT"
+      ],
+      "topology": {
+        "bytes": 58102,
+        "path": "/liuyutian/folddata/FastFolding/GTT-1-protein/GTT-1-protein_ref.pdb",
+        "sha256": "3577b0c56cd7be582530b6a29c7c5f43347daf0e6498bf03164411fcc958b565"
+      }
+    },
+    {
+      "directory": "NTL9-0-protein",
+      "exact_match": false,
+      "sequences": [
+        "MKVIFLKDVKGMGKKGEIKNVADGYANNFLFKQGLAIEAMKVIFLKDVKGMGKKGEIKNVADGYANNFLFKQGLAIEA"
+      ],
+      "topology": {
+        "bytes": 64428,
+        "path": "/liuyutian/folddata/FastFolding/NTL9-0-protein/NTL9-0-protein_ref.pdb",
+        "sha256": "39abfd1076afae0048649515b93c064607e09fd3a42eb6e5065ffafe8f68a27e"
+      }
+    },
+    {
+      "directory": "NTL9-1-protein",
+      "exact_match": false,
+      "sequences": [
+        "MKVIFLKDVKGMGKKGEIKNVADGYANNFLFKQGLAIEAM"
+      ],
+      "topology": {
+        "bytes": 64428,
+        "path": "/liuyutian/folddata/FastFolding/NTL9-1-protein/NTL9-1-protein_ref.pdb",
+        "sha256": "97ecfe73f61462030e04f91145ac0bff2574a007b9f877e4b24b70d14d882673"
+      }
+    },
+    {
+      "directory": "NTL9-2-protein",
+      "exact_match": false,
+      "sequences": [
+        "MKVIFLKDVKGMGKKGEIKNVADGYANNFLFKQGLAIEAMKVIFLKDVKGMGKKGEIKNVADGYANNFLFKQGLAIEA"
+      ],
+      "topology": {
+        "bytes": 64428,
+        "path": "/liuyutian/folddata/FastFolding/NTL9-2-protein/NTL9-2-protein_ref.pdb",
+        "sha256": "9a89c03371bf69225feca939979587da858a649dc52c5f48894832d2a81f0c82"
+      }
+    },
+    {
+      "directory": "NTL9-3-protein",
+      "exact_match": false,
+      "sequences": [
+        "MKVIFLKDVKGMGKKGEIKNVADGYANNFLFKQGLAIEAMKVIFLKDVKGMGKKGEIKNVADGYANNFLFKQGLAIEA"
+      ],
+      "topology": {
+        "bytes": 64428,
+        "path": "/liuyutian/folddata/FastFolding/NTL9-3-protein/NTL9-3-protein_ref.pdb",
+        "sha256": "7be2c98e4ae914b59a8657f004c90f2925cd7f286a08a0e16227af98422e8fe5"
+      }
+    },
+    {
+      "directory": "NuG2-0-protein",
+      "exact_match": false,
+      "sequences": [
+        "DTYKLVIVLNGTTFTYTTEAVDAATAEKVFKQYANDAGVDGEWTYDAATKTFTVTEDTYKLVIVLNGTTFTYTTEAVDAATAEKVFKQYANDAGVDGEWTYDAATKTFTVTE"
+      ],
+      "topology": {
+        "bytes": 87344,
+        "path": "/liuyutian/folddata/FastFolding/NuG2-0-protein/NuG2-0-protein_ref.pdb",
+        "sha256": "88ed90b023b4243e5ca3ecbcbc491bdaedfb34880573cd957c7a258e801aa5fd"
+      }
+    },
+    {
+      "directory": "NuG2-1-protein",
+      "exact_match": false,
+      "sequences": [
+        "DTYKLVIVLNGTTFTYTTEAVDAATAEKVFKQYANDAGVDGEWTYDAATKTFTVTEDTYKLVIVLNGTTFTYTTEAVDAATAEKVFKQYANDAGVDGEWTYDAATKTFTVTE"
+      ],
+      "topology": {
+        "bytes": 87344,
+        "path": "/liuyutian/folddata/FastFolding/NuG2-1-protein/NuG2-1-protein_ref.pdb",
+        "sha256": "268cef4a3ba07beb71e203d721cfa3176ee6e7c2cb45e5789eb02b92946b7f4e"
+      }
+    },
+    {
+      "directory": "NuG2-2-protein",
+      "exact_match": false,
+      "sequences": [
+        "DTYKLVIVLNGTTFTYTTEAVDAATAEKVFKQYANDAGVDGEWTYDAATKTFTVTEDTYKLVIVLNGTTFTYTTEAVDAATAEKVFKQYANDAGVDGEWTYDAATKTFTVTE"
+      ],
+      "topology": {
+        "bytes": 87344,
+        "path": "/liuyutian/folddata/FastFolding/NuG2-2-protein/NuG2-2-protein_ref.pdb",
+        "sha256": "353288efe833a5340974f9b1efb4bb569306bd6713c7af13c64911211ed6e5cc"
+      }
+    },
+    {
+      "directory": "NuG2-3-protein",
+      "exact_match": false,
+      "sequences": [
+        "DTYKLVIVLNGTTFTYTTEAVDAATAEKVFKQYANDAGVDGEWTYDAATKTFTVTEDTYKLVIVLNGTTFTYTTEAVDAATAEKVFKQYANDAGVDGEWTYDAATKTFTVTE"
+      ],
+      "topology": {
+        "bytes": 87344,
+        "path": "/liuyutian/folddata/FastFolding/NuG2-3-protein/NuG2-3-protein_ref.pdb",
+        "sha256": "07e22837d97467bd1f6f5851783d2770f164da0c4fb52a622cadc9ebd0b078e0"
+      }
+    },
+    {
+      "directory": "PRB-0-protein",
+      "exact_match": false,
+      "sequences": [
+        "LKNAIEDAIAELKKAGITSDFYFNAINKAKTVEEVNALVNEILKAHAL"
+      ],
+      "topology": {
+        "bytes": 76067,
+        "path": "/liuyutian/folddata/FastFolding/PRB-0-protein/PRB-0-protein_ref.pdb",
+        "sha256": "a03e2b39033f909d3ae954616dbb2bcdc0a9a0f18923907b0532f5b50e46ec88"
+      }
+    },
+    {
+      "directory": "UVF-0-protein",
+      "exact_match": false,
+      "sequences": [
+        "MKQWSENVEEKLKEFVKRHQRITQEELHQYAQRLGLNEEAIRQFFEEFEQRK"
+      ],
+      "topology": {
+        "bytes": 94863,
+        "path": "/liuyutian/folddata/FastFolding/UVF-0-protein/UVF-0-protein_ref.pdb",
+        "sha256": "1fce17d3f1d804735e695d6e8a9b3ea1d42b125698b3cb52da49b209a6b5d791"
+      }
+    },
+    {
+      "directory": "UVF-1-protein",
+      "exact_match": false,
+      "sequences": [
+        "MKQWSENVEEKLKEFVKRHQRITQEELHQYAQRLGLNEEAIRQFFEEFEQRK"
+      ],
+      "topology": {
+        "bytes": 94863,
+        "path": "/liuyutian/folddata/FastFolding/UVF-1-protein/UVF-1-protein_ref.pdb",
+        "sha256": "1cfa9b57002471fddcad09defa96b5b0785c5d7ba028f6b6e18daaa74bf72b93"
+      }
+    },
+    {
+      "directory": "lambda-0-protein",
+      "exact_match": false,
+      "sequences": [
+        "PLTQEQLEAARRLKAIWEKKKNELGLSYESVADKMGMGQSAVAALFNGINALNAYNAALLAKILKVSVEEFSPSIAREIYPLTQEQLEAARRLKAIWEKKKNELGLSYESVADKMGMGQSAVAALFNGINALNAYNAALLAKILKVSVEEFSPSIAREIYWYAAA"
+      ],
+      "topology": {
+        "bytes": 129780,
+        "path": "/liuyutian/folddata/FastFolding/lambda-0-protein/lambda-0-protein_ref.pdb",
+        "sha256": "2b2ec19a6e61107c88a4315c69af5d85c8df11ed4348fe859a5397e18c39de21"
+      }
+    },
+    {
+      "directory": "lambda-1-protein",
+      "exact_match": false,
+      "sequences": [
+        "PLTQEQLEAARRLKAIWEKKKNELGLSYESVADKMGMGQSAVAALFNGINALNAYNAALLAKILKVSVEEFSPSIAREIYPLTQEQLEAARRLKAIWEKKKNELGLSYESVADKMGMGQSAVAALFNGINALNAYNAALLAKILKVSVEEFSPSIAREIYWYAAA"
+      ],
+      "topology": {
+        "bytes": 129780,
+        "path": "/liuyutian/folddata/FastFolding/lambda-1-protein/lambda-1-protein_ref.pdb",
+        "sha256": "8582eedcb3b80ee9d8d4dba2b33a23128027252210c0d04d1cdb7b4a51d6c106"
+      }
+    },
+    {
+      "directory": "lambda-2-protein",
+      "exact_match": false,
+      "sequences": [
+        "PLTQEQLEAARRLKAIWEKKKNELGLSYESVADKMGMGQSAVAALFNGINALNAYNAALLAKILKVSVEEFSPSIAREIYPLTQEQLEAARRLKAIWEKKKNELGLSYESVADKMGMGQSAVAALFNGINALNAYNAALLAKILKVSVEEFSPSIAREIYWYAAA"
+      ],
+      "topology": {
+        "bytes": 129780,
+        "path": "/liuyutian/folddata/FastFolding/lambda-2-protein/lambda-2-protein_ref.pdb",
+        "sha256": "4ce2d4930e8290ef09cf1f0344e92ec7cf07a94e2b2317a7a687eea2a1db2215"
+      }
+    },
+    {
+      "directory": "lambda-3-protein",
+      "exact_match": false,
+      "sequences": [
+        "PLTQEQLEAARRLKAIWEKKKNELGLSYESVADKMGMGQSAVAALFNGINALNAYNAALLAKILKVSVEEFSPSIAREIYPLTQEQLEAARRLKAIWEKKKNELGLSYESVADKMGMGQSAVAALFNGINALNAYNAALLAKILKVSVEEFSPSIAREIYWYAAA"
+      ],
+      "topology": {
+        "bytes": 129780,
+        "path": "/liuyutian/folddata/FastFolding/lambda-3-protein/lambda-3-protein_ref.pdb",
+        "sha256": "4445563181cfed51a9d31f307db98077cd47c26d172ac2a26db86df30266d9d7"
+      }
+    }
+  ]
+}

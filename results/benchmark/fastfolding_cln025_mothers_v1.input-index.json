@@ -1,0 +1,682 @@
+{
+  "inputs": [
+    {
+      "input_sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f",
+      "manifest": "/liuyutian/Aevum/data/openmm/cln025_cuda_smoke_v2/manifest.json",
+      "manifest_sha256": "1713fec40cc4b6eeaa8f4e48bb84fa54e3793b19cf1d38beb46d5c35f80aaae6",
+      "sequence_sha256": [
+        "f609fa0969c762f6dcfca00a744c3418b8e343e8e0ce4bc7915f65a412ac877f"
+      ]
+    },
+    {
+      "input_sha256": "4a6cae566156c6d7050f3bb2ca11dae3c559effec73527842a3c1cd48eb53717",
+      "manifest": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/adk_r01/manifest.json",
+      "manifest_sha256": "0e73162453841de512d3e5efff67f32edba03157dc8f63a5ffd19b106c4148f4",
+      "sequence_sha256": [
+        "c7fb9fc96e9e0aabc1a454ba36086dc00a2fc71387e8d5fb44a50d830b27d697"
+      ]
+    },
+    {
+      "input_sha256": "4a6cae566156c6d7050f3bb2ca11dae3c559effec73527842a3c1cd48eb53717",
+      "manifest": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/adk_r02/manifest.json",
+      "manifest_sha256": "e1ee2996205d45eeb316a4bc1fc5f334c11c2e809528c6d77e3cffedb14d440c",
+      "sequence_sha256": [
+        "c7fb9fc96e9e0aabc1a454ba36086dc00a2fc71387e8d5fb44a50d830b27d697"
+      ]
+    },
+    {
+      "input_sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f",
+      "manifest": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/cln025_r01/manifest.json",
+      "manifest_sha256": "a8fbec99218b384e41a6f12b61eb515e69f278198aa5c91c9720ca3d60b0dc9c",
+      "sequence_sha256": [
+        "f609fa0969c762f6dcfca00a744c3418b8e343e8e0ce4bc7915f65a412ac877f"
+      ]
+    },
+    {
+      "input_sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f",
+      "manifest": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/cln025_r02/manifest.json",
+      "manifest_sha256": "a2cb2feb64092e41d0aa4bde133d46e843459b334581dc3131f1c4b67f418eaf",
+      "sequence_sha256": [
+        "f609fa0969c762f6dcfca00a744c3418b8e343e8e0ce4bc7915f65a412ac877f"
+      ]
+    },
+    {
+      "input_sha256": "10806ef4ee3e499d14da8d7df0bdec02b7c7ac542bbb8d7fa6c761d6d1c329a0",
+      "manifest": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/cypa_r01/manifest.json",
+      "manifest_sha256": "f62b908970993a776645da5f84c6108bca8c776851dc88db4f981f95e136142b",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "10806ef4ee3e499d14da8d7df0bdec02b7c7ac542bbb8d7fa6c761d6d1c329a0",
+      "manifest": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/cypa_r02/manifest.json",
+      "manifest_sha256": "731ac9cea50aecc88fd440f31dbcb70f5a96e91dc234db815acb53b04f45849f",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "50268271a2c13334c4eea8c7e9b0698d4069c92b7e8479c6a5291f215ed6a251",
+      "manifest": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/ubiquitin_r01/manifest.json",
+      "manifest_sha256": "d1ea207bfa5822b043923f94797662caba9cb93b9a46e6154674fa360b2fa6d8",
+      "sequence_sha256": [
+        "233b4b0b8c4616095bc3249f9375fc345d32af7deaef07117d0383c51d6f19aa"
+      ]
+    },
+    {
+      "input_sha256": "50268271a2c13334c4eea8c7e9b0698d4069c92b7e8479c6a5291f215ed6a251",
+      "manifest": "/liuyutian/Aevum/data/openmm/part3_pilot_v1/ubiquitin_r02/manifest.json",
+      "manifest_sha256": "b9d1f0405bb6c51b13d35e93c57104ba4d114c814182bff338dfee305c3a045d",
+      "sequence_sha256": [
+        "233b4b0b8c4616095bc3249f9375fc345d32af7deaef07117d0383c51d6f19aa"
+      ]
+    },
+    {
+      "input_sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f",
+      "manifest": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6501/manifest.json",
+      "manifest_sha256": "38a4ac80fca57f5a2108e9203e4fd77d1fc2a89be52aa1ab249eefabdfb88741",
+      "sequence_sha256": [
+        "f609fa0969c762f6dcfca00a744c3418b8e343e8e0ce4bc7915f65a412ac877f"
+      ]
+    },
+    {
+      "input_sha256": "d571e2b4f9fed0bf43ba5e0255cb33482f87a1d2b7ec350018278d37664a6d1f",
+      "manifest": "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6502/manifest.json",
+      "manifest_sha256": "05efa93a95b8306d04f0963a6b7005ee003963a822d9e2b97dd8b48f809fac4f",
+      "sequence_sha256": [
+        "f609fa0969c762f6dcfca00a744c3418b8e343e8e0ce4bc7915f65a412ac877f"
+      ]
+    },
+    {
+      "input_sha256": "ab037ddb98ce284c243800cb1422e4eb6ba00a4082c234532d29e57edfd74615",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_A5ns/branch_seed3001/manifest.json",
+      "manifest_sha256": "248ecb7832140d6b87ad358f4e5c9270fd10a32ec2451a4302528e3b3a38ca64",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ab037ddb98ce284c243800cb1422e4eb6ba00a4082c234532d29e57edfd74615",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_A5ns/branch_seed3002/manifest.json",
+      "manifest_sha256": "e137d0c2d5b570d1c215478ad6c9fd0e9371e023b3df2d2205cc9ffff4611ccb",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ab037ddb98ce284c243800cb1422e4eb6ba00a4082c234532d29e57edfd74615",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_A5ns/branch_seed3003/manifest.json",
+      "manifest_sha256": "d770008b77f567dd2946fdb66890bb6c0a291a6406f8797f8923c638d158e1d0",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ab037ddb98ce284c243800cb1422e4eb6ba00a4082c234532d29e57edfd74615",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_A5ns/branch_seed3004/manifest.json",
+      "manifest_sha256": "4ae5248022540ed9e149ceb9f7d608dadca2572ba6a615dbbb374e3240d8351a",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V1/x0_07d7897216c4de371122__seed4005/manifest.json",
+      "manifest_sha256": "e536a64a3b14b2e6a9bab2a1b34757099747d4c317c9ea42acb86f623652553f",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V1/x0_07d7897216c4de371122__seed4006/manifest.json",
+      "manifest_sha256": "f74997b0c36cb4f0acc93c66d87e22d6903abf1cdae79de0d5be736ce721268b",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V1/x0_3333a8ba23ee3be1a53b__seed4007/manifest.json",
+      "manifest_sha256": "99c514d657fcfccf1cae5bfa8e74ea9a1a901e2a2220b86562b7c7a60d721dfe",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V1/x0_3333a8ba23ee3be1a53b__seed4008/manifest.json",
+      "manifest_sha256": "f5c6b184473796eb2ee75138bd7db805aaabb6da1cebe2d80656ac116d6f08fc",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V1/x0_9a6c330614acb186ca55__seed4001/manifest.json",
+      "manifest_sha256": "bfdb201e5f4eefcd716b0107e636c14e79fd685ba145f598283da4046af29955",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V1/x0_9a6c330614acb186ca55__seed4002/manifest.json",
+      "manifest_sha256": "61fa4ba36a7f09fa279ff1bbeb14a43e8f74e6f2e7bd5a0e52368fac4dc12716",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V1/x0_b8a775805742531bf256__seed4003/manifest.json",
+      "manifest_sha256": "586e9c6dc4dcddf7af298f43a70a8522a8efad89fcf1a80a3a0422f4dc2b2f50",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V1/x0_b8a775805742531bf256__seed4004/manifest.json",
+      "manifest_sha256": "a6246d9961a73204f00aafbe53053cf048e833d2cdba8be7df40c61616696c6f",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_07d7897216c4de371122__seed5001/manifest.json",
+      "manifest_sha256": "9b2ebca5fd361ed6c1810471b24a6ca1279e8f25b6dff7fe7965c2fea1ae11e9",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_07d7897216c4de371122__seed5002/manifest.json",
+      "manifest_sha256": "c5a5cb13cf34b95b4ecf8d143839a7c51b4ae99f0e176d463dc2bb056f263834",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_07d7897216c4de371122__seed5003/manifest.json",
+      "manifest_sha256": "09210f1f6ae60da46b0f9239e7379534247db13ba023babbc60f82aa4c8a4d78",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_07d7897216c4de371122__seed5004/manifest.json",
+      "manifest_sha256": "e72ba18a6e61d0f50b8f3bb497c3e76c9e5a232a48845ab7da01bd257034c784",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_07d7897216c4de371122__seed5005/manifest.json",
+      "manifest_sha256": "c8bb0c8577507d793081c8f3b547079c6185039027433ef901518adef83a1cb3",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_07d7897216c4de371122__seed5006/manifest.json",
+      "manifest_sha256": "6d058b2081daba51cb27c9beaa432a784c16a084e2924ca4d8abf3efd3ff5613",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_3333a8ba23ee3be1a53b__seed5101/manifest.json",
+      "manifest_sha256": "4d149a236cc08415d07a2d97bc1ea3904dab771dfaf90446adcb3a072a2cf157",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_3333a8ba23ee3be1a53b__seed5102/manifest.json",
+      "manifest_sha256": "6124ebe4c00789e3e6d2ef8becaaf1b4ef9ee9ea09a4bf7bbd03e609b3386916",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_3333a8ba23ee3be1a53b__seed5103/manifest.json",
+      "manifest_sha256": "16ef794483c3e0edcea26aed2a2f218379e3441dad7590d6e1d67978c0beebe0",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_3333a8ba23ee3be1a53b__seed5104/manifest.json",
+      "manifest_sha256": "2b80d3b5437cfbe1e84a1c43d945a06f6059482c747efaa5f128fe5b1918bbc6",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_3333a8ba23ee3be1a53b__seed5105/manifest.json",
+      "manifest_sha256": "669e7ed474d57da21829c2842f92283e0697978f5a4e9b892ffbcd51b8e3215f",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_3333a8ba23ee3be1a53b__seed5106/manifest.json",
+      "manifest_sha256": "49fc4603af95005f6a4b1e1898b5657c70e3383780c09945be8d9fb349e17695",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_9a6c330614acb186ca55__seed5201/manifest.json",
+      "manifest_sha256": "40b4b52ca4a4de069af37901fa8929da39f5f8fd7d276ebf1d7c04c28387374b",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_9a6c330614acb186ca55__seed5202/manifest.json",
+      "manifest_sha256": "43f500aa76e4a7f5bb1f322fe080a5ebec683f01d2500e32551e86db049e3d6a",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_9a6c330614acb186ca55__seed5203/manifest.json",
+      "manifest_sha256": "c10a90aa0a9538adc5397e93270b1e7466bd4f2888af57660b95d9d05143e054",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_9a6c330614acb186ca55__seed5204/manifest.json",
+      "manifest_sha256": "7015e85eb64fa788efe4984d76a582956aec29c8ec014ae6e5fcc9558ad8c67b",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_9a6c330614acb186ca55__seed5205/manifest.json",
+      "manifest_sha256": "7cb8386142b0e2ae25e76df58458853f25e2bda2d05c646b026f551ae4d02d92",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_9a6c330614acb186ca55__seed5206/manifest.json",
+      "manifest_sha256": "a4dbe820214c9b1cbb805dbe6f0b7840f4f84d2c18fd88d2b41a5b96f0d4b9a3",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_b8a775805742531bf256__seed5301/manifest.json",
+      "manifest_sha256": "58a773d24e8fe4061089aa5a9b7c2987fe22b80d8fcc9f528b93fc840b553a5a",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_b8a775805742531bf256__seed5302/manifest.json",
+      "manifest_sha256": "de5cd2b873e10a7689f682831c85a45c7dc970b778751d3789be66bb101328ed",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_b8a775805742531bf256__seed5303/manifest.json",
+      "manifest_sha256": "a6432e5f5e323f740dd6cbb12300ad969e37576438a124e2df77cef751d0716a",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_b8a775805742531bf256__seed5304/manifest.json",
+      "manifest_sha256": "44208ce91ec923957f802ca7b5b11fd132f60a5b235f659845f6046aa93789b7",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_b8a775805742531bf256__seed5305/manifest.json",
+      "manifest_sha256": "184efd51393127c78b3a310da3d3f3b0e4c9887d0774a699850491cfe78da55f",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_V2/x0_b8a775805742531bf256__seed5306/manifest.json",
+      "manifest_sha256": "3e012e49704c3989a6a035cb59134483b4256808d037c09c725323da0fc4b04c",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "10806ef4ee3e499d14da8d7df0bdec02b7c7ac542bbb8d7fa6c761d6d1c329a0",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_canonical_v1/manifest.json",
+      "manifest_sha256": "32f8a810b13a14c82b755f94fbf5aebc700219b4687621094189716702c072be",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_5ns_panel_ext_v1/x0_07d7897216c4de371122__seed6311/manifest.json",
+      "manifest_sha256": "a081ae166e47804f60a8a6033985ca4a0512e57492d06a6b0db4ca593a69ca36",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_5ns_panel_ext_v1/x0_07d7897216c4de371122__seed6315/manifest.json",
+      "manifest_sha256": "d2d5ea83bfb59a6a1b2de73db3f032c77dac9a5ab7c47ffa267af16d18fb8bde",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_5ns_panel_ext_v1/x0_07d7897216c4de371122__seed6319/manifest.json",
+      "manifest_sha256": "b18c017d384243c0e279335c5321873f7502b88cfca00821e6bbd4f770266719",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_5ns_panel_ext_v1/x0_3333a8ba23ee3be1a53b__seed6312/manifest.json",
+      "manifest_sha256": "bdc6304bea573a977e2ae19db9874f316a2dda07b9ec57f05f703d01117cfd57",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_5ns_panel_ext_v1/x0_3333a8ba23ee3be1a53b__seed6316/manifest.json",
+      "manifest_sha256": "333a57a3dfd70e98393b235a6db41fb5ad57e43b868b22ec165c768bcd6bd08f",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_5ns_panel_ext_v1/x0_3333a8ba23ee3be1a53b__seed6320/manifest.json",
+      "manifest_sha256": "d3598a8ca1f9347e900049730f85a75309c3bf4876c49bdb0550f77ccba87230",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_5ns_panel_ext_v1/x0_9a6c330614acb186ca55__seed6313/manifest.json",
+      "manifest_sha256": "0ad1438e24f25e1fa56d5719aef3c4ddefaed22ca54d652008e417d350e0c460",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_5ns_panel_ext_v1/x0_9a6c330614acb186ca55__seed6317/manifest.json",
+      "manifest_sha256": "338c8411c9d3fb2a87835281ea1ffc9d883ac632484ac55387d3afe1ad88a847",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_5ns_panel_ext_v1/x0_9a6c330614acb186ca55__seed6321/manifest.json",
+      "manifest_sha256": "04746f62f544e8ca37701980ba6a7e2b63e3b448b87da90d7a645175adcc98be",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_5ns_panel_ext_v1/x0_b8a775805742531bf256__seed6314/manifest.json",
+      "manifest_sha256": "b336d3cb969ccf700121ea18d00e63890372fd614fd6a5088ca765f3bbe53d22",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_5ns_panel_ext_v1/x0_b8a775805742531bf256__seed6318/manifest.json",
+      "manifest_sha256": "f7fa36585d048afd547cf76b6675139f6ffd00795a9a829c49d03048bc96f051",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_5ns_panel_ext_v1/x0_b8a775805742531bf256__seed6322/manifest.json",
+      "manifest_sha256": "2ad7274268b07390ffec705d761f4cbb9ef1a42cb256fbea0bd7cfa9b08b6210",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_5ns_panel_v1/x0_07d7897216c4de371122__seed6301/manifest.json",
+      "manifest_sha256": "8dfd79cf94ecfe181d7f6b6d15d6cee2dada394a0cbb315099069583dd60c1e7",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_5ns_panel_v1/x0_3333a8ba23ee3be1a53b__seed6302/manifest.json",
+      "manifest_sha256": "a8c6d747336b346195a80193ac3593129108a061a194389f4a118595e29e54b0",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_5ns_panel_v1/x0_9a6c330614acb186ca55__seed6303/manifest.json",
+      "manifest_sha256": "822213bcf92a7fe9355d9d618a93618a2295ca1f6e72756aad7728905f5792a4",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "a2391893a006d38ad3ec47459eb859795f152127543878dac93294d201c5f96f",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_5ns_panel_v1/x0_b8a775805742531bf256__seed6304/manifest.json",
+      "manifest_sha256": "e4127f351e7dd0e859a8b431a8ce32472b513f01fc6ef6a225f6a96fd78ffdd7",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "efa75e99f3acfecbcb73c9859955a71484f3d6ff7a0c568c349f8d1d4d811901",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_fixed_protonation_pilot_v1/x0_9a6c330614acb186ca55__seed6221/manifest.json",
+      "manifest_sha256": "b02ee5bc1c9caf84181004f87837131cda6dc424f873a9bf076572a4de8f2d23",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "10806ef4ee3e499d14da8d7df0bdec02b7c7ac542bbb8d7fa6c761d6d1c329a0",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_matched_native_grid_pilot_v1/x0_3ade428257bbc9db8d17__seed6210/manifest.json",
+      "manifest_sha256": "4a52dbd074b7e6d26131ae9e4f7a8843d3114bc9bb459d07c5dd79ab5464ec76",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "dcac1ff84dfe1d26417ceda2fe97800166729fe4fad2ec4a4a5668d2502fceb7",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_matched_start_pilot_v1/x0_07d7897216c4de371122__seed6203/manifest.json",
+      "manifest_sha256": "031e27f97846affb8d7f65da94778efe35f28ad368c017f1e3c1072c6d9251b9",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ff0398f4ae838dbd186a62f0966eaf236ffcea14b08e7e36e553888654565201",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_matched_start_pilot_v1/x0_3333a8ba23ee3be1a53b__seed6202/manifest.json",
+      "manifest_sha256": "4388eb2b00d9e6685c62ad3a3f22a5d0e4da5c59c59412a34edeca33b1a99ea1",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "10806ef4ee3e499d14da8d7df0bdec02b7c7ac542bbb8d7fa6c761d6d1c329a0",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_pilot_v1/branch_seed2026/manifest.json",
+      "manifest_sha256": "1c96d505fe46c070fd66d12188c11af78ff3daedaafab61ede6dff7d01a7231d",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "10806ef4ee3e499d14da8d7df0bdec02b7c7ac542bbb8d7fa6c761d6d1c329a0",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_pilot_v1/branch_seed2027/manifest.json",
+      "manifest_sha256": "a63fa12d42220f17f902cad184519d23b7e2e5ddee602324aed1186222010e44",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ab037ddb98ce284c243800cb1422e4eb6ba00a4082c234532d29e57edfd74615",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_pilot_v2/branch_seed2026/manifest.json",
+      "manifest_sha256": "dd5204a39576461506ae20f725f4d08382c9a556081bb454684dafe6d976cfda",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ab037ddb98ce284c243800cb1422e4eb6ba00a4082c234532d29e57edfd74615",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_pilot_v2/branch_seed2027/manifest.json",
+      "manifest_sha256": "9d4911e97b7134f4e1feeb6cc7e6eea6120b31b8c85a84499b68d6aa97d3daab",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ab037ddb98ce284c243800cb1422e4eb6ba00a4082c234532d29e57edfd74615",
+      "manifest": "/liuyutian/Aevum/data/reference/cypa_probe_k100/manifest.json",
+      "manifest_sha256": "06225bcae5444ce253d7457008b9e00f83b488afb00f34c1575d92ba40f8576f",
+      "sequence_sha256": [
+        "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4"
+      ]
+    },
+    {
+      "input_sha256": "ac1341c099150ea0da793c5fee057b8964dd312f62b13586788379559a0d64ff",
+      "manifest": "/liuyutian/Aevum/data/reference/fkbp12_parent_sources_v1/x0_8b2408f8faaddb6d803c__seed6611/manifest.json",
+      "manifest_sha256": "56db5f34570488e8a063ce96c8c90a58aa97e30173baa5d19a45a2e0da64c42d",
+      "sequence_sha256": [
+        "de9f93373c7a22b99699ccaa54e0525a0a5f2bfcc7f774f55377740fa14b3a3a"
+      ]
+    },
+    {
+      "input_sha256": "ac1341c099150ea0da793c5fee057b8964dd312f62b13586788379559a0d64ff",
+      "manifest": "/liuyutian/Aevum/data/reference/fkbp12_parent_sources_v1/x0_8b2408f8faaddb6d803c__seed6612/manifest.json",
+      "manifest_sha256": "1d50c4bc2b089c2556c63aff83d5076542b5c32477c87144e98732629e89bf11",
+      "sequence_sha256": [
+        "de9f93373c7a22b99699ccaa54e0525a0a5f2bfcc7f774f55377740fa14b3a3a"
+      ]
+    },
+    {
+      "input_sha256": "ac1341c099150ea0da793c5fee057b8964dd312f62b13586788379559a0d64ff",
+      "manifest": "/liuyutian/Aevum/data/reference/fkbp12_retained_water_probe_v1/x0_8b2408f8faaddb6d803c__seed6601/manifest.json",
+      "manifest_sha256": "cba82810e37e8bc9055fd53b6a31b61e43960b917d1d834fb1842cef6f13b3b4",
+      "sequence_sha256": [
+        "de9f93373c7a22b99699ccaa54e0525a0a5f2bfcc7f774f55377740fa14b3a3a"
+      ]
+    },
+    {
+      "input_sha256": "ac1341c099150ea0da793c5fee057b8964dd312f62b13586788379559a0d64ff",
+      "manifest": "/liuyutian/Aevum/data/reference/fkbp12_retained_water_probe_v1/x0_8b2408f8faaddb6d803c__seed6602/manifest.json",
+      "manifest_sha256": "8758eeef36ebd1c1c134b58670a1ba4b71287e93b1dab9e903d3a5262b8f4731",
+      "sequence_sha256": [
+        "de9f93373c7a22b99699ccaa54e0525a0a5f2bfcc7f774f55377740fa14b3a3a"
+      ]
+    },
+    {
+      "input_sha256": "8ba95c1373806a7776bb5c4f0122264034834921367cf61fdb6577e6d4f7f43e",
+      "manifest": "/liuyutian/Aevum/data/reference/ptp1e_pdz2_matched_candidate_v1/x0_53b8245effc161e80820__seed6701/manifest.json",
+      "manifest_sha256": "b8869886888345301d1d6fda854fc490b6c13428b5d44b4b8d16df67c0e89090",
+      "sequence_sha256": [
+        "0615ddfe5502c444ac909a4bf586e3481e6de28ec1e67df13feab1ab2fbd2888"
+      ]
+    },
+    {
+      "input_sha256": "8ba95c1373806a7776bb5c4f0122264034834921367cf61fdb6577e6d4f7f43e",
+      "manifest": "/liuyutian/Aevum/data/reference/ptp1e_pdz2_matched_candidate_v1/x0_53b8245effc161e80820__seed6702/manifest.json",
+      "manifest_sha256": "1f712a20c7798b203e9cf22148347e172e531df7d0884154aff565f9ab683659",
+      "sequence_sha256": [
+        "0615ddfe5502c444ac909a4bf586e3481e6de28ec1e67df13feab1ab2fbd2888"
+      ]
+    },
+    {
+      "input_sha256": "419df2280970bd0768ccd662917bc7133e2d8373e611f7c3a5d52ebab16e761a",
+      "manifest": "/liuyutian/Aevum/data/reference/ubq_nmr_selection_matched_dev_v1/x0_aff2296dd269cb5bd7a0__seed6821/manifest.json",
+      "manifest_sha256": "a2d4f9292c89b39d63c31d1bdc9c19ace47abfa71976267f3d5f9a71b023f3bd",
+      "sequence_sha256": [
+        "233b4b0b8c4616095bc3249f9375fc345d32af7deaef07117d0383c51d6f19aa"
+      ]
+    },
+    {
+      "input_sha256": "419df2280970bd0768ccd662917bc7133e2d8373e611f7c3a5d52ebab16e761a",
+      "manifest": "/liuyutian/Aevum/data/reference/ubq_nmr_selection_matched_dev_v1/x0_aff2296dd269cb5bd7a0__seed6822/manifest.json",
+      "manifest_sha256": "8e406a95af98952ce28fbc9a6ddcacfab8e0e73d69761fb9f998e9a4c35f1b37",
+      "sequence_sha256": [
+        "233b4b0b8c4616095bc3249f9375fc345d32af7deaef07117d0383c51d6f19aa"
+      ]
+    },
+    {
+      "input_sha256": "50268271a2c13334c4eea8c7e9b0698d4069c92b7e8479c6a5291f215ed6a251",
+      "manifest": "/liuyutian/Aevum/data/reference/ubq_type_ii_matched_md_pilot_v1/x0_f9af6fe77a05998c6d2b__seed6402/manifest.json",
+      "manifest_sha256": "07b887e9008fb37efdfbbb2fdf4d28b4572d604e9e37f49b251f0033c6dbbafb",
+      "sequence_sha256": [
+        "233b4b0b8c4616095bc3249f9375fc345d32af7deaef07117d0383c51d6f19aa"
+      ]
+    }
+  ],
+  "matches": [
+    "/liuyutian/Aevum/data/openmm/cln025_cuda_smoke_v2/manifest.json",
+    "/liuyutian/Aevum/data/openmm/part3_pilot_v1/cln025_r01/manifest.json",
+    "/liuyutian/Aevum/data/openmm/part3_pilot_v1/cln025_r02/manifest.json",
+    "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6501/manifest.json",
+    "/liuyutian/Aevum/data/reference/cln025_matched_development_pilot_v1/x0_8b1691418721b5d0ac02__seed6502/manifest.json"
+  ],
+  "parent": {
+    "bytes": 30403,
+    "path": "results/benchmark/fastfolding_cln025_mothers_v1.summary.json",
+    "sha256": "52a0307fa794da9adbdc71de3115f23a502b6be55b703e0cd8aa6d9943cbd73a"
+  },
+  "roots": [
+    "/liuyutian/Aevum/data/reference",
+    "/liuyutian/Aevum/data/openmm"
+  ],
+  "source": {
+    "bytes": 12540,
+    "path": "/liuyutian/PRISM/scripts/v2_audit_fastfolding_mothers.py",
+    "sha256": "59bcb679e9ef82c1626105ba13c588f05e2aafcf3dc03252e7c55770b15e565e"
+  },
+  "target": "YYDPETGTWY"
+}
