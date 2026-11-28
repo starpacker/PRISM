@@ -178,6 +178,28 @@ def proposal_bank(task,reference,observed,selected=()):
     return tuple(pool.values())
 
 
+def bounded_proposals(bank,initial_bank,per_operator):
+    """Keep the original task template and a graph or newly induced support per operator."""
+    if per_operator!=2:
+        raise ValueError("this bounded policy was registered with two programs per operator")
+    initial={c.node for c in initial_bank}
+    generated={"local_bend","regional_span","regional_contact"}
+    output=[]
+    for op in ("distance","angle","soft_contact"):
+        same=[c for c in bank if c.node.op==op]
+        if not same:
+            continue
+        fixed=same[0]
+        novel=next((c for c in same if c.node!=fixed.node and
+                    (c.node not in initial if initial else c.name in generated)),None)
+        if novel is None:
+            novel=next((c for c in same if c.node!=fixed.node),None)
+        output.append(fixed)
+        if novel is not None:
+            output.append(novel)
+    return tuple(output)
+
+
 def candidate_signature(candidate):
     shape=[]
     for child in candidate.node.args:
@@ -254,14 +276,18 @@ class ProgressiveProjector:
     models: dict
     support: dict
     thresholds: tuple
+    proposal_limit: int | None = None
 
     @classmethod
     def from_state(cls,state):
-        if state.get("schema")!=1 or len(state["thresholds"])!=2:
+        if state.get("schema") not in (1,2) or len(state["thresholds"])!=2:
             raise ValueError("unknown progressive policy state")
         models={int(k):GainRanker(np.asarray(v["mean"]),np.asarray(v["scale"]),np.asarray(v["coef"]),float(v["intercept"]))
                 for k,v in state["models"].items()}
-        return cls(models,dict(state["support"]),tuple(map(float,state["thresholds"])))
+        limit=state.get("proposal_limit") if state["schema"]==2 else None
+        if state["schema"]==2 and limit!=2:
+            raise ValueError("unrecognized bounded graph policy")
+        return cls(models,dict(state["support"]),tuple(map(float,state["thresholds"])),limit)
 
     def project(self,task,reference,observed,*,state_budget,max_adds=2):
         _validate(task,reference,observed)
@@ -271,6 +297,7 @@ class ProgressiveProjector:
         trace=[]
         bound=project_query(task,reference)
         target=None
+        initial_bank=()
         stop_reason="configured_limit"
         for stage in range(max_adds):
             budget_width=(2 if task.observable.op=="torsion" else 1)+len(selected)+1
@@ -281,6 +308,11 @@ class ProgressiveProjector:
                 stop_reason="no_trained_stage"
                 break
             bank=proposal_bank(task,reference,observed,selected)
+            if self.proposal_limit is not None:
+                complete=bank
+                bank=bounded_proposals(bank,initial_bank,self.proposal_limit)
+                if stage==0:
+                    initial_bank=complete
             scored=[]
             available=[c for c in bank if support_key(task,selected,c) in self.support]
             if not available:

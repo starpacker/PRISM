@@ -68,3 +68,16 @@ def test_fitted_numeric_policy_adds_only_supported_physical_programs_and_is_id_i
     alias=parse_task(dict(task.raw,id="arbitrary_destination"))
     assert ProgressiveProjector.from_state(state).project(alias,ref,w,state_budget=4).auxiliaries==out.auxiliaries
     assert ProgressiveProjector.from_state(state).project(task,ref,w,state_budget=4,max_adds=0).retained_frames==(4,)
+
+
+def test_registered_graph_limit_covers_task_and_newly_induced_programs():
+    from prism.v2.progressive_projector import bounded_proposals
+    task,ref,w=fixture()
+    bank=proposal_bank(task,ref,w)
+    initial=bounded_proposals(bank,(),2)
+    c=next(a for a in initial if a.node.op=="angle")
+    following=proposal_bank(task,ref,w,(c,))
+    bounded=bounded_proposals(following,bank,2)
+    assert all(sum(a.node.op==op for a in initial)<=2 for op in ("angle","distance","soft_contact"))
+    assert any(a.node not in {v.node for v in bank} for a in bounded)
+    assert len({a.node for a in bounded})==len(bounded)
