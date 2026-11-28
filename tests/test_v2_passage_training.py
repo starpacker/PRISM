@@ -51,3 +51,34 @@ def test_memory_probe_reads_the_exact_two_scalar_generator_state():
     np.testing.assert_array_equal(features["hgb_velocity2"], [[3.0, -2.0], [0.0, -2.0]])
     np.testing.assert_allclose(features["hgb_ema_rms3"][:, -1], [np.sqrt(10), 2.0])
     np.testing.assert_array_equal(features["direct_hgb"], history[:, :, 0])
+
+
+def test_passage_transfer_matches_the_raw_target_correction_and_keeps_auxiliary_equations():
+    from prism.v2.dynamics import TokenDynamics
+    from prism.v2.passage_training import transfer_scalar_refinement
+    from prism.v2.streaming_memory import StreamingMemory
+
+    def scalar(coef, noise):
+        return StreamingMemory(TokenDynamics(2, np.array([1.]), np.array([2.]),
+                                             np.asarray(coef)[:, None], np.array([[noise]])), 5, 0.9)
+
+    base = scalar([0.2, 0.6, -0.01], .2)
+    refined = scalar([0.15, 0.65, .05], .15)
+    transition = TokenDynamics(2, np.array([-.3, .4]), np.array([4., 3.]),
+                               np.array([[.25, .1], [.02, .2], [.48, .15], [.01, .31], [.04, .05]]),
+                               np.array([[.4, 0.], [.1, .5]]))
+    augmented = StreamingMemory(transition, 5, 0.9)
+
+    result = transfer_scalar_refinement(base, refined, augmented)
+
+    raw = np.array([-.1, .23])
+    z_base = (raw - base.transition.mean[0]) / base.transition.scale[0]
+    z_aug = (raw - transition.mean[0]) / transition.scale[0]
+    target_delta = (refined.transition.coef - base.transition.coef)[:, 0]
+    aug_delta = (result.transition.coef - transition.coef)[[0, 2, 4], 0]
+    np.testing.assert_allclose(transition.scale[0] * (np.r_[z_aug, 1] @ aug_delta),
+                               base.transition.scale[0] * (np.r_[z_base, 1] @ target_delta))
+    np.testing.assert_array_equal(result.transition.coef[:, 1], transition.coef[:, 1])
+    np.testing.assert_array_equal(result.transition.coef[[1, 3], 0], transition.coef[[1, 3], 0])
+    np.testing.assert_allclose(result.transition.noise[0], transition.noise[0] * .75)
+    np.testing.assert_array_equal(result.transition.noise[1], transition.noise[1])

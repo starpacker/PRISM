@@ -153,3 +153,29 @@ def refine_passage_model(base, observed, future, confirmations, directions, *, l
                          event_multiplier=float(multiplier), lead_weights=lead_weights.tolist(),
                          spectral_radius=radius, accepted=improved, converged=bool(result.success),
                          iterations=int(result.nit), message=str(result.message))
+
+
+def transfer_scalar_refinement(base, refined, augmented):
+    """Transfer a raw target correction to coordinate zero of a coupled recurrence."""
+    validate_scalar_base(base)
+    validate_scalar_base(refined)
+    old, new, coupled = base.transition, refined.transition, augmented.transition
+    if (base.decay != refined.decay or base.decay != augmented.decay
+            or base.observed_frames != refined.observed_frames or base.observed_frames != augmented.observed_frames
+            or not np.array_equal(old.mean, new.mean) or not np.array_equal(old.scale, new.scale)):
+        raise ValueError("scalar refinement must keep the same observation, decay and coordinate system")
+    d = coupled.mean.size
+    if (coupled.history != 2 or coupled.coef.shape != (2 * d + 1, d) or coupled.noise.shape != (d, d)
+            or d < 2 or not all(np.isfinite(a).all() for a in (coupled.mean, coupled.scale, coupled.coef, coupled.noise))
+            or np.any(coupled.scale <= 0)):
+        raise ValueError("expected a finite coupled streaming model with a target and auxiliary coordinate")
+    delta = (new.coef - old.coef)[:, 0]
+    coef, noise = coupled.coef.copy(), coupled.noise.copy()
+    coef[[0, d], 0] += delta[:2]
+    coef[-1, 0] += (old.scale[0] * delta[2] + delta[:2].sum() * (coupled.mean[0] - old.mean[0])) / coupled.scale[0]
+    noise[0] *= abs(new.noise[0, 0] / old.noise[0, 0])
+    update = np.concatenate((np.eye(d) * augmented.decay, np.eye(d) * (1 - augmented.decay)), axis=1)
+    drift = np.concatenate((update, coef[:-1].T))
+    if np.max(np.abs(np.linalg.eigvals(drift))) >= 1:
+        raise ValueError("transferring the scalar refinement makes the coupled drift unstable")
+    return replace(augmented, transition=replace(coupled, coef=coef, noise=noise))
