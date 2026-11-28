@@ -7,7 +7,7 @@
 | ConfRover | ByteDance-Seed/ConfRover `30af5c3bfaee8497f8dfdf7f1c16097e843a0246`，Apache-2.0，本地 Aevum Python 3.10 环境。权重 SHA-256 `4ba22c4a83c21fc139b689cfb63ff48bbf451346ff3995d658cf158907f4c4c6`。 | PRISM 已从复用的本地作者 forward 示例生成两帧，原生示例 1.2 ns 间隔，1,079 重原子，GPU 约 143.5 s。ATLAS 匹配输入未运行。 |
 | SPIB | tiwarylab/State-Predictive-Information-Bottleneck。相邻项目的 `baselines/spib.py` 实现 VAMP-2 加熵正则。 | 已离线安装核验后的 SPIB 1.1.0。M1 原生拟合和原生 lag 状态 rollout 完成。ATLAS 四系统中，一个原生 fit 和 latent rollout 成功，三个状态塌缩。本地重实现和 Task-SPIB 适配已在 4 系统独立 rollout。官方代码复现、原生 state/MSM kinetics 与训练 lag 网格仍缺证据。 |
 | VAMP / tICA / PCA | PRISM 本地线性实现。 | M1 已用独立训练轨迹拟合投影。M2 已在 4 个 ATLAS 系统运行 latent rollout。v2 在 ATLAS T02/T04 的 8,156 个同窗加入单辅助标量对照，与 Projector 匹配观测前缀、自由推进时距和动态状态宽度。见 [线性同窗对照](ATLAS_LINEAR_CONTEXT_BASELINES_V1.md)。 |
-| VAMP-CG | ClementiGroup/cg-mapping 论文与代码入口见计划。 | M2 同合法候选池的 VAMP-2 适配已实际运行。作者小体系复现 BLOCKED，归档未提供可确认的下载内容长度。 |
+| VAMP-CG | ClementiGroup/cg-mapping 论文与代码入口见计划。 | M2 同合法候选池的 VAMP-2 适配已实际运行。已在固定作者版本复现四珠系统的两类最佳映射和 2ERL 原算例。蛋白开发轨另有同一物理候选池上的经验 VAMP-2 适配，详见下文。 |
 | ASCG | pak-group/ascg_m01。 | 作者示例 BLOCKED，已检查的目录中无可识别源码。可复用 mdCATH 的已核对力标签。 |
 | AA reference、固定 CG、persistence | 原始 ATLAS、PRISM 固定映射与冻结读出。 | E0 已在 8 个蛋白实测。AA–AA 参考误差基线已对 12 个系统测量。 |
 
@@ -16,3 +16,9 @@ MDGen 稳定运行的本地 checkpoint 对应的源码版本发布了 1,266 个�
 28 个筛查后的初态从 7ead_A 与 6jpt_A 的已登记原轨迹只读提取，每个起点仅读取当前帧。按上游 Atom14 定义绑定 1,057 和 916 个重原子，使用其 Å 单位及 float16 存储。编码后的逐坐标最大误差约为 0.00155 nm。原子数组、起始帧和来源哈希均已归档，配对生成用各起点相对的 0.4 ns 网格。[初态配置](../results/benchmark/mdgen_atlas_multitask_anchors_v1.config.json) · [编码核验](../results/benchmark/mdgen_atlas_multitask_anchors_v1.summary.json)
 
 MDGen 作者默认片段在扭转、局部重原子距离和 Rg 的两样本分数为 0.18423、0.07050 nm 和 0.02059 nm。在相同单帧条件下，持久性的对应分数为 0.19791、0.05076 nm 和 0.01579 nm。另从额外的未见开发系统中冻结共同起点，以独立分母扩展该比较。[主对照及短片段敏感性](ATLAS_NATIVE_MDGEN_COMPARISON_V2.md) · [新队列冻结](../results/benchmark/atlas_external_expansion_v1/summary.json)
+
+## 表示基线与可部署的专用对照
+
+作者 VAMP-CG 运行了四珠与 2ERL 两个原算例。2ERL 用作者矩阵穷举 9,139 个分区，最佳边界 1、18、27，VAMP 得分与作者保存值相差 2.45 × 10⁻¹⁵ 以内。13 珠非线性算例还需要独立的大型轨迹。ATLAS 的适配使用 R1 轨迹上的经验 VAMP-2，按同一开放候选库、冻结多步推进器和观察协议评估。在 40 个未见开发簇上，经验 VAMP-2 相对任务效用选择的分差在主链扭转、接触、回转半径上依次为 +0.00893、+0.03594、−0.00107。前两项逐项区间大于零，第三项跨零。两种策略的映射不同时没有可同时匹配逐变量 H 向量的窗，三个数字描述端到端策略表现。[作者算例](../results/benchmark/vamp_author_v1/summary.json) · [独立核验](../results/benchmark/vamp_author_v1/audit.json) · [ATLAS 同窗适配](../results/benchmark/atlas_native_kinetic_projector_v1/summary.json)
+
+ATLAS 强对照已打包为具名 PDB 原子与 TaskSpec 可调用的接口，含目标 21 帧与紧凑历史 VAR、滚动波动、专项记忆、直接 HGB 等。源自 30 个训练簇的统计和权重均在包内。用公共接口对原四个任务 5,847 个开发窗重放，21,389 项原窗口均分及 25,974 项逐种子分数最大差 4.45 × 10⁻¹⁶ 以内；1,111,823 个可比概率值逐个一致。新补的 T03 三帧 VAR 另有首次计分。新位点验证共 140 次等价写法和固定噪声的路径核验。在 40 个未见开发簇的共同起点上，强滚动生成对照的 T04 Brier 为 0.18019，按物理类型设噪声的 T11 为 0.03688。长历史、紧凑状态与直接事件预测的资源合同均在包中单列。[部署接口](../prism/v2/strong_baselines.py) · [权重与成本](../results/benchmark/atlas_strong_baselines_v1/manifest.json) · [原窗口复算](../results/benchmark/atlas_strong_baselines_v1/verification/summary.json) · [新位点重放](../results/benchmark/atlas_strong_baselines_v1/verification/new_development_pdb.json)

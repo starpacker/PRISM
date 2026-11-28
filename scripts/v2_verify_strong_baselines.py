@@ -141,7 +141,7 @@ def archival():
     targets=multi.unpack(OLD/"targets.json.gz")["rows"]
     combined={tuple(r["identity"]):r for r in multi.unpack(OLD/"combined.json.gz")["rows"]}
     joint={identity(r):r for r in multi.unpack(pkg.BASE/"atlas_multitask_foldwise_t11_v1.raw.json.gz")["rows"]}
-    sh={identity(r):r for r in multi.unpack(pkg.BASE/"atlas_shared_noise_v1/raw.json.gz")["rows"]}
+    sh={identity(r):r for r in multi.unpack(pkg.BASE/"atlas_shared_noise_v1/raw.json.gz")}
     small={identity(r):r for r in multi.unpack(pkg.SMALL.parent/"raw.json.gz")["rows"]}
     r_c={tuple(r["key"]):r for r in multi.unpack(pkg.CTX/"forecast.json.gz")["rows"]}
     side={identity(r):r for r in multi.unpack(pkg.SIDE/"forecast.json.gz")["rows"] if r["initial_basin"] is not None}
@@ -283,7 +283,13 @@ if __name__=="__main__":
     p.add_argument("stage",choices=("freeze","forecast","score","new"))
     a=p.parse_args()
     try:
-        if a.stage!="freeze" and any(one.digest(Path(k))!=v for k,v in one.read(DEST/"config.json")["sources"].items()):
+        inputs = DEST/"config.json"
+        if a.stage != "freeze" and (DEST/"score.config.json").is_file():
+            inputs = DEST/"score.config.json"
+        sources = {} if a.stage == "freeze" else one.read(inputs)["sources"]
+        if a.stage in ("forecast", "new"):
+            sources.pop(str(DEST/"forecast.json.gz"), None)
+        if any(one.digest(Path(k))!=v for k,v in sources.items()):
             raise ValueError("a frozen baseline verification source changed")
         {"freeze":freeze,"forecast":forecast,"score":evaluate,"new":new_pdb}[a.stage]()
     except Exception:
