@@ -63,3 +63,12 @@ def test_conditional_probe_detects_an_omitted_predictive_coordinate():
                         [0, 1])
     assert gain[0] > 1.
     assert abs(gain[1]) < .05
+
+
+def test_registered_task_factory_accepts_numpy_topology_counts(tmp_path):
+    from scripts.v2_train_region_proposer import protocols, task_list
+
+    registered = task_list(tmp_path, {"queries": []}, np.int64(60), protocols())
+    family, task = next(registered)
+    assert family == "T01"
+    assert task.raw["observable"]["a"]["select"]["residues"] == [11]

@@ -95,6 +95,7 @@ def protocols():
 
 def task_list(root, case, n_residues, specs):
     distance_protocol, global_protocol = specs
+    n_residues = int(n_residues)
     for i in range(2):
         yield "T01", task_for(distance_protocol, i, n_residues, 300)
     for query in case["queries"]:
