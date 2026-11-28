@@ -1,0 +1,66 @@
+{
+  "ablations": {
+    "frozen_first": "Repeat each draw's first generated physical angle, preserve residuals.",
+    "shuffled_leads": "After normal decoding, permute each lead independently over draw labels, holding first lead fixed. Preserve all empirical angular marginals; change temporal dependence.",
+    "static_reference": "Replace source angles by the fixed PDB source reference, preserve residuals."
+  },
+  "arms": [
+    "original",
+    "static_reference",
+    "frozen_first",
+    "shuffled_leads"
+  ],
+  "commit": "482f3b69c762f2338c27e5ec7c2b543d5c0ad871",
+  "criteria": {
+    "bootstrap_draws": 5000,
+    "bootstrap_seed": 20261128,
+    "core_change_abs_error_ceiling": 0.015,
+    "material_brier": 0.01,
+    "rank_reversal_max": 0.1
+  },
+  "decision": "Keep original ranking thresholds and all native windows. Intervention rankings are mechanism diagnostics only. Equal-cluster paired intervals per track; report actual readout & replay costs.",
+  "draws": 32,
+  "engines": [
+    "shared",
+    "ar_var",
+    "dwell"
+  ],
+  "history_frames": {
+    "ar_var": 3,
+    "dwell": 21,
+    "shared": 3
+  },
+  "horizon": 50,
+  "oracle": "After sealing free forecasts, project the same wrong support on the actual development trajectory. Repeat that single native path over residual draws for a conditional readout diagnostic. Score it separately from rollout; compare original versus static-only point circular loss and CDF Brier. No native future enters an engine or fit.",
+  "protocol": "Original 2,961 development windows. Replay physical paths for three archived engines; require exact original-decode hashes and CDFs. No retraining. Retain all original task contracts.",
+  "reference_sha256": "4c7effbe8037ec298e2dfc5c71f250b78b43e94de32f7b4218a476ce519902ad",
+  "retained_bytes": 24,
+  "seeds": [
+    20261128,
+    20261129,
+    20261130
+  ],
+  "sources": {
+    "prism/v2/atlas.py": "1ec210a493f7d62fd8a8ce3e7752f7d06b55fcf22054d7b7bf7f8b2a8a9fa1cb",
+    "prism/v2/proposed_t03_rollout.py": "274f4b143eefbe000349b5f7d2587c2d01ce1afaea5c3620b7fe245672ae41f1",
+    "prism/v3/t03_critics.py": "dd826a7e272f2138d53e8e1dbf8623b12cb85cd58bdd6229a72d0b09cc05aee5",
+    "results/benchmark/atlas_proposed_t03_rollout_v1/dynamics.json": "45fd128f7f3a171391d7453363c5631fcebadc99927fa3d71427f7b42635fed5",
+    "results/benchmark/atlas_proposed_t03_rollout_v1/fit.json": "f4213f92d94130cf8b876ad1bd5d097ac50c44d58a7d027cdcb4861392296a1d",
+    "results/benchmark/atlas_t03_rotamer_v1/config.json": "d19def0b017c9719ddeabf902998a96dedd34af69b01490b5cb7b64e70522947",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/config.json": "2688b5dfed9e944b1a28efd964fb7198c300abce850ed0d9a53909370229a488",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/forecasts.json.gz": "8409a89f321639fb55c651c6d946c07ea212038eb950f92681246952100fe4b3",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/model.joblib": "56915968f718a97a0ff133851f30483c18077587eb686c483c1958e2a75f5b0d",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/prefixes.json.gz": "e67dbe775f303d11670ab01f66af0f2e271f53e0093648c2a783d9bdf0c04332",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/scores.json.gz": "3f4f2a9e7e28864066fb6df827a0b0e95d6ef6c9ee105c10e82095c86e8b9774",
+    "results/benchmark/atlas_v3_t03_critics_v1/config.json": "e1c3de56eff4f10ed4d6bb50f5b40117abf54de21407fae3c299193d7109ce4c",
+    "results/benchmark/atlas_v3_t03_critics_v1/fit.json": "b11e1b097963b56a79ddf9b0f7e5401263b2f917011ddc6ae702fb9e570a24a5",
+    "results/benchmark/atlas_v3_t03_critics_v1/forecasts.json.gz": "a780a550f5824cced478d56484f7249e884d0c90c825abd434f9cb261ea8a6a6",
+    "scripts/v3_audit_t03_readout.py": "cce486a16035dd0cdde0223ed4c4e84833c3ffe6373f13abcc746f2f1bc43f6d"
+  },
+  "stride_ns": 0.1,
+  "tracks": {
+    "validation_protein": 51,
+    "validation_replica": 30,
+    "validation_replica_3": 30
+  }
+}
