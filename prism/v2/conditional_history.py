@@ -175,5 +175,6 @@ class ConditionalHistoryPolicy:
                     task,reference,observed,aux,options[choice],state_budget=state_budget)
         audit=dict(action="ALLOCATE_HISTORY",mode=mode,chosen=choice,comparison=fixed,
                    threshold=self.threshold,supported=detailed in self.supported,
-                   options={n:list(h) for n,h in options.items()},predicted_gain=gains,persistent_scalars=result.state_scalars)
+                   options={n:list(h) for n,h in options.items()},predicted_gain=gains,encoded_history_scalars=result.state_scalars,
+                   persistent_scalars=sum(result.retained_frames))
         return replace(result,trace=(audit,))

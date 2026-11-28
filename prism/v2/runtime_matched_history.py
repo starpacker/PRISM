@@ -34,4 +34,4 @@ class RuntimeMatchedHistoryPolicy(ConditionalHistoryPolicy):
         slots=sum(result.retained_frames)
         return replace(result,trace=(dict(action="ALLOCATE_HISTORY",chosen=action,comparison=fixed,mode=mode,
             options={k:list(v) for k,v in opts.items()},predicted_gain=gains,threshold=self.threshold,
-            physical_runtime_scalars=slots,physical_runtime_bytes=8*slots,encoded_history_scalars=result.state_scalars),))
+            persistent_scalars=slots,physical_runtime_scalars=slots,physical_runtime_bytes=8*slots,encoded_history_scalars=result.state_scalars),))
