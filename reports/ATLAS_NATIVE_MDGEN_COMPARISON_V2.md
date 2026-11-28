@@ -15,3 +15,17 @@
 MDGen 的 ATLAS 发布 checkpoint 在本地以单张 A800 运行。56 条默认长度轨迹各生成 99.6 ns 后截取前 4.8 ns，生成调用合计 806.86 s，峰值约 9.44 GB。56 条独立的短片段仅生成 4.8 ns，合计 109.78 s。两组耗时差包括不同的生成物理时长。单帧 PRISM 的 30 个 R1 系统拟合约 3.89 s，84 个任务窗的候选投影及采样准备约 0.49 s，静态辅助的纯推进约 0.013 s（一次同时产生两条 12 步路径）。PRISM 为每个物理问题生成低维坐标，MDGen 一次生成全部重原子并供三项任务读出。预训练成本、本地拟合成本和指标各自记录。[MDGen 默认生成清单](../results/benchmark/mdgen_native_atlas_250f_full_v1/summary.json) · [短片段清单](../results/benchmark/mdgen_native_atlas_v1/summary.json) · [PRISM 成本](../results/benchmark/atlas_native_comparison_v2/summary.json)
 
 新物理扭转角在原 141 条轨迹上已与 MDTraj 对照。在本补充协议，84 个任务窗从独立的原生轨迹及保存的初态重新评分，两个评估实现对 1,008 个参考提前量、2,016 个共同生成读出和 336 个共同统计量逐值一致。默认长度加独立实现的单个扭转读出最大差为 5.63 × 10⁻⁶ rad。更正前的旧分数及撤回原因单列保留。[独立匹配审计](../results/benchmark/mdgen_native_atlas_250f_full_v1/length_readout/main_parity.json) · [原代码结果撤回](../results/benchmark/atlas_native_comparison_v1/withdrawal.json)
+
+## 额外未见蛋白的前瞻复验
+
+根据序列簇、PDB 来源和历史开发/确认记录预先纳入十个新 ATLAS 开发系统，再沿用既有三任务资格与指派规则。三例有共同起点，分别是 6oz1_A 的 14 个、6ro6_A 的 14 个、7jfl_C 的 9 个。全部 37 个初态均保存了 Atom14，PRISM 对 111 个任务窗的预测先行归档，使用初次比较的冻结模型及切分。[前瞻注册](../results/benchmark/atlas_external_expansion_v1/config.json) · [完整分母](../results/benchmark/atlas_external_expansion_v1/summary.json) · [逐初态预测](../results/benchmark/atlas_external_expansion_v1/forecast.json)
+
+未改原生 MDGen 在两个新蛋白的 23 个起点完成 46 条默认长轨，生成用时共 300.62 s。对 643 残基的 6oz1_A，第一次真实调用在小矩阵批量特征分解处失败，其余 27 条同形状调用记为未运行。该算法在本机 GPU 上处理 65,535 个矩阵成功，65,536 个出现相同错误。尚未得到该蛋白的原生模型分数。下表分母为两种方法均实际完成的 69 个任务窗。所有 111 个窗的 PRISM 分数及未匹配项另行归档。[原生运行及失败](../results/benchmark/mdgen_native_atlas_external_v1/summary.json) · [数值边界核验](../results/benchmark/mdgen_native_atlas_external_v1/native_linalg_shape_audit.json)
+
+| 两个新蛋白等权 | 持久性 | 单帧 PRISM 纯目标 | 固定辅助 / 静态 Projector | MDGen 默认 250 帧 |
+|---|---:|---:|---:|---:|
+| 主链扭转 | 0.26234 | 0.33364 | 0.36434 | **0.20490** |
+| 局部重原子质心距离，nm | 0.07047 | 0.09954 | 0.11833 | **0.06223** |
+| 全链重原子回转半径，nm | **0.01518** | 0.02118 | 0.02335 | 0.01643 |
+
+外部模型的扭转优势在这两个新蛋白的簇均值上继续出现。局部距离的 MDGen 与持久性顺序随队列改变。首轮和扩展分别报告，以保留前瞻数据的独立性及大蛋白的失败分母。[逐蛋白分数](../results/benchmark/atlas_external_expansion_v1/paired/summary.json) · [独立重放](../results/benchmark/atlas_external_expansion_v1/paired/replay.json)
