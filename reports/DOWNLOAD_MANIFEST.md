@@ -10,6 +10,9 @@
 | 2026-11-25 | PyPI SPIB metadata | 8,956（HTTP HEAD） | 8,956 | 核对作者、版本、依赖和 wheel 大小 |
 | 2026-11-25 | PyPI `spib-1.1.0-py2.py3-none-any.whl` | 12,112（PyPI metadata） | 12,112 | 作者发布版基线。SHA-256 `23c2d65b040e5f8890b36fc9696c7f972292cd1ca050f2c3927d4c4df2f1e0b9` |
 
-累计下载内容 21,068 字节，约 0.021 MB。估计含 HTTP/TLS 开销低于 0.1 MB。wheel 保存在本地 `runs/offline_assets/`，安装使用 `--no-index --no-deps --target`。无权重或数据下载。
+截至 2026-11-25 累计下载内容 21,068 字节，约 0.021 MB。估计含 HTTP/TLS 开销低于 0.1 MB。wheel 保存在本地 `runs/offline_assets/`，安装使用 `--no-index --no-deps --target`。无权重或数据下载。
 
 对 VAMP-CG 作者代码归档发起一次 HEAD。响应未提供明确内容长度。未执行 GET，归档下载内容为 0 字节。
+
+
+2026-11-28 使用 GitHub 树对象元数据、响应头与记录 API 逐文件确认大小，取得固定提交的作者代码、实例矩阵、图及来源元数据等 19 项，合计 2,925,561 字节。每项内容大小与下载前核实值相符，累计项目下载量为 **2,946,629 字节**。作者 Fig. 4 的非线性体系轨迹登记为 1,207,339,460 字节，保留在外部资源清单。小体系复现使用本地离线副本。[逐文件预检、实际字节和哈希](../results/benchmark/vamp_author_v1/downloads.jsonl) · [核验](../results/benchmark/vamp_author_v1/audit.json)

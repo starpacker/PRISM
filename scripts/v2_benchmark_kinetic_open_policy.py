@@ -120,13 +120,103 @@ def setup():
     open_eval.POLICIES={"kinetic":"policy"}
 
 
+def replay(workers):
+    setup()
+    open_eval.KERNELS={"multi":open_eval.KERNELS["multi"]}
+    open_eval.replay(workers)
+
+
+def score(workers):
+    from scripts import v2_benchmark_atlas_controls as controls
+    from scripts import v2_benchmark_atlas_context as evtrial
+    from prism.v2.labels import label_future
+    from prism.v2.deployment import generate_forecasts
+    from prism.v2.relational_dynamics import load_model
+    cfg,q,_=ev.inputs()
+    old=ev.rows_file(open_eval.DEST/"scored.json.gz")["rows"]
+    setup()
+    states,registry=open_eval.selected()
+    seal=ev.json_file(DEST/"seal_multi.json")
+    if seal["archive_sha256"]!=ev.digest(DEST/"forecasts_multi.json.gz") or not (DEST/"replay.json").exists():
+        raise ValueError("new kinetic prediction and independent pre-reference replay must be sealed")
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        truth={i:(x,y,e) for block in pool.map(ev.reference_case,ev.case_jobs()) for i,x,y,e in block}
+    native={controls._window_key(r):r for r in ev.rows_file(ev.PRIOR/"targets.json.gz")["rows"]}
+    blocks=ev.rows_file(DEST/"forecasts_multi.json.gz")["chunks"]
+    results={}
+    for b in blocks:
+        paths=None
+        if b["scratch_sha256"]:
+            f=CACHE/"multi"/"forecast"/f"{b['chunk']}.npz"
+            if ev.digest(f)!=b["scratch_sha256"]:raise ValueError("kinetic T02 payload changed")
+            with np.load(f,allow_pickle=False) as file:paths={v:file[v] for v in file.files}
+        for j,(i,sig) in enumerate(b["ids"]):
+            _,y,e=truth[i]; family=q["rows"][i]["family"]
+            results[i,sig]={k:ev.as_metrics(paths[k][j] if paths is not None else v["forecast"],family,y,e)
+                 for k,v in b["forecasts"][f"{i}:{sig}"].items()}
+    rows=[]
+    for i,r in enumerate(q["rows"]):
+        _,y,e=truth[i];k=controls._window_key(r)
+        if k in native and (e!=native[k]["event_lead"] or not np.array_equal(y,native[k]["future"])):
+            raise ValueError("native future or evt differs from original")
+        reg=registry[i]
+        seeded={a:results[i,b["signature"]] for a,b in reg.items()}
+        scores={a:float(np.mean(list(v.values()))) for a,v in seeded.items()}
+        if scores['target_only']!=old[i]['scores']['multi/target_only']:raise ValueError("same-window fixed control changed")
+        scores['task_utility']=old[i]['scores']['multi/learned_own']
+        for name in ('fixed_VAR_H','target_history_var','var21','four_multi'):
+            if name in old[i]['scores']:scores[name]=old[i]['scores'][name]
+        physical={a:{f:b[f] for f in ('signature','retained','encoded','persistent','kinds')} for a,b in reg.items()}
+        physical["task_utility"]=old[i]["states"]["learned_own"]
+        rows.append(dict(**{k:r[k] for k in ('system','track','cluster','replica','origin','query','family')},event_lead=e,
+                 index=i,seeded=seeded,scores=scores,states=physical))
+    groups=defaultdict(list)
+    for r in rows:groups[r["track"]+"/"+r["family"]].append(r)
+    table={}
+    for key,g in sorted(groups.items()):
+        c={}
+        for control in (set(g[0]["scores"])-{"kinetic_own"}):
+            c[control]=dict(all=ev.compare_group(g,"kinetic_own",control))
+            if control not in g[0]["states"]:continue
+            for label,keys in (("equal_H",("retained",)),("equal_physical",("persistent",)),("equal_encoded",("encoded",)),
+                               ("equal_cost_different",("encoded","persistent","retained"))):
+                def eligible(r,fields=keys,diff=label=="equal_cost_different"):
+                    x,z=r["states"]["kinetic_own"],r["states"][control]
+                    return all(x[v]==z[v] for v in fields) and (not diff or x["signature"]!=z["signature"])
+                c[control][label]=ev.compare_group(g,"kinetic_own",control,eligible)
+        table[key]=dict(n=len(g),clusters=len({r["cluster"] for r in g}),comparisons=c,
+            actions=dict(Counter(len(r["states"]["kinetic_own"]["retained"])-1 for r in g)))
+    independent=0.;checks=0
+    for p in ev.json_file(DEST/"replay.json")["probes"]:
+        i=p["i"];r=q["rows"][i];f=r["family"]; x,y,_=truth[i]
+        state=states[i,registry[i]["kinetic_own"]["signature"]]
+        label=label_future(state.task,np.r_[x,y],20)
+        for seed in ev.TRAIN_SEEDS:
+            model=load_model(open_eval.KERNELS["multi"]/f"seed_{seed}.json")
+            for si,ss in enumerate(cfg["sample_seeds"][f]):
+                z=ev.innovations([r],f,ss,cfg["draws"][f],len(state.kinds))
+                paths=generate_forecasts(model,[state],innovations=z)[...,0]
+                true=float(evtrial.score_ensembles(state.task,f,paths[:,None],[label])[0,0])
+                independent=max(independent,abs(true-rows[i]["seeded"]["kinetic_own"][f"{seed}_{si}"]))
+                checks+=1
+    if independent>1e-12:raise ValueError("independent archived score mismatch")
+    ev.packed_write(DEST/"scored.json.gz",dict(rows=rows))
+    ev._write(DEST/"summary.json",dict(roles=table,scored_sha256=ev.digest(DEST/"scored.json.gz"),
+          native_independent_scores=checks,max_score_delta=independent,failures=[],
+          total_paths=sum(len(b["ids"])*9*b["draws"] for b in blocks),
+          selection_wall_s=ev.rows_file(DEST/"selection.json.gz")["elapsed_s"],
+          synchronized_generation_worker_s=sum(sum(b["seconds"].values()) for b in blocks)))
+
+
 if __name__=="__main__":
     ap=ArgumentParser()
-    ap.add_argument("stage",choices=["freeze","train","prepare","forecast"])
+    ap.add_argument("stage",choices=["freeze","train","prepare","forecast","replay","score"])
     ap.add_argument("--workers",type=int,default=8)
     args=ap.parse_args()
     if args.stage=="freeze":freeze()
     elif args.stage=="train":train(args.workers)
+    elif args.stage=="replay":replay(args.workers)
+    elif args.stage=="score":score(args.workers)
     else:
         setup()
         if args.stage=="prepare":open_eval.prepare(args.workers)

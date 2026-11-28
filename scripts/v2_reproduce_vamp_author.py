@@ -93,7 +93,13 @@ def digitize():
             bands=np.split(idx,np.flatnonzero(np.diff(idx)>1)+1)
             band=max(bands,key=lambda b:b[-1])
             if bottom-band[-1]>9:raise ValueError("digitized blue band did not reach axis")
-            vals.append(float((bottom-band[0])/(bottom-top)))
+            # The data coordinate is centered on the gray horizontal stroke. The solid blue interior starts several pixels lower.
+            col=rgb[:, :3]
+            neutral=(col.min(axis=1)>65)&(col.min(axis=1)<240)&(col.max(axis=1)<250)
+            upper=int(band[0])
+            while upper>0 and neutral[upper-1]:upper-=1
+            stroke_center=(upper+band[0]-1)/2 if upper<band[0] else float(band[0])
+            vals.append(float((bottom-stroke_center)/(bottom-top)))
         panels.append(vals)
     return panels
 
@@ -117,7 +123,6 @@ def independent(matrix,maps,tau):
 
 
 def author_compute():
-    import itertools
     import sys
     import numpy as np
     from scripts.v2_benchmark_task_coverage import _write
@@ -176,8 +181,58 @@ def author_compute():
           top3_timescales_author_steps=modes),elapsed_s=perf_counter()-t,seed="analytical deterministic",failures=[]))
 
 
+def metadata():
+    get_known("https://zenodo.org/api/records/7576157","zenodo_7576157.json")
+    get_known("https://github.com/ClementiGroup/cg-mapping/commits/main.atom","commits.atom")
+
+
+def audit():
+    from ast import literal_eval
+    import sys
+    import warnings
+    import xml.etree.ElementTree as et
+    import numpy as np
+    from scripts.v2_benchmark_task_coverage import _write
+    sys.path.insert(0,str((ASSETS/"methods").resolve()))
+    from AnalyticalMappingEntropyClass import AME
+    from VAMPClass import VAMP
+    pinned="561dac53ef99f0b0395f7039af51e52b4dc53281"
+    if et.parse(ASSETS/"commits.atom").find("{*}entry/{*}id").text.split("/")[-1]!=pinned:raise ValueError("could not verify pinned commit")
+    results=json.loads((DEST/"summary.json").read_text())
+    matrix=np.load(ASSETS/"examples/2erl-10A-kirchoff-matrix.npy",allow_pickle=False)
+    example=json.loads((ASSETS/"examples/protein-2erl.ipynb").read_text())
+    expected=literal_eval("".join(example["cells"][5]["outputs"][0]["data"]["text/plain"]))
+    t=perf_counter()
+    smap=AME(matrix,n_beads=4,mapping="average")
+    # NumPy 2 removed the spelling used in the historical auxiliary entropy class.
+    legacy_product=not hasattr(np,"product")
+    if legacy_product:np.product=np.prod
+    try:
+        smap.compute_ame()
+    finally:
+        if legacy_product:del np.product
+    vamp=VAMP(matrix,n_beads=4,mapping="average")
+    vamp.compute_vamp(100)
+    actual=[smap.return_optimal_ame_score(),smap.return_optimal_vp_score(),vamp.return_optimal_vamp_score()]
+    # The entropy may have reflection-degenerate optima; this exact saved-matrix example also fixes the index.
+    delta=[float(abs(v[1]-ref[1])) for v,ref in zip(actual,expected,strict=True)]
+    if [v[0] for v in actual]!=[v[0] for v in expected] or max(delta)>1e-10:raise ValueError("upstream notebook auxiliary outputs did not agree")
+    zr=json.loads((ASSETS/"zenodo_7576157.json").read_text())
+    budget=[json.loads(line) for line in (DEST/"downloads.jsonl").read_text().splitlines()]
+    if any(r["actual"]!=r["verified_before"] for r in budget):raise ValueError("unverified download extent")
+    numerics=np.load(DEST/"2erl_scores.npz",allow_pickle=False)
+    _write(DEST/"audit.json",dict(author_commit=pinned,source_files=len(budget),new_bytes=sum(r["actual"] for r in budget),
+         total_project_bytes=BEFORE+sum(r["actual"] for r in budget),sha256_ledger=sha256((DEST/"downloads.jsonl").read_bytes()).hexdigest(),
+         published_N4_notebook_saved=expected,audit_N4_author_classes=[[int(i),float(s)] for i,s in actual],
+         max_abs_N4_saved_difference=max(delta),independent_all_partition_max_abs_delta=float(np.max(abs(numerics["author"]-numerics["independent"]))),
+         numpy_version=np.__version__,numpy_product_alias_for_AME_only=legacy_product,elapsed_s=perf_counter()-t,
+         published_figure4_files=[dict(name=f["key"],bytes=f["size"],checksum=f["checksum"],url=f["links"]["self"]) for f in zr["files"]],
+         figure4_trajectory_downloaded=False,source="Zenodo record 7576157",
+         scope="Official analytical core evaluated directly. Four-bead stored illustrative notebook imports an obsolete utility and displays legacy tuple keys; current pinned VAMP returns an integer mapping index. Match physical atom groups. Independent 2ERL stored notebook outputs and all VAMP scores additionally verified."))
+
+
 if __name__=="__main__":
     ap=ArgumentParser()
-    ap.add_argument("stage",choices=["acquire","freeze","compute"])
+    ap.add_argument("stage",choices=["acquire","freeze","compute","metadata","audit"])
     args=ap.parse_args()
-    {"acquire":acquire,"freeze":freeze,"compute":author_compute}[args.stage]()
+    {"acquire":acquire,"freeze":freeze,"compute":author_compute,"metadata":metadata,"audit":audit}[args.stage]()
