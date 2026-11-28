@@ -1,0 +1,16 @@
+{
+  "benchmark": "Identical 962 common origins at T02/T04/T11 plus 28 extra protein-regions. Use fixed final multistep kernel, three training and three sampling seeds, equal W/caps and all frozen metrics. Compare R1 kinetic policy against deployed R1 task-utility policy, fixed target and same-H historical VAR. Triplet comparisons and exact realized H/actual storage fractions. Native prefixes only until all predicted paths sealed.",
+  "candidates": "Identical bounded graph-derived first/second auxiliary candidates and program supports as the closed R1 open projective benchmark. Forecast history and W caps identical. Score spatial slow modes without delay embedding. No downstream event or prediction loss enters the kinetic fit.",
+  "objective": "Empirical rank-one VAMP-2 on the current physical mapping. Circular targets use sin/cos, linear coordinates retain physical values. Standardize dimensions on the fit segment, ridge relative to covariance (1e-6). Learn canonical directions on one contiguous half of an R1 trajectory, score the squared correlation on the independently held other half, then reverse. Separately construct lagged pairs within each real 100-ps trace and half, fixed lag=5 steps (0.5ns).",
+  "original_method": "Published native harmonic model trace score is reproduced independently in vamp_author_v1. This experiment is an empirical VAMP-2 PRISM adaptation, including a transferable R1 regression critic for unseen proteins; the author Gaussian model and its trace objective are separate.",
+  "parents": {
+    "/liuyutian/PRISM/scripts/v2_benchmark_kinetic_open_policy.py": "113759ce34e4d4af2c5294c5e205f2587170245707b7f351d44fa72f66a4389c",
+    "prism/v2/progressive_projector.py": "58d96d8152b75b8fc173c0647db72e3b6874788a6955c352767d2c158feb3157",
+    "results/benchmark/atlas_open_relational_projector_v2/config.json": "6914267c9b91156b4f99cb10470a437f197dc965b12fdf1ea1b4a6afc779f68f",
+    "results/benchmark/atlas_open_relational_projector_v2/fit.json": "ca28ea07849b320d8605e42a19dffd742f9ebaba92dd5b3466b4531291a5c13d",
+    "results/benchmark/deployed_prism_atlas_v1/queries.json.gz": "aae2831c286333c59a3fea0dcbddb5ae55804b235cb9f18dec27aafe12f2ac11",
+    "results/benchmark/deployed_prism_atlas_v2/config.json": "3a996deb22ecb4dea624ea571d22c7d2a8fe700ba6f37d783a79cbb51f70cafa"
+  },
+  "schema": "R1-empirical-kinetic-open-projector-v1",
+  "transfer": "Use physical features on the observed prefix for the same grouped-fold gain critic; zero task direction, horizon, dwell and threshold-dependent margins. A declared physical target is still supplied. Learn thresholds by five R1 cluster held-out kinetic scores. No fit on development."
+}
