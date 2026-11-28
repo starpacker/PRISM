@@ -1,0 +1,12 @@
+{
+  "commit": "59b830d077dbfa1eb35a448a7a00b0eaa93efbc6",
+  "parent_config_sha256": "5c82e9073d801590cc818d4cc099ebc4cb896dab98f9f1ffe51c90927053a362",
+  "physical_input": "No geometries are opened during forecasting. Use only the three angles already sealed for each learned direct mapping. Current angle, previous basin and capped residence counter are the three carried scalars in the native angular implementation.",
+  "rule": "Post-development diagnostic. Use the same learned direct physical mappings, three retained chi1 angles and 120 canonical R1 training proteins. Replace one-step Gaussian dynamics with the registered operator-specific circular duration kernel. Same Brier, timing, eligibility and seeds.",
+  "sources": {
+    "/liuyutian/PRISM/scripts/v2_benchmark_atlas_rotamer.py": "75b3de12555426e638199920fe0ab2ae3277bed440478069f287b979c9271e8b",
+    "/liuyutian/PRISM/scripts/v2_t03_matched_angular.py": "69405bec9bd67fa43f6a5bee987ba1add596cf2b86e17be1fba1cdad567004a6",
+    "results/benchmark/atlas_proposed_t03_rollout_v1/fit.json": "f4213f92d94130cf8b876ad1bd5d097ac50c44d58a7d027cdcb4861392296a1d",
+    "results/benchmark/atlas_proposed_t03_rollout_v1/forecasts.json.gz": "57f86fe62c74eecc602d56fbe3a305b396d3e804228b23ea3fa835ab56dbd8d3"
+  }
+}
