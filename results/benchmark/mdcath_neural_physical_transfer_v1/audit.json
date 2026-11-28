@@ -1,0 +1,58 @@
+{
+  "admitted_only": {
+    "T01": 108,
+    "T11": 564,
+    "T11_events": 58
+  },
+  "auditor_sha256": "734a6e4fa256fd6a14303f05cc009ba103b9b48028b9609119730e22403895f3",
+  "elapsed_s": 25.77075758203864,
+  "failures": [],
+  "historical_control_score_replays": 12948,
+  "historical_fit_window_counts": {
+    "T01/0/legacy_var1": 2000,
+    "T01/0/legacy_var16": 1880,
+    "T01/0/legacy_var2": 1992,
+    "T01/0/legacy_var4": 1976,
+    "T01/0/legacy_var8": 1944,
+    "T01/1/legacy_var1": 2000,
+    "T01/1/legacy_var16": 1880,
+    "T01/1/legacy_var2": 1992,
+    "T01/1/legacy_var4": 1976,
+    "T01/1/legacy_var8": 1944,
+    "T11/0/legacy_var1": 72500,
+    "T11/0/legacy_var2": 72210,
+    "T11/0/legacy_var4": 71630,
+    "T11/0/legacy_var8": 70470,
+    "T11/0/memory_lag1": 67860,
+    "T11/0/memory_lag2": 67860,
+    "T11/0/memory_lag_long": 67860,
+    "T11/0/memory_stream_16ns": 67860,
+    "T11/0/memory_stream_2ns": 67860,
+    "T11/0/memory_stream_8ns": 67860
+  },
+  "independent_shapes": "Rg via mass-weighted first and second moment shifted by the first atom; T01 direct C-alpha norm",
+  "max_abs": {
+    "future": 1.9984014443252818e-14,
+    "historical_proper_score": 1.1102230246251565e-16,
+    "prefix": 2.6645352591003757e-14
+  },
+  "sealed_static_registry_overlap": {
+    "T01_train": {
+      "pdb_accessions": [],
+      "sequence_digests": []
+    },
+    "T01_validation": {
+      "pdb_accessions": [],
+      "sequence_digests": []
+    },
+    "T11_train": {
+      "pdb_accessions": [],
+      "sequence_digests": []
+    },
+    "T11_validation": {
+      "pdb_accessions": [],
+      "sequence_digests": []
+    }
+  },
+  "summary_sha256": "bfdf9492d8486d8bfb5e6a13fc25311ce09809b8cd6c015b2c1c880706ff989f"
+}
