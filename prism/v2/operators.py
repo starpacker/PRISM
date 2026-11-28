@@ -63,7 +63,7 @@ class Selector:
 
     chains: tuple[str, ...] = ()
     residues: tuple[int, ...] = ()          # PDB-style resSeq, not positional
-    positions: tuple[int, ...] = ()         # zero-based residue positions
+    positions: tuple[int, ...] = ()         # zero-based topology positions within the chain filter
     names: tuple[str, ...] = ()             # atom names, e.g. ("CA",)
     elements: tuple[str, ...] = ()
     first: bool = False                     # first matching residue only
@@ -86,17 +86,16 @@ class Selector:
             else:
                 res = np.zeros(structure.n_atoms, dtype=bool)
             if self.positions:
-                present = np.unique(structure.residue_index, return_index=True)[1]
-                # positional selection uses residue *positions*, resolved per chain
-                order = np.unique(
-                    [(c, r) for c, r in zip(structure.chain_id, structure.residue_index)],
-                    axis=0,
-                )
-                wanted = {tuple(order[p]) for p in self.positions if 0 <= p < len(order)}
-                pos = np.zeros(structure.n_atoms, dtype=bool)
-                for c, r in wanted:
-                    pos |= (structure.chain_id == c) & (structure.residue_index == r)
-                res |= pos
+                if structure.residue_index.dtype.kind not in "iu":
+                    raise ValueError("positions require integer topology residue indices")
+                # Resolve the first occurrence of each residue after filtering
+                # chains. Atom filters apply after positions have been resolved.
+                order = tuple(dict.fromkeys(zip(structure.chain_id[mask],
+                                                structure.residue_index[mask], strict=True)))
+                for position in self.positions:
+                    if 0 <= position < len(order):
+                        chain, residue = order[position]
+                        res |= (structure.chain_id == chain) & (structure.residue_index == residue)
             mask &= res
         if self.names:
             mask &= np.isin(structure.atom_name, self.names)
