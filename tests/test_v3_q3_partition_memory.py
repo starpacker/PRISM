@@ -27,3 +27,17 @@ def test_partition_rollout_has_causal_replay_and_additive_integer_support():
     short_total, short_sub, _ = rollout(model, q, group, 27, 8, noise[:, :, :8])
     np.testing.assert_array_equal(short_total, total[:, :, :8])
     np.testing.assert_array_equal(short_sub, sub[:, :, :8])
+
+
+def test_forgetting_subgroup_history_keeps_its_current_coordinate():
+    model = dict(width=3, dt=.1, half=[.3, .7], center=[0.]*5, scale=[1.]*5, offset=[0., 0.],
+                 coef=[[0., 0.], [0., 0.], [1., 0.], [0., 0.], [0., 0.]],
+                 conditional_noise=[[[[0., 0.], [0., 0.]]]], level_edges=[], trend_edges=[])
+    target = np.full((2, 3), 5)
+    subgroup = np.array([[0, 0, 1], [3, 3, 1]])
+    no_noise = np.zeros((2, 1, 1, 2))
+    with_memory, _, _ = rollout(model, target, subgroup, 10, 3, no_noise)
+    without, group, _ = rollout(model, target, subgroup, 10, 3, no_noise, forget_group=True)
+    assert with_memory[0, 0, 0] < with_memory[1, 0, 0]
+    np.testing.assert_array_equal(without[:, 0, 0], [5, 5])
+    np.testing.assert_array_equal(group[:, 0, 0], [1, 1])
