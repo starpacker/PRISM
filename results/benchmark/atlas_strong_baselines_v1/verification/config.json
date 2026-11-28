@@ -1,0 +1,46 @@
+{
+  "checks": "verify every bound real PDB and independent alias; generate from registered observed target only using original caller-supplied normal streams; seal forecasts before opening parent future scoring records. Compare original per-seed raw scores/CDFs/hashes where available, per-window method means otherwise. Novel T03 VAR3 independently refit and score without prior score claim.",
+  "commit": "c763c4f3d68cc4771bd62de013d73a631c658a03",
+  "original": {
+    "T02": [
+      20261128,
+      20261129,
+      20261130
+    ],
+    "T03": [
+      20261128,
+      20261129,
+      20261130
+    ],
+    "T04": [
+      20261128,
+      20261129,
+      20261130
+    ],
+    "T11": [
+      20261127,
+      20261128,
+      20261129
+    ]
+  },
+  "source_audit": "the separate native extra_unseen_region canonical-development source is outside training. Use only the registered 21-frame prefixes, physical TaskSpec and PDB at deployment.",
+  "sources": {
+    "/liuyutian/PRISM/scripts/v2_verify_strong_baselines.py": "09ae96a6bb67e9bc1b7d1c49f94cf9720b7a47f1fd452642c087f5b5ee2c0d73",
+    "prism/v2/benchmark_scores.py": "ab802a0cdf2ec25fc00443481f7141bd4f733345e8455de3e0588e71f20d62c2",
+    "prism/v2/deployment.py": "f4e9eddc919b808abc70ac0f2db0e10e6c1a98416674b93d46777a8b49668140",
+    "prism/v2/strong_baselines.py": "d78bea89a4995bdd7505997117c8f1467f2d7011f2c4f8d7f26a25b59d489017",
+    "results/benchmark/atlas_joint_retention_v1/raw.json.gz": "e3e42b087499192fca4ed532d9c38e70ecdfdbaffbf9bea124a4b77e8c1457a6",
+    "results/benchmark/atlas_multitask_foldwise_t11_v1.raw.json.gz": "744e0c07a98b4a6cf4c2a543d70e4d380a0d762283f4e6cd2364e16a8b42546c",
+    "results/benchmark/atlas_neural_memory_eval_v1/combined.json.gz": "0b176dcfcfde422d880d9fb3c83938b3dfc504967706c5c6020204fb8dcb13df",
+    "results/benchmark/atlas_neural_memory_eval_v1/prefixes.json.gz": "497600829071043a555e47ac307162e81a46bf4e39ef8d2f82eb5c5f65b033ca",
+    "results/benchmark/atlas_neural_memory_eval_v1/targets.json.gz": "9ffc72977f3f1db259a9545d7edaae0e034e101f3375feddf4a2c0d54797592b",
+    "results/benchmark/atlas_shared_noise_v1/raw.json.gz": "7c966d531d4f6937534701a23a5fac0d456fb838f82107ed6a35c6167f4d7f6e",
+    "results/benchmark/atlas_strong_baselines_v1/manifest.json": "de1aeecf9ab43c5fb87477f2f0547dfd221b06775c1890ff6a818164849fce73",
+    "results/benchmark/atlas_strong_baselines_v1/models.joblib": "a95320101147c14e83deaa37ecfdc941a7f5f2a2bccbde344ae8e57ae0a392cb",
+    "results/benchmark/atlas_t03_context_v1/forecast.json.gz": "dc5ab608f1467c759b3a24d228c4cfb91c114bddcf0964c9039e52291ae9ecb7",
+    "results/benchmark/atlas_t03_rotamer_v1/forecast.json.gz": "3f9e7d4dfbef54d74935df4871dab86690e8a78b1187fd94f91de56eff977a4f",
+    "results/benchmark/atlas_t04_contact_memory_probe_v1.raw.json.gz": "7b230b75d54db43cb093e5ae424b2949d9b2d4ea780b5991108f087e444a5d4d",
+    "results/benchmark/atlas_t11_onset_memory_v1.raw.json.gz": "4783c0231b920db26b757a5484125e95c30b808ccde57b6510c79fde642a24af",
+    "results/benchmark/deployed_prism_atlas_v1/queries.json.gz": "aae2831c286333c59a3fea0dcbddb5ae55804b235cb9f18dec27aafe12f2ac11"
+  }
+}
