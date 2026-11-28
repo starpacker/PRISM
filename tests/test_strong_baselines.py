@@ -34,3 +34,14 @@ def test_t04_direct_refuses_out_of_training_threshold():
               dwell_ns=.2,unit='nm',horizon_ns=5.),protocol=dict(stride_ns=.1,observed_history_ns=2.))
     with pytest.raises(ValueError,match="0.8"):
         bind(parse_task(spec),structure())
+
+
+def test_registered_t04_binds_complete_residue_centroids_and_rejects_other_supports():
+    atoms=structure()
+    node=dict(op='distance',a=dict(op='center',select=dict(residues=[10])),b=dict(op='center',select=dict(residues=[11])),quantize=-1)
+    raw=dict(id='centroid',observable=node,prediction=dict(type='first_passage',unit='nm',direction='above',
+        threshold=.8,dwell_ns=.2,horizon_ns=5.),protocol=dict(stride_ns=.1,observed_history_ns=2.))
+    assert bind(parse_task(raw),atoms).family=='T04'
+    truncated=dict(node,b=dict(op='center',select=dict(residues=[11],names=['CA'])))
+    with pytest.raises(ValueError,match='centroid'):
+        bind(parse_task(dict(raw,observable=truncated)),atoms)

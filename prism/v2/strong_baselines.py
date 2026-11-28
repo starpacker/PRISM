@@ -72,9 +72,18 @@ def bind(task, reference):
         else:
             raise ValueError("unsupported named torsion or prediction form")
     elif op=="distance" and p.type=="first_passage":
-        if (p.threshold!=.8 or task.dwell_frames!=2 or p.direction not in ("below","above")
-                or len(b.operand_atom_indices)!=2 or any(len(x)!=1 or reference.atom_name[x[0]]!="CA" for x in b.operand_atom_indices)):
-            raise ValueError("registered T04 is a two-C-alpha distance with 0.8 nm threshold and two-frame dwell")
+        if p.threshold!=.8 or task.dwell_frames!=2 or p.direction not in ("below","above"):
+            raise ValueError("registered T04 requires the 0.8 nm threshold and two-frame dwell")
+        labeled=[]
+        for node,support in zip(task.observable.args[:2],b.operand_atom_indices,strict=True):
+            idx=support[0]
+            key=(reference.chain_id[idx],reference.residue_index[idx])
+            present=np.flatnonzero((reference.chain_id==key[0]) & (reference.residue_index==key[1]))
+            if node.op!="center" or set(support)!=set(present):
+                raise ValueError("T04 requires two complete single-residue centroids")
+            labeled.append(key)
+        if len(labeled)!=2 or labeled[0]==labeled[1] or task.observable.args[2]!=-1:
+            raise ValueError("T04 requires two distinct unquantized residue centroids")
         family,group="T04","distance"
     elif op=="gyration" and p.type=="first_passage" and p.direction=="above" and task.dwell_frames==2:
         if (not np.isclose(p.threshold,T11_SCALE_NM*np.count_nonzero(reference.atom_name=="CA")**(1/3),rtol=0,atol=1e-12)
