@@ -46,7 +46,10 @@ def main():
     parser.add_argument("--r3-scores", type=Path, required=True)
     parser.add_argument("--passage", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--fit-seed", type=int, default=SEED, help="training innovations, with scoring seeds kept fixed")
     args = parser.parse_args()
+    if args.fit_seed < 0:
+        parser.error("--fit-seed must be nonnegative")
     paths = {name: args.out.with_suffix(f".{ext}") for name, ext in (("config", "config.json"),
         ("fit", "fit.json"), ("raw", "raw.json.gz"), ("summary", "summary.json"),
         ("replay", "replay.json"), ("failure", "failure.json"))}
@@ -78,7 +81,7 @@ def main():
         train=dict(track="only R1 risk windows", warm_start="path_passage_a", parameters="noise shift and power slope",
             reference_power="median normalized squared increment in training prefixes", memory_decay="same fixed decay as slow state",
             drift="original path-passage A", path_leads=memory.LEADS, event_leads=EVENT_LEADS,
-            temperature=TEMPERATURE, independent_pairs=PAIRS, seed=SEED, maxiter=MAXITER),
+            temperature=TEMPERATURE, independent_pairs=PAIRS, seed=args.fit_seed, maxiter=MAXITER),
         comparison="same training ensemble and drift; constant refit versus fixed prefix power versus rolling generated power")
     coverage._write(paths["config"], config)
     digest = coverage._digest(paths["config"])
@@ -94,7 +97,8 @@ def main():
             raise ValueError("the R1 registered risk sets differ")
         tick = time.perf_counter()
         fitted, trace = fit_volatility_noise(base, *data, log_threshold=np.log(coverage.CONTACT_NM),
-            path_leads=memory.LEADS, event_leads=EVENT_LEADS, temperature=TEMPERATURE, pairs=PAIRS, seed=SEED, maxiter=MAXITER)
+            path_leads=memory.LEADS, event_leads=EVENT_LEADS, temperature=TEMPERATURE, pairs=PAIRS,
+            seed=args.fit_seed, maxiter=MAXITER)
         timings["fit_volatility_arms_s"] = time.perf_counter() - tick
         print(trace, flush=True)
         dynamics["refit_constant"] = memory.serialized_state(fitted["refit_constant"])
