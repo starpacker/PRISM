@@ -1,0 +1,332 @@
+{
+  "actionable_clusters": 22,
+  "distinct_stage1_signatures": [
+    "distance|first_passage|target|angle/p,p,p",
+    "distance|first_passage|target|distance/g,g",
+    "distance|first_passage|target|distance/p,p",
+    "distance|first_passage|target|soft_contact/g,g",
+    "gyration|first_passage|target|angle/g,g,g",
+    "gyration|first_passage|target|angle/p,p,p",
+    "gyration|first_passage|target|distance/g,g",
+    "gyration|first_passage|target|soft_contact/g,g",
+    "torsion|path|target|angle/p,p,p",
+    "torsion|path|target|distance/g,g",
+    "torsion|path|target|distance/p,p",
+    "torsion|path|target|soft_contact/g,g"
+  ],
+  "distinct_stage2_signatures": [
+    "distance|first_passage|angle/p,p,p|angle/p,p,p",
+    "distance|first_passage|angle/p,p,p|distance/g,g",
+    "distance|first_passage|angle/p,p,p|distance/p,p",
+    "distance|first_passage|angle/p,p,p|soft_contact/g,g",
+    "distance|first_passage|distance/g,g|angle/p,p,p",
+    "distance|first_passage|distance/g,g|distance/g,g",
+    "distance|first_passage|distance/g,g|distance/p,p",
+    "distance|first_passage|distance/g,g|soft_contact/g,g",
+    "distance|first_passage|distance/p,p|angle/p,p,p",
+    "distance|first_passage|distance/p,p|distance/g,g",
+    "distance|first_passage|distance/p,p|distance/p,p",
+    "distance|first_passage|distance/p,p|soft_contact/g,g",
+    "distance|first_passage|soft_contact/g,g|angle/p,p,p",
+    "distance|first_passage|soft_contact/g,g|distance/g,g",
+    "distance|first_passage|soft_contact/g,g|distance/p,p",
+    "distance|first_passage|soft_contact/g,g|soft_contact/g,g",
+    "gyration|first_passage|angle/p,p,p|angle/p,p,p",
+    "gyration|first_passage|angle/p,p,p|distance/g,g",
+    "gyration|first_passage|angle/p,p,p|soft_contact/g,g",
+    "gyration|first_passage|distance/g,g|angle/p,p,p",
+    "gyration|first_passage|distance/g,g|distance/g,g",
+    "gyration|first_passage|distance/g,g|soft_contact/g,g",
+    "gyration|first_passage|soft_contact/g,g|angle/p,p,p",
+    "gyration|first_passage|soft_contact/g,g|distance/g,g",
+    "gyration|first_passage|soft_contact/g,g|soft_contact/g,g",
+    "torsion|path|angle/p,p,p|angle/p,p,p",
+    "torsion|path|angle/p,p,p|distance/g,g",
+    "torsion|path|angle/p,p,p|distance/p,p",
+    "torsion|path|angle/p,p,p|soft_contact/g,g",
+    "torsion|path|distance/g,g|angle/p,p,p",
+    "torsion|path|distance/g,g|distance/g,g",
+    "torsion|path|distance/g,g|distance/p,p",
+    "torsion|path|distance/g,g|soft_contact/g,g",
+    "torsion|path|distance/p,p|angle/p,p,p",
+    "torsion|path|distance/p,p|distance/g,g",
+    "torsion|path|distance/p,p|distance/p,p",
+    "torsion|path|distance/p,p|soft_contact/g,g",
+    "torsion|path|soft_contact/g,g|angle/p,p,p",
+    "torsion|path|soft_contact/g,g|distance/g,g",
+    "torsion|path|soft_contact/g,g|distance/p,p",
+    "torsion|path|soft_contact/g,g|soft_contact/g,g"
+  ],
+  "failures": [],
+  "fit_sha256": "ca28ea07849b320d8605e42a19dffd742f9ebaba92dd5b3466b4531291a5c13d",
+  "origins": 229,
+  "physical_actions": 28167,
+  "physical_leads": 50,
+  "recorded_action_gains": 27480,
+  "registered_sources": 30,
+  "rows": 687,
+  "stats": {
+    "T02": {
+      "chosen_adds": {
+        "calibrated": {
+          "0": 227,
+          "2": 2
+        },
+        "fixed": {
+          "0": 229
+        },
+        "raw": {
+          "0": 17,
+          "1": 38,
+          "2": 174
+        },
+        "static": {
+          "0": 229
+        },
+        "target": {
+          "0": 229
+        }
+      },
+      "clusters": 22,
+      "means": {
+        "calibrated": 0.23095139913545298,
+        "fixed": 0.23098235278771426,
+        "oracle_held_seed_greedy": 0.22563147842652034,
+        "oracle_held_seed_joint": 0.22477334234435953,
+        "oracle_held_seed_single": 0.22686368262173662,
+        "oracle_held_seed_stop": 0.23098235278771426,
+        "raw": 0.23396043932815971,
+        "static": 0.23098235278771426,
+        "target": 0.23098235278771426
+      },
+      "versus_target": {
+        "calibrated": {
+          "ci95": [
+            -9.28609567838947e-05,
+            0.0
+          ],
+          "mean": -3.0953652261298236e-05
+        },
+        "fixed": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        },
+        "oracle_held_seed_greedy": {
+          "ci95": [
+            -0.008658349513601102,
+            -0.002567128386531616
+          ],
+          "mean": -0.005350874361193916
+        },
+        "oracle_held_seed_joint": {
+          "ci95": [
+            -0.00972737231362958,
+            -0.0030930262968968548
+          ],
+          "mean": -0.006209010443354773
+        },
+        "oracle_held_seed_single": {
+          "ci95": [
+            -0.007129091802241962,
+            -0.0016491956566464577
+          ],
+          "mean": -0.004118670165977676
+        },
+        "raw": {
+          "ci95": [
+            -0.00010962549647693526,
+            0.006100791282256448
+          ],
+          "mean": 0.0029780865404454306
+        },
+        "static": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        }
+      },
+      "windows": 229
+    },
+    "T04": {
+      "chosen_adds": {
+        "calibrated": {
+          "0": 221,
+          "1": 3,
+          "2": 5
+        },
+        "fixed": {
+          "0": 229
+        },
+        "raw": {
+          "0": 192,
+          "1": 9,
+          "2": 28
+        },
+        "static": {
+          "0": 229
+        },
+        "target": {
+          "0": 229
+        }
+      },
+      "clusters": 22,
+      "means": {
+        "calibrated": 0.24861465845352565,
+        "fixed": 0.24167230068108972,
+        "oracle_held_seed_greedy": 0.23294850494557526,
+        "oracle_held_seed_joint": 0.23410428276150935,
+        "oracle_held_seed_single": 0.23421518260385446,
+        "oracle_held_seed_stop": 0.24167230068108972,
+        "raw": 0.2553719961678946,
+        "static": 0.24167230068108972,
+        "target": 0.24167230068108972
+      },
+      "versus_target": {
+        "calibrated": {
+          "ci95": [
+            -0.0002645466512654027,
+            0.01641709324204442
+          ],
+          "mean": 0.0069423577724359
+        },
+        "fixed": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        },
+        "oracle_held_seed_greedy": {
+          "ci95": [
+            -0.01361510884948387,
+            -0.003846596112221117
+          ],
+          "mean": -0.0087237957355145
+        },
+        "oracle_held_seed_joint": {
+          "ci95": [
+            -0.013094662092464827,
+            -0.0021360534403747486
+          ],
+          "mean": -0.007568017919580423
+        },
+        "oracle_held_seed_single": {
+          "ci95": [
+            -0.012858908059713741,
+            -0.0017088443376285392
+          ],
+          "mean": -0.00745711807723528
+        },
+        "raw": {
+          "ci95": [
+            0.0028927261703140627,
+            0.0254123862790855
+          ],
+          "mean": 0.013699695486804858
+        },
+        "static": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        }
+      },
+      "windows": 229
+    },
+    "T11": {
+      "chosen_adds": {
+        "calibrated": {
+          "0": 217,
+          "2": 12
+        },
+        "fixed": {
+          "0": 169,
+          "1": 60
+        },
+        "raw": {
+          "0": 118,
+          "1": 3,
+          "2": 108
+        },
+        "static": {
+          "0": 229
+        },
+        "target": {
+          "0": 229
+        }
+      },
+      "clusters": 22,
+      "means": {
+        "calibrated": 0.09185090559153858,
+        "fixed": 0.12364266095033792,
+        "oracle_held_seed_greedy": 0.0572828880436103,
+        "oracle_held_seed_joint": 0.05457553696701895,
+        "oracle_held_seed_single": 0.06063234470939349,
+        "oracle_held_seed_stop": 0.08892209379693437,
+        "raw": 0.08674403329716628,
+        "static": 0.08892209379693437,
+        "target": 0.08892209379693437
+      },
+      "versus_target": {
+        "calibrated": {
+          "ci95": [
+            1.5098368893011749e-07,
+            0.006413299644127132
+          ],
+          "mean": 0.002928811794604205
+        },
+        "fixed": {
+          "ci95": [
+            2.5580950724445624e-05,
+            0.09413229070037105
+          ],
+          "mean": 0.03472056715340357
+        },
+        "oracle_held_seed_greedy": {
+          "ci95": [
+            -0.05471502842462067,
+            -0.012157730006826208
+          ],
+          "mean": -0.03163920575332406
+        },
+        "oracle_held_seed_joint": {
+          "ci95": [
+            -0.058658365141282774,
+            -0.01362447938667148
+          ],
+          "mean": -0.034346556829915414
+        },
+        "oracle_held_seed_single": {
+          "ci95": [
+            -0.050639303224079814,
+            -0.009959868697250612
+          ],
+          "mean": -0.028289749087540863
+        },
+        "raw": {
+          "ci95": [
+            -0.012001835357722633,
+            0.006460606177079183
+          ],
+          "mean": -0.002178060499768088
+        },
+        "static": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        }
+      },
+      "windows": 229
+    }
+  },
+  "trajectories_per_seed": 32,
+  "trajectory_seeds": 3
+}

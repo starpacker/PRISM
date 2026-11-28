@@ -1,0 +1,1652 @@
+{
+  "failures": [],
+  "fit_sha256": "5ddeae3ea2bd4d1422041b21677920ba1dd0c0d2a49fdfd17e6c0127eddc6872",
+  "kernel": "separate cluster-held relational models rechecked solely for native execution, final v1 critic trained on R1",
+  "records": [
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T02",
+      "full_output_sha256": "f661eb05810de3664c837ecfdd6dfbb77dd195a2d172bbb766c75f19878972f6",
+      "held_dynamics_fold": 0,
+      "origin": 91,
+      "retained": [
+        3
+      ],
+      "scores": [
+        0.2082970379917914,
+        0.23845150416604127,
+        0.22493407159123852
+      ],
+      "selected": [],
+      "state_scalars": 6,
+      "system": "1a62_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            677,
+            694,
+            737,
+            744
+          ],
+          "gain": -0.08233294689372514,
+          "name": "flank_contact",
+          "operator": "soft_contact",
+          "proposed": 15,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T02",
+      "full_output_sha256": "f661eb05810de3664c837ecfdd6dfbb77dd195a2d172bbb766c75f19878972f6",
+      "held_dynamics_fold": 0,
+      "origin": 91,
+      "retained": [
+        3
+      ],
+      "scores": [
+        0.2082970379917914,
+        0.23845150416604127,
+        0.22493407159123852
+      ],
+      "selected": [],
+      "state_scalars": 6,
+      "system": "1a62_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            677,
+            694,
+            737,
+            744
+          ],
+          "gain": -0.08233294689372514,
+          "name": "flank_contact",
+          "operator": "soft_contact",
+          "proposed": 15,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T04",
+      "full_output_sha256": "2febdcdf7edb2148fd17e415831ad7bf58b69c9b6584277f64ed5bccc97e7132",
+      "held_dynamics_fold": 0,
+      "origin": 91,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.1181640625,
+        0.19140625,
+        0.2822265625
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1a62_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            1155,
+            1164,
+            1176
+          ],
+          "gain": -0.17939008651315907,
+          "name": "left_bend",
+          "operator": "angle",
+          "proposed": 16,
+          "reason": "estimated_gain",
+          "supported": 8,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T04",
+      "full_output_sha256": "2febdcdf7edb2148fd17e415831ad7bf58b69c9b6584277f64ed5bccc97e7132",
+      "held_dynamics_fold": 0,
+      "origin": 91,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.1181640625,
+        0.19140625,
+        0.2822265625
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1a62_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            1155,
+            1164,
+            1176
+          ],
+          "gain": -0.17939008651315907,
+          "name": "left_bend",
+          "operator": "angle",
+          "proposed": 16,
+          "reason": "estimated_gain",
+          "supported": 8,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T11",
+      "full_output_sha256": "115ceb54aeb9d7d135cfc3e72d86579583cdf84ccf3b3c284601e835d8eabb55",
+      "held_dynamics_fold": 0,
+      "origin": 91,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.05951052295918367,
+        0.05901227678571429,
+        0.07465720663265306
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1a62_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            790,
+            810,
+            817
+          ],
+          "gain": -0.08378860959345487,
+          "name": "local_bend",
+          "operator": "angle",
+          "proposed": 11,
+          "reason": "estimated_gain",
+          "supported": 10,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T11",
+      "full_output_sha256": "115ceb54aeb9d7d135cfc3e72d86579583cdf84ccf3b3c284601e835d8eabb55",
+      "held_dynamics_fold": 0,
+      "origin": 91,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.05951052295918367,
+        0.05901227678571429,
+        0.07465720663265306
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1a62_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            790,
+            810,
+            817
+          ],
+          "gain": -0.08378860959345487,
+          "name": "local_bend",
+          "operator": "angle",
+          "proposed": 11,
+          "reason": "estimated_gain",
+          "supported": 10,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T02",
+      "full_output_sha256": "dae230460a6eb0e80f3137a3ea0c1bc119f57f120bb1e61e84d3224815964411",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        3
+      ],
+      "scores": [
+        0.19337513030471315,
+        0.19413918340600195,
+        0.21305520138987455
+      ],
+      "selected": [],
+      "state_scalars": 6,
+      "system": "1b2s_E",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            423,
+            433,
+            454,
+            481,
+            502,
+            523
+          ],
+          "gain": -0.08338401221602779,
+          "name": "regional_span",
+          "operator": "distance",
+          "proposed": 15,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T02",
+      "full_output_sha256": "dae230460a6eb0e80f3137a3ea0c1bc119f57f120bb1e61e84d3224815964411",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        3
+      ],
+      "scores": [
+        0.19337513030471315,
+        0.19413918340600195,
+        0.21305520138987455
+      ],
+      "selected": [],
+      "state_scalars": 6,
+      "system": "1b2s_E",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            423,
+            433,
+            454,
+            481,
+            502,
+            523
+          ],
+          "gain": -0.08338401221602779,
+          "name": "regional_span",
+          "operator": "distance",
+          "proposed": 15,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T04",
+      "full_output_sha256": "4c01d9e7f6bb7c007a84398c5e30b03bf95c2af779d03dc3b513adeea8b65062",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.0791015625,
+        0.03515625,
+        0.03515625
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1b2s_E",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            110,
+            124,
+            131
+          ],
+          "gain": -0.13179190442769667,
+          "name": "local_bend",
+          "operator": "angle",
+          "proposed": 19,
+          "reason": "estimated_gain",
+          "supported": 11,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T04",
+      "full_output_sha256": "4c01d9e7f6bb7c007a84398c5e30b03bf95c2af779d03dc3b513adeea8b65062",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.0791015625,
+        0.03515625,
+        0.03515625
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1b2s_E",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            110,
+            124,
+            131
+          ],
+          "gain": -0.13179190442769667,
+          "name": "local_bend",
+          "operator": "angle",
+          "proposed": 19,
+          "reason": "estimated_gain",
+          "supported": 11,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T11",
+      "full_output_sha256": "726dc8c46fa071c5169388bc36fa59b9d1325ace6c1ea4100a7cf61555267f72",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1b2s_E",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            4,
+            146,
+            312,
+            481,
+            989,
+            1122,
+            1292,
+            1437
+          ],
+          "gain": -0.047900514933406954,
+          "name": "terminal_contact",
+          "operator": "soft_contact",
+          "proposed": 14,
+          "reason": "estimated_gain",
+          "supported": 13,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T11",
+      "full_output_sha256": "726dc8c46fa071c5169388bc36fa59b9d1325ace6c1ea4100a7cf61555267f72",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1b2s_E",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            4,
+            146,
+            312,
+            481,
+            989,
+            1122,
+            1292,
+            1437
+          ],
+          "gain": -0.047900514933406954,
+          "name": "terminal_contact",
+          "operator": "soft_contact",
+          "proposed": 14,
+          "reason": "estimated_gain",
+          "supported": 13,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T02",
+      "full_output_sha256": "087a0ebacf879d3d12ed6fa2893b1a8f15d66858c92a0e5802eff399047059c2",
+      "held_dynamics_fold": 4,
+      "origin": 20,
+      "retained": [
+        3
+      ],
+      "scores": [
+        0.16210690439194747,
+        0.2030655493109521,
+        0.17712736254704398
+      ],
+      "selected": [],
+      "state_scalars": 6,
+      "system": "1bxy_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            332,
+            354,
+            364
+          ],
+          "gain": -0.11372693694562289,
+          "name": "right_bend",
+          "operator": "angle",
+          "proposed": 15,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T02",
+      "full_output_sha256": "087a0ebacf879d3d12ed6fa2893b1a8f15d66858c92a0e5802eff399047059c2",
+      "held_dynamics_fold": 4,
+      "origin": 20,
+      "retained": [
+        3
+      ],
+      "scores": [
+        0.16210690439194747,
+        0.2030655493109521,
+        0.17712736254704398
+      ],
+      "selected": [],
+      "state_scalars": 6,
+      "system": "1bxy_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            332,
+            354,
+            364
+          ],
+          "gain": -0.11372693694562289,
+          "name": "right_bend",
+          "operator": "angle",
+          "proposed": 15,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T04",
+      "full_output_sha256": "3e9feaa5315210e30a67ee6bfdac95d5c9cdd0acbf2979a33ee4aa35c8c0c50b",
+      "held_dynamics_fold": 4,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.47265625,
+        0.390625,
+        0.31640625
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1bxy_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            4,
+            23,
+            35,
+            645,
+            660,
+            672
+          ],
+          "gain": -0.10552516294184552,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 17,
+          "reason": "estimated_gain",
+          "supported": 10,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T04",
+      "full_output_sha256": "3e9feaa5315210e30a67ee6bfdac95d5c9cdd0acbf2979a33ee4aa35c8c0c50b",
+      "held_dynamics_fold": 4,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.47265625,
+        0.390625,
+        0.31640625
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1bxy_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            4,
+            23,
+            35,
+            645,
+            660,
+            672
+          ],
+          "gain": -0.10552516294184552,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 17,
+          "reason": "estimated_gain",
+          "supported": 10,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T11",
+      "full_output_sha256": "0c46b946757c8f896976a2c05452e1ded52cc04d3c0b670ae7722e0db443843c",
+      "held_dynamics_fold": 4,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1bxy_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            4,
+            23,
+            35,
+            645,
+            660,
+            672
+          ],
+          "gain": -0.005229417143613829,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 14,
+          "reason": "estimated_gain",
+          "supported": 13,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T11",
+      "full_output_sha256": "0c46b946757c8f896976a2c05452e1ded52cc04d3c0b670ae7722e0db443843c",
+      "held_dynamics_fold": 4,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1bxy_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            4,
+            23,
+            35,
+            645,
+            660,
+            672
+          ],
+          "gain": -0.005229417143613829,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 14,
+          "reason": "estimated_gain",
+          "supported": 13,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T02",
+      "full_output_sha256": "1af7cb48c2bfabe9ac8827dedb8ea823952d732db5b68d567f808fa9a8cbdd98",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        3
+      ],
+      "scores": [
+        0.1964686846695174,
+        0.21644144767741247,
+        0.1768563691226019
+      ],
+      "selected": [],
+      "state_scalars": 6,
+      "system": "1by2_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            579,
+            591,
+            610,
+            636,
+            646,
+            657
+          ],
+          "gain": -0.01578204022963889,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 15,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T02",
+      "full_output_sha256": "1af7cb48c2bfabe9ac8827dedb8ea823952d732db5b68d567f808fa9a8cbdd98",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        3
+      ],
+      "scores": [
+        0.1964686846695174,
+        0.21644144767741247,
+        0.1768563691226019
+      ],
+      "selected": [],
+      "state_scalars": 6,
+      "system": "1by2_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            579,
+            591,
+            610,
+            636,
+            646,
+            657
+          ],
+          "gain": -0.01578204022963889,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 15,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T04",
+      "full_output_sha256": "82a8cbecf9ec7ee20a86dc7754fec74caa4de168809079901733b41924e58f30",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.2822265625,
+        0.1650390625,
+        0.47265625
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1by2_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            624,
+            636,
+            646
+          ],
+          "gain": -0.20446557309963206,
+          "name": "local_bend",
+          "operator": "angle",
+          "proposed": 13,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T04",
+      "full_output_sha256": "82a8cbecf9ec7ee20a86dc7754fec74caa4de168809079901733b41924e58f30",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.2822265625,
+        0.1650390625,
+        0.47265625
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1by2_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            624,
+            636,
+            646
+          ],
+          "gain": -0.20446557309963206,
+          "name": "local_bend",
+          "operator": "angle",
+          "proposed": 13,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T11",
+      "full_output_sha256": "cb1ab92f55e97ce0800a331dbeb3432b523d1d04e517d3869b1ddfc67adf42a0",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1by2_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            4,
+            188,
+            370,
+            579,
+            1151,
+            1311,
+            1520,
+            1706
+          ],
+          "gain": 0.017338384993866834,
+          "name": "terminal_contact",
+          "operator": "soft_contact",
+          "proposed": 14,
+          "reason": "estimated_gain",
+          "supported": 13,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 1.3877787807814457e-17,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        3
+      ],
+      "family": "T11",
+      "full_output_sha256": "4fe1da7b5fd6381ea6f18fcdbc400aaeebdfb7103e27d867219cd2857bcf3f85",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        2,
+        1,
+        1
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected": [
+        {
+          "atoms": [
+            4,
+            188,
+            370,
+            579,
+            1151,
+            1311,
+            1520,
+            1706
+          ],
+          "name": "terminal_contact",
+          "operator": "soft_contact"
+        },
+        {
+          "atoms": [
+            624,
+            636,
+            646,
+            1661,
+            1675,
+            1692
+          ],
+          "name": "regional_span",
+          "operator": "distance"
+        }
+      ],
+      "state_scalars": 4,
+      "system": "1by2_A",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            4,
+            188,
+            370,
+            579,
+            1151,
+            1311,
+            1520,
+            1706
+          ],
+          "gain": 0.017338384993866834,
+          "name": "terminal_contact",
+          "operator": "soft_contact",
+          "proposed": 14,
+          "supported": 13,
+          "threshold": 0.0
+        },
+        {
+          "action": "ADD",
+          "atoms": [
+            624,
+            636,
+            646,
+            1661,
+            1675,
+            1692
+          ],
+          "gain": 0.12689790168501064,
+          "name": "regional_span",
+          "operator": "distance",
+          "proposed": 10,
+          "supported": 7,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T02",
+      "full_output_sha256": "8b559048bceb65891071311afaa757e3fc3765050e5ecc859c0a2ea4fa74697d",
+      "held_dynamics_fold": 1,
+      "origin": 20,
+      "retained": [
+        3
+      ],
+      "scores": [
+        0.2104077267139367,
+        0.203919192773987,
+        0.2162601866592782
+      ],
+      "selected": [],
+      "state_scalars": 6,
+      "system": "1ctf_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            707,
+            729,
+            744
+          ],
+          "gain": -0.07172834713839836,
+          "name": "right_bend",
+          "operator": "angle",
+          "proposed": 15,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T02",
+      "full_output_sha256": "8b559048bceb65891071311afaa757e3fc3765050e5ecc859c0a2ea4fa74697d",
+      "held_dynamics_fold": 1,
+      "origin": 20,
+      "retained": [
+        3
+      ],
+      "scores": [
+        0.2104077267139367,
+        0.203919192773987,
+        0.2162601866592782
+      ],
+      "selected": [],
+      "state_scalars": 6,
+      "system": "1ctf_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            707,
+            729,
+            744
+          ],
+          "gain": -0.07172834713839836,
+          "name": "right_bend",
+          "operator": "angle",
+          "proposed": 15,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T04",
+      "full_output_sha256": "07d8a43b67e218db9a2791882af15fdcb61e0ac4b297f99edb7020e32e95ddd7",
+      "held_dynamics_fold": 1,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.66015625,
+        0.6103515625,
+        0.765625
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1ctf_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            1023,
+            1039,
+            1054
+          ],
+          "gain": -0.11149248224523348,
+          "name": "right_bend",
+          "operator": "angle",
+          "proposed": 19,
+          "reason": "estimated_gain",
+          "supported": 11,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T04",
+      "full_output_sha256": "07d8a43b67e218db9a2791882af15fdcb61e0ac4b297f99edb7020e32e95ddd7",
+      "held_dynamics_fold": 1,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.66015625,
+        0.6103515625,
+        0.765625
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1ctf_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            1023,
+            1039,
+            1054
+          ],
+          "gain": -0.11149248224523348,
+          "name": "right_bend",
+          "operator": "angle",
+          "proposed": 19,
+          "reason": "estimated_gain",
+          "supported": 11,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T11",
+      "full_output_sha256": "ccfbf73495d4a58d23e800b2d2b10ae55a3553f6465307ca40504842a0fba882",
+      "held_dynamics_fold": 1,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.0,
+        0.0005181760204081633,
+        0.0004982461734693878
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1ctf_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            90,
+            105,
+            125
+          ],
+          "gain": -0.008966116433255705,
+          "name": "local_bend",
+          "operator": "angle",
+          "proposed": 14,
+          "reason": "estimated_gain",
+          "supported": 13,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T11",
+      "full_output_sha256": "ccfbf73495d4a58d23e800b2d2b10ae55a3553f6465307ca40504842a0fba882",
+      "held_dynamics_fold": 1,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.0,
+        0.0005181760204081633,
+        0.0004982461734693878
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1ctf_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            90,
+            105,
+            125
+          ],
+          "gain": -0.008966116433255705,
+          "name": "local_bend",
+          "operator": "angle",
+          "proposed": 14,
+          "reason": "estimated_gain",
+          "supported": 13,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T02",
+      "full_output_sha256": "c54fd1482332a10efca24b70b8e5701140069dbd79277c8a896d75cd86019d09",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        3
+      ],
+      "scores": [
+        0.17640861685357945,
+        0.17269335009431958,
+        0.17988315553622436
+      ],
+      "selected": [],
+      "state_scalars": 6,
+      "system": "1fk5_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            778,
+            794,
+            831,
+            845
+          ],
+          "gain": -0.03490941590704094,
+          "name": "flank_contact",
+          "operator": "soft_contact",
+          "proposed": 15,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T02",
+      "full_output_sha256": "c54fd1482332a10efca24b70b8e5701140069dbd79277c8a896d75cd86019d09",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        3
+      ],
+      "scores": [
+        0.17640861685357945,
+        0.17269335009431958,
+        0.17988315553622436
+      ],
+      "selected": [],
+      "state_scalars": 6,
+      "system": "1fk5_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            778,
+            794,
+            831,
+            845
+          ],
+          "gain": -0.03490941590704094,
+          "name": "flank_contact",
+          "operator": "soft_contact",
+          "proposed": 15,
+          "reason": "estimated_gain",
+          "supported": 7,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T04",
+      "full_output_sha256": "b97dda91c59e7cf2ab0bde757d3ac14b31e1819f3ebe2dc6572167e5bf7a9ce5",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.015625,
+        0.0478515625,
+        0.0478515625
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1fk5_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            855,
+            862,
+            876
+          ],
+          "gain": -0.1395953326639571,
+          "name": "left_bend",
+          "operator": "angle",
+          "proposed": 19,
+          "reason": "estimated_gain",
+          "supported": 11,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T04",
+      "full_output_sha256": "b97dda91c59e7cf2ab0bde757d3ac14b31e1819f3ebe2dc6572167e5bf7a9ce5",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.015625,
+        0.0478515625,
+        0.0478515625
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1fk5_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            855,
+            862,
+            876
+          ],
+          "gain": -0.1395953326639571,
+          "name": "left_bend",
+          "operator": "angle",
+          "proposed": 19,
+          "reason": "estimated_gain",
+          "supported": 11,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "arm": "calibrated",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T11",
+      "full_output_sha256": "88c836841a13eaaf2a8a6af185c8b11a9771acc8023cfede0822e3f049ef043c",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1fk5_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            287,
+            294,
+            305
+          ],
+          "gain": -0.016141595770636286,
+          "name": "local_bend",
+          "operator": "angle",
+          "proposed": 14,
+          "reason": "estimated_gain",
+          "supported": 13,
+          "threshold": 1000000000.0
+        }
+      ]
+    },
+    {
+      "arm": "positive_gain",
+      "compiled_history_max_abs": 0.0,
+      "compiled_path_max_abs": 0.0,
+      "dimensions": [
+        1,
+        96,
+        50,
+        1
+      ],
+      "family": "T11",
+      "full_output_sha256": "88c836841a13eaaf2a8a6af185c8b11a9771acc8023cfede0822e3f049ef043c",
+      "held_dynamics_fold": 3,
+      "origin": 20,
+      "retained": [
+        4
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected": [],
+      "state_scalars": 4,
+      "system": "1fk5_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            287,
+            294,
+            305
+          ],
+          "gain": -0.016141595770636286,
+          "name": "local_bend",
+          "operator": "angle",
+          "proposed": 14,
+          "reason": "estimated_gain",
+          "supported": 13,
+          "threshold": 0.0
+        }
+      ]
+    }
+  ]
+}

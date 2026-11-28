@@ -1,0 +1,1330 @@
+{
+  "checks": [
+    {
+      "actions": 43,
+      "chosen": "172a78c634f604c65bb867e2+f8073bc93d459f40fbbf94ed",
+      "family": "T02",
+      "fold": 0,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 91,
+      "persistent_scalars": 6,
+      "retained_frames": [
+        2,
+        1,
+        1
+      ],
+      "system": "1a62_A",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            677,
+            694,
+            737,
+            744
+          ],
+          "gain": 0.09416663485885785,
+          "name": "flank_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "ADD",
+          "atoms": [
+            638,
+            704
+          ],
+          "gain": 0.04024683102708948,
+          "name": "spatial",
+          "operator": "distance",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "target",
+      "family": "T04",
+      "fold": 0,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 91,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        4
+      ],
+      "system": "1a62_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            1145,
+            1164
+          ],
+          "gain": -0.19315214284681476,
+          "name": "left_backward",
+          "operator": "distance",
+          "proposed": 6,
+          "reason": "estimated_gain",
+          "supported": 6,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "actions": 37,
+      "chosen": "0bd6beea088ded0d7abbab9a+f1f8648a961b204dabe8dcd3",
+      "family": "T11",
+      "fold": 0,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 91,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        2,
+        1,
+        1
+      ],
+      "system": "1a62_A",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            21,
+            35,
+            54,
+            790,
+            810,
+            817
+          ],
+          "gain": 0.03483785170888368,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "ADD",
+          "atoms": [
+            1500,
+            1519,
+            1530,
+            1840,
+            1854,
+            1869
+          ],
+          "gain": 0.13513358974122852,
+          "name": "regional_span",
+          "operator": "distance",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "e2d0713e5bd16f2c17387918+0bcbbda894d3c6d12924cb07",
+      "family": "T02",
+      "fold": 0,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 6,
+      "retained_frames": [
+        2,
+        1,
+        1
+      ],
+      "system": "4jmu_A",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            1155,
+            1166,
+            1215,
+            1239
+          ],
+          "gain": 0.009933652893208189,
+          "name": "flank_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "ADD",
+          "atoms": [
+            1250,
+            1269,
+            1290,
+            1318,
+            1337,
+            1347
+          ],
+          "gain": 0.04808214691834409,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "target",
+      "family": "T04",
+      "fold": 0,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        4
+      ],
+      "system": "4jmu_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            228,
+            252,
+            267,
+            464,
+            485,
+            507
+          ],
+          "gain": -0.1348875654075706,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "reason": "estimated_gain",
+          "supported": 6,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "actions": 37,
+      "chosen": "1cf41f7fa236f7537abc58bc+459d84029d1652d99d6278f7",
+      "family": "T11",
+      "fold": 0,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        2,
+        1,
+        1
+      ],
+      "system": "4jmu_A",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            1304,
+            1318,
+            1337,
+            1363,
+            1382,
+            1403
+          ],
+          "gain": 0.02866162008891282,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "ADD",
+          "atoms": [
+            823,
+            842,
+            861,
+            916,
+            923,
+            934
+          ],
+          "gain": 0.07966092681173018,
+          "name": "regional_span",
+          "operator": "distance",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "7a1657742e10fb490f2fcc9b+af84fedeb6951b3451fe5dcd",
+      "family": "T02",
+      "fold": 1,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 6,
+      "retained_frames": [
+        2,
+        1,
+        1
+      ],
+      "system": "1ctf_A",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            105,
+            125,
+            137,
+            707,
+            729,
+            744
+          ],
+          "gain": 0.04861432056481846,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "ADD",
+          "atoms": [
+            812,
+            824,
+            834,
+            859,
+            878,
+            900
+          ],
+          "gain": 0.011767759172882704,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "target",
+      "family": "T04",
+      "fold": 1,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        4
+      ],
+      "system": "1ctf_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            125,
+            137,
+            153,
+            1039,
+            1054,
+            1070
+          ],
+          "gain": -0.06786942335152932,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "reason": "estimated_gain",
+          "supported": 6,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "actions": 37,
+      "chosen": "target",
+      "family": "T11",
+      "fold": 1,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        4
+      ],
+      "system": "1ctf_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            137,
+            153,
+            172,
+            678,
+            688,
+            707
+          ],
+          "gain": -0.09458765651715045,
+          "name": "regional_span",
+          "operator": "distance",
+          "proposed": 6,
+          "reason": "estimated_gain",
+          "supported": 6,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "68dc08d4124faf0d5291d83d",
+      "family": "T02",
+      "fold": 1,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 6,
+      "retained_frames": [
+        2,
+        2
+      ],
+      "system": "1y0n_A",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            801,
+            811,
+            827
+          ],
+          "gain": 0.0553538159890056,
+          "name": "right_bend",
+          "operator": "angle",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "atoms": [
+            248,
+            262,
+            281,
+            982,
+            999,
+            1018
+          ],
+          "gain": -0.0006865563065176911,
+          "name": "regional_span",
+          "operator": "distance",
+          "proposed": 6,
+          "reason": "estimated_gain",
+          "supported": 6,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "target",
+      "family": "T04",
+      "fold": 1,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        4
+      ],
+      "system": "1y0n_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            248,
+            262,
+            281,
+            315,
+            327,
+            347
+          ],
+          "gain": -0.08415117874830665,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "reason": "estimated_gain",
+          "supported": 6,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "actions": 37,
+      "chosen": "target",
+      "family": "T11",
+      "fold": 1,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        4
+      ],
+      "system": "1y0n_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            982,
+            999,
+            1018
+          ],
+          "gain": -0.07415504252828123,
+          "name": "local_bend",
+          "operator": "angle",
+          "proposed": 6,
+          "reason": "estimated_gain",
+          "supported": 6,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "87748819e43c3add119182ee",
+      "family": "T02",
+      "fold": 2,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 6,
+      "retained_frames": [
+        2,
+        2
+      ],
+      "system": "2i9x_A",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            911,
+            918,
+            933
+          ],
+          "gain": 0.007176218140801813,
+          "name": "right_bend",
+          "operator": "angle",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "atoms": [
+            825,
+            847,
+            871
+          ],
+          "gain": -0.04602082800731584,
+          "name": "local_bend",
+          "operator": "angle",
+          "proposed": 6,
+          "reason": "estimated_gain",
+          "supported": 6,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "target",
+      "family": "T04",
+      "fold": 2,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        4
+      ],
+      "system": "2i9x_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            413,
+            432,
+            1122,
+            1146
+          ],
+          "gain": -0.1611762557841418,
+          "name": "flank_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "reason": "estimated_gain",
+          "supported": 6,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "actions": 37,
+      "chosen": "1b0a76f35d0f5221c9aca539+4e3eb3ec118dcb4f1b273a1e",
+      "family": "T11",
+      "fold": 2,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        2,
+        1,
+        1
+      ],
+      "system": "2i9x_A",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            4,
+            136,
+            294,
+            465,
+            918,
+            1068,
+            1214,
+            1369
+          ],
+          "gain": 0.3670501254350539,
+          "name": "terminal_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "ADD",
+          "atoms": [
+            1093,
+            1105,
+            1122,
+            1163,
+            1178,
+            1197
+          ],
+          "gain": 0.18721386643365498,
+          "name": "regional_span",
+          "operator": "distance",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "18c54f390a524539cdf05248+0695c6c0eb748fdf1c7fea14",
+      "family": "T02",
+      "fold": 2,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 6,
+      "retained_frames": [
+        2,
+        1,
+        1
+      ],
+      "system": "2wzo_A",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            732,
+            745,
+            757
+          ],
+          "gain": 0.042159187226794986,
+          "name": "right_bend",
+          "operator": "angle",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "ADD",
+          "atoms": [
+            672,
+            682,
+            693,
+            769,
+            786,
+            808
+          ],
+          "gain": 0.02488086743213571,
+          "name": "regional_span",
+          "operator": "distance",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "target",
+      "family": "T04",
+      "fold": 2,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        4
+      ],
+      "system": "2wzo_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            65,
+            87,
+            1817,
+            1836
+          ],
+          "gain": -0.0882597519493837,
+          "name": "flank_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "reason": "estimated_gain",
+          "supported": 6,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "actions": 37,
+      "chosen": "49ab1fec584b9414f262b84a+d34c959b414320fe7bbb1817",
+      "family": "T11",
+      "fold": 2,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        2,
+        1,
+        1
+      ],
+      "system": "2wzo_A",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            4,
+            239,
+            474,
+            732,
+            1469,
+            1686,
+            1933,
+            2197
+          ],
+          "gain": 0.005085872401721606,
+          "name": "terminal_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "ADD",
+          "atoms": [
+            859,
+            873,
+            884,
+            1698,
+            1718,
+            1738
+          ],
+          "gain": 0.10401988811338017,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "77b1779df20ed75e414018b0+afcfd17e2f43bcdcaf0b5118",
+      "family": "T02",
+      "fold": 3,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 6,
+      "retained_frames": [
+        2,
+        1,
+        1
+      ],
+      "system": "1b2s_E",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            454,
+            481
+          ],
+          "gain": 0.01916283043638184,
+          "name": "left_backward",
+          "operator": "distance",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "ADD",
+          "atoms": [
+            502,
+            523,
+            530,
+            578,
+            590,
+            600
+          ],
+          "gain": 0.023206532008079123,
+          "name": "regional_span",
+          "operator": "distance",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "target",
+      "family": "T04",
+      "fold": 3,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        4
+      ],
+      "system": "1b2s_E",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            110,
+            124,
+            131,
+            961,
+            978,
+            989
+          ],
+          "gain": -0.1624117361304023,
+          "name": "regional_span",
+          "operator": "distance",
+          "proposed": 6,
+          "reason": "estimated_gain",
+          "supported": 6,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "actions": 37,
+      "chosen": "target",
+      "family": "T11",
+      "fold": 3,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        4
+      ],
+      "system": "1b2s_E",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            312,
+            326,
+            345,
+            389,
+            404,
+            423
+          ],
+          "gain": -0.012046804193295707,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "reason": "estimated_gain",
+          "supported": 6,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "aebf6f5b177666a70bdffe67+fd41913aa4a7c6a53040b2a8",
+      "family": "T02",
+      "fold": 3,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 6,
+      "retained_frames": [
+        2,
+        1,
+        1
+      ],
+      "system": "1by2_A",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            579,
+            591,
+            610,
+            636,
+            646,
+            657
+          ],
+          "gain": 0.01867763812351339,
+          "name": "regional_span",
+          "operator": "distance",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "ADD",
+          "atoms": [
+            4,
+            16,
+            28
+          ],
+          "gain": 0.009755887373482226,
+          "name": "local_bend",
+          "operator": "angle",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "5917d35775297a1f1069ed82+ad34cf0bc8f7f051474712de",
+      "family": "T04",
+      "fold": 3,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        2,
+        1,
+        1
+      ],
+      "system": "1by2_A",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            4,
+            16,
+            28,
+            57,
+            73,
+            87
+          ],
+          "gain": 0.026645368989668627,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "ADD",
+          "atoms": [
+            99,
+            106,
+            118,
+            331,
+            350,
+            370
+          ],
+          "gain": 0.18611790775080078,
+          "name": "regional_span",
+          "operator": "distance",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    },
+    {
+      "actions": 37,
+      "chosen": "fa73898b8991ba3c5bc84f55+5917d35775297a1f1069ed82",
+      "family": "T11",
+      "fold": 3,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        2,
+        1,
+        1
+      ],
+      "system": "1by2_A",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            276,
+            300,
+            316,
+            1510,
+            1520,
+            1527
+          ],
+          "gain": 0.1303030788950637,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "ADD",
+          "atoms": [
+            4,
+            16,
+            28,
+            57,
+            73,
+            87
+          ],
+          "gain": 0.05162067531466729,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "59bc08b1e2b495ab26c4135b+87748819e43c3add119182ee",
+      "family": "T02",
+      "fold": 4,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 6,
+      "retained_frames": [
+        2,
+        1,
+        1
+      ],
+      "system": "1bxy_A",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            303,
+            315,
+            364,
+            374
+          ],
+          "gain": 0.024215861637422564,
+          "name": "flank_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "ADD",
+          "atoms": [
+            960,
+            976,
+            992
+          ],
+          "gain": 0.002607084788140566,
+          "name": "local_bend",
+          "operator": "angle",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "target",
+      "family": "T04",
+      "fold": 4,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        4
+      ],
+      "system": "1bxy_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            374,
+            393,
+            415,
+            444,
+            451,
+            470
+          ],
+          "gain": -0.1691199094091991,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "reason": "estimated_gain",
+          "supported": 6,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "actions": 37,
+      "chosen": "target",
+      "family": "T11",
+      "fold": 4,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        4
+      ],
+      "system": "1bxy_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            78,
+            100,
+            116,
+            905,
+            929,
+            945
+          ],
+          "gain": -0.10330764862827752,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "reason": "estimated_gain",
+          "supported": 6,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "af048f6ca300f1fb02ff87f4+aec7e89651b3dae660b2cd44",
+      "family": "T02",
+      "fold": 4,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 6,
+      "retained_frames": [
+        2,
+        1,
+        1
+      ],
+      "system": "1vr8_A",
+      "trace": [
+        {
+          "action": "ADD",
+          "atoms": [
+            1517,
+            1531,
+            1548,
+            1783,
+            1807,
+            1831
+          ],
+          "gain": 0.02035620110472,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "ADD",
+          "atoms": [
+            1114,
+            1124,
+            1146,
+            1187,
+            1211,
+            1233
+          ],
+          "gain": 0.12059948535365038,
+          "name": "regional_span",
+          "operator": "distance",
+          "proposed": 6,
+          "supported": 6,
+          "threshold": 0.0
+        },
+        {
+          "action": "STOP",
+          "reason": "configured_limit"
+        }
+      ]
+    },
+    {
+      "actions": 43,
+      "chosen": "target",
+      "family": "T04",
+      "fold": 4,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        4
+      ],
+      "system": "1vr8_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            1383,
+            1402,
+            1577,
+            1597
+          ],
+          "gain": -0.16650070905383993,
+          "name": "flank_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "reason": "estimated_gain",
+          "supported": 6,
+          "threshold": 0.0
+        }
+      ]
+    },
+    {
+      "actions": 37,
+      "chosen": "target",
+      "family": "T11",
+      "fold": 4,
+      "max_score_error": 0.0,
+      "max_trajectory_probe_error": 0.0,
+      "origin": 20,
+      "persistent_scalars": 4,
+      "retained_frames": [
+        4
+      ],
+      "system": "1vr8_A",
+      "trace": [
+        {
+          "action": "STOP",
+          "atoms": [
+            997,
+            1018,
+            1034,
+            1891,
+            1910,
+            1930
+          ],
+          "gain": -0.03839588991029946,
+          "name": "regional_contact",
+          "operator": "soft_contact",
+          "proposed": 6,
+          "reason": "estimated_gain",
+          "supported": 6,
+          "threshold": 0.0
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "model_sha256": "ca28ea07849b320d8605e42a19dffd742f9ebaba92dd5b3466b4531291a5c13d",
+  "summary_sha256": "9f2bb80127b5e1781dcd8f37928d8839dbb9615f9333afd870a706d73f45cd25"
+}
