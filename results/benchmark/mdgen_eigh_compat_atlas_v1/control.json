@@ -1,0 +1,45 @@
+{
+  "archived_full_sha256": "2f9eb50dbbb1f036efd82c11af3193f32aed2f251b391e5cb99e911a9590555c",
+  "available_cuda_bytes": 84497334272,
+  "chunk_invocations": {
+    "14500": 1
+  },
+  "config_sha256": "4d7c12d92d1190283e4533958b9bc4e9695733490a8cd7b60a95d0db1fe5f4ed",
+  "corrected": {
+    "elapsed_seconds": 7.373071159236133,
+    "full_coordinates_sha256": "2f9eb50dbbb1f036efd82c11af3193f32aed2f251b391e5cb99e911a9590555c",
+    "peak_allocated_bytes": 2403024384,
+    "peak_reserved_bytes": 4148166656
+  },
+  "cuda_version": "12.9",
+  "device": 0,
+  "diagnostic_sha256": "8bbeaa684bc6f4e964ebd0f7578b681a915dac2b380b97acd0448d25af3a5f25",
+  "exact_full": true,
+  "exact_prefix": true,
+  "full_shape": [
+    250,
+    58,
+    14,
+    3
+  ],
+  "gpu": "NVIDIA A800-SXM4-80GB",
+  "implementation": "chunked_eigh_only",
+  "init_seconds": 4.01878744084388,
+  "job": {
+    "draw": 0,
+    "index": 0,
+    "origin": 20,
+    "path": "results/benchmark/mdgen_native_atlas_external_v1/6ro6_A_0020_s0.npz",
+    "seed": 1623140587,
+    "system": "6ro6_A"
+  },
+  "max_abs_nm": 0.0,
+  "segment_time_ns": 99.6,
+  "torch": "2.8.0+cu129",
+  "vanilla": {
+    "elapsed_seconds": 7.88100912515074,
+    "full_coordinates_sha256": "2f9eb50dbbb1f036efd82c11af3193f32aed2f251b391e5cb99e911a9590555c",
+    "peak_allocated_bytes": 4126044160,
+    "peak_reserved_bytes": 4148166656
+  }
+}
