@@ -45,3 +45,27 @@ def test_native_audit_binds_single_anchor_time_and_empty_atom_slots(tmp_path):
     audit = json.loads((out / "pilot.json").read_bytes())
     assert audit["rows"][0]["sha256"] == native.checksum(path)
     assert audit["total_inference_seconds"] == 1.0
+
+
+def test_native_length_audit_readouts_use_named_support_and_mass_weighting():
+    from scripts import v2_run_mdgen_length_readout as audit
+
+    atoms = audit.MatchedAtoms(source_index=np.arange(3), residue=np.array([0,0,1]),
+        name=np.array(["C","O","CA"]), slot=np.array([0,1,0]), mass=np.array([1.,1.,6.]))
+    xyz = np.zeros((1,3,3))
+    xyz[0,:,0] = [0.,2.,4.]
+    residue_centers = {"op":"distance","quantize":-1,"a":{"op":"center","select":{"residues":[0]}},
+                       "b":{"op":"center","select":{"residues":[1]}}}
+    assert audit.physical_values("T04",residue_centers,xyz,atoms).item() == 3.
+    assert audit.physical_values("T11",{"op":"gyration"},xyz,atoms).item() == pytest.approx(np.sqrt(1.9375))
+
+
+def test_native_length_scores_compare_wraparound_torsions_and_empirical_distributions():
+    from scripts import v2_run_mdgen_length_readout as audit
+
+    torsions = np.array([[np.pi-.1],[np.pi+.1]])
+    result = audit.direct_score("T02",torsions,np.array([-np.pi]))
+    assert result["draw0"] == pytest.approx(2*np.sin(.05))
+    assert result["ensemble"] == pytest.approx(2*np.sin(.05) - .5*np.sin(.1))
+    scalar = audit.direct_score("T11",np.array([[0.,4.],[2.,8.]]),np.array([1.,6.]))
+    assert scalar == {"draw0":1.5,"ensemble":.75}
