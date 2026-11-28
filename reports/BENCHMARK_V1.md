@@ -17,6 +17,8 @@
 
 扩样从 canonical 训练折按静态规则增加 24 个序列簇的 R1/R2，沿用上述任务和评分，未见开发组维持 51 个序列簇。T02 的训练、独立 R2 与未见开发组分别有 **1,680、1,680、2,856** 个完整窗。T04 分别有 **1,320、1,323、2,297** 个风险窗及 **364、372、576** 个去重正事件起点。形成与断裂两个方向在三组均达到冻结的覆盖门槛。原轨迹实际读入 48 条新 replica，63 条旧记录通过窗口身份校验后复用。[扩样协议](../results/benchmark/task_coverage_atlas_t02_t04_v2_config.json) · [逐窗覆盖](../results/benchmark/task_coverage_atlas_t02_t04_v2_raw.json)
 
+两个新任务的对照已在 **8,156 个匹配开发窗**上运行，零评分执行失败。T02 用正弦、余弦状态拟合随机 VAR，未见开发蛋白的圆周能量分数从持久性的 **0.16917** 降至 **0.11050**，差值 95% 区间 **[−0.07800, −0.04103]**。T04 用对数距离状态生成路径，在同一未见开发队列将事件 Brier 从训练发生率对照的 **0.25047** 降至 **0.17965**，差值区间 **[−0.09210, −0.04942]**。同蛋白独立 R2 的两项对比同向，统计单位是序列簇。这些比较给出下一阶段必须匹配的目标历史参考。[冻结配置](../results/benchmark/atlas_controls_t02_t04_v1_config.json) · [逐窗绩效与成本](../results/benchmark/atlas_controls_t02_t04_v1_raw.json)
+
 FastFolding 的 12 个蛋白名、26 个编号目录实读 1,040 个快照，覆盖每目录五段八帧抽样。原始快照的物理时钟与母轨迹尚未核实。2JOF 的派生 XTC 有 8,363 帧，但全程时间和步号相同，编号索引有 77 处非相邻跳变。独立赋速的两个 CLN025 开发分支各有可核实的 20 ns 时钟，共享一个起始构象。它们提供两条 16 ns 开发窗，展开 0/2，折叠方向无合格起点。本地原始 FastFolding 的折叠事件数量保留未知。[FastFolding 审计](../results/benchmark/fastfolding_readiness.json)
 
 ## 复现入口
@@ -25,6 +27,7 @@ FastFolding 的 12 个蛋白名、26 个编号目录实读 1,040 个快照，覆
 OPENBLAS_NUM_THREADS=1 python -m scripts.v2_replay_benchmark --out results/benchmark/replay_v1_repeat.json
 python -m scripts.v2_audit_fastfolding --help
 python -m scripts.v2_benchmark_task_coverage --help
+python -m scripts.v2_benchmark_atlas_controls --help
 ```
 
 复现入口要求新的输出文件名。原始轨迹采用本地路径只读访问。基准验收覆盖窗与事件定义、预测前缀与标签隔离、已有目标历史和持久性对照的逐窗计分。新模型的优化与独立确认需使用各自冻结的训练协议、模型和评分记录。

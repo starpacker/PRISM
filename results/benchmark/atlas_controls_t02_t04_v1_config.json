@@ -1,0 +1,51 @@
+{
+  "aggregation": "window/seed mean per protein, equal protein weights within canonical groups, equal group weights within tracks, paired cluster bootstrap",
+  "bootstrap_samples": 5000,
+  "bootstrap_seed": 20261202,
+  "code_commit": "6880a79db2de2f1f5bb8aa62fdcddad693f7c0f4",
+  "cohort_sha256": "b4f4df9e085c23384f1406dc7136c234b9c16ccae546408b8f5dfaee7722c410",
+  "label_archive_sha256": "067c2f74ab5bd58f7d41403cb0bec83befb3f5f442abf48466af60e82c38399c",
+  "matched_origins": "same frozen task instances, risk sets and eligible origin windows for all arms",
+  "metric": {
+    "T02": "mean circular energy score",
+    "T04": "hard event Brier score"
+  },
+  "schema": "prism-benchmark-atlas-controls-v1",
+  "scope": "ATLAS development controls, no test cases",
+  "simple_controls": {
+    "T02": "persistence on the unit-circle embedding",
+    "T04": "no-transition and per-direction event climatology using only train R1"
+  },
+  "source_sha256": {
+    "prism/data.py": "f17affa26acfe79ae68a7f66c790d7cd83b0f9f283ad918d90dac0da51441faa",
+    "prism/v2/atlas.py": "1ec210a493f7d62fd8a8ce3e7752f7d06b55fcf22054d7b7bf7f8b2a8a9fa1cb",
+    "prism/v2/benchmark_scores.py": "0fb44eae06cc8026db1df1d4b30bd7669b5c136da0b804e50d2b7514d88da6f0",
+    "prism/v2/dynamics.py": "1f007ec6bdbb028c2b78e9b1258d3623a04803e0bef84d37c3e825c7ad965e74",
+    "prism/v2/labels.py": "1e5267abf662c6034bdaa4ee267bcb576e279023d98652e08292406495eaa442",
+    "prism/v2/operators.py": "40eac513b2ea40bdb21de4e31a3f39239ff0d390d749c21f9e4cd0b50efcef64",
+    "prism/v2/taskspec.py": "07084f0d7ca1a8ea4e8f2a99881b43a0b647b9f57bcabf29eb3040502b617f02",
+    "scripts/v2_benchmark_atlas_controls.py": "a4edd82394dd33489793b569fa62d089531b2d7f00fd4accc2f89cfceba59fbb",
+    "scripts/v2_benchmark_task_coverage.py": "e990382f3e54f1c873854803f335972b7d53a6e8aac6ccc84a7aa47625a109c7",
+    "scripts/v2_benchmark_task_coverage_v2.py": "7ae442151d5afcb3fd83ddb94bbc04445a02df03ff6d85beb979a31a12bccabd"
+  },
+  "target_history_var": {
+    "T02": "train-only one-step VAR in sin/cos for phi and psi separately; free rollout then atan2 readout",
+    "T04": "train-only one-step VAR on log centroid distance; free rollout then exp readout",
+    "W_ns": 2.0,
+    "fit_window_step": 5,
+    "fitted_state_scalars": {
+      "T02": 42,
+      "T04": 21
+    },
+    "history_frames": 21,
+    "prediction_ns": 5.0,
+    "ridge": 0.0001,
+    "rollout_samples": 32,
+    "seeds": [
+      20261128,
+      20261129,
+      20261130
+    ],
+    "stride_ns": 0.1
+  }
+}
