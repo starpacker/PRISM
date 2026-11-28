@@ -1,0 +1,40 @@
+{
+  "audit_code_sha256": "d6496a4f9f218d0b6da996cf61ea6e49169bcf09ea0fec16121b57d5fc9948cf",
+  "case_length_range": [
+    41,
+    1144
+  ],
+  "component_members": 160,
+  "failures": [],
+  "independent_components": 128,
+  "length_subgroups": {
+    "above_training": 95,
+    "below_training": 5,
+    "within_training": 28
+  },
+  "opening_audit": {
+    "command": [
+      "strace",
+      "-f",
+      "-qq",
+      "-s",
+      "1024"
+    ],
+    "counted_open_syscall_lines": 5494,
+    "reproduced_all_fields_except_run_commit": true,
+    "static_pdb_paths": 140,
+    "trace_sha256": "dd55a98edf796ea211000abcc91f6f4ffc652d89cc9d61d949bb3c7e016f72cf",
+    "trajectory_or_hdf5_open_attempts": 0
+  },
+  "outside_published_mdgen_train_val": 5,
+  "overlapping_components": 0,
+  "registry_sha256": "b847e2303f0fea1e6f09ebfcd567478c02ff12588f9d1ab1d0bb3ad000e0ed12",
+  "retained_reference_files": 384,
+  "static_chi1_tasks": 256,
+  "static_failures": 0,
+  "static_local_tasks": 1536,
+  "training_length_range": [
+    60,
+    149
+  ]
+}
