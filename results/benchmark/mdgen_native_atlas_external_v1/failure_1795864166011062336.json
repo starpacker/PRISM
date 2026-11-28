@@ -1,0 +1,17 @@
+{
+  "config_sha256": "10012ba8f67a5a0dcbfccb1bfcfe4b6012e142034f6f8b0e68a97af6061f552b",
+  "elapsed_seconds": 7.436736550182104,
+  "job": {
+    "draw": 0,
+    "index": 0,
+    "origin": 20,
+    "path": "results/benchmark/mdgen_native_atlas_external_v1/6oz1_A_0020_s0.npz",
+    "seed": 2249760630,
+    "system": "6oz1_A"
+  },
+  "peak_allocated_bytes": 44322826240,
+  "peak_reserved_bytes": 44354764800,
+  "session": 1795864166011062336,
+  "system": "6oz1_A",
+  "traceback": "Traceback (most recent call last):\n  File \"/liuyutian/PRISM/scripts/v2_run_mdgen_external_expansion.py\", line 132, in run\n    coords,_=entry[\"rollout\"](model,batch)\n             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\n  File \"/liuyutian/Aevum/.venv/mdgen/mdgen_source_81482a4/sim_inference.py\", line 80, in rollout\n    atom14, _ = model.inference(expanded_batch)\n                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/liuyutian/Aevum/.venv/mdgen/mdgen_source_81482a4/mdgen/wrapper.py\", line 407, in inference\n    prep = self.prep_batch(batch)\n  File \"/liuyutian/Aevum/.venv/mdgen/mdgen_source_81482a4/mdgen/wrapper.py\", line 307, in prep_batch\n    offsets = get_offsets(rigids[:, 0:1], rigids)\n  File \"/liuyutian/Aevum/.venv/mdgen/mdgen_source_81482a4/mdgen/utils.py\", line 14, in get_offsets\n    return ref_frame.invert().compose(rigids).to_tensor_7()\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/liuyutian/Aevum/.venv/mdgen/mdgen_source_81482a4/mdgen/rigid_utils.py\", line 1152, in to_tensor_7\n    tensor[..., :4] = self._rots.get_quats()\n                      ~~~~~~~~~~~~~~~~~~~~^^\n  File \"/liuyutian/Aevum/.venv/mdgen/mdgen_source_81482a4/mdgen/rigid_utils.py\", line 531, in get_quats\n    quats = rot_to_quat(self._rot_mats)\n  File \"/liuyutian/Aevum/.venv/mdgen/mdgen_source_81482a4/mdgen/rigid_utils.py\", line 209, in rot_to_quat\n    _, vectors = torch.linalg.eigh(k)\n                 ~~~~~~~~~~~~~~~~~^^^\nRuntimeError: cusolver error: CUSOLVER_STATUS_INTERNAL_ERROR, when calling `cusolverDnXsyevBatched( handle, params, jobz, uplo, n, CUDA_R_32F, reinterpret_cast<void*>(A), lda, CUDA_R_32F, reinterpret_cast<void*>(W), CUDA_R_32F, bufferOnDevice, workspaceInBytesOnDevice, bufferOnHost, workspaceInBytesOnHost, info, batchSize)`. If you keep seeing this error, you may use `torch.backends.cuda.preferred_linalg_library()` to try linear algebra operators with other supported backends. See https://pytorch.org/docs/stable/backends.html#torch.backends.cuda.preferred_linalg_library\n"
+}
