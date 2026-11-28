@@ -1,7 +1,7 @@
 """Train and evaluate a query-conditioned context projector on frozen ATLAS tracks."""
 
 from argparse import ArgumentParser
-from collections import defaultdict
+from collections import Counter, defaultdict
 from dataclasses import dataclass, replace
 import gzip
 from hashlib import sha256
@@ -374,14 +374,17 @@ def measure(case, query, models, target, context, timings, *, operator_condition
     return rows, np.stack(per_seed, axis=-1)
 
 
-def fit_utility(records):
+def fit_utility(records, *, equal_family=False):
     groups = defaultdict(int)
     for case, query, _, static, full, gains in records:
         groups[case.metadata["cluster"], query.family] += len(gains)
+    families = Counter(family for _, family in groups)
     blocks, deviations, baseline = [], defaultdict(list), defaultdict(lambda: defaultdict(list))
     for case, query, _, static, full, gains in records:
         n, k = gains.shape
         weight = 1 / (groups[case.metadata["cluster"], query.family] * k)
+        if equal_family:
+            weight /= families[query.family]
         block = (query, static.reshape(n * k, -1), full.reshape(n * k, -1), gains.ravel(), np.full(n * k, weight))
         blocks.append(block)
         deviations[query.family].append((np.abs(gains).ravel(), np.full(n * k, weight)))
