@@ -1,0 +1,46 @@
+import numpy as np
+import pytest
+
+from prism.v2.relational_dynamics import KINDS, FEATURE_COUNT, RelationalDynamics, generate_paths
+
+
+def model():
+    drift = np.zeros(FEATURE_COUNT)
+    typed = np.zeros((len(KINDS), FEATURE_COUNT))
+    drift[2] = .13  # last increment
+    drift[7:] = .09  # shared incoming messages
+    log_variance = np.zeros_like(drift)
+    log_variance[0] = -4.
+    return RelationalDynamics(drift, typed, log_variance, typed.copy())
+
+
+def test_set_equivariance_ragged_histories_and_cross_variable_influence():
+    kinds = ['torsion', 'distance', 'soft_contact', 'angle', 'gyration']
+    obs = [[3.1, -3.12], [.19], [.2, .8, .6], [.65], [.85, 1.1]]
+    refs = [-3.12, .24, 0., np.pi, 1.]
+    z = np.random.default_rng(74).normal(size=(1, 5, 6, 5))
+    def run(order):
+        return generate_paths(model(), [kinds[i] for i in order], [obs[i] for i in order],
+                              [refs[i] for i in order], innovations=z[...,order])
+    a = run([0, 1, 2, 3, 4])
+    permutation = [2, 0, 4, 3, 1]
+    np.testing.assert_allclose(a[...,permutation], run(permutation), atol=2e-13)
+    assert (np.abs(a[...,0]) <= np.pi).all()
+    assert (a[...,[1,4]] > 0).all()
+    assert ((a[...,2] >= 0) & (a[...,2] <= 1)).all()
+    assert ((a[...,3] >= 0) & (a[...,3] <= np.pi)).all()
+    obs[1] = [.55]
+    assert not np.allclose(a[...,0], run([0, 1, 2, 3, 4])[...,0])
+
+
+def test_singleton_clock_phase_history_and_noise_contract():
+    m = model()
+    assert m.stride_ns == .1
+    def sample(values):
+        return generate_paths(m, ['torsion'], [values], [-.5], seed=42, draws=3, steps=7)
+    np.testing.assert_allclose(sample([3.0, -3.1]), sample([3.0+2*np.pi, -3.1]), atol=2e-13)
+    assert not np.allclose(sample([-3.1]), sample([3.0, -3.1]))
+    with pytest.raises(ValueError):
+        generate_paths(m, ['distance'], [[0.]], [1.], seed=0, draws=2, steps=2)
+    with pytest.raises(ValueError):
+        generate_paths(m, ['distance'], [[1.]], [1.], innovations=np.zeros((1,2,2,2)))
