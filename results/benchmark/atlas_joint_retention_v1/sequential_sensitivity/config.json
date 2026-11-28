@@ -1,0 +1,47 @@
+{
+  "averaged_rule": "select spatial program by unweighted mean of its legal H predicted gains, then maximize gain over H within program",
+  "calibrated_rule": "pick a single typical H for each family and physical program by mean cluster-weighted crossfit R1 loss; select spatial program using that H's frozen predicted gain, then maximize gain over legal H within chosen program",
+  "calibrated_stage_one_action_indices": {
+    "T02": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "T04": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "T11": [
+      2,
+      4,
+      6,
+      8
+    ]
+  },
+  "code_sha256": "25ceded310c6903d73aa607ed15a9fe3f029661420565c45c3f29f618f19366e",
+  "commit": "b3f34baa71a9a2d0730dd9ead9388d60943faae4",
+  "metrics": "use same matched path scores, cluster bootstrap seed and aggregation; no new model fits, data, labels or confirmation",
+  "parents": {
+    "config.json": "1808ba20a6bfefa337d53c8b9d906108361165fb4c985866c1e882da1f65501d",
+    "fit.json": "032975f9e72bc4d0f4cce9a0e3971de53f94ceb48ab52d7240f7c0d054a728ce",
+    "oof.json.gz": "b42379f3f73d385a5a21fc9d1071a60d7d018fcc3f9fecfb96bce95de2a7a6c6",
+    "raw.json.gz": "e3e42b087499192fca4ed532d9c38e70ecdfdbaffbf9bea124a4b77e8c1457a6",
+    "summary.json": "d41097883a7c4989767d17d9fef94d8ba74f1135b0c4622bd8b9374bbb07b8ca"
+  },
+  "registration_context": "primary nine-cell development results were known; both controls fixed before computing these comparisons",
+  "same_action_space": [
+    "target_1",
+    "target_2",
+    "target_long",
+    "bend_1",
+    "bend_2",
+    "contact_1",
+    "contact_2",
+    "span_1",
+    "span_2"
+  ],
+  "schema": "prism-atlas-sequential-posthoc-sensitivity-v1"
+}
