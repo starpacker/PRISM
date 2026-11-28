@@ -1,0 +1,16 @@
+{
+  "commit": "0e5ffced7353966f728f358d1dac247b32f81030",
+  "existing_label_sha256": "4c7effbe8037ec298e2dfc5c71f250b78b43e94de32f7b4218a476ce519902ad",
+  "horizon_ns": 5,
+  "observed_ns": 2,
+  "primary": "Joint CDF Brier at all 49 identifiable leads",
+  "sources": {
+    "/liuyutian/PRISM/scripts/v2_register_compound_rotamer.py": "2fc47d417af5e97f0022e701a180228bc93e79855fd2326c8f642b6929a6f3c7",
+    "prism/v2/compound_rotamer.py": "c17221be127df168c1044963a49e4ee456b8a391e6d19d667e0f0ff29e73c94a",
+    "results/benchmark/atlas_region_proposer_v1/config.json": "cb6a2e68c6412516f98fc3237818d3b18b82153bd401295bee98fa0e49f01ef6",
+    "results/benchmark/atlas_t03_rotamer_v1/config.json": "d19def0b017c9719ddeabf902998a96dedd34af69b01490b5cb7b64e70522947"
+  },
+  "split": "120 canonical R1 training proteins; existing 111 R1/R2/R3 development trajectories; no confirmation or test data used",
+  "stride_ns": 0.1,
+  "task": "AND of the two preexisting T03 chi1 passages on a protein. Same original risk condition for each, paired origins; the first joint hit is the later child onset, or right-censored. Predict curves by applying AND within the same generated draw, then averaging."
+}
