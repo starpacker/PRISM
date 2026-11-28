@@ -1,0 +1,733 @@
+{
+  "arms": [
+    "target_short",
+    "target5",
+    "expanded",
+    "replace_region",
+    "matched",
+    "sparse",
+    "fold_ranked"
+  ],
+  "blocks": {
+    "fit": [
+      30,
+      316,
+      3
+    ],
+    "held": [
+      684,
+      948,
+      4
+    ],
+    "select": [
+      392,
+      604,
+      4
+    ]
+  },
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 20261208,
+  "brier_margin": 0.01,
+  "clock": {
+    "dwell_frames": 2,
+    "grid_stride_ns": 0.1,
+    "horizon_frames": 50,
+    "native_stride_ps": 10,
+    "observed_frames": 21
+  },
+  "clocks": "Each arm only retains its declared raw physical samples, with identical 2 ns observation and 5 ns forecast. R1 A-block representation ridge uses native targets but only retained initial histories as inputs. One-step VAR fits full R1 physical transitions without threshold, direction, or future event labels.",
+  "code_commit": "3699521e51cc6be385683e39fbd609ed3f218ae1",
+  "development_case_identities": [
+    [
+      "1a62_A",
+      "ATLAS:1a62_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "1ail_A",
+      "ATLAS:1ail_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "1b2s_E",
+      "ATLAS:1b2s_E",
+      "validation_replica",
+      2
+    ],
+    [
+      "1bxy_A",
+      "ATLAS:1bxy_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "1by2_A",
+      "ATLAS:1by2_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "1ctf_A",
+      "ATLAS:1ctf_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "2xdg_A",
+      "ATLAS:2xdg_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "2p6v_A",
+      "ATLAS:2p6v_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "2qhq_B",
+      "ATLAS:2qhq_B",
+      "validation_replica",
+      2
+    ],
+    [
+      "2wzo_A",
+      "ATLAS:2wzo_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "2g7o_A",
+      "ATLAS:2g7o_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "3zfn_A",
+      "ATLAS:3zfn_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "3kde_C",
+      "ATLAS:3kde_C",
+      "validation_replica",
+      2
+    ],
+    [
+      "4qb0_A",
+      "ATLAS:4qb0_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "1fk5_A",
+      "ATLAS:1fk5_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "1upt_D",
+      "ATLAS:1upt_D",
+      "validation_replica",
+      2
+    ],
+    [
+      "1g2r_A",
+      "ATLAS:1g2r_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "7bwf_B",
+      "ATLAS:7bwf_B",
+      "validation_replica",
+      2
+    ],
+    [
+      "4jmu_A",
+      "ATLAS:4jmu_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "1y0n_A",
+      "ATLAS:1y0n_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "6cka_B",
+      "ATLAS:6cka_B",
+      "validation_replica",
+      2
+    ],
+    [
+      "2zfz_D",
+      "ATLAS:2zfz_D",
+      "validation_replica",
+      2
+    ],
+    [
+      "1vr8_A",
+      "ATLAS:1vr8_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "2i9x_A",
+      "ATLAS:2i9x_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "2qsk_A",
+      "ATLAS:2qsk_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "5dje_B",
+      "ATLAS:5dje_B",
+      "validation_replica",
+      2
+    ],
+    [
+      "3fn2_B",
+      "ATLAS:3fn2_B",
+      "validation_replica",
+      2
+    ],
+    [
+      "3zzo_A",
+      "ATLAS:3zzo_A",
+      "validation_replica",
+      2
+    ],
+    [
+      "3o0g_D",
+      "ATLAS:3o0g_D",
+      "validation_replica",
+      2
+    ],
+    [
+      "6fub_B",
+      "ATLAS:6fub_B",
+      "validation_replica",
+      2
+    ],
+    [
+      "1a62_A",
+      "ATLAS:1a62_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "1ail_A",
+      "ATLAS:1ail_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "1b2s_E",
+      "ATLAS:1b2s_E",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "1bxy_A",
+      "ATLAS:1bxy_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "1by2_A",
+      "ATLAS:1by2_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "1ctf_A",
+      "ATLAS:1ctf_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "2xdg_A",
+      "ATLAS:2xdg_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "2p6v_A",
+      "ATLAS:2p6v_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "2qhq_B",
+      "ATLAS:2qhq_B",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "2wzo_A",
+      "ATLAS:2wzo_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "2g7o_A",
+      "ATLAS:2g7o_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "3zfn_A",
+      "ATLAS:3zfn_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "3kde_C",
+      "ATLAS:3kde_C",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "4qb0_A",
+      "ATLAS:4qb0_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "1fk5_A",
+      "ATLAS:1fk5_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "1upt_D",
+      "ATLAS:1upt_D",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "1g2r_A",
+      "ATLAS:1g2r_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "7bwf_B",
+      "ATLAS:7bwf_B",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "4jmu_A",
+      "ATLAS:4jmu_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "1y0n_A",
+      "ATLAS:1y0n_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "6cka_B",
+      "ATLAS:6cka_B",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "2zfz_D",
+      "ATLAS:2zfz_D",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "1vr8_A",
+      "ATLAS:1vr8_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "2i9x_A",
+      "ATLAS:2i9x_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "2qsk_A",
+      "ATLAS:2qsk_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "5dje_B",
+      "ATLAS:5dje_B",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "3fn2_B",
+      "ATLAS:3fn2_B",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "3zzo_A",
+      "ATLAS:3zzo_A",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "3o0g_D",
+      "ATLAS:3o0g_D",
+      "validation_replica_3",
+      3
+    ],
+    [
+      "6fub_B",
+      "ATLAS:6fub_B",
+      "validation_replica_3",
+      3
+    ]
+  ],
+  "draws": 32,
+  "estimand": "Select memory allocations on A/B of R1 only, retaining identical physical programs. Target keeps at least two samples, each auxiliary keeps at least one, exactly 40 bytes total. Train the same three engines or restore their fixed snapshots, compare with previous exact same-layout history and apply the chosen lengths to the matched replacement. R2/R3 used only after sealing.",
+  "expected_windows": {
+    "validation_replica": 1323,
+    "validation_replica_3": 1323
+  },
+  "history_menu": {
+    "1": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "2": [
+      [
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        1
+      ],
+      [
+        3,
+        1,
+        1
+      ]
+    ]
+  },
+  "methods": [
+    "mixed_var",
+    "shared_step",
+    "shared_path"
+  ],
+  "metric": "Native terminal event Brier, average over seeds then windows within each canonical cluster, aggregate clusters equally. Lower is better. Rank transfer by matched cluster and query. A material representation difference needs magnitude \u22650.01; sub-margin rollout differences are unresolved.",
+  "min_material_query_pairs": 20,
+  "operator_control": "Replace physical binding with the archived same-operator disjoint counterpart, retain the same target and history lengths. Compare also equal-search matched and sparse arms.",
+  "outcomes_git_blobs": {
+    "results/benchmark/atlas_t04_volatility_memory_seed2_v1.raw.json.gz": "0e79f28cd7bc22b9c3ba695fe92fdf7daedc13d4",
+    "results/benchmark/atlas_t04_volatility_memory_v1.raw.json.gz": "2b780f0eec53b19acdaaf9432106205db4195176",
+    "results/benchmark/contact_memory_atlas_v1.raw.json.gz": "c99d4df47a9377e4789da15a5c19fc3411b47300",
+    "results/benchmark/projector_atlas_r3_scored_v1.raw.json.gz": "adbc09f4df82e4778a89db6de5ae9e8921fe05d9",
+    "results/benchmark/projector_atlas_r3_v1.coverage.json": "ea2c1764a5186c15765804d307d855659f1b79da",
+    "results/benchmark/task_coverage_atlas_t02_t04_v2_raw.json": "9b30faeae2c190e17669e2999275ef5500b7b5cd"
+  },
+  "paired_contrasts": [
+    [
+      "expanded",
+      "replace_region"
+    ],
+    [
+      "matched",
+      "sparse"
+    ],
+    [
+      "expanded",
+      "target5"
+    ],
+    [
+      "expanded",
+      "target_short"
+    ],
+    [
+      "matched",
+      "target5"
+    ],
+    [
+      "fold_ranked",
+      "target5"
+    ]
+  ],
+  "predictors": "R1 per-layout full physical one-step VAR rolls scalar queues. The shared-step checkpoint is the prior 120-R1 T03/T04 model. Shared-path reuses the three existing 30-R1 calibrated models. The engines differ in training recipe and data; report scores without causal attribution to calibration alone. Restore the strongest two archived target-only rolling models exactly at 24 bytes.",
+  "reversal_limit": 0.1,
+  "seeds": [
+    20261128,
+    20261129,
+    20261130
+  ],
+  "seeds_rule": "Same native standardized target innovations across both rolling fits and all other arms. Reserve four extra streams independent of the original two and order auxiliary operators deterministically.",
+  "selection": "Use the same linear representation critic. Choose on the B-block risk, prefer the original allocation on an exact tie. Candidate programs were already chosen on B so R1 B score is descriptive only.",
+  "setup": "Use already archived common-capacity choices. R2 and R3 are independently infused with native initialization prefixes. Report native denominator and archive-available subset by track. For missing R1 choices the expanded policy falls back to H5. Never inspect the current case's future for membership, mapping, readout, weights, normalization, or condition. No unseen/confirmation used.",
+  "sources": {
+    "data/splits/global_canonical.json": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+    "prism/data.py": "f17affa26acfe79ae68a7f66c790d7cd83b0f9f283ad918d90dac0da51441faa",
+    "prism/v2/atlas.py": "1ec210a493f7d62fd8a8ce3e7752f7d06b55fcf22054d7b7bf7f8b2a8a9fa1cb",
+    "prism/v2/context_projector.py": "b372365c56f1e9c3ddcf6bdc30c794835bcb68d21572baf18bf0f902d87acf6f",
+    "prism/v2/labels.py": "aafb4c1c8122ed4bbbb719a49106a07202850d9018fd1750afb943fd9be5ae41",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "prism/v2/proposer_probes.py": "5fbcdd0e2683a7648a7f239e0caad7766f51b8b646735d5bda082f6430b9a8f2",
+    "prism/v2/query_projector.py": "1de9f753369163425cc367443304724cf44664a63d4d95de80f206a18f3ab67a",
+    "prism/v2/region_proposer.py": "31c134080e7b5f83aa41fb1c82bf56b4cd6d096ca599ca1537f870055dca59d1",
+    "prism/v2/relational_dynamics.py": "78d374c36978ec9b3ba69031772de1b2763db9a336afad97ff70c3489b594fbb",
+    "prism/v2/sidechain_proposer.py": "4932c71807964471a7326c505f8539964a6879d1f529e9877ef7754fa335223f",
+    "prism/v2/taskspec.py": "a43a50053debefb7f5ee1c29b7ccb949b5279df9a7e7d68ea047d52315d40caa",
+    "prism/v2/volatility_memory.py": "e25246e1f0da7df177416a9a2f46e75544d638472892fd211a30333961747089",
+    "prism/v3/auxiliary_opportunity.py": "57c868142952cfe913987ebc103a897850870827c49540c452ff8f255a5828d1",
+    "prism/v3/conditional_auxiliary.py": "59004ec0c340f7fdca5049a42019e20a07e26f57d8590985db7d58a6db141361",
+    "prism/v3/contact_region.py": "787d3ab70f804241dd5ac0c3d6a8f11ada95d8900c87eaa4b6f164cc623376a7",
+    "prism/v3/mixed_history_var.py": "9ea458e8ff76a7dc405cf392acc90452ac43527eec0d3c3a9c9380666db823fa",
+    "prism/v3/physical_var.py": "5022b3a934eeda9b4e10023de6a991cbf13535389e640187bd8db90bf1759cba",
+    "prism/v3/region_critic.py": "d1dd0a3b592dab60bb165f560bc4f9f3976979b144215a14d526424d03619226",
+    "prism/v3/region_library.py": "91d12d5b08418e6156afb869655f17574294bef3e747225a746aea6cadb8ec75",
+    "results/benchmark/atlas_region_proposer_v1/config.json": "cb6a2e68c6412516f98fc3237818d3b18b82153bd401295bee98fa0e49f01ef6",
+    "results/benchmark/atlas_relational_multistep_v2/seed_20261231.json": "8b0e6f7c8f092fa61b19702860f90ed2b37ad24a5c243294756d0b167a1cc53b",
+    "results/benchmark/atlas_relational_multistep_v2/seed_20270101.json": "3ac39028e14826b934a1c3026eeaa5bb49b013e60c184b6ef7261d443ea603e2",
+    "results/benchmark/atlas_relational_multistep_v2/seed_20270102.json": "b4496e1a1119cb43feac42cfaba95d911a914a6ac63d33aefe73821404333146",
+    "results/benchmark/atlas_t04_volatility_memory_seed2_v1.fit.json": "7505e6dc9018f36a85d1989aa92d8ae56b027056d6f6f8a6e272cbb6c324a24d",
+    "results/benchmark/atlas_t04_volatility_memory_v1.fit.json": "e4f57ec0f1544c62c8f561d2666ee0d8b4972a6276f12fd01cb67d8c83fac6a6",
+    "results/benchmark/atlas_v3_auxiliary_opportunity_v1/config.json": "aac963810432facee4963367caefbd5ad7a792a2773a375349790fe0cde80c02",
+    "results/benchmark/atlas_v3_auxiliary_opportunity_v1/scores.json.gz": "0a893609ca3b5c7de6331565039a075353b23387c5cf402f26bf59bbd1dad549",
+    "results/benchmark/atlas_v3_auxiliary_opportunity_v2/config.json": "16fae5f5cc876385b335ad4b387543b9ac7f6c2053dad742337f13f36f587e58",
+    "results/benchmark/atlas_v3_conditional_auxiliary_t04_v1/config.json": "b7a32b1e04e1771bdbc2cc943675e11455000e428ce2d196a9c73d7d5809e458",
+    "results/benchmark/atlas_v3_conditional_auxiliary_v1/dynamics.json": "7719a3c68f954dc8986a22b64dc660aeddbf12506eabe8c91ec66744d75b64c8",
+    "results/benchmark/atlas_v3_region_capacity_v1/config.json": "a8f8031b66fae5fdbbaaa34111e8971e0773d2dda9fce70ef6f9d9ae3ebc7c27",
+    "results/benchmark/atlas_v3_region_capacity_v1/decisions.json.gz": "b9265b03b8ab64b1e8eba5fdc2c639bead88d2e53639ba99c7e298bc44e71a5c",
+    "results/benchmark/atlas_v3_region_coverage_v1/config.json": "4df825427f4214fe9a5dece6576e9615f3bfdb4739f2d53530fb5fa7dac77fc8",
+    "results/benchmark/atlas_v3_region_coverage_v1/decisions.json.gz": "075df34379ae1fb50c2ccb7ccfc111fcddbffe31030a19fcfd55fcd5c44270a0",
+    "results/benchmark/atlas_v3_region_coverage_v1/selection_evidence.json.gz": "4125cb3393a7e1d049e84f8aab3761183de36f82b7076ec35cb3f62b2bacc2cd",
+    "results/benchmark/atlas_v3_t04_region_replica_v1/config.json": "dc9753d04d48e1c98a63a974b2f1cfe6d55c3d47ed26fcc7302c853f6707d53a",
+    "results/benchmark/atlas_v3_t04_region_replica_v1/fit.json.gz": "996884c32e3516811c76bce40629af49ddf38f66551c495b6dfa764b4b085872",
+    "results/benchmark/atlas_v3_t04_region_replica_v1/forecast.json.gz": "f43c474d476f9bd1d6f44bcbe3c9313e31e56bf14c6748a74210b7d020961da8",
+    "results/benchmark/replay_v1.config.json": "7b3775ee9faeaca8ff9df062bd707029daa64ec11ec10a1ce24b02e93546813a",
+    "scripts/v2_benchmark_atlas_contact_volatility.py": "3faba6304bbd9f45ff43fe3779d2debd1d33d568b7bcbcd8ebc0c7175b59671d",
+    "scripts/v2_benchmark_atlas_context.py": "e07c5cefd689bf767c4203f12b3d00ed95883bae864cc2669ebd465225d897d2",
+    "scripts/v2_benchmark_atlas_rotamer.py": "75b3de12555426e638199920fe0ab2ae3277bed440478069f287b979c9271e8b",
+    "scripts/v2_benchmark_atlas_shared_kernel.py": "73dd436b14c91230fbab03169a97d62c5f1f3aea7424a2d5e8f5ca08b64ef1a1",
+    "scripts/v2_benchmark_task_coverage.py": "e990382f3e54f1c873854803f335972b7d53a6e8aac6ccc84a7aa47625a109c7",
+    "scripts/v2_evaluate_deployed_prism.py": "662d2701b5c06d8f96cb4ad276c2357f09ed7820e2f4df89813ea21504033c9a",
+    "scripts/v2_replay_benchmark.py": "05f065583825ebf7dd809f9640cc519197dc18a06a47a7c364c541fd96984005",
+    "scripts/v2_replay_t03_taskspec.py": "989668ff3c813221f0e3e913c40fc7f33de274f2640ec65d7bdeac19333fc951",
+    "scripts/v2_train_region_proposer.py": "952e5d55924b4937f6424d8742d21beb459eefbf065b9158f5a79ef65c137e2a",
+    "scripts/v3_atlas_conditional_auxiliary_t04.py": "6b3df93dffa715036589af4cac8dec8182bb09afe45538507c25a3ec42dbd626",
+    "scripts/v3_audit_auxiliary_opportunity.py": "85d7ea20ce7b31ee68d85b47fd863c9c138358a5c1c8e4e26d9921703f773f48",
+    "scripts/v3_audit_region_coverage.py": "5090bac425fb8ba784f23222db9e872d8e62769b9ffb267d39dc650a1de0a95a",
+    "scripts/v3_check_region_capacity.py": "7694063491deb9d5fc91ad003822e666e547522d6e6e070363dc26d808305cbb",
+    "scripts/v3_reallocate_t04_history.py": "be1615ca934690e3703f84ad66afdb26daa31b9bf3120ac3587056297d3ed830",
+    "scripts/v3_replay_t04_region.py": "bd23c57e6865f372eefbefd524e03f122c1d6a8236994bd5b43e10502f85c286"
+  },
+  "training_case_identities": [
+    [
+      "1a62_A",
+      "ATLAS:1a62_A",
+      "train",
+      1
+    ],
+    [
+      "1ail_A",
+      "ATLAS:1ail_A",
+      "train",
+      1
+    ],
+    [
+      "1b2s_E",
+      "ATLAS:1b2s_E",
+      "train",
+      1
+    ],
+    [
+      "1bxy_A",
+      "ATLAS:1bxy_A",
+      "train",
+      1
+    ],
+    [
+      "1by2_A",
+      "ATLAS:1by2_A",
+      "train",
+      1
+    ],
+    [
+      "1ctf_A",
+      "ATLAS:1ctf_A",
+      "train",
+      1
+    ],
+    [
+      "1fk5_A",
+      "ATLAS:1fk5_A",
+      "train",
+      1
+    ],
+    [
+      "1g2r_A",
+      "ATLAS:1g2r_A",
+      "train",
+      1
+    ],
+    [
+      "1upt_D",
+      "ATLAS:1upt_D",
+      "train",
+      1
+    ],
+    [
+      "1vr8_A",
+      "ATLAS:1vr8_A",
+      "train",
+      1
+    ],
+    [
+      "1y0n_A",
+      "ATLAS:1y0n_A",
+      "train",
+      1
+    ],
+    [
+      "2g7o_A",
+      "ATLAS:2g7o_A",
+      "train",
+      1
+    ],
+    [
+      "2i9x_A",
+      "ATLAS:2i9x_A",
+      "train",
+      1
+    ],
+    [
+      "2p6v_A",
+      "ATLAS:2p6v_A",
+      "train",
+      1
+    ],
+    [
+      "2qhq_B",
+      "ATLAS:2qhq_B",
+      "train",
+      1
+    ],
+    [
+      "2qsk_A",
+      "ATLAS:2qsk_A",
+      "train",
+      1
+    ],
+    [
+      "2wzo_A",
+      "ATLAS:2wzo_A",
+      "train",
+      1
+    ],
+    [
+      "2xdg_A",
+      "ATLAS:2xdg_A",
+      "train",
+      1
+    ],
+    [
+      "2zfz_D",
+      "ATLAS:2zfz_D",
+      "train",
+      1
+    ],
+    [
+      "3fn2_B",
+      "ATLAS:3fn2_B",
+      "train",
+      1
+    ],
+    [
+      "3kde_C",
+      "ATLAS:3kde_C",
+      "train",
+      1
+    ],
+    [
+      "3o0g_D",
+      "ATLAS:3o0g_D",
+      "train",
+      1
+    ],
+    [
+      "3zfn_A",
+      "ATLAS:3zfn_A",
+      "train",
+      1
+    ],
+    [
+      "3zzo_A",
+      "ATLAS:3zzo_A",
+      "train",
+      1
+    ],
+    [
+      "4jmu_A",
+      "ATLAS:4jmu_A",
+      "train",
+      1
+    ],
+    [
+      "4qb0_A",
+      "ATLAS:4qb0_A",
+      "train",
+      1
+    ],
+    [
+      "5dje_B",
+      "ATLAS:5dje_B",
+      "train",
+      1
+    ],
+    [
+      "6cka_B",
+      "ATLAS:6cka_B",
+      "train",
+      1
+    ],
+    [
+      "6fub_B",
+      "ATLAS:6fub_B",
+      "train",
+      1
+    ],
+    [
+      "7bwf_B",
+      "ATLAS:7bwf_B",
+      "train",
+      1
+    ]
+  ],
+  "unresolved_limit": 0.5
+}
