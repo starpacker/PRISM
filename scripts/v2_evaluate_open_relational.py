@@ -121,8 +121,9 @@ def pair_summary(sub,model,control,match=None):
     return ev.compare_group(sub,model,control,match)
 
 
-def score_kernels(workers):
-    from prism.v2.labels import label_future
+def score_kernels(workers,output=None):
+    output=DEST if output is None else Path(output)
+    output.mkdir(parents=True,exist_ok=True)
     from scripts import v2_benchmark_atlas_controls as controls
     for k in KERNELS:
         seal=ev.json_file(DEST/f"seal_{k}.json")
@@ -174,11 +175,11 @@ def score_kernels(workers):
         scalar["zero"]=0.
         norm.append(dict(**{z:r[z] for z in ("system","track","replica","cluster","query","origin","family","kind")},index=i,
              event_lead=e,scores=scalar,seeded=seeded,states=states))
-    ev.packed_write(DEST/"scored.json.gz",dict(rows=norm))
-    metrics(norm)
+    ev.packed_write(output/"scored.json.gz",dict(rows=norm))
+    metrics(norm,output)
 
 
-def metrics(rows):
+def metrics(rows,output):
     groups=defaultdict(list)
     for r in rows:groups[r["track"]+"/"+r["family"]].append(r)
     out={}
@@ -208,7 +209,7 @@ def metrics(rows):
         comparisons["interaction"]={"all":pair_summary(sub,"interaction","zero")}
         out[role]=dict(n=len(sub),clusters=len({r["cluster"] for r in sub}),actions={a:dict(Counter(len(r["states"][a]["kinds"])-1 for r in sub))
              for a in arm0},comparisons=comparisons)
-    ev._write(DEST/"summary.json",dict(roles=out,scored_sha256=ev.digest(DEST/"scored.json.gz"),reference_windows=len(rows),
+    ev._write(output/"summary.json",dict(roles=out,scored_sha256=ev.digest(output/"scored.json.gz"),reference_windows=len(rows),
         sources={str(v):ev.digest(v) for v in (DEST/"seal_one.json",DEST/"seal_multi.json",BASE/"atlas_joint_retention_v1/raw.json.gz",
             ev.PRIOR/"targets.json.gz",ev.DEST/"scored.json.gz")}))
 
@@ -266,14 +267,71 @@ def restore(workers):
     for k in KERNELS:predict_kernel(k,workers,restore=True)
 
 
+def audit():
+    from prism.v2.deployment import generate_forecasts
+    from prism.v2.relational_dynamics import load_model
+    from prism.v2.labels import label_future
+    from scripts import v2_benchmark_atlas_context as prior
+    cfg,q,_=ev.inputs()
+    raw=ev.rows_file(DEST/"scored.json.gz")["rows"]
+    probes=ev.json_file(DEST/"replay.json")["probes"]
+    states,rows=selected()
+    wanted={r["i"] for r in probes}
+    jobs=[(c,[(i,r) for i,r in g if i in wanted],p) for c,g,p in ev.case_jobs() if any(i in wanted for i,_ in g)]
+    truth={i:(v,t,e) for j in jobs for i,v,t,e in ev.reference_case(j)}
+    max_error=0.
+    for probe in probes:
+        i=probe["i"]
+        kernel=probe["kernel"]
+        mode=probe["mode"].removesuffix("_policy")
+        x,y,_=truth[i]
+        f=q["rows"][i]["family"]
+        p=states[i,rows[i][mode+"_own"]["signature"]]
+        label=label_future(p.task,np.r_[x,y],20)
+        for seed in SEEDS:
+            m=load_model(KERNELS[kernel]/f"seed_{seed}.json")
+            for j,ss in enumerate(cfg["sample_seeds"][f]):
+                z=ev.innovations([q["rows"][i]],f,ss,cfg["draws"][f],len(p.kinds))
+                paths=generate_forecasts(m,[p],innovations=z)[...,0]
+                val=float(prior.score_ensembles(p.task,f,paths[:,None],[label])[0,0])
+                max_error=max(max_error,abs(raw[i]["seeded"][kernel+"/"+mode+"_own"][f"{seed}_{j}"]-val))
+    if max_error>1e-12:raise ValueError("independent registered loss differs from scored physical samples")
+    modes=ev.rows_file(DEST/"selection.json.gz")
+    prep={}
+    for mode,systems in modes["policies"].items():
+        totals=defaultdict(float)
+        for v in systems:
+            for a in v["selected"]: totals[a["arm"]]+=a["elapsed_s"]
+        prep[mode]=dict(totals)
+    kernels={}
+    for key in KERNELS:
+        chunks=ev.rows_file(DEST/f"forecasts_{key}.json.gz")["chunks"]
+        kernels[key]=dict(paths=sum(len(b["ids"])*b["draws"]*9 for b in chunks),
+                          worker_generate_seconds=sum(sum(b["seconds"].values()) for b in chunks),
+                          wall_s=ev.json_file(DEST/f"seal_{key}.json")["elapsed_s"])
+    costs=defaultdict(Counter)
+    for r in raw:
+        for a,state in r["states"].items():
+            costs[r["track"]+"/"+r["family"]][a,tuple(state["kinds"]),tuple(state["retained"]),state["encoded"],state["persistent"]]+=1
+    hist={k:[dict(arm=a,kinds=m,retained=h,encoded=c,persistent=b,n=n) for (a,m,h,c,b),n in sorted(counts.items())]
+          for k,counts in sorted(costs.items())}
+    ev._write(DEST/"audit.json",dict(registered_probes=len(probes),independent_scores=len(probes)*9,max_score_error=max_error,
+        static_programs_all_stop=all(len(r["states"]["static_own"]["kinds"])==1 for r in raw),
+        trained_clusters=30,fresh_protein="1ptq_A",frozen_primary_windows=len(raw),reference_sha256=ev.digest(DEST/"scored.json.gz"),
+        native_overlap_audit=ev.digest(ev.DEST/"audit.json"),selection_wall_s=modes["elapsed_s"],
+        synchronous_projection_worker_s=prep,generation=kernels,state_costs=hist))
+
+
 if __name__=="__main__":
     ap=ArgumentParser()
-    ap.add_argument("stage",choices=["freeze","prepare","one","multi","replay","score","restore-cache"])
+    ap.add_argument("stage",choices=["freeze","prepare","one","multi","replay","score","audit","restore-cache"])
     ap.add_argument("--workers",type=int,default=12)
+    ap.add_argument("--output",type=Path,help="place independently rescored artifacts in a separate directory")
     args=ap.parse_args()
     if args.stage=="freeze":freeze()
     elif args.stage=="prepare":prepare(args.workers)
     elif args.stage in KERNELS:predict_kernel(args.stage,args.workers)
     elif args.stage=="replay":replay(args.workers)
+    elif args.stage=="audit":audit()
     elif args.stage=="restore-cache":restore(args.workers)
-    else:score_kernels(args.workers)
+    else:score_kernels(args.workers,args.output)

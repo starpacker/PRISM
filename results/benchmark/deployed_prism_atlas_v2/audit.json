@@ -1,0 +1,5068 @@
+{
+  "fresh_protein": "1ptq_A",
+  "frozen_primary_windows": 2914,
+  "generation": {
+    "multi": {
+      "paths": 2935296,
+      "wall_s": 11.128832799382508,
+      "worker_generate_seconds": 68.08577934280038
+    },
+    "one": {
+      "paths": 2935296,
+      "wall_s": 11.15678830165416,
+      "worker_generate_seconds": 67.63785071857274
+    }
+  },
+  "independent_scores": 540,
+  "max_score_error": 1.1102230246251565e-16,
+  "native_overlap_audit": "f5c24d5e2f38c4614d7108a19830470d5b38640b5f37f0493a35f1c97e7167e9",
+  "reference_sha256": "d8c16aadc0b5887ff0741d8917d8f15e2d6d1551e1c50e626ac6b8b86be45b23",
+  "registered_probes": 60,
+  "selection_wall_s": 72.6935154683888,
+  "state_costs": {
+    "extra_unseen_region/T02": [
+      {
+        "arm": "learned_from_other_region",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 28,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 28,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "raw_from_other_region",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle",
+          "distance"
+        ],
+        "n": 10,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_other_region",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_other_region",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 10,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_other_region",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle",
+          "distance"
+        ],
+        "n": 10,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 10,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "static_from_other_region",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 28,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "static_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 28,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "target_only",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 28,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      }
+    ],
+    "validation_protein/T02": [
+      {
+        "arm": "learned_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 479,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "learned_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "learned_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact"
+        ],
+        "n": 16,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "learned_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 450,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "learned_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact"
+        ],
+        "n": 46,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 496,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 394,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle",
+          "distance"
+        ],
+        "n": 30,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "distance"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 55,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 7,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 267,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle",
+          "angle"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle",
+          "distance"
+        ],
+        "n": 64,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "distance"
+        ],
+        "n": 20,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 5,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 121,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 8,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 41,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle"
+        ],
+        "n": 25,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle",
+          "distance"
+        ],
+        "n": 51,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle",
+          "soft_contact"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance"
+        ],
+        "n": 66,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "angle"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "distance"
+        ],
+        "n": 14,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "soft_contact"
+        ],
+        "n": 5,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact"
+        ],
+        "n": 27,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 15,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 180,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 64,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "static_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 496,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "static_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 496,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "static_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 496,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "target_only",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 496,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      }
+    ],
+    "validation_protein/T04": [
+      {
+        "arm": "learned_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 496,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 450,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact"
+        ],
+        "n": 46,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 479,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact"
+        ],
+        "n": 16,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 41,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle"
+        ],
+        "n": 25,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle",
+          "distance"
+        ],
+        "n": 51,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle",
+          "soft_contact"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance"
+        ],
+        "n": 66,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "angle"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "distance"
+        ],
+        "n": 14,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "soft_contact"
+        ],
+        "n": 5,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact"
+        ],
+        "n": 27,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 15,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 180,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 64,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 267,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle",
+          "angle"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle",
+          "distance"
+        ],
+        "n": 64,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "distance"
+        ],
+        "n": 20,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 5,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 121,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 8,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 394,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle",
+          "distance"
+        ],
+        "n": 30,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "distance"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 55,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 7,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "static_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 496,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "static_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 496,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "static_own",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 496,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "target_only",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 496,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      }
+    ],
+    "validation_protein/T11": [
+      {
+        "arm": "learned_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 496,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 479,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "learned_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact"
+        ],
+        "n": 16,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 450,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact"
+        ],
+        "n": 46,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 41,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle"
+        ],
+        "n": 25,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle",
+          "distance"
+        ],
+        "n": 51,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle",
+          "soft_contact"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance"
+        ],
+        "n": 66,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "angle"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "distance"
+        ],
+        "n": 14,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "soft_contact"
+        ],
+        "n": 5,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact"
+        ],
+        "n": 27,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 15,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 180,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 64,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 394,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle",
+          "distance"
+        ],
+        "n": 30,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "distance"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 55,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 7,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 267,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle",
+          "angle"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle",
+          "distance"
+        ],
+        "n": 64,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "distance"
+        ],
+        "n": 20,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 5,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 121,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 8,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "static_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 496,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "static_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 496,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "static_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 496,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "target_only",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 496,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      }
+    ],
+    "validation_replica/T02": [
+      {
+        "arm": "learned_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 219,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "learned_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact"
+        ],
+        "n": 7,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "learned_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 209,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "learned_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact"
+        ],
+        "n": 17,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 226,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 196,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle",
+          "distance"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 15,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 5,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 132,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle",
+          "distance"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "distance"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "soft_contact"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 59,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 17,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 22,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle",
+          "distance"
+        ],
+        "n": 31,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance"
+        ],
+        "n": 25,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "angle"
+        ],
+        "n": 3,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "distance"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "soft_contact"
+        ],
+        "n": 3,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact"
+        ],
+        "n": 12,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 97,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 22,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "static_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 226,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "static_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 226,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "static_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 226,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "target_only",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 226,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      }
+    ],
+    "validation_replica/T04": [
+      {
+        "arm": "learned_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 226,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 209,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact"
+        ],
+        "n": 17,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 219,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact"
+        ],
+        "n": 7,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 22,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle",
+          "distance"
+        ],
+        "n": 31,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance"
+        ],
+        "n": 25,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "angle"
+        ],
+        "n": 3,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "distance"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "soft_contact"
+        ],
+        "n": 3,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact"
+        ],
+        "n": 12,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 97,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 22,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 132,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle",
+          "distance"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "distance"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "soft_contact"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 59,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 17,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 196,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle",
+          "distance"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 15,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 5,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "static_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 226,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "static_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 226,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "static_own",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 226,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "target_only",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 226,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      }
+    ],
+    "validation_replica/T11": [
+      {
+        "arm": "learned_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 226,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 219,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact"
+        ],
+        "n": 7,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 209,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact"
+        ],
+        "n": 17,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 22,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle",
+          "distance"
+        ],
+        "n": 31,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance"
+        ],
+        "n": 25,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "angle"
+        ],
+        "n": 3,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "distance"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "soft_contact"
+        ],
+        "n": 3,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact"
+        ],
+        "n": 12,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 97,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 22,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 196,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle",
+          "distance"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 15,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 5,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 132,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle",
+          "distance"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "distance"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "soft_contact"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 59,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 17,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "static_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 226,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "static_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 226,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "static_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 226,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "target_only",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 226,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      }
+    ],
+    "validation_replica_3/T02": [
+      {
+        "arm": "learned_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 234,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "learned_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "learned_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 224,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "learned_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact"
+        ],
+        "n": 16,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 240,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 220,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle",
+          "distance"
+        ],
+        "n": 7,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 8,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 137,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle",
+          "distance"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "distance"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 8,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 60,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 27,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 18,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle"
+        ],
+        "n": 10,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle",
+          "distance"
+        ],
+        "n": 29,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "angle",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance"
+        ],
+        "n": 21,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "angle"
+        ],
+        "n": 3,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "distance"
+        ],
+        "n": 10,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "distance",
+          "soft_contact"
+        ],
+        "n": 3,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact"
+        ],
+        "n": 20,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 5,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 90,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 29,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "static_from_T04",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 240,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "static_from_T11",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 240,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "static_own",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 240,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      },
+      {
+        "arm": "target_only",
+        "encoded": 6,
+        "kinds": [
+          "torsion"
+        ],
+        "n": 240,
+        "persistent": 3,
+        "retained": [
+          3
+        ]
+      }
+    ],
+    "validation_replica_3/T04": [
+      {
+        "arm": "learned_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 240,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 224,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact"
+        ],
+        "n": 16,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 234,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 18,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle"
+        ],
+        "n": 10,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle",
+          "distance"
+        ],
+        "n": 29,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance"
+        ],
+        "n": 21,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "angle"
+        ],
+        "n": 3,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "distance"
+        ],
+        "n": 10,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "soft_contact"
+        ],
+        "n": 3,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact"
+        ],
+        "n": 20,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 5,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 90,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 29,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 137,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle",
+          "distance"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "distance",
+          "distance"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 8,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 60,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 27,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 220,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle",
+          "distance"
+        ],
+        "n": 7,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "angle",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "distance",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 8,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "static_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 240,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "static_from_T11",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 240,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "static_own",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 240,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "target_only",
+        "encoded": 4,
+        "kinds": [
+          "distance"
+        ],
+        "n": 240,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      }
+    ],
+    "validation_replica_3/T11": [
+      {
+        "arm": "learned_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 240,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 234,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact"
+        ],
+        "n": 6,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 224,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "learned_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact"
+        ],
+        "n": 16,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 18,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle"
+        ],
+        "n": 10,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle",
+          "distance"
+        ],
+        "n": 29,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance"
+        ],
+        "n": 21,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "angle"
+        ],
+        "n": 3,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "distance"
+        ],
+        "n": 10,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "soft_contact"
+        ],
+        "n": 3,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact"
+        ],
+        "n": 20,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 5,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 90,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 29,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 220,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle"
+        ],
+        "n": 1,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle",
+          "distance"
+        ],
+        "n": 7,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 8,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 137,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "angle",
+          "distance"
+        ],
+        "n": 4,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "distance",
+          "distance"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact"
+        ],
+        "n": 2,
+        "persistent": 4,
+        "retained": [
+          2,
+          2
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "angle"
+        ],
+        "n": 8,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "distance"
+        ],
+        "n": 60,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "raw_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration",
+          "soft_contact",
+          "soft_contact"
+        ],
+        "n": 27,
+        "persistent": 4,
+        "retained": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "arm": "static_from_T02",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 240,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "static_from_T04",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 240,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "static_own",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 240,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      },
+      {
+        "arm": "target_only",
+        "encoded": 4,
+        "kinds": [
+          "gyration"
+        ],
+        "n": 240,
+        "persistent": 4,
+        "retained": [
+          4
+        ]
+      }
+    ]
+  },
+  "static_programs_all_stop": true,
+  "synchronous_projection_worker_s": {
+    "learned": {
+      "from_T02": 41.52407504245639,
+      "from_T04": 43.55503307841718,
+      "from_T11": 62.93363279197365,
+      "from_other_region": 0.40329250786453485,
+      "own": 69.06175247579813,
+      "target_only": 6.235365068539977
+    },
+    "raw": {
+      "from_T02": 126.04855040367693,
+      "from_T04": 63.51048867404461,
+      "from_T11": 113.93062344193459,
+      "from_other_region": 1.2818517424166203,
+      "own": 144.1469624871388,
+      "target_only": 7.998292172327638
+    },
+    "static": {
+      "from_T02": 42.57526810094714,
+      "from_T04": 42.77590749505907,
+      "from_T11": 58.796731516718864,
+      "from_other_region": 0.47675273939967155,
+      "own": 67.12884453684092,
+      "target_only": 6.417580580338836
+    }
+  },
+  "trained_clusters": 30
+}

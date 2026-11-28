@@ -1,0 +1,15 @@
+{
+  "kernels": [
+    "one",
+    "multi"
+  ],
+  "native_rows": 2914,
+  "physical_states_per_kernel": 7664,
+  "raw_score_and_summary": {
+    "scored.json.gz": "d8c16aadc0b5887ff0741d8917d8f15e2d6d1551e1c50e626ac6b8b86be45b23",
+    "summary.json": "43898ad637ff46084a4e60a2441d3ad1375a014b7928d6e211b6ff0ac49a4cbf"
+  },
+  "reproduced_paths_per_kernel": 2935296,
+  "scope": "Independent clean-cache native selection rerun, physical-state hashes and all locally retained torsion path payloads compared against forecast seals, followed by native rescoring. Event probabilities and generated joint paths additionally sampled in separate stratified CLI audit.",
+  "unique_ensembles_per_kernel": 68976
+}
