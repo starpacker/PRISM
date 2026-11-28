@@ -1,0 +1,25 @@
+{
+  "arms": [
+    "target3",
+    "target4",
+    "attention",
+    "pooled",
+    "blind",
+    "finite_search",
+    "swapped_region",
+    "nearest"
+  ],
+  "bootstrap_seed": 20261205,
+  "commit": "0da61055326c4f42aad74eec43f1ad9b0c9cc106",
+  "inputs": {
+    "prism/v3/conditional_aux_event_probe.py": "2a95733e5d9ef6ad14bde366d4278d879edb08dfa1390d3ce349098a64f0eedc",
+    "prism/v3/t03_critics.py": "dd826a7e272f2138d53e8e1dbf8623b12cb85cd58bdd6229a72d0b09cc05aee5",
+    "results/benchmark/atlas_v3_conditional_auxiliary_v1/config.json": "8b652d8611a5594dc31df5a393bdefc4d7db364bc7058d3a51823f83a0e09ba8",
+    "results/benchmark/atlas_v3_conditional_auxiliary_v1/fit.json": "14a52b7874d74aa76dd186b52b5810f077050732ba020b55da82b45a0f7946b6",
+    "scripts/v3_atlas_conditional_aux_event_probe.py": "f00b3dec623d5c216d136c67ccf2800e8edd211ac5c5f70031362f51845adf67",
+    "scripts/v3_atlas_conditional_auxiliary.py": "ca8d8f741ed2a822d60ac9ba163883c543048deb75cd73219db127b8ad368b86"
+  },
+  "outcomes_sha256": "4c7effbe8037ec298e2dfc5c71f250b78b43e94de32f7b4218a476ce519902ad",
+  "rule": "Same fixed layouts and known initial core as the auxiliary free rollouts. Fit one regularized multinomial onset law per arm on native R1 origins. No per-protein development probe refits. Fit reads no development selection or outcome.",
+  "training_replay": "Reuse original layout selection with a single path solely to check physical inputs. Generated training paths and their scores are unused by the probe."
+}
