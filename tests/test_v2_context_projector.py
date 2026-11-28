@@ -51,6 +51,39 @@ def test_candidates_follow_bound_atoms_and_exclude_exact_target():
     assert set(by_name["remote"]).isdisjoint({5, 13})
 
 
+def test_group_context_binds_full_chain_target_and_compiles_centroid_distances():
+    from prism.v2.context_projector import candidate_indices, context_mapping, measure_context, propose_context
+
+    reference = _structure()
+    task = parse_task({**_task(5, 13).raw, "observable": {"op": "gyration"}})
+    exact = project_query(task, reference)
+    candidates = propose_context(reference, exact, expanded=True)
+    endpoints = next(c for c in candidates if c.name == "span_first_last")
+    assert endpoints.atoms == (*range(8), *range(16, 24))
+    assert exact.atom_indices == tuple(range(24))
+    assert len(candidate_indices(candidates, "typed")) == len(candidate_indices(candidates, "size_matched_distance"))
+    observed = replace(reference, xyz_nm=np.concatenate((reference.xyz_nm, reference.xyz_nm * 1.2)))
+    measured = measure_context(observed, candidates)
+    for i, candidate in enumerate(candidates):
+        mapping = context_mapping(task, exact, candidate)
+        assert mapping.provenance["context_atoms"] == candidate.atoms
+        np.testing.assert_allclose(measured[:, i], mapping.project(observed)[:, 1], rtol=0, atol=1e-12)
+
+
+def test_regional_context_uses_only_residues_of_the_bound_groups():
+    from prism.v2.context_projector import propose_context
+
+    ref = _structure()
+    raw = _task(5, 13).raw
+    point = lambda residues: {"op": "center", "select": {"residues": residues, "names": ["CA"]}}
+    task = parse_task({**raw, "observable": {"op": "distance", "a": point([4, 5, 6]),
+                                           "b": point([15, 16, 17]), "quantize": -1}})
+    bound = project_query(task, ref)
+    proposals = propose_context(ref, bound, expanded=True)
+    assert proposals and all(set(c.atoms) <= set(bound.atom_indices) for c in proposals)
+    assert all(c.node != task.observable for c in proposals)
+
+
 def test_context_features_change_on_query_swap_but_require_legal_prefix():
     from prism.v2.context_projector import context_features, measure_context, propose_context
 
@@ -202,6 +235,35 @@ def test_batched_projector_scores_preserve_the_registered_metrics():
     actual = score_ensembles(task, "T04", paths, labels)
     expected = [[score_paths(task, p, labels[i]) for p in batch] for i, batch in enumerate(paths)]
     np.testing.assert_allclose(actual, expected, atol=1e-14)
+
+
+def test_t11_batched_onset_scores_match_the_legacy_evaluator():
+    from prism.v2.benchmark_scores import score_paths
+    from prism.v2.labels import label_future
+    from scripts.v2_benchmark_atlas_context import score_ensembles
+
+    task = parse_task({**_task(5, 13).raw, "observable": {"op": "gyration"}})
+    y = np.array([.7, .9, .9, .6, .6, .6, .6, .6, .6, .6, .6])
+    z = np.full_like(y, .7)
+    labels = [label_future(task, trace, 0) for trace in (y, z)]
+    paths = np.broadcast_to(np.stack([y[1:], z[1:]])[None, None], (2, 2, 2, 10))
+    expected = [[score_paths(task, ensemble, label, survival=True) for ensemble in row]
+                for row, label in zip(paths, labels, strict=True)]
+    np.testing.assert_array_equal(score_ensembles(task, "T11", paths, labels), expected)
+
+
+def test_matched_task_schedule_uses_risk_membership_independently_of_event_labels():
+    from scripts.v2_register_atlas_multitask import matched_tasks
+
+    queries = [dict(family="T02", task_id="phi", eligible_starts=[20, 91]),
+               dict(family="T04", task_id="forming", risk_windows=[dict(start=20, event_lead=7)]),
+               dict(family="T04", task_id="breaking", risk_windows=[dict(start=20, event_lead=None)])]
+    chosen = matched_tasks({"system": "unit"}, queries, 20, "global")
+    assert chosen["T02"] == "phi" and chosen["T04"] in {"forming", "breaking"} and chosen["T11"] == "global"
+    for q in queries[1:]:
+        q["risk_windows"][0]["event_lead"] = None
+    assert chosen == matched_tasks({"system": "unit"}, queries[::-1], 20, "global")
+    assert matched_tasks({"system": "unit"}, queries, 91, "global") is None
 
 
 def test_training_folds_cannot_assign_development_or_split_a_sequence_group():

@@ -53,8 +53,8 @@ def train_climatology(rows):
 def encode(family, values):
     if family == "T02":
         return np.stack((np.sin(values), np.cos(values)), axis=-1)
-    if family != "T04" or np.any(values <= 0) or not np.isfinite(values).all():
-        raise ValueError("contact centroid distances must be finite and positive")
+    if family not in {"T04", "T11"} or np.any(values <= 0) or not np.isfinite(values).all():
+        raise ValueError("length observables must be finite and positive")
     return np.log(values)[..., None]
 
 
@@ -65,8 +65,8 @@ def decode(family, values):
         return np.arctan2(values[..., 0], values[..., 1])
     with np.errstate(over="ignore", under="ignore"):
         distances = np.exp(values[..., 0])
-    if family != "T04" or not np.isfinite(distances).all() or np.any(distances <= 0):
-        raise ValueError("invalid rollout contact distance")
+    if family not in {"T04", "T11"} or not np.isfinite(distances).all() or np.any(distances <= 0):
+        raise ValueError("invalid rollout length observable")
     return distances
 
 

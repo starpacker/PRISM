@@ -70,7 +70,13 @@ class QueryTrace:
 
     @property
     def model_group(self):
-        return self.kind if self.family == "T02" else "distance"
+        if self.family == "T02":
+            return self.kind
+        return "gyration" if self.family == "T11" else "distance"
+
+    @property
+    def encoding_scale(self):
+        return self.task.prediction.threshold if self.family == "T11" else 1.0
 
 
 @dataclass(frozen=True)
@@ -136,7 +142,7 @@ def add_direct_comparator(reference, parents):
     parents.update({str(p.relative_to(ROOT)): h for p, h in hashes.items()})
 
 
-def project_case(atlas_root, case, archive, *, expanded_context=False):
+def load_case_geometry(atlas_root, case, archive):
     pdb = atlas_root / case["pdb"]
     xtc = atlas_root / case["xtc"]
     if coverage._digest(pdb) != case["pdb_sha256"] or coverage._tag(xtc) != case["xtc_stat"]:
@@ -151,6 +157,15 @@ def project_case(atlas_root, case, archive, *, expanded_context=False):
     if observed.n_frames != archive["sampled_frames"] or coverage._tag(replica.path) != case["xtc_stat"]:
         raise ValueError(f"{case['system']} source changed during projection")
     reference = replace(observed, xyz_nm=md.load_pdb(str(pdb)).xyz.astype(float))
+    return reference, observed
+
+
+def project_case(atlas_root, case, archive, *, expanded_context=False):
+    reference, observed = load_case_geometry(atlas_root, case, archive)
+    return project_registered_queries(case, archive, reference, observed, expanded_context=expanded_context)
+
+
+def project_registered_queries(case, archive, reference, observed, *, expanded_context):
     queries = []
     for description, windows in zip(case["queries"], archive["queries"], strict=True):
         task = parse_task(description["task"])
@@ -202,7 +217,7 @@ def fit_dynamics(cases, *, refine_contact=False, operator_conditioned=False, con
             if query.kind == "break":
                 continue
             width = query.task.protocol.history_frames
-            target = controls.encode(query.family, query.target)
+            target = controls.encode(query.family, query.target / query.encoding_scale)
             context = query.context if context_is_encoded else encode_context(query.context, query.candidates)
             refine = refine_contact and query.family == "T04"
             horizon = query.task.horizon_frames if refine else 1
@@ -260,11 +275,17 @@ def score_ensembles(task, family, paths, labels):
         spread = 2 * pair_sum.mean(axis=-1) / paths.shape[2]**2
         error = 2 * np.abs(np.sin((paths - truth[:, None, None, :]) / 2)).mean(axis=(-1, -2))
         return error - spread
-    if family != "T04":
+    if family not in {"T04", "T11"}:
         raise ValueError(f"unsupported score family: {family}")
     states = in_state(paths, task.prediction.threshold, task.prediction.direction)
-    hit = sliding_window_view(states, task.dwell_frames, axis=-1).all(axis=-1).any(axis=-1)
-    probability = hit.mean(axis=-1)
+    onsets = sliding_window_view(states, task.dwell_frames, axis=-1).all(axis=-1)
+    if family == "T11":
+        leads = np.arange(1, onsets.shape[-1] + 1)
+        truth = leads >= np.array([label.event_frame - label.start if label.event else len(leads) + 1
+                                   for label in labels])[:, None]
+        cdf = np.logical_or.accumulate(onsets, axis=-1).mean(axis=2)
+        return ((cdf - truth[:, None]) ** 2).mean(axis=-1)
+    probability = onsets.any(axis=-1).mean(axis=-1)
     observed = np.array([label.event for label in labels], dtype=bool)
     return (probability - observed[:, None]) ** 2
 
@@ -278,10 +299,11 @@ def observed_inputs(case, query):
 
 
 def physical_forecasts(identities, models, target, context, timings, *, family, model_group, steps,
-                       candidates, operator_conditioned=False, sample_blocks=1, context_is_encoded=False):
+                       candidates, operator_conditioned=False, sample_blocks=1, context_is_encoded=False,
+                       seeds=SEEDS, target_scale=1.0):
     """Free rollouts from the observed histories and seeded innovations only."""
     start_time = time.perf_counter()
-    encoded = controls.encode(family, target[..., 0])
+    encoded = controls.encode(family, target[..., 0] / target_scale)
     if not context_is_encoded:
         context = encode_context(context, candidates)
     n, width, k = context.shape
@@ -299,7 +321,7 @@ def physical_forecasts(identities, models, target, context, timings, *, family, 
         raise ValueError("forecast sampling requires at least one block of paths")
     samples = sample_blocks * SAMPLES
     timings["assemble_model_inputs_s"] += time.perf_counter() - start_time
-    for seed in SEEDS:
+    for seed in seeds:
         start_time = time.perf_counter()
         # Preserve the first registered block at every lead when adding paths.
         noise = np.stack([
@@ -319,25 +341,26 @@ def physical_forecasts(identities, models, target, context, timings, *, family, 
             paths = model.generate_batch(inputs, np.repeat(noise, count, axis=0))
             candidate_paths[:, columns] = paths.reshape(n, count, samples, steps, d + 1)
         timings["rollout_all_candidates_s"] += time.perf_counter() - start_time
-        yield controls.decode(family, target_paths)[:, None], controls.decode(family, candidate_paths[..., :d])
+        yield (controls.decode(family, target_paths)[:, None] * target_scale,
+               controls.decode(family, candidate_paths[..., :d]) * target_scale)
 
 
 def measure(case, query, models, target, context, timings, *, operator_conditioned=False, sample_blocks=1,
-            context_is_encoded=False):
+            context_is_encoded=False, seeds=SEEDS):
     identity = {field: case.metadata[field] for field in extension.KEY_FIELDS}
     rows = [dict(identity, origin=origin, family=query.family, query=query.task.id, kind=query.kind)
             for origin in query.starts]
     identifiers = [controls._window_key(row) for row in rows]
     # Only the evaluator sees future labels. The generator receives two prefix arrays.
     labels = [label_future(query.task, query.target, origin) for origin in query.starts]
-    if query.family == "T04":
+    if query.family in {"T04", "T11"}:
         for row, label in zip(rows, labels, strict=True):
             row["event_lead"] = label.event_frame - label.start if label.event else None
     per_seed = []
     for target_paths, candidate_paths in physical_forecasts(
         identifiers, models, target, context, timings, family=query.family, model_group=query.model_group,
         steps=query.task.horizon_frames, candidates=query.candidates, operator_conditioned=operator_conditioned,
-        sample_blocks=sample_blocks, context_is_encoded=context_is_encoded,
+        sample_blocks=sample_blocks, context_is_encoded=context_is_encoded, seeds=seeds, target_scale=query.encoding_scale,
     ):
         tick = time.perf_counter()
         scores = score_ensembles(query.task, query.family, np.concatenate((target_paths, candidate_paths), axis=1), labels)

@@ -35,18 +35,76 @@ def _anchor_cas(reference, bound):
     anchors = _residue_keys(reference, bound.atom_indices)
     ca = np.flatnonzero(reference.atom_name == "CA")
     selected = tuple(int(i) for i in ca if (str(reference.chain_id[i]), int(reference.residue_index[i])) in anchors)
-    if len(selected) != len(anchors) or len(_residue_keys(reference, selected)) != len(anchors):
+    unique = len(_residue_keys(reference, selected))
+    needs_all = bound.mapping.variables[0].node.op != "gyration"
+    if len(selected) != unique or (needs_all and unique != len(anchors)):
         raise ValueError("every query residue must have one unambiguous alpha carbon")
     return selected
 
 
+def _group_context(reference, bound, anchors, *, expanded):
+    by_chain = {}
+    for index in anchors:
+        by_chain.setdefault(str(reference.chain_id[index]), []).append(index)
+    blocks = [tuple(map(int, block)) for indices in by_chain.values()
+              for block in np.array_split(indices, min(3, len(indices)))]
+    if len(blocks) < 2:
+        return ()
+    groups = dict(first=blocks[0], last=blocks[-1])
+    if len(blocks) > 2:
+        groups = dict(first=blocks[0], middle=blocks[len(blocks) // 2], last=blocks[-1])
+
+    def point(group):
+        return atom(chain=str(reference.chain_id[group[0]]),
+                    resseq=reference.residue_index[list(group)], name="CA")
+
+    def representative(group):
+        return (group[len(group) // 2],)
+
+    target = bound.mapping.variables[0].node
+    target_operands = {frozenset(group) for group in bound.operand_atom_indices} if target.op == "distance" else set()
+    candidates = []
+    available = set()
+
+    def add_distance(name, a, b, library):
+        endpoints = frozenset((frozenset(a), frozenset(b)))
+        if endpoints in available or endpoints == target_operands:
+            return False
+        available.add(endpoints)
+        candidates.append(ContextCandidate(name, tuple(sorted((*a, *b))), distance(point(a), point(b), quantize=-1), library))
+        return True
+
+    for (left, a), (right, b) in combinations(groups.items(), 2):
+        if not expanded:
+            a, b = representative(a), representative(b)
+        add_distance(f"span_{left}_{right}", a, b, "base")
+    if expanded:
+        def matched(name, node, support):
+            for a, b in combinations(groups.values(), 2):
+                if add_distance(f"{name}_distance", representative(a), representative(b), "distance_extension"):
+                    candidates.append(ContextCandidate(name, tuple(sorted(support)), node, "typed_extension"))
+                    return
+
+        if "middle" in groups:
+            points = tuple(point(group) for group in groups.values())
+            matched("group_bend", angle(*points), tuple(i for group in groups.values() for i in group))
+        first, last = (tuple(group[i] for i in np.linspace(0, len(group) - 1, min(len(group), 4), dtype=int))
+                       for group in (groups["first"], groups["last"]))
+        matched("terminal_contact", contact_fraction(point(first), point(last), cutoff_nm=.8, softness_nm=.15), first + last)
+        values = measure_context(reference, candidates)[0]
+        candidates = [replace(candidate, reference_value=float(value))
+                      for candidate, value in zip(candidates, values, strict=True)]
+    return tuple(candidates)
+
+
 def propose_context(reference, bound: QueryProjection, *, expanded=False):
-    """Build a bounded library around a two-residue query on one chain."""
+    """Build a bounded library around a local or group-supported observable."""
     if reference.n_frames != 1:
         raise ValueError("candidate construction requires one static reference frame")
     anchors = _anchor_cas(reference, bound)
-    if len(anchors) != 2 or reference.chain_id[anchors[0]] != reference.chain_id[anchors[1]]:
-        raise ValueError("context library requires two query residues on the same chain")
+    if (bound.mapping.variables[0].node.op == "gyration" or len(anchors) != 2
+            or reference.chain_id[anchors[0]] != reference.chain_id[anchors[1]]):
+        return _group_context(reference, bound, anchors, expanded=expanded)
     left, right = anchors
     chain = str(reference.chain_id[left])
     ca = np.flatnonzero((reference.atom_name == "CA") & (reference.chain_id == chain)).tolist()
@@ -129,12 +187,14 @@ def measure_context(structure, candidates):
     """Evaluate each candidate on the supplied frames in its physical units."""
     values = np.empty((structure.n_frames, len(candidates)))
     distance_columns = [i for i, candidate in enumerate(candidates) if candidate.node.op == "distance"]
-    if distance_columns:
-        pairs = np.asarray([candidates[i].atoms for i in distance_columns], dtype=int)
+    point_distances = {i for i in distance_columns if len(candidates[i].atoms) == 2 and candidates[i].node.args[2] < 0}
+    if point_distances:
+        columns = sorted(point_distances)
+        pairs = np.asarray([candidates[i].atoms for i in columns], dtype=int)
         delta = structure.xyz_nm[:, pairs[:, 0]] - structure.xyz_nm[:, pairs[:, 1]]
-        values[:, distance_columns] = np.linalg.norm(delta, axis=-1)
+        values[:, columns] = np.linalg.norm(delta, axis=-1)
     for i, candidate in enumerate(candidates):
-        if candidate.node.op != "distance":
+        if i not in point_distances:
             values[:, i] = execute(candidate.node, structure)
     if not np.isfinite(values).all() or np.any(values[:, distance_columns] <= 0):
         raise ValueError("context geometry must be finite and distances positive")
@@ -201,7 +261,7 @@ def _typed_topology(reference, anchors, candidates):
     return np.asarray(features, dtype=float)
 
 
-def context_features(task, reference, bound, candidates, target, context):
+def context_features(task, reference, bound, candidates, target, context, *, semantic=False):
     """Candidate features from static geometry and exactly the allowed prefixes."""
     target, context = np.asarray(target, dtype=float), np.asarray(context, dtype=float)
     single = target.ndim == 2
@@ -233,6 +293,11 @@ def context_features(task, reference, bound, candidates, target, context):
         ))
     static = np.column_stack((topology, topology * is_torsion, topology * direction,
                              np.full(len(candidates), is_torsion), np.full(len(candidates), direction)))
+    if semantic:
+        is_gyration = task.observable.op == "gyration"
+        descriptor = (is_gyration, task.prediction.horizon_ns, task.prediction.dwell_ns,
+                      task.protocol.observed_history_ns, task.budget.max_dim, task.budget.max_program_nodes)
+        static = np.column_stack((static, topology * is_gyration, np.tile(descriptor, (len(candidates), 1))))
     static = np.broadcast_to(static, (len(target), *static.shape))
     q = np.concatenate((np.sin(target), np.cos(target)), axis=2) if is_torsion else target
     centered_z = z - z.mean(axis=1, keepdims=True)
@@ -248,7 +313,8 @@ def context_features(task, reference, bound, candidates, target, context):
         np.broadcast_to(margin[:, None], z[:, -1].shape),
         np.broadcast_to(trend[:, None], z[:, -1].shape),
     ), axis=-1)
-    full = np.concatenate((static, temporal, temporal * is_torsion, temporal * direction), axis=-1)
+    terms = (static, temporal, temporal * is_torsion, temporal * direction)
+    full = np.concatenate((*terms, temporal * is_gyration) if semantic else terms, axis=-1)
     return (static[0], full[0]) if single else (static, full)
 
 
@@ -292,7 +358,7 @@ class GainRanker:
             best = np.where(gains.max(axis=-1) > 0, best, -1)
         return best
 
-    def project(self, task, reference, observed, *, allow_stop=True, bank=None):
+    def project(self, task, reference, observed, *, allow_stop=True, bank=None, semantic=False):
         """Execute the learned selector using a static reference and observed frames only."""
         fields = ("atom_name", "chain_id", "residue_index", "residue_name", "element", "mass")
         if any(not np.array_equal(getattr(reference, name), getattr(observed, name)) for name in fields):
@@ -308,7 +374,7 @@ class GainRanker:
         if not candidates:
             return bound.mapping, bound.values
         context = measure_context(observed, candidates)
-        static, full = context_features(task, reference, bound, candidates, bound.values, context)
+        static, full = context_features(task, reference, bound, candidates, bound.values, context, semantic=semantic)
         features = static if static.shape[1] == len(self.coef) else full
         chosen = int(self.choose(features, allow_stop=allow_stop))
         if chosen < 0:
