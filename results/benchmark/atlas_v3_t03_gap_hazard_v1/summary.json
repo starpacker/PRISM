@@ -1,0 +1,75 @@
+{
+  "prediction": "8ae90bd89a375d775404e8ea3fe353bd8dfd8fd5f42ec97607865dcc9b6551dc",
+  "scores": "bf8c09b0d8d53f2605d5ed556308227d4584e18add2c21a7d90995d170a43569",
+  "tracks": {
+    "validation_protein": {
+      "ar_var_resolved": 42,
+      "ar_var_reversed": 7,
+      "core_transitions": 0.050261739626674,
+      "direct_after": 0.13196881173945837,
+      "direct_before": 0.13203034944248368,
+      "direct_change": {
+        "ci95": [
+          -0.00017195228217533828,
+          4.5975234572344235e-05
+        ],
+        "delta": -6.153770302528728e-05
+      },
+      "direct_minus_swapped": {
+        "ci95": [
+          -0.08605979633534096,
+          -0.04105526796751325
+        ],
+        "delta": -0.06290992847090564
+      },
+      "terminal_probability": 0.4290250689859066,
+      "windows": 1347
+    },
+    "validation_replica": {
+      "ar_var_resolved": 19,
+      "ar_var_reversed": 3,
+      "core_transitions": 0.042198835359337064,
+      "direct_after": 0.1417353708488381,
+      "direct_before": 0.14176670914654102,
+      "direct_change": {
+        "ci95": [
+          -0.00016859619546424453,
+          0.00011186971068189309
+        ],
+        "delta": -3.133829770292362e-05
+      },
+      "direct_minus_swapped": {
+        "ci95": [
+          -0.09431842017200616,
+          -0.04403572489921626
+        ],
+        "delta": -0.06807507087375506
+      },
+      "terminal_probability": 0.435599120144259,
+      "windows": 815
+    },
+    "validation_replica_3": {
+      "ar_var_resolved": 24,
+      "ar_var_reversed": 4,
+      "core_transitions": 0.04250316232844516,
+      "direct_after": 0.14663256429013422,
+      "direct_before": 0.14660031347956634,
+      "direct_change": {
+        "ci95": [
+          -0.00010100395956786323,
+          0.00016657011803694347
+        ],
+        "delta": 3.225081056790526e-05
+      },
+      "direct_minus_swapped": {
+        "ci95": [
+          -0.092610514054468,
+          -0.05035238262374436
+        ],
+        "delta": -0.07086224049922037
+      },
+      "terminal_probability": 0.4475420319359028,
+      "windows": 799
+    }
+  }
+}

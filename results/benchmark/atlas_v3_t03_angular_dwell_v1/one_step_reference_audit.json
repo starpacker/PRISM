@@ -1,0 +1,232 @@
+{
+  "contract": "Native teacher-forced one-step check; future angles enter this evaluator after the free paths are sealed. No forecasts, parameters, or ranking decisions use these values.",
+  "predictions": "8409a89f321639fb55c651c6d946c07ea212038eb950f92681246952100fe4b3",
+  "results": {
+    "validation_protein/all": {
+      "brier": {
+        "hazard": 0.029874991504747164,
+        "phase_single": 0.03002100790031947,
+        "reset_age": 0.049997114228174364
+      },
+      "clusters": 51,
+      "expected": {
+        "hazard": 0.044630830299673845,
+        "phase_single": 0.04586627981275718,
+        "reset_age": 0.1742573645278595
+      },
+      "realized": 0.04273348106221082,
+      "transitions": 67350
+    },
+    "validation_protein/core_age_11_plus": {
+      "brier": {
+        "hazard": 0.012241771331870438,
+        "phase_single": 0.012415664883430901,
+        "reset_age": 0.03364268567757402
+      },
+      "clusters": 51,
+      "expected": {
+        "hazard": 0.013321703467280892,
+        "phase_single": 0.01966991564416673,
+        "reset_age": 0.15194628450751418
+      },
+      "realized": 0.012598083105123586,
+      "transitions": 56037
+    },
+    "validation_protein/core_age_1_3": {
+      "brier": {
+        "hazard": 0.11587131560534197,
+        "phase_single": 0.11254066394473941,
+        "reset_age": 0.12354495227254862
+      },
+      "clusters": 50,
+      "expected": {
+        "hazard": 0.18897392178716974,
+        "phase_single": 0.16948505540738712,
+        "reset_age": 0.2382936275582507
+      },
+      "realized": 0.15736457245559243,
+      "transitions": 5161
+    },
+    "validation_protein/core_age_4_10": {
+      "brier": {
+        "hazard": 0.059005219804204465,
+        "phase_single": 0.06050355557507353,
+        "reset_age": 0.08083802403669786
+      },
+      "clusters": 51,
+      "expected": {
+        "hazard": 0.08213459837609828,
+        "phase_single": 0.05329759707693639,
+        "reset_age": 0.21050837345752732
+      },
+      "realized": 0.06803808640731336,
+      "transitions": 5880
+    },
+    "validation_protein/gap": {
+      "brier": {
+        "hazard": 0.054045892528185355,
+        "phase_single": 0.018711159121953442,
+        "reset_age": 0.053663592319047215
+      },
+      "clusters": 34,
+      "expected": {
+        "hazard": 0.8035225317947051,
+        "phase_single": 0.9533351096261995,
+        "reset_age": 0.8050487068092588
+      },
+      "realized": 0.9813039901275197,
+      "transitions": 272
+    },
+    "validation_replica/all": {
+      "brier": {
+        "hazard": 0.027693314368970223,
+        "phase_single": 0.027096086430502646,
+        "reset_age": 0.044513825906319665
+      },
+      "clusters": 30,
+      "expected": {
+        "hazard": 0.03630353416836673,
+        "phase_single": 0.035244035030137816,
+        "reset_age": 0.1571333355045877
+      },
+      "realized": 0.03370459639126307,
+      "transitions": 40750
+    },
+    "validation_replica/core_age_11_plus": {
+      "brier": {
+        "hazard": 0.015043973692971386,
+        "phase_single": 0.015048481944764932,
+        "reset_age": 0.03262084316967115
+      },
+      "clusters": 30,
+      "expected": {
+        "hazard": 0.01462064100614438,
+        "phase_single": 0.019076773596221806,
+        "reset_age": 0.14328618969596524
+      },
+      "realized": 0.015545106180628387,
+      "transitions": 33567
+    },
+    "validation_replica/core_age_1_3": {
+      "brier": {
+        "hazard": 0.10929575207898543,
+        "phase_single": 0.10660118934348947,
+        "reset_age": 0.1147080265300639
+      },
+      "clusters": 29,
+      "expected": {
+        "hazard": 0.15551056569532945,
+        "phase_single": 0.145838814256172,
+        "reset_age": 0.20246600309737542
+      },
+      "realized": 0.13214179781671317,
+      "transitions": 2994
+    },
+    "validation_replica/core_age_4_10": {
+      "brier": {
+        "hazard": 0.04544723624127282,
+        "phase_single": 0.045294341572984606,
+        "reset_age": 0.06366537797328237
+      },
+      "clusters": 29,
+      "expected": {
+        "hazard": 0.06932441010401355,
+        "phase_single": 0.034084153646455666,
+        "reset_age": 0.18187549546065834
+      },
+      "realized": 0.049516771109652684,
+      "transitions": 4107
+    },
+    "validation_replica/gap": {
+      "brier": {
+        "hazard": 0.05579433824841336,
+        "phase_single": 0.013025127285691334,
+        "reset_age": 0.05515632462605834
+      },
+      "clusters": 20,
+      "expected": {
+        "hazard": 0.786780825500928,
+        "phase_single": 0.9665059533511517,
+        "reset_age": 0.7880660665617001
+      },
+      "realized": 0.9875,
+      "transitions": 82
+    },
+    "validation_replica_3/all": {
+      "brier": {
+        "hazard": 0.03127502035448465,
+        "phase_single": 0.031035984303150996,
+        "reset_age": 0.04740444356637102
+      },
+      "clusters": 30,
+      "expected": {
+        "hazard": 0.03943048326205215,
+        "phase_single": 0.03740120508725982,
+        "reset_age": 0.15874961323522857
+      },
+      "realized": 0.03785774091179887,
+      "transitions": 39950
+    },
+    "validation_replica_3/core_age_11_plus": {
+      "brier": {
+        "hazard": 0.01686973187126992,
+        "phase_single": 0.01692346387210273,
+        "reset_age": 0.03428086110896801
+      },
+      "clusters": 30,
+      "expected": {
+        "hazard": 0.01541766378857578,
+        "phase_single": 0.01992103619552667,
+        "reset_age": 0.14424171181220025
+      },
+      "realized": 0.017424510870313197,
+      "transitions": 31903
+    },
+    "validation_replica_3/core_age_1_3": {
+      "brier": {
+        "hazard": 0.10975261019743628,
+        "phase_single": 0.10697835090536333,
+        "reset_age": 0.11692258629447701
+      },
+      "clusters": 28,
+      "expected": {
+        "hazard": 0.16109304944328043,
+        "phase_single": 0.15215600570322643,
+        "reset_age": 0.20853876520685757
+      },
+      "realized": 0.13250081898261043,
+      "transitions": 3325
+    },
+    "validation_replica_3/core_age_4_10": {
+      "brier": {
+        "hazard": 0.061637323203688685,
+        "phase_single": 0.06284846106101284,
+        "reset_age": 0.07582103381764971
+      },
+      "clusters": 28,
+      "expected": {
+        "hazard": 0.07046860205931303,
+        "phase_single": 0.03544982336777928,
+        "reset_age": 0.18137270441699307
+      },
+      "realized": 0.06865070099484676,
+      "transitions": 4634
+    },
+    "validation_replica_3/gap": {
+      "brier": {
+        "hazard": 0.05077029607554848,
+        "phase_single": 0.006549102429839202,
+        "reset_age": 0.050567532185380924
+      },
+      "clusters": 22,
+      "expected": {
+        "hazard": 0.7860569605498848,
+        "phase_single": 0.963521926171612,
+        "reset_age": 0.7864865829725448
+      },
+      "realized": 0.9952153110047847,
+      "transitions": 88
+    }
+  },
+  "rows": 148050
+}
