@@ -1,0 +1,46 @@
+{
+  "code_commit": "e7975af2f8099c13bfa85cab3954c84936fbc4aa",
+  "code_sha256": "d9d6a62a30aaf333191d27222cccaa33690e659b7bef1f0bc2c7ac8f5995318e",
+  "device": 0,
+  "gate": "Only attempt the complete 643-residue chain if unmodified native and chunked full 250-frame tensors on the signed 58-residue seed are elementwise identical and match the previously stored native full checksum.",
+  "implementation": "Limit only float32 independent 4x4 torch.linalg.eigh calls inside upstream rot_to_quat. Other operations, coordinates, precision, time steps, parameter values and chain length are identical.",
+  "jobs": [
+    {
+      "draw": 0,
+      "index": 0,
+      "origin": 20,
+      "path": "results/benchmark/mdgen_native_atlas_external_v1/6oz1_A_0020_s0.npz",
+      "seed": 2249760630,
+      "system": "6oz1_A"
+    },
+    {
+      "draw": 0,
+      "index": 0,
+      "origin": 20,
+      "path": "results/benchmark/mdgen_native_atlas_external_v1/6ro6_A_0020_s0.npz",
+      "seed": 1623140587,
+      "system": "6ro6_A"
+    }
+  ],
+  "limit": 8192,
+  "model_frames": 250,
+  "parent_sha256": "10012ba8f67a5a0dcbfccb1bfcfe4b6012e142034f6f8b0e68a97af6061f552b",
+  "reference_prefix": "results/benchmark/mdgen_native_atlas_external_v1/6ro6_A_0020_s0.npz",
+  "reference_sha256": "800e2f8bb980e1658ec53e902447bf10e5b7206694f69eb5de08946a65cc1c5b",
+  "schema": "prism-mdgen-local-eigh-chunks-v1",
+  "scope": "A separately labeled local compatibility experiment",
+  "score_frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ]
+}
