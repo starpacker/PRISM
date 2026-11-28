@@ -218,3 +218,132 @@ def forecast(cfg):
         training_checkpoints={str(s):digest(MODEL/f"seed_{s}.json") for s in TRAIN},
         recorded_at="all 100 internal neural steps, before reading development future",seconds_by_arm=timings,
         negative_raw_nm_draws_by_control=negative,prefix_sha256=digest(DEST/"prefixes.json")))
+
+
+def score_set(family,p,truth,threshold):
+    if family=="T01":
+        return _mean_crps(p,truth)
+    yes=p>threshold
+    pred=np.logical_or.accumulate(yes[:,:-1]&yes[:,1:],axis=1).mean(axis=0)
+    ref=truth>threshold
+    true=np.logical_or.accumulate(ref[:-1]&ref[1:])
+    return float(np.mean((pred-true)**2))
+
+
+def old_results():
+    historic=defaultdict(dict)
+    for table in json_file(OLD)["protocols"]:
+        if table["id"] not in {"mdcath-t01-p4","mdcath-t11-p3"}: continue
+        fam="T01" if table["id"]=="mdcath-t01-p4" else "T11"
+        for r in table["prediction_rows"]:
+            if r["track"]!="validation": raise ValueError("historical results contain an unadmitted track")
+            k=fam,r["system"],r["replica"],r["target"],r["origin"]
+            n="historical_persistence" if r["arm"]=="persistence" else f"historical_var{r['history']}"
+            historic[k][n]=[r["score"]]
+    for r in json_file(LONG)["results"][0]["rows"]:
+        if r["track"]!="validation": raise ValueError("historical EMA outside admitted track")
+        k="T11",r["system"],r["replica"],r["task"],r["origin"]
+        historic[k].setdefault("historical_memory_"+r["arm"],[]).append(r["score"])
+    return historic
+
+
+def summarize(rows):
+    summaries={}
+    for fam in ("T01","T11"):
+        subset=[r for r in rows if r["family"]==fam]
+        groups=sorted({r["cluster"] for r in subset})
+        sets={"all":subset}
+        if fam=="T01":
+            sets.update({f"target_{i}":[r for r in subset if r["target"]==i] for i in (0,1)})
+        for part,records in sets.items():
+            arms=list(records[0]["scores"])
+            per_group={g:{a:float(np.mean([np.mean(r["scores"][a]) for r in records if r["cluster"]==g]))
+                          for a in arms} for g in groups}
+            macros={a:float(np.mean([v[a] for v in per_group.values()])) for a in arms}
+            idx=np.random.default_rng(20261202).integers(len(groups),size=(5000,len(groups)))
+            contrasts={}
+            for a in arms:
+                if a=="four_multi":continue
+                v=np.array([row["four_multi"]-row[a] for row in per_group.values()])
+                contrasts[a]=dict(delta=float(v.mean()),ci95=np.quantile(v[idx].mean(axis=1),[.025,.975]).tolist(),
+                                  clusters_lower=int(np.sum(v<0)))
+            summaries[f"{fam}/{part}"]=dict(clusters=len(groups),instances=len(records),temperature_k=320,
+                positive_instances=sum(r["event_lead"] is not None for r in records) if fam=="T11" else None,
+                per_cluster=per_group,macro=macros,primary_minus=contrasts)
+    return summaries
+
+
+def evaluate(cfg,workers):
+    start=perf_counter()
+    pre=json_file(DEST/"forecasts.json")
+    rows=json_file(DEST/"prefixes.json")["rows"]
+    original,signatures,_,_=new_forecasts(cfg,rows)
+    if signatures!=pre["signatures"]: raise ValueError("sealed source-only path hashes changed")
+    direct,_,_,_=new_forecasts(cfg,rows,tensor=True)
+    delta=0.
+    n_paths=0
+    for fi,methods in direct.items():
+        for (a,s),v in methods.items():
+            if a=="frozen_linear" or any(a.startswith(k+"_") for k in ARMS):
+                delta=max(delta,float(np.max(abs(v-original[fi][a,s]))))
+                n_paths+=v.size//10
+    if delta>1e-10: raise ValueError("independent PyTorch physical rollout disagrees")
+    del direct
+    stop=perf_counter()
+    # Reference futures are opened only after every frozen source-only model has independently replayed.
+    historic=old_results()
+    targets={}
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        for rec,values in collect_md(cfg,"future",pool):
+            for f,x in values.items():
+                for i,v in enumerate(x):
+                    for o,y in zip(ORIGINS,v.reshape(-1,10),strict=True):
+                        targets[f,rec["system"],rec["replica"],i,o]=y
+    scored=[]
+    max_persistence=0.
+    cnt=defaultdict(int)
+    for r in rows:
+        k=identity(r)
+        y=targets[k]
+        f,i=r["family"],r["target"]
+        j=cnt[f,i]
+        cnt[f,i]+=1
+        scores=defaultdict(list)
+        for (arm,seed),path in original[f,i].items():
+            scores[arm].append(score_set(f,path[j],y,r["threshold_nm"]))
+        for arm in ARMS:
+            scores[arm]=[v for s in TRAIN for v in scores[f"{arm}_{s}"]]
+        max_persistence=max(max_persistence,abs(scores["persistence"][0]-historic[k]["historical_persistence"][0]))
+        hits=np.flatnonzero((y[1:]>r["threshold_nm"])&(y[:-1]>r["threshold_nm"])) if f=="T11" else []
+        item={k:v for k,v in r.items() if k!="prefix_nm"}
+        scored.append(dict(item,event_lead=(int(hits[0])+1 if len(hits) else None),truth=y.tolist(),scores=dict(scores)|historic[k]))
+    if (len(scored)!=len(historic) or max_persistence>1e-12 or sum(r["event_lead"] is not None for r in scored)!=58):
+        raise ValueError("native future scoring disagrees with the original denominator or labels")
+    _write(DEST/"scores.json",dict(rows=scored,forecast_sha256=digest(DEST/"forecasts.json")))
+    _write(DEST/"summary.json",dict(schema=cfg["schema"],groups=summarize(scored),matched_native_risk_sets=dict(
+        T01=108,T11=564,T11_events=58),physical_audit=dict(three_frames="obs[-2],obs[-1],obs[0]",fine_steps=100,
+        independent_backend="PyTorch tensor rollout on train-standardized physical coordinates",audited_paths=n_paths,
+        max_abs_native_lead_generated_nm=delta,max_abs_recomputed_historical_persistence=max_persistence),
+        source_sha256={f:digest(DEST/f) for f in ("config.json","preparation.json","controls.joblib","prefixes.json","forecasts.json","scores.json")},
+        evaluation_code_sha256=digest(Path(__file__)),seconds=dict(double_replay_before_reference=stop-start,
+            native_reference_and_scores=perf_counter()-stop),failures=[]))
+
+
+def main():
+    parser=ArgumentParser(description=__doc__)
+    parser.add_argument("stage",choices=("prepare","forecast","evaluate"))
+    parser.add_argument("--workers",type=int,choices=range(1,5),default=4)
+    args=parser.parse_args()
+    torch.set_num_threads(1)
+    try:
+        cfg=load_config()
+        if args.stage=="prepare": prepare(cfg,args.workers)
+        elif args.stage=="forecast":forecast(cfg)
+        else: evaluate(cfg,args.workers)
+    except Exception:
+        _write(DEST/f"{args.stage}_failure.json",dict(traceback=traceback.format_exc()))
+        raise
+
+
+if __name__=="__main__":
+    main()
