@@ -1,6 +1,5 @@
 """Exercise the public CLI on two registered novel ATLAS sites with file-open tracing."""
 from argparse import ArgumentParser
-from dataclasses import replace
 import gzip
 from hashlib import sha256
 import json
@@ -88,6 +87,21 @@ def fingerprint(value):
     return sha256(np.asarray(value,dtype="<f8").tobytes()).hexdigest()
 
 
+def read_native_window(path, origin, count, dt_ns):
+    with md.open(str(path)) as reader:
+        reader.seek(0)
+        _, stamp, _, _ = reader.read(n_frames=2)
+        ratio = dt_ns / (float(stamp[1] - stamp[0])/1000.)
+        stride = round(ratio)
+        if stride < 1 or not np.isclose(stride, ratio):
+            raise ValueError("native and registered physical clocks do not align")
+        reader.seek(int(origin * stride))
+        xyz, ps, _, _ = reader.read(n_frames=count, stride=stride)
+    if len(ps)!=count or not np.allclose(ps/1000., dt_ns*(origin+np.arange(count)), rtol=0., atol=1e-6):
+        raise ValueError("requested registered sample times differ from the native source")
+    return xyz, ps
+
+
 def forecast():
     cfg=json.loads((DEST/"config.json").read_bytes())
     case=cfg["case"]
@@ -101,9 +115,7 @@ def forecast():
     prefix=DEST/"observed.xtc"
     if prefix.exists():
         raise FileExistsError(prefix)
-    with md.open(str(xtc)) as reader:
-        reader.seek(cfg["origin"]-cfg["frames"]+1)
-        xyz,ps,_,_=reader.read(n_frames=cfg["frames"])
+    xyz,ps=read_native_window(xtc,cfg["origin"]-cfg["frames"]+1,cfg["frames"],cfg["dt_ns"])
     top=md.load_pdb(str(pdb)).top
     md.Trajectory(xyz,top,time=ps).save_xtc(str(prefix))
     ref=structure_from_pdb(pdb)
@@ -146,7 +158,7 @@ def forecast():
 
 
 def score():
-    from scripts.v2_benchmark_atlas_context import score_ensembles
+    from scripts.v2_benchmark_task_coverage import circular_energy
 
     cfg=json.loads((DEST/"config.json").read_bytes())
     manifest=json.loads((DEST/"forecasts.json").read_bytes())
@@ -154,9 +166,7 @@ def score():
         raise ValueError("forecast registration changed")
     case=cfg["case"]
     pdb,xtc=(source_root()/case[n] for n in ("pdb","xtc"))
-    with md.open(str(xtc)) as reader:
-        reader.seek(cfg["origin"])
-        xyz,ps,_,_=reader.read(n_frames=cfg["steps"]+1)
+    xyz,ps=read_native_window(xtc,cfg["origin"],cfg["steps"]+1,cfg["dt_ns"])
     traj=md.Trajectory(xyz,md.load_pdb(str(pdb)).top,time=ps)
     results={}
     for name, row in manifest["rows"].items():
@@ -174,7 +184,10 @@ def score():
         def energy(paths):
             z=embed(paths)
             return float(np.linalg.norm(z-y,axis=-1).mean()-.5*np.linalg.norm(z[:,None]-z[None,:],axis=-1).mean())
-        results[name]=dict(angular_energy=energy(p),persistence=energy(np.full_like(p,angle[0])))
+        measured=energy(p)
+        if abs(measured-circular_energy(p,angle[1:]))>1e-12:
+            raise ValueError("independent energy score differs from the registered metric")
+        results[name]=dict(angular_energy=measured,persistence=energy(np.full_like(p,angle[0])))
     save(DEST/"score.json",dict(forecast_sha256=_hash(DEST/"forecasts.json"),scores=results,
           unique_proteins=1,unique_origins=1,unique_sites=2, interpretation="interface replay; individual sites only"))
 
