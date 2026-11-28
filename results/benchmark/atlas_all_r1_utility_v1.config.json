@@ -1,0 +1,122 @@
+{
+  "aggregation": "paired 5000 canonical-cluster bootstrap, pointwise 95%, separate development tracks",
+  "code_commit": "eaf079e5dcc3a03e1f93b15f8b249cb9ad4a5679",
+  "code_sha256": {
+    "/liuyutian/PRISM/prism/v2/context_projector.py": "5298bb7e98faccff98f95429ca1eb3aa4efaaf25083a4b7f062bf32e5ceb1dfd",
+    "/liuyutian/PRISM/prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "/liuyutian/PRISM/scripts/v2_benchmark_atlas_all_r1_utility.py": "4b02571a4ec04f8e762c737f460f5362aff37e11f00e932bc312045998784d3b",
+    "/liuyutian/PRISM/scripts/v2_benchmark_atlas_context.py": "e07c5cefd689bf767c4203f12b3d00ed95883bae864cc2669ebd465225d897d2",
+    "/liuyutian/PRISM/scripts/v2_benchmark_atlas_multitask.py": "093cd66e50504ae9ec0ff2faa2a55a5ed556f820572a5fae592c006cf7f110ca",
+    "/liuyutian/PRISM/scripts/v2_benchmark_atlas_multitask_rolling.py": "42a8f4ee6498c3e1fb10d5998393985ee5ab2ee5a62a5d62d3258ac426bc9cd4"
+  },
+  "outcome": "all minus matched forced selection and allowed STOP, each versus pure target, frozen rank and original STOP",
+  "parents": {
+    "results/benchmark/atlas_multitask_foldwise_t11_v1.config.json": "7f5b4d5ab043c9101c46a7e3f8d4c5ef0c4669072b1880e064732b8a8ea0484c",
+    "results/benchmark/atlas_multitask_foldwise_t11_v1.fit.json": "0d2331b730542f7bd953cff758a448666f5a21d51d73d4c709953f40f71ec7a8",
+    "results/benchmark/atlas_multitask_foldwise_t11_v1.raw.json.gz": "744e0c07a98b4a6cf4c2a543d70e4d380a0d762283f4e6cd2364e16a8b42546c",
+    "results/benchmark/atlas_multitask_foldwise_t11_v1.replay.json": "4c9daf9adb97145dccf5465a0c2b8c0020d0835ec874106515b918880f56ac56",
+    "results/benchmark/atlas_multitask_foldwise_t11_v1.summary.json": "57a6f8165a85848a65d014719763a522234e56db7b65b5bbb324246c816b0e4d",
+    "results/benchmark/atlas_t02_physical_v2.config.json": "91e8b54b000eed608f7c4d14d9b9971a8aebd1f1cc555e85a1cc8252b946cbf9",
+    "results/benchmark/atlas_t02_physical_v2.raw.json.gz": "b6d2686ac43bcec3a6407125327f74c2cf93e7ab44489c8f2eb499761d427082",
+    "results/benchmark/atlas_t02_physical_v2.summary.json": "c12e2e2ee1edb443cd53ad7534da2943297a9701292bc886db119c1d842e78f2"
+  },
+  "representation": "same shared physical candidate bank, corrected T02, rolling-A T04, per-fold stable onset-A T11",
+  "sampling": {
+    "deploy": {
+      "T02": {
+        "paths": 32,
+        "seeds": [
+          20261128,
+          20261129,
+          20261130
+        ]
+      },
+      "T04": {
+        "paths": 32,
+        "seeds": [
+          20261128,
+          20261129,
+          20261130
+        ]
+      },
+      "T11": {
+        "paths": 64,
+        "seeds": [
+          20261127,
+          20261128,
+          20261129
+        ]
+      }
+    },
+    "train_paths_per_seed": 128
+  },
+  "schema": "prism-atlas-all-eligible-r1-utility-v1",
+  "semantic_lineage": {
+    "active_operator_sha256": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "physical_operator_sha256": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "torsion_fixed_commit": "0a391b1a613bb44824a3d8c6318773b2c64c971b"
+  },
+  "strict_nesting": true,
+  "training_cluster_folds": {
+    "ATLAS:1a62_A": 0,
+    "ATLAS:1ail_A": 4,
+    "ATLAS:1b2s_E": 3,
+    "ATLAS:1bxy_A": 4,
+    "ATLAS:1by2_A": 3,
+    "ATLAS:1ctf_A": 1,
+    "ATLAS:1fk5_A": 3,
+    "ATLAS:1g2r_A": 0,
+    "ATLAS:1upt_D": 0,
+    "ATLAS:1vr8_A": 4,
+    "ATLAS:1y0n_A": 1,
+    "ATLAS:2g7o_A": 2,
+    "ATLAS:2i9x_A": 2,
+    "ATLAS:2p6v_A": 1,
+    "ATLAS:2qhq_B": 4,
+    "ATLAS:2qsk_A": 1,
+    "ATLAS:2wzo_A": 2,
+    "ATLAS:2xdg_A": 4,
+    "ATLAS:2zfz_D": 2,
+    "ATLAS:3fn2_B": 3,
+    "ATLAS:3kde_C": 4,
+    "ATLAS:3o0g_D": 2,
+    "ATLAS:3zfn_A": 3,
+    "ATLAS:3zzo_A": 2,
+    "ATLAS:4jmu_A": 0,
+    "ATLAS:4qb0_A": 1,
+    "ATLAS:5dje_B": 1,
+    "ATLAS:6cka_B": 0,
+    "ATLAS:6fub_B": 3,
+    "ATLAS:7bwf_B": 0
+  },
+  "training_cohorts": {
+    "all": {
+      "clusters": {
+        "T02": 30,
+        "T04": 30,
+        "T11": 22
+      },
+      "identity_sha256": "25e9f39bae5a353a59d37becc58036b88af72ed8b5cad96e6ba9736b6e80afbe",
+      "windows": {
+        "T02": 1680,
+        "T04": 1320,
+        "T11": 231
+      }
+    },
+    "matched": {
+      "clusters": {
+        "T02": 22,
+        "T04": 22,
+        "T11": 22
+      },
+      "identity_sha256": "6da582ae44b5d43916008764a6bd3bcbdeded569885cd7be1261b0f35e9a67b8",
+      "windows": {
+        "T02": 229,
+        "T04": 229,
+        "T11": 229
+      }
+    }
+  },
+  "weighting": "uniform families; uniform represented clusters within each family; uniform eligible windows in each cluster/family cell; uniform candidates within each window. Weighted R1-only family gain normalization.",
+  "workers": 4
+}
