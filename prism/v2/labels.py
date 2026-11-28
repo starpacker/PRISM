@@ -49,6 +49,16 @@ def in_state(values: np.ndarray, threshold: float, direction: str) -> np.ndarray
     raise ValueError(f"unknown direction {direction!r}")
 
 
+def circular_initial_core(task: TaskSpec, prefix: np.ndarray) -> int | None:
+    """Return the core established by the legal observed prefix, or None for a gap or unsettled start."""
+    cores = task.prediction.circular_cores
+    prefix = np.asarray(prefix)
+    if cores is None or prefix.shape != (task.protocol.history_frames,):
+        raise ValueError("circular eligibility requires exactly the declared angular prefix")
+    states = cores.classify(prefix)[-cores.initial_dwell_frames:]
+    return int(states[0]) if states[0] >= 0 and (states == states[0]).all() else None
+
+
 def candidate_starts(n_frames: int, task: TaskSpec) -> range:
     """Starts with a full observed-history prefix and a full future window."""
     history = task.protocol.history_frames
@@ -70,6 +80,19 @@ def label_future(task: TaskSpec, values: np.ndarray, start: int,
     pred = task.prediction
     if pred.type == "path":
         return FutureLabel(start, horizon, values=future)
+    if pred.type == "circular_first_passage":
+        initial = circular_initial_core(task, values[start + 1 - task.protocol.history_frames:start + 1])
+        if initial is None:
+            raise ValueError("observed prefix is ineligible for circular first passage")
+        previous, run = -1, 0
+        for lead, state in enumerate(pred.circular_cores.classify(future), start=1):
+            run = run + 1 if state == previous else 1
+            previous = state
+            if state >= 0 and state != initial and run == task.dwell_frames:
+                onset = lead - run + 1
+                return FutureLabel(start, horizon, event=True, event_frame=start + onset,
+                                   event_time_ns=onset * stride, censored=False)
+        return FutureLabel(start, horizon, event=False, event_time_ns=horizon * stride, censored=True)
     states = in_state(future, pred.threshold, pred.direction)
     if pred.type == "threshold":
         return FutureLabel(start, horizon, event=bool(states.any()))
