@@ -145,7 +145,7 @@ def fit_kernels(root, cases, protocol):
     return dict(parameters=params, normalizations=norms, training=source_counts)
 
 
-def forecast(models, norms, task, family, prefix, physical_scale, identities, protocol):
+def forecast(models, norms, task, family, prefix, physical_scale, identities, protocol, *, routes=None):
     """This boundary receives normalized-coordinate inputs from the observed frames only."""
     encoded = controls.encode(family, prefix/physical_scale)
     seeds, blocks = joint.seeds_and_blocks(family, protocol)
@@ -154,14 +154,18 @@ def forecast(models, norms, task, family, prefix, physical_scale, identities, pr
         raise ValueError("unregistered initial history")
     scores = defaultdict(list)
     keys = trial.forecast_seed_keys(identities)
-    for seed in seeds:
-        # Use the same stream as the reference with one unused auxiliary column.
-        noise = trial.forecast_innovations(keys,seed,task.horizon_frames,width+1,blocks)[...,:width]
+    if routes is None:
+        routes = {}
         for arm in ARMS:
             scope, fit = arm.split("_")
             group = "shared" if scope == "shared" else family
+            routes[arm] = f"{group}/{fit}"
+    for seed in seeds:
+        # Use the same stream as the reference with one unused auxiliary column.
+        noise = trial.forecast_innovations(keys,seed,task.horizon_frames,width+1,blocks)[...,:width]
+        for arm, key in routes.items():
             params = norms[family]
-            sampled = rollout(models[f"{group}/{fit}"], encoded, noise, params["location"], params["scale"])
+            sampled = rollout(models[key], encoded, noise, params["location"], params["scale"])
             scores[arm].append(controls.decode(family, sampled)*physical_scale)
     return scores
 
@@ -180,7 +184,7 @@ def score_batch(meta, task, family, origins, paths, labels, source, output):
                 row["path_digests"].setdefault(arm,[]).append(sha256(np.ascontiguousarray(paths_one[i]).tobytes()).hexdigest())
 
 
-def evaluate(root, cases, protocol, state, source):
+def evaluate(root, cases, protocol, state, source, *, family_routes=None):
     models = {key:restore_model(s["state"], controls.RIDGE) for key,s in state["parameters"].items()}
     norms = state["normalizations"]
     output = {}
@@ -196,7 +200,8 @@ def evaluate(root, cases, protocol, state, source):
                 continue
             indices = np.array(origins)[:,None] + np.arange(1-task.protocol.history_frames, 1)
             identities = [(*controls._case_key(case), task.id, origin) for origin in origins]
-            paths = forecast(models, norms, task, family, trace[indices], scale, identities, protocol)
+            paths = forecast(models, norms, task, family, trace[indices], scale, identities, protocol,
+                             routes=family_routes[family] if family_routes else None)
             labels = [label_future(task,trace,origin) for origin in origins]
             score_batch(case,task,family,origins,paths,labels,source,output)
         if schedule:
@@ -214,7 +219,7 @@ def evaluate(root, cases, protocol, state, source):
     return result
 
 
-def replay(root, cases, protocol, state, rows):
+def replay(root, cases, protocol, state, rows, *, family_routes=None):
     models = {key:restore_model(s["state"], controls.RIDGE) for key,s in state["parameters"].items()}
     by_case = {controls._case_key(c):c for c,_ in cases}
     seen = set()
@@ -231,7 +236,8 @@ def replay(root, cases, protocol, state, rows):
         ca = int(np.count_nonzero(observed.atom_name == "CA"))
         family, _, task, scale = next(t for t in descriptors(case,protocol,ca) if t[2].id == row["query"])
         prefix = execute(task.observable, observed)
-        paths = forecast(models, state["normalizations"], task, family, prefix[None], scale, [controls._window_key(row)], protocol)
+        paths = forecast(models, state["normalizations"], task, family, prefix[None], scale, [controls._window_key(row)], protocol,
+                         routes=family_routes[family] if family_routes else None)
         truth = atlas.build_structure(rep, (np.arange(1,51)+origin)*stride)
         values = np.r_[prefix[-1], execute(task.observable,truth)]
         label = label_future(task,values,0)
