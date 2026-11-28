@@ -1,0 +1,21 @@
+{
+  "code_commit": "849c316d41669791a997c3f4edfaad6f234a7df1",
+  "layout_budget": {
+    "max_dim": 2,
+    "max_history_ns": 2.0,
+    "max_program_nodes": 32
+  },
+  "purpose": "Deterministic old/new evaluator parity, including a truth-derived readout fixture. No model fitting or predictive score.",
+  "sources": {
+    "prism/v2/compound_rotamer.py": "c17221be127df168c1044963a49e4ee456b8a391e6d19d667e0f0ff29e73c94a",
+    "prism/v2/deployment.py": "dbf229650deb9c5ab191e3ca6d4aff89972f210bda1587c3d17422f473c3a7a3",
+    "prism/v2/labels.py": "aafb4c1c8122ed4bbbb719a49106a07202850d9018fd1750afb943fd9be5ae41",
+    "prism/v2/taskspec.py": "a43a50053debefb7f5ee1c29b7ccb949b5279df9a7e7d68ea047d52315d40caa",
+    "results/benchmark/atlas_compound_rotamer_v1/config.json": "5cf1b46edb1541e5023efdf69a79e3aab2d46a6338c64ce4451c4a318c3e7450",
+    "results/benchmark/atlas_compound_rotamer_v1/coverage.json.gz": "652e7c88d554dc0b5898a39efdc9d04b411cd75ab521d43c7936675ba831e522",
+    "results/benchmark/atlas_region_proposer_v1/config.json": "cb6a2e68c6412516f98fc3237818d3b18b82153bd401295bee98fa0e49f01ef6",
+    "scripts/v3_audit_atlas_joint_ast.py": "819e61f2ca996c57155013f71619e5c6659bdd65be1b9c13e4c791be95fb53fd"
+  },
+  "split": "Frozen 120 ATLAS training R1 and 111 development trajectories; confirmation excluded",
+  "task": "Existing T03 two-site AND; original native query, onset, dwell, risk set and 49 lead grid"
+}
