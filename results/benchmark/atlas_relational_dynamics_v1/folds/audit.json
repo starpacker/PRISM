@@ -1,0 +1,140 @@
+{
+  "failures": [],
+  "hashes": {
+    "fold_0.json": "e15e4adee98f4396295bccf2831ee7833061ef8f1ce90842264ab58d402c7a9f",
+    "fold_1.json": "b50582c155d78bf8fac4d77a0f0c2316ca26b93b4ad9eda34032a55e35671b7d",
+    "fold_2.json": "224008828177704e5cd61d5ba9a3373c67a9822a2c36195be9dd625902b3569b",
+    "fold_3.json": "4511a5fc732fe72e0274719c0feed29d4c7ae3062738c42f47763b0ae73c4e59",
+    "fold_4.json": "5a0315f2c3b907de3435f5f80272298de29943538fb56d21d8922c21eb557728"
+  },
+  "held_native_prefix_replay": [
+    {
+      "fold": 0,
+      "frames": [
+        18,
+        19,
+        20
+      ],
+      "held_cluster": "ATLAS:1a62_A",
+      "history": 3,
+      "paths": [
+        1,
+        16,
+        50,
+        1
+      ],
+      "query": "T02_phi_44",
+      "sha256": "3f29276c38ad47e1c862e4cca5deccf61589b8a3c1ad5227742bc09bac975677",
+      "system": "1a62_A"
+    },
+    {
+      "fold": 1,
+      "frames": [
+        18,
+        19,
+        20
+      ],
+      "held_cluster": "ATLAS:1ctf_A",
+      "history": 3,
+      "paths": [
+        1,
+        16,
+        50,
+        1
+      ],
+      "query": "T02_phi_25",
+      "sha256": "b309315aeed2037d7f1f1e83ed3094e77907bba47bd7cdfe5cfb2aa55e382b81",
+      "system": "1ctf_A"
+    },
+    {
+      "fold": 2,
+      "frames": [
+        18,
+        19,
+        20
+      ],
+      "held_cluster": "ATLAS:2g7o_A",
+      "history": 3,
+      "paths": [
+        1,
+        16,
+        50,
+        1
+      ],
+      "query": "T02_phi_24",
+      "sha256": "24c9bd2157cdf9a700a39481cf32047037ca79aa91b0e101a64cd584a3678fe2",
+      "system": "2g7o_A"
+    },
+    {
+      "fold": 3,
+      "frames": [
+        18,
+        19,
+        20
+      ],
+      "held_cluster": "ATLAS:1b2s_E",
+      "history": 3,
+      "paths": [
+        1,
+        16,
+        50,
+        1
+      ],
+      "query": "T02_phi_30",
+      "sha256": "d9a03b962698abffdb921c4e1429f3d1389dba34581b28a8b9248b81327f498a",
+      "system": "1b2s_E"
+    },
+    {
+      "fold": 4,
+      "frames": [
+        18,
+        19,
+        20
+      ],
+      "held_cluster": "ATLAS:1ail_A",
+      "history": 3,
+      "paths": [
+        1,
+        16,
+        50,
+        1
+      ],
+      "query": "T02_phi_25",
+      "sha256": "2757b8c72c599813494f8a1da5c28b32303b278dfc3f0fd02cae45f13a93afaf",
+      "system": "1ail_A"
+    }
+  ],
+  "seconds": 1.5574237164109945,
+  "withheld_nan_control": {
+    "exact_window_ids": true,
+    "fold": 0,
+    "max_abs_parameter_error": 0.0,
+    "opened_during_fit": [
+      "1ail_A",
+      "1b2s_E",
+      "1bxy_A",
+      "1by2_A",
+      "1ctf_A",
+      "1fk5_A",
+      "1vr8_A",
+      "1y0n_A",
+      "2g7o_A",
+      "2i9x_A",
+      "2p6v_A",
+      "2qhq_B",
+      "2qsk_A",
+      "2wzo_A",
+      "2xdg_A",
+      "2zfz_D",
+      "3fn2_B",
+      "3kde_C",
+      "3o0g_D",
+      "3zfn_A",
+      "3zzo_A",
+      "4qb0_A",
+      "5dje_B",
+      "6fub_B"
+    ],
+    "poisoned_sources": 6
+  }
+}
