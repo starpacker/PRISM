@@ -11,5 +11,7 @@
 - [x] Fit and independently score the initial, matched-input T03 layout × dynamics matrix. Separate representation probe scores from free rollout scores and use the native Brier and split contracts.
 - [x] Register and run the paired-path, independent dynamics, within-window shuffled, and marginal product controls on the frozen dual-site task.
 - [ ] Extend the layout × dynamics matrix to hand-specified auxiliary and training-search layouts, improve core residence fidelity, and pass the shared-kernel ordering gate before training on rollout utility.
-- [ ] Implement and verify the v3 dual encoders and region pointer. Train and score only within the declared local development protocol, then retain candidate, arm and per-protein evidence.
+- [x] Implement and verify the v3 dual encoders and region pointer. Train and score within the declared local development protocol, retaining candidate, arm and per-protein evidence.
+- [x] Replay learned single-site and compound ASTs on identical native prefixes. Audit every hard first-action binding and retain a task-blind and pooled control.
+- [ ] Train conditional auxiliary and compound layouts with separate future-risk and closure targets. Compare against exact AST, same-budget extended target history, pooled fusion and training-only finite search in independent rollout.
 - [ ] Preserve confirmation cohorts for the eventual independent cross-mechanism and cross-source claims. The first gates do not establish strong generalization or an end-to-end GO.

@@ -1,0 +1,87 @@
+{
+  "by_track": {
+    "validation_protein": {
+      "attention": {
+        "a_anchor": 33,
+        "a_b_switch": 51,
+        "b_anchor": 34,
+        "cases": 51,
+        "joint_both_anchors": 0,
+        "joint_distinct_from_both": 10
+      },
+      "blind": {
+        "a_anchor": 1,
+        "a_b_switch": 0,
+        "b_anchor": 0,
+        "cases": 51,
+        "joint_both_anchors": 0,
+        "joint_distinct_from_both": 0
+      },
+      "pooled": {
+        "a_anchor": 28,
+        "a_b_switch": 50,
+        "b_anchor": 29,
+        "cases": 51,
+        "joint_both_anchors": 0,
+        "joint_distinct_from_both": 2
+      }
+    },
+    "validation_replica": {
+      "attention": {
+        "a_anchor": 20,
+        "a_b_switch": 30,
+        "b_anchor": 21,
+        "cases": 30,
+        "joint_both_anchors": 0,
+        "joint_distinct_from_both": 6
+      },
+      "blind": {
+        "a_anchor": 1,
+        "a_b_switch": 0,
+        "b_anchor": 1,
+        "cases": 30,
+        "joint_both_anchors": 0,
+        "joint_distinct_from_both": 0
+      },
+      "pooled": {
+        "a_anchor": 18,
+        "a_b_switch": 30,
+        "b_anchor": 13,
+        "cases": 30,
+        "joint_both_anchors": 0,
+        "joint_distinct_from_both": 3
+      }
+    },
+    "validation_replica_3": {
+      "attention": {
+        "a_anchor": 20,
+        "a_b_switch": 30,
+        "b_anchor": 21,
+        "cases": 30,
+        "joint_both_anchors": 0,
+        "joint_distinct_from_both": 5
+      },
+      "blind": {
+        "a_anchor": 1,
+        "a_b_switch": 0,
+        "b_anchor": 1,
+        "cases": 30,
+        "joint_both_anchors": 0,
+        "joint_distinct_from_both": 0
+      },
+      "pooled": {
+        "a_anchor": 19,
+        "a_b_switch": 30,
+        "b_anchor": 13,
+        "cases": 30,
+        "joint_both_anchors": 0,
+        "joint_distinct_from_both": 2
+      }
+    }
+  },
+  "choices_sha256": "31b9df211cfec6ad5e66b085a53f84024f0694eff434172e4ce6b2c4f124533a",
+  "config_sha256": "aa424e629c88d808600647e04ef9afe73b5477ac44c387324373e7bc1d2e1b77",
+  "failures": [],
+  "wall_seconds": 7.419459609314799,
+  "worker_seconds": 42.754858726635575
+}
