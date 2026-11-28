@@ -182,6 +182,9 @@ def replay_case(atlas_root, case, row, layout, config, models, ranker, fixed):
     truth = atlas.build_structure(replica, np.arange(origin + 1, origin + steps + 1) * stride)
     truth_values = execute(task.observable, truth)
     label = label_future(task, np.r_[routes["target_stream"][1][:, 0], truth_values], width - 1)
+    event_lead = label.event_frame - label.start if label.event else None
+    if "event_lead" in row and row["event_lead"] != event_lead:
+        raise ValueError("restored truth has a different event lead")
     if coverage._tag(replica.path) != case["xtc_stat"]:
         raise ValueError("saved rollout source changed during replay")
     for mode in routes:
@@ -193,6 +196,8 @@ def replay_case(atlas_root, case, row, layout, config, models, ranker, fixed):
         evidence[mode].update(scores=scores.tolist(), max_archived_delta=delta, **timings[mode])
     result = dict(identity=identity, track=row["track"], family=family, kind=desc["kind"],
                   observed_frames=width, future_frames=steps, load_prefix_s=load_s, arms=evidence)
+    if family == "T04":
+        result["event_lead"] = event_lead
     if descriptions is not None:
         result["description_audit"] = descriptions
     return result

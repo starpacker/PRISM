@@ -322,6 +322,9 @@ def measure(case, query, models, target, context, timings, *, operator_condition
     identifiers = [controls._window_key(row) for row in rows]
     # Only the evaluator sees future labels. The generator receives two prefix arrays.
     labels = [label_future(query.task, query.target, origin) for origin in query.starts]
+    if query.family == "T04":
+        for row, label in zip(rows, labels, strict=True):
+            row["event_lead"] = label.event_frame - label.start if label.event else None
     per_seed = []
     for target_paths, candidate_paths in physical_forecasts(
         identifiers, models, target, context, timings, family=query.family, model_group=query.model_group,
@@ -522,7 +525,7 @@ def run(atlas_root, cohort, archive, reference, folds, timings, *, refine_contac
     fit = dynamics_artifact(models, counts, diagnostics)
     timings["full_dynamics_fit_s"] += time.perf_counter() - tick
 
-    references = {controls._window_key(r): r["scores"] for r in reference["rows"]}
+    references = {controls._window_key(r): r for r in reference["rows"]}
     if len(references) != len(reference["rows"]):
         raise ValueError("comparator archive has duplicate window identities")
     result, layouts = [], []
@@ -563,8 +566,10 @@ def run(atlas_root, cohort, archive, reference, folds, timings, *, refine_contac
             names = ["stop", *(candidate.name for candidate in q.candidates)]
             policies = (*POLICIES, *BANK_CONTROLS) if expanded_context else POLICIES
             for i, row in enumerate(rows):
-                reference_scores = references.pop(controls._window_key(row))
-                report_scores = dict(reference_scores, target_stream=float(means[i, 0]))
+                reference_row = references.pop(controls._window_key(row))
+                if row.get("event_lead") != reference_row.get("event_lead"):
+                    raise ValueError(f"frozen event lead changed: {controls._window_key(row)}")
+                report_scores = dict(reference_row["scores"], target_stream=float(means[i, 0]))
                 by_policy = {policy: names[choice[policy][i] + 1] for policy in policies}
                 report_scores.update((policy, float(means[i, choice[policy][i] + 1])) for policy in policies)
                 report_scores.update((name, float(values[i])) for name, values in diagnostics.items())

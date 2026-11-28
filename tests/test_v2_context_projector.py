@@ -1,3 +1,4 @@
+from collections import Counter, defaultdict
 from dataclasses import replace
 
 import numpy as np
@@ -278,8 +279,6 @@ def test_contact_refinement_uses_matched_training_targets_for_all_candidates(mon
 
 
 def test_operator_conditioning_fits_and_rolls_out_candidates_with_their_own_operator():
-    from collections import Counter, defaultdict
-
     from prism.v2.context_projector import propose_context
     from scripts import v2_benchmark_atlas_context as trial
 
@@ -330,3 +329,23 @@ def test_operator_conditioning_fits_and_rolls_out_candidates_with_their_own_oper
         assert augmented.shape == (2, len(candidates), trial.SAMPLES, task.horizon_frames)
         for column, operator in enumerate(operators):
             np.testing.assert_allclose(augmented[:, column], levels[operator])
+
+
+def test_contact_measurement_records_the_event_lead_it_scores(monkeypatch):
+    from scripts import v2_benchmark_atlas_context as trial
+
+    task = _task(5, 13)
+    target = np.full(26, 0.6)
+    target[6:8] = 0.9
+    context = np.empty((len(target), 0))
+    query = trial.QueryTrace(task, "T04", "break", None, target, (), context, (), (3, 14))
+    metadata = dict(system="fixture", cluster="cluster", replica=1, track="train")
+    case = trial.Case(metadata, None, (query,))
+    indices = np.array([0, 11])[:, None] + np.arange(task.protocol.history_frames)
+    paths = np.full((2, 1, 1, task.horizon_frames), 0.9)
+    monkeypatch.setattr(trial, "physical_forecasts", lambda *args, **kwargs: iter(((paths, paths[:, :0]),)))
+
+    rows, scores = trial.measure(case, query, {}, target[indices, None], context[indices], defaultdict(float))
+
+    assert [row["event_lead"] for row in rows] == [3, None]
+    np.testing.assert_array_equal(scores[:, 0, 0], [0.0, 1.0])
