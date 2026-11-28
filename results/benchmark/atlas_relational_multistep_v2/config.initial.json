@@ -1,0 +1,69 @@
+{
+  "commit": "ddad78a4282d5fe39e03886cf72d365c447c02cf",
+  "controls": "retain fixed baseline (1,1), best sigma-only with message fixed, best message-only with sigma fixed, and best full grid. Ties in preregistered grid order.",
+  "data": "same canonical 30 R1 sources and four native physical families as one-step initialization. Candidate origins hop five with H21 and all 50 future physical frames. Sample only by observable prefix risk when available; retain path loss only when an entire cluster/family has no risk windows.",
+  "dev": "frozen 962 common T02/T04/T11 origins, old native steps and draws/seeds; two physically identical representations for each checkpoint. Report target score, cluster-paired uncertainty, costs and native replay. All confirmation sealed.",
+  "draws": 16,
+  "dynamics": "each seed starts at its own one-step fit; sigma multiplies all innovation SDs, message scales only incoming relational terms in drift and log variance. Simultaneous noise and history recurrences identical.",
+  "grid": [
+    [
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      2.0
+    ],
+    [
+      0.7,
+      1.0
+    ],
+    [
+      0.7,
+      0.0
+    ],
+    [
+      0.7,
+      2.0
+    ],
+    [
+      1.3,
+      1.0
+    ],
+    [
+      1.3,
+      0.0
+    ],
+    [
+      1.3,
+      2.0
+    ]
+  ],
+  "layouts": "pure target H3 torsions and H4 lengths; mixed H2 target + H1 local CA bend + H1 endpoint span, disjoint auxiliary support, targeted sequence-median CA triplet and extreme remaining CA pair; identical across all checkpoints",
+  "loss": "first equal weight across windows within a cluster, then clusters, layouts and families. Within family, primary proper event loss and physical proper path loss each count one half, T02 only path. Scale each stratum by corresponding initial one-step R1 mean, with 1e-6 floor. Physical loss averages variables incl target, all 50 times; C-alpha length CRPS/static reference, angle CRPS/pi, torsion chord energy, contact dimensionless CRPS.",
+  "schema": "prism-relational-free-path-calibration-v2",
+  "seeds": [
+    20261231,
+    20270101,
+    20270102
+  ],
+  "sources": {
+    "/liuyutian/PRISM/scripts/v2_train_relational_multistep.py": "90cad55fb76f0c9e82ccb21b5fe3dba549c42bdc9770b7ea68aee0034112e354",
+    "prism/v2/labels.py": "c6c437af344342a21260d7aff0032f8f4bd492d8a769fc8e6564756072f3bce8",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "prism/v2/relational_dynamics.py": "78d374c36978ec9b3ba69031772de1b2763db9a336afad97ff70c3489b594fbb",
+    "results/benchmark/atlas_multitask_protocol_v1.config.json": "3619e61bb95a17df8db2894439aa079685b8abf977f6c36741a59f4c8a603f20",
+    "results/benchmark/atlas_relational_dynamics_v1/config.json": "7b3042970c50a5d7badad300bfd14e1de9be57bfeacabc2d1fa786316a50f051",
+    "results/benchmark/atlas_relational_dynamics_v1/seed_20261231.json": "591b898ea01bdc3c712619ba82b26b6a06989f7684d21fc74e1482157a5940cd",
+    "results/benchmark/atlas_relational_dynamics_v1/seed_20270101.json": "3e8d1fccab9b3a171989a4aade05b69408db17b3ad7013c74f7ddf78ea75f876",
+    "results/benchmark/atlas_relational_dynamics_v1/seed_20270102.json": "7f75d349475d0d0a72867c9cb2f7a617d8c60f0327f5f465d9fd696e6cfc1ed8",
+    "results/benchmark/atlas_relational_dynamics_v1/training_sources.json": "14fce2e43e8648582111a80fc3a11fbc94210e966910aed4fd84a43d2b956205",
+    "scripts/v2_benchmark_atlas_rotamer.py": "75b3de12555426e638199920fe0ab2ae3277bed440478069f287b979c9271e8b"
+  },
+  "train": "finite parameter likelihood-free calibration on model-generated 50-step paths. One deterministic grid, no further updates, no validation or confirmation used. Basins/thresholds/dwells/primary scores unchanged. Common Gaussian samples per window, layout shares target stream.",
+  "windows_per_source_family": 12
+}

@@ -28,3 +28,10 @@ def test_exact_threshold_is_outside_original_contact_state():
     paths=np.full((1,2,4),.5)
     result=event_loss('T04',paths,truth,['below'],[.5],[1],[-1])
     np.testing.assert_array_equal(result,[0.])
+
+
+def test_sparse_risk_stratum_uses_unique_windows_and_labels_only_eligible_members():
+    from scripts.v2_train_relational_multistep import sample_slots
+    result=sample_slots(np.random.default_rng(7),[(i,i%6==0) for i in range(20)],12)
+    assert len(result)==len(set(i for i,score in result))==12
+    assert {i for i,score in result if score}=={0,6,12,18}

@@ -128,13 +128,21 @@ def freeze():
         raise FileExistsError(DEST/"config.json")
     one.save(DEST/"config.json",dict(schema=SCHEMA,commit=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),
         sources=sources(),seeds=SEEDS,grid=GRID,draws=N_DRAWS,windows_per_source_family=N_WINDOWS,
-        data="same canonical 30 R1 sources and four native physical families as one-step initialization. Candidate origins hop five with H21 and all 50 future physical frames. Sample only by observable prefix risk when available; retain path loss only when an entire cluster/family has no risk windows.",
+        data="same canonical 30 R1 sources and four native physical families as one-step initialization. Candidate origins hop five with H21 and all 50 future physical frames. Prefer unique eligible windows; when fewer than 12 exist retain all such windows and fill from unique ineligible origins for path loss only. Event scores always respect per-window original risk.",
         layouts="pure target H3 torsions and H4 lengths; mixed H2 target + H1 local CA bend + H1 endpoint span, disjoint auxiliary support, targeted sequence-median CA triplet and extreme remaining CA pair; identical across all checkpoints",
         dynamics="each seed starts at its own one-step fit; sigma multiplies all innovation SDs, message scales only incoming relational terms in drift and log variance. Simultaneous noise and history recurrences identical.",
         train="finite parameter likelihood-free calibration on model-generated 50-step paths. One deterministic grid, no further updates, no validation or confirmation used. Basins/thresholds/dwells/primary scores unchanged. Common Gaussian samples per window, layout shares target stream.",
         loss="first equal weight across windows within a cluster, then clusters, layouts and families. Within family, primary proper event loss and physical proper path loss each count one half, T02 only path. Scale each stratum by corresponding initial one-step R1 mean, with 1e-6 floor. Physical loss averages variables incl target, all 50 times; C-alpha length CRPS/static reference, angle CRPS/pi, torsion chord energy, contact dimensionless CRPS.",
         controls="retain fixed baseline (1,1), best sigma-only with message fixed, best message-only with sigma fixed, and best full grid. Ties in preregistered grid order.",
         dev="frozen 962 common T02/T04/T11 origins, old native steps and draws/seeds; two physically identical representations for each checkpoint. Report target score, cluster-paired uncertainty, costs and native replay. All confirmation sealed."))
+
+
+def sample_slots(rng, entries, count):
+    eligible=[item for item in entries if item[1]]
+    other=[item for item in entries if not item[1]]
+    take=min(count,len(eligible))
+    return ([eligible[i] for i in rng.choice(len(eligible),take,replace=False)]
+            +[other[i] for i in rng.choice(len(other),count-take,replace=False)])
 
 
 def r1_data(job):
@@ -153,7 +161,6 @@ def r1_data(job):
         if node not in nodes:
             nodes[node]=(execute(node,obs),float(execute(node,static)[0]))
         return nodes[node]
-    accepted=defaultdict(list)
     all_rows=defaultdict(list)
     for f,t in tasks:
         arr,ref=trace(t.observable)
@@ -167,15 +174,11 @@ def r1_data(job):
             else:
                 risk=True
             item=(t,int(origin),(-1 if b is None else int(b)))
-            all_rows[f].append(item)
-            if risk:
-                accepted[f].append(item)
+            all_rows[f].append((item,risk))
     rows,physical=[],[]
     programs={}
     for f in FAMILIES:
-        eligible=accepted[f] or all_rows[f]
-        for j in rng.choice(len(eligible),N_WINDOWS,replace=False):
-            t,origin,b=eligible[j]
+        for (t,origin,b),risk in sample_slots(rng,all_rows[f],N_WINDOWS):
             if t.hash not in programs:
                 aux,support=fixed_nodes(t,static)
                 programs[t.hash]=(t.observable,*aux),support
@@ -184,7 +187,7 @@ def r1_data(job):
             physical.append(np.stack([x[origin-20:origin+51] for x in values],axis=-1))
             rows.append(dict(system=case["system"],cluster=case["cluster"],family=f,query=t.id,origin=origin,
                 kinds=[n.op for n in ns],references=refs,aux_atoms=support,threshold=t.prediction.threshold,
-                direction=t.prediction.direction,dwell=t.dwell_frames,basin=b,at_risk=bool(accepted[f])))
+                direction=t.prediction.direction,dwell=t.dwell_frames,basin=b,at_risk=bool(risk)))
     return rows,np.stack(physical)
 
 
