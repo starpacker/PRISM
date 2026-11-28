@@ -1,0 +1,106 @@
+{
+  "audits": {
+    "rolling": {
+      "development": {
+        "candidate_seed_scores": {
+          "T02": 51075,
+          "T04": 51075,
+          "T11": 51075
+        },
+        "changed_candidate_seed_scores": {
+          "T02": 51075,
+          "T04": 0,
+          "T11": 0
+        },
+        "windows": {
+          "T02": 962,
+          "T04": 962,
+          "T11": 962
+        }
+      },
+      "folds": {
+        "candidate_seed_scores": {
+          "T02": 12117,
+          "T04": 12117,
+          "T11": 12117
+        },
+        "changed_candidate_seed_scores": {
+          "T02": 12117,
+          "T04": 0,
+          "T11": 0
+        },
+        "windows": {
+          "T02": 229,
+          "T04": 229,
+          "T11": 229
+        }
+      },
+      "separate_t02_reference": {
+        "max_persistence_delta": 0.0,
+        "max_var_delta": 0.0,
+        "persistence_scores": 962,
+        "var21_seed_scores": 2886,
+        "windows": {
+          "validation_protein": 496,
+          "validation_replica": 226,
+          "validation_replica_3": 240
+        }
+      }
+    },
+    "warm": {
+      "development": {
+        "candidate_seed_scores": {
+          "T02": 51075,
+          "T04": 51075,
+          "T11": 51075
+        },
+        "changed_candidate_seed_scores": {
+          "T02": 51075,
+          "T04": 0,
+          "T11": 0
+        },
+        "windows": {
+          "T02": 962,
+          "T04": 962,
+          "T11": 962
+        }
+      },
+      "folds": {
+        "candidate_seed_scores": {
+          "T02": 12117,
+          "T04": 12117,
+          "T11": 12117
+        },
+        "changed_candidate_seed_scores": {
+          "T02": 12117,
+          "T04": 0,
+          "T11": 0
+        },
+        "windows": {
+          "T02": 229,
+          "T04": 229,
+          "T11": 229
+        }
+      },
+      "separate_t02_reference": {
+        "max_persistence_delta": 0.0,
+        "max_var_delta": 0.0,
+        "persistence_scores": 962,
+        "var21_seed_scores": 2886,
+        "windows": {
+          "validation_protein": 496,
+          "validation_replica": 226,
+          "validation_replica_3": 240
+        }
+      }
+    }
+  },
+  "code_sha256": "8fe7696be7d9fbd927a7f3f0aea7ae6a25da17b79d41f944f80c4815e1d1f2b7",
+  "parents": {
+    "results/benchmark/atlas_multitask_context_v1.summary.json": "77390f8c2ce030373ec34d37b70be4edb3aaa337805d537d21f5ba4baffa4aba",
+    "results/benchmark/atlas_multitask_physical_torsion_rolling_v2.summary.json": "ac1a310c9d8f96e1de93e6eab3bd851acda7ac5c7c71b184e355930a4bf7d0bb",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.summary.json": "c8d1390dbd999ab03c65cd888fc3123da9f09ab41bdb09623b452a7aea8338d3",
+    "results/benchmark/atlas_multitask_rolling_v1.summary.json": "96e7d277ee510111ca82e614bf02eb61891516f5f68af68f76cc5a4e69f4b7e3",
+    "results/benchmark/atlas_t02_physical_v2.summary.json": "c12e2e2ee1edb443cd53ad7534da2943297a9701292bc886db119c1d842e78f2"
+  }
+}

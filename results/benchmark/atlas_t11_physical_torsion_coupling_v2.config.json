@@ -1,0 +1,39 @@
+{
+  "code_commit": "73126af531f5f77aa4635c8ba44723ec42df0fef",
+  "correction": "R1-fitted corrected nonrolling shared ranker; frozen T11 kernels and candidate paths",
+  "models_refitted": false,
+  "parents": {
+    "results/benchmark/atlas_multitask_context_v1.fit.json": "67f8df43cade6ad75a96ca95344ed1214342cd897f95050c003e09351df9873e",
+    "results/benchmark/atlas_multitask_context_v1.summary.json": "77390f8c2ce030373ec34d37b70be4edb3aaa337805d537d21f5ba4baffa4aba",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.fit.json": "1f0847e23ca12aef43a93ded5f0e33b5f3dcb93eb88ba73ddb882a6ca60347d5",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.lineage.json": "10bd9b9a2c22b7b36422d546917acf9ea1abf62e5017054879947fef27317611",
+    "results/benchmark/atlas_multitask_physical_torsion_v2.summary.json": "c8d1390dbd999ab03c65cd888fc3123da9f09ab41bdb09623b452a7aea8338d3",
+    "results/benchmark/atlas_t11_onset_memory_v1.fit.json": "3fd6655a5a229c0e1e2318ceb90ce15be0faabe521a4e18613612ef46c280eda",
+    "results/benchmark/atlas_t11_onset_memory_v1.summary.json": "2d2a6e411d7f32ee6252d859e8c55c55169a39b6a334bca686387cfc9d7fe068",
+    "results/benchmark/atlas_t11_stable_coupling_v1.fit.json": "ee58f2025638107a296886ceae09485fa0477b30085e666c770423d2f8f32e05",
+    "results/benchmark/atlas_t11_stable_coupling_v1.summary.json": "c8f74a63e5313d4eb1334df5b786d977e1d18a809f9ae96abec31bb6b8093943"
+  },
+  "samples_per_seed": 64,
+  "seeds": [
+    20261127,
+    20261128,
+    20261129
+  ],
+  "source_sha256": {
+    "/liuyutian/PRISM/scripts/v2_reselect_atlas_t11_physical_torsion.py": "8b79d925579a5307f453786717eaf7278f52be342159291f479621d53c108088",
+    "prism/v2/operators.py": "1ff802bf03d504f178300fa033d6b3699092c2521beaaa6997897c92b67ba533",
+    "scripts/v2_benchmark_atlas_multitask.py": "093cd66e50504ae9ec0ff2faa2a55a5ed556f820572a5fae592c006cf7f110ca",
+    "scripts/v2_benchmark_atlas_t11_coupling.py": "d0bc15955eabb782b6df2df94caa3a7c09e948f8fae3b0739307f371aa9215ad"
+  },
+  "statistic": {
+    "lead_count": 49,
+    "name": "onset_brier",
+    "semantics": "mean time-dependent Brier score for cumulative event probability on leads 1 through 49 (last identifiable onset); aggregate seeds/windows within protein then equal-weight proteins separately by track"
+  },
+  "training_seconds": 0,
+  "validated_warm_candidate_scores": 51075,
+  "variants": [
+    "onset_a",
+    "onset_b"
+  ]
+}
