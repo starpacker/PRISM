@@ -1,0 +1,139 @@
+{
+  "budgets": {
+    "space": 6,
+    "swapped": 6,
+    "target_ema": 4,
+    "time": 6,
+    "var21": 42
+  },
+  "by_track": {
+    "validation_protein": {
+      "branch_seed_cdfs": 16164,
+      "eligible": 1347,
+      "gate_space": 967,
+      "hash_verified_ensemble": 312,
+      "native_sources": 51,
+      "physical_prefix_frames": 14994,
+      "registered": 1428,
+      "routed_seed_cdfs": 4041,
+      "sum_audited_atom_counts": 510,
+      "sum_source_topology_atom_counts": 90189,
+      "swap_changed_distance_prefix": 1347
+    },
+    "validation_replica": {
+      "branch_seed_cdfs": 9780,
+      "eligible": 815,
+      "gate_space": 627,
+      "hash_verified_ensemble": 336,
+      "native_sources": 30,
+      "physical_prefix_frames": 8820,
+      "registered": 840,
+      "routed_seed_cdfs": 2445,
+      "sum_audited_atom_counts": 300,
+      "sum_source_topology_atom_counts": 47045,
+      "swap_changed_distance_prefix": 815
+    },
+    "validation_replica_3": {
+      "branch_seed_cdfs": 9588,
+      "eligible": 799,
+      "gate_space": 570,
+      "hash_verified_ensemble": 336,
+      "native_sources": 30,
+      "physical_prefix_frames": 8820,
+      "registered": 840,
+      "routed_seed_cdfs": 2397,
+      "sum_audited_atom_counts": 300,
+      "sum_source_topology_atom_counts": 47045,
+      "swap_changed_distance_prefix": 799
+    }
+  },
+  "costs": {
+    "reference_scoring_s": 5.042913725599647,
+    "training_refits_plus_development_prefixes_s": 24.078740226104856,
+    "workers": 4
+  },
+  "eligible": 2961,
+  "events": 1033,
+  "failures": [],
+  "finite_comparison": "Full angular path tolerance is 1e-5 rad. For the first source in each development track, nominal generated angles are checked by on-disk per-seed SHA and compared in radians. CDFs checked for every development row.",
+  "fitted_model_check": "All five 24-cluster dynamics complements and all 30 training R1 refit from native geometry; separate ridge equations, whitening and innovation covariances; held-cluster OOF scores and balanced ridge gate replay.",
+  "folds": [
+    {
+      "fit_groups": 24,
+      "fit_windows": 9408,
+      "fold": 0,
+      "held_eligible": 166,
+      "held_groups": 6,
+      "held_registrations": 168
+    },
+    {
+      "fit_groups": 24,
+      "fit_windows": 9408,
+      "fold": 1,
+      "held_eligible": 161,
+      "held_groups": 6,
+      "held_registrations": 168
+    },
+    {
+      "fit_groups": 24,
+      "fit_windows": 9408,
+      "fold": 2,
+      "held_eligible": 162,
+      "held_groups": 6,
+      "held_registrations": 168
+    },
+    {
+      "fit_groups": 24,
+      "fit_windows": 9408,
+      "fold": 3,
+      "held_eligible": 161,
+      "held_groups": 6,
+      "held_registrations": 168
+    },
+    {
+      "fit_groups": 24,
+      "fit_windows": 9408,
+      "fold": 4,
+      "held_eligible": 165,
+      "held_groups": 6,
+      "held_registrations": 168
+    }
+  ],
+  "full_r1_fit_windows": 11760,
+  "gate_inputs": "The gate inspects the own-site distance and angular history. Persistent scalar budgets exclude the 21-frame initialization, static description, route computation and RNG; one gate choice is fixed per rollout.",
+  "input_hashes": {
+    "auditor": "777d642b590f68b979deaefaeb11172484fb988ac88378d3157c334a0dcc1769",
+    "config.json": "1f19c58ec74a802f3302a9a3a7bf5fa72f1225329fa92c978d5060c9acc6f163",
+    "fit.joblib": "f7f93801be29f1ec838e8c22bc3fff342acef72678ba9c5d69886516a0f87c25",
+    "forecast.json.gz": "dc5ab608f1467c759b3a24d228c4cfb91c114bddcf0964c9039e52291ae9ecb7",
+    "migrated_forecasts": "10757333289a8908153fa6b00574f9d560daf3876a5a6eb3162378ca670f717d",
+    "oof.json.gz": "f38700f399f9ae35b1a6366f37630db1baa4ce3bd0398a567af248a779ee8da3",
+    "physical_reference": "d935ee418e6d53d13733f4e2628508d99ae9d7ac10162fdacf2604be96873da4",
+    "raw.json.gz": "89a332397549e7d5414465ee4999b2f76de3baa18c4dc25fce29b8268efe2dfd",
+    "replay.json": "761bd62dd7c4e224b7b67634800a9014e8a7a8790f8d56b450392dede4aa394a"
+  },
+  "max_abs": {
+    "fit_moments_coefficients_covariance": 6.827871601444713e-15,
+    "native_prefix_rad": 4.440892098500626e-16,
+    "oof_features": 4.440892098500626e-16,
+    "oof_gain": 2.220446049250313e-16,
+    "oof_scores": 1.1102230246251565e-16,
+    "weighted_gate_parameters": 1.1457501614131615e-13,
+    "wrapped_generated_rad_vs_hash_verified_path": 4.1744385725905886e-14
+  },
+  "physical_implementation": "Outer-bond projected dihedral, static N/CA/CB/sidechain-tip quartet and independently located O; 21 legal native frames per development prefix; no future read until after all independent forecasts.",
+  "reference_summary_sha256": "da42f0dee9266c108e81c92d472899443cb0c8dd718f2bcebd5b6605e72e228d",
+  "registered": 3108,
+  "schema": "prism-T03-context-independent-audit-v1",
+  "scores_max_abs": {
+    "group_macro": 5.551115123125783e-17,
+    "paired": 2.1033522146218786e-17,
+    "window": 1.1102230246251565e-16
+  },
+  "stats_counts": {
+    "ci95": 72,
+    "macros": 72,
+    "window_arm_metrics": 65142
+  },
+  "target_fixed": "Own/swapped use same query's sine/cosine, only the log distance and its static reference change. Own requires 5 atoms, swapped requires 6; native loader supplies both sites when measuring, independently of chosen arm."
+}
