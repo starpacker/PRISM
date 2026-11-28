@@ -2,6 +2,12 @@
 
 ATLAS T02 的正式参考现采用校正后的物理二面角，原 7,896 个窗口与原子四元组逐项保留。mdCATH T07 增加一条独立的 128 簇开发轨，320、413、450 K 均已达到原先的覆盖门槛。后文初次注册数字保留为各版本的历史分母。[T02 物理参考](ATLAS_T02_PHYSICAL_V2.md) · [T07 扩展](MDCATH_T07_UNSEEN_EXPANSION_V1.md)
 
+## 训练使用的固定版本
+
+[开发协议索引](../results/benchmark/development_tasks_release_v1/index.json) 将三个来源的八条协议放在同一入口。每条记录给出任务、时钟、起点定义所在文件、原单位主指标及既有评分。ATLAS 同前缀的三项任务与 T03 自身风险集分别列出；mdCATH 的 16 ns 历史和 2 ns 历史属于不同协议。新模型沿用这些登记，按各自物理时钟取样。新提出的任务或更改过的评分进入新版本。原始数据仍由已有只读加载器按需访问。
+
+在仓库根目录运行 `sha256sum --check --quiet results/benchmark/development_tasks_release_v1/SHA256SUMS`，可一次检查索引和所列 29 个已有文件，包括 canonical 切分、物理算子与计分实现、任务登记、开发资料及 ATLAS 静态确认册。正式确认的风险窗、预测和分数尚待模型、强对照与统计规则锁定。[文件指纹](../results/benchmark/development_tasks_release_v1/SHA256SUMS)
+
 ## 数据与任务
 
 当前可冻结为模型迭代底座的任务目录如下。三来源各自保存物理时钟，联合训练可共享参数；各任务沿用自身单位、主指标与风险集。

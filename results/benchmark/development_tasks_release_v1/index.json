@@ -1,0 +1,241 @@
+{
+  "schema": "prism-development-task-release-v1",
+  "purpose": "Development benchmark. Score files are for evaluator-side reproduction. Inference only receives static task information and permitted prefixes. Preserve the full information contract in each referenced protocol.",
+  "split": "data/splits/global_canonical.json",
+  "task_and_scoring_code": [
+    "prism/v2/benchmark_protocols.py",
+    "prism/v2/benchmark_scores.py",
+    "prism/v2/taskspec.py",
+    "prism/v2/labels.py",
+    "prism/v2/operators.py"
+  ],
+  "tracks": [
+    {
+      "id": "atlas-t01-p2",
+      "dataset": "ATLAS",
+      "tasks": [
+        "T01"
+      ],
+      "role": "registered development, original observation protocol",
+      "stride_ns": 0.1,
+      "observed_ns": 2,
+      "horizon_ns": 5,
+      "primary": {
+        "name": "crps",
+        "lead_count": 50,
+        "semantics": "empirical CRPS (nm), average over 50 future times; paired by protein"
+      },
+      "contracts": [
+        "results/benchmark/replay_v1.config.json"
+      ],
+      "protocol_key": "atlas-t01-p2",
+      "scored_development": [
+        "results/benchmark/replay_v1.json"
+      ]
+    },
+    {
+      "id": "atlas-t11-expanded-dev",
+      "dataset": "ATLAS",
+      "tasks": [
+        "T11"
+      ],
+      "role": "registered development, original observation protocol",
+      "stride_ns": 0.1,
+      "observed_ns": 2,
+      "horizon_ns": 5,
+      "primary": {
+        "name": "onset_brier",
+        "lead_count": 49,
+        "semantics": "mean time-dependent Brier score for cumulative event probability on leads 1 through 49 (last identifiable onset); aggregate seeds/windows within protein then equal-weight proteins separately by track"
+      },
+      "contracts": [
+        "results/benchmark/replay_v1.config.json"
+      ],
+      "protocol_key": "atlas-t11-expanded-dev",
+      "scored_development": [
+        "results/benchmark/replay_v1.json"
+      ]
+    },
+    {
+      "id": "mdcath-t01-p4",
+      "dataset": "mdCATH",
+      "tasks": [
+        "T01"
+      ],
+      "role": "registered development, original observation protocol",
+      "stride_ns": 1,
+      "observed_ns": 16,
+      "horizon_ns": 10,
+      "primary": {
+        "name": "crps",
+        "lead_count": 10,
+        "semantics": "protein-macro empirical CRPS in nm over the same windows and physical leads"
+      },
+      "contracts": [
+        "results/benchmark/replay_v1.config.json"
+      ],
+      "protocol_key": "mdcath-t01-p4",
+      "scored_development": [
+        "results/benchmark/replay_v1.json"
+      ]
+    },
+    {
+      "id": "mdcath-t11-p3",
+      "dataset": "mdCATH",
+      "tasks": [
+        "T11"
+      ],
+      "role": "registered development, original observation protocol",
+      "stride_ns": 1,
+      "observed_ns": 16,
+      "horizon_ns": 10,
+      "primary": {
+        "name": "onset_brier",
+        "lead_count": 9,
+        "semantics": "mean over the 9 leads of (two-frame-dwell onset CDF - event-by-lead indicator)**2; protein-macro Brier, lower is better"
+      },
+      "contracts": [
+        "results/benchmark/replay_v1.config.json"
+      ],
+      "protocol_key": "mdcath-t11-p3",
+      "scored_development": [
+        "results/benchmark/replay_v1.json"
+      ]
+    },
+    {
+      "id": "atlas-common-three",
+      "dataset": "ATLAS",
+      "tasks": [
+        "T02",
+        "T04",
+        "T11"
+      ],
+      "role": "same-prefix comparison and task swap",
+      "stride_ns": 0.1,
+      "observed_ns": 2,
+      "horizon_ns": 5,
+      "common_origins": {
+        "R1_train": 229,
+        "unseen_development": 496,
+        "R2_known_protein": 226,
+        "R3_known_protein": 240
+      },
+      "primary": {
+        "T02": "circular energy on physical torsions",
+        "T04": "5 ns contact event Brier",
+        "T11": "mean onset-CDF Brier at 49 physical leads"
+      },
+      "contracts": [
+        "results/benchmark/atlas_multitask_protocol_v1.config.json",
+        "results/benchmark/atlas_t02_physical_v2.config.json"
+      ],
+      "queries": [
+        "results/benchmark/atlas_multitask_protocol_v1.coverage.json",
+        "results/benchmark/deployed_prism_atlas_v1/config.json",
+        "results/benchmark/deployed_prism_atlas_v1/queries.json.gz"
+      ],
+      "supplement": "28 separately reported novel phi queries on two sites of one additional protein; not included in the 962 common development origins",
+      "scored_development": [
+        "results/benchmark/atlas_t02_physical_v2.replay.json",
+        "results/benchmark/deployed_prism_atlas_v2/config.json",
+        "results/benchmark/deployed_prism_atlas_v2/summary.json"
+      ]
+    },
+    {
+      "id": "atlas-sidechain-passage",
+      "dataset": "ATLAS",
+      "tasks": [
+        "T03"
+      ],
+      "role": "separate original sidechain risk set",
+      "stride_ns": 0.1,
+      "observed_ns": 2,
+      "horizon_ns": 5,
+      "eligible_development": 2961,
+      "events": 1033,
+      "primary": "mean onset-CDF Brier at 49 leads; two-frame dwell in a new chi1 core",
+      "contracts": [
+        "results/benchmark/atlas_t03_rotamer_v1/config.json",
+        "results/benchmark/atlas_t03_taskspec_v1/config.json"
+      ],
+      "scored_development": [
+        "results/benchmark/atlas_t03_rotamer_v1/summary.json",
+        "results/benchmark/atlas_t03_taskspec_v1/summary.json"
+      ]
+    },
+    {
+      "id": "mdcath-persistent-secondary-loss",
+      "dataset": "mdCATH",
+      "tasks": [
+        "T07"
+      ],
+      "role": "temperature and unseen-cluster development",
+      "stride_ns": 1,
+      "observed_ns": 2,
+      "horizon_ns": 16,
+      "eligible_development_by_temperature_K": {
+        "320": 896,
+        "413": 750,
+        "450": 557
+      },
+      "primary": "window Brier",
+      "contracts": [
+        "results/benchmark/mdcath_t07_unseen_expansion_v1.config.json"
+      ],
+      "coverage": [
+        "results/benchmark/mdcath_t07_unseen_expansion_v1.coverage.json"
+      ],
+      "scored_development": [
+        "results/benchmark/mdcath_t07_unseen_expansion_v1.summary.json"
+      ]
+    },
+    {
+      "id": "fastfolding-distance",
+      "dataset": "FastFolding",
+      "tasks": [
+        "T01"
+      ],
+      "role": "ATLAS-trained cross-source transfer",
+      "stride_ns": 0.2,
+      "observed_ns": 2.0,
+      "horizon_ns": 16.0,
+      "protein_groups": 3,
+      "windows": 42,
+      "queries": 84,
+      "primary": "time-averaged empirical CRPS in nm",
+      "contracts": [
+        "results/benchmark/fastfolding_t01_atlas_transfer_v1.config.json"
+      ],
+      "permitted_prefix_artifact": "results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.prefix.json",
+      "scoring_only_truth": "results/benchmark/fastfolding_t01_expanded_v1/fastfolding_t01_linked_native_v1.truth.json",
+      "scored_development": [
+        "results/benchmark/fastfolding_t01_atlas_transfer_v1.summary.json"
+      ]
+    }
+  ],
+  "held_for_confirmation": {
+    "ATLAS": {
+      "roster": "results/benchmark/atlas_confirmation_roster_v1/config.json",
+      "independent_sources": 128,
+      "replicas_listed": 384,
+      "dynamic_admission_and_scores": "sealed"
+    },
+    "mdCATH": {
+      "clusters": 120,
+      "static_registry_git_object_and_sha256": {
+        "98629f0b0cbcfc091b55a94e60ff0479b8df16dd:data/splits/relational_confirmation.json": "570bc82f72ac17e97e38334c96975a575b7dbeadc98de492470eea4f34f1d38f"
+      },
+      "dynamic_admission_and_scores": "sealed"
+    }
+  },
+  "unreleased_challenges": {
+    "FastFolding_T17_T18": {
+      "status": "requires independent timed mother trajectories and qualifying transition coverage",
+      "source_audit": "results/benchmark/fastfolding_cln025_mothers_v1.summary.json"
+    },
+    "T14": {
+      "status": "independent cavity and accessibility scoring and prospective event coverage still required"
+    }
+  },
+  "source_commit": "7014b888ea2764acd937a795aaed60e96dd26c7c"
+}
