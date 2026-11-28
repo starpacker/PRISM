@@ -418,3 +418,19 @@ def test_linear_context_keeps_signed_model_coordinates_without_a_second_encoding
     _, ordinary_scores = trial.measure(case, raw_query, ordinary, target[indices, None], raw_query.context[indices],
                                        defaultdict(float))
     np.testing.assert_array_equal(encoded_scores, ordinary_scores)
+
+
+def test_dynamics_artifact_uses_same_metadata_as_its_json_checkpoint():
+    import json
+
+    from scripts import v2_benchmark_atlas_context as trial
+
+    task = _task(5, 13)
+    target = np.exp(np.arange(40) / 100)
+    query = trial.QueryTrace(task, "T04", "formation", None, target, (), target[:, None], (), ())
+    models, counts, _ = trial.fit_dynamics([trial.Case({"track": "train"}, None, (query,))])
+    diagnostics = {"distance:target": {"leads": (1, 2, 5)}}
+
+    artifact = trial.dynamics_artifact(models, counts, diagnostics)
+
+    assert artifact == json.loads(json.dumps(artifact))

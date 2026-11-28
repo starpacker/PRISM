@@ -444,7 +444,7 @@ def dynamics_artifact(models, counts, diagnostics):
             coef=transition.coef.tolist(), noise=transition.noise.tolist(),
         )
         if key in diagnostics:
-            result[key]["multistep_fit"] = diagnostics[key]
+            result[key]["multistep_fit"] = json.loads(json.dumps(diagnostics[key], allow_nan=False))
     return result
 
 
