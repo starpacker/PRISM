@@ -1,19 +1,30 @@
 """Propose executable physical context and learn its marginal forecast utility."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
+from itertools import combinations
 
 import numpy as np
 from scipy.linalg import solve
 
-from prism.v2.operators import MappingSpec, Node, Variable, atom, distance
+from prism.v2.operators import MappingSpec, Node, Variable, angle, atom, contact_fraction, distance, execute
 from prism.v2.query_projector import QueryProjection, project_query
 
 
 @dataclass(frozen=True)
 class ContextCandidate:
     name: str
-    atoms: tuple[int, int]
+    atoms: tuple[int, ...]
     node: Node
+    library: str = "base"
+    reference_value: float | None = None
+
+
+def candidate_indices(candidates, bank):
+    libraries = {"base": {"base"}, "typed": {"base", "typed_extension"},
+                 "size_matched_distance": {"base", "distance_extension"}}
+    if bank not in libraries:
+        raise ValueError(f"unknown context bank {bank!r}")
+    return np.array([i for i, candidate in enumerate(candidates) if candidate.library in libraries[bank]], dtype=int)
 
 
 def _residue_keys(reference, atoms):
@@ -29,7 +40,7 @@ def _anchor_cas(reference, bound):
     return selected
 
 
-def propose_context(reference, bound: QueryProjection):
+def propose_context(reference, bound: QueryProjection, *, expanded=False):
     """Build a bounded library around a two-residue query on one chain."""
     if reference.n_frames != 1:
         raise ValueError("candidate construction requires one static reference frame")
@@ -46,12 +57,16 @@ def propose_context(reference, bound: QueryProjection):
     used = {tuple(sorted(anchors))}
     candidates = []
 
-    def insert(name, i, j):
+    def point(indices):
+        resseq = [int(reference.residue_index[i]) for i in indices]
+        return atom(chain=chain, resseq=resseq, name="CA")
+
+    def insert(name, i, j, library="base"):
         pair = tuple(sorted((i, j)))
         if i == j or pair in used:
             return
-        points = [atom(chain=chain, resseq=int(reference.residue_index[a]), name="CA") for a in pair]
-        candidates.append(ContextCandidate(name, pair, distance(*points, quantize=-1)))
+        points = [point((a,)) for a in pair]
+        candidates.append(ContextCandidate(name, pair, distance(*points, quantize=-1), library))
         used.add(pair)
 
     for name, anchor in (("left", left), ("right", right)):
@@ -77,17 +92,80 @@ def propose_context(reference, bound: QueryProjection):
         insert("remote", i, j)
     if not candidates:
         raise ValueError("query has no physical context candidates")
+    if expanded:
+        def segment(start, stop):
+            if not 0 <= start < stop <= len(ca):
+                return ()
+            indices = tuple(ca[start:stop])
+            return indices if np.all(np.diff(reference.residue_index[list(indices)]) == 1) else ()
+
+        def add_matched(name, node, support, controls):
+            unused = next((pair for pair in controls if tuple(sorted(pair)) not in used), None)
+            if unused is None:
+                return
+            insert(f"{name}_distance", *unused, library="distance_extension")
+            candidates.append(ContextCandidate(name, tuple(sorted(support)), node, "typed_extension"))
+
+        for name, anchor in (("left_bend", left), ("right_bend", right)):
+            support = segment(pos[anchor] - 1, pos[anchor] + 2)
+            if support:
+                points = [point((i,)) for i in support]
+                pairs = sorted(combinations(support, 2), key=lambda pair: (-abs(pos[pair[0]] - pos[pair[1]]), pair))
+                add_matched(name, angle(*points), support, pairs)
+        flank_left = segment(pos[left] - 2, pos[left])
+        flank_right = segment(pos[right] + 1, pos[right] + 3)
+        if flank_left and flank_right:
+            pairs = sorted(((i, j) for i in flank_left for j in flank_right),
+                           key=lambda pair: (np.linalg.norm(coords[pair[0]] - coords[pair[1]]), pair))
+            contact = contact_fraction(point(flank_left), point(flank_right), cutoff_nm=0.8, softness_nm=0.15)
+            add_matched("flank_contact", contact, flank_left + flank_right, pairs)
+        static_values = measure_context(reference, candidates)[0]
+        candidates = [replace(candidate, reference_value=float(value))
+                      for candidate, value in zip(candidates, static_values, strict=True)]
     return tuple(candidates)
 
 
 def measure_context(structure, candidates):
-    """Measure the nominated distances on the supplied frames in nanometres."""
-    pairs = np.asarray([candidate.atoms for candidate in candidates], dtype=int)
-    delta = structure.xyz_nm[:, pairs[:, 0]] - structure.xyz_nm[:, pairs[:, 1]]
-    values = np.linalg.norm(delta, axis=-1)
-    if not np.isfinite(values).all() or np.any(values <= 0):
-        raise ValueError("context distances must be finite and positive")
+    """Evaluate each candidate on the supplied frames in its physical units."""
+    values = np.empty((structure.n_frames, len(candidates)))
+    distance_columns = [i for i, candidate in enumerate(candidates) if candidate.node.op == "distance"]
+    if distance_columns:
+        pairs = np.asarray([candidates[i].atoms for i in distance_columns], dtype=int)
+        delta = structure.xyz_nm[:, pairs[:, 0]] - structure.xyz_nm[:, pairs[:, 1]]
+        values[:, distance_columns] = np.linalg.norm(delta, axis=-1)
+    for i, candidate in enumerate(candidates):
+        if candidate.node.op != "distance":
+            values[:, i] = execute(candidate.node, structure)
+    if not np.isfinite(values).all() or np.any(values[:, distance_columns] <= 0):
+        raise ValueError("context geometry must be finite and distances positive")
     return values
+
+
+def encode_context(values, candidates):
+    """Map each operator into the real line, with optional static reference centering."""
+    values = np.asarray(values, dtype=float)
+    if candidates and values.shape[-1] != len(candidates):
+        raise ValueError("context values do not match the candidate bank")
+    if not candidates or all(candidate.reference_value is None for candidate in candidates):
+        if not np.isfinite(values).all() or np.any(values <= 0):
+            raise ValueError("context distances must be finite and positive")
+        return np.log(values)
+
+    def transform(x, candidate):
+        if candidate.node.op == "distance":
+            if np.any(x <= 0):
+                raise ValueError("context distances must be positive")
+            return np.log(x)
+        bound = np.pi if candidate.node.op == "angle" else 1.0
+        if candidate.node.op not in {"angle", "soft_contact"} or np.any((x < 0) | (x > bound)):
+            raise ValueError("context values outside the operator's range")
+        z = np.clip(x / bound, 1e-6, 1.0 - 1e-6)
+        return np.log(z) - np.log1p(-z)
+
+    if not np.isfinite(values).all() or any(c.reference_value is None for c in candidates):
+        raise ValueError("typed context requires finite values and a fixed reference for every candidate")
+    return np.stack([transform(values[..., i], c) - transform(np.asarray(c.reference_value), c)
+                     for i, c in enumerate(candidates)], axis=-1)
 
 
 def context_mapping(task, bound, candidate):
@@ -98,11 +176,29 @@ def context_mapping(task, bound, candidate):
         (*bound.mapping.variables, Variable("context", candidate.node)),
         schema=task.schema,
         provenance={"task_sha256": task.hash, "binding_sha256": bound.binding_hash,
-                    "target_atoms": bound.atom_indices, "context_atoms": candidate.atoms},
+                    "target_atoms": bound.atom_indices, "context_atoms": candidate.atoms,
+                    "context_name": candidate.name, "context_operator": candidate.node.op,
+                    "context_reference_value": candidate.reference_value},
     )
     if not task.budget.allows(mapping, task.protocol.observed_history_ns):
         raise ValueError("context exceeds the task budget")
     return mapping
+
+
+def _typed_topology(reference, anchors, candidates):
+    residues = reference.residue_index
+    xyz = reference.xyz_nm[0]
+    features = []
+    for candidate in candidates:
+        support = np.asarray(candidate.atoms)
+        gap = np.abs(residues[support, None] - residues[anchors]).min(axis=-1)
+        geom_gap = np.linalg.norm(xyz[support, None] - xyz[anchors], axis=-1).min(axis=-1)
+        diameter = np.linalg.norm(xyz[support, None] - xyz[support], axis=-1).max()
+        features.append((np.log1p(gap.min()), np.log1p(gap.max()), (gap == 0).mean(),
+                         np.log1p(np.ptp(residues[support])), geom_gap.min(), geom_gap.max(), diameter,
+                         len(support), candidate.reference_value, candidate.node.op == "angle",
+                         candidate.node.op == "soft_contact"))
+    return np.asarray(features, dtype=float)
 
 
 def context_features(task, reference, bound, candidates, target, context):
@@ -115,26 +211,29 @@ def context_features(task, reference, bound, candidates, target, context):
     if (target.ndim != 3 or target.shape[1:] != (history, 1)
             or context.shape != (len(target), history, len(candidates))):
         raise ValueError("selector requires exactly the task's observed history")
-    if not np.isfinite(target).all() or not np.isfinite(context).all() or np.any(context <= 0):
+    if not np.isfinite(target).all():
         raise ValueError("selector history has invalid physical values")
-    anchors = _anchor_cas(reference, bound)
-    pairs = np.asarray([candidate.atoms for candidate in candidates])
-    residues = reference.residue_index
-    gap = np.abs(residues[pairs, None] - residues[np.asarray(anchors)]).min(axis=-1)
-    xyz = reference.xyz_nm[0]
-    geom_gap = np.linalg.norm(xyz[pairs, None] - xyz[np.asarray(anchors)], axis=-1).min(axis=-1)
+    anchors = np.asarray(_anchor_cas(reference, bound))
+    z = encode_context(context, candidates)
     is_torsion = task.observable.op == "torsion"
     direction = {"above": 1.0, "below": -1.0}.get(task.prediction.direction, 0.0)
-    topology = np.column_stack((
-        np.log1p(gap.min(axis=1)), np.log1p(gap.max(axis=1)), (gap == 0).sum(axis=1),
-        np.log1p(np.abs(residues[pairs[:, 0]] - residues[pairs[:, 1]])),
-        geom_gap.min(axis=1), geom_gap.max(axis=1),
-        np.linalg.norm(xyz[pairs[:, 0]] - xyz[pairs[:, 1]], axis=1),
-    ))
+    if candidates[0].reference_value is not None:
+        topology = _typed_topology(reference, anchors, candidates)
+    else:
+        pairs = np.asarray([candidate.atoms for candidate in candidates])
+        residues = reference.residue_index
+        gap = np.abs(residues[pairs, None] - residues[anchors]).min(axis=-1)
+        xyz = reference.xyz_nm[0]
+        geom_gap = np.linalg.norm(xyz[pairs, None] - xyz[anchors], axis=-1).min(axis=-1)
+        topology = np.column_stack((
+            np.log1p(gap.min(axis=1)), np.log1p(gap.max(axis=1)), (gap == 0).sum(axis=1),
+            np.log1p(np.abs(residues[pairs[:, 0]] - residues[pairs[:, 1]])),
+            geom_gap.min(axis=1), geom_gap.max(axis=1),
+            np.linalg.norm(xyz[pairs[:, 0]] - xyz[pairs[:, 1]], axis=1),
+        ))
     static = np.column_stack((topology, topology * is_torsion, topology * direction,
-                             np.full(len(pairs), is_torsion), np.full(len(pairs), direction)))
+                             np.full(len(candidates), is_torsion), np.full(len(candidates), direction)))
     static = np.broadcast_to(static, (len(target), *static.shape))
-    z = np.log(context)
     q = np.concatenate((np.sin(target), np.cos(target)), axis=2) if is_torsion else target
     centered_z = z - z.mean(axis=1, keepdims=True)
     centered_q = q - q.mean(axis=1, keepdims=True)
@@ -193,7 +292,7 @@ class GainRanker:
             best = np.where(gains.max(axis=-1) > 0, best, -1)
         return best
 
-    def project(self, task, reference, observed, *, allow_stop=True):
+    def project(self, task, reference, observed, *, allow_stop=True, bank=None):
         """Execute the learned selector using a static reference and observed frames only."""
         fields = ("atom_name", "chain_id", "residue_index", "residue_name", "element", "mass")
         if any(not np.array_equal(getattr(reference, name), getattr(observed, name)) for name in fields):
@@ -201,7 +300,10 @@ class GainRanker:
         bound = project_query(task, observed)
         if task.budget.max_dim == 1:
             return bound.mapping, bound.values
-        candidates = tuple(candidate for candidate in propose_context(reference, bound)
+        pool = propose_context(reference, bound, expanded=bank is not None)
+        if bank is not None:
+            pool = tuple(pool[i] for i in candidate_indices(pool, bank))
+        candidates = tuple(candidate for candidate in pool
                            if bound.mapping.n_nodes + candidate.node.n_nodes <= task.budget.max_program_nodes)
         if not candidates:
             return bound.mapping, bound.values

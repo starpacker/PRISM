@@ -17,7 +17,9 @@ import numpy as np
 
 from prism import data
 from prism.v2 import atlas
-from prism.v2.context_projector import GainRanker, context_mapping, measure_context, propose_context
+from prism.v2.context_projector import (
+    ContextCandidate, GainRanker, candidate_indices, context_mapping, encode_context, measure_context, propose_context,
+)
 from prism.v2.dynamics import TokenDynamics
 from prism.v2.labels import label_future
 from prism.v2.operators import execute
@@ -30,6 +32,7 @@ from scripts import v2_benchmark_task_coverage as coverage
 
 
 MODES = ("target_stream", "fixed_by_kind", "learned_rank", "learned_stop")
+EXPANDED_MODES = (*MODES, "fixed_matched_distance", "learned_matched_distance")
 REPLAYS_PER_KIND = 2
 
 
@@ -39,18 +42,22 @@ def restore_model(state, ridge):
                            state["observed_frames"], state["decay"])
 
 
-def select_routes(reference, observed, task, kind, ranker, fixed):
+def select_routes(reference, observed, task, kind, ranker, fixed, *, expanded=False):
     routes, elapsed = {}, {}
-    for mode in MODES:
+    for mode in (EXPANDED_MODES if expanded else MODES):
         started = time.perf_counter()
+        bank = "size_matched_distance" if mode.endswith("matched_distance") else "typed"
         if mode.startswith("learned"):
-            routes[mode] = ranker.project(task, reference, observed, allow_stop=mode == "learned_stop")
+            routes[mode] = ranker.project(task, reference, observed, allow_stop=mode == "learned_stop",
+                                         bank=bank if expanded else None)
         else:
             bound = project_query(task, observed)
             if mode == "target_stream":
                 routes[mode] = bound.mapping, bound.values
             else:
-                candidates = {candidate.name: candidate for candidate in propose_context(reference, bound)}
+                pool = propose_context(reference, bound, expanded=expanded)
+                allowed = candidate_indices(pool, bank) if expanded else range(len(pool))
+                candidates = {pool[i].name: pool[i] for i in allowed}
                 selected = next(candidates[name] for name in fixed[kind] if name in candidates)
                 routes[mode] = (context_mapping(task, bound, selected),
                                 np.column_stack((bound.values, measure_context(observed, (selected,)))))
@@ -75,7 +82,8 @@ def replay_case(atlas_root, case, row, layout, config, models, ranker, fixed):
     obs = atlas.build_structure(replica, np.arange(origin - width + 1, origin + 1) * stride)
     reference = replace(obs, xyz_nm=md.load_pdb(str(pdb)).xyz.astype(float))
     load_s = time.perf_counter() - started
-    routes, timings = select_routes(reference, obs, task, desc["kind"], ranker, fixed)
+    routes, timings = select_routes(reference, obs, task, desc["kind"], ranker, fixed,
+                                     expanded="expanded_context" in config)
 
     identity = controls._window_key(row)
     key = int.from_bytes(sha256(json.dumps(identity).encode()).digest()[:4], "little")
@@ -94,7 +102,10 @@ def replay_case(atlas_root, case, row, layout, config, models, ranker, fixed):
         encoded = controls.encode(family, values[:, 0])
         model = models[f"{group}:target" if mapping.dim == 1 else f"{group}:augmented"]
         if mapping.dim > 1:
-            encoded = np.column_stack((encoded, np.log(values[:, 1])))
+            candidate = ContextCandidate(mapping.provenance["context_name"], mapping.provenance["context_atoms"],
+                                         mapping.variables[1].node,
+                                         reference_value=mapping.provenance["context_reference_value"])
+            encoded = np.column_stack((encoded, encode_context(values[:, 1:], (candidate,))))
         ensemble = []
         for seed in config["rollout_seeds"]:
             rng = np.random.default_rng(np.random.SeedSequence([seed, key]))
@@ -111,7 +122,7 @@ def replay_case(atlas_root, case, row, layout, config, models, ranker, fixed):
     label = label_future(task, np.r_[routes["target_stream"][1][:, 0], truth_values], width - 1)
     if coverage._tag(replica.path) != case["xtc_stat"]:
         raise ValueError("saved rollout source changed during replay")
-    for mode in MODES:
+    for mode in routes:
         scores = context_trial.score_ensembles(task, family, forecasts[mode][None], [label])[0]
         archived = np.asarray(row["candidate_scores_seeded"][evidence[mode]["choice"]])
         delta = float(np.max(np.abs(scores - archived)))
@@ -154,9 +165,10 @@ def main():
             counts[group] += 1
             to_replay.append(row)
     code = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+    modes = EXPANDED_MODES if "expanded_context" in parent else MODES
     contract = dict(code_commit=code, projector_config_sha256=config_hash,
                     source_sha256=coverage._digest(Path(__file__)),
-                    cases=[controls._window_key(r) for r in to_replay], modes=MODES)
+                    cases=[controls._window_key(r) for r in to_replay], modes=modes)
     locked = args.out.with_suffix(".config.json")
     if args.out.exists():
         raise FileExistsError(args.out)
@@ -174,7 +186,7 @@ def main():
         except Exception:
             failures.append(dict(identity=controls._window_key(row), error=traceback.format_exc()))
     medians = {mode: {name: float(np.median([result["arms"][mode][name] for result in results]))
-                      for name in ("project_s", "three_seed_rollout_and_readout_s")} for mode in MODES} if results else {}
+                      for name in ("project_s", "three_seed_rollout_and_readout_s")} for mode in modes} if results else {}
     coverage._write(args.out, dict(config_sha256=coverage._digest(locked), results=results,
                                    failures=failures, median_single_query_seconds=medians))
     print(f"restored cases={len(results)}, failures={len(failures)}")

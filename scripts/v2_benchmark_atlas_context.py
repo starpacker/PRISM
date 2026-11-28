@@ -19,7 +19,7 @@ from numpy.lib.stride_tricks import sliding_window_view
 from prism import data
 from prism.v2 import atlas
 from prism.v2.context_projector import (
-    GainRanker, context_features, context_mapping, measure_context, propose_context,
+    GainRanker, candidate_indices, context_features, context_mapping, encode_context, measure_context, propose_context,
 )
 from prism.v2.labels import in_state, label_future
 from prism.v2.multistep_memory import refine_coupled_target, refine_streaming
@@ -52,6 +52,8 @@ SEEDS = controls.SEEDS
 SAMPLES = controls.ROLLOUT_SAMPLES
 POLICIES = ("fixed_by_kind", "uniform", "static_rank", "learned_rank",
             "learned_stop", "task_swap", "oracle")
+BANK_CONTROLS = ("fixed_base", "learned_base", "oracle_base", "fixed_matched_distance",
+                 "learned_matched_distance", "oracle_matched_distance")
 
 
 @dataclass(frozen=True)
@@ -134,7 +136,7 @@ def add_direct_comparator(reference, parents):
     parents.update({str(p.relative_to(ROOT)): h for p, h in hashes.items()})
 
 
-def project_case(atlas_root, case, archive):
+def project_case(atlas_root, case, archive, *, expanded_context=False):
     pdb = atlas_root / case["pdb"]
     xtc = atlas_root / case["xtc"]
     if coverage._digest(pdb) != case["pdb_sha256"] or coverage._tag(xtc) != case["xtc_stat"]:
@@ -155,7 +157,7 @@ def project_case(atlas_root, case, archive):
         bound = project_query(task, reference)
         if bound.atom_indices != tuple(sorted(description["atom_indices"])):
             raise ValueError(f"target support changed: {task.id}")
-        candidates = propose_context(reference, bound)
+        candidates = propose_context(reference, bound, expanded=expanded_context)
         maps = tuple(context_mapping(task, bound, candidate).hash for candidate in candidates)
         target = execute(task.observable, observed)
         context = measure_context(observed, candidates)
@@ -187,7 +189,7 @@ def fit_dynamics(cases, *, refine_contact=False):
                 continue
             width = query.task.protocol.history_frames
             target = controls.encode(query.family, query.target)
-            context = np.log(query.context)
+            context = encode_context(query.context, query.candidates)
             refine = refine_contact and query.family == "T04"
             horizon = query.task.horizon_frames if refine else 1
             starts = np.arange(0, len(target) - width - horizon + 1, controls.FIT_HOP)
@@ -262,7 +264,7 @@ def physical_forecasts(identities, models, query, target, context, timings):
     """Free rollouts from the observed histories and seeded innovations only."""
     start_time = time.perf_counter()
     encoded = controls.encode(query.family, target[..., 0])
-    context = np.log(context)
+    context = encode_context(context, query.candidates)
     n, width, k = context.shape
     d = encoded.shape[-1]
     history = np.concatenate((np.broadcast_to(encoded[:, None], (n, k, width, d)),
@@ -338,14 +340,31 @@ def decisions(case, query, indices, context, features, rankers, fixed, timings):
     static, full = features
     k, n = len(query.candidates), len(query.starts)
     names = [candidate.name for candidate in query.candidates]
-    fixed_index = next(names.index(name) for name in fixed[query.kind] if name in names)
+    expanded = query.candidates[0].reference_value is not None
+    primary = candidate_indices(query.candidates, "typed") if expanded else np.arange(k)
+
+    def fixed_selection(bank):
+        available = {names[j]: j for j in bank}
+        chosen = next(available[name] for name in fixed[query.kind] if name in available)
+        return np.full(n, chosen)
+
+    def rank(bank, ranker, values, *, stop=False):
+        index = rankers[ranker].choose(values[:, bank], allow_stop=stop)
+        return np.where(index < 0, -1, bank[index])
+
     random = [int.from_bytes(sha256(f"{FOLD_SEED}:{case.metadata['system']}:{case.metadata['replica']}:"
-                                   f"{query.task.id}:{start}".encode()).digest()[:8], "little") % k
+                                   f"{query.task.id}:{start}".encode()).digest()[:8], "little") % len(primary)
               for start in query.starts]
-    options = dict(fixed_by_kind=np.full(n, fixed_index), uniform=np.asarray(random),
-                   static_rank=rankers["static"].choose(static, allow_stop=False),
-                   learned_rank=rankers["learned"].choose(full, allow_stop=False),
-                   learned_stop=rankers["learned"].choose(full, allow_stop=True))
+    options = dict(fixed_by_kind=fixed_selection(primary), uniform=primary[np.asarray(random)],
+                   static_rank=rank(primary, "static", static), learned_rank=rank(primary, "learned", full),
+                   learned_stop=rank(primary, "learned", full, stop=True))
+    if expanded:
+        base = candidate_indices(query.candidates, "base")
+        matched = candidate_indices(query.candidates, "size_matched_distance")
+        if len(matched) != len(primary):
+            raise ValueError("the typed and expanded distance banks must contain the same number of choices")
+        options.update(fixed_base=fixed_selection(base), learned_base=rank(base, "learned", full),
+                       fixed_matched_distance=fixed_selection(matched), learned_matched_distance=rank(matched, "learned", full))
     timings["rank_and_fixed_choices_s"] += time.perf_counter() - tick
     tick = time.perf_counter()
     swapped = next(
@@ -353,9 +372,18 @@ def decisions(case, query, indices, context, features, rankers, fixed, timings):
     )
     _, swapped_features = context_features(swapped.task, case.reference, swapped.bound, query.candidates,
                                             swapped.target[indices, None], context)
-    options["task_swap"] = rankers["learned"].choose(swapped_features, allow_stop=False)
+    options["task_swap"] = rank(primary, "learned", swapped_features)
     timings["counterfactual_query_s"] += time.perf_counter() - tick
     return options, swapped.task.id
+
+
+def held_seed_oracle(scores, candidates):
+    """Hindsight diagnostic using other innovation draws for the chosen candidate."""
+    bank = scores[:, candidates + 1, :]
+    if bank.shape[-1] < 2:
+        raise ValueError("held-seed diagnostics require distinct innovation draws")
+    choice = (bank.sum(axis=-1, keepdims=True) - bank).argmin(axis=1)
+    return np.take_along_axis(bank, choice[:, None, :], axis=1)[:, 0].mean(axis=-1)
 
 
 def dynamics_artifact(models, counts, diagnostics):
@@ -389,6 +417,12 @@ def paired_summary(rows):
                     "fixed_by_kind": ("target_stream", "target_history_var"),
                     "learned_stop": ("target_stream", "target_history_var"),
                     "oracle": ("fixed_by_kind", "target_stream", "target_history_var")}
+            if "oracle_matched_distance" in arms:
+                refs["learned_rank"] += ("learned_base", "learned_matched_distance")
+                refs["fixed_by_kind"] += ("fixed_base", "fixed_matched_distance")
+                refs["oracle"] += ("oracle_base", "oracle_matched_distance")
+                refs["oracle_held_seed"] = ("oracle_base_held_seed", "oracle_matched_distance_held_seed",
+                                             "target_stream", "target_history_var")
             if "direct_hgb" in arms:
                 refs["target_stream"] = ()
                 refs = {method: (*alternatives, "direct_hgb") for method, alternatives in refs.items()}
@@ -414,15 +448,21 @@ def paired_summary(rows):
                 shapes={method: {name: sum(c[method] == name for c in chosen)
                                  for name in sorted({c[method] for c in chosen})} for method in POLICIES},
             )
+            if cases and "chosen_operators" in cases[0]:
+                operators = [row["chosen_operators"] for row in cases]
+                choices[track][family]["operators"] = {method: {op: sum(o[method] == op for o in operators)
+                        for op in sorted({o[method] for o in operators})} for method in (*POLICIES, *BANK_CONTROLS)}
+                choices[track][family]["atom_support_changes_after_task_swap"] = sum(
+                    row["atom_support_changed_after_task_swap"] for row in cases)
     return dict(scores=table, paired=differences, choices=choices)
 
 
-def run(atlas_root, cohort, archive, reference, folds, timings, *, refine_contact=False):
+def run(atlas_root, cohort, archive, reference, folds, timings, *, refine_contact=False, expanded_context=False):
     def cases(training):
         for case, archived in zip(cohort["cases"], archive["rows"], strict=True):
             if (case["track"] == "train") == training:
                 tick = time.perf_counter()
-                projected = project_case(atlas_root, case, archived)
+                projected = project_case(atlas_root, case, archived, expanded_context=expanded_context)
                 timings["train_projection_s" if training else "dev_projection_s"] += time.perf_counter() - tick
                 yield projected
 
@@ -466,23 +506,43 @@ def run(atlas_root, cohort, archive, reference, folds, timings, *, refine_contac
             choice, swapped = decisions(case, q, indices, context, features, rankers, fixed, timings)
             rows, scores = measure(case, q, models, target, context, timings)
             means = scores.mean(axis=-1)
-            choice["oracle"] = means[:, 1:].argmin(axis=1)  # outcome-dependent diagnostic only
-            layouts.append(dict(
+            layout = dict(
                 record={field: case.metadata[field] for field in extension.KEY_FIELDS},
                 query=q.task.id, task_sha256=q.task.hash, target_atoms=q.bound.atom_indices,
                 full_coordinates_supplied=case.reference.n_atoms * 3 * q.task.protocol.history_frames,
                 candidate_atoms={c.name: c.atoms for c in q.candidates},
                 candidate_mapping_sha256={c.name: v for c, v in zip(q.candidates, q.maps, strict=True)},
                 swapped_query=swapped,
-            ))
+            )
+            diagnostics = {}
+            if expanded_context:
+                banks = {"oracle": "typed", "oracle_base": "base", "oracle_matched_distance": "size_matched_distance"}
+                for mode, bank in banks.items():
+                    columns = candidate_indices(q.candidates, bank)
+                    choice[mode] = columns[means[:, columns + 1].argmin(axis=1)]
+                    diagnostics[mode + "_held_seed"] = held_seed_oracle(scores, columns)
+                programs = [context_mapping(q.task, q.bound, c) for c in q.candidates]
+                layout.update(candidate_libraries={c.name: c.library for c in q.candidates},
+                    candidate_operators={c.name: c.node.op for c in q.candidates},
+                    candidate_program_nodes={c.name: m.n_nodes for c, m in zip(q.candidates, programs, strict=True)},
+                    candidate_selector_bits={c.name: m.support_bits for c, m in zip(q.candidates, programs, strict=True)})
+            else:
+                choice["oracle"] = means[:, 1:].argmin(axis=1)  # outcome-dependent diagnostic only
+            layouts.append(layout)
             names = ["stop", *(candidate.name for candidate in q.candidates)]
+            policies = (*POLICIES, *BANK_CONTROLS) if expanded_context else POLICIES
             for i, row in enumerate(rows):
                 reference_scores = references.pop(controls._window_key(row))
                 report_scores = dict(reference_scores, target_stream=float(means[i, 0]))
-                by_policy = {policy: names[choice[policy][i] + 1] for policy in POLICIES}
-                report_scores.update((policy, float(means[i, choice[policy][i] + 1])) for policy in POLICIES)
+                by_policy = {policy: names[choice[policy][i] + 1] for policy in policies}
+                report_scores.update((policy, float(means[i, choice[policy][i] + 1])) for policy in policies)
+                report_scores.update((name, float(values[i])) for name, values in diagnostics.items())
                 row.update(scores=report_scores, choices=by_policy,
                            candidate_scores_seeded=dict(zip(names, scores[i].tolist(), strict=True)))
+                if expanded_context:
+                    row["chosen_operators"] = {p: layout["candidate_operators"].get(name, "stop") for p, name in by_policy.items()}
+                    row["atom_support_changed_after_task_swap"] = (
+                        q.candidates[choice["learned_rank"][i]].atoms != q.candidates[choice["task_swap"][i]].atoms)
                 result.append(row)
         print(f"{case.metadata['track']}/{case.metadata['system']}: {len(result)} cumulative windows", flush=True)
     if references:
@@ -502,7 +562,10 @@ def main():
     parser.add_argument("--out", type=Path, required=True, help="new artifact name prefix")
     parser.add_argument("--refine-contact", action="store_true",
                         help="cross-fit contact models with a common multi-step target objective")
+    parser.add_argument("--expanded-context", action="store_true",
+                        help="add typed and size-matched distance candidates to the refined study")
     args = parser.parse_args()
+    refine_contact = args.refine_contact or args.expanded_context
     args.out.parent.mkdir(parents=True, exist_ok=True)
     config_path = args.out.with_suffix(".config.json")
     raw_path = args.out.with_suffix(".raw.json.gz")
@@ -512,7 +575,7 @@ def main():
     if any(path.exists() for path in (config_path, raw_path, fit_path, summary_path, failure_path)):
         raise FileExistsError(args.out)
     cohort, archive, reference, parents = load_inputs()
-    if args.refine_contact:
+    if refine_contact:
         add_direct_comparator(reference, parents)
     atlas_root = Path(tomllib.loads((ROOT / "configs/local.toml").read_text())["paths"]["atlas"])
     folds = fold_assignment([case for case in cohort["cases"] if case["track"] == "train"],
@@ -525,7 +588,8 @@ def main():
         "prism/v2/taskspec.py", "prism/v2/labels.py", "prism/data.py", "prism/memory.py",
         "prism/v2/multistep_memory.py",
     )
-    config = dict(schema="prism-atlas-context-refined-v2" if args.refine_contact else "prism-atlas-context-v1",
+    schema = "prism-atlas-context-refined-v2" if refine_contact else "prism-atlas-context-v1"
+    config = dict(schema="prism-atlas-typed-context-v1" if args.expanded_context else schema,
         scope="frozen training, independent R2, unseen development proteins",
         parents=parents, code_commit=subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
         code_sha256={name: coverage._digest(ROOT / name) for name in code_paths},
@@ -541,7 +605,7 @@ def main():
         metric={"T02": "time-mean circular energy", "T04": "window Brier for registered first passage"},
         persistent_scalars={"T02_target": 4, "T02_augmented": 6, "T04_target": 2, "T04_augmented": 4},
         bootstrap_seed=controls.BOOTSTRAP_SEED)
-    if args.refine_contact:
+    if refine_contact:
         config["contact_refinement"] = dict(
             leads=CONTACT_REFINE_LEADS, maxiter=CONTACT_REFINE_MAXITER,
             objective="Gaussian free-rollout marginal CRPS of the log target distance",
@@ -549,13 +613,23 @@ def main():
             augmented_fit="update target drift and innovation scale alone; retain the one-step auxiliary equation",
             direct_reference="same-window direct event HGB, target history only",
         )
+    if args.expanded_context:
+        config["expanded_context"] = dict(
+            typed="original distances plus up to two local C-alpha angles and one soft flank-contact fraction",
+            size_matched_distance="original distances plus an unused distance within each new operator's support",
+            transforms="log distance, logit(angle/pi), logit(soft contact) minus each static reference value",
+            controls=BANK_CONTROLS, training="one augmented dynamics fit and one ranker per feature protocol over all candidates",
+            budget="fixed physical prefix, one auxiliary scalar; atom support and program size vary and are recorded",
+            oracle="report hindsight minima and a held-innovation-seed diagnostic; both access outcome scores",
+        )
     coverage._write(config_path, config)
     config_hash = coverage._digest(config_path)
     print(config_path, config_hash, flush=True)
     tick = time.perf_counter()
     timings = defaultdict(float)
     try:
-        raw, fit = run(atlas_root, cohort, archive, reference, folds, timings, refine_contact=args.refine_contact)
+        raw, fit = run(atlas_root, cohort, archive, reference, folds, timings,
+                       refine_contact=refine_contact, expanded_context=args.expanded_context)
         result = paired_summary(raw["rows"])
     except Exception:
         coverage._write(failure_path, dict(config_sha256=config_hash, error=traceback.format_exc(),

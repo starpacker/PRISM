@@ -109,6 +109,60 @@ def test_deployed_projector_rejects_a_reference_with_a_different_atom_order():
         ranker.project(task, reordered, observed)
 
 
+def test_typed_candidates_match_distance_controls_and_bind_the_real_operator_support():
+    from prism.v2.context_projector import (
+        candidate_indices, context_mapping, encode_context, measure_context, propose_context,
+    )
+    from prism.v2.operators import execute
+
+    reference = _structure()
+    task = _task(5, 13)
+    bound = project_query(task, reference)
+    candidates = propose_context(reference, bound, expanded=True)
+    typed = candidate_indices(candidates, "typed")
+    distance = candidate_indices(candidates, "size_matched_distance")
+    by_name = {candidate.name: candidate for candidate in candidates}
+
+    assert len(typed) == len(distance)
+    assert candidates[typed[-1]].node.op == "soft_contact"
+    angle = by_name["left_bend"]
+    assert angle.atoms == (4, 5, 6)
+    assert set(by_name["left_bend_distance"].atoms) <= set(angle.atoms)
+    assert by_name["flank_contact"].atoms == (3, 4, 14, 15)
+    for i, candidate in enumerate(candidates):
+        mapping = context_mapping(task, bound, candidate)
+        assert mapping.dim == 2 and mapping.provenance["context_atoms"] == candidate.atoms
+        np.testing.assert_allclose(measure_context(reference, candidates)[0, i], execute(candidate.node, reference)[0])
+    np.testing.assert_allclose(encode_context(measure_context(reference, candidates), candidates), 0, atol=1e-14)
+
+
+def test_typed_ranking_respects_operator_cost_and_query_geometry_without_task_ids():
+    from prism.v2.context_projector import GainRanker, context_features, measure_context, propose_context
+
+    reference = _structure()
+    task = _task(5, 13)
+    swapped = _task(10, 21)
+    history = replace(reference, xyz_nm=np.repeat(reference.xyz_nm, 5, axis=0))
+    bound = project_query(task, history)
+    candidates = propose_context(reference, bound, expanded=True)
+    values = measure_context(history, candidates)
+    static, full = context_features(task, reference, bound, candidates, bound.values, values)
+    _, renamed = context_features(replace(task, id="another_description"), reference, bound, candidates, bound.values, values)
+    other = project_query(swapped, history)
+    _, mismatch = context_features(swapped, reference, other, candidates, other.values, values)
+    np.testing.assert_array_equal(full, renamed)
+    assert not np.array_equal(full, mismatch)
+
+    angle_gain = np.array([float(c.node.op == "angle") for c in candidates])
+    ranker = GainRanker.fit(static, angle_gain, np.ones(len(candidates)), ridge=0.01)
+    mapping, projected = ranker.project(task, reference, history, allow_stop=False, bank="typed")
+    assert mapping.variables[1].node.op == "angle"
+    np.testing.assert_allclose(projected, mapping.project(history), atol=1e-13)
+    restricted = replace(task, budget=replace(task.budget, max_program_nodes=task.observable.n_nodes + 3))
+    mapping, _ = ranker.project(restricted, reference, history, allow_stop=False, bank="typed")
+    assert mapping.variables[1].node.op != "angle"
+
+
 def test_stream_batch_uses_explicit_noise_and_matches_serial_rollout():
     from prism.v2.dynamics import make_windows
     from prism.v2.streaming_memory import StreamingMemory
@@ -161,6 +215,13 @@ def test_training_folds_cannot_assign_development_or_split_a_sequence_group():
     with pytest.raises(ValueError, match="training"):
         fold_assignment([*rows, {"system": "e", "cluster": "groupE", "track": "validation_protein"}],
                         folds=3, seed=4)
+
+
+def test_held_seed_oracle_never_uses_the_innovation_draw_being_scored():
+    from scripts.v2_benchmark_atlas_context import held_seed_oracle
+
+    scores = np.array([[[0.1, 0.1], [0.0, 0.9], [0.9, 0.0]]])
+    np.testing.assert_array_equal(held_seed_oracle(scores, np.array([0, 1])), [0.9])
 
 
 def test_contact_refinement_uses_matched_training_targets_for_all_candidates(monkeypatch):
