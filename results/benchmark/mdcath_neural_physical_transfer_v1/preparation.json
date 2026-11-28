@@ -1,0 +1,41 @@
+{
+  "counts": {
+    "T01/candidates": 108,
+    "T01/eligible": 108,
+    "T11/candidates": 891,
+    "T11/eligible": 564
+  },
+  "fit_and_source_projection_s": 15.683795627206564,
+  "hashes": {
+    "controls.joblib": "7c0d1ca2eb8559abc448758311e86faec3fee6804ff4bb79a1d13927609a16b1",
+    "prefixes.json": "6697515106e6200a9c5f0845449d26c674d9f33cecf9fc2a61b55f161e39f322"
+  },
+  "native_prefix_s": 5.429592995904386,
+  "training": {
+    "T01/0/atlas": {
+      "shared_fit_windows": 2520,
+      "sources": 30
+    },
+    "T01/0/mdcath": {
+      "shared_fit_windows": 1872,
+      "sources": 8
+    },
+    "T01/1/atlas": {
+      "shared_fit_windows": 2520,
+      "sources": 30
+    },
+    "T01/1/mdcath": {
+      "shared_fit_windows": 1872,
+      "sources": 8
+    },
+    "T11/0/atlas": {
+      "shared_fit_windows": 2520,
+      "sources": 30
+    },
+    "T11/0/mdcath": {
+      "shared_fit_windows": 67860,
+      "sources": 290
+    }
+  },
+  "workers": 4
+}
