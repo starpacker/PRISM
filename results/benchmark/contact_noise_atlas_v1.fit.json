@@ -1,0 +1,83 @@
+{
+  "base": {
+    "coef": [
+      [
+        0.4152348267123719
+      ],
+      [
+        0.5750258290204922
+      ],
+      [
+        0.00022284929693810844
+      ]
+    ],
+    "decays": [
+      0.9330329915368074
+    ],
+    "history": 2,
+    "mean": [
+      -0.18928035796379966
+    ],
+    "noise": [
+      [
+        0.3044529734211564
+      ]
+    ],
+    "observed_frames": 21,
+    "persistent_scalars": 2,
+    "ridge": 0.0001,
+    "scale": [
+      0.16239623822237503
+    ],
+    "spectral_radius": 0.9986706092985728
+  },
+  "config_sha256": "1ef629ce59abbf0974d22ae70c4947d00941a6c07de6355872ca57aad5a7316f",
+  "noise_coefficients": {
+    "conditional": [
+      -0.002427892425840617,
+      0.10925838891338212,
+      -0.023763608034432095
+    ],
+    "constant": [
+      -0.0034596641316771612,
+      0.0,
+      0.0
+    ]
+  },
+  "optimizer": {
+    "conditional": {
+      "accepted": true,
+      "crps": 0.04204137972423819,
+      "evaluations": 17,
+      "iterations": 12,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "status": 0,
+      "success": true
+    },
+    "constant": {
+      "accepted": true,
+      "crps": 0.04207922282387976,
+      "evaluations": 8,
+      "iterations": 5,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "status": 0,
+      "success": true
+    },
+    "initial_crps": 0.042079401695031195,
+    "training": {
+      "leads": [
+        1,
+        2,
+        5,
+        10,
+        20,
+        35,
+        50
+      ],
+      "n_windows": 5610,
+      "pairs": 8,
+      "seed": 20261205
+    }
+  },
+  "training_windows": 22440
+}

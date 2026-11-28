@@ -1,0 +1,334 @@
+{
+  "artifact_sha256": {
+    "config": "1ef629ce59abbf0974d22ae70c4947d00941a6c07de6355872ca57aad5a7316f",
+    "fit": "c06bc3bbcd1cf995a4bfabbbe4dcb44534ddd71d1430d0876692b69599466d2a",
+    "raw": "84668188e107f1ebe0432cd540fe858316f7945a607d5ef35f539bf4aba4db29",
+    "summary": "0453e65dbfe3731a0df0ce515d83b6d83e0b11f2dba09ff8fc4524b74a18a576"
+  },
+  "max_probability_delta": 0.0,
+  "selection": "first two distinct proteins in each development track and direction",
+  "source": "generation from the raw prefix completed before reading the truth window",
+  "timings_s": {
+    "future_projection_after_generation_s": 0.3254540078341961,
+    "inference_direct_s": 0.01557485293596983,
+    "innovations_s": 0.0024468963965773582,
+    "prefix_read_and_projection_s": 0.3596882959827781,
+    "rollout_constant_scale_refit_s": 0.029753866605460644,
+    "rollout_single_slow_refined_s": 0.020633715204894543,
+    "rollout_state_dependent_scale_s": 0.029074414633214474
+  },
+  "windows": [
+    {
+      "event_lead": 39,
+      "forecast_frames": 50,
+      "max_probability_delta": {
+        "constant_scale_refit": 0.0,
+        "direct_hgb": 0.0,
+        "single_slow_refined": 0.0,
+        "state_dependent_scale": 0.0
+      },
+      "observed_frames": 21,
+      "predictions": {
+        "constant_scale_refit": [
+          0.90625,
+          0.75,
+          0.90625
+        ],
+        "direct_hgb": [
+          0.5543899338268363
+        ],
+        "single_slow_refined": [
+          0.90625,
+          0.75,
+          0.90625
+        ],
+        "state_dependent_scale": [
+          0.90625,
+          0.75,
+          0.90625
+        ]
+      },
+      "window": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica",
+        "T04_formation_52_65",
+        20
+      ]
+    },
+    {
+      "event_lead": 2,
+      "forecast_frames": 50,
+      "max_probability_delta": {
+        "constant_scale_refit": 0.0,
+        "direct_hgb": 0.0,
+        "single_slow_refined": 0.0,
+        "state_dependent_scale": 0.0
+      },
+      "observed_frames": 21,
+      "predictions": {
+        "constant_scale_refit": [
+          0.96875,
+          0.96875,
+          1.0
+        ],
+        "direct_hgb": [
+          0.986135019233928
+        ],
+        "single_slow_refined": [
+          0.96875,
+          0.96875,
+          1.0
+        ],
+        "state_dependent_scale": [
+          0.96875,
+          0.96875,
+          1.0
+        ]
+      },
+      "window": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica",
+        "T04_break_52_65",
+        730
+      ]
+    },
+    {
+      "event_lead": 10,
+      "forecast_frames": 50,
+      "max_probability_delta": {
+        "constant_scale_refit": 0.0,
+        "direct_hgb": 0.0,
+        "single_slow_refined": 0.0,
+        "state_dependent_scale": 0.0
+      },
+      "observed_frames": 21,
+      "predictions": {
+        "constant_scale_refit": [
+          0.90625,
+          0.875,
+          0.75
+        ],
+        "direct_hgb": [
+          0.8713591549320787
+        ],
+        "single_slow_refined": [
+          0.90625,
+          0.875,
+          0.75
+        ],
+        "state_dependent_scale": [
+          0.90625,
+          0.875,
+          0.75
+        ]
+      },
+      "window": [
+        "1ail_A",
+        "ATLAS:1ail_A",
+        2,
+        "validation_replica",
+        "T04_formation_16_61",
+        20
+      ]
+    },
+    {
+      "event_lead": 4,
+      "forecast_frames": 50,
+      "max_probability_delta": {
+        "constant_scale_refit": 0.0,
+        "direct_hgb": 0.0,
+        "single_slow_refined": 0.0,
+        "state_dependent_scale": 0.0
+      },
+      "observed_frames": 21,
+      "predictions": {
+        "constant_scale_refit": [
+          0.90625,
+          0.90625,
+          0.875
+        ],
+        "direct_hgb": [
+          0.9761954211270928
+        ],
+        "single_slow_refined": [
+          0.90625,
+          0.90625,
+          0.875
+        ],
+        "state_dependent_scale": [
+          0.875,
+          0.90625,
+          0.875
+        ]
+      },
+      "window": [
+        "1ail_A",
+        "ATLAS:1ail_A",
+        2,
+        "validation_replica",
+        "T04_break_16_61",
+        91
+      ]
+    },
+    {
+      "event_lead": 34,
+      "forecast_frames": 50,
+      "max_probability_delta": {
+        "constant_scale_refit": 0.0,
+        "direct_hgb": 0.0,
+        "single_slow_refined": 0.0,
+        "state_dependent_scale": 0.0
+      },
+      "observed_frames": 21,
+      "predictions": {
+        "constant_scale_refit": [
+          0.875,
+          0.53125,
+          0.6875
+        ],
+        "direct_hgb": [
+          0.8715217342736225
+        ],
+        "single_slow_refined": [
+          0.875,
+          0.53125,
+          0.71875
+        ],
+        "state_dependent_scale": [
+          0.875,
+          0.59375,
+          0.71875
+        ]
+      },
+      "window": [
+        "1bgf_A",
+        "ATLAS:1bgf_A",
+        1,
+        "validation_protein",
+        "T04_formation_47_52",
+        20
+      ]
+    },
+    {
+      "event_lead": 7,
+      "forecast_frames": 50,
+      "max_probability_delta": {
+        "constant_scale_refit": 0.0,
+        "direct_hgb": 0.0,
+        "single_slow_refined": 0.0,
+        "state_dependent_scale": 0.0
+      },
+      "observed_frames": 21,
+      "predictions": {
+        "constant_scale_refit": [
+          0.75,
+          0.9375,
+          0.84375
+        ],
+        "direct_hgb": [
+          0.9425770727951197
+        ],
+        "single_slow_refined": [
+          0.75,
+          0.9375,
+          0.84375
+        ],
+        "state_dependent_scale": [
+          0.71875,
+          0.90625,
+          0.78125
+        ]
+      },
+      "window": [
+        "1bgf_A",
+        "ATLAS:1bgf_A",
+        1,
+        "validation_protein",
+        "T04_break_66_70",
+        91
+      ]
+    },
+    {
+      "event_lead": 25,
+      "forecast_frames": 50,
+      "max_probability_delta": {
+        "constant_scale_refit": 0.0,
+        "direct_hgb": 0.0,
+        "single_slow_refined": 0.0,
+        "state_dependent_scale": 0.0
+      },
+      "observed_frames": 21,
+      "predictions": {
+        "constant_scale_refit": [
+          0.875,
+          0.9375,
+          0.96875
+        ],
+        "direct_hgb": [
+          0.23979515068415233
+        ],
+        "single_slow_refined": [
+          0.875,
+          0.9375,
+          0.96875
+        ],
+        "state_dependent_scale": [
+          0.875,
+          0.96875,
+          0.96875
+        ]
+      },
+      "window": [
+        "1dk8_A",
+        "ATLAS:1dk8_A",
+        1,
+        "validation_protein",
+        "T04_formation_32_39",
+        20
+      ]
+    },
+    {
+      "event_lead": 1,
+      "forecast_frames": 50,
+      "max_probability_delta": {
+        "constant_scale_refit": 0.0,
+        "direct_hgb": 0.0,
+        "single_slow_refined": 0.0,
+        "state_dependent_scale": 0.0
+      },
+      "observed_frames": 21,
+      "predictions": {
+        "constant_scale_refit": [
+          0.96875,
+          0.96875,
+          0.96875
+        ],
+        "direct_hgb": [
+          0.8508104138879676
+        ],
+        "single_slow_refined": [
+          0.96875,
+          0.96875,
+          0.96875
+        ],
+        "state_dependent_scale": [
+          0.96875,
+          0.96875,
+          0.96875
+        ]
+      },
+      "window": [
+        "1dk8_A",
+        "ATLAS:1dk8_A",
+        1,
+        "validation_protein",
+        "T04_break_76_95",
+        91
+      ]
+    }
+  ]
+}

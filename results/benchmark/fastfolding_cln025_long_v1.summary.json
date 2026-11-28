@@ -1,0 +1,402 @@
+{
+  "config": {
+    "path": "results/benchmark/fastfolding_cln025_long_v1.config.json",
+    "sha256": "5944155d58ae13e8b7da1c169d820e7230738ea9be5989e5a8a43ff93c2d6478"
+  },
+  "prefix": {
+    "path": "results/benchmark/fastfolding_cln025_long_v1.prefix.json",
+    "sha256": "df008597690bc02beab3dbfb7b55edd5c6c772ad1f3e3c82813527b5de9e1e86"
+  },
+  "truth": {
+    "path": "results/benchmark/fastfolding_cln025_long_v1.truth.json",
+    "sha256": "7a757f5bd4fabe33dead6ad1057341765d9ac9cd53dc2a714ed17578c82264d1"
+  },
+  "windows": [
+    {
+      "first_frame": 17200,
+      "origin_frame": 17210,
+      "last_frame": 17710,
+      "first_time_ps": 3440200,
+      "origin_time_ps": 3442200,
+      "last_time_ps": 3542200,
+      "verified_frames": 511,
+      "verified_pdb_and_sidecar_sha256": "3ec97e1d2a94e2418b12905ea8c9028de3b70efe75e904f164ba745df66ccc12",
+      "sidecar_alias_counts": {
+        "chignolin": 482,
+        "chignolin_340K_106ms": 29
+      },
+      "max_ca_pair_distance_error_angstrom": 0.0019950041991929623,
+      "failures": [],
+      "status": "ready_for_development",
+      "case_id": "CLN025/17210",
+      "events": {
+        "hairpin_folding": {
+          "20": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "100": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          }
+        },
+        "hairpin_unfolding": {
+          "20": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "100": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          }
+        }
+      }
+    },
+    {
+      "first_frame": 75985,
+      "origin_frame": 75995,
+      "last_frame": 76495,
+      "first_time_ps": 15197200,
+      "origin_time_ps": 15199200,
+      "last_time_ps": 15299200,
+      "verified_frames": 511,
+      "verified_pdb_and_sidecar_sha256": "faefe30782de7a55a9babe97fce33f2dbaf60821e53612aa4006685f84bc9dd3",
+      "sidecar_alias_counts": {
+        "chignolin": 466,
+        "chignolin_340K_106ms": 45
+      },
+      "max_ca_pair_distance_error_angstrom": 0.0021590517305227763,
+      "failures": [],
+      "status": "ready_for_development",
+      "case_id": "CLN025/75995",
+      "events": {
+        "hairpin_folding": {
+          "20": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "100": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          }
+        },
+        "hairpin_unfolding": {
+          "20": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "100": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          }
+        }
+      }
+    },
+    {
+      "first_frame": 134772,
+      "origin_frame": 134782,
+      "last_frame": 135282,
+      "first_time_ps": 26954600,
+      "origin_time_ps": 26956600,
+      "last_time_ps": 27056600,
+      "verified_frames": 511,
+      "verified_pdb_and_sidecar_sha256": "758d68cfc09c2d11853e0c29cc87194266a2b7aff1edc24c4570c39c3235510d",
+      "sidecar_alias_counts": {
+        "chignolin": 475,
+        "chignolin_340K_106ms": 36
+      },
+      "max_ca_pair_distance_error_angstrom": 0.0022018744217602304,
+      "failures": [],
+      "status": "ready_for_development",
+      "case_id": "CLN025/134782",
+      "events": {
+        "hairpin_folding": {
+          "20": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "100": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          }
+        },
+        "hairpin_unfolding": {
+          "20": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "100": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          }
+        }
+      }
+    },
+    {
+      "first_frame": 193556,
+      "origin_frame": 193566,
+      "last_frame": 194066,
+      "first_time_ps": 38711400,
+      "origin_time_ps": 38713400,
+      "last_time_ps": 38813400,
+      "verified_frames": 511,
+      "verified_pdb_and_sidecar_sha256": "0c0031855aa76810b2904f3f34aab4bf7f97a3316a1f4ca2009176a0b13c3235",
+      "sidecar_alias_counts": {
+        "chignolin": 487,
+        "chignolin_340K_106ms": 24
+      },
+      "max_ca_pair_distance_error_angstrom": 0.002092161662475611,
+      "failures": [],
+      "status": "ready_for_development",
+      "case_id": "CLN025/193566",
+      "events": {
+        "hairpin_folding": {
+          "20": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "100": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          }
+        },
+        "hairpin_unfolding": {
+          "20": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "100": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          }
+        }
+      }
+    },
+    {
+      "first_frame": 252342,
+      "origin_frame": 252352,
+      "last_frame": 252852,
+      "first_time_ps": 50468600,
+      "origin_time_ps": 50470600,
+      "last_time_ps": 50570600,
+      "verified_frames": 511,
+      "verified_pdb_and_sidecar_sha256": "823a349ae841f9039edd6647675a5f30c5298578550c3c83c0e912010614c0fc",
+      "sidecar_alias_counts": {
+        "chignolin": 472,
+        "chignolin_340K_106ms": 39
+      },
+      "max_ca_pair_distance_error_angstrom": 0.0020590424588657896,
+      "failures": [],
+      "status": "ready_for_development",
+      "case_id": "CLN025/252352",
+      "events": {
+        "hairpin_folding": {
+          "20": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "100": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          }
+        },
+        "hairpin_unfolding": {
+          "20": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "100": {
+            "complete": true,
+            "eligible": true,
+            "hit": true,
+            "enter_ns": 41.2,
+            "confirmed_ns": 43.2
+          }
+        }
+      }
+    },
+    {
+      "first_frame": 311127,
+      "origin_frame": 311137,
+      "last_frame": 311637,
+      "first_time_ps": 62225600,
+      "origin_time_ps": 62227600,
+      "last_time_ps": 62327600,
+      "verified_frames": 511,
+      "verified_pdb_and_sidecar_sha256": "f27306e5352a29e423b116b312a9f0932719fddee826cee049d462f97e326797",
+      "sidecar_alias_counts": {
+        "chignolin": 478,
+        "chignolin_340K_106ms": 33
+      },
+      "max_ca_pair_distance_error_angstrom": 0.0019985576679983907,
+      "failures": [],
+      "status": "ready_for_development",
+      "case_id": "CLN025/311137",
+      "events": {
+        "hairpin_folding": {
+          "20": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "100": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          }
+        },
+        "hairpin_unfolding": {
+          "20": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "100": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          }
+        }
+      }
+    },
+    {
+      "first_frame": 369913,
+      "origin_frame": 369923,
+      "last_frame": 370423,
+      "first_time_ps": 73982800,
+      "origin_time_ps": 73984800,
+      "last_time_ps": 74084800,
+      "verified_frames": 511,
+      "verified_pdb_and_sidecar_sha256": "2eac6da8118e1315ec235d6eebee6aa7cfcd5873367106dd2929f401acab93f8",
+      "sidecar_alias_counts": {
+        "chignolin": 477,
+        "chignolin_340K_106ms": 34
+      },
+      "max_ca_pair_distance_error_angstrom": 0.0020740313342475503,
+      "failures": [],
+      "status": "ready_for_development",
+      "case_id": "CLN025/369923",
+      "events": {
+        "hairpin_folding": {
+          "20": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "100": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          }
+        },
+        "hairpin_unfolding": {
+          "20": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "100": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          }
+        }
+      }
+    },
+    {
+      "first_frame": 428698,
+      "origin_frame": 428708,
+      "last_frame": 429208,
+      "first_time_ps": 85739800,
+      "origin_time_ps": 85741800,
+      "last_time_ps": 85841800,
+      "verified_frames": 511,
+      "verified_pdb_and_sidecar_sha256": "19a5680598613814bbf4e5f53157ddd8bf3c4b9c541d7398240b4dc4946f87cd",
+      "sidecar_alias_counts": {
+        "chignolin": 487,
+        "chignolin_340K_106ms": 24
+      },
+      "max_ca_pair_distance_error_angstrom": 0.002154337940337925,
+      "failures": [],
+      "status": "ready_for_development",
+      "case_id": "CLN025/428708",
+      "events": {
+        "hairpin_folding": {
+          "20": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          },
+          "100": {
+            "complete": true,
+            "eligible": false,
+            "hit": false
+          }
+        },
+        "hairpin_unfolding": {
+          "20": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          },
+          "100": {
+            "complete": true,
+            "eligible": true,
+            "hit": false
+          }
+        }
+      }
+    }
+  ],
+  "verified_frames": 4088,
+  "candidate_windows": 8,
+  "verified_windows": 8,
+  "independent_replicas": 0,
+  "mother_trajectories": 1,
+  "event_coverage": {
+    "hairpin_folding": {
+      "20": {
+        "eligible": 1,
+        "hits": 0,
+        "no_transition_brier": 0.0
+      },
+      "100": {
+        "eligible": 1,
+        "hits": 0,
+        "no_transition_brier": 0.0
+      }
+    },
+    "hairpin_unfolding": {
+      "20": {
+        "eligible": 6,
+        "hits": 0,
+        "no_transition_brier": 0.0
+      },
+      "100": {
+        "eligible": 6,
+        "hits": 1,
+        "no_transition_brier": 0.16666666666666666
+      }
+    }
+  },
+  "elapsed_s": 36.63551357667893
+}
