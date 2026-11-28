@@ -1,0 +1,960 @@
+{
+  "config_sha256": "8ae11f53ebdb2a88655fe4e15ce4c8d589effc0f6da53574949b7eb91af215b5",
+  "failures": [],
+  "fit_sha256": "bddc9aba93e7ecd64e6935ed5fd96b5ba6625183e1c0e858d8a27cf263452530",
+  "results": [
+    {
+      "arms": {
+        "pca": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025926129892468452,
+          "scores": [
+            0.4177576818791813,
+            0.4421487539147171,
+            0.4012494948811274
+          ],
+          "state_scalars": 6
+        },
+        "tica": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025661541149020195,
+          "scores": [
+            0.4172292278914594,
+            0.4512776277702865,
+            0.41514693937356617
+          ],
+          "state_scalars": 6
+        },
+        "vamp": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025477642193436623,
+          "scores": [
+            0.4172412308235023,
+            0.45127280197344466,
+            0.4151531378787259
+          ],
+          "state_scalars": 6
+        }
+      },
+      "auxiliary_atoms": [
+        638,
+        677,
+        694,
+        704,
+        726,
+        737,
+        744,
+        1982,
+        2044
+      ],
+      "family": "T02",
+      "identity": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica",
+        "T02_phi_44",
+        20
+      ],
+      "kind": "phi",
+      "loading_s": 0.10886665806174278,
+      "projection_s": 0.004208060912787914,
+      "track": "validation_replica"
+    },
+    {
+      "arms": {
+        "pca": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.002578428015112877,
+          "scores": [
+            0.5445174664308704,
+            0.5199685029344885,
+            0.47180309536879483
+          ],
+          "state_scalars": 6
+        },
+        "tica": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025436105206608772,
+          "scores": [
+            0.539286766339452,
+            0.5121395279081048,
+            0.46955117894852094
+          ],
+          "state_scalars": 6
+        },
+        "vamp": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.002565777860581875,
+          "scores": [
+            0.5393080776575641,
+            0.5121843280009748,
+            0.4695564163077378
+          ],
+          "state_scalars": 6
+        }
+      },
+      "auxiliary_atoms": [
+        638,
+        677,
+        694,
+        704,
+        726,
+        737,
+        744,
+        1982,
+        2044
+      ],
+      "family": "T02",
+      "identity": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica",
+        "T02_phi_44",
+        91
+      ],
+      "kind": "phi",
+      "loading_s": 0.07888240367174149,
+      "projection_s": 0.0041973646730184555,
+      "track": "validation_replica"
+    },
+    {
+      "arms": {
+        "pca": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025639310479164124,
+          "scores": [
+            0.0004624116731896989,
+            0.0004464043584007766,
+            0.0004610061464354607
+          ],
+          "state_scalars": 6
+        },
+        "tica": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025564348325133324,
+          "scores": [
+            0.00046171054932318,
+            0.0004451528636278228,
+            0.0004591593955015471
+          ],
+          "state_scalars": 6
+        },
+        "vamp": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025521693751215935,
+          "scores": [
+            0.00046173126147506507,
+            0.0004451660381110795,
+            0.0004591709565654992
+          ],
+          "state_scalars": 6
+        }
+      },
+      "auxiliary_atoms": [
+        638,
+        677,
+        694,
+        704,
+        726,
+        737,
+        744,
+        1982,
+        2044
+      ],
+      "family": "T02",
+      "identity": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica",
+        "T02_psi_43",
+        20
+      ],
+      "kind": "psi",
+      "loading_s": 0.079720513895154,
+      "projection_s": 0.004198252223432064,
+      "track": "validation_replica"
+    },
+    {
+      "arms": {
+        "pca": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025963280349969864,
+          "scores": [
+            0.00046719630455903664,
+            0.0004767123298918248,
+            0.00046089260087459755
+          ],
+          "state_scalars": 6
+        },
+        "tica": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025570467114448547,
+          "scores": [
+            0.0004657123002430781,
+            0.00047315947490403744,
+            0.00045730013163704903
+          ],
+          "state_scalars": 6
+        },
+        "vamp": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.002556505613029003,
+          "scores": [
+            0.00046572299279587265,
+            0.0004731688395690765,
+            0.00045730421274013753
+          ],
+          "state_scalars": 6
+        }
+      },
+      "auxiliary_atoms": [
+        638,
+        677,
+        694,
+        704,
+        726,
+        737,
+        744,
+        1982,
+        2044
+      ],
+      "family": "T02",
+      "identity": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica",
+        "T02_psi_43",
+        91
+      ],
+      "kind": "psi",
+      "loading_s": 0.07999453507363796,
+      "projection_s": 0.004169246181845665,
+      "track": "validation_replica"
+    },
+    {
+      "arms": {
+        "pca": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025322837755084038,
+          "scores": [
+            0.03515625,
+            0.03515625,
+            0.0244140625
+          ],
+          "state_scalars": 4
+        },
+        "tica": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025155022740364075,
+          "scores": [
+            0.0625,
+            0.03515625,
+            0.140625
+          ],
+          "state_scalars": 4
+        },
+        "vamp": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0024981219321489334,
+          "scores": [
+            0.0625,
+            0.03515625,
+            0.140625
+          ],
+          "state_scalars": 4
+        }
+      },
+      "auxiliary_atoms": [
+        301,
+        358,
+        810,
+        817,
+        829,
+        836,
+        852,
+        987,
+        1007,
+        1026,
+        1050,
+        1061
+      ],
+      "family": "T04",
+      "identity": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica",
+        "T04_formation_52_65",
+        20
+      ],
+      "kind": "formation",
+      "loading_s": 0.2859886474907398,
+      "projection_s": 0.004190254025161266,
+      "track": "validation_replica"
+    },
+    {
+      "arms": {
+        "pca": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.002518080174922943,
+          "scores": [
+            0.09765625,
+            0.015625,
+            0.09765625
+          ],
+          "state_scalars": 4
+        },
+        "tica": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.00248675886541605,
+          "scores": [
+            0.0087890625,
+            0.0478515625,
+            0.140625
+          ],
+          "state_scalars": 4
+        },
+        "vamp": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.002473430708050728,
+          "scores": [
+            0.0087890625,
+            0.0478515625,
+            0.140625
+          ],
+          "state_scalars": 4
+        }
+      },
+      "auxiliary_atoms": [
+        301,
+        358,
+        810,
+        817,
+        829,
+        836,
+        852,
+        987,
+        1007,
+        1026,
+        1050,
+        1061
+      ],
+      "family": "T04",
+      "identity": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica",
+        "T04_formation_52_65",
+        91
+      ],
+      "kind": "formation",
+      "loading_s": 0.08268426451832056,
+      "projection_s": 0.0042065102607011795,
+      "track": "validation_replica"
+    },
+    {
+      "arms": {
+        "pca": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025249067693948746,
+          "scores": [
+            0.0,
+            0.0,
+            0.0009765625
+          ],
+          "state_scalars": 4
+        },
+        "tica": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.002483060583472252,
+          "scores": [
+            0.0009765625,
+            0.0,
+            0.0
+          ],
+          "state_scalars": 4
+        },
+        "vamp": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025047659873962402,
+          "scores": [
+            0.0009765625,
+            0.0,
+            0.0
+          ],
+          "state_scalars": 4
+        }
+      },
+      "auxiliary_atoms": [
+        301,
+        358,
+        810,
+        817,
+        829,
+        836,
+        852,
+        987,
+        1007,
+        1026,
+        1050,
+        1061
+      ],
+      "family": "T04",
+      "identity": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica",
+        "T04_break_52_65",
+        730
+      ],
+      "kind": "break",
+      "loading_s": 0.07958009373396635,
+      "projection_s": 0.004217999055981636,
+      "track": "validation_replica"
+    },
+    {
+      "arms": {
+        "pca": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025561498478055,
+          "scores": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "state_scalars": 4
+        },
+        "tica": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025213127955794334,
+          "scores": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "state_scalars": 4
+        },
+        "vamp": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025154557079076767,
+          "scores": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "state_scalars": 4
+        }
+      },
+      "auxiliary_atoms": [
+        1145,
+        1155,
+        1164,
+        1176,
+        1188,
+        1618,
+        1667,
+        1674,
+        1689,
+        1713,
+        1734,
+        1967,
+        2030
+      ],
+      "family": "T04",
+      "identity": [
+        "1a62_A",
+        "ATLAS:1a62_A",
+        2,
+        "validation_replica",
+        "T04_break_75_108",
+        162
+      ],
+      "kind": "break",
+      "loading_s": 0.08117277454584837,
+      "projection_s": 0.004190513864159584,
+      "track": "validation_replica"
+    },
+    {
+      "arms": {
+        "pca": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025704121217131615,
+          "scores": [
+            0.36764057108645815,
+            0.3529135697076711,
+            0.3854133592603438
+          ],
+          "state_scalars": 6
+        },
+        "tica": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025590108707547188,
+          "scores": [
+            0.37071007010508716,
+            0.3583662264872816,
+            0.3930760744429153
+          ],
+          "state_scalars": 6
+        },
+        "vamp": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025179628282785416,
+          "scores": [
+            0.3706743707444211,
+            0.3583592468259785,
+            0.3930774680728712
+          ],
+          "state_scalars": 6
+        }
+      },
+      "auxiliary_atoms": [
+        655,
+        670,
+        684,
+        701,
+        713,
+        737,
+        768,
+        1189,
+        1262
+      ],
+      "family": "T02",
+      "identity": [
+        "1bgf_A",
+        "ATLAS:1bgf_A",
+        1,
+        "validation_protein",
+        "T02_phi_42",
+        20
+      ],
+      "kind": "phi",
+      "loading_s": 0.07956288568675518,
+      "projection_s": 0.004115995950996876,
+      "track": "validation_protein"
+    },
+    {
+      "arms": {
+        "pca": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.002566843293607235,
+          "scores": [
+            0.47863515327829365,
+            0.5147370554285644,
+            0.49101433242195314
+          ],
+          "state_scalars": 6
+        },
+        "tica": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025345003232359886,
+          "scores": [
+            0.49277049102468984,
+            0.5323650051148728,
+            0.4789460997369702
+          ],
+          "state_scalars": 6
+        },
+        "vamp": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.002579919993877411,
+          "scores": [
+            0.49277752112814865,
+            0.5323688678771994,
+            0.4789363094245416
+          ],
+          "state_scalars": 6
+        }
+      },
+      "auxiliary_atoms": [
+        655,
+        670,
+        684,
+        701,
+        713,
+        737,
+        768,
+        1189,
+        1262
+      ],
+      "family": "T02",
+      "identity": [
+        "1bgf_A",
+        "ATLAS:1bgf_A",
+        1,
+        "validation_protein",
+        "T02_phi_42",
+        91
+      ],
+      "kind": "phi",
+      "loading_s": 0.07871987204998732,
+      "projection_s": 0.004111863672733307,
+      "track": "validation_protein"
+    },
+    {
+      "arms": {
+        "pca": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.002581569366157055,
+          "scores": [
+            0.0004498224808520397,
+            0.00048448756018306923,
+            0.0004801046547995445
+          ],
+          "state_scalars": 6
+        },
+        "tica": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025663143023848534,
+          "scores": [
+            0.0004517708995414463,
+            0.0004874772954776645,
+            0.0004839285052249318
+          ],
+          "state_scalars": 6
+        },
+        "vamp": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025691622868180275,
+          "scores": [
+            0.0004517659858313469,
+            0.0004874789588772011,
+            0.00048393058051659035
+          ],
+          "state_scalars": 6
+        }
+      },
+      "auxiliary_atoms": [
+        655,
+        670,
+        684,
+        701,
+        713,
+        737,
+        768,
+        1189,
+        1262
+      ],
+      "family": "T02",
+      "identity": [
+        "1bgf_A",
+        "ATLAS:1bgf_A",
+        1,
+        "validation_protein",
+        "T02_psi_41",
+        20
+      ],
+      "kind": "psi",
+      "loading_s": 0.07977322023361921,
+      "projection_s": 0.0041473619639873505,
+      "track": "validation_protein"
+    },
+    {
+      "arms": {
+        "pca": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025940723717212677,
+          "scores": [
+            0.00047285984749931417,
+            0.0004944654852473739,
+            0.0004694104899851828
+          ],
+          "state_scalars": 6
+        },
+        "tica": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025549018755555153,
+          "scores": [
+            0.00047635114658690653,
+            0.0004977907919687088,
+            0.00047344722124642406
+          ],
+          "state_scalars": 6
+        },
+        "vamp": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.00258044246584177,
+          "scores": [
+            0.0004763425603706861,
+            0.0004977781564897801,
+            0.0004734415181330441
+          ],
+          "state_scalars": 6
+        }
+      },
+      "auxiliary_atoms": [
+        655,
+        670,
+        684,
+        701,
+        713,
+        737,
+        768,
+        1189,
+        1262
+      ],
+      "family": "T02",
+      "identity": [
+        "1bgf_A",
+        "ATLAS:1bgf_A",
+        1,
+        "validation_protein",
+        "T02_psi_41",
+        91
+      ],
+      "kind": "psi",
+      "loading_s": 0.08029466215521097,
+      "projection_s": 0.004123418591916561,
+      "track": "validation_protein"
+    },
+    {
+      "arms": {
+        "pca": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025651101022958755,
+          "scores": [
+            0.0478515625,
+            0.1181640625,
+            0.09765625
+          ],
+          "state_scalars": 4
+        },
+        "tica": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025608548894524574,
+          "scores": [
+            0.140625,
+            0.03515625,
+            0.015625
+          ],
+          "state_scalars": 4
+        },
+        "vamp": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025356095284223557,
+          "scores": [
+            0.140625,
+            0.03515625,
+            0.015625
+          ],
+          "state_scalars": 4
+        }
+      },
+      "auxiliary_atoms": [
+        752,
+        768,
+        778,
+        789,
+        803,
+        817,
+        832,
+        846,
+        863,
+        873,
+        1189,
+        1262
+      ],
+      "family": "T04",
+      "identity": [
+        "1bgf_A",
+        "ATLAS:1bgf_A",
+        1,
+        "validation_protein",
+        "T04_formation_47_52",
+        20
+      ],
+      "kind": "formation",
+      "loading_s": 0.07926531974226236,
+      "projection_s": 0.00417197123169899,
+      "track": "validation_protein"
+    },
+    {
+      "arms": {
+        "pca": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025375233963131905,
+          "scores": [
+            0.0625,
+            0.0087890625,
+            0.03515625
+          ],
+          "state_scalars": 4
+        },
+        "tica": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.002496197819709778,
+          "scores": [
+            0.09765625,
+            0.0244140625,
+            0.0625
+          ],
+          "state_scalars": 4
+        },
+        "vamp": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0024936385452747345,
+          "scores": [
+            0.09765625,
+            0.0244140625,
+            0.0625
+          ],
+          "state_scalars": 4
+        }
+      },
+      "auxiliary_atoms": [
+        752,
+        768,
+        778,
+        789,
+        803,
+        817,
+        832,
+        846,
+        863,
+        873,
+        1189,
+        1262
+      ],
+      "family": "T04",
+      "identity": [
+        "1bgf_A",
+        "ATLAS:1bgf_A",
+        1,
+        "validation_protein",
+        "T04_formation_47_52",
+        91
+      ],
+      "kind": "formation",
+      "loading_s": 0.07937024906277657,
+      "projection_s": 0.004176223650574684,
+      "track": "validation_protein"
+    },
+    {
+      "arms": {
+        "pca": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.002536497078835964,
+          "scores": [
+            0.015625,
+            0.0087890625,
+            0.0791015625
+          ],
+          "state_scalars": 4
+        },
+        "tica": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0024942299351096153,
+          "scores": [
+            0.00390625,
+            0.0244140625,
+            0.00390625
+          ],
+          "state_scalars": 4
+        },
+        "vamp": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0024812109768390656,
+          "scores": [
+            0.00390625,
+            0.0244140625,
+            0.00390625
+          ],
+          "state_scalars": 4
+        }
+      },
+      "auxiliary_atoms": [
+        1049,
+        1068,
+        1080,
+        1095,
+        1112,
+        1131,
+        1138,
+        1162,
+        1178,
+        1211,
+        1968,
+        2021
+      ],
+      "family": "T04",
+      "identity": [
+        "1bgf_A",
+        "ATLAS:1bgf_A",
+        1,
+        "validation_protein",
+        "T04_break_66_70",
+        91
+      ],
+      "kind": "break",
+      "loading_s": 0.07933682389557362,
+      "projection_s": 0.004158832132816315,
+      "track": "validation_protein"
+    },
+    {
+      "arms": {
+        "pca": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0025730086490511894,
+          "scores": [
+            0.0244140625,
+            0.00390625,
+            0.0625
+          ],
+          "state_scalars": 4
+        },
+        "tica": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.002507268451154232,
+          "scores": [
+            0.03515625,
+            0.015625,
+            0.09765625
+          ],
+          "state_scalars": 4
+        },
+        "vamp": {
+          "max_archived_delta": 0.0,
+          "rollout_s": 0.0024838922545313835,
+          "scores": [
+            0.03515625,
+            0.015625,
+            0.09765625
+          ],
+          "state_scalars": 4
+        }
+      },
+      "auxiliary_atoms": [
+        1049,
+        1068,
+        1080,
+        1095,
+        1112,
+        1131,
+        1138,
+        1162,
+        1178,
+        1211,
+        1968,
+        2021
+      ],
+      "family": "T04",
+      "identity": [
+        "1bgf_A",
+        "ATLAS:1bgf_A",
+        1,
+        "validation_protein",
+        "T04_break_66_70",
+        162
+      ],
+      "kind": "break",
+      "loading_s": 0.07979628629982471,
+      "projection_s": 0.004209374077618122,
+      "track": "validation_protein"
+    }
+  ]
+}

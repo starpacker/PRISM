@@ -1,0 +1,12 @@
+{
+  "config_sha256": "fb2d61569888b7e0f177751b0a1f1d2496861b8dd90c008c449599d4241f4b4b",
+  "elapsed_s": 12.168670400045812,
+  "error": "Traceback (most recent call last):\n  File \"/liuyutian/PRISM/scripts/v2_benchmark_atlas_context_projections.py\", line 267, in main\n    projections, models, states = fit_controls(list(cases(True)), parent_fit[\"dynamics\"], timings)\n                                  ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/liuyutian/PRISM/scripts/v2_benchmark_atlas_context_projections.py\", line 66, in fit_controls\n    raise ValueError(\"a linear comparison changed the target-only fit\")\nValueError: a linear comparison changed the target-only fit\n",
+  "timings_s": {
+    "fit_linear_projections_s": 0.1500860694795847,
+    "pca": {},
+    "tica": {},
+    "train_trace_loading_s": 10.915976576507092,
+    "vamp": {}
+  }
+}

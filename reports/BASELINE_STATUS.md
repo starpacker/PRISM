@@ -6,7 +6,7 @@
 | BioEmu2 | microsoft/bioemu2 本地源码 `6d1ca744fa8ed285edafae7b98da65205bf00fd3`，MIT，2.05 GB 本地 cache，独立 Python 环境，已有本地 MSA。实际 checkpoint SHA-256 为 `3b4ba9236b7b458f47b40b694847b6bb4110c744becd6d2c53de7b1d04c07a81`。 | 本地 mdCATH 1c7sA02 单帧连续传播两步，1 ns/步，每帧 926 个原子，均有限。训练重叠未知，ATLAS 共同初态和 observable 仍待核验。 |
 | ConfRover | ByteDance-Seed/ConfRover `30af5c3bfaee8497f8dfdf7f1c16097e843a0246`，Apache-2.0，本地 Aevum Python 3.10 环境。权重 SHA-256 `4ba22c4a83c21fc139b689cfb63ff48bbf451346ff3995d658cf158907f4c4c6`。 | PRISM 已从复用的本地作者 forward 示例生成两帧，原生示例 1.2 ns 间隔，1,079 重原子，GPU 约 143.5 s。ATLAS 匹配输入未运行。 |
 | SPIB | tiwarylab/State-Predictive-Information-Bottleneck。相邻项目的 `baselines/spib.py` 实现 VAMP-2 加熵正则。 | 已离线安装核验后的 SPIB 1.1.0。M1 原生拟合和原生 lag 状态 rollout 完成。ATLAS 四系统中，一个原生 fit 和 latent rollout 成功，三个状态塌缩。本地重实现和 Task-SPIB 适配已在 4 系统独立 rollout。官方代码复现、原生 state/MSM kinetics 与训练 lag 网格仍缺证据。 |
-| VAMP / TICA / PCA | PRISM 本地线性实现。 | M1 已用独立训练轨迹拟合投影，在 Gaussian oracle 解码协议下测评。M2 已在 4 个 ATLAS 系统实际运行 latent rollout。deeptime 原生环境仍待定位。 |
+| VAMP / tICA / PCA | PRISM 本地线性实现。 | M1 已用独立训练轨迹拟合投影。M2 已在 4 个 ATLAS 系统运行 latent rollout。v2 在 ATLAS T02/T04 的 8,156 个同窗加入单辅助标量对照，与 Projector 匹配观测前缀、自由推进时距和动态状态宽度。见 [线性同窗对照](ATLAS_LINEAR_CONTEXT_BASELINES_V1.md)。 |
 | VAMP-CG | ClementiGroup/cg-mapping 论文与代码入口见计划。 | M2 同合法候选池的 VAMP-2 适配已实际运行。作者小体系复现 BLOCKED，归档未提供可确认的下载内容长度。 |
 | ASCG | pak-group/ascg_m01。 | 作者示例 BLOCKED，已检查的目录中无可识别源码。可复用 mdCATH 的已核对力标签。 |
 | AA reference、固定 CG、persistence | 原始 ATLAS、PRISM 固定映射与冻结读出。 | E0 已在 8 个蛋白实测。AA–AA 参考误差基线已对 12 个系统测量。 |
