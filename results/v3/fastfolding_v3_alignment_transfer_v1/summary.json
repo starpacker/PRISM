@@ -1,0 +1,207 @@
+{
+  "attention_minus_control_per_protein_nm": {
+    "blind": {
+      "1FME": -0.006106269749106219,
+      "CLN025": 0.0028628891443766014,
+      "UVF": -0.0052391928802242305
+    },
+    "direct_h3": {
+      "1FME": 0.003660444219168668,
+      "CLN025": -0.0015430583249678997,
+      "UVF": -0.004659531855975008
+    },
+    "direct_h4": {
+      "1FME": 0.02058912728718182,
+      "CLN025": 0.006744368391594646,
+      "UVF": 0.03987980221252563
+    },
+    "persistence": {
+      "1FME": 0.1963991005697971,
+      "CLN025": 0.11208905249943686,
+      "UVF": 0.5331694896968553
+    },
+    "pooled": {
+      "1FME": 6.260996504359184e-05,
+      "CLN025": 0.0005731644207336295,
+      "UVF": -0.0006410161969623296
+    },
+    "prefix_volatility_20261212": {
+      "1FME": 0.2515241938959264,
+      "CLN025": 0.13186343149324087,
+      "UVF": 0.5771646720936492
+    },
+    "prefix_volatility_20261213": {
+      "1FME": 0.2515968731100151,
+      "CLN025": 0.13187752544857118,
+      "UVF": 0.5772012306098929
+    },
+    "rolling_volatility_20261212": {
+      "1FME": 0.2506062868518526,
+      "CLN025": 0.1315922954513974,
+      "UVF": 0.5763141869981588
+    },
+    "rolling_volatility_20261213": {
+      "1FME": 0.25063160272097523,
+      "CLN025": 0.1315721505364093,
+      "UVF": 0.576355700995309
+    },
+    "var11": {
+      "1FME": 0.2482348737086388,
+      "CLN025": 0.12923701616437583,
+      "UVF": 0.574725894237714
+    }
+  },
+  "correct_query_switched_auxiliary": 42,
+  "equal_protein_mean": {
+    "attention": 0.4337383657231511,
+    "blind": 0.43656589021813574,
+    "direct_h3": 0.4345857477104092,
+    "direct_h4": 0.4113339330927171,
+    "persistence": 0.15318581813445467,
+    "pooled": 0.43374011299354615,
+    "prefix_volatility_20261212": 0.11355426656221228,
+    "prefix_volatility_20261213": 0.1135131560003247,
+    "rolling_volatility_20261212": 0.1142341092893482,
+    "rolling_volatility_20261213": 0.11421854763891992,
+    "var11": 0.11633910435290822
+  },
+  "forecast_seal_sha256": "83f5001577362fd2836bce3d99334a964cf0b67312b20addf9787351a9db8a79",
+  "forecast_wall_seconds": 89.4503485718742,
+  "per_protein": {
+    "1FME": {
+      "attention": 0.4171011131360715,
+      "blind": 0.42320738288517773,
+      "direct_h3": 0.41344066891690284,
+      "direct_h4": 0.3965119858488897,
+      "persistence": 0.22070201256627442,
+      "pooled": 0.4170385031710279,
+      "prefix_volatility_20261212": 0.1655769192401451,
+      "prefix_volatility_20261213": 0.16550424002605643,
+      "rolling_volatility_20261212": 0.16649482628421894,
+      "rolling_volatility_20261213": 0.16646951041509628,
+      "var11": 0.1688662394274327
+    },
+    "CLN025": {
+      "attention": 0.21624299163034566,
+      "blind": 0.21338010248596906,
+      "direct_h3": 0.21778604995531356,
+      "direct_h4": 0.20949862323875101,
+      "persistence": 0.1041539391309088,
+      "pooled": 0.21566982720961203,
+      "prefix_volatility_20261212": 0.08437956013710479,
+      "prefix_volatility_20261213": 0.08436546618177448,
+      "rolling_volatility_20261212": 0.08465069617894827,
+      "rolling_volatility_20261213": 0.08467084109393637,
+      "var11": 0.08700597546596985
+    },
+    "UVF": {
+      "attention": 0.6678709924030362,
+      "blind": 0.6731101852832604,
+      "direct_h3": 0.6725305242590112,
+      "direct_h4": 0.6279911901905105,
+      "persistence": 0.1347015027061808,
+      "pooled": 0.6685120085999985,
+      "prefix_volatility_20261212": 0.09070632030938695,
+      "prefix_volatility_20261213": 0.0906697617931432,
+      "rolling_volatility_20261212": 0.09155680540487736,
+      "rolling_volatility_20261213": 0.09151529140772716,
+      "var11": 0.09314509816532207
+    }
+  },
+  "per_source": {
+    "1FME-1-protein": {
+      "attention": 0.4171011131360715,
+      "blind": 0.42320738288517773,
+      "direct_h3": 0.41344066891690284,
+      "direct_h4": 0.3965119858488897,
+      "persistence": 0.22070201256627442,
+      "pooled": 0.4170385031710279,
+      "prefix_volatility_20261212": 0.1655769192401451,
+      "prefix_volatility_20261213": 0.16550424002605643,
+      "rolling_volatility_20261212": 0.16649482628421894,
+      "rolling_volatility_20261213": 0.16646951041509628,
+      "var11": 0.1688662394274327
+    },
+    "CLN025-0-protein": {
+      "attention": 0.21624299163034566,
+      "blind": 0.21338010248596906,
+      "direct_h3": 0.21778604995531356,
+      "direct_h4": 0.20949862323875101,
+      "persistence": 0.1041539391309088,
+      "pooled": 0.21566982720961203,
+      "prefix_volatility_20261212": 0.08437956013710479,
+      "prefix_volatility_20261213": 0.08436546618177448,
+      "rolling_volatility_20261212": 0.08465069617894827,
+      "rolling_volatility_20261213": 0.08467084109393637,
+      "var11": 0.08700597546596985
+    },
+    "UVF-0-protein": {
+      "attention": 0.11136537384810304,
+      "blind": 0.11298884888225454,
+      "direct_h3": 0.11099514813039024,
+      "direct_h4": 0.10794163702345588,
+      "persistence": 0.11325629590565171,
+      "pooled": 0.112873540053899,
+      "prefix_volatility_20261212": 0.07731358180966864,
+      "prefix_volatility_20261213": 0.07729545055872913,
+      "rolling_volatility_20261212": 0.07849018976295073,
+      "rolling_volatility_20261213": 0.07847626214194238,
+      "var11": 0.08117221213290733
+    },
+    "UVF-1-protein": {
+      "attention": 1.2243766109579692,
+      "blind": 1.2332315216842662,
+      "direct_h3": 1.234065900387632,
+      "direct_h4": 1.1480407433575652,
+      "persistence": 0.1561467095067099,
+      "pooled": 1.224150477146098,
+      "prefix_volatility_20261212": 0.10409905880910526,
+      "prefix_volatility_20261213": 0.10404407302755726,
+      "rolling_volatility_20261212": 0.10462342104680399,
+      "rolling_volatility_20261213": 0.10455432067351193,
+      "var11": 0.10511798419773681
+    }
+  },
+  "protein_groups": 3,
+  "registered_windows": 42,
+  "rollout_seconds": {
+    "attention": 0.6689614607021213,
+    "blind": 0.605508959852159,
+    "direct_h3": 0.323166866786778,
+    "direct_h4": 0.33959982451051474,
+    "pooled": 0.6694775596261024
+  },
+  "score_wall_seconds": 7.984199441038072,
+  "scores_sha256": "e08b613fe6bc3b54f81f1bcb21f194f85e9202ffd837c07f90ad2a12506d7866",
+  "selected_layouts": {
+    "attention": {
+      "against_attention_different": 0,
+      "distinct_mappings": 20,
+      "operator": {
+        "distance": 65,
+        "soft_contact": 14,
+        "torsion": 5
+      }
+    },
+    "blind": {
+      "against_attention_different": 69,
+      "distinct_mappings": 11,
+      "operator": {
+        "distance": 44,
+        "soft_contact": 40
+      }
+    },
+    "pooled": {
+      "against_attention_different": 18,
+      "distinct_mappings": 15,
+      "operator": {
+        "distance": 71,
+        "soft_contact": 10,
+        "torsion": 3
+      }
+    }
+  },
+  "source_runs": 4,
+  "task_instances": 84,
+  "transfer_inference": "Development evidence on three protein groups; no independent replica claim or confirmatory test."
+}
