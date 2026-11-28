@@ -1,0 +1,1020 @@
+{
+  "before_new_reference": true,
+  "cli": 0.0,
+  "failures": [],
+  "probes": [
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 0,
+      "kernel": "one",
+      "kinds": [
+        "torsion"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 0,
+      "kernel": "one",
+      "kinds": [
+        "torsion"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 0,
+      "kernel": "one",
+      "kinds": [
+        "torsion",
+        "soft_contact",
+        "soft_contact"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 1876,
+      "kernel": "one",
+      "kinds": [
+        "distance",
+        "soft_contact"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1g2r_A",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 1,
+      "kernel": "one",
+      "kinds": [
+        "distance"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 105,
+      "kernel": "one",
+      "kinds": [
+        "distance",
+        "angle",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1by2_A",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 1853,
+      "kernel": "one",
+      "kinds": [
+        "gyration",
+        "soft_contact"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1fk5_A",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 2,
+      "kernel": "one",
+      "kinds": [
+        "gyration"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 31,
+      "kernel": "one",
+      "kinds": [
+        "gyration",
+        "soft_contact",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1b2s_E",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 642,
+      "kernel": "one",
+      "kinds": [
+        "torsion"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1krn_A",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 642,
+      "kernel": "one",
+      "kinds": [
+        "torsion"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1krn_A",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 645,
+      "kernel": "one",
+      "kinds": [
+        "torsion",
+        "soft_contact",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1krn_A",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 789,
+      "kernel": "one",
+      "kinds": [
+        "distance",
+        "soft_contact"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "2p9x_D",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 658,
+      "kernel": "one",
+      "kinds": [
+        "distance"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1krn_A",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 837,
+      "kernel": "one",
+      "kinds": [
+        "distance",
+        "soft_contact",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1o4k_A",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 682,
+      "kernel": "one",
+      "kinds": [
+        "gyration",
+        "soft_contact"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1krn_A",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 670,
+      "kernel": "one",
+      "kinds": [
+        "gyration"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1krn_A",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 673,
+      "kernel": "one",
+      "kinds": [
+        "gyration",
+        "angle",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1krn_A",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 2166,
+      "kernel": "one",
+      "kinds": [
+        "torsion"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 2166,
+      "kernel": "one",
+      "kinds": [
+        "torsion"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 2166,
+      "kernel": "one",
+      "kinds": [
+        "torsion",
+        "soft_contact",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 2394,
+      "kernel": "one",
+      "kinds": [
+        "distance",
+        "soft_contact"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "2p6v_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 2179,
+      "kernel": "one",
+      "kinds": [
+        "distance"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 2294,
+      "kernel": "one",
+      "kinds": [
+        "distance",
+        "angle",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1by2_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 2555,
+      "kernel": "one",
+      "kinds": [
+        "gyration",
+        "soft_contact"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1fk5_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 2184,
+      "kernel": "one",
+      "kinds": [
+        "gyration"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 2221,
+      "kernel": "one",
+      "kinds": [
+        "gyration",
+        "soft_contact",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1b2s_E",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 2886,
+      "kernel": "one",
+      "kinds": [
+        "torsion"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1ptq_A",
+      "track": "extra_unseen_region"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 2886,
+      "kernel": "one",
+      "kinds": [
+        "torsion"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1ptq_A",
+      "track": "extra_unseen_region"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 2900,
+      "kernel": "one",
+      "kinds": [
+        "torsion",
+        "angle",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1ptq_A",
+      "track": "extra_unseen_region"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 0,
+      "kernel": "multi",
+      "kinds": [
+        "torsion"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 0,
+      "kernel": "multi",
+      "kinds": [
+        "torsion"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 0,
+      "kernel": "multi",
+      "kinds": [
+        "torsion",
+        "soft_contact",
+        "soft_contact"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 1876,
+      "kernel": "multi",
+      "kinds": [
+        "distance",
+        "soft_contact"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1g2r_A",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 1,
+      "kernel": "multi",
+      "kinds": [
+        "distance"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 105,
+      "kernel": "multi",
+      "kinds": [
+        "distance",
+        "angle",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1by2_A",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 1853,
+      "kernel": "multi",
+      "kinds": [
+        "gyration",
+        "soft_contact"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1fk5_A",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 2,
+      "kernel": "multi",
+      "kinds": [
+        "gyration"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 31,
+      "kernel": "multi",
+      "kinds": [
+        "gyration",
+        "soft_contact",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1b2s_E",
+      "track": "validation_replica"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 642,
+      "kernel": "multi",
+      "kinds": [
+        "torsion"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1krn_A",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 642,
+      "kernel": "multi",
+      "kinds": [
+        "torsion"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1krn_A",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 645,
+      "kernel": "multi",
+      "kinds": [
+        "torsion",
+        "soft_contact",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1krn_A",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 789,
+      "kernel": "multi",
+      "kinds": [
+        "distance",
+        "soft_contact"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "2p9x_D",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 658,
+      "kernel": "multi",
+      "kinds": [
+        "distance"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1krn_A",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 837,
+      "kernel": "multi",
+      "kinds": [
+        "distance",
+        "soft_contact",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1o4k_A",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 682,
+      "kernel": "multi",
+      "kinds": [
+        "gyration",
+        "soft_contact"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1krn_A",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 670,
+      "kernel": "multi",
+      "kinds": [
+        "gyration"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1krn_A",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 673,
+      "kernel": "multi",
+      "kinds": [
+        "gyration",
+        "angle",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1krn_A",
+      "track": "validation_protein"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 2166,
+      "kernel": "multi",
+      "kinds": [
+        "torsion"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 2166,
+      "kernel": "multi",
+      "kinds": [
+        "torsion"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 2166,
+      "kernel": "multi",
+      "kinds": [
+        "torsion",
+        "soft_contact",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 2394,
+      "kernel": "multi",
+      "kinds": [
+        "distance",
+        "soft_contact"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "2p6v_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 2179,
+      "kernel": "multi",
+      "kinds": [
+        "distance"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T04",
+      "i": 2294,
+      "kernel": "multi",
+      "kinds": [
+        "distance",
+        "angle",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1by2_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 2555,
+      "kernel": "multi",
+      "kinds": [
+        "gyration",
+        "soft_contact"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1fk5_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 2184,
+      "kernel": "multi",
+      "kinds": [
+        "gyration"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1a62_A",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T11",
+      "i": 2221,
+      "kernel": "multi",
+      "kinds": [
+        "gyration",
+        "soft_contact",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1b2s_E",
+      "track": "validation_replica_3"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 2886,
+      "kernel": "multi",
+      "kinds": [
+        "torsion"
+      ],
+      "mode": "learned_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1ptq_A",
+      "track": "extra_unseen_region"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 2886,
+      "kernel": "multi",
+      "kinds": [
+        "torsion"
+      ],
+      "mode": "static_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1ptq_A",
+      "track": "extra_unseen_region"
+    },
+    {
+      "alias_unchanged": true,
+      "archived_full_path_hashes": 9,
+      "cli_max_path_error": 0.0,
+      "family": "T02",
+      "i": 2900,
+      "kernel": "multi",
+      "kinds": [
+        "torsion",
+        "angle",
+        "distance"
+      ],
+      "mode": "raw_policy",
+      "overlong_rejected": true,
+      "reencoding_coordinate_max_nm": 0.000400543212890625,
+      "system": "1ptq_A",
+      "track": "extra_unseen_region"
+    }
+  ],
+  "verified_ensembles": 540
+}
