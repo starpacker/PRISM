@@ -359,8 +359,7 @@ def summarize(rows, layouts, registry):
     return dict(scores=scores, paired=paired, selection=swaps)
 
 
-def replay_prefix(atlas_root, case, registration, window, models, var, rankers, protocol, expected, layout):
-    tick = time.perf_counter()
+def rebuild_prefix(atlas_root, case, registration, window, protocol, layout):
     pdb = atlas_root / case["pdb"]
     replica = data.inspect_atlas(pdb, case["replica"])
     if (coverage._digest(pdb) != case["pdb_sha256"] or coverage._tag(replica.path) != case["xtc_stat"]
@@ -382,6 +381,14 @@ def replay_prefix(atlas_root, case, registration, window, models, var, rankers, 
     rebuilt = prepare_case(case, reference, observed, local, protocol, dict(registration, risk=[window]))
     if json.loads(json.dumps(case_layout(rebuilt))) != json.loads(json.dumps(layout)):
         raise ValueError("candidate and target atom binding changed during independent replay")
+    return rebuilt, replica, observed, stride
+
+
+def replay_prefix(atlas_root, case, registration, window, models, var, rankers, protocol, expected, layout):
+    tick = time.perf_counter()
+    rebuilt, replica, observed, stride = rebuild_prefix(atlas_root, case, registration, window, protocol, layout)
+    width, horizon = protocol["retained_history_frames"][0], protocol["horizon_frames"]
+    origin = window["origin"]
     selection, = predict_choices(rebuilt, rankers, replay=True).values()
     target_queries = [q for q in rebuilt.projected.queries if q.task.id in window["tasks"].values()]
     forecasts, var_paths, evidence, timings = {}, {}, [], defaultdict(float)
