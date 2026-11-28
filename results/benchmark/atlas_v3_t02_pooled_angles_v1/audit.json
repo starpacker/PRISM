@@ -1,0 +1,28 @@
+{
+  "checked_score_clusters": 111,
+  "pooled_score_sha256": "1e08213d4b155b7972a15821990a4014b621de8fd76dfe0737feadf3e78aad5c",
+  "prior_mixed_scalar_windows": {
+    "BUNDLE": 3360,
+    "H5": 3360
+  },
+  "replays": [
+    {
+      "case_path_hash": "9e09ba3b3dfab9ad7265bb4c6828a862abc93360ea05aae9590ab1b5403e4d8c",
+      "cluster": "ATLAS:1a62_A",
+      "task_windows": 56,
+      "track": "validation_replica"
+    },
+    {
+      "case_path_hash": "e3be5b9b6eae3233f2a5b4ed62cdc278c8feb5a9431f6f8894aa934636f7f881",
+      "cluster": "ATLAS:1a62_A",
+      "task_windows": 56,
+      "track": "validation_replica_3"
+    },
+    {
+      "case_path_hash": "866146680555b6c9a66c529698d396f22efa58eee67b8a9d46f6a4040755ba28",
+      "cluster": "ATLAS:1bgf_A",
+      "task_windows": 56,
+      "track": "validation_protein"
+    }
+  ]
+}

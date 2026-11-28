@@ -1,0 +1,1175 @@
+{
+  "changed_hard_selections": {
+    "T01": {
+      "expanded": 217,
+      "matched": 225,
+      "sparse": 222
+    },
+    "T02": {
+      "expanded": 447,
+      "matched": 443,
+      "sparse": 458
+    },
+    "T03": {
+      "expanded": 141,
+      "matched": 135,
+      "sparse": 135
+    },
+    "T04": {
+      "expanded": 368,
+      "matched": 365,
+      "sparse": 369
+    },
+    "T11": {
+      "expanded": 23,
+      "matched": 22,
+      "sparse": 22
+    }
+  },
+  "decisions_sha256": "b9265b03b8ab64b1e8eba5fdc2c639bead88d2e53639ba99c7e298bc44e71a5c",
+  "families": {
+    "T01": {
+      "contrasts": {
+        "expanded-local_tuned_history": {
+          "ci": [
+            0.0009754795355813279,
+            0.009601671747393473
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 240,
+            "windows": 15840
+          },
+          "delta": 0.004567867076342331,
+          "effect_locked": false,
+          "scores": [
+            0.06388749541093369,
+            0.05931962833459137
+          ]
+        },
+        "expanded-matched": {
+          "ci": [
+            -0.0015359565473457963,
+            0.0002432883207715139
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 240,
+            "windows": 15840
+          },
+          "delta": -0.0005181094571754168,
+          "effect_locked": false,
+          "scores": [
+            0.06388749541093369,
+            0.0644056048681091
+          ]
+        },
+        "expanded-replace_region": {
+          "ci": [
+            -0.005342124932336313,
+            -0.0013009777803570043
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 240,
+            "windows": 15840
+          },
+          "delta": -0.0031530490249116684,
+          "effect_locked": false,
+          "scores": [
+            0.06388749541093369,
+            0.06704054443584535
+          ]
+        },
+        "expanded-sparse": {
+          "ci": [
+            -0.00036705483597035464,
+            0.0010581564553979654
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 240,
+            "windows": 15840
+          },
+          "delta": 0.00027842148778138554,
+          "effect_locked": false,
+          "scores": [
+            0.06388749541093369,
+            0.06360907392315229
+          ]
+        },
+        "expanded-tuned_H5": {
+          "ci": [
+            -0.0036789981651867507,
+            -3.897839451853941e-05
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 240,
+            "windows": 15840
+          },
+          "delta": -0.0017618940161451546,
+          "effect_locked": false,
+          "scores": [
+            0.06388749541093369,
+            0.06564938942707882
+          ]
+        },
+        "expanded-tuned_history": {
+          "ci": [
+            0.0004318390844954881,
+            0.011886677441116525
+          ],
+          "ci_level": 0.99,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 240,
+            "windows": 15840
+          },
+          "delta": 0.004673211881548874,
+          "effect_locked": false,
+          "scores": [
+            0.06388749541093369,
+            0.059214283529384834
+          ]
+        },
+        "fold_ranked-fold_blind_head": {
+          "ci": [
+            -0.0012731694025605337,
+            0.00020172135359082074
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 240,
+            "windows": 15840
+          },
+          "delta": -0.0005019450631515991,
+          "effect_locked": false,
+          "scores": [
+            0.06584328401533004,
+            0.06634522907848163
+          ]
+        },
+        "fold_ranked-topology_rule": {
+          "ci": [
+            -0.0008378668732991878,
+            0.0007690496252783902
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 240,
+            "windows": 15840
+          },
+          "delta": -7.633702315225618e-05,
+          "effect_locked": false,
+          "scores": [
+            0.06584328401533004,
+            0.06591962103848227
+          ]
+        },
+        "fold_ranked-tuned_H5": {
+          "ci": [
+            -0.0003911397964226907,
+            0.0009023892561956449
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 240,
+            "windows": 15840
+          },
+          "delta": 0.000193894588251171,
+          "effect_locked": false,
+          "scores": [
+            0.06584328401533004,
+            0.06564938942707882
+          ]
+        },
+        "fold_ranked-tuned_history": {
+          "ci": [
+            0.001495144197173559,
+            0.015405169994173983
+          ],
+          "ci_level": 0.99,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 240,
+            "windows": 15840
+          },
+          "delta": 0.0066290004859452,
+          "effect_locked": false,
+          "scores": [
+            0.06584328401533004,
+            0.059214283529384834
+          ]
+        },
+        "matched-sparse": {
+          "ci": [
+            -0.0003614948929435238,
+            0.0026211744511923586
+          ],
+          "ci_level": 0.99,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 240,
+            "windows": 15840
+          },
+          "delta": 0.0007965309449568023,
+          "effect_locked": false,
+          "scores": [
+            0.0644056048681091,
+            0.06360907392315229
+          ]
+        }
+      },
+      "status": {
+        "selected": 240
+      }
+    },
+    "T02": {
+      "contrasts": {
+        "expanded-local_tuned_history": {
+          "ci": [
+            0.0017774202721507503,
+            0.00699687615055807
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 480,
+            "windows": 31680
+          },
+          "delta": 0.0038217641183895903,
+          "effect_locked": false,
+          "scores": [
+            0.1513380828036043,
+            0.14751631868521467
+          ]
+        },
+        "expanded-matched": {
+          "ci": [
+            -0.0007533041646231301,
+            0.00022654875506948816
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 480,
+            "windows": 31680
+          },
+          "delta": -0.00013878469225204036,
+          "effect_locked": false,
+          "scores": [
+            0.1513380828036043,
+            0.15147686749585623
+          ]
+        },
+        "expanded-replace_region": {
+          "ci": [
+            -0.004490430544002591,
+            -0.001558617417673037
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 480,
+            "windows": 31680
+          },
+          "delta": -0.0029439177783239464,
+          "effect_locked": false,
+          "scores": [
+            0.1513380828036043,
+            0.15428200058192826
+          ]
+        },
+        "expanded-sparse": {
+          "ci": [
+            -0.0007480800722266291,
+            -5.793598668693076e-05
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 480,
+            "windows": 31680
+          },
+          "delta": -0.0003798804806868075,
+          "effect_locked": false,
+          "scores": [
+            0.1513380828036043,
+            0.15171796328429105
+          ]
+        },
+        "expanded-tuned_H5": {
+          "ci": [
+            -0.004224048753145997,
+            -0.00022901461179469928
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 480,
+            "windows": 31680
+          },
+          "delta": -0.0019511954697687595,
+          "effect_locked": false,
+          "scores": [
+            0.1513380828036043,
+            0.1532892782733731
+          ]
+        },
+        "expanded-tuned_history": {
+          "ci": [
+            0.00038541728819402755,
+            0.0038283534686162804
+          ],
+          "ci_level": 0.99,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 480,
+            "windows": 31680
+          },
+          "delta": 0.0019679724228712082,
+          "effect_locked": false,
+          "scores": [
+            0.1513380828036043,
+            0.1493701103807331
+          ]
+        },
+        "fold_ranked-fold_blind_head": {
+          "ci": [
+            -0.0003286004948473371,
+            0.0008423758064441519
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 480,
+            "windows": 31680
+          },
+          "delta": 0.00020958169312179097,
+          "effect_locked": false,
+          "scores": [
+            0.1538263595079971,
+            0.1536167778148753
+          ]
+        },
+        "fold_ranked-topology_rule": {
+          "ci": [
+            -0.000924363397197545,
+            0.0023636105048283496
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 480,
+            "windows": 31680
+          },
+          "delta": 0.0005052753925023032,
+          "effect_locked": false,
+          "scores": [
+            0.1538263595079971,
+            0.15332108411549486
+          ]
+        },
+        "fold_ranked-tuned_H5": {
+          "ci": [
+            -0.00040173988464422747,
+            0.0018126217442582704
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 480,
+            "windows": 31680
+          },
+          "delta": 0.0005370812346240976,
+          "effect_locked": false,
+          "scores": [
+            0.1538263595079971,
+            0.1532892782733731
+          ]
+        },
+        "fold_ranked-tuned_history": {
+          "ci": [
+            0.0017401177709908135,
+            0.008441326896899666
+          ],
+          "ci_level": 0.99,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 480,
+            "windows": 31680
+          },
+          "delta": 0.004456249127264065,
+          "effect_locked": false,
+          "scores": [
+            0.1538263595079971,
+            0.1493701103807331
+          ]
+        },
+        "matched-sparse": {
+          "ci": [
+            -0.0009252405096250851,
+            0.0007008223767381769
+          ],
+          "ci_level": 0.99,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 0,
+            "positive_windows": 0,
+            "queries": 480,
+            "windows": 31680
+          },
+          "delta": -0.00024109578843476716,
+          "effect_locked": false,
+          "scores": [
+            0.15147686749585623,
+            0.15171796328429105
+          ]
+        }
+      },
+      "status": {
+        "selected": 480
+      }
+    },
+    "T03": {
+      "contrasts": {
+        "expanded-local_tuned_history": {
+          "ci": [
+            -0.00202374172173174,
+            0.007910450617496477
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 106,
+            "positive_windows": 388,
+            "queries": 240,
+            "windows": 15136
+          },
+          "delta": 0.0029428978481120115,
+          "effect_locked": false,
+          "scores": [
+            0.13653086011465826,
+            0.13358796226654632
+          ]
+        },
+        "expanded-matched": {
+          "ci": [
+            -0.0007290741249812944,
+            0.0015928229892628037
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 106,
+            "positive_windows": 388,
+            "queries": 240,
+            "windows": 15136
+          },
+          "delta": 0.0003075471613253587,
+          "effect_locked": false,
+          "scores": [
+            0.13653086011465826,
+            0.13622331295333287
+          ]
+        },
+        "expanded-replace_region": {
+          "ci": [
+            -0.00897586240904624,
+            0.0009387029084068103
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 106,
+            "positive_windows": 388,
+            "queries": 240,
+            "windows": 15136
+          },
+          "delta": -0.003997883192133406,
+          "effect_locked": false,
+          "scores": [
+            0.13653086011465826,
+            0.14052874330679163
+          ]
+        },
+        "expanded-sparse": {
+          "ci": [
+            -0.0036978673674033322,
+            8.089081832441177e-05
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 106,
+            "positive_windows": 388,
+            "queries": 240,
+            "windows": 15136
+          },
+          "delta": -0.0015857661200901273,
+          "effect_locked": false,
+          "scores": [
+            0.13653086011465826,
+            0.13811662623474835
+          ]
+        },
+        "expanded-tuned_H5": {
+          "ci": [
+            -0.003179401202590747,
+            0.006283872481331609
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 106,
+            "positive_windows": 388,
+            "queries": 240,
+            "windows": 15136
+          },
+          "delta": 0.0015273622712636294,
+          "effect_locked": false,
+          "scores": [
+            0.13653086011465826,
+            0.13500349784339463
+          ]
+        },
+        "expanded-tuned_history": {
+          "ci": [
+            -0.0013849953362340692,
+            0.010442684585434911
+          ],
+          "ci_level": 0.99,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 106,
+            "positive_windows": 388,
+            "queries": 240,
+            "windows": 15136
+          },
+          "delta": 0.004397777323164303,
+          "effect_locked": false,
+          "scores": [
+            0.13653086011465826,
+            0.132133082791494
+          ]
+        },
+        "fold_ranked-fold_blind_head": {
+          "ci": [
+            -0.0012695660461588506,
+            0.0013486563428183752
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 106,
+            "positive_windows": 388,
+            "queries": 240,
+            "windows": 15136
+          },
+          "delta": 5.752246044682964e-06,
+          "effect_locked": false,
+          "scores": [
+            0.1368497316954327,
+            0.136843979449388
+          ]
+        },
+        "fold_ranked-topology_rule": {
+          "ci": [
+            -0.0004305544530335352,
+            0.004269387868599894
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 106,
+            "positive_windows": 388,
+            "queries": 240,
+            "windows": 15136
+          },
+          "delta": 0.0017402910325367213,
+          "effect_locked": false,
+          "scores": [
+            0.1368497316954327,
+            0.13510944066289599
+          ]
+        },
+        "fold_ranked-tuned_H5": {
+          "ci": [
+            -9.693372810878479e-05,
+            0.003901763431047642
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 106,
+            "positive_windows": 388,
+            "queries": 240,
+            "windows": 15136
+          },
+          "delta": 0.0018462338520380712,
+          "effect_locked": false,
+          "scores": [
+            0.1368497316954327,
+            0.13500349784339463
+          ]
+        },
+        "fold_ranked-tuned_history": {
+          "ci": [
+            0.00132883825393254,
+            0.008718304472897556
+          ],
+          "ci_level": 0.99,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 106,
+            "positive_windows": 388,
+            "queries": 240,
+            "windows": 15136
+          },
+          "delta": 0.004716648903938745,
+          "effect_locked": false,
+          "scores": [
+            0.1368497316954327,
+            0.132133082791494
+          ]
+        },
+        "matched-sparse": {
+          "ci": [
+            -0.005067184670870889,
+            0.0005931192423301528
+          ],
+          "ci_level": 0.99,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 106,
+            "positive_windows": 388,
+            "queries": 240,
+            "windows": 15136
+          },
+          "delta": -0.0018933132814154857,
+          "effect_locked": false,
+          "scores": [
+            0.13622331295333287,
+            0.13811662623474835
+          ]
+        }
+      },
+      "status": {
+        "selected": 240
+      }
+    },
+    "T04": {
+      "contrasts": {
+        "expanded-local_tuned_history": {
+          "ci": [
+            -0.0142348387249513,
+            0.005323417015260135
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 117,
+            "positive_windows": 1021,
+            "queries": 465,
+            "windows": 21830
+          },
+          "delta": -0.003988600058942776,
+          "effect_locked": false,
+          "scores": [
+            0.19988746738072552,
+            0.2038760674396684
+          ]
+        },
+        "expanded-matched": {
+          "ci": [
+            -0.0009275799041195813,
+            0.006797753599224567
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 117,
+            "positive_windows": 1021,
+            "queries": 465,
+            "windows": 21830
+          },
+          "delta": 0.0028274364868664356,
+          "effect_locked": false,
+          "scores": [
+            0.19988746738072552,
+            0.197060030893859
+          ]
+        },
+        "expanded-replace_region": {
+          "ci": [
+            -0.02417504515206936,
+            -0.002999157815087606
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 117,
+            "positive_windows": 1021,
+            "queries": 465,
+            "windows": 21830
+          },
+          "delta": -0.013287591029312347,
+          "effect_locked": false,
+          "scores": [
+            0.19988746738072552,
+            0.21317505841003784
+          ]
+        },
+        "expanded-sparse": {
+          "ci": [
+            -0.003637562513291729,
+            0.00019951446260225712
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 117,
+            "positive_windows": 1021,
+            "queries": 465,
+            "windows": 21830
+          },
+          "delta": -0.001715255792770546,
+          "effect_locked": false,
+          "scores": [
+            0.19988746738072552,
+            0.201602723173496
+          ]
+        },
+        "expanded-tuned_H5": {
+          "ci": [
+            -0.01691446453402086,
+            0.004549648665081041
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 117,
+            "positive_windows": 1021,
+            "queries": 465,
+            "windows": 21830
+          },
+          "delta": -0.0056261241702603385,
+          "effect_locked": false,
+          "scores": [
+            0.19988746738072552,
+            0.20551359155098584
+          ]
+        },
+        "expanded-tuned_history": {
+          "ci": [
+            -0.019551239574111416,
+            0.0071763422282179416
+          ],
+          "ci_level": 0.99,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 117,
+            "positive_windows": 1021,
+            "queries": 465,
+            "windows": 21830
+          },
+          "delta": -0.005354850592308757,
+          "effect_locked": false,
+          "scores": [
+            0.19988746738072552,
+            0.2052423179730344
+          ]
+        },
+        "fold_ranked-fold_blind_head": {
+          "ci": [
+            -0.0043609167298056545,
+            0.00028038032955885123
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 117,
+            "positive_windows": 1021,
+            "queries": 465,
+            "windows": 21830
+          },
+          "delta": -0.0019375811106708532,
+          "effect_locked": false,
+          "scores": [
+            0.20782562688595516,
+            0.20976320799662604
+          ]
+        },
+        "fold_ranked-topology_rule": {
+          "ci": [
+            -0.003038339211763609,
+            0.003152133970676472
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 117,
+            "positive_windows": 1021,
+            "queries": 465,
+            "windows": 21830
+          },
+          "delta": 0.00021934935941064123,
+          "effect_locked": false,
+          "scores": [
+            0.20782562688595516,
+            0.2076062775265445
+          ]
+        },
+        "fold_ranked-tuned_H5": {
+          "ci": [
+            0.0001758623291218891,
+            0.004530171992287346
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 117,
+            "positive_windows": 1021,
+            "queries": 465,
+            "windows": 21830
+          },
+          "delta": 0.0023120353349692395,
+          "effect_locked": false,
+          "scores": [
+            0.20782562688595516,
+            0.20551359155098584
+          ]
+        },
+        "fold_ranked-tuned_history": {
+          "ci": [
+            0.00039055940429423206,
+            0.0049862921597529294
+          ],
+          "ci_level": 0.99,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 117,
+            "positive_windows": 1021,
+            "queries": 465,
+            "windows": 21830
+          },
+          "delta": 0.0025833089129208204,
+          "effect_locked": false,
+          "scores": [
+            0.20782562688595516,
+            0.2052423179730344
+          ]
+        },
+        "matched-sparse": {
+          "ci": [
+            -0.010267613100325139,
+            0.000700596888871337
+          ],
+          "ci_level": 0.99,
+          "coverage": {
+            "clusters": 120,
+            "positive_clusters": 117,
+            "positive_windows": 1021,
+            "queries": 465,
+            "windows": 21830
+          },
+          "delta": -0.004542692279636983,
+          "effect_locked": false,
+          "scores": [
+            0.197060030893859,
+            0.201602723173496
+          ]
+        }
+      },
+      "status": {
+        "insufficient_fit_or_selection_origins": 455,
+        "insufficient_held_origins": 40,
+        "selected": 465
+      }
+    },
+    "T11": {
+      "contrasts": {
+        "expanded-local_tuned_history": {
+          "ci": [
+            -0.007816325302131548,
+            0.007574140008472061
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 78,
+            "positive_clusters": 16,
+            "positive_windows": 41,
+            "queries": 78,
+            "windows": 4745
+          },
+          "delta": 0.00023285933393772489,
+          "effect_locked": false,
+          "scores": [
+            0.05015320642965488,
+            0.04992034709571716
+          ]
+        },
+        "expanded-matched": {
+          "ci": [
+            -0.003067958570090239,
+            0.0017642458550029632
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 78,
+            "positive_clusters": 16,
+            "positive_windows": 41,
+            "queries": 78,
+            "windows": 4745
+          },
+          "delta": -0.0005209144776831926,
+          "effect_locked": false,
+          "scores": [
+            0.05015320642965488,
+            0.050674120907338076
+          ]
+        },
+        "expanded-replace_region": {
+          "ci": [
+            -0.013643017979948761,
+            0.0018707409470993584
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 77,
+            "positive_clusters": 15,
+            "positive_windows": 39,
+            "queries": 77,
+            "windows": 4730
+          },
+          "delta": -0.005552878725997969,
+          "effect_locked": false,
+          "scores": [
+            0.04797036957747506,
+            0.053523248303473034
+          ]
+        },
+        "expanded-sparse": {
+          "ci": [
+            -0.0016501597739722975,
+            0.0022355846951202987
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 78,
+            "positive_clusters": 16,
+            "positive_windows": 41,
+            "queries": 78,
+            "windows": 4745
+          },
+          "delta": 0.00023051736734451217,
+          "effect_locked": false,
+          "scores": [
+            0.05015320642965488,
+            0.04992268906231038
+          ]
+        },
+        "expanded-tuned_H5": {
+          "ci": [
+            -0.008177354366788904,
+            0.007479205193088751
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 78,
+            "positive_clusters": 16,
+            "positive_windows": 41,
+            "queries": 78,
+            "windows": 4745
+          },
+          "delta": -2.0328888670134976e-05,
+          "effect_locked": false,
+          "scores": [
+            0.05015320642965488,
+            0.05017353531832501
+          ]
+        },
+        "expanded-tuned_history": {
+          "ci": [
+            -0.01125700142536987,
+            0.010181992633865404
+          ],
+          "ci_level": 0.99,
+          "coverage": {
+            "clusters": 78,
+            "positive_clusters": 16,
+            "positive_windows": 41,
+            "queries": 78,
+            "windows": 4745
+          },
+          "delta": 0.00013627452926367594,
+          "effect_locked": false,
+          "scores": [
+            0.05015320642965488,
+            0.05001693190039121
+          ]
+        },
+        "fold_ranked-fold_blind_head": {
+          "ci": [
+            -0.0047939857394244815,
+            0.0013124841635709767
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 78,
+            "positive_clusters": 16,
+            "positive_windows": 41,
+            "queries": 78,
+            "windows": 4745
+          },
+          "delta": -0.00123836411433333,
+          "effect_locked": false,
+          "scores": [
+            0.05191736651277479,
+            0.0531557306271081
+          ]
+        },
+        "fold_ranked-topology_rule": {
+          "ci": [
+            -0.00324916688529152,
+            0.005061163649475019
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 78,
+            "positive_clusters": 16,
+            "positive_windows": 41,
+            "queries": 78,
+            "windows": 4745
+          },
+          "delta": 0.0007349123933206806,
+          "effect_locked": false,
+          "scores": [
+            0.05191736651277479,
+            0.05118245411945409
+          ]
+        },
+        "fold_ranked-tuned_H5": {
+          "ci": [
+            -0.0021964042684846294,
+            0.006176118192203062
+          ],
+          "ci_level": 0.95,
+          "coverage": {
+            "clusters": 78,
+            "positive_clusters": 16,
+            "positive_windows": 41,
+            "queries": 78,
+            "windows": 4745
+          },
+          "delta": 0.0017438311944497588,
+          "effect_locked": false,
+          "scores": [
+            0.05191736651277479,
+            0.05017353531832501
+          ]
+        },
+        "fold_ranked-tuned_history": {
+          "ci": [
+            -0.003310990747408436,
+            0.008024720385053223
+          ],
+          "ci_level": 0.99,
+          "coverage": {
+            "clusters": 78,
+            "positive_clusters": 16,
+            "positive_windows": 41,
+            "queries": 78,
+            "windows": 4745
+          },
+          "delta": 0.0019004346123835704,
+          "effect_locked": false,
+          "scores": [
+            0.05191736651277479,
+            0.05001693190039121
+          ]
+        },
+        "matched-sparse": {
+          "ci": [
+            -0.003128049986364614,
+            0.005105309597391396
+          ],
+          "ci_level": 0.99,
+          "coverage": {
+            "clusters": 78,
+            "positive_clusters": 16,
+            "positive_windows": 41,
+            "queries": 78,
+            "windows": 4745
+          },
+          "delta": 0.000751431845027705,
+          "effect_locked": false,
+          "scores": [
+            0.050674120907338076,
+            0.04992268906231038
+          ]
+        }
+      },
+      "status": {
+        "insufficient_fit_or_selection_origins": 39,
+        "insufficient_held_origins": 3,
+        "selected": 78
+      }
+    }
+  },
+  "scores_sha256": "ed18e518d635d90af61b37b67470a4c9d8c07cbc908a8818a0e370aa9a9d9261",
+  "wall_seconds": 28.857424279674888,
+  "worker_seconds": 353.44895101711154,
+  "workers": 16
+}

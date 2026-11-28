@@ -1,0 +1,148 @@
+{
+  "B_pair_attempts": {
+    "T01": {
+      "expanded": 6720,
+      "matched": 6720,
+      "sparse": 6720
+    },
+    "T02": {
+      "expanded": 13440,
+      "matched": 13440,
+      "sparse": 13440
+    },
+    "T03": {
+      "expanded": 6720,
+      "matched": 6720,
+      "sparse": 6720
+    },
+    "T04": {
+      "expanded": 14140,
+      "matched": 14140,
+      "sparse": 14140
+    },
+    "T11": {
+      "expanded": 2268,
+      "matched": 2268,
+      "sparse": 2268
+    }
+  },
+  "counts": {
+    "eligible_query_menus": 1546,
+    "scored_queries": 1503,
+    "scored_task_windows": 89231
+  },
+  "exact_native_replays": [
+    {
+      "cluster": "ATLAS:1a62_A",
+      "task_windows": 668
+    },
+    {
+      "cluster": "ATLAS:5b1n_A",
+      "task_windows": 672
+    },
+    {
+      "cluster": "ATLAS:1jif_A",
+      "task_windows": 825
+    }
+  ],
+  "matched_capacity_selection": {
+    "T01": {
+      "expanded_changed": 217,
+      "expanded_contains_new": 98,
+      "expanded_pair": 235,
+      "matched_changed": 225,
+      "matched_contains_new": 96,
+      "matched_pair": 235,
+      "sparse_changed": 222,
+      "sparse_contains_new": 0,
+      "sparse_pair": 231
+    },
+    "T02": {
+      "expanded_changed": 447,
+      "expanded_contains_new": 123,
+      "expanded_pair": 473,
+      "matched_changed": 443,
+      "matched_contains_new": 139,
+      "matched_pair": 469,
+      "sparse_changed": 458,
+      "sparse_contains_new": 0,
+      "sparse_pair": 468
+    },
+    "T03": {
+      "expanded_changed": 141,
+      "expanded_contains_new": 28,
+      "expanded_pair": 156,
+      "matched_changed": 135,
+      "matched_contains_new": 32,
+      "matched_pair": 155,
+      "sparse_changed": 135,
+      "sparse_contains_new": 0,
+      "sparse_pair": 156
+    },
+    "T04": {
+      "expanded_changed": 368,
+      "expanded_contains_new": 70,
+      "expanded_pair": 413,
+      "matched_changed": 365,
+      "matched_contains_new": 84,
+      "matched_pair": 413,
+      "sparse_changed": 369,
+      "sparse_contains_new": 0,
+      "sparse_pair": 413
+    },
+    "T11": {
+      "expanded_changed": 23,
+      "expanded_contains_new": 12,
+      "expanded_pair": 27,
+      "matched_changed": 22,
+      "matched_contains_new": 13,
+      "matched_pair": 25,
+      "sparse_changed": 22,
+      "sparse_contains_new": 0,
+      "sparse_pair": 25
+    }
+  },
+  "max_tuned_h5_roundoff": 2.220446049250313e-16,
+  "source_counts": {
+    "T01": {
+      "expanded": 47248,
+      "matched": 38778,
+      "query_backbone": 2591,
+      "query_nonlocal": 3953,
+      "query_template": 1926,
+      "sparse": 38778
+    },
+    "T02": {
+      "expanded": 87788,
+      "matched": 77483,
+      "query_backbone": 2233,
+      "query_nonlocal": 3971,
+      "query_template": 4101,
+      "sparse": 77483
+    },
+    "T03": {
+      "expanded": 43506,
+      "matched": 38538,
+      "query_backbone": 1493,
+      "query_nonlocal": 2035,
+      "query_template": 1440,
+      "sparse": 38538
+    },
+    "T04": {
+      "expanded": 98954,
+      "matched": 81160,
+      "query_backbone": 5851,
+      "query_nonlocal": 7811,
+      "query_template": 4132,
+      "sparse": 81160
+    },
+    "T11": {
+      "expanded": 17712,
+      "matched": 13258,
+      "query_backbone": 2016,
+      "query_nonlocal": 2033,
+      "query_template": 405,
+      "sparse": 13258
+    }
+  }
+}
