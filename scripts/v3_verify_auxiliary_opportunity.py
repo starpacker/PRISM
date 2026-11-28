@@ -1,7 +1,10 @@
 """Verify sealed R1 bindings and replay native measurements in JSON form."""
 
+from argparse import ArgumentParser
 from collections import Counter, defaultdict
 import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import numpy as np
 
@@ -10,6 +13,14 @@ from scripts import v3_audit_auxiliary_opportunity as x
 
 def json_value(value):
     return json.loads(json.dumps(value, allow_nan=False))
+
+
+def compare_or_write(path, result):
+    if path.exists():
+        if x.native.read(path) != json_value(result):
+            raise ValueError(f"verification result differs from {path}")
+    else:
+        x.native.coverage._write(path, result)
 
 
 def verify():
@@ -68,9 +79,9 @@ def verify():
                 checks["scored_window_arm_pairs"] += len(h["held"]) * len(h["scores"])
                 distinct_origins[family][selected["cluster"]].update(h["held"])
                 if "BUNDLE" in h["scores"]:
-                    length = row["pair_risk"][int(np.argmin(row["pair_risk"]))] - row["base_risk"][2]
+                    validation_delta = row["pair_risk"][int(np.argmin(row["pair_risk"]))] - row["base_risk"][2]
                     delta = np.mean(h["scores"]["BUNDLE"]) - np.mean(h["scores"]["H5"])
-                    outcomes[family].append((selected["cluster"], (length, delta)))
+                    outcomes[family].append((selected["cluster"], (validation_delta, delta)))
     if chosen["finite_by_fold"] != x.rules_by_fold(chosen["records"], cfg["folds"]):
         raise ValueError("cross-fitted ROIs did not replay")
 
@@ -98,10 +109,75 @@ def verify():
         transfer[family] = dict(selection_delta=float(middle.mean()), held_delta=float(late.mean()),
                                 cluster_median_delta=float(np.median(late)), clusters_positive=int(np.sum(late < 0)),
                                 leave_one_cluster_delta_span=[float(leave_one.min()), float(leave_one.max())])
-    x.native.coverage._write(x.AUDIT, dict(checks=checks, raw_native_replay=replay, candidate_evaluations=candidates,
+    compare_or_write(x.AUDIT, dict(checks=checks, raw_native_replay=replay, candidate_evaluations=candidates,
         distinct_cluster_origins={family: sum(map(len, indices.values())) for family, indices in distinct_origins.items()},
         bundle_relative_h5_selection_and_held=transfer))
 
 
+def verify_rollout():
+    from scripts import v3_replay_t02_bundle as replay
+
+    cfg, cases = replay.registered()
+    seal = x.native.read(replay.SEAL)
+    raw_scores = x.native.read_gzip(replay.SCORES)
+    summary = x.native.read(replay.SUMMARY)
+    if (raw_scores["seal_sha256"] != x.native.file_hash(replay.SEAL)
+            or summary["score_sha256"] != x.native.file_hash(replay.SCORES)):
+        raise ValueError("rollout records do not match their seal")
+    chosen = replay.choices()
+    fits = {row["cluster"]: row["weights"] for row in x.native.read_gzip(replay.FIT)["records"]}
+    shared = [replay.load_model(p) for p in replay.WEIGHTS]
+    native = x.native.read_gzip(replay.ARCHIVE)
+    reference = {(record["identity"]["system"], record["identity"]["replica"]):
+                 {q["query"]: q["trace_rad"] for q in record["queries"]} for record in native["traces"]}
+    cohort = {(c["cluster"], c["track"]): c for track in replay.TRACKS for c in cases[track]}
+    measurements = {(r["cluster"], r["track"]): r for r in raw_scores["records"]}
+    if set(cohort) != set(measurements):
+        raise ValueError("registered R2/R3 cases do not match scores")
+    checked, physical_replays, metric_errors = 0, [], []
+    for record in seal["records"]:
+        file = Path(record["path_file"])
+        if x.native.file_hash(file) != record["file_sha256"]:
+            raise ValueError("a sealed target path file changed")
+        checked += 1
+    with TemporaryDirectory(prefix="prism-t02-rollout-replay-") as scratch:
+        for track in replay.TRACKS:
+            frozen = next(r for r in seal["records"] if r["track"] == track)
+            key = frozen["cluster"], track
+            original_paths = Path(frozen["path_file"])
+            raw_root, replay.RAW = replay.RAW, Path(scratch)
+            try:
+                regenerated = replay.forecast_case((cohort[key], cfg, chosen[key[0]], fits[key[0]], shared))
+            finally:
+                replay.RAW = raw_root
+            if (json_value(regenerated["layouts"]) != frozen["layouts"] or regenerated["origins"] != frozen["origins"]):
+                raise ValueError("raw prefixes did not reproduce full physical path hashes")
+            with np.load(original_paths, allow_pickle=False) as saved, np.load(regenerated["path_file"], allow_pickle=False) as fresh:
+                if set(saved.files) != set(fresh.files):
+                    raise ValueError("mismatched forecast arm keys")
+                for field in saved.files:
+                    np.testing.assert_array_equal(saved[field], fresh[field])
+                    task, arm, method = field.split("/")
+                    row = next(r for r in measurements[key]["scores"] if r["task"] == task and r["arm"] == arm)
+                    horizon = cfg["forecast_frames"]
+                    origin = frozen["origins"][0]
+                    truth = reference[frozen["system"], frozen["replica"]][task][origin+1:origin+1+horizon]
+                    for seed in range(len(cfg["seeds"])):
+                        error = abs(row[method][seed][0] - x.native.coverage.circular_energy(saved[field][seed, 0], truth))
+                        metric_errors.append(error)
+                        if error > 1e-12:
+                            raise ValueError("score differs from published native circular energy")
+            physical_replays.append(dict(track=track, cluster=key[0], origins=len(frozen["origins"]),
+                                         task_windows=4*len(frozen["origins"]), arms=len(frozen["layouts"])))
+    compare_or_write(replay.DEST / "audit.json", dict(sha_checked_raw_path_files=checked,
+        physical_replays=physical_replays, native_scores_checked=len(metric_errors),
+        max_native_score_difference=max(metric_errors)))
+
+
 if __name__ == "__main__":
-    verify()
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--rollout", action="store_true", help="verify the independent T02 replica crossover")
+    if parser.parse_args().rollout:
+        verify_rollout()
+    else:
+        verify()

@@ -10,6 +10,8 @@
 
 **v3.0 分层条件选择与跨来源。** 120 个 R1 簇上分开训练同算子区域头和折外算子头，在 7,904 个已登记 T03/T04 开发窗同时核分表示与自由路径。未见蛋白的角度比例降至 T03 的 28.4% 与 T04 的 36.4%。原共享核下，两任务未取得相对同预算强对照的实质收益。固定分层 T03 布局接入双变量相态核后，未见 Brier 从 0.26672 降至 0.14418，等存储四帧目标为 0.14412。关闭消息、固定类型及同算子换区的分数差区间均跨零。ATLAS 冻结模型已在 FastFolding 的 84 个 T01 任务完成零重拟合自由路径，CRPS 为 0.43374 nm，等存储直接距离为 0.41133 nm，持久性为 0.15319 nm。[分层选择与交叉推进](reports/ATLAS_V3_FACTORIZED_AUXILIARY_V1.md) · [双变量相态核](reports/ATLAS_V3_T03_COUPLED_PHASE_V1.md) · [跨来源核分](results/v3/fastfolding_v3_alignment_transfer_v1/README.md)
 
+**v3.0 辅助变量与历史的同预算核分。** 五类任务在 120 个 R1 簇的 89,231 个隔离时间任务窗上完成表示审计。T02 的双变量 BUNDLE 优于同算子换区及等存储五帧目标，仍弱于更短的三帧目标。五类均未通过登记的实质效应门槛。将 T02 封存布局带到 3,360 个独立 R2/R3 自由 rollout 窗，异长历史 VAR 的 BUNDLE–H5 两轨区间均跨零，共享核在两轨偏好 H5。本轮覆盖已见蛋白的独立副本，最终确认轨保持封存。[同预算表示与真实自由 rollout](reports/ATLAS_V3_AUXILIARY_OPPORTUNITY_V2.md)
+
 **当前版本的端到端证据。** 单构象 PDB、截断的许可历史和任务 DSL 能直接生成具名物理变量、逐变量记忆及自由路径。ATLAS 的 962 个共同开发起点与两个额外目标区域已完成两类推进器和多种选取策略的同窗比较。40 个未见开发簇上，接触 Brier 从同预算固定 VAR 的 0.25290 降至多步动力学加开放投影的 0.23540；固定同一多步核、只用目标历史为 0.23268。T11 使用投影器的分数比同核纯目标高 0.00105，独立 R3 的多步首达有退化。目前可支持多步训练在接触任务上的改善，任务条件分配的泛化优势仍待确认。[开放 Projector 的真实训练](reports/ATLAS_OPEN_PROGRESSIVE_PROJECTOR_V2.md) · [三种子多步训练](reports/ATLAS_RELATIONAL_MULTISTEP_V2.md) · [完整同窗比较](reports/DEPLOYED_PRISM_ATLAS_V2.md) · [新 PDB 部署](reports/NEW_PDB_FORECAST_CLI_V1.md)
 
 **开发评测与记忆分配。** 三个来源的八条评分协议已整理为可校验的[开发索引](results/benchmark/development_tasks_release_v1/index.json)。在固定空间变量和实际存储的比较中，按前缀学习分配历史仍未在三个未见蛋白任务上取得稳定收益。扭角实际每帧存一个浮点数，原正余弦评测合同按两个标量计量，两种成本均逐窗保存。[固定变量下的记忆分配](reports/ATLAS_CONDITIONAL_HISTORY_V1.md)

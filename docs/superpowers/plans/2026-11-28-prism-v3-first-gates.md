@@ -20,5 +20,8 @@
 - [x] Integrate the circular transition into a bidirectional mixed-layout generator and evaluate a fixed-layout two-message ablation on native T03 development.
 - [x] Cross the factorized T03 layouts with the frozen bidirectional kernel. Replay both direct history baselines and evaluate operator, same-operator region and same-layout message interventions.
 - [x] Audit zero-refit native FastFolding transfer under its original clock and score. Record the accuracy shortfall.
+- [x] Lock chronological R1 fit, selection and held-score blocks for the existing T01/T02/T03/T04/T11 families. Compare ADD, BUNDLE, same-operator replacement and multiple direct-target histories. Archive the T03 diagnostic budget amendment and verify exact parity for all other tasks.
+- [x] Cross the R1-frozen T02 layouts with a common relational kernel and per-layout mixed-history VAR on the original independent R2 and R3 rollout windows. Seal generated paths before independent scoring and preserve the negative equal-storage findings.
+- [ ] Measure the incremental coverage of query-local and nonlocal physical programs over the existing sparse bank using a new R1-only registration. Validate conditional OOF utility against the strongest target history at matched retained bytes before using it as Proposer supervision.
 - [ ] Train conditional and compound layouts with separate future-risk and closure targets. Demonstrate a reproducible gain over same-budget extended target history, pooled fusion, swapped support and training-only finite search in independent rollout.
 - [ ] Preserve confirmation cohorts for the eventual independent cross-mechanism and cross-source claims. The first gates do not establish strong generalization or an end-to-end GO.

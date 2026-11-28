@@ -1,0 +1,215 @@
+{
+  "forecast_wall_s": 22.493846676312387,
+  "forecast_worker_s": 326.29476332012564,
+  "score_sha256": "84230b238cec718ddbc2b194f388d99d542e3ba8fbcb9b30b203f7234025fb2c",
+  "score_wall_s": 15.8870171289891,
+  "seal_sha256": "2fdf9216f530d6ba280931d26c469d074e19191352ca651d6b9fcb1408624ba5",
+  "stored_forecast_bytes": 679210017,
+  "tracks": {
+    "validation_replica": {
+      "clusters": 30,
+      "contrasts": {
+        "mixed_var/BUNDLE-FINITE": {
+          "ci95": [
+            -0.001515235636761701,
+            0.0006735766749386918
+          ],
+          "clears_effect": false,
+          "delta": -0.0002775831283155334
+        },
+        "mixed_var/BUNDLE-H21": {
+          "ci95": [
+            -0.0004162647184276256,
+            0.007972810839485405
+          ],
+          "clears_effect": false,
+          "delta": 0.0033783353052905304
+        },
+        "mixed_var/BUNDLE-H3": {
+          "ci95": [
+            -0.0016908219823727282,
+            7.133225918200081e-05
+          ],
+          "clears_effect": false,
+          "delta": -0.000636355272772494
+        },
+        "mixed_var/BUNDLE-H5": {
+          "ci95": [
+            -0.003203638094477041,
+            0.001277079480305806
+          ],
+          "clears_effect": false,
+          "delta": -0.0004858980479648778
+        },
+        "mixed_var/BUNDLE-REPLACE": {
+          "ci95": [
+            -0.0019990623563475433,
+            -5.177332880475317e-05
+          ],
+          "clears_effect": false,
+          "delta": -0.0008495861044169287
+        },
+        "shared/BUNDLE-FINITE": {
+          "ci95": [
+            0.004348618930974004,
+            0.006067638253522278
+          ],
+          "clears_effect": false,
+          "delta": 0.005121161842064976
+        },
+        "shared/BUNDLE-H21": {
+          "ci95": [
+            0.03042199129530021,
+            0.037276875970775454
+          ],
+          "clears_effect": false,
+          "delta": 0.03356257516975667
+        },
+        "shared/BUNDLE-H3": {
+          "ci95": [
+            0.001049425033285904,
+            0.0017732270321768671
+          ],
+          "clears_effect": false,
+          "delta": 0.0013935912543976386
+        },
+        "shared/BUNDLE-H5": {
+          "ci95": [
+            0.008567782346725403,
+            0.011343938334679098
+          ],
+          "clears_effect": false,
+          "delta": 0.009769036973480394
+        },
+        "shared/BUNDLE-REPLACE": {
+          "ci95": [
+            2.2662798684309414e-05,
+            0.0010854123496480245
+          ],
+          "clears_effect": false,
+          "delta": 0.0005423061378941793
+        }
+      },
+      "scores": {
+        "mixed_var/BUNDLE": 0.16778349290393932,
+        "mixed_var/FINITE": 0.16806107603225487,
+        "mixed_var/H21": 0.1644051575986488,
+        "mixed_var/H3": 0.16841984817671182,
+        "mixed_var/H5": 0.16826939095190419,
+        "mixed_var/REPLACE": 0.16863307900835622,
+        "persistence/archived": 0.23963385886347718,
+        "shared/BUNDLE": 0.2264605195421994,
+        "shared/FINITE": 0.22133935770013438,
+        "shared/H21": 0.1928979443724427,
+        "shared/H3": 0.22506692828780175,
+        "shared/H5": 0.21669148256871892,
+        "shared/REPLACE": 0.22591821340430515,
+        "target_history_var/archived": 0.14780083370776603
+      },
+      "task_windows": 1680
+    },
+    "validation_replica_3": {
+      "clusters": 30,
+      "contrasts": {
+        "mixed_var/BUNDLE-FINITE": {
+          "ci95": [
+            -0.0012557019232012135,
+            0.0003231740117942996
+          ],
+          "clears_effect": false,
+          "delta": -0.00041874415020590124
+        },
+        "mixed_var/BUNDLE-H21": {
+          "ci95": [
+            -0.004077833418051955,
+            0.011066947435718328
+          ],
+          "clears_effect": false,
+          "delta": 0.0034466485628170556
+        },
+        "mixed_var/BUNDLE-H3": {
+          "ci95": [
+            -0.0015636580943134408,
+            3.502546393713762e-05
+          ],
+          "clears_effect": false,
+          "delta": -0.000691125766500521
+        },
+        "mixed_var/BUNDLE-H5": {
+          "ci95": [
+            -0.0022056549597585374,
+            0.001076128199758825
+          ],
+          "clears_effect": false,
+          "delta": -0.00026519677420818615
+        },
+        "mixed_var/BUNDLE-REPLACE": {
+          "ci95": [
+            -0.0017589451472108887,
+            0.0008207965444200484
+          ],
+          "clears_effect": false,
+          "delta": -0.0005070581221946505
+        },
+        "shared/BUNDLE-FINITE": {
+          "ci95": [
+            0.004741122669667563,
+            0.006680583181097043
+          ],
+          "clears_effect": false,
+          "delta": 0.005635024784687011
+        },
+        "shared/BUNDLE-H21": {
+          "ci95": [
+            0.03329970254805531,
+            0.041695904171424304
+          ],
+          "clears_effect": false,
+          "delta": 0.03704775766975505
+        },
+        "shared/BUNDLE-H3": {
+          "ci95": [
+            0.0011408650685720083,
+            0.001966038559238662
+          ],
+          "clears_effect": false,
+          "delta": 0.0015400612728932144
+        },
+        "shared/BUNDLE-H5": {
+          "ci95": [
+            0.009260433136898826,
+            0.012558666749479577
+          ],
+          "clears_effect": false,
+          "delta": 0.010762207027514053
+        },
+        "shared/BUNDLE-REPLACE": {
+          "ci95": [
+            8.385452473250792e-05,
+            0.0011427342122508246
+          ],
+          "clears_effect": false,
+          "delta": 0.0005947479696998844
+        }
+      },
+      "scores": {
+        "mixed_var/BUNDLE": 0.1830934666094459,
+        "mixed_var/FINITE": 0.18351221075965182,
+        "mixed_var/H21": 0.17964681804662888,
+        "mixed_var/H3": 0.18378459237594638,
+        "mixed_var/H5": 0.1833586633836541,
+        "mixed_var/REPLACE": 0.1836005247316406,
+        "persistence/archived": 0.24839138629052074,
+        "shared/BUNDLE": 0.23168793277459537,
+        "shared/FINITE": 0.22605290798990835,
+        "shared/H21": 0.1946401751048403,
+        "shared/H3": 0.23014787150170213,
+        "shared/H5": 0.22092572574708128,
+        "shared/REPLACE": 0.2310931848048955,
+        "target_history_var/archived": 0.1477175451170159
+      },
+      "task_windows": 1680
+    }
+  },
+  "workers": 16
+}
