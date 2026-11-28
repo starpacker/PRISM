@@ -77,7 +77,7 @@ def paired_passage_brier(parameters, initial, directions, threshold, truth, inno
 
 
 def refine_passage_model(base, observed, future, confirmations, directions, *, log_threshold, path_leads,
-                         event_leads, temperature, event_weight, pairs, seed, maxiter):
+                         event_leads, temperature, event_weight, pairs, seed, maxiter, event_lead_weights=None):
     """Train one shared recurrence with path CRPS and optional passage supervision."""
     validate_scalar_base(base)
     if not np.isfinite(log_threshold) or not np.isfinite(temperature) or temperature <= 0:
@@ -103,8 +103,16 @@ def refine_passage_model(base, observed, future, confirmations, directions, *, l
     truth = confirmations[:, None] <= np.asarray(event_leads)
     groups = {sign: (directions == sign).sum() for sign in np.unique(directions)}
     weights = 1 / (len(groups) * np.array([groups[sign] for sign in directions]))
-    lead_weights = np.full(len(event_leads), .5 / max(1, len(event_leads) - 1))
-    lead_weights[-1] = 1. - lead_weights[:-1].sum()
+    if event_lead_weights is None:
+        lead_weights = np.full(len(event_leads), .5 / max(1, len(event_leads) - 1))
+        lead_weights[-1] = 1. - lead_weights[:-1].sum()
+    else:
+        lead_weights = np.asarray(event_lead_weights, dtype=float)
+        total = lead_weights.sum()
+        if (lead_weights.shape != (len(event_leads),) or np.any(lead_weights < 0)
+                or not np.isfinite(total) or total <= 0):
+            raise ValueError("confirmation weights must be nonnegative and aligned with the lead grid")
+        lead_weights = lead_weights / total
 
     transition = base.transition
     mean, scale = transition.mean[0], transition.scale[0]

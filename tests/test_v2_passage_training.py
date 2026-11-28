@@ -6,6 +6,20 @@ from scipy.special import expit
 from prism.v2.passage_training import hard_passage_probabilities, paired_passage_brier
 
 
+def test_passage_refinement_accepts_uniform_weights_for_the_registered_onset_grid():
+    from prism.v2.passage_training import refine_passage_model
+    from prism.v2.streaming_memory import StreamingMemory
+
+    rng = np.random.default_rng(20)
+    history = rng.normal(scale=.1, size=(20, 5, 1))
+    future = .8 * history[:, -1:] + rng.normal(scale=.03, size=(20, 6, 1))
+    base = StreamingMemory.fit(history, future, half_life_ns=1., stride_ns=.1)
+    _, trace = refine_passage_model(base, history, future, np.full(20, 7), np.ones(20), log_threshold=0.,
+        path_leads=(1, 6), event_leads=(2, 3, 4, 5, 6), event_lead_weights=np.ones(5),
+        temperature=.01, event_weight=1., pairs=2, seed=6, maxiter=2)
+    np.testing.assert_array_equal(trace["lead_weights"], [0.2] * 5)
+
+
 def test_hard_passage_needs_a_completed_strict_dwell_at_each_deadline():
     paths = np.array([[[0.9, 1.2, 1.3, 0.8], [0.9, 1.0, 1.2, 1.3], [1.2, 0.9, 1.2, 0.9]]])
     forecast = hard_passage_probabilities(paths, threshold=1.0, direction="above", dwell=2, leads=(2, 3, 4))
