@@ -1,0 +1,1158 @@
+{
+  "config": "aef6b4c13c8b062f538ff2526e3255d564ebf059ef0d0d7f71cebee2527d84aa",
+  "failures": 0,
+  "forecasts": "1eef901d14268e8a7757b251f80c66bc6a024e76f622a50a3ce0309a90e4b270",
+  "native_worker_s": 58.84756029397249,
+  "replay_wall_s": 16.199828553013504,
+  "replay_worker_s": 179.67566785495728,
+  "score_wall_s": 7.191285419277847,
+  "scores": "640fb8fb26018daa8bac580c684f8c4ac5c7c3df5f49e3890187138c773c5271",
+  "tracks": {
+    "validation_protein": {
+      "brier": {
+        "ar_var": {
+          "direct": 0.16175776061262923,
+          "frozen_first": 0.19284825340493902,
+          "original": 0.1944297975997572,
+          "shuffled_leads": 0.35896665510744036,
+          "static_reference": 0.19192907586866062
+        },
+        "dwell": {
+          "direct": 0.13203034944248368,
+          "frozen_first": 0.19308198426688386,
+          "original": 0.19487869444092817,
+          "shuffled_leads": 0.35911823562764383,
+          "static_reference": 0.19192907586866062
+        },
+        "shared": {
+          "direct": 0.24343432553357852,
+          "frozen_first": 0.1930145798553309,
+          "original": 0.19553626161558219,
+          "shuffled_leads": 0.35910643873075526,
+          "static_reference": 0.19192907586866062
+        }
+      },
+      "clusters": 51,
+      "oracle": {
+        "oracle": {
+          "original": 0.19441554764160196,
+          "paired": {
+            "ci95": [
+              0.0007660155970055258,
+              0.004715397251253214
+            ],
+            "delta": 0.0024864717729413395
+          },
+          "static_reference": 0.19192907586866062
+        },
+        "oracle_circular": {
+          "original": 0.38871770925782,
+          "paired": {
+            "ci95": [
+              -0.0022019254072855148,
+              0.003717164919288032
+            ],
+            "delta": 0.0005499833431255323
+          },
+          "static_reference": 0.3881677259146944
+        }
+      },
+      "original_minus_controls": {
+        "ar_var": {
+          "frozen_first": {
+            "ci95": [
+              0.000525097971578063,
+              0.0028343075011136505
+            ],
+            "delta": 0.0015815441948181532
+          },
+          "shuffled_leads": {
+            "ci95": [
+              -0.18788344457210288,
+              -0.1402575189476238
+            ],
+            "delta": -0.1645368575076831
+          },
+          "static_reference": {
+            "ci95": [
+              0.0008592558245320138,
+              0.004612067961894201
+            ],
+            "delta": 0.0025007217310965574
+          }
+        },
+        "dwell": {
+          "frozen_first": {
+            "ci95": [
+              0.0006453702354233708,
+              0.003164452921596085
+            ],
+            "delta": 0.0017967101740443449
+          },
+          "shuffled_leads": {
+            "ci95": [
+              -0.1874772515493823,
+              -0.13994263899312603
+            ],
+            "delta": -0.1642395411867156
+          },
+          "static_reference": {
+            "ci95": [
+              0.0010844757295769552,
+              0.0053492839054456965
+            ],
+            "delta": 0.0029496185722675374
+          }
+        },
+        "shared": {
+          "frozen_first": {
+            "ci95": [
+              0.0008243994200528178,
+              0.004527798159694569
+            ],
+            "delta": 0.0025216817602512825
+          },
+          "shuffled_leads": {
+            "ci95": [
+              -0.18633670672887423,
+              -0.13972123032010111
+            ],
+            "delta": -0.16357017711517308
+          },
+          "static_reference": {
+            "ci95": [
+              0.0013667276133306541,
+              0.006320146142466204
+            ],
+            "delta": 0.003607185746921558
+          }
+        }
+      },
+      "rankings": {
+        "ar_var": {
+          "frozen_first": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 44,
+                "reversed": 0,
+                "unresolved": 0
+              },
+              "representation": {
+                "resolved": 32,
+                "reversed": 10,
+                "unresolved": 3
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.0476757455341771,
+                -0.014993346209811251
+              ],
+              "delta": -0.031090492792309844
+            }
+          },
+          "original": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 44,
+                "reversed": 0,
+                "unresolved": 0
+              },
+              "representation": {
+                "resolved": 32,
+                "reversed": 10,
+                "unresolved": 3
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.04999946955475842,
+                -0.015823432352176297
+              ],
+              "delta": -0.03267203698712799
+            }
+          },
+          "shuffled_leads": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 44,
+                "reversed": 2,
+                "unresolved": 0
+              },
+              "representation": {
+                "resolved": 35,
+                "reversed": 10,
+                "unresolved": 0
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.23403640870736592,
+                -0.15996569102470584
+              ],
+              "delta": -0.19720889449481113
+            }
+          },
+          "static_reference": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 44,
+                "reversed": 0,
+                "unresolved": 0
+              },
+              "representation": {
+                "resolved": 32,
+                "reversed": 10,
+                "unresolved": 3
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.046523617146647565,
+                -0.01421803616081664
+              ],
+              "delta": -0.030171315256031436
+            }
+          }
+        },
+        "dwell": {
+          "frozen_first": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 41,
+                "reversed": 7,
+                "unresolved": 3
+              },
+              "representation": {
+                "resolved": 32,
+                "reversed": 11,
+                "unresolved": 3
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.0837622191483468,
+                -0.03950706243284775
+              ],
+              "delta": -0.06105163482440015
+            }
+          },
+          "original": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 42,
+                "reversed": 7,
+                "unresolved": 2
+              },
+              "representation": {
+                "resolved": 34,
+                "reversed": 11,
+                "unresolved": 1
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.08592279683364736,
+                -0.040991414142752224
+              ],
+              "delta": -0.0628483449984445
+            }
+          },
+          "shuffled_leads": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 43,
+                "reversed": 4,
+                "unresolved": 1
+              },
+              "representation": {
+                "resolved": 34,
+                "reversed": 8,
+                "unresolved": 1
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.26492521921571754,
+                -0.19178442071775076
+              ],
+              "delta": -0.2270878861851601
+            }
+          },
+          "static_reference": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 42,
+                "reversed": 8,
+                "unresolved": 2
+              },
+              "representation": {
+                "resolved": 33,
+                "reversed": 11,
+                "unresolved": 2
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.08195569954637266,
+                -0.0388040331353059
+              ],
+              "delta": -0.05989872642617697
+            }
+          }
+        },
+        "shared": {
+          "frozen_first": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 42,
+                "reversed": 31,
+                "unresolved": 2
+              },
+              "representation": {
+                "resolved": 33,
+                "reversed": 26,
+                "unresolved": 2
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                0.026717376680445267,
+                0.07441256710349493
+              ],
+              "delta": 0.050419745678247634
+            }
+          },
+          "original": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 42,
+                "reversed": 31,
+                "unresolved": 2
+              },
+              "representation": {
+                "resolved": 33,
+                "reversed": 26,
+                "unresolved": 2
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                0.02383862747238127,
+                0.07252169499846238
+              ],
+              "delta": 0.04789806391799635
+            }
+          },
+          "shuffled_leads": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 43,
+                "reversed": 5,
+                "unresolved": 1
+              },
+              "representation": {
+                "resolved": 34,
+                "reversed": 11,
+                "unresolved": 1
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.14524535725272303,
+                -0.08847325919176129
+              ],
+              "delta": -0.11567211319717674
+            }
+          },
+          "static_reference": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 42,
+                "reversed": 31,
+                "unresolved": 2
+              },
+              "representation": {
+                "resolved": 33,
+                "reversed": 26,
+                "unresolved": 2
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                0.02810719711075359,
+                0.07540800604339082
+              ],
+              "delta": 0.05150524966491791
+            }
+          }
+        }
+      },
+      "windows": 1347
+    },
+    "validation_replica": {
+      "brier": {
+        "ar_var": {
+          "direct": 0.16504415924403568,
+          "frozen_first": 0.2085220336034758,
+          "original": 0.21029088792004216,
+          "shuffled_leads": 0.36443904816777867,
+          "static_reference": 0.20466225962619988
+        },
+        "dwell": {
+          "direct": 0.14176670914654102,
+          "frozen_first": 0.20818126699331968,
+          "original": 0.20982819415466722,
+          "shuffled_leads": 0.36428200936835664,
+          "static_reference": 0.20466225962619988
+        },
+        "shared": {
+          "direct": 0.23832926144740554,
+          "frozen_first": 0.20856300516254148,
+          "original": 0.21130538507528612,
+          "shuffled_leads": 0.36513860313131324,
+          "static_reference": 0.20466225962619988
+        }
+      },
+      "clusters": 30,
+      "oracle": {
+        "oracle": {
+          "original": 0.2097095840008521,
+          "paired": {
+            "ci95": [
+              0.0004365920919156891,
+              0.011993382319311761
+            ],
+            "delta": 0.00504732437465218
+          },
+          "static_reference": 0.20466225962619988
+        },
+        "oracle_circular": {
+          "original": 0.4456025577519025,
+          "paired": {
+            "ci95": [
+              -0.0020749612688266135,
+              0.00939763627416538
+            ],
+            "delta": 0.002717302036941275
+          },
+          "static_reference": 0.44288525571496123
+        }
+      },
+      "original_minus_controls": {
+        "ar_var": {
+          "frozen_first": {
+            "ci95": [
+              7.499108846173318e-05,
+              0.0037703124569416885
+            ],
+            "delta": 0.0017688543165663762
+          },
+          "shuffled_leads": {
+            "ci95": [
+              -0.18865493384290777,
+              -0.11861756183561949
+            ],
+            "delta": -0.15414816024773642
+          },
+          "static_reference": {
+            "ci95": [
+              0.0010756700346179259,
+              0.0124269317278583
+            ],
+            "delta": 0.005628628293842294
+          }
+        },
+        "dwell": {
+          "frozen_first": {
+            "ci95": [
+              0.0001553155039830224,
+              0.003272981350029025
+            ],
+            "delta": 0.0016469271613475068
+          },
+          "shuffled_leads": {
+            "ci95": [
+              -0.1888624049897069,
+              -0.11925098363230972
+            ],
+            "delta": -0.15445381521368934
+          },
+          "static_reference": {
+            "ci95": [
+              0.0006380652080662921,
+              0.012161937167643884
+            ],
+            "delta": 0.005165934528467292
+          }
+        },
+        "shared": {
+          "frozen_first": {
+            "ci95": [
+              0.00019164061294097304,
+              0.005588905947212862
+            ],
+            "delta": 0.0027423799127446703
+          },
+          "shuffled_leads": {
+            "ci95": [
+              -0.1876005740211856,
+              -0.11937202234765923
+            ],
+            "delta": -0.1538332180560271
+          },
+          "static_reference": {
+            "ci95": [
+              0.001441639912313968,
+              0.013756322607105569
+            ],
+            "delta": 0.006643125449086248
+          }
+        }
+      },
+      "rankings": {
+        "ar_var": {
+          "frozen_first": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 22,
+                "reversed": 0,
+                "unresolved": 0
+              },
+              "representation": {
+                "resolved": 14,
+                "reversed": 5,
+                "unresolved": 5
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.06891419077956432,
+                -0.019524266753437828
+              ],
+              "delta": -0.043477874359440144
+            }
+          },
+          "original": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 22,
+                "reversed": 0,
+                "unresolved": 0
+              },
+              "representation": {
+                "resolved": 14,
+                "reversed": 5,
+                "unresolved": 5
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.07216651703621849,
+                -0.02016117841692969
+              ],
+              "delta": -0.045246728676006515
+            }
+          },
+          "shuffled_leads": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 21,
+                "reversed": 2,
+                "unresolved": 1
+              },
+              "representation": {
+                "resolved": 19,
+                "reversed": 5,
+                "unresolved": 0
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.25717954288538314,
+                -0.1417395665786482
+              ],
+              "delta": -0.1993948889237429
+            }
+          },
+          "static_reference": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 22,
+                "reversed": 0,
+                "unresolved": 0
+              },
+              "representation": {
+                "resolved": 14,
+                "reversed": 5,
+                "unresolved": 5
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.061925469561857606,
+                -0.018023200791000706
+              ],
+              "delta": -0.03961810038216422
+            }
+          }
+        },
+        "dwell": {
+          "frozen_first": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 18,
+                "reversed": 3,
+                "unresolved": 4
+              },
+              "representation": {
+                "resolved": 16,
+                "reversed": 6,
+                "unresolved": 3
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.09169356047772755,
+                -0.043087826418839126
+              ],
+              "delta": -0.06641455784677866
+            }
+          },
+          "original": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 19,
+                "reversed": 3,
+                "unresolved": 3
+              },
+              "representation": {
+                "resolved": 16,
+                "reversed": 6,
+                "unresolved": 3
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.09435325326167406,
+                -0.04398067058460618
+              ],
+              "delta": -0.06806148500812616
+            }
+          },
+          "shuffled_leads": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 22,
+                "reversed": 3,
+                "unresolved": 0
+              },
+              "representation": {
+                "resolved": 19,
+                "reversed": 5,
+                "unresolved": 0
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.27665505450502653,
+                -0.1712834151721318
+              ],
+              "delta": -0.22251530022181554
+            }
+          },
+          "static_reference": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 18,
+                "reversed": 3,
+                "unresolved": 4
+              },
+              "representation": {
+                "resolved": 16,
+                "reversed": 6,
+                "unresolved": 3
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.08494904186913854,
+                -0.04187358645363737
+              ],
+              "delta": -0.06289555047965886
+            }
+          }
+        },
+        "shared": {
+          "frozen_first": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 22,
+                "reversed": 13,
+                "unresolved": 0
+              },
+              "representation": {
+                "resolved": 19,
+                "reversed": 14,
+                "unresolved": 0
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                0.0017451816079385226,
+                0.05820396785677726
+              ],
+              "delta": 0.0297662562848641
+            }
+          },
+          "original": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 22,
+                "reversed": 13,
+                "unresolved": 0
+              },
+              "representation": {
+                "resolved": 19,
+                "reversed": 14,
+                "unresolved": 0
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.0013049709721504722,
+                0.055534019265954006
+              ],
+              "delta": 0.02702387637211943
+            }
+          },
+          "shuffled_leads": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 21,
+                "reversed": 3,
+                "unresolved": 1
+              },
+              "representation": {
+                "resolved": 19,
+                "reversed": 7,
+                "unresolved": 0
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.17208847985394848,
+                -0.08654799180492949
+              ],
+              "delta": -0.12680934168390767
+            }
+          },
+          "static_reference": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 20,
+                "reversed": 13,
+                "unresolved": 2
+              },
+              "representation": {
+                "resolved": 18,
+                "reversed": 13,
+                "unresolved": 1
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                0.007279050985026878,
+                0.060736340338464034
+              ],
+              "delta": 0.03366700182120567
+            }
+          }
+        }
+      },
+      "windows": 815
+    },
+    "validation_replica_3": {
+      "brier": {
+        "ar_var": {
+          "direct": 0.18678316084890098,
+          "frozen_first": 0.2167096943571105,
+          "original": 0.2177384861089151,
+          "shuffled_leads": 0.3550249933186698,
+          "static_reference": 0.2148784962047085
+        },
+        "dwell": {
+          "direct": 0.14660031347956634,
+          "frozen_first": 0.2166929517273081,
+          "original": 0.21749393565866246,
+          "shuffled_leads": 0.3549241732910062,
+          "static_reference": 0.2148784962047085
+        },
+        "shared": {
+          "direct": 0.23880169996347095,
+          "frozen_first": 0.21682562907422592,
+          "original": 0.2182745141787739,
+          "shuffled_leads": 0.35645164084567377,
+          "static_reference": 0.2148784962047085
+        }
+      },
+      "clusters": 30,
+      "oracle": {
+        "oracle": {
+          "original": 0.21787801040470905,
+          "paired": {
+            "ci95": [
+              0.0003205702596878796,
+              0.006343543942709539
+            ],
+            "delta": 0.0029995142000005057
+          },
+          "static_reference": 0.2148784962047085
+        },
+        "oracle_circular": {
+          "original": 0.4780501102605681,
+          "paired": {
+            "ci95": [
+              -0.0032484934314193016,
+              0.0038875243393960393
+            ],
+            "delta": 0.0002413317391663991
+          },
+          "static_reference": 0.47780877852140174
+        }
+      },
+      "original_minus_controls": {
+        "ar_var": {
+          "frozen_first": {
+            "ci95": [
+              -0.00017641738421194189,
+              0.0023319851133400313
+            ],
+            "delta": 0.0010287917518046232
+          },
+          "shuffled_leads": {
+            "ci95": [
+              -0.1709724390409753,
+              -0.10380540702182711
+            ],
+            "delta": -0.1372865072097546
+          },
+          "static_reference": {
+            "ci95": [
+              0.00031944105881321803,
+              0.0058164069435749305
+            ],
+            "delta": 0.002859989904206572
+          }
+        },
+        "dwell": {
+          "frozen_first": {
+            "ci95": [
+              -0.0003510442836555143,
+              0.0020168238838065267
+            ],
+            "delta": 0.0008009839313543529
+          },
+          "shuffled_leads": {
+            "ci95": [
+              -0.17090055158303996,
+              -0.1038113745961251
+            ],
+            "delta": -0.13743023763234383
+          },
+          "static_reference": {
+            "ci95": [
+              2.8974691155638158e-05,
+              0.005704455537496456
+            ],
+            "delta": 0.002615439453953915
+          }
+        },
+        "shared": {
+          "frozen_first": {
+            "ci95": [
+              -0.0003333952643423941,
+              0.003400507556894401
+            ],
+            "delta": 0.0014488851045479953
+          },
+          "shuffled_leads": {
+            "ci95": [
+              -0.17128377118175864,
+              -0.10470200921868565
+            ],
+            "delta": -0.1381771266668998
+          },
+          "static_reference": {
+            "ci95": [
+              0.00021304716924835443,
+              0.006896743399464089
+            ],
+            "delta": 0.0033960179740654107
+          }
+        }
+      },
+      "rankings": {
+        "ar_var": {
+          "frozen_first": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 27,
+                "reversed": 0,
+                "unresolved": 0
+              },
+              "representation": {
+                "resolved": 14,
+                "reversed": 5,
+                "unresolved": 1
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.04965516308335162,
+                -0.010014079812580078
+              ],
+              "delta": -0.02992653350820952
+            }
+          },
+          "original": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 27,
+                "reversed": 0,
+                "unresolved": 0
+              },
+              "representation": {
+                "resolved": 14,
+                "reversed": 5,
+                "unresolved": 1
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.05160084123376677,
+                -0.01016204651889539
+              ],
+              "delta": -0.03095532526001415
+            }
+          },
+          "shuffled_leads": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 27,
+                "reversed": 2,
+                "unresolved": 0
+              },
+              "representation": {
+                "resolved": 15,
+                "reversed": 4,
+                "unresolved": 0
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.2165886366566243,
+                -0.1179379478880428
+              ],
+              "delta": -0.16824183246976876
+            }
+          },
+          "static_reference": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 27,
+                "reversed": 0,
+                "unresolved": 0
+              },
+              "representation": {
+                "resolved": 14,
+                "reversed": 5,
+                "unresolved": 1
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.046773070196973514,
+                -0.008781840733697298
+              ],
+              "delta": -0.02809533535580758
+            }
+          }
+        },
+        "dwell": {
+          "frozen_first": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 25,
+                "reversed": 5,
+                "unresolved": 2
+              },
+              "representation": {
+                "resolved": 13,
+                "reversed": 2,
+                "unresolved": 2
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.09156766806542063,
+                -0.04977743626405852
+              ],
+              "delta": -0.07009263824774174
+            }
+          },
+          "original": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 24,
+                "reversed": 4,
+                "unresolved": 3
+              },
+              "representation": {
+                "resolved": 12,
+                "reversed": 2,
+                "unresolved": 3
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.09260635818137633,
+                -0.05033259347410649
+              ],
+              "delta": -0.07089362217909612
+            }
+          },
+          "shuffled_leads": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 27,
+                "reversed": 5,
+                "unresolved": 0
+              },
+              "representation": {
+                "resolved": 15,
+                "reversed": 3,
+                "unresolved": 0
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.24982655000196566,
+                -0.16539604539933528
+              ],
+              "delta": -0.20832385981143997
+            }
+          },
+          "static_reference": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 25,
+                "reversed": 5,
+                "unresolved": 2
+              },
+              "representation": {
+                "resolved": 13,
+                "reversed": 2,
+                "unresolved": 2
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.08881393656024461,
+                -0.0489430745701599
+              ],
+              "delta": -0.06827818272514219
+            }
+          }
+        },
+        "shared": {
+          "frozen_first": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 25,
+                "reversed": 16,
+                "unresolved": 2
+              },
+              "representation": {
+                "resolved": 14,
+                "reversed": 8,
+                "unresolved": 1
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.009469532747384954,
+                0.05435428916639965
+              ],
+              "delta": 0.02197607088924498
+            }
+          },
+          "original": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 25,
+                "reversed": 16,
+                "unresolved": 2
+              },
+              "representation": {
+                "resolved": 14,
+                "reversed": 8,
+                "unresolved": 1
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.010544771437857271,
+                0.05243686165138795
+              ],
+              "delta": 0.02052718578469699
+            }
+          },
+          "shuffled_leads": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 24,
+                "reversed": 3,
+                "unresolved": 3
+              },
+              "representation": {
+                "resolved": 14,
+                "reversed": 3,
+                "unresolved": 1
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.1511360080610437,
+                -0.08575338787893057
+              ],
+              "delta": -0.11764994088220276
+            }
+          },
+          "static_reference": {
+            "contrasts": {
+              "ar_var": {
+                "resolved": 26,
+                "reversed": 17,
+                "unresolved": 1
+              },
+              "representation": {
+                "resolved": 14,
+                "reversed": 8,
+                "unresolved": 1
+              }
+            },
+            "layout_effect": {
+              "ci95": [
+                -0.0061608079445351965,
+                0.05553736759969168
+              ],
+              "delta": 0.0239232037587624
+            }
+          }
+        }
+      },
+      "windows": 799
+    }
+  }
+}
