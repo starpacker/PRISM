@@ -1,0 +1,66 @@
+{
+  "arms": {
+    "learned": "policy",
+    "raw": "raw_policy",
+    "static": "static_policy"
+  },
+  "draws": {
+    "T02": 32,
+    "T04": 32,
+    "T11": 64
+  },
+  "dt_ns": 0.1,
+  "encoded_state_caps": {
+    "T02": 6,
+    "T04": 4,
+    "T11": 4
+  },
+  "factorial": "Run each identical prepared state under its seed-paired R1 one-step and multistep dynamics. Report learned minus pure separately for each dynamics, multistep minus one separately for each representation, and within-window difference of those two differences.",
+  "generated_frames": 50,
+  "isolation": "Freeze all decisions and all seeded paths before the new evaluator reads any future. Unseen and independent replicas retain earlier development roles. The old development results are already known. No adaptation or selection on these results. No sealed trajectory is read.",
+  "observed_frames": 21,
+  "origin_rows": {
+    "extra_unseen_region": 28,
+    "validation_protein": 1488,
+    "validation_replica": 678,
+    "validation_replica_3": 720
+  },
+  "parents": {
+    "results/benchmark/atlas_open_relational_projector_v2/config.json": "6914267c9b91156b4f99cb10470a437f197dc965b12fdf1ea1b4a6afc779f68f",
+    "results/benchmark/deployed_prism_atlas_v1/config.json": "ce547a50ea7cb097c84b89501ca46539204b58b3847f98a06d0a30c11169be61",
+    "results/benchmark/deployed_prism_atlas_v1/forecast_seal.json": "6c5288b67a382d3dc6f0674ee1b161534f1ef48323829c8d7001a0c8c634b222",
+    "results/benchmark/deployed_prism_atlas_v1/prefix_audit.json.gz": "be4fb3d1d3d87ffb79fa88d90131c063cd3ba322150e867153ef7b438e7ca766",
+    "results/benchmark/deployed_prism_atlas_v1/queries.json.gz": "aae2831c286333c59a3fea0dcbddb5ae55804b235cb9f18dec27aafe12f2ac11"
+  },
+  "primary": "Freeze the final calibrated R1-only learned physical program once per prefix. Transfer both other task programs under the recipient budget, holding the true target fixed. Extra site uses the other static phi region. Compare with the same fixed target and the static R1 critic; zero-margin raw remains diagnostic.",
+  "r1_fit": "results/benchmark/atlas_open_relational_projector_v2/fit.json",
+  "r1_models": {
+    "multi": "results/benchmark/atlas_relational_multistep_v2/seed_{seed}.json",
+    "one": "results/benchmark/atlas_relational_dynamics_v1/seed_{seed}.json"
+  },
+  "sample_seeds": {
+    "T02": [
+      20261128,
+      20261129,
+      20261130
+    ],
+    "T04": [
+      20261128,
+      20261129,
+      20261130
+    ],
+    "T11": [
+      20261127,
+      20261128,
+      20261129
+    ]
+  },
+  "schema": "prism-deployed-open-relational-factorial-v2",
+  "scoring": "Exact cohort, sampling order, frozen metrics and cluster bootstrap from native deployment v1. Compare historical equal-W/equal-H fixed VAR and full 21-frame VAR separately. Scores, intervals and costs per task, role and exact cost strata; one fresh protein descriptive only.",
+  "total": 2914,
+  "training_seeds": [
+    20261231,
+    20270101,
+    20270102
+  ]
+}
