@@ -437,8 +437,8 @@ def replay_prefix(atlas_root, case, registration, window, models, var, rankers, 
     return dict(record={field: case[field] for field in KEYS}, origin=origin, tasks=evidence, timings_s=dict(timings))
 
 
-def replay(atlas_root, cases, score_rows, layouts, fit, protocol):
-    models = {tuple(k.split(":")): restore_model(v, controls.RIDGE) for k, v in fit["models"].items()}
+def replay(atlas_root, cases, score_rows, layouts, fit, protocol, *, model_loader=restore_model):
+    models = {tuple(k.split(":")): model_loader(v, controls.RIDGE) for k, v in fit["models"].items()}
     var = {key: dynamics.TokenDynamics(v["history"], *(np.asarray(v[k]) for k in ("mean", "scale", "coef", "noise")),
                                       ridge=v["ridge"]) for key, v in fit["var"].items()}
     rankers = {name: restore_ranker(state) for name, state in fit["rankers"].items()}
