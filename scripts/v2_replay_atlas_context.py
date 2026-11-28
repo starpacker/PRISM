@@ -140,6 +140,7 @@ def replay_case(atlas_root, case, row, layout, config, models, ranker, fixed):
     identity = controls._window_key(row)
     key = int.from_bytes(sha256(json.dumps(identity).encode()).digest()[:4], "little")
     group = controls._model_group(desc)
+    operator_conditioned = config.get("expanded_context", {}).get("operator_conditioned_dynamics", False)
     d = controls.encode(family, np.zeros(1) if family == "T02" else np.ones(1)).shape[-1]
     forecasts, evidence = {}, {}
     for mode, (mapping, values) in routes.items():
@@ -152,12 +153,15 @@ def replay_case(atlas_root, case, row, layout, config, models, ranker, fixed):
             raise ValueError("restored STOP retained a context variable")
         started = time.perf_counter()
         encoded = controls.encode(family, values[:, 0])
-        model = models[f"{group}:target" if mapping.dim == 1 else f"{group}:augmented"]
+        dynamics_label = "target"
         if mapping.dim > 1:
             candidate = ContextCandidate(mapping.provenance["context_name"], mapping.provenance["context_atoms"],
                                          mapping.variables[1].node,
                                          reference_value=mapping.provenance["context_reference_value"])
+            dynamics_label = context_trial.augmented_dynamics_label(
+                candidate.node.op, operator_conditioned=operator_conditioned)
             encoded = np.column_stack((encoded, encode_context(values[:, 1:], (candidate,))))
+        model = models[f"{group}:{dynamics_label}"]
         ensemble = []
         for seed in config["rollout_seeds"]:
             rng = np.random.default_rng(np.random.SeedSequence([seed, key]))
@@ -166,7 +170,8 @@ def replay_case(atlas_root, case, row, layout, config, models, ranker, fixed):
             ensemble.append(controls.decode(family, paths[0, ..., :d]))
         forecasts[mode] = np.stack(ensemble)
         timings[mode]["three_seed_rollout_and_readout_s"] = time.perf_counter() - started
-        evidence[mode] = dict(choice=choice, state_scalars=model.cached_scalars, mapping_sha256=mapping.hash)
+        evidence[mode] = dict(choice=choice, state_scalars=model.cached_scalars, mapping_sha256=mapping.hash,
+                              dynamics=f"{group}:{dynamics_label}")
 
     descriptions = None
     if "expanded_context" in config:

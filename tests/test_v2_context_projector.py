@@ -275,3 +275,57 @@ def test_contact_refinement_uses_matched_training_targets_for_all_candidates(mon
     assert models["distance", "augmented"].cached_scalars == 4
     with pytest.raises(ValueError, match="training"):
         trial.fit_dynamics([replace(case, metadata={"track": "validation_protein"})], refine_contact=True)
+
+
+def test_operator_conditioning_fits_and_rolls_out_candidates_with_their_own_operator():
+    from collections import Counter, defaultdict
+
+    from prism.v2.context_projector import propose_context
+    from scripts import v2_benchmark_atlas_context as trial
+
+    task, reference = _task(5, 13), _structure()
+    bound = project_query(task, reference)
+    candidates = propose_context(reference, bound, expanded=True)
+    operators = [candidate.node.op for candidate in candidates]
+    counts_per_operator = Counter(operators)
+    assert set(counts_per_operator) == {"distance", "angle", "soft_contact"}
+    trend = np.arange(40) / 100
+    levels = {"distance": 1.0, "angle": 0.7, "soft_contact": 0.2}
+    target = np.exp(trend)
+    context = np.column_stack([levels[operator] + trend for operator in operators])
+    query = trial.QueryTrace(task, "T04", "formation", bound, target, candidates, context, (), ())
+    case = trial.Case({"track": "train"}, reference, (query,))
+
+    models, counts, _ = trial.fit_dynamics([case], operator_conditioned=True)
+    n = counts["distance:target"]
+    assert counts == {
+        "distance:target": n,
+        **{f"distance:augmented_{op}": n * count for op, count in counts_per_operator.items()},
+    }
+    assert all(models["distance", f"augmented_{op}"].cached_scalars == 4 for op in counts_per_operator)
+
+    class FixedForecast:
+        def __init__(self, value, batch_size):
+            self.value = value
+            self.batch_size = batch_size
+
+        def generate_batch(self, history, noise):
+            assert len(history) == len(noise) == self.batch_size
+            path = np.zeros_like(noise)
+            path[..., 0] = np.log(self.value)
+            return path
+
+    fixed = {("distance", "target"): FixedForecast(2.0, 2)}
+    fixed.update({("distance", f"augmented_{op}"): FixedForecast(levels[op], 2 * count)
+                  for op, count in counts_per_operator.items()})
+    indices = np.arange(task.protocol.history_frames)[None, :] + np.arange(2)[:, None]
+    forecasts = list(trial.physical_forecasts(
+        [("one",), ("two",)], fixed, query, target[indices, None], context[indices], defaultdict(float),
+        operator_conditioned=True,
+    ))
+    assert len(forecasts) == len(trial.SEEDS)
+    for unaugmented, augmented in forecasts:
+        np.testing.assert_allclose(unaugmented, 2.0)
+        assert augmented.shape == (2, len(candidates), trial.SAMPLES, task.horizon_frames)
+        for column, operator in enumerate(operators):
+            np.testing.assert_allclose(augmented[:, column], levels[operator])

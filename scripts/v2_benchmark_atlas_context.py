@@ -178,9 +178,21 @@ def project_case(atlas_root, case, archive, *, expanded_context=False):
     return Case(case, reference, tuple(queries))
 
 
-def fit_dynamics(cases, *, refine_contact=False):
-    target_blocks = defaultdict(list)
-    augmented_blocks = defaultdict(list)
+def augmented_dynamics_label(operator, *, operator_conditioned):
+    return f"augmented_{operator}" if operator_conditioned else "augmented"
+
+
+def augmented_model_columns(query, *, operator_conditioned):
+    if not operator_conditioned:
+        return {"augmented": range(query.context.shape[1])}
+    columns = defaultdict(list)
+    for i, candidate in enumerate(query.candidates):
+        columns[augmented_dynamics_label(candidate.node.op, operator_conditioned=True)].append(i)
+    return columns
+
+
+def fit_dynamics(cases, *, refine_contact=False, operator_conditioned=False):
+    blocks = defaultdict(list)
     for case in cases:
         if case.metadata["track"] != "train":
             raise ValueError("dynamics must only fit training replicas")
@@ -197,35 +209,36 @@ def fit_dynamics(cases, *, refine_contact=False):
             following = starts + width
             x, y = target[indices], target[following]
             future = target[following[:, None] + np.arange(horizon)] if refine else None
-            target_blocks[query.model_group].append((x, y[:, None], future))
+            blocks[query.model_group, "target"].append((x, y[:, None], future))
             x_context = context[indices].swapaxes(1, 2)[..., None]
             y_context = context[following, :, None]
-            n, k = x_context.shape[:2]
-            augmented_x = np.concatenate((np.broadcast_to(x[:, None], (n, k, *x.shape[1:])),
-                                          x_context), axis=-1)
-            augmented_y = np.concatenate((np.broadcast_to(y[:, None], (n, k, y.shape[-1])),
-                                          y_context), axis=-1)
-            augmented_blocks[query.model_group].append((
-                augmented_x.reshape(-1, width, target.shape[-1] + 1),
-                augmented_y.reshape(-1, 1, target.shape[-1] + 1),
-                np.repeat(future[:, :, 0], k, axis=0) if refine else None,
-            ))
+            n = len(x)
+            for label, columns in augmented_model_columns(query, operator_conditioned=operator_conditioned).items():
+                k = len(columns)
+                augmented_x = np.concatenate((np.broadcast_to(x[:, None], (n, k, *x.shape[1:])),
+                                              x_context[:, columns]), axis=-1)
+                augmented_y = np.concatenate((np.broadcast_to(y[:, None], (n, k, y.shape[-1])),
+                                              y_context[:, columns]), axis=-1)
+                blocks[query.model_group, label].append((
+                    augmented_x.reshape(-1, width, target.shape[-1] + 1),
+                    augmented_y.reshape(-1, 1, target.shape[-1] + 1),
+                    np.repeat(future[:, :, 0], k, axis=0) if refine else None,
+                ))
     models, counts, diagnostics = {}, {}, {}
-    for label, blocks in (("target", target_blocks), ("augmented", augmented_blocks)):
-        for group, items in blocks.items():
-            x, y = (np.concatenate([item[i] for item in items]) for i in (0, 1))
-            model = StreamingMemory.fit(x, y, half_life_ns=HALF_LIFE_NS,
-                                        stride_ns=coverage.STRIDE_NS, ridge=controls.RIDGE)
-            key = f"{group}:{label}"
-            if refine_contact and group == "distance":
-                future = np.concatenate([item[2] for item in items])
-                options = dict(leads=CONTACT_REFINE_LEADS, maxiter=CONTACT_REFINE_MAXITER)
-                if label == "target":
-                    model, diagnostics[key] = refine_streaming(model, x, future, **options)
-                else:
-                    model, diagnostics[key] = refine_coupled_target(model, x, future, target=0, **options)
-            models[group, label] = model
-            counts[key] = len(x)
+    for (group, label), items in blocks.items():
+        x, y = (np.concatenate([item[i] for item in items]) for i in (0, 1))
+        model = StreamingMemory.fit(x, y, half_life_ns=HALF_LIFE_NS,
+                                    stride_ns=coverage.STRIDE_NS, ridge=controls.RIDGE)
+        key = f"{group}:{label}"
+        if refine_contact and group == "distance":
+            future = np.concatenate([item[2] for item in items])
+            options = dict(leads=CONTACT_REFINE_LEADS, maxiter=CONTACT_REFINE_MAXITER)
+            if label == "target":
+                model, diagnostics[key] = refine_streaming(model, x, future, **options)
+            else:
+                model, diagnostics[key] = refine_coupled_target(model, x, future, target=0, **options)
+        models[group, label] = model
+        counts[key] = len(x)
     return models, counts, diagnostics
 
 
@@ -260,7 +273,7 @@ def observed_inputs(case, query):
     return indices, target, context, features
 
 
-def physical_forecasts(identities, models, query, target, context, timings):
+def physical_forecasts(identities, models, query, target, context, timings, *, operator_conditioned=False):
     """Free rollouts from the observed histories and seeded innovations only."""
     start_time = time.perf_counter()
     encoded = controls.encode(query.family, target[..., 0])
@@ -268,9 +281,12 @@ def physical_forecasts(identities, models, query, target, context, timings):
     n, width, k = context.shape
     d = encoded.shape[-1]
     history = np.concatenate((np.broadcast_to(encoded[:, None], (n, k, width, d)),
-                              context.swapaxes(1, 2)[..., None]), axis=-1).reshape(n * k, width, d + 1)
+                              context.swapaxes(1, 2)[..., None]), axis=-1)
     target_model = models[query.model_group, "target"]
-    context_model = models[query.model_group, "augmented"]
+    routes = []
+    for label, columns in augmented_model_columns(query, operator_conditioned=operator_conditioned).items():
+        inputs = history[:, columns].reshape(n * len(columns), width, d + 1)
+        routes.append((models[query.model_group, label], columns, inputs))
     ids = [int.from_bytes(sha256(json.dumps(key).encode()).digest()[:4], "little") for key in identities]
     steps = query.task.horizon_frames
     timings["assemble_model_inputs_s"] += time.perf_counter() - start_time
@@ -285,14 +301,16 @@ def physical_forecasts(identities, models, query, target, context, timings):
         target_paths = target_model.generate_batch(encoded, noise[..., :d])
         timings["rollout_target_s"] += time.perf_counter() - start_time
         start_time = time.perf_counter()
-        aux_noise = np.repeat(noise, k, axis=0)
-        candidate_paths = context_model.generate_batch(history, aux_noise)
+        candidate_paths = np.empty((n, k, SAMPLES, steps, d + 1))
+        for model, columns, inputs in routes:
+            count = len(columns)
+            paths = model.generate_batch(inputs, np.repeat(noise, count, axis=0))
+            candidate_paths[:, columns] = paths.reshape(n, count, SAMPLES, steps, d + 1)
         timings["rollout_all_candidates_s"] += time.perf_counter() - start_time
-        candidate_paths = candidate_paths.reshape(n, k, SAMPLES, steps, d + 1)
         yield controls.decode(query.family, target_paths)[:, None], controls.decode(query.family, candidate_paths[..., :d])
 
 
-def measure(case, query, models, target, context, timings):
+def measure(case, query, models, target, context, timings, *, operator_conditioned=False):
     identity = {field: case.metadata[field] for field in extension.KEY_FIELDS}
     rows = [dict(identity, origin=origin, family=query.family, query=query.task.id, kind=query.kind)
             for origin in query.starts]
@@ -300,7 +318,9 @@ def measure(case, query, models, target, context, timings):
     # Future labels are used here, after the predictor has received separate histories.
     labels = [label_future(query.task, query.target, origin) for origin in query.starts]
     per_seed = []
-    for target_paths, candidate_paths in physical_forecasts(identifiers, models, query, target, context, timings):
+    for target_paths, candidate_paths in physical_forecasts(
+        identifiers, models, query, target, context, timings, operator_conditioned=operator_conditioned
+    ):
         tick = time.perf_counter()
         scores = score_ensembles(query.task, query.family, np.concatenate((target_paths, candidate_paths), axis=1), labels)
         per_seed.append(scores)
@@ -457,7 +477,8 @@ def paired_summary(rows):
     return dict(scores=table, paired=differences, choices=choices)
 
 
-def run(atlas_root, cohort, archive, reference, folds, timings, *, refine_contact=False, expanded_context=False):
+def run(atlas_root, cohort, archive, reference, folds, timings, *, refine_contact=False,
+        expanded_context=False, operator_conditioned=False):
     def cases(training):
         for case, archived in zip(cohort["cases"], archive["rows"], strict=True):
             if (case["track"] == "train") == training:
@@ -471,7 +492,8 @@ def run(atlas_root, cohort, archive, reference, folds, timings, *, refine_contac
     for fold in sorted(set(folds.values())):
         tick = time.perf_counter()
         models, counts, diagnostics = fit_dynamics(
-            [case for case in train if folds[case.metadata["cluster"]] != fold], refine_contact=refine_contact)
+            [case for case in train if folds[case.metadata["cluster"]] != fold], refine_contact=refine_contact,
+            operator_conditioned=operator_conditioned)
         fold_fits[str(fold)] = dynamics_artifact(models, counts, diagnostics)
         timings["crossfit_dynamics_s"] += time.perf_counter() - tick
         for case in train:
@@ -480,7 +502,8 @@ def run(atlas_root, cohort, archive, reference, folds, timings, *, refine_contac
             for q in case.queries:
                 if q.starts:
                     _, target, context, (static, full) = observed_inputs(case, q)
-                    identities, scores = measure(case, q, models, target, context, timings)
+                    identities, scores = measure(case, q, models, target, context, timings,
+                                                operator_conditioned=operator_conditioned)
                     gains = scores[:, :1].mean(axis=-1) - scores[:, 1:].mean(axis=-1)
                     records.append((case, q, identities, static, full, gains))
         print(f"OOF fold {fold}: {sum(len(item[2]) for item in records)} cumulative windows", flush=True)
@@ -488,7 +511,8 @@ def run(atlas_root, cohort, archive, reference, folds, timings, *, refine_contac
     rankers, fixed, scales = fit_utility(records)
     timings["ranker_fit_s"] += time.perf_counter() - tick
     tick = time.perf_counter()
-    models, counts, diagnostics = fit_dynamics(train, refine_contact=refine_contact)
+    models, counts, diagnostics = fit_dynamics(train, refine_contact=refine_contact,
+                                               operator_conditioned=operator_conditioned)
     fit = dynamics_artifact(models, counts, diagnostics)
     timings["full_dynamics_fit_s"] += time.perf_counter() - tick
 
@@ -504,7 +528,8 @@ def run(atlas_root, cohort, archive, reference, folds, timings, *, refine_contac
             indices, target, context, features = observed_inputs(case, q)
             timings["legal_prefix_features_s"] += time.perf_counter() - tick
             choice, swapped = decisions(case, q, indices, context, features, rankers, fixed, timings)
-            rows, scores = measure(case, q, models, target, context, timings)
+            rows, scores = measure(case, q, models, target, context, timings,
+                                   operator_conditioned=operator_conditioned)
             means = scores.mean(axis=-1)
             layout = dict(
                 record={field: case.metadata[field] for field in extension.KEY_FIELDS},
@@ -564,8 +589,11 @@ def main():
                         help="cross-fit contact models with a common multi-step target objective")
     parser.add_argument("--expanded-context", action="store_true",
                         help="add typed and size-matched distance candidates to the refined study")
+    parser.add_argument("--operator-conditioned-dynamics", action="store_true",
+                        help="use the expanded study and fit distinct dynamics per auxiliary operator")
     args = parser.parse_args()
-    refine_contact = args.refine_contact or args.expanded_context
+    expanded_context = args.expanded_context or args.operator_conditioned_dynamics
+    refine_contact = args.refine_contact or expanded_context
     args.out.parent.mkdir(parents=True, exist_ok=True)
     config_path = args.out.with_suffix(".config.json")
     raw_path = args.out.with_suffix(".raw.json.gz")
@@ -589,7 +617,9 @@ def main():
         "prism/v2/multistep_memory.py",
     )
     schema = "prism-atlas-context-refined-v2" if refine_contact else "prism-atlas-context-v1"
-    config = dict(schema="prism-atlas-typed-context-v1" if args.expanded_context else schema,
+    if expanded_context:
+        schema = "prism-atlas-operator-context-v1" if args.operator_conditioned_dynamics else "prism-atlas-typed-context-v1"
+    config = dict(schema=schema,
         scope="frozen training, independent R2, unseen development proteins",
         parents=parents, code_commit=subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
         code_sha256={name: coverage._digest(ROOT / name) for name in code_paths},
@@ -599,7 +629,7 @@ def main():
         dynamics_ridge=controls.RIDGE, utility_ridge=GAIN_RIDGE,
         fit_rule="train cluster crossfit path scores; gain target-only minus auxiliary; cluster × family weights",
         selector_inputs="static physical query + allowed histories, no query ID or future inputs",
-        paired_control="same fitted auxiliary dynamics and innovations; one auxiliary scalar unless STOP",
+        paired_control="same fitted dynamics table and innovations; one auxiliary scalar unless STOP",
         policies_scope={"task_swap": "change to another same-kind query with different support, keep original pool and target",
                         "oracle": "best auxiliary in hindsight for diagnosis only"},
         metric={"T02": "time-mean circular energy", "T04": "window Brier for registered first passage"},
@@ -613,12 +643,15 @@ def main():
             augmented_fit="update target drift and innovation scale alone; retain the one-step auxiliary equation",
             direct_reference="same-window direct event HGB, target history only",
         )
-    if args.expanded_context:
+    if expanded_context:
         config["expanded_context"] = dict(
             typed="original distances plus up to two local C-alpha angles and one soft flank-contact fraction",
             size_matched_distance="original distances plus an unused distance within each new operator's support",
             transforms="log distance, logit(angle/pi), logit(soft contact) minus each static reference value",
-            controls=BANK_CONTROLS, training="one augmented dynamics fit and one ranker per feature protocol over all candidates",
+            controls=BANK_CONTROLS, operator_conditioned_dynamics=args.operator_conditioned_dynamics,
+            training="one shared ranker per feature protocol across candidates and operators",
+            augmented_dynamics=("one fit per target kind and auxiliary operator, dispatched by the static operator"
+                                if args.operator_conditioned_dynamics else "one common fit per target kind"),
             budget="fixed physical prefix, one auxiliary scalar; atom support and program size vary and are recorded",
             oracle="report hindsight minima and a held-innovation-seed diagnostic; both access outcome scores",
         )
@@ -629,7 +662,8 @@ def main():
     timings = defaultdict(float)
     try:
         raw, fit = run(atlas_root, cohort, archive, reference, folds, timings,
-                       refine_contact=refine_contact, expanded_context=args.expanded_context)
+                       refine_contact=refine_contact, expanded_context=expanded_context,
+                       operator_conditioned=args.operator_conditioned_dynamics)
         result = paired_summary(raw["rows"])
     except Exception:
         coverage._write(failure_path, dict(config_sha256=config_hash, error=traceback.format_exc(),
