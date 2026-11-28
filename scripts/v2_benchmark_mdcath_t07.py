@@ -198,13 +198,11 @@ def freeze(mdcath_root):
     )
 
 
-def _domain_rows(root, case, config):
+def native_series(root, case, config):
+    """Read the registered native DSSP series without loading coordinates."""
     path = root / case["file"]
     if _tag(path) != case["file_stat"]:
         raise ValueError("source fingerprint changed after freeze")
-    rows = []
-    horizon = round(config["horizon_ns"] / config["stride_ns"])
-    last_history_frame = round(config["history_ns"] / config["stride_ns"])
     with h5py.File(path, "r") as file:
         domain = md_group(file)
         if sha256(domain["pdbProteinAtoms"][()]).hexdigest() != case["reference_pdb_sha256"]:
@@ -218,22 +216,39 @@ def _domain_rows(root, case, config):
                         or dssp_dataset.shape != (coordinates.shape[0], case["n_residues"])):
                     raise ValueError(f"invalid trajectory/label metadata for {trace.name}")
                 dssp = read_native_dssp(dssp_dataset, config["max_frames"])
-                if case["track"] == "train":
-                    starts = list(range(last_history_frame, len(dssp) - horizon, config["training_stride_frames"]))
-                else:
-                    starts = config["validation_origins"]
-                queries = []
-                for region in case["queries"]:
-                    if region["heldout_query"]:
-                        continue
-                    values = regional_loss(dssp, region)
-                    labels = event_labels(values, starts, horizon)
-                    queries.append(dict(query=region["query"], code=region["code"], candidate_origins=len(starts), **labels))
-                rows.append(dict(system=case["system"], cluster=case["cluster"], track=case["track"],
-                                 temperature_k=temperature, replica=replica, frames_read=len(dssp),
-                                 dssp_bytes=dssp.nbytes, queries=queries))
+                yield dict(system=case["system"], cluster=case["cluster"], track=case["track"],
+                           temperature_k=temperature, replica=replica, frames_read=len(dssp),
+                           dssp_bytes=dssp.nbytes), dssp
     if _tag(path) != case["file_stat"]:
         raise ValueError("source fingerprint changed during DSSP measurement")
+
+
+def window_grid(config):
+    horizon = round(config["horizon_ns"] / config["stride_ns"])
+    width = 1 + round(config["history_ns"] / config["stride_ns"])
+    return width, horizon
+
+
+def origin_grid(config, track, frames):
+    if track == "train":
+        width, horizon = window_grid(config)
+        return list(range(width - 1, frames - horizon, config["training_stride_frames"]))
+    return config["validation_origins"]
+
+
+def _domain_rows(root, case, config):
+    rows = []
+    _, horizon = window_grid(config)
+    for row, dssp in native_series(root, case, config):
+        starts = origin_grid(config, case["track"], len(dssp))
+        queries = []
+        for region in case["queries"]:
+            if region["heldout_query"]:
+                continue
+            values = regional_loss(dssp, region)
+            labels = event_labels(values, starts, horizon)
+            queries.append(dict(query=region["query"], code=region["code"], candidate_origins=len(starts), **labels))
+        rows.append(dict(row, queries=queries))
     return rows
 
 
