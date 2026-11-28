@@ -1,0 +1,149 @@
+{
+  "schema": "prism-fastfolding-t01-linked-native-v1",
+  "config": {
+    "path": "/liuyutian/PRISM/results/benchmark/fastfolding_t01_linked_native_v1.config.json",
+    "sha256": "6d11d5dc5cf22528277a28ee41b8583c261499c980fee3a21cdaf9985bf72009"
+  },
+  "scope": "development coverage only, no model evaluated",
+  "candidate_windows": 6,
+  "verified_windows": 5,
+  "verified_windows_by_source_directory": {
+    "1FME-1-protein": 2,
+    "UVF-0-protein": 2,
+    "UVF-1-protein": 1
+  },
+  "verified_frames": 455,
+  "declared_source_directories": 3,
+  "protein_groups_with_verified_windows": 2,
+  "independent_replica_claim": false,
+  "prefix": {
+    "path": "/liuyutian/PRISM/results/benchmark/fastfolding_t01_linked_native_v1.prefix.json",
+    "sha256": "677c0a9fc9b39b815ecafae0f877d60a7a03075ee46d7efc94e211e0044561a9"
+  },
+  "truth": {
+    "path": "/liuyutian/PRISM/results/benchmark/fastfolding_t01_linked_native_v1.truth.json",
+    "sha256": "8385466a786209879bd9c958e5fac9829f2f712596fe73a1322adcec456f9414"
+  },
+  "windows": [
+    {
+      "first_frame": 24713,
+      "origin_frame": 24723,
+      "last_frame": 24803,
+      "first_time_ps": 4942800,
+      "origin_time_ps": 4944800,
+      "last_time_ps": 4960800,
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "894054ea2bb2bcd26f556b69f2ebc7d33d9c92ee62a98361bbb6f936728ed9c9",
+      "sidecar_alias_counts": {
+        "BBA_325K_102ms": 91
+      },
+      "max_ca_pair_distance_error_angstrom": 0.002210981681372459,
+      "failures": [],
+      "status": "ready_for_development",
+      "run_directory_name": "1FME-1-protein",
+      "protein_group": "1FME",
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/24723"
+    },
+    {
+      "first_frame": 340939,
+      "origin_frame": 340949,
+      "last_frame": 341029,
+      "first_time_ps": 68188000,
+      "origin_time_ps": 68190000,
+      "last_time_ps": 68206000,
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "365dffc58cd9e19ede2e0a8b1dadc21f65624205baff9685ab5b05558f1bba44",
+      "sidecar_alias_counts": {
+        "BBA_325K_102ms": 91
+      },
+      "max_ca_pair_distance_error_angstrom": 0.002187370873341976,
+      "failures": [],
+      "status": "ready_for_development",
+      "run_directory_name": "1FME-1-protein",
+      "protein_group": "1FME",
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/340949"
+    },
+    {
+      "first_frame": 24713,
+      "origin_frame": 24723,
+      "last_frame": 24803,
+      "first_time_ps": 4942800,
+      "origin_time_ps": 4944800,
+      "last_time_ps": 4960800,
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "74759231f2f07e790501a7db96bf69f8921d32dbd6cd0f626104e990c70b2be3",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_129ms": 91
+      },
+      "max_ca_pair_distance_error_angstrom": 0.0022757410463913885,
+      "failures": [],
+      "status": "ready_for_development",
+      "run_directory_name": "UVF-0-protein",
+      "protein_group": "UVF",
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/24723"
+    },
+    {
+      "first_frame": 403959,
+      "origin_frame": 403969,
+      "last_frame": 404049,
+      "first_time_ps": 80792000,
+      "origin_time_ps": 80794000,
+      "last_time_ps": 80810000,
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "1ea36cdae4ad788e9fd19681ca62f3f369572e82d01820e655933cbd59d3cd33",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_129ms": 91
+      },
+      "max_ca_pair_distance_error_angstrom": 0.0021706084569492745,
+      "failures": [],
+      "status": "ready_for_development",
+      "run_directory_name": "UVF-0-protein",
+      "protein_group": "UVF",
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/403969"
+    },
+    {
+      "first_frame": 61287,
+      "origin_frame": 61297,
+      "last_frame": 61377,
+      "first_time_ps": 12257600,
+      "origin_time_ps": 12259600,
+      "last_time_ps": 12275600,
+      "verified_frames": 90,
+      "verified_pdb_and_sidecar_sha256": "cbdf5d8c5eb779f3e20880c2b78f159c1f9ba72992abb946cac17d95b9c4cc8f",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_198ms": 90
+      },
+      "max_ca_pair_distance_error_angstrom": 0.0023733923254241063,
+      "failures": [
+        {
+          "frame": 61292,
+          "reason": "No clock sidecar for exact frame and timestamp"
+        }
+      ],
+      "status": "incomplete_or_mismatched",
+      "run_directory_name": "UVF-1-protein",
+      "protein_group": "UVF",
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/61297"
+    },
+    {
+      "first_frame": 919089,
+      "origin_frame": 919099,
+      "last_frame": 919179,
+      "first_time_ps": 183818000,
+      "origin_time_ps": 183820000,
+      "last_time_ps": 183836000,
+      "verified_frames": 91,
+      "verified_pdb_and_sidecar_sha256": "e03d53f613c0a48c284d487987198e3ef6694ba7903755775848c107379812a3",
+      "sidecar_alias_counts": {
+        "Homeodomain_360K_198ms": 91
+      },
+      "max_ca_pair_distance_error_angstrom": 0.0022894114486433637,
+      "failures": [],
+      "status": "ready_for_development",
+      "run_directory_name": "UVF-1-protein",
+      "protein_group": "UVF",
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/919099"
+    }
+  ],
+  "elapsed_s": 109.22038182802498
+}

@@ -25,6 +25,8 @@ FastFolding 的 12 个蛋白名、26 个编号目录实读 1,040 个快照，覆
 
 随后将原始 CLN025 快照与本地带时钟的派生文件按原子身份和构象逐帧对应。冻结的 8 个窗共 **728/728 帧**通过核验，采样间隔为 **0.2 ns**，可见前史 2 ns，未来 16 ns，均来自同一母轨迹。现有候选二态事件在该协议中折叠 **0/1**、展开 **0/6**，另一个窗对两个方向均无合格起点。该结果给出一条明确的原始 FastFolding 开发轨，正式长时 T17/T18 及其他原始运行时钟仍待核实。[时钟链接配置](../results/benchmark/fastfolding_cln025_native_v1.config.json) · [逐窗核验](../results/benchmark/fastfolding_cln025_native_v1.json)
 
+FastFolding **T01 连续 Cα 距离**另接入 1FME-1、UVF-0 与 UVF-1 的三个来源目录。沿用既有 T01 静态残基分位选取规则，在独立登记的 0.2 ns 轨道上使用 2 ns 观察和 16 ns 未来。六个冻结候选窗有 **5 个完整通过**，共 455 个原始帧和 10 个任务实例。UVF-1 有一窗缺少一帧时钟文件，保留为排除记录。模型前缀与参考未来分文件保存。持久性按来源等权的 CRPS 为 **0.13559 nm**，样本用于开发跑通。[冻结配置](../results/benchmark/fastfolding_t01_linked_native_v1.config.json) · [时钟准入](../results/benchmark/fastfolding_t01_linked_native_v1.json) · [持久性分数](../results/benchmark/fastfolding_t01_linked_native_v1.persistence.json)
+
 ## 复现入口
 
 ```bash

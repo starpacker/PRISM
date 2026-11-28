@@ -1,0 +1,105 @@
+{
+  "reference": "repeat last observed target distance for each forecast step",
+  "metric": "time-averaged one-member empirical CRPS in nm",
+  "scope": "development-only reference; run groups are not assumed independent replicas",
+  "observation_ns": 2,
+  "forecast_ns": 16,
+  "stride_ps": 200,
+  "candidate_windows": 6,
+  "scored_windows": 5,
+  "excluded_case_ids": [
+    "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/61297"
+  ],
+  "per_source_directory": {
+    "1FME-1-protein": {
+      "windows": 2,
+      "crps_nm_by_target": [
+        0.1311520412062811,
+        0.1105921169865823
+      ],
+      "mean_crps_nm": 0.1208720790964317
+    },
+    "UVF-0-protein": {
+      "windows": 2,
+      "crps_nm_by_target": [
+        0.15177797015953573,
+        0.2473313966134254
+      ],
+      "mean_crps_nm": 0.19955468338648055
+    },
+    "UVF-1-protein": {
+      "windows": 1,
+      "crps_nm_by_target": [
+        0.10984746323709187,
+        0.06285717092868984
+      ],
+      "mean_crps_nm": 0.08635231708289084
+    }
+  },
+  "equal_source_mean_crps_nm": 0.13559302652193436,
+  "window_scores": [
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/24723",
+      "run_directory_name": "1FME-1-protein",
+      "crps_nm_by_target": [
+        0.031552279857756285,
+        0.03578497751295277
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/1FME-1-protein/340949",
+      "run_directory_name": "1FME-1-protein",
+      "crps_nm_by_target": [
+        0.23075180255480593,
+        0.18539925646021183
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/24723",
+      "run_directory_name": "UVF-0-protein",
+      "crps_nm_by_target": [
+        0.21341964157227586,
+        0.048612088284768415
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-0-protein/403969",
+      "run_directory_name": "UVF-0-protein",
+      "crps_nm_by_target": [
+        0.09013629874679559,
+        0.4460507049420824
+      ]
+    },
+    {
+      "case_id": "T01/fastfolding_t01_linked_native_v1/UVF-1-protein/919099",
+      "run_directory_name": "UVF-1-protein",
+      "crps_nm_by_target": [
+        0.10984746323709187,
+        0.06285717092868984
+      ]
+    }
+  ],
+  "inputs": {
+    "prefix": {
+      "path": "/liuyutian/PRISM/results/benchmark/fastfolding_t01_linked_native_v1.prefix.json",
+      "sha256": "677c0a9fc9b39b815ecafae0f877d60a7a03075ee46d7efc94e211e0044561a9"
+    },
+    "truth": {
+      "path": "/liuyutian/PRISM/results/benchmark/fastfolding_t01_linked_native_v1.truth.json",
+      "sha256": "8385466a786209879bd9c958e5fac9829f2f712596fe73a1322adcec456f9414"
+    },
+    "config": {
+      "path": "/liuyutian/PRISM/results/benchmark/fastfolding_t01_linked_native_v1.config.json",
+      "sha256": "6d11d5dc5cf22528277a28ee41b8583c261499c980fee3a21cdaf9985bf72009"
+    },
+    "coverage": {
+      "path": "/liuyutian/PRISM/results/benchmark/fastfolding_t01_linked_native_v1.json",
+      "sha256": "5fc12d4f378c4fd3b0a0af255c28060ca9a54301049168dd81fb91b52b45cfcf"
+    }
+  },
+  "score_source": {
+    "path": "/liuyutian/PRISM/scripts/v2_score_fastfolding_persistence.py",
+    "sha256": "dbc815d83d8a441a49fa79258ef44a7d9c134d6dffbaa80620bcb158c03a8cb0"
+  },
+  "elapsed_s": 0.001629645936191082
+}
