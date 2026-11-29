@@ -1,0 +1,184 @@
+{
+  "retrospective": true,
+  "contract_digest": "daa1b6d22e2716ad4a6842f80e06031329ee10319471e378587a547b6bb6fdae",
+  "source": "results/benchmark/atlas_v3_auxiliary_opportunity_v2",
+  "controls": "gain: H5 (40 B target history) minus BUNDLE (40 B). Sensitivity against H3, the shorter target layout. Region: same-operator disjoint-region REPLACE minus BUNDLE.",
+  "caveat": "The summary report was read before this pass, so it is not outcome-blind. Budget, gap and retention not run.",
+  "families": {
+    "T01": {
+      "scale": "nm CRPS",
+      "coverage": {
+        "clusters": 120,
+        "event_clusters": 120
+      },
+      "mean_H5": 0.08437939952626876,
+      "mean_BUNDLE": 0.07250524730921046,
+      "gain_vs_H5": {
+        "mean": 0.011874152217058299,
+        "low": -0.0006187442832360406,
+        "high": 0.03464915857173979,
+        "clusters": 120,
+        "passed": false
+      },
+      "gain_vs_H3_sensitivity": {
+        "mean": 0.004529347554394705,
+        "low": -0.0033524015183028794,
+        "high": 0.018653054092031673,
+        "clusters": 120,
+        "passed": false
+      },
+      "region": {
+        "mean": 0.02185982437265961,
+        "low": 0.01236318209659205,
+        "high": 0.034046350954772445,
+        "clusters": 120,
+        "passed": true
+      },
+      "status": [
+        "REJECT",
+        "no searched layout beats the same-byte target history"
+      ],
+      "unit_note": "margin 0.01 is an absolute value in this unit; the registered audit used a 5% relative effect"
+    },
+    "T02": {
+      "scale": "circular energy",
+      "coverage": {
+        "clusters": 120,
+        "event_clusters": 120
+      },
+      "mean_H5": 0.17862795445871177,
+      "mean_BUNDLE": 0.17070605626170174,
+      "gain_vs_H5": {
+        "mean": 0.007921898197010014,
+        "low": 0.004279753684846799,
+        "high": 0.01160705387341102,
+        "clusters": 120,
+        "passed": false
+      },
+      "gain_vs_H3_sensitivity": {
+        "mean": -0.007974109693970678,
+        "low": -0.011022289644653188,
+        "high": -0.004641800227221592,
+        "clusters": 120,
+        "passed": false
+      },
+      "region": {
+        "mean": 0.02593235681957644,
+        "low": 0.019794624982347866,
+        "high": 0.0327851662759302,
+        "clusters": 120,
+        "passed": true
+      },
+      "status": [
+        "REJECT",
+        "no searched layout beats the same-byte target history"
+      ],
+      "unit_note": "margin 0.01 is an absolute value in this unit; the registered audit used a 5% relative effect"
+    },
+    "T03": {
+      "scale": "Brier",
+      "coverage": {
+        "clusters": 120,
+        "event_clusters": 106
+      },
+      "mean_H5": 0.14994794501518408,
+      "mean_BUNDLE": 0.15637155061737934,
+      "gain_vs_H5": {
+        "mean": -0.0064236056021952405,
+        "low": -0.015471527739237564,
+        "high": 0.002423155646374122,
+        "clusters": 120,
+        "passed": false
+      },
+      "gain_vs_H3_sensitivity": {
+        "mean": -0.015505373269638205,
+        "low": -0.023647706441128766,
+        "high": -0.007970623066250484,
+        "clusters": 120,
+        "passed": false
+      },
+      "region": {
+        "mean": 0.006476405526917554,
+        "low": -0.0013676271171027218,
+        "high": 0.015314212864959105,
+        "clusters": 120,
+        "passed": false
+      },
+      "status": [
+        "REJECT",
+        "no searched layout beats the same-byte target history"
+      ],
+      "unit_note": null
+    },
+    "T04": {
+      "scale": "Brier",
+      "coverage": {
+        "clusters": 120,
+        "event_clusters": 117
+      },
+      "mean_H5": 0.22916207228446883,
+      "mean_BUNDLE": 0.22309880906958438,
+      "gain_vs_H5": {
+        "mean": 0.0060632632148845105,
+        "low": -0.008280249341240442,
+        "high": 0.02165798180260389,
+        "clusters": 120,
+        "passed": false
+      },
+      "gain_vs_H3_sensitivity": {
+        "mean": -8.096660071428147e-05,
+        "low": -0.014897215066472696,
+        "high": 0.015625924729771062,
+        "clusters": 120,
+        "passed": false
+      },
+      "region": {
+        "mean": 0.017891437642790036,
+        "low": 0.002530168426272342,
+        "high": 0.03419754976077734,
+        "clusters": 120,
+        "passed": false
+      },
+      "status": [
+        "REJECT",
+        "no searched layout beats the same-byte target history"
+      ],
+      "unit_note": null
+    },
+    "T11": {
+      "scale": "Brier",
+      "coverage": {
+        "clusters": 78,
+        "event_clusters": 16
+      },
+      "mean_H5": 0.061256714745062425,
+      "mean_BUNDLE": 0.062462963979675955,
+      "gain_vs_H5": {
+        "mean": -0.0012062492346135362,
+        "low": -0.011255460981584083,
+        "high": 0.008871781681470566,
+        "clusters": 78,
+        "passed": false
+      },
+      "gain_vs_H3_sensitivity": {
+        "mean": -0.0030093107649210734,
+        "low": -0.013475960985450884,
+        "high": 0.007129669721273875,
+        "clusters": 78,
+        "passed": false
+      },
+      "region": {
+        "mean": 0.012198163489191121,
+        "low": -0.0003971889821804187,
+        "high": 0.026183658356135377,
+        "clusters": 78,
+        "passed": false
+      },
+      "status": [
+        "REJECT",
+        "no searched layout beats the same-byte target history"
+      ],
+      "unit_note": null
+    }
+  }
+}

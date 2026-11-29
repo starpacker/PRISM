@@ -45,5 +45,12 @@ Definition of "not a drag" (frozen with the contract):
 | T16 auxiliary-geometry layout | 8-fold leave-cluster-out on 96 fit clusters (23 event-bearing). Gain over target history +0.0006 [−0.0003, +0.0018], needs 0.01. Not outcome-blind, because the dev result was seen first. | `REJECT` |
 | ATLAS-T03 χ1 + Cα distance closure | Gap gate on R2/R3 development tracks (same 30 groups). 3 of 18 MLP cells pass, all Cα distance at 0.1 or 0.5 ns. Source closure certificate was not registered. | no status (gap only) |
 | H1 mdCATH T15 native-contact subgroups (MDCATH-G2/G4 family) | Dev-track evidence only, from `reports/MDCATH_V3_T15_REPRESENTATION_V1.md`: given the full target history, the long-range subgroup adds +0.00043 [−0.00041, +0.00128] (unseen) and −0.00047 [−0.00128, +0.00038] (R4) CRPS. Long-range minus swapped region is +0.00044 and −0.00070, both intervals include 0. No candidate reached the registered 5%. No training-cluster score exists, so this is not an admission score. | `INSUFFICIENT` (evidence points to `REJECT`) |
+| ATLAS T01 distance (40 B, R1 time-block C, 120 clusters) | Gain over H5 +0.0119 [−0.0006, +0.0346]. Region +0.0219 [+0.0124, +0.0340]. Unit is nm CRPS, so the 0.01 margin is not the registered 5% relative effect. | `REJECT` (retrospective) |
+| ATLAS T02 backbone φ/ψ | Gain over H5 +0.0079 [+0.0043, +0.0116], lower bound below 0.01. BUNDLE is 0.0080 worse than the shorter H3 layout. Region +0.0259 [+0.0198, +0.0328]. Free rollout under the shared kernel is worse than H5 (+0.0098 to +0.0108). | `REJECT` (retrospective) |
+| ATLAS T03 side-chain switch | Gain −0.0064 [−0.0155, +0.0024]. Region +0.0065 [−0.0014, +0.0153]. | `REJECT` (retrospective) |
+| ATLAS T04 contact | Gain +0.0061 [−0.0083, +0.0217]. Region +0.0179 [+0.0025, +0.0342]. | `REJECT` (retrospective) |
+| ATLAS T11 gyration first passage | 78 clusters, 16 event-bearing. Gain −0.0012 [−0.0113, +0.0089]. Region +0.0122 [−0.0004, +0.0262]. | `REJECT` (retrospective) |
+
+All five ATLAS rows come from `scripts/v3_admission_auxiliary_opportunity.py` on stored per-window scores. The summary report was read before this pass, so these are not outcome-blind. Budget, gap and retention were not run.
 
 No task is `ADMIT`. H2, H3, H4 and MDCATH-G4 have not been scored.
