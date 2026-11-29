@@ -1,0 +1,46 @@
+{
+  "bootstrap_draws": 6000,
+  "bootstrap_seed": 161843,
+  "chunk": 5,
+  "commit": "645a9a19452a1e74cfa8b16f26a9bb883a86330d",
+  "donors": "fit groups of the frozen expansion; the query sequence group is excluded, which also removes the query protein for replica4 windows. The archived kernels were fit on the same fit groups without that exclusion, so the comparison is conservative for the blocks.",
+  "draws": 64,
+  "dwell": 5,
+  "event_thresholds": [
+    0.65,
+    1.1,
+    0.35
+  ],
+  "horizon": 100,
+  "independent_labels": {
+    "results/benchmark/mdcath_v3_t16_unfolding_expansion_v1/development.json.gz": "469c9c9845c1f5865dbd7cec4586e79d6bf16186",
+    "results/benchmark/mdcath_v3_t16_unfolding_expansion_v1/labels.json.gz": "94a2c38ca8d1cd7b6bed231ff9ee01c0544a54c5"
+  },
+  "lead_count": 96,
+  "minimum_brier_gain": 0.01,
+  "permutations": 8,
+  "physical_leads": [
+    1,
+    20,
+    50,
+    100
+  ],
+  "scoring": "Gain is archived-arm loss minus blocks loss; positive favours the blocks. Cluster bootstrap over sequence groups, Bonferroni interval over contrasts and tracks.",
+  "seeds": [
+    161131,
+    161671,
+    162317
+  ],
+  "sources": {
+    "prism/v3/t16_dual_critics.py": "b88d861c58111f5b4be01de66d4b95c13ae625d317710a5d3b1284a90cca4e67",
+    "prism/v3/t16_empirical_blocks.py": "cc62bc3d377897163f78d81ab299b3fc89893064c77c7153cbbdeb287a621491",
+    "results/benchmark/mdcath_v3_t16_dual_critics_v1/config.json": "bd5d0fe360f8f7ce0079761237c80dad5fad1f4cb5b2876c7963d1902cf1ce5d",
+    "results/benchmark/mdcath_v3_t16_dual_critics_v1/forecasts.json.gz": "4889c29e911b521027e479a4974cc8fdd96daef6f07d5f4ebc9b3522b30c0b52",
+    "results/benchmark/mdcath_v3_t16_dual_critics_v1/prefixes.json.gz": "5aadc289d1f695c30c28066669e7d9976036893de4ebb1cf03a8e4c1217b6249",
+    "results/benchmark/mdcath_v3_t16_dual_critics_v1/scores.json.gz": "77c8f415fa01768ab23c12590880febebd76df20a33cfab1aa1c42fff688c0c0",
+    "results/benchmark/mdcath_v3_t16_empirical_blocks_v1/chunk_selection.json": "6eb8fa8e5584c594861c0f1fbb9133d0319d598b12e7dd4ae82ae5890ba3ca00",
+    "results/benchmark/mdcath_v3_t16_empirical_blocks_v1/config.json": "90b2ebbca7318bf44e908502f639d1ccebc35d81908a2164ebaa526dfd946715",
+    "scripts/v3_mdcath_t16_empirical_forecast.py": "ef8e3676c569219a6a848e26f5847d8532e729c85a771fc1d636edeaf91f986c"
+  },
+  "status": "Development windows only. Confirmation unopened. No free rollout beyond the registered T16 windows."
+}
