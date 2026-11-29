@@ -1,0 +1,249 @@
+{
+  "new": "0412e00bb0b528a5a66adeff0e68eeff0d247c317b8759473987a021479d4252",
+  "prior": "f0d535a1af10745b0c2297e3b8ab028e7159596c67065e1a4199d5b8e5a0b8c5",
+  "scope": "Retrospective decomposition of 16 ns event probability. Entry means reaching the threshold by ns 14, the final possible starting time for 3-frame dwell. Conditional dwell means ever completing the original event by ns 16 given at least one eligible entry; it includes repeat entries. The additive terms are evaluated relative to the native trajectory probabilities using equal-cluster rates.",
+  "summary": {
+    "320": {
+      "all": {
+        "methods": {
+          "native": {
+            "dwell_term": 0.0,
+            "entry": 0.4616059228882296,
+            "entry_term": 0.0,
+            "event": 0.13891483394623763,
+            "event_given_entry": 0.30093815321315454
+          },
+          "previous_ema": {
+            "dwell_term": 0.06852054323571055,
+            "entry": 0.6605140061973427,
+            "entry_term": 0.05985903125021278,
+            "event": 0.26729440843216096,
+            "event_given_entry": 0.4046763670781283
+          },
+          "target_age": {
+            "dwell_term": 0.04983281373454394,
+            "entry": 0.538168989834731,
+            "entry_term": 0.02304074797121526,
+            "event": 0.21178839565199684,
+            "event_given_entry": 0.3935351156465481
+          }
+        },
+        "windows": 9556
+      },
+      "nonzero": {
+        "methods": {
+          "native": {
+            "dwell_term": 0.0,
+            "entry": 0.5214598228466724,
+            "entry_term": 0.0,
+            "event": 0.14499023688537016,
+            "event_given_entry": 0.2780468034792441
+          },
+          "previous_ema": {
+            "dwell_term": 0.08640413550895465,
+            "entry": 0.7560922654163935,
+            "entry_term": 0.06523880064903828,
+            "event": 0.29663317304336306,
+            "event_given_entry": 0.3923240411406694
+          },
+          "target_age": {
+            "dwell_term": 0.04968700238872493,
+            "entry": 0.5901777821104012,
+            "entry_term": 0.019106808914896706,
+            "event": 0.2137840481889918,
+            "event_given_entry": 0.3622366931952725
+          }
+        },
+        "windows": 4080
+      },
+      "zero": {
+        "methods": {
+          "native": {
+            "dwell_term": 0.0,
+            "entry": 0.3807615008166047,
+            "entry_term": 0.0,
+            "event": 0.09361493063324652,
+            "event_given_entry": 0.2458623848064317
+          },
+          "previous_ema": {
+            "dwell_term": 0.07782612839052919,
+            "entry": 0.5744240493861567,
+            "entry_term": 0.04761433603900145,
+            "event": 0.21905539506277716,
+            "event_given_entry": 0.38134788279993675
+          },
+          "target_age": {
+            "dwell_term": 0.0652573472037209,
+            "entry": 0.4668667134701907,
+            "entry_term": 0.021170032927275595,
+            "event": 0.180042310764243,
+            "event_given_entry": 0.3856396388296778
+          }
+        },
+        "windows": 5476
+      }
+    },
+    "413": {
+      "all": {
+        "methods": {
+          "native": {
+            "dwell_term": 0.0,
+            "entry": 0.7437156819828611,
+            "entry_term": 0.0,
+            "event": 0.3323346770893227,
+            "event_given_entry": 0.4468571594500563
+          },
+          "previous_ema": {
+            "dwell_term": 0.1473659751298352,
+            "entry": 0.8519888529206102,
+            "entry_term": 0.04838264160989296,
+            "event": 0.5280832938290508,
+            "event_given_entry": 0.6198241819934451
+          },
+          "target_age": {
+            "dwell_term": 0.10144910419011577,
+            "entry": 0.8042886878249623,
+            "entry_term": 0.02706748132995302,
+            "event": 0.46085126260939147,
+            "event_given_entry": 0.5729923466357228
+          }
+        },
+        "windows": 7046
+      },
+      "nonzero": {
+        "methods": {
+          "native": {
+            "dwell_term": 0.0,
+            "entry": 0.7868162478701706,
+            "entry_term": 0.0,
+            "event": 0.3555463660576559,
+            "event_given_entry": 0.45187979661081323
+          },
+          "previous_ema": {
+            "dwell_term": 0.17181169532438106,
+            "entry": 0.9098001697258742,
+            "entry_term": 0.0555739495945555,
+            "event": 0.5829320109765924,
+            "event_given_entry": 0.6407253266969952
+          },
+          "target_age": {
+            "dwell_term": 0.11168491502127384,
+            "entry": 0.8488703428531209,
+            "entry_term": 0.028040991819763685,
+            "event": 0.4952722728986934,
+            "event_given_entry": 0.5834486704224391
+          }
+        },
+        "windows": 3636
+      },
+      "zero": {
+        "methods": {
+          "native": {
+            "dwell_term": 0.0,
+            "entry": 0.7018881751185747,
+            "entry_term": 0.0,
+            "event": 0.2796623012736507,
+            "event_given_entry": 0.3984428163737129
+          },
+          "previous_ema": {
+            "dwell_term": 0.1337621460337797,
+            "entry": 0.7879999498265411,
+            "entry_term": 0.03431061803758079,
+            "event": 0.4477350653450112,
+            "event_given_entry": 0.5681917434684725
+          },
+          "target_age": {
+            "dwell_term": 0.10809391318087327,
+            "entry": 0.7460778579631004,
+            "entry_term": 0.01760706168723398,
+            "event": 0.405363276141758,
+            "event_given_entry": 0.5433257022912567
+          }
+        },
+        "windows": 3410
+      }
+    },
+    "450": {
+      "all": {
+        "methods": {
+          "native": {
+            "dwell_term": 0.0,
+            "entry": 0.8459285232237564,
+            "entry_term": 0.0,
+            "event": 0.47646873329408845,
+            "event_given_entry": 0.5632494001719076
+          },
+          "previous_ema": {
+            "dwell_term": 0.13669891268481763,
+            "entry": 0.9144181247520223,
+            "entry_term": 0.03857672697880873,
+            "event": 0.6517443729577148,
+            "event_given_entry": 0.7127421857855879
+          },
+          "target_age": {
+            "dwell_term": 0.10193277052469048,
+            "entry": 0.8824117100875092,
+            "entry_term": 0.02054913311736835,
+            "event": 0.5989506369361473,
+            "event_given_entry": 0.6787655128429212
+          }
+        },
+        "windows": 4994
+      },
+      "nonzero": {
+        "methods": {
+          "native": {
+            "dwell_term": 0.0,
+            "entry": 0.876932628401191,
+            "entry_term": 0.0,
+            "event": 0.5048540744636689,
+            "event_given_entry": 0.575704516074525
+          },
+          "previous_ema": {
+            "dwell_term": 0.1481054918114182,
+            "entry": 0.9488954279066164,
+            "entry_term": 0.04142930866463899,
+            "event": 0.6943888749397261,
+            "event_given_entry": 0.7317865114722241
+          },
+          "target_age": {
+            "dwell_term": 0.09963808254950712,
+            "entry": 0.9107677002536648,
+            "entry_term": 0.019479003667175216,
+            "event": 0.6239711606803513,
+            "event_given_entry": 0.6851046216357523
+          }
+        },
+        "windows": 2595
+      },
+      "zero": {
+        "methods": {
+          "native": {
+            "dwell_term": 0.0,
+            "entry": 0.8052267519236955,
+            "entry_term": 0.0,
+            "event": 0.4207889768520287,
+            "event_given_entry": 0.5225720281234562
+          },
+          "previous_ema": {
+            "dwell_term": 0.12716166996670733,
+            "entry": 0.872160775443717,
+            "entry_term": 0.03497784842132071,
+            "event": 0.5829284952400567,
+            "event_given_entry": 0.6683727492141439
+          },
+          "target_age": {
+            "dwell_term": 0.10389281952648458,
+            "entry": 0.838112452098923,
+            "entry_term": 0.01718514703682854,
+            "event": 0.5418669434153418,
+            "event_given_entry": 0.6465325053437875
+          }
+        },
+        "windows": 2399
+      }
+    }
+  },
+  "walls": 6.406017200089991,
+  "window_count": 21596
+}
