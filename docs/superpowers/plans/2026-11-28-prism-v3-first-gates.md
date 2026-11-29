@@ -78,3 +78,5 @@
 - [x] Test 32-byte T11 gyration anisotropy transfer from ATLAS to native mdCATH development, with disjoint approximately mass-matched supports and the full-history representation control. Record the short-history gains against matched time but no promotion over strong memory. [Shape transfer and replay](../../../reports/MDCATH_V3_T11_GYRATION_SHAPE_V1.md)
 
 - [x] Decompose short-history T11 geometry effects into feedback on drift and dispersion around exact EMA3. Report the large gains over the old homoscedastic anchor and the smaller, mode-dependent incremental shape gain against matched temporal and static feedback. [Shape feedback](../../../reports/MDCATH_V3_T11_SHAPE_FEEDBACK_V1.md)
+
+- [x] Use grouped native T11 free paths to teach one shape/time action. Fit on R0–R2 and independently score R3, R4 and the unseen development cohort. Report hard binding interventions, replica rank instability, and the retrospective ceiling of the five tested actions. [Conditional T11 layout](../../../reports/MDCATH_V3_T11_LAYOUT_POLICY_V1.md)
