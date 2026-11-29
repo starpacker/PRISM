@@ -1,0 +1,20 @@
+{
+  "band": 0.05,
+  "band_status": "provisional, proposed by the analyst, not yet confirmed by the user",
+  "bootstrap": "daa1b6d22e2716ad4a6842f80e06031329ee10319471e378587a547b6bb6fdae",
+  "commit": "d87ca07a14c2661f4766a9d1bc55e7fe631aa993",
+  "leads": [
+    20,
+    50,
+    96
+  ],
+  "min_known": 10,
+  "rule": "At each lead the cluster-equal mean predicted marginal CDF of a component is compared with the observed cumulative onset rate among windows whose onset status is known at that lead (event at or before the lead, or identifiable through at least the lead). A cell is calibrated when the absolute gap is at most the band. A cell with fewer than 10 known windows is reported as INSUFFICIENT.",
+  "sources": {
+    "results/benchmark/mdcath_v3_t16_dual_critics_v1/forecasts.json.gz": "4889c29e911b521027e479a4974cc8fdd96daef6f07d5f4ebc9b3522b30c0b52",
+    "results/benchmark/mdcath_v3_t16_empirical_blocks_v1/forecast_config.json": "708b93f95ad2f84b7b2c53ea7bf0dcbe08124ffd8b21d6a42a3a6d5f0232e7e8",
+    "results/benchmark/mdcath_v3_t16_empirical_blocks_v1/forecasts.json.gz": "baf096fa964815e6d45f94ffdb0eac4f142e224fecb03e43b1bbd6c619c36403",
+    "results/benchmark/mdcath_v3_t16_unfolding_expansion_v1/labels.json.gz": "5c2c28fbd59be9c123527008cadd9ad05806f987c78d3e9d29da56411b38e5e7",
+    "scripts/v3_mdcath_t16_empirical_audit.py": "8f0a8c7aa482c77d7b05ec147aa79c903648e15b94c4ec72abb1a23231188152"
+  }
+}
