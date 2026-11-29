@@ -90,3 +90,5 @@
 - [x] Co-generate T15 subgroup soft contacts from the fixed clock kernel under integer feasibility and match 36-byte temporal feedback. Score hard-fixed representation gains, disjoint region swap and the improved R4 time control with unseen uncertainty. [Soft feedback](../../../reports/MDCATH_V3_T15_SOFT_FEEDBACK_V1.md)
 
 - [x] Audit T15 omitted backbone geometry and observed DSSP after conditioning on the complete legal target prefix and known clock. Replay exact integer-count forecasts at 1/4/16 ns with capacity checks and group-disjoint shuffled controls. Retain meaningful uncertainty about omitted information and the unmet endpoint CRPS gate. [Broad conditional probes](../../../reports/MDCATH_V3_T15_BROAD_CLOSURE_V1.md)
+
+- [x] Measure native Q3 balanced edge exchange after conditioning on the intact target count history, hard subgroup history and global exchange. Replay 60 integer-likelihood probes on unseen, R2 and R3 original windows with same-width region and group-shuffled controls. The measured subgroup exchange fails the frozen nomination gate. [Contact exchange](../../../reports/ATLAS_V3_Q3_CONTACT_EXCHANGE_V1.md)
