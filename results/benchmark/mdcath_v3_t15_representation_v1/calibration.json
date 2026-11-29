@@ -1,0 +1,71 @@
+{
+  "config": "d5447b93d3c3794903e8499f1988fced683bcb7e179cc357e6a6555e502064d3",
+  "model": "af11bb59b1eb4895cea7db22517862bbc45828ec108a1c17dc92107250ee75ff",
+  "rows": [
+    {
+      "calibration_primary": 96,
+      "calibration_windows": 288,
+      "choices": {
+        "compact": "compact/time",
+        "intact": "intact/boundary"
+      },
+      "elapsed_s": 11.105213922448456,
+      "fit_windows": 10732,
+      "primary_risks": {
+        "compact/boundary": 0.027577824142837833,
+        "compact/long": 0.02742623854186333,
+        "compact/swap": 0.027638362355900933,
+        "compact/time": 0.026900045946441593,
+        "intact/boundary": 0.026951234361175087,
+        "intact/long": 0.027000423532764467,
+        "intact/swap": 0.027109783804132856,
+        "intact/time": 0.027175642756414042
+      },
+      "temperature": 320
+    },
+    {
+      "calibration_primary": 96,
+      "calibration_windows": 288,
+      "choices": {
+        "compact": "compact/time",
+        "intact": "intact/boundary"
+      },
+      "elapsed_s": 10.370586478151381,
+      "fit_windows": 10752,
+      "primary_risks": {
+        "compact/boundary": 0.047953602521244997,
+        "compact/long": 0.048489652351829435,
+        "compact/swap": 0.04863556066755516,
+        "compact/time": 0.04782592725173856,
+        "intact/boundary": 0.04709842584980002,
+        "intact/long": 0.04835668780918606,
+        "intact/swap": 0.04822265392925505,
+        "intact/time": 0.047849055665067114
+      },
+      "temperature": 413
+    },
+    {
+      "calibration_primary": 96,
+      "calibration_windows": 288,
+      "choices": {
+        "compact": "compact/time",
+        "intact": "intact/long"
+      },
+      "elapsed_s": 10.462357832118869,
+      "fit_windows": 10748,
+      "primary_risks": {
+        "compact/boundary": 0.055627099703961666,
+        "compact/long": 0.05634213604909101,
+        "compact/swap": 0.05587359231128917,
+        "compact/time": 0.05547605754553902,
+        "intact/boundary": 0.05799248998609295,
+        "intact/long": 0.057339648768741425,
+        "intact/swap": 0.05742051301483512,
+        "intact/time": 0.057893427999996874
+      },
+      "temperature": 450
+    }
+  ],
+  "static": "9a4ee8d05c54c1e673c7958e794f4416b245c90a6dc676464f00a8502ac4244f",
+  "wall_s": 13.459325892850757
+}
