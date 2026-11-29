@@ -1,0 +1,67 @@
+{
+  "areas": [
+    "global",
+    "outer",
+    "inner"
+  ],
+  "assessment": "T11 native mdCATH development at 320 K, original nine-lead first passage and strict two-frame dwell. Check both fixed ATLAS and native mdCATH fits. Do not use development or confirmation for fitting, rank or threshold selection. Separate 3- and 17-frame setups. Both have the same observed histories across arms. Bootstrap sequence clusters.",
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 20261202,
+  "budget_bytes": 32,
+  "commit": "8cc2620ac2b9e857961a3cc819c2267bde8782cc",
+  "draws": 32,
+  "dynamics": "Rank whole residues by distance from the reference center of mass, keeping about half the mass; use the disjoint complement as matched-operator support. Retain current log Rg and three target summaries, or current log Rg and centered shape logit with one past summary each. Shape decoded into [0,1]. Fit one-step task-independent kernels with matching starts and retained bytes. The original target noise is shared by all arms.",
+  "innovation_seeds": [
+    20261128,
+    20261129,
+    20261130
+  ],
+  "leads": 9,
+  "minimum_brier_improvement": 0.01,
+  "origins": [
+    16,
+    43,
+    70,
+    97,
+    124,
+    151,
+    178,
+    205,
+    232
+  ],
+  "representation": "Use original target 17-frame history in every arm, with common static shape. Compare retaining none or the last shape and its causal mean using identical discrete hazard probe and every third training origin. Direct predictions are offline.",
+  "ridge": 0.0001,
+  "rollout_arms": [
+    "time",
+    "global",
+    "outer",
+    "inner"
+  ],
+  "shape_half_life": 2.0,
+  "source_names": [
+    "atlas",
+    "mdcath"
+  ],
+  "sources": {
+    "prism/v2/dynamics.py": "397711356e94592062f481b2565300feeaf418eb62a1c52d11fd6c9dfd26d46a",
+    "prism/v2/streaming_memory.py": "953e28596449b88440ecd5f086bf0cd4dd92be0c11b1751e6fbab759b545be09",
+    "prism/v3/t03_dwell_reference.py": "573619aedd5db131c73aa2ab4f6f7ac740ed199353493b7f6cd8fc835cfef663",
+    "prism/v3/t11_gyration_shape.py": "9c75d70ee6234706fa0b52b8e8fe56a0304707fb69e2e984c667d3ec5ab22ea8",
+    "results/benchmark/mdcath_neural_physical_transfer_v1/audit.json": "d86219f8d598438011608652718e71a14372d78ae6aa1c4b70623564bd613811",
+    "results/benchmark/mdcath_neural_physical_transfer_v1/config.json": "a064cd84a64357f09a34d8355e0d173076bd39879edcd332b89f7d6ca43229d2",
+    "results/benchmark/mdcath_neural_physical_transfer_v1/prefixes.json": "6697515106e6200a9c5f0845449d26c674d9f33cecf9fc2a61b55f161e39f322",
+    "results/benchmark/mdcath_neural_physical_transfer_v1/scores.json": "e12e31232ad115b2aa83ce7385ca63d29bdc6a165b36ccb33a7af75f0c92c912",
+    "scripts/v3_t11_cross_source_shape.py": "d26b400c8fdbdf26851bf1cbfb89c76385784df408369e512f8cc2acfea12554"
+  },
+  "steps": 10,
+  "stride_ns": 1.0,
+  "time_half_lives": [
+    0.0,
+    2.0,
+    8.0
+  ],
+  "widths": [
+    3,
+    17
+  ]
+}
