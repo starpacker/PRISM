@@ -1,0 +1,317 @@
+{
+  "predictions": "27aac16da685d474d7674d503e6172f25037de401d488b20dfdb6d78f5112263",
+  "raw": "56e9a44e4cee1526e31543115c5f1d5fe0e8335ac424d70698b5e768f12e8557",
+  "tracks": {
+    "validation_protein": {
+      "anchor_changes": 1,
+      "clusters": 51,
+      "means": {
+        "attention": 0.1766940759770989,
+        "blind": 0.17670015646654916,
+        "finite_search": 0.17669028181508878,
+        "fixed_boundary": 0.17456275612337346,
+        "pooled": 0.1766940759770989,
+        "shared_boundary": 0.1770527122238591,
+        "task_swap": 0.17670015646654916,
+        "time": 0.20090741045487012
+      },
+      "oracle_regret": 0.002391328657118213,
+      "paired": {
+        "blind": {
+          "ci95": [
+            -1.824146835072149e-05,
+            0.0
+          ],
+          "delta": -6.080489450249749e-06,
+          "relative_gain": 3.4411341630069536e-05
+        },
+        "finite_search": {
+          "ci95": [
+            -0.00025446752006452397,
+            0.00022386298097561407
+          ],
+          "delta": 3.794162010128943e-06,
+          "relative_gain": -2.147351835746214e-05
+        },
+        "fixed_boundary": {
+          "ci95": [
+            0.000850445240642344,
+            0.0035424588356920868
+          ],
+          "delta": 0.002131319853725444,
+          "relative_gain": -0.012209476414425602
+        },
+        "pooled": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0,
+          "relative_gain": 0.0
+        },
+        "shared_boundary": {
+          "ci95": [
+            -0.0006748650533717835,
+            -5.105333222137611e-05
+          ],
+          "delta": -0.0003586362467601911,
+          "relative_gain": 0.0020255902451623564
+        },
+        "task_swap": {
+          "ci95": [
+            -1.824146835072149e-05,
+            0.0
+          ],
+          "delta": -6.080489450249749e-06,
+          "relative_gain": 3.4411341630069536e-05
+        },
+        "time": {
+          "ci95": [
+            -0.03066667440799616,
+            -0.017465890536896872
+          ],
+          "delta": -0.024213334477771215,
+          "relative_gain": 0.12051986745013699
+        }
+      },
+      "pairs": 306,
+      "queries": 102,
+      "selections": {
+        "attention": {
+          "boundary": 4,
+          "collective": 5,
+          "hub": 1,
+          "swap": 1,
+          "toggling": 91
+        },
+        "blind": {
+          "boundary": 4,
+          "collective": 4,
+          "hub": 1,
+          "swap": 1,
+          "toggling": 92
+        },
+        "pooled": {
+          "boundary": 4,
+          "collective": 5,
+          "hub": 1,
+          "swap": 1,
+          "toggling": 91
+        },
+        "task_swap": {
+          "boundary": 4,
+          "collective": 4,
+          "hub": 1,
+          "swap": 1,
+          "toggling": 92
+        }
+      },
+      "valid": 306,
+      "windows": 1428
+    },
+    "validation_replica": {
+      "anchor_changes": 1,
+      "clusters": 30,
+      "means": {
+        "attention": 0.15346444644895132,
+        "blind": 0.15346444644895132,
+        "finite_search": 0.15331929185520965,
+        "fixed_boundary": 0.1523092119550548,
+        "pooled": 0.1534554344029119,
+        "shared_boundary": 0.15341912248115142,
+        "task_swap": 0.15344036068084746,
+        "time": 0.1826188897213421
+      },
+      "oracle_regret": 0.003050457943638107,
+      "paired": {
+        "blind": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0,
+          "relative_gain": 0.0
+        },
+        "finite_search": {
+          "ci95": [
+            -4.715403594005088e-05,
+            0.00044376282722727366
+          ],
+          "delta": 0.00014515459374167539,
+          "relative_gain": -0.0009467470921973309
+        },
+        "fixed_boundary": {
+          "ci95": [
+            -0.00035430664455044295,
+            0.0026609706782404273
+          ],
+          "delta": 0.001155234493896512,
+          "relative_gain": -0.007584797262541132
+        },
+        "pooled": {
+          "ci95": [
+            -4.522116619332106e-05,
+            7.22573043116237e-05
+          ],
+          "delta": 9.012046039424959e-06,
+          "relative_gain": -5.8727447968864865e-05
+        },
+        "shared_boundary": {
+          "ci95": [
+            -0.000395757549766243,
+            0.0004855985997839158
+          ],
+          "delta": 4.532396779990955e-05,
+          "relative_gain": -0.0002954258052509928
+        },
+        "task_swap": {
+          "ci95": [
+            0.0,
+            7.225730431165145e-05
+          ],
+          "delta": 2.4085768103865313e-05,
+          "relative_gain": -0.00015697152950489013
+        },
+        "time": {
+          "ci95": [
+            -0.03845963033351067,
+            -0.019656004323211917
+          ],
+          "delta": -0.02915444327239078,
+          "relative_gain": 0.1596463723817262
+        }
+      },
+      "pairs": 180,
+      "queries": 60,
+      "selections": {
+        "attention": {
+          "boundary": 4,
+          "collective": 2,
+          "hub": 1,
+          "toggling": 53
+        },
+        "blind": {
+          "boundary": 4,
+          "collective": 3,
+          "hub": 1,
+          "toggling": 52
+        },
+        "pooled": {
+          "boundary": 4,
+          "collective": 3,
+          "hub": 2,
+          "toggling": 51
+        },
+        "task_swap": {
+          "boundary": 3,
+          "collective": 2,
+          "hub": 2,
+          "toggling": 53
+        }
+      },
+      "valid": 180,
+      "windows": 840
+    },
+    "validation_replica_3": {
+      "anchor_changes": 3,
+      "clusters": 30,
+      "means": {
+        "attention": 0.17873393898374115,
+        "blind": 0.17869984034158057,
+        "finite_search": 0.17880827462126453,
+        "fixed_boundary": 0.17732976037343598,
+        "pooled": 0.17873393898374115,
+        "shared_boundary": 0.1789065901258789,
+        "task_swap": 0.17843132361104394,
+        "time": 0.2094999299247867
+      },
+      "oracle_regret": 0.0024567385564505367,
+      "paired": {
+        "blind": {
+          "ci95": [
+            0.0,
+            0.0001022959264818657
+          ],
+          "delta": 3.409864216058489e-05,
+          "relative_gain": -0.00019081517977515006
+        },
+        "finite_search": {
+          "ci95": [
+            -0.00020988053551413978,
+            4.1523585784909026e-05
+          ],
+          "delta": -7.433563752337613e-05,
+          "relative_gain": 0.000415728174106178
+        },
+        "fixed_boundary": {
+          "ci95": [
+            -0.000839441228175676,
+            0.003368926150153482
+          ],
+          "delta": 0.0014041786103051734,
+          "relative_gain": -0.007918459977322101
+        },
+        "pooled": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0,
+          "relative_gain": 0.0
+        },
+        "shared_boundary": {
+          "ci95": [
+            -0.0007185727880084432,
+            0.00040194394985833195
+          ],
+          "delta": -0.0001726511421377419,
+          "relative_gain": 0.0009650351170198412
+        },
+        "task_swap": {
+          "ci95": [
+            0.0,
+            0.0008737474759309971
+          ],
+          "delta": 0.0003026153726972125,
+          "relative_gain": -0.0016959767297186623
+        },
+        "time": {
+          "ci95": [
+            -0.041498723923497294,
+            -0.019618539213417673
+          ],
+          "delta": -0.03076599094104554,
+          "relative_gain": 0.14685442115465597
+        }
+      },
+      "pairs": 180,
+      "queries": 60,
+      "selections": {
+        "attention": {
+          "boundary": 5,
+          "collective": 3,
+          "toggling": 52
+        },
+        "blind": {
+          "boundary": 4,
+          "collective": 5,
+          "toggling": 51
+        },
+        "pooled": {
+          "boundary": 5,
+          "collective": 4,
+          "toggling": 51
+        },
+        "task_swap": {
+          "boundary": 4,
+          "collective": 3,
+          "swap": 1,
+          "toggling": 52
+        }
+      },
+      "valid": 180,
+      "windows": 840
+    }
+  },
+  "wall_s": 3.792871456593275
+}
