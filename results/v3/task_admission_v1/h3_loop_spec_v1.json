@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "family": "H3-loop",
+  "contract_digest": "daa1b6d22e2716ad4a6842f80e06031329ee10319471e378587a547b6bb6fdae",
+  "status": "Frozen before any ATLAS frame was read for this family.",
+  "cohort": "The 120 ATLAS R1 training clusters of atlas_v3_auxiliary_opportunity_v2 (config train roster). Confirmation sets and R2/R3 are not read.",
+  "static_definitions": {
+    "reference": "Coordinates of the ATLAS reference PDB, frame 0.",
+    "secondary_structure": "mdtraj simplified DSSP on the reference PDB.",
+    "core": "All residues whose reference DSSP class is H or E.",
+    "loop": "A maximal run of at least 6 consecutive coil residues, not within 5 residues of either chain end, with a core residue directly before and after. At most 2 loops per protein, the longest first, ties by position.",
+    "anchors_near": "4 core C-alpha atoms chosen by farthest-point sampling among core C-alpha within 1.5 nm of the reference loop centroid, starting from the nearest to the centroid, ties by index.",
+    "anchors_far": "Same sampling over the 4 core C-alpha atoms farthest from the loop centroid, applied with the same farthest-point rule among the 40 farthest core atoms, starting from the farthest."
+  },
+  "label": "Loop centroid displacement in nm at origin + 50 frames: superpose the frame on the reference by core C-alpha (Kabsch, equal weights), then norm of (loop C-alpha centroid minus reference loop centroid).",
+  "grid": "0.1 ns frames. Origins every 40 ns from 30 ns to 950 ns. History = 3 consecutive frames ending at the origin. Horizon 50 frames (5 ns). Windows need frame origin+50 to exist.",
+  "oracle": {
+    "question": "Is the loop displacement expressible by a few named distances in the same frame?",
+    "targets": "Same-frame displacement at every origin frame.",
+    "arms": [
+      "nearest single anchor distance + static",
+      "4 near-anchor distances + static",
+      "4 near + 4 far anchor distances + static",
+      "aligned loop centroid vector (3 values) + static, as a ceiling"
+    ],
+    "model": "HistGradientBoostingRegressor, same capacity as the G4 gate, 8-fold leave-cluster-out, report R2 of the displacement."
+  },
+  "gap_arms": {
+    "target": "3-frame scalar displacement history + static (log loop length, log core size, reference loop-to-core-centroid distance, log1p(origin)/ns scale).",
+    "full": "Target arm plus the 3-frame histories of the 4 near-anchor distances."
+  },
+  "gates": "gap = NLL(target) - NLL(full), margin from Contract. Region control (far anchors instead of near anchors) and same-byte gain are run only if the gap gate passes. Budget and retention NOT_RUN.",
+  "model": "HistGradientBoostingRegressor(max_iter 80, learning_rate .08, max_leaf_nodes 7, min_samples_leaf 60, l2 3, no early stopping, random_state 20261130), Gaussian NLL with sigma^2 from 3-fold grouped inner residuals, 8-fold leave-cluster-out, fold = seeded cluster permutation."
+}
