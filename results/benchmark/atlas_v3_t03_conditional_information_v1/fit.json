@@ -1,0 +1,79 @@
+{
+  "clusters": 96,
+  "config_sha256": "3ccaa3e39d4b172b0f8764ed4640ce9c88d87b5aa3eb3156aa1bbf7d0114f418",
+  "fit_seconds": 16.62069356162101,
+  "fits": {
+    "fast": {
+      "effective_risk_rows": 99830.09655470561,
+      "events": 830,
+      "risk_rows": 100347,
+      "seconds": 3.027549684047699,
+      "windows": 2571
+    },
+    "full": {
+      "effective_risk_rows": 99830.09655470561,
+      "events": 830,
+      "risk_rows": 100347,
+      "seconds": 16.31555400788784,
+      "windows": 2571
+    },
+    "full/dynamic": {
+      "effective_risk_rows": 99830.0965547056,
+      "events": 2743,
+      "risk_rows": 339955,
+      "seconds": 12.635607877746224,
+      "windows": 8665
+    },
+    "full/static": {
+      "effective_risk_rows": 99830.0965547056,
+      "events": 2743,
+      "risk_rows": 339955,
+      "seconds": 12.632050341926515,
+      "windows": 8665
+    },
+    "short": {
+      "effective_risk_rows": 99830.09655470561,
+      "events": 830,
+      "risk_rows": 100347,
+      "seconds": 3.1965627251192927,
+      "windows": 2571
+    },
+    "state": {
+      "effective_risk_rows": 99830.09655470561,
+      "events": 830,
+      "risk_rows": 100347,
+      "seconds": 2.792253884486854,
+      "windows": 2571
+    },
+    "state/dynamic": {
+      "effective_risk_rows": 99830.0965547056,
+      "events": 2743,
+      "risk_rows": 339955,
+      "seconds": 6.777795979753137,
+      "windows": 8665
+    },
+    "state/static": {
+      "effective_risk_rows": 99830.0965547056,
+      "events": 2743,
+      "risk_rows": 339955,
+      "seconds": 6.7722370540723205,
+      "windows": 8665
+    },
+    "synthetic_driver": {
+      "effective_risk_rows": 75037.94569347118,
+      "events": 1430,
+      "risk_rows": 74924,
+      "seconds": 1.9263523453846574,
+      "windows": 2571
+    },
+    "synthetic_target": {
+      "effective_risk_rows": 75037.94569347118,
+      "events": 1430,
+      "risk_rows": 74924,
+      "seconds": 2.0579308811575174,
+      "windows": 2571
+    }
+  },
+  "model_sha256": "371cbd0db54221b7cf34082119a3ddf5c11b4031fae53c90a94e270f13269cbd",
+  "worker_seconds": 68.13389478158206
+}
