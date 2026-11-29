@@ -1,0 +1,34 @@
+{
+  "chunks": [
+    1,
+    5,
+    20
+  ],
+  "commit": "34bb2f1a814ac9e41751d163f72ac1f4661ffd38",
+  "donor_index_and_phase_bytes": 8,
+  "donors": "fit-group trajectories of the frozen T16 expansion only; the query sequence group is excluded",
+  "draws": 32,
+  "horizon": 100,
+  "max_block": 20,
+  "neighbours": 12,
+  "physical_leads": [
+    1,
+    20,
+    50,
+    100
+  ],
+  "relaxation": 8.0,
+  "rolling_state_bytes": 72,
+  "seed": 161131,
+  "selection": "Chunk length minimises calibration cluster-average multi-horizon physical CRPS. Unseen and replica4 windows are not read in this stage. Ties go to the shorter chunk.",
+  "sources": {
+    "prism/v3/t16_dual_critics.py": "b88d861c58111f5b4be01de66d4b95c13ae625d317710a5d3b1284a90cca4e67",
+    "prism/v3/t16_empirical_blocks.py": "cc62bc3d377897163f78d81ab299b3fc89893064c77c7153cbbdeb287a621491",
+    "results/benchmark/mdcath_v3_t16_dual_critics_v1/config.json": "bd5d0fe360f8f7ce0079761237c80dad5fad1f4cb5b2876c7963d1902cf1ce5d",
+    "results/benchmark/mdcath_v3_t16_dual_critics_v1/fit.json": "7a5505a5775b4c114b031687e21819447b7fdbfddbd995013f449ace044c0bbf",
+    "results/benchmark/mdcath_v3_t16_dual_critics_v1/prefixes.json.gz": "5aadc289d1f695c30c28066669e7d9976036893de4ebb1cf03a8e4c1217b6249",
+    "scripts/v3_mdcath_t16_empirical_blocks.py": "73c2fdbf5b514593400d52184bb25adc497c333d85c2177c2426ea126e6b2cd9"
+  },
+  "status": "Selection stage only. Sealed development forecasts and the old-kernel comparison are NOT_RUN.",
+  "stride": 3
+}
