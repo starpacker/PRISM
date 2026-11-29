@@ -35,11 +35,11 @@
     "mdCATH:1e6vA03",
     "mdCATH:2p4sA00"
   ],
-  "commit": "be6c4d4f464fcbe3803b1a2985e4623a451ae578",
+  "commit": "303368607eb5face407397cc102dc27fca22f42a",
   "draws": 48,
   "dynamic_bytes": 20,
   "eval_replica": 4,
-  "evaluation": "Fit and calibrate fixed roles only inside the existing 160 source groups. Temperature has separate physical fits. Use the original 24-domain development cohort and original 24 seen-domain independent R4. Original start 2 and 16 ns endpoint CRPS are primary. Keep all old origins for secondary reporting and preserve exact archived task targets. Used development cohorts only; legacy test and confirmation remain sealed.",
+  "evaluation": "Fit and calibrate fixed roles only inside the existing 160 source groups. Temperature has separate physical fits. The native training loader uses up to 101 frames per replica. Use the original 24-domain development cohort and original 24 seen-domain independent R4. Original start 2 and 16 ns endpoint CRPS are primary. Keep all old origins for secondary reporting and preserve exact archived task targets. Used development cohorts only; legacy test and confirmation remain sealed.",
   "fit_clusters": [
     "mdCATH:1wlfA02",
     "mdCATH:1kvdA00",
@@ -212,10 +212,10 @@
     "prism/instability_data.py": "68e5b038ed090c84c02b37a55d6731e19aef2292c94c8767621e37a5b474ad5d",
     "prism/v3/q3_compact_control.py": "ec2d7d30ef68e22f9069d0835fec54b33a5ae308c11ce97ef3ff5c6ff037ef80",
     "prism/v3/q3_partition_memory.py": "8756244423e72954e2fd597b931a2442e255766a17dcfc9d85f4bbd133fa41ba",
-    "prism/v3/t15_native_contacts.py": "bf2017151fbc9b46d199b79fc33794a05a1c76d1fefde27805605d8798a3820b",
+    "prism/v3/t15_native_contacts.py": "559316bb5d3dc8abbab959917424f75fc392bd574814575d306d73261f6dfa37",
     "results/mdcath_instability/replica.json.gz": "7978614f5b7560bb4ec65ca5ba94f46ef3b238e123766427d02af773fb051fc8",
     "results/mdcath_instability/validation.json.gz": "0ad40cffd0213c772489acbee1a8078586800ce877c1277a27c4e9e6e47865da",
-    "scripts/v3_mdcath_t15_native_contacts.py": "68a183e0a1b51d53363f0bc0387b8348a2ec95d300406d68674c339b0e969819"
+    "scripts/v3_mdcath_t15_native_contacts.py": "5f9aba042a16322563457ecdbb3a77f92e9a41a80f36626b7a5d45e3016d97de"
   },
   "stride_ns": 1.0,
   "temperatures": [
