@@ -58,7 +58,8 @@ def freeze():
                  "The swap is an equally wide disjoint distance-matched assignment from the same graph. "
                  "The 20-byte time arm holds current and previous exact target counts and two target EMAs.",
         evaluation="Fit and calibrate fixed roles only inside the existing 160 source groups. Temperature has "
-                   "separate physical fits. Use the original 24-domain development cohort and original 24 "
+                   "separate physical fits. The native training loader uses up to 101 frames per replica. "
+                   "Use the original 24-domain development cohort and original 24 "
                    "seen-domain independent R4. Original start 2 and 16 ns endpoint CRPS are primary. Keep "
                    "all old origins for secondary reporting and preserve exact archived task targets. "
                    "Used development cohorts only; legacy test and confirmation remain sealed."))
@@ -105,9 +106,11 @@ def native(job):
         for temperature in c["temperatures"]:
             for r in reps:
                 coords = group[str(temperature)][str(r)]["coords"]
-                if coords.attrs["unit"] != "Angstrom" or len(coords) < c["max_frames"] or len(ca_positions) != info["n_residues"]:
+                if (coords.attrs["unit"] != "Angstrom" or len(ca_positions) != info["n_residues"]
+                        or (stage != "train" and index[-1] >= len(coords))):
                     raise ValueError("native T15 trajectory grid does not match the old protocol")
-                ca = coords[index].astype(np.float32)[:, ca_positions, :] * .1
+                available = index[index < len(coords)] if stage == "train" else index
+                ca = coords[available].astype(np.float32)[:, ca_positions, :] * .1
                 edges, lengths = contact.native_edges(ca[0])
                 addons = contact.subgroups(edges, lengths) if stage != "future" else {}
                 count, extra = contact.project(ca, edges, addons)
@@ -202,14 +205,13 @@ def calibrated(c, archive):
         raise ValueError("native T15 calibration split not independent")
     models = fit_models(c, fit)
     primary = c["primary_origin"]
-    primary_index = c["origins"].index(primary)
-    past = np.asarray(c["origins"])[:, None] + np.arange(1-c["observed"], 1)
+    past = primary + np.arange(1-c["observed"], 1)[None, :]
     by_temp = defaultdict(lambda: defaultdict(list))
     for row in test:
         total = np.asarray(row["total"])
         q = row | dict(total=total[past], groups={a: np.asarray(v)[past] for a, v in row["groups"].items()})
         n = row["capacity"]
-        trajectory = model_paths(c, models[str(row["temperature"])], q, c["origins"][primary_index])
+        trajectory = model_paths(c, models[str(row["temperature"])], q, primary)
         risk = crps(trajectory[..., -1, 0] / n, total[primary+c["horizon"]] / n).mean(0)
         by_temp[str(row["temperature"])][row["cluster"]].append(risk)
     scores = {t: np.mean([np.mean(group[k], axis=0) for k in sorted(group)], axis=0) for t, group in by_temp.items()}

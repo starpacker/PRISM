@@ -54,6 +54,8 @@ def fit_time(traces, width, half, recursions, *, ridge=.001, pooling=32):
     rows, response, states = [], [], []
     for total, edges in traces:
         for phase, depth in enumerate(recursions):
+            if len(total) < width + depth + 1 + phase:
+                continue
             windows = sliding_window_view(total, width + depth + 1)[phase::len(recursions)]
             counts, moments = time_state(windows[:, :-1], edges, half)
             rows.append(time_features(counts, moments, edges))
