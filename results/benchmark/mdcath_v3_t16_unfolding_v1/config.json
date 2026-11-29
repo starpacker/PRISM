@@ -1,0 +1,3099 @@
+{
+  "censoring": "Observe each horizon or terminate at the available end of trajectory. Record partial event evidence if dwell is confirmed. Otherwise report last identifiable onset lead and whether follow-up ended administratively, ended early or cannot confirm any onset.",
+  "commit": "306b72bd3b5049d7b8d1554f1173a625b3bafdf7",
+  "condition": "All three legal prefix frames must satisfy Q>0.80, relative Rg<1.05 and DSSP loss<0.25. Each of five consecutive future frames must simultaneously satisfy Q<0.65, relative Rg>1.10, DSSP loss>0.35. First onset is reported only after full dwell confirmation. An origin is fixed on the physical clock. Eligibility uses only that origin's prefix.",
+  "confirmation_hash": "570bc82f72ac17e97e38334c96975a575b7dbeadc98de492470eea4f34f1d38f",
+  "dependency_versions": {
+    "h5py": "3.16.0",
+    "mdtraj": "1.11.2",
+    "numpy": "2.3.3"
+  },
+  "dwell_frames": 5,
+  "event_thresholds": [
+    0.65,
+    1.1,
+    0.35
+  ],
+  "fixed_cohort_hash": "f9d3aef6d494037f5ef44855f169cafcfbcc2534eb26e4ea0c58e0749dfabeb1",
+  "horizons": [
+    20,
+    50,
+    100,
+    200
+  ],
+  "metric": "identifiable-onset CDF Brier",
+  "minimum_event_clusters": {
+    "calibration": 5,
+    "fit": 12,
+    "replica4": 8,
+    "unseen": 8
+  },
+  "native_thresholds": [
+    0.8,
+    1.05,
+    0.25
+  ],
+  "observed_frames": 3,
+  "origins": [
+    2,
+    52,
+    102,
+    152,
+    202
+  ],
+  "primary": [
+    450,
+    100
+  ],
+  "reference": "One static embedded protein PDB, atom aligned through the stored PDB and PSF ordering. C-alpha edges require sequence-index separation >=4 and static distance <0.8 nm. Q is the fraction of those edges with separation <0.8 nm in each generated or native frame. Rg uses all protein PSF masses and divides by the static value. H/G/I and E/B are two regular DSSP classes measured on N/CA/C/O with verified peptide-chain breaks. Loss is the fraction of static regular residues that no longer have their native class.",
+  "roster": {
+    "development": [
+      {
+        "cluster": "mdCATH:2x4mB00",
+        "file": "mdcath_dataset_2x4mB00.h5",
+        "file_stat": [
+          1372977396,
+          1786153798580875368
+        ],
+        "identity": "2x4mB00",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:2v6kA02",
+        "file": "mdcath_dataset_2v6kA02.h5",
+        "file_stat": [
+          665639972,
+          1786460002354636529
+        ],
+        "identity": "2v6kA02",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:4impA02",
+        "file": "mdcath_dataset_4impA02.h5",
+        "file_stat": [
+          1031964272,
+          1786239791887954914
+        ],
+        "identity": "4impA02",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:1gxlA02",
+        "file": "mdcath_dataset_1gxlA02.h5",
+        "file_stat": [
+          400638136,
+          1786688981438804907
+        ],
+        "identity": "1gxlA02",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:4zcnA00",
+        "file": "mdcath_dataset_4zcnA00.h5",
+        "file_stat": [
+          364860364,
+          1786720660559996019
+        ],
+        "identity": "4zcnA00",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:1g8kA04",
+        "file": "mdcath_dataset_1g8kC01.h5",
+        "file_stat": [
+          526402604,
+          1786580951505318745
+        ],
+        "identity": "1g8kC01",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:1txlA00",
+        "file": "mdcath_dataset_1txlA00.h5",
+        "file_stat": [
+          888068280,
+          1786309603292398172
+        ],
+        "identity": "1txlA00",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "ATLAS:1zjc_A",
+        "file": "mdcath_dataset_1zjcA01.h5",
+        "file_stat": [
+          863372436,
+          1786322163715494657
+        ],
+        "identity": "1zjcA01",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:1oj1A00",
+        "file": "mdcath_dataset_1oj1A00.h5",
+        "file_stat": [
+          505872516,
+          1786595352144575920
+        ],
+        "identity": "1oj1A00",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:2i74A00",
+        "file": "mdcath_dataset_2i74A00.h5",
+        "file_stat": [
+          965216332,
+          1786264750605914926
+        ],
+        "identity": "2i74A00",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:2vxgB02",
+        "file": "mdcath_dataset_2vxgB02.h5",
+        "file_stat": [
+          465747540,
+          1786638678484133543
+        ],
+        "identity": "2vxgB02",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:3mk7A00",
+        "file": "mdcath_dataset_3mk7C03.h5",
+        "file_stat": [
+          352493228,
+          1786727735656024982
+        ],
+        "identity": "3mk7C03",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:4rajA00",
+        "file": "mdcath_dataset_4rajA00.h5",
+        "file_stat": [
+          930020428,
+          1786283366710429803
+        ],
+        "identity": "4rajA00",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:1hzmA00",
+        "file": "mdcath_dataset_1hzmA00.h5",
+        "file_stat": [
+          726901960,
+          1786405971591506120
+        ],
+        "identity": "1hzmA00",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:3h6zA03",
+        "file": "mdcath_dataset_3h6zA03.h5",
+        "file_stat": [
+          532215716,
+          1786577065528588659
+        ],
+        "identity": "3h6zA03",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:3n7mA02",
+        "file": "mdcath_dataset_3n7mA02.h5",
+        "file_stat": [
+          1016480388,
+          1786245728000042349
+        ],
+        "identity": "3n7mA02",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:1aw8B00",
+        "file": "mdcath_dataset_1aw8B00.h5",
+        "file_stat": [
+          405939004,
+          1786685940391848215
+        ],
+        "identity": "1aw8B00",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:4gnsA03",
+        "file": "mdcath_dataset_4gnsA03.h5",
+        "file_stat": [
+          593340248,
+          1786514795933936469
+        ],
+        "identity": "4gnsA03",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:2ivfB00",
+        "file": "mdcath_dataset_2ivfC00.h5",
+        "file_stat": [
+          1060390300,
+          1786230547859877005
+        ],
+        "identity": "2ivfC00",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:2ynqA00",
+        "file": "mdcath_dataset_2ynqA00.h5",
+        "file_stat": [
+          751420240,
+          1786388144067345356
+        ],
+        "identity": "2ynqA00",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:2p65A00",
+        "file": "mdcath_dataset_2p65A00.h5",
+        "file_stat": [
+          946673648,
+          1786272553169343109
+        ],
+        "identity": "2p65A00",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:2lqjA00",
+        "file": "mdcath_dataset_2lqjA00.h5",
+        "file_stat": [
+          478240236,
+          1786626114019614666
+        ],
+        "identity": "2lqjA00",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:2kk2A00",
+        "file": "mdcath_dataset_2kk2A00.h5",
+        "file_stat": [
+          277784152,
+          1786761568159335595
+        ],
+        "identity": "2kk2A00",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:4d1eA04",
+        "file": "mdcath_dataset_4d1eA04.h5",
+        "file_stat": [
+          313447120,
+          1786747185208937390
+        ],
+        "identity": "4d1eA04",
+        "replicas": [
+          4
+        ],
+        "track": "unseen"
+      },
+      {
+        "cluster": "mdCATH:4zpxA02",
+        "file": "mdcath_dataset_4zpxA02.h5",
+        "file_stat": [
+          418403876,
+          1786676621285325317
+        ],
+        "identity": "4zpxA02",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "ATLAS:1tt8_A",
+        "file": "mdcath_dataset_1xlrA00.h5",
+        "file_stat": [
+          799223432,
+          1786353877802488464
+        ],
+        "identity": "1xlrA00",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:2l25A00",
+        "file": "mdcath_dataset_2l25A00.h5",
+        "file_stat": [
+          721555392,
+          1786410462664460764
+        ],
+        "identity": "2l25A00",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:2hoxA01",
+        "file": "mdcath_dataset_2hoxA03.h5",
+        "file_stat": [
+          595389256,
+          1786513257465995257
+        ],
+        "identity": "2hoxA03",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:1vsaE00",
+        "file": "mdcath_dataset_1vsaT01.h5",
+        "file_stat": [
+          462089220,
+          1786642588469208780
+        ],
+        "identity": "1vsaT01",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:2mutA00",
+        "file": "mdcath_dataset_2mutA00.h5",
+        "file_stat": [
+          526652356,
+          1786580367603098512
+        ],
+        "identity": "2mutA00",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:2ndpA00",
+        "file": "mdcath_dataset_2ndpA00.h5",
+        "file_stat": [
+          550499720,
+          1786561711884488328
+        ],
+        "identity": "2ndpA00",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:1wlfA02",
+        "file": "mdcath_dataset_1wlfA02.h5",
+        "file_stat": [
+          390500632,
+          1786699490540258417
+        ],
+        "identity": "1wlfA02",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:1id3B00",
+        "file": "mdcath_dataset_1id3B00.h5",
+        "file_stat": [
+          375064408,
+          1786712725748168770
+        ],
+        "identity": "1id3B00",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:3ik4A02",
+        "file": "mdcath_dataset_3ik4A02.h5",
+        "file_stat": [
+          1124111048,
+          1786212769822657481
+        ],
+        "identity": "3ik4A02",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:4ktyB04",
+        "file": "mdcath_dataset_4ktyB04.h5",
+        "file_stat": [
+          487454460,
+          1786617032956243467
+        ],
+        "identity": "4ktyB04",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:1crkA02",
+        "file": "mdcath_dataset_1crkA02.h5",
+        "file_stat": [
+          1320610288,
+          1786163152027004919
+        ],
+        "identity": "1crkA02",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:1y6dA00",
+        "file": "mdcath_dataset_1y6dA00.h5",
+        "file_stat": [
+          531038000,
+          1786578388130653485
+        ],
+        "identity": "1y6dA00",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:2losA00",
+        "file": "mdcath_dataset_2losA00.h5",
+        "file_stat": [
+          557332025,
+          1786555280055317349
+        ],
+        "identity": "2losA00",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:2ifsA00",
+        "file": "mdcath_dataset_2ifsA00.h5",
+        "file_stat": [
+          852803640,
+          1786326535871338840
+        ],
+        "identity": "2ifsA00",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:2dohX00",
+        "file": "mdcath_dataset_2dohX00.h5",
+        "file_stat": [
+          783369768,
+          1786363319716227653
+        ],
+        "identity": "2dohX00",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:3a21A02",
+        "file": "mdcath_dataset_3a21A02.h5",
+        "file_stat": [
+          444369328,
+          1786656666387210159
+        ],
+        "identity": "3a21A02",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:2pf5D00",
+        "file": "mdcath_dataset_2pf5D00.h5",
+        "file_stat": [
+          502580652,
+          1786597480096655094
+        ],
+        "identity": "2pf5D00",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:1e6vA03",
+        "file": "mdcath_dataset_1e6vC00.h5",
+        "file_stat": [
+          1184845176,
+          1786197618810639960
+        ],
+        "identity": "1e6vC00",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:1waaE00",
+        "file": "mdcath_dataset_1waaE00.h5",
+        "file_stat": [
+          423558500,
+          1786672518899293130
+        ],
+        "identity": "1waaE00",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:2ivxB01",
+        "file": "mdcath_dataset_2ivxB01.h5",
+        "file_stat": [
+          744584420,
+          1786391488869119345
+        ],
+        "identity": "2ivxB01",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:4oelA02",
+        "file": "mdcath_dataset_4oelB00.h5",
+        "file_stat": [
+          334949176,
+          1786736564339157720
+        ],
+        "identity": "4oelB00",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:1reoA03",
+        "file": "mdcath_dataset_1reoA03.h5",
+        "file_stat": [
+          466610260,
+          1786637968994322606
+        ],
+        "identity": "1reoA03",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      },
+      {
+        "cluster": "mdCATH:3w6bB00",
+        "file": "mdcath_dataset_3w6bB00.h5",
+        "file_stat": [
+          735803024,
+          1786398194410632459
+        ],
+        "identity": "3w6bB00",
+        "replicas": [
+          4
+        ],
+        "track": "replica4"
+      }
+    ],
+    "train": [
+      {
+        "cluster": "mdCATH:4lrzE01",
+        "file": "mdcath_dataset_4lrzE01.h5",
+        "file_stat": [
+          889414468,
+          1786309200225504843
+        ],
+        "identity": "4lrzE01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:2n3gA00",
+        "file": "mdcath_dataset_2n3gA00.h5",
+        "file_stat": [
+          365665964,
+          1786719964391304477
+        ],
+        "identity": "2n3gA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:4ap2B02",
+        "file": "mdcath_dataset_4ap2B02.h5",
+        "file_stat": [
+          667821108,
+          1786456730903363392
+        ],
+        "identity": "4ap2B02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1zcaA02",
+        "file": "mdcath_dataset_1zcaA02.h5",
+        "file_stat": [
+          596968076,
+          1786512314937060021
+        ],
+        "identity": "1zcaA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1ygyB03",
+        "file": "mdcath_dataset_1ygyB03.h5",
+        "file_stat": [
+          621209480,
+          1786494435801400750
+        ],
+        "identity": "1ygyB03",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1qhhA00",
+        "file": "mdcath_dataset_1qhhB02.h5",
+        "file_stat": [
+          487605188,
+          1786617167635636932
+        ],
+        "identity": "1qhhB02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1zczA03",
+        "file": "mdcath_dataset_1zczA03.h5",
+        "file_stat": [
+          582247020,
+          1786527375730640362
+        ],
+        "identity": "1zczA03",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:1tdpA00",
+        "file": "mdcath_dataset_1tdpA00.h5",
+        "file_stat": [
+          539146188,
+          1786570688816178454
+        ],
+        "identity": "1tdpA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "ATLAS:1fcz_A",
+        "file": "mdcath_dataset_4n73A00.h5",
+        "file_stat": [
+          902909124,
+          1786302254818346725
+        ],
+        "identity": "4n73A00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3x1lB02",
+        "file": "mdcath_dataset_3x1lB02.h5",
+        "file_stat": [
+          352339384,
+          1786727778917059612
+        ],
+        "identity": "3x1lB02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:5ilbA02",
+        "file": "mdcath_dataset_5ilbA02.h5",
+        "file_stat": [
+          773268896,
+          1786372219503754333
+        ],
+        "identity": "5ilbA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:2xfdA00",
+        "file": "mdcath_dataset_2xfdA00.h5",
+        "file_stat": [
+          516174304,
+          1786588709202888340
+        ],
+        "identity": "2xfdA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3o48A01",
+        "file": "mdcath_dataset_3o48A01.h5",
+        "file_stat": [
+          591546036,
+          1786520150069339177
+        ],
+        "identity": "3o48A01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3zxsA03",
+        "file": "mdcath_dataset_3zxsA04.h5",
+        "file_stat": [
+          361915524,
+          1786722286305135953
+        ],
+        "identity": "3zxsA04",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3hl8A03",
+        "file": "mdcath_dataset_3hl8A03.h5",
+        "file_stat": [
+          325456244,
+          1786741348508268896
+        ],
+        "identity": "3hl8A03",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2l1sA00",
+        "file": "mdcath_dataset_2l1sA00.h5",
+        "file_stat": [
+          414092288,
+          1786679970556354958
+        ],
+        "identity": "2l1sA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3pgbA03",
+        "file": "mdcath_dataset_3pgbA03.h5",
+        "file_stat": [
+          585804612,
+          1786524104240079033
+        ],
+        "identity": "3pgbA03",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "ATLAS:1vyi_A",
+        "file": "mdcath_dataset_3oa1B00.h5",
+        "file_stat": [
+          555867447,
+          1786557335672362553
+        ],
+        "identity": "3oa1B00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1ta9B01",
+        "file": "mdcath_dataset_1ta9B01.h5",
+        "file_stat": [
+          706552824,
+          1786419947189772665
+        ],
+        "identity": "1ta9B01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3h0gA05",
+        "file": "mdcath_dataset_3h0gK00.h5",
+        "file_stat": [
+          605547100,
+          1786506083193835690
+        ],
+        "identity": "3h0gK00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2d9vA01",
+        "file": "mdcath_dataset_2d9vA01.h5",
+        "file_stat": [
+          583991340,
+          1786525822019132548
+        ],
+        "identity": "2d9vA01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:1yueA02",
+        "file": "mdcath_dataset_1yueA02.h5",
+        "file_stat": [
+          300506756,
+          1786752390301383494
+        ],
+        "identity": "1yueA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2k0mA00",
+        "file": "mdcath_dataset_2k0mA00.h5",
+        "file_stat": [
+          522194636,
+          1786584100492310116
+        ],
+        "identity": "2k0mA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "ATLAS:1ouw_C",
+        "file": "mdcath_dataset_4ddnA00.h5",
+        "file_stat": [
+          716395804,
+          1786413768989158217
+        ],
+        "identity": "4ddnA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:3hugD00",
+        "file": "mdcath_dataset_3hugD00.h5",
+        "file_stat": [
+          299813060,
+          1786752819706113623
+        ],
+        "identity": "3hugD00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1m56C01",
+        "file": "mdcath_dataset_1m56C01.h5",
+        "file_stat": [
+          320169084,
+          1786744084744516715
+        ],
+        "identity": "1m56C01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3py9A04",
+        "file": "mdcath_dataset_3py9A04.h5",
+        "file_stat": [
+          405739860,
+          1786685956403519252
+        ],
+        "identity": "3py9A04",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3qt2A01",
+        "file": "mdcath_dataset_3qt2A01.h5",
+        "file_stat": [
+          488385136,
+          1786616033829157907
+        ],
+        "identity": "3qt2A01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2la7A01",
+        "file": "mdcath_dataset_2la7A01.h5",
+        "file_stat": [
+          616053964,
+          1786497885733551650
+        ],
+        "identity": "2la7A01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1za7A00",
+        "file": "mdcath_dataset_1za7A00.h5",
+        "file_stat": [
+          679972296,
+          1786445225744522759
+        ],
+        "identity": "1za7A00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:1zu0A03",
+        "file": "mdcath_dataset_1zu0A03.h5",
+        "file_stat": [
+          1124333716,
+          1786212581355758928
+        ],
+        "identity": "1zu0A03",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1fod100",
+        "file": "mdcath_dataset_1fod100.h5",
+        "file_stat": [
+          976280788,
+          1786260744864605724
+        ],
+        "identity": "1fod100",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1ldjA05",
+        "file": "mdcath_dataset_1ldjA05.h5",
+        "file_stat": [
+          351191228,
+          1786728315881131106
+        ],
+        "identity": "1ldjA05",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1gyzA00",
+        "file": "mdcath_dataset_1gyzA00.h5",
+        "file_stat": [
+          291008260,
+          1786756353200597531
+        ],
+        "identity": "1gyzA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1bqbA02",
+        "file": "mdcath_dataset_1bqbA02.h5",
+        "file_stat": [
+          656176140,
+          1786468839456024373
+        ],
+        "identity": "1bqbA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3do7A02",
+        "file": "mdcath_dataset_3do7A02.h5",
+        "file_stat": [
+          540511904,
+          1786569803689403802
+        ],
+        "identity": "3do7A02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1miwA03",
+        "file": "mdcath_dataset_1miwA03.h5",
+        "file_stat": [
+          476304608,
+          1786628474476897629
+        ],
+        "identity": "1miwA03",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1ameA00",
+        "file": "mdcath_dataset_1ameA00.h5",
+        "file_stat": [
+          301312120,
+          1786751854847041371
+        ],
+        "identity": "1ameA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "ATLAS:2xu8_B",
+        "file": "mdcath_dataset_2xu8A00.h5",
+        "file_stat": [
+          614828164,
+          1786499559925980972
+        ],
+        "identity": "2xu8A00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1nbwB00",
+        "file": "mdcath_dataset_1nbwB00.h5",
+        "file_stat": [
+          487101728,
+          1786618131693769366
+        ],
+        "identity": "1nbwB00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:4xk8F00",
+        "file": "mdcath_dataset_4xk8F00.h5",
+        "file_stat": [
+          797091464,
+          1786356576581589591
+        ],
+        "identity": "4xk8F00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3pm9A01",
+        "file": "mdcath_dataset_3pm9A04.h5",
+        "file_stat": [
+          422188984,
+          1786673774314131826
+        ],
+        "identity": "3pm9A04",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2i6hA02",
+        "file": "mdcath_dataset_2i6hA02.h5",
+        "file_stat": [
+          516216820,
+          1786588838007582642
+        ],
+        "identity": "2i6hA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2c10A02",
+        "file": "mdcath_dataset_2c10A02.h5",
+        "file_stat": [
+          629679068,
+          1786487927012762351
+        ],
+        "identity": "2c10A02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1khcA01",
+        "file": "mdcath_dataset_1khcA01.h5",
+        "file_stat": [
+          314668948,
+          1786746506300902127
+        ],
+        "identity": "1khcA01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3vk8A02",
+        "file": "mdcath_dataset_3vk8A02.h5",
+        "file_stat": [
+          817213140,
+          1786345813456348510
+        ],
+        "identity": "3vk8A02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3htxA01",
+        "file": "mdcath_dataset_3htxA01.h5",
+        "file_stat": [
+          373335140,
+          1786714052785021255
+        ],
+        "identity": "3htxA01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3ohmB04",
+        "file": "mdcath_dataset_3ohmB04.h5",
+        "file_stat": [
+          888276304,
+          1786309668158985689
+        ],
+        "identity": "3ohmB04",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2xxpA01",
+        "file": "mdcath_dataset_2xxpA01.h5",
+        "file_stat": [
+          549787200,
+          1786561747809577771
+        ],
+        "identity": "2xxpA01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:4ioyX02",
+        "file": "mdcath_dataset_4ioyX02.h5",
+        "file_stat": [
+          587638384,
+          1786522152263366938
+        ],
+        "identity": "4ioyX02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3nznA00",
+        "file": "mdcath_dataset_3nznA00.h5",
+        "file_stat": [
+          518943856,
+          1786586466651415794
+        ],
+        "identity": "3nznA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3ho7A02",
+        "file": "mdcath_dataset_3ho7A02.h5",
+        "file_stat": [
+          538929524,
+          1786570954443741489
+        ],
+        "identity": "3ho7A02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "ATLAS:4z3x_A",
+        "file": "mdcath_dataset_4z3xA03.h5",
+        "file_stat": [
+          869895260,
+          1786318179664943032
+        ],
+        "identity": "4z3xA03",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1eb6A00",
+        "file": "mdcath_dataset_1eb6A00.h5",
+        "file_stat": [
+          766290352,
+          1786379157341795012
+        ],
+        "identity": "1eb6A00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3uh0A02",
+        "file": "mdcath_dataset_3uh0A02.h5",
+        "file_stat": [
+          639378804,
+          1786481296145789722
+        ],
+        "identity": "3uh0A02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1z3rA00",
+        "file": "mdcath_dataset_1z3rA00.h5",
+        "file_stat": [
+          454756660,
+          1786648116827698113
+        ],
+        "identity": "1z3rA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3s0yA01",
+        "file": "mdcath_dataset_3s0yA01.h5",
+        "file_stat": [
+          900106628,
+          1786304690438836821
+        ],
+        "identity": "3s0yA01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1tujA00",
+        "file": "mdcath_dataset_1tujA00.h5",
+        "file_stat": [
+          564423840,
+          1786544062013972186
+        ],
+        "identity": "1tujA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:5iqlA00",
+        "file": "mdcath_dataset_5iqlA00.h5",
+        "file_stat": [
+          649351940,
+          1786472826255271835
+        ],
+        "identity": "5iqlA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:4j8qA01",
+        "file": "mdcath_dataset_4j8qA01.h5",
+        "file_stat": [
+          361610708,
+          1786722724842003633
+        ],
+        "identity": "4j8qA01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3af5A02",
+        "file": "mdcath_dataset_3af5A02.h5",
+        "file_stat": [
+          373706880,
+          1786713597471793600
+        ],
+        "identity": "3af5A02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1evlA01",
+        "file": "mdcath_dataset_1evlA01.h5",
+        "file_stat": [
+          1371821704,
+          1786153457374665796
+        ],
+        "identity": "1evlA01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2kwbA00",
+        "file": "mdcath_dataset_2kwbA00.h5",
+        "file_stat": [
+          971176736,
+          1786262461456067186
+        ],
+        "identity": "2kwbA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:4akrA01",
+        "file": "mdcath_dataset_4akrA01.h5",
+        "file_stat": [
+          498069548,
+          1786601251695824238
+        ],
+        "identity": "4akrA01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:4zpxA02",
+        "file": "mdcath_dataset_4zpxA02.h5",
+        "file_stat": [
+          418403876,
+          1786676621285325317
+        ],
+        "identity": "4zpxA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "ATLAS:1tt8_A",
+        "file": "mdcath_dataset_1xlrA00.h5",
+        "file_stat": [
+          799223432,
+          1786353877802488464
+        ],
+        "identity": "1xlrA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2l25A00",
+        "file": "mdcath_dataset_2l25A00.h5",
+        "file_stat": [
+          721555392,
+          1786410462664460764
+        ],
+        "identity": "2l25A00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2hoxA01",
+        "file": "mdcath_dataset_2hoxA03.h5",
+        "file_stat": [
+          595389256,
+          1786513257465995257
+        ],
+        "identity": "2hoxA03",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1vsaE00",
+        "file": "mdcath_dataset_1vsaT01.h5",
+        "file_stat": [
+          462089220,
+          1786642588469208780
+        ],
+        "identity": "1vsaT01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:2mutA00",
+        "file": "mdcath_dataset_2mutA00.h5",
+        "file_stat": [
+          526652356,
+          1786580367603098512
+        ],
+        "identity": "2mutA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:2ndpA00",
+        "file": "mdcath_dataset_2ndpA00.h5",
+        "file_stat": [
+          550499720,
+          1786561711884488328
+        ],
+        "identity": "2ndpA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1wlfA02",
+        "file": "mdcath_dataset_1wlfA02.h5",
+        "file_stat": [
+          390500632,
+          1786699490540258417
+        ],
+        "identity": "1wlfA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1id3B00",
+        "file": "mdcath_dataset_1id3B00.h5",
+        "file_stat": [
+          375064408,
+          1786712725748168770
+        ],
+        "identity": "1id3B00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:3ik4A02",
+        "file": "mdcath_dataset_3ik4A02.h5",
+        "file_stat": [
+          1124111048,
+          1786212769822657481
+        ],
+        "identity": "3ik4A02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:4ktyB04",
+        "file": "mdcath_dataset_4ktyB04.h5",
+        "file_stat": [
+          487454460,
+          1786617032956243467
+        ],
+        "identity": "4ktyB04",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1crkA02",
+        "file": "mdcath_dataset_1crkA02.h5",
+        "file_stat": [
+          1320610288,
+          1786163152027004919
+        ],
+        "identity": "1crkA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1y6dA00",
+        "file": "mdcath_dataset_1y6dA00.h5",
+        "file_stat": [
+          531038000,
+          1786578388130653485
+        ],
+        "identity": "1y6dA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2losA00",
+        "file": "mdcath_dataset_2losA00.h5",
+        "file_stat": [
+          557332025,
+          1786555280055317349
+        ],
+        "identity": "2losA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2ifsA00",
+        "file": "mdcath_dataset_2ifsA00.h5",
+        "file_stat": [
+          852803640,
+          1786326535871338840
+        ],
+        "identity": "2ifsA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:2dohX00",
+        "file": "mdcath_dataset_2dohX00.h5",
+        "file_stat": [
+          783369768,
+          1786363319716227653
+        ],
+        "identity": "2dohX00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3a21A02",
+        "file": "mdcath_dataset_3a21A02.h5",
+        "file_stat": [
+          444369328,
+          1786656666387210159
+        ],
+        "identity": "3a21A02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2pf5D00",
+        "file": "mdcath_dataset_2pf5D00.h5",
+        "file_stat": [
+          502580652,
+          1786597480096655094
+        ],
+        "identity": "2pf5D00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1e6vA03",
+        "file": "mdcath_dataset_1e6vC00.h5",
+        "file_stat": [
+          1184845176,
+          1786197618810639960
+        ],
+        "identity": "1e6vC00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:1waaE00",
+        "file": "mdcath_dataset_1waaE00.h5",
+        "file_stat": [
+          423558500,
+          1786672518899293130
+        ],
+        "identity": "1waaE00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2ivxB01",
+        "file": "mdcath_dataset_2ivxB01.h5",
+        "file_stat": [
+          744584420,
+          1786391488869119345
+        ],
+        "identity": "2ivxB01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:4oelA02",
+        "file": "mdcath_dataset_4oelB00.h5",
+        "file_stat": [
+          334949176,
+          1786736564339157720
+        ],
+        "identity": "4oelB00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1reoA03",
+        "file": "mdcath_dataset_1reoA03.h5",
+        "file_stat": [
+          466610260,
+          1786637968994322606
+        ],
+        "identity": "1reoA03",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3w6bB00",
+        "file": "mdcath_dataset_3w6bB00.h5",
+        "file_stat": [
+          735803024,
+          1786398194410632459
+        ],
+        "identity": "3w6bB00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2kq1A01",
+        "file": "mdcath_dataset_2kq1A01.h5",
+        "file_stat": [
+          445624856,
+          1786655833618889149
+        ],
+        "identity": "2kq1A01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1h3zA00",
+        "file": "mdcath_dataset_1h3zA00.h5",
+        "file_stat": [
+          516873848,
+          1786588711770825294
+        ],
+        "identity": "1h3zA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2p4sA00",
+        "file": "mdcath_dataset_2p4sA00.h5",
+        "file_stat": [
+          1451812372,
+          1786839658861834281
+        ],
+        "identity": "2p4sA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:1gdjA00",
+        "file": "mdcath_dataset_1gdjA00.h5",
+        "file_stat": [
+          706114128,
+          1786421177543522084
+        ],
+        "identity": "1gdjA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1v5mA00",
+        "file": "mdcath_dataset_1v5mA00.h5",
+        "file_stat": [
+          616029996,
+          1786498624683724982
+        ],
+        "identity": "1v5mA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1u0bB02",
+        "file": "mdcath_dataset_1u0bB02.h5",
+        "file_stat": [
+          711429092,
+          1786416709523391554
+        ],
+        "identity": "1u0bB02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1e94E03",
+        "file": "mdcath_dataset_1e94E03.h5",
+        "file_stat": [
+          488506868,
+          1786615494696983031
+        ],
+        "identity": "1e94E03",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:4xrtA02",
+        "file": "mdcath_dataset_4xrtA02.h5",
+        "file_stat": [
+          722570036,
+          1786409453263425967
+        ],
+        "identity": "4xrtA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1xo0A01",
+        "file": "mdcath_dataset_1xo0A01.h5",
+        "file_stat": [
+          549651676,
+          1786562262554187229
+        ],
+        "identity": "1xo0A01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:5fswA02",
+        "file": "mdcath_dataset_5fswA02.h5",
+        "file_stat": [
+          375110872,
+          1786712832265995628
+        ],
+        "identity": "5fswA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1wr8A02",
+        "file": "mdcath_dataset_1wr8A02.h5",
+        "file_stat": [
+          342336812,
+          1786733588572506057
+        ],
+        "identity": "1wr8A02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3sfzA01",
+        "file": "mdcath_dataset_3sfzA01.h5",
+        "file_stat": [
+          918737104,
+          1786294568500663712
+        ],
+        "identity": "3sfzA01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:4diw202",
+        "file": "mdcath_dataset_4diw202.h5",
+        "file_stat": [
+          457292452,
+          1786645873763710596
+        ],
+        "identity": "4diw202",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1um8A02",
+        "file": "mdcath_dataset_1um8A02.h5",
+        "file_stat": [
+          475636680,
+          1786629759784044494
+        ],
+        "identity": "1um8A02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1uv4A00",
+        "file": "mdcath_dataset_1uv4A00.h5",
+        "file_stat": [
+          1277039628,
+          1786172720156347104
+        ],
+        "identity": "1uv4A00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1hf2A02",
+        "file": "mdcath_dataset_1hf2A02.h5",
+        "file_stat": [
+          473990068,
+          1786630703831708934
+        ],
+        "identity": "1hf2A02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:3iwcB00",
+        "file": "mdcath_dataset_3iwcB00.h5",
+        "file_stat": [
+          314244384,
+          1786746716433121643
+        ],
+        "identity": "3iwcB00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1nynA00",
+        "file": "mdcath_dataset_1nynA00.h5",
+        "file_stat": [
+          507459336,
+          1786595032697198648
+        ],
+        "identity": "1nynA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:5f47B00",
+        "file": "mdcath_dataset_5f47B00.h5",
+        "file_stat": [
+          841577996,
+          1786331931711675881
+        ],
+        "identity": "5f47B00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "ATLAS:1gnt_A",
+        "file": "mdcath_dataset_1gntA02.h5",
+        "file_stat": [
+          382026848,
+          1786707491499386280
+        ],
+        "identity": "1gntA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:1kvdA00",
+        "file": "mdcath_dataset_1kvdA00.h5",
+        "file_stat": [
+          269739996,
+          1786764318709669107
+        ],
+        "identity": "1kvdA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1wkvA01",
+        "file": "mdcath_dataset_1wkvA01.h5",
+        "file_stat": [
+          350573036,
+          1786728761152658834
+        ],
+        "identity": "1wkvA01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3i5qA02",
+        "file": "mdcath_dataset_3i5qA02.h5",
+        "file_stat": [
+          446333824,
+          1786655244561741402
+        ],
+        "identity": "3i5qA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3k6yA01",
+        "file": "mdcath_dataset_3k6yA02.h5",
+        "file_stat": [
+          486465904,
+          1786617798293879823
+        ],
+        "identity": "3k6yA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:1cpoA00",
+        "file": "mdcath_dataset_1cpoA00.h5",
+        "file_stat": [
+          1314412268,
+          1786843671944640044
+        ],
+        "identity": "1cpoA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3tufB00",
+        "file": "mdcath_dataset_3tufB00.h5",
+        "file_stat": [
+          753401820,
+          1786386954121597208
+        ],
+        "identity": "3tufB00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1c3fA00",
+        "file": "mdcath_dataset_1c3fA00.h5",
+        "file_stat": [
+          1166942296,
+          1786202141217901416
+        ],
+        "identity": "1c3fA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2efpA02",
+        "file": "mdcath_dataset_2efpA02.h5",
+        "file_stat": [
+          523169236,
+          1786582932544891095
+        ],
+        "identity": "2efpA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "ATLAS:1yu5_X",
+        "file": "mdcath_dataset_1qzpA00.h5",
+        "file_stat": [
+          341391408,
+          1786733177040059006
+        ],
+        "identity": "1qzpA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:2qyoA02",
+        "file": "mdcath_dataset_2qyoA02.h5",
+        "file_stat": [
+          1314153544,
+          1786167319695849547
+        ],
+        "identity": "2qyoA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2d7dA04",
+        "file": "mdcath_dataset_2d7dA04.h5",
+        "file_stat": [
+          941976840,
+          1786275714516416298
+        ],
+        "identity": "2d7dA04",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "ATLAS:1d2t_A",
+        "file": "mdcath_dataset_2akcA00.h5",
+        "file_stat": [
+          977011476,
+          1786259946402214334
+        ],
+        "identity": "2akcA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3l6aA01",
+        "file": "mdcath_dataset_3l6aA01.h5",
+        "file_stat": [
+          875732788,
+          1786315640423260573
+        ],
+        "identity": "3l6aA01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3ppsA02",
+        "file": "mdcath_dataset_3ppsA02.h5",
+        "file_stat": [
+          876589440,
+          1786315286913825794
+        ],
+        "identity": "3ppsA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:1c7kA00",
+        "file": "mdcath_dataset_1c7kA00.h5",
+        "file_stat": [
+          578569844,
+          1786529260277000037
+        ],
+        "identity": "1c7kA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:5e1vB00",
+        "file": "mdcath_dataset_5e1vB00.h5",
+        "file_stat": [
+          1376697132,
+          1786153032025963646
+        ],
+        "identity": "5e1vB00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:2nn6G03",
+        "file": "mdcath_dataset_2nn6I02.h5",
+        "file_stat": [
+          643678920,
+          1786478784012058928
+        ],
+        "identity": "2nn6I02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "ATLAS:2fhz_A",
+        "file": "mdcath_dataset_2fhzA00.h5",
+        "file_stat": [
+          559972412,
+          1786552302882482059
+        ],
+        "identity": "2fhzA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:2h21C01",
+        "file": "mdcath_dataset_2h21C01.h5",
+        "file_stat": [
+          1327867228,
+          1786161982697979129
+        ],
+        "identity": "2h21C01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3shsA02",
+        "file": "mdcath_dataset_3shsA02.h5",
+        "file_stat": [
+          417588852,
+          1786677443064851710
+        ],
+        "identity": "3shsA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3i5pA03",
+        "file": "mdcath_dataset_3i5pA03.h5",
+        "file_stat": [
+          1252663468,
+          1786185483757478426
+        ],
+        "identity": "3i5pA03",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "ATLAS:1ux6_A",
+        "file": "mdcath_dataset_1ux6A01.h5",
+        "file_stat": [
+          536591588,
+          1786574193998226302
+        ],
+        "identity": "1ux6A01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3h20A01",
+        "file": "mdcath_dataset_3h20A01.h5",
+        "file_stat": [
+          355886004,
+          1786726423532084007
+        ],
+        "identity": "3h20A01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2ch0A01",
+        "file": "mdcath_dataset_2ch0A01.h5",
+        "file_stat": [
+          487871380,
+          1786618008196718063
+        ],
+        "identity": "2ch0A01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1vw4400",
+        "file": "mdcath_dataset_1vw4L01.h5",
+        "file_stat": [
+          647828452,
+          1786476000836170548
+        ],
+        "identity": "1vw4L01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:5ecwA00",
+        "file": "mdcath_dataset_5ecwA00.h5",
+        "file_stat": [
+          576165148,
+          1786532163559733090
+        ],
+        "identity": "5ecwA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1shxA00",
+        "file": "mdcath_dataset_1shxA00.h5",
+        "file_stat": [
+          634555612,
+          1786484958579902872
+        ],
+        "identity": "1shxA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1lxmA04",
+        "file": "mdcath_dataset_1lxmA04.h5",
+        "file_stat": [
+          351845336,
+          1786728183450885632
+        ],
+        "identity": "1lxmA04",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1ygmA01",
+        "file": "mdcath_dataset_1ygmA01.h5",
+        "file_stat": [
+          433407476,
+          1786665138866800783
+        ],
+        "identity": "1ygmA01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3winC00",
+        "file": "mdcath_dataset_3winE03.h5",
+        "file_stat": [
+          541736684,
+          1786569132038465661
+        ],
+        "identity": "3winE03",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1cjaA02",
+        "file": "mdcath_dataset_1cjaA02.h5",
+        "file_stat": [
+          822902836,
+          1786342307202969667
+        ],
+        "identity": "1cjaA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:3nnkA02",
+        "file": "mdcath_dataset_3nnkA02.h5",
+        "file_stat": [
+          610041540,
+          1786502772628984019
+        ],
+        "identity": "3nnkA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2fm7A00",
+        "file": "mdcath_dataset_2fm7A00.h5",
+        "file_stat": [
+          328197244,
+          1786740478260456356
+        ],
+        "identity": "2fm7A00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "ATLAS:1j0p_A",
+        "file": "mdcath_dataset_2ewiA00.h5",
+        "file_stat": [
+          537737784,
+          1786572496519873605
+        ],
+        "identity": "2ewiA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:2b5eA03",
+        "file": "mdcath_dataset_2b5eA03.h5",
+        "file_stat": [
+          599574652,
+          1786509146516923405
+        ],
+        "identity": "2b5eA03",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:3c8yA01",
+        "file": "mdcath_dataset_3c8yA01.h5",
+        "file_stat": [
+          656529356,
+          1786468421980721878
+        ],
+        "identity": "3c8yA01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1s79A00",
+        "file": "mdcath_dataset_1s79A00.h5",
+        "file_stat": [
+          517265392,
+          1786587721236699583
+        ],
+        "identity": "1s79A00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2zl1A00",
+        "file": "mdcath_dataset_2zl1A00.h5",
+        "file_stat": [
+          623657080,
+          1786491810631536389
+        ],
+        "identity": "2zl1A00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1mhyG01",
+        "file": "mdcath_dataset_1mhyG01.h5",
+        "file_stat": [
+          343418788,
+          1786732450923854214
+        ],
+        "identity": "1mhyG01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3nutB02",
+        "file": "mdcath_dataset_3nutC01.h5",
+        "file_stat": [
+          569443484,
+          1786538566628317182
+        ],
+        "identity": "3nutC01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3zs6A02",
+        "file": "mdcath_dataset_3zs6A02.h5",
+        "file_stat": [
+          596346524,
+          1786512805426593903
+        ],
+        "identity": "3zs6A02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:4es8B01",
+        "file": "mdcath_dataset_4es8B01.h5",
+        "file_stat": [
+          1011051300,
+          1786247003097797177
+        ],
+        "identity": "4es8B01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3nvqA03",
+        "file": "mdcath_dataset_3nvqA03.h5",
+        "file_stat": [
+          435414100,
+          1786663784716791038
+        ],
+        "identity": "3nvqA03",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3b8xA02",
+        "file": "mdcath_dataset_3b8xA02.h5",
+        "file_stat": [
+          664656500,
+          1786460616054195409
+        ],
+        "identity": "3b8xA02",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:4jp0A01",
+        "file": "mdcath_dataset_4jp0A01.h5",
+        "file_stat": [
+          688792148,
+          1786436957561899550
+        ],
+        "identity": "4jp0A01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1sgmA00",
+        "file": "mdcath_dataset_1sgmA00.h5",
+        "file_stat": [
+          826372548,
+          1786340389996935917
+        ],
+        "identity": "1sgmA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3zmrA01",
+        "file": "mdcath_dataset_3zmrA01.h5",
+        "file_stat": [
+          400889660,
+          1786688909139186858
+        ],
+        "identity": "3zmrA01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3o2pA01",
+        "file": "mdcath_dataset_3o2pA01.h5",
+        "file_stat": [
+          561558308,
+          1786550249879191035
+        ],
+        "identity": "3o2pA01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:1uurA01",
+        "file": "mdcath_dataset_1uurA01.h5",
+        "file_stat": [
+          528833632,
+          1786579851909590164
+        ],
+        "identity": "1uurA01",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:2k3oA00",
+        "file": "mdcath_dataset_2k3oA00.h5",
+        "file_stat": [
+          573686592,
+          1786533086837372477
+        ],
+        "identity": "2k3oA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "fit"
+      },
+      {
+        "cluster": "mdCATH:3uulA00",
+        "file": "mdcath_dataset_3uulA00.h5",
+        "file_stat": [
+          538486512,
+          1786571701973103384
+        ],
+        "identity": "3uulA00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      },
+      {
+        "cluster": "mdCATH:1ej8A00",
+        "file": "mdcath_dataset_1ej8A00.h5",
+        "file_stat": [
+          649073032,
+          1786473737501221237
+        ],
+        "identity": "1ej8A00",
+        "replicas": [
+          0,
+          1,
+          2
+        ],
+        "track": "calibration"
+      }
+    ]
+  },
+  "scope": "Initial T16 protocol and coverage audit. Warm-temperature controls are descriptive. Thresholds are frozen before measuring event incidence. The physical first-passage adapter uses existing passage semantics without changing the public grammar or any existing task. Old test and final confirmation remain sealed. This is a measurement on simulated structures.",
+  "sources": {
+    "prism/data.py": "f17affa26acfe79ae68a7f66c790d7cd83b0f9f283ad918d90dac0da51441faa",
+    "prism/v2/registry.py": "038e7f9ffad4f30d6fda01ff17224c26e755c38adf8fdfad2a2e3d8e9c7c572a",
+    "prism/v2/taskspec.py": "a43a50053debefb7f5ee1c29b7ccb949b5279df9a7e7d68ea047d52315d40caa",
+    "prism/v3/t11_gyration_shape.py": "9c75d70ee6234706fa0b52b8e8fe56a0304707fb69e2e984c667d3ec5ab22ea8",
+    "prism/v3/t15_native_contacts.py": "559316bb5d3dc8abbab959917424f75fc392bd574814575d306d73261f6dfa37",
+    "prism/v3/t16_unfolding.py": "d2d68c5ad3c71c9f4dae9f099bffa2630fd09ce5f45bab39952d7854c701c609",
+    "results/benchmark/mdcath_v3_t15_native_contacts_v1/config.json": "fbd7043d28c94b9dac452100965d066311e885fc30ac6ea109ae341165f35218",
+    "scripts/train_mdcath_instability.py": "5cf7811be840dffc3c2e1a7cc7002f5ee1993e525314c0586259b1f0c97ee654",
+    "scripts/v3_mdcath_t16_unfolding.py": "a36e2224eceb0dc9c4e7b0963fefb56beecca8a1f1297c16547f08ae02728876"
+  },
+  "stride_ns": 1,
+  "task": "T16",
+  "task_status_in_base_registry": "partial",
+  "temperatures": [
+    320,
+    413,
+    450
+  ]
+}
