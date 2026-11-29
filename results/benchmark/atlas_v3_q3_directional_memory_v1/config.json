@@ -1,0 +1,361 @@
+{
+  "arms": [
+    "longer",
+    "directional",
+    "selected",
+    "selected_swap"
+  ],
+  "assessment": "Primary screening requires at least 5% reduction and an upper paired 95% bound below zero for selected vs existing split memory, time and memory3. Report selected vs its equal-search disjoint support separately. Estimate current R1 headroom; no inference uses held raw future.",
+  "bootstrap_draws": 5000,
+  "calibration": "Use the previous split-memory per-fold baseline (one tuned choice for each fixed support). Freeze its fitted independent-noise multiplier for all new candidates on that support. Vary q/g half-lives only, refit same drift and covariance family. Rank all candidates in the original independent R1 calibration fold by the unchanged Q3 path score. Archive best longer, best directional, best including baseline, and best disjoint-support choices.",
+  "commit": "1c4b414a8f6c0edd2111b88a083644888044abb1",
+  "draws": 8,
+  "folds": {
+    "ATLAS:1a62_A": 3,
+    "ATLAS:1ail_A": 2,
+    "ATLAS:1b2s_E": 4,
+    "ATLAS:1bxy_A": 1,
+    "ATLAS:1by2_A": 1,
+    "ATLAS:1ctf_A": 1,
+    "ATLAS:1doi_A": 3,
+    "ATLAS:1dtd_B": 3,
+    "ATLAS:1egw_B": 4,
+    "ATLAS:1f3u_G": 2,
+    "ATLAS:1fk5_A": 3,
+    "ATLAS:1g2r_A": 0,
+    "ATLAS:1g6g_A": 1,
+    "ATLAS:1i4m_A": 1,
+    "ATLAS:1ijt_A": 3,
+    "ATLAS:1j2l_A": 3,
+    "ATLAS:1jif_A": 1,
+    "ATLAS:1kpt_A": 3,
+    "ATLAS:1l2p_A": 3,
+    "ATLAS:1m8s_A": 3,
+    "ATLAS:1m9z_A": 4,
+    "ATLAS:1mk0_A": 4,
+    "ATLAS:1njh_A": 4,
+    "ATLAS:1ok0_A": 4,
+    "ATLAS:1pcf_C": 0,
+    "ATLAS:1qau_A": 4,
+    "ATLAS:1tov_A": 3,
+    "ATLAS:1u07_A": 3,
+    "ATLAS:1upt_D": 4,
+    "ATLAS:1utg_A": 4,
+    "ATLAS:1vbw_A": 0,
+    "ATLAS:1vr8_A": 1,
+    "ATLAS:1wq8_A": 0,
+    "ATLAS:1wqj_B": 4,
+    "ATLAS:1x6i_A": 2,
+    "ATLAS:1y0n_A": 3,
+    "ATLAS:1yu5_X": 2,
+    "ATLAS:1z21_A": 2,
+    "ATLAS:1z7k_B": 2,
+    "ATLAS:2ad6_A": 0,
+    "ATLAS:2b1y_A": 2,
+    "ATLAS:2bw3_B": 0,
+    "ATLAS:2cwy_A": 2,
+    "ATLAS:2d28_C": 2,
+    "ATLAS:2e6x_A": 4,
+    "ATLAS:2ftx_A": 1,
+    "ATLAS:2fyg_A": 2,
+    "ATLAS:2g7o_A": 4,
+    "ATLAS:2gib_B": 0,
+    "ATLAS:2i5u_A": 0,
+    "ATLAS:2i9x_A": 2,
+    "ATLAS:2lis_A": 0,
+    "ATLAS:2nqw_A": 0,
+    "ATLAS:2o4t_A": 4,
+    "ATLAS:2oxl_B": 2,
+    "ATLAS:2oy9_B": 0,
+    "ATLAS:2p6v_A": 1,
+    "ATLAS:2qhq_B": 2,
+    "ATLAS:2qsk_A": 3,
+    "ATLAS:2qwo_B": 2,
+    "ATLAS:2wzo_A": 3,
+    "ATLAS:2xdg_A": 0,
+    "ATLAS:2xeu_A": 0,
+    "ATLAS:2y7b_A": 3,
+    "ATLAS:2zfz_D": 0,
+    "ATLAS:3a7l_A": 1,
+    "ATLAS:3agn_A": 1,
+    "ATLAS:3b4q_B": 1,
+    "ATLAS:3bpj_B": 1,
+    "ATLAS:3bqp_B": 2,
+    "ATLAS:3c0f_B": 2,
+    "ATLAS:3e9v_A": 3,
+    "ATLAS:3emi_A": 4,
+    "ATLAS:3fn2_B": 0,
+    "ATLAS:3fpn_A": 3,
+    "ATLAS:3g28_A": 0,
+    "ATLAS:3ga3_A": 0,
+    "ATLAS:3hgl_A": 4,
+    "ATLAS:3hms_A": 0,
+    "ATLAS:3ino_A": 4,
+    "ATLAS:3ipf_A": 0,
+    "ATLAS:3kde_C": 1,
+    "ATLAS:3l9a_X": 3,
+    "ATLAS:3o0g_D": 2,
+    "ATLAS:3omd_B": 1,
+    "ATLAS:3onj_A": 2,
+    "ATLAS:3po8_A": 0,
+    "ATLAS:3tbn_A": 3,
+    "ATLAS:3ueb_E": 1,
+    "ATLAS:3wx4_A": 3,
+    "ATLAS:3zfn_A": 0,
+    "ATLAS:3zrg_B": 4,
+    "ATLAS:3zzo_A": 1,
+    "ATLAS:4cv4_A": 4,
+    "ATLAS:4ebg_A": 1,
+    "ATLAS:4ftf_A": 3,
+    "ATLAS:4gn0_A": 4,
+    "ATLAS:4jmu_A": 2,
+    "ATLAS:4jo7_A": 4,
+    "ATLAS:4ksn_C": 1,
+    "ATLAS:4myy_A": 1,
+    "ATLAS:4qb0_A": 2,
+    "ATLAS:4rr9_A": 2,
+    "ATLAS:4u5h_G": 3,
+    "ATLAS:4wrp_A": 3,
+    "ATLAS:4xqm_A": 4,
+    "ATLAS:5b1n_A": 2,
+    "ATLAS:5b5i_B": 1,
+    "ATLAS:5btz_A": 4,
+    "ATLAS:5cyz_C": 0,
+    "ATLAS:5dje_B": 4,
+    "ATLAS:5n6y_C": 0,
+    "ATLAS:5v0m_A": 0,
+    "ATLAS:5w82_E": 1,
+    "ATLAS:6c0h_A": 1,
+    "ATLAS:6cka_B": 4,
+    "ATLAS:6fub_B": 3,
+    "ATLAS:6l4p_B": 2,
+    "ATLAS:6o2v_A": 2,
+    "ATLAS:7bwf_B": 1
+  },
+  "horizon": 50,
+  "lags": [
+    1,
+    2,
+    5,
+    8
+  ],
+  "layout_budget_bytes": 32,
+  "observed": 21,
+  "pairs": [
+    [
+      "longer",
+      "split_memory"
+    ],
+    [
+      "directional",
+      "split_memory"
+    ],
+    [
+      "selected",
+      "split_memory"
+    ],
+    [
+      "selected",
+      "selected_swap"
+    ],
+    [
+      "selected",
+      "swap_refit"
+    ],
+    [
+      "selected",
+      "time"
+    ],
+    [
+      "selected",
+      "memory3"
+    ]
+  ],
+  "parameter_order": "rows q,g; columns response to values at or above, or below the current memory",
+  "pooling": 32,
+  "previous_24_byte_reference": "memory3",
+  "rates": {
+    "baseline": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "long_both": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "long_g": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "long_q": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "longer_both": [
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "longer_g": [
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "longer_q": [
+      [
+        4,
+        4
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "slow_both_fall": [
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "slow_both_rise": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "slow_g_fall": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "slow_g_rise": [
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "slow_q_fall": [
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "slow_q_rise": [
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "recursions": [
+    0,
+    1,
+    4,
+    12,
+    24,
+    48
+  ],
+  "references": [
+    "split_memory",
+    "swap_refit",
+    "time",
+    "memory3"
+  ],
+  "ridge": 0.001,
+  "scope": "Original 120 R1 groups, five original fit/calibration/held splits, 3,360 held windows. Use original 21 prefix frames, 50 0.1-ns steps, three seeds and eight draws. The independent development and confirmation sets are excluded.",
+  "seed": 20261128,
+  "seeds": [
+    20261128,
+    20261129,
+    20261130
+  ],
+  "sources": {
+    "prism/v3/q3_directional_memory.py": "99e591a75034effffe5d13e74e44c79f06b053ad96902a59b2f8406872212abe",
+    "prism/v3/q3_partition_memory.py": "8756244423e72954e2fd597b931a2442e255766a17dcfc9d85f4bbd133fa41ba",
+    "prism/v3/q3_partition_relaxation.py": "ff695fa4c91c48be1fc8d5aa85b2ee41c3d421b0f4117f1b6fbc51372905ea8e",
+    "results/benchmark/atlas_v3_q3_contact_partition_v1/forecasts.json": "203b9b78f81bd2f487ed088bfc505ff4643f9c27bca755f04228d11807052c9d",
+    "results/benchmark/atlas_v3_q3_contact_partition_v1/r1_0.json.gz": "dd35a71fce7d2846da9c71f2c333a7ee9fc92f0a36445801f818fd2541cf038a",
+    "results/benchmark/atlas_v3_q3_contact_partition_v1/r1_1.json.gz": "6deb39f9052ab5ad8c5ea3bc87d4570870029e81e53f3ec7d9bfe48d0cd8d54c",
+    "results/benchmark/atlas_v3_q3_contact_partition_v1/r1_2.json.gz": "9b0efc04605d38d17cbe6f67f888499958444c63b7915f6ae7a07c9dc5ad6837",
+    "results/benchmark/atlas_v3_q3_contact_partition_v1/r1_3.json.gz": "6ac33b1001d83ed764d4b5fc6b75d017cd83886b4c337d274c4e85a88638d475",
+    "results/benchmark/atlas_v3_q3_contact_partition_v1/r1_4.json.gz": "9616bfc0413bd18c3ae160444c691318ef0d71ffc1e6313814a9ee34bc7b4d9f",
+    "results/benchmark/atlas_v3_q3_contact_v1/future.json.gz": "aa175b000a834e332e8381f46f88d6f340ab1134c7578cbae0a3fc9044392d8f",
+    "results/benchmark/atlas_v3_q3_partition_memory_v1/config.json": "b2c7dea5568deceaf8393d0ca179409ee7a6754a8fd79fb1b68dbed24a175ded",
+    "results/benchmark/atlas_v3_q3_partition_memory_v1/fit_0.json.gz": "289891c94a2e4373cbd4c7df50b79b2c1679d85f4d3a88b274797769fba51534",
+    "results/benchmark/atlas_v3_q3_partition_memory_v1/fit_1.json.gz": "1503759296fc37f2c04900d9cb4bbabe1decd2f0caf74beb00ea3b4929af9dec",
+    "results/benchmark/atlas_v3_q3_partition_memory_v1/fit_2.json.gz": "3c0c300aeeb8d396f9f0a3e8c7705036d34aaf32f423ae815e03d2ef20ca155c",
+    "results/benchmark/atlas_v3_q3_partition_memory_v1/fit_3.json.gz": "5e0c5ad51da6bac86be9012597f8875d1c00c654102831f6881c31297dfeb3e0",
+    "results/benchmark/atlas_v3_q3_partition_memory_v1/fit_4.json.gz": "1ca6fc920ceb9f6635249035554946c28f097cb0d2020eb945b95a918e93470d",
+    "results/benchmark/atlas_v3_q3_partition_memory_v1/forecasts.json": "2931e55d977c72253e0b12342e6642b075e5527008d19abc2cecd75dfe5276b7",
+    "results/benchmark/atlas_v3_q3_partition_memory_v1/paths_0.npz": "ad388769ba5a64e2f77fc61290b79bf9ef5aaab0b1a08639b457b5f04184d938",
+    "results/benchmark/atlas_v3_q3_partition_memory_v1/paths_1.npz": "2d4b31a9d514611cbc72b731b79b6be326df286dbd96d5cb93e5426eb2ddd709",
+    "results/benchmark/atlas_v3_q3_partition_memory_v1/paths_2.npz": "f56ab60bf1ff61c639600b965818cf6c1c2db2abe6efd49e478790044fbeeb0f",
+    "results/benchmark/atlas_v3_q3_partition_memory_v1/paths_3.npz": "7d19f93479a51b0533de768c59a9cdda6acc049f358143515fa5898e470a8a28",
+    "results/benchmark/atlas_v3_q3_partition_memory_v1/paths_4.npz": "5c73407cc56bda3043c46042cb94b64f2631f49da1f8a85141843ce4d8bd866b",
+    "results/benchmark/atlas_v3_q3_partition_memory_v1/prefixes.json.gz": "06eb7a20c8fcef11320ae9a7d900b3f8ccfc80ba2f868e3caf16f3567414b533",
+    "results/benchmark/atlas_v3_q3_partition_memory_v1/scores.json.gz": "f885c97f0037d284df0749dd72e157cb23d5cf5b9c3315136fcb477724e75968",
+    "scripts/v3_rollout_q3_contact_partition.py": "7936a37adda4823bb1b616ab772080f55dd11f27be8d2539cf4406f69dc1d37d",
+    "scripts/v3_rollout_q3_directional_memory.py": "ffdbe8d9d2f9252ae2032060195bb04788d56cb438e088b5b9b56a45cfcb7f22",
+    "scripts/v3_rollout_q3_partition_memory.py": "bce7fe391d5e69470cb6d47a171223f73347adff2901509f93400c6abfcd786e"
+  },
+  "stride_ns": 0.1
+}
