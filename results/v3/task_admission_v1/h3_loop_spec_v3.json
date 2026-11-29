@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "family": "H3-loop",
+  "contract_digest": "daa1b6d22e2716ad4a6842f80e06031329ee10319471e378587a547b6bb6fdae",
+  "status": "Frozen before the trilateration oracle was computed. v1 and v2 results were seen first. Deterministic, no fitting.",
+  "reason": "v2 oracle R2 (0.03 for 4 near anchors, 0.41 for 4 near + 4 far) depends on a shared tree learner recovering each protein's anchor geometry from 96 clusters. That tests the learner, not the grammar.",
+  "method": "For anchors a_k and the reference loop centroid c0, u_k = (c0 - a_k)/|c0 - a_k| from the reference. With delta_d_k = d_k(t) - d_k(ref), solve least squares u_k . dc = delta_d_k for dc, estimate displacement = |dc|. Anchors are the v1 near4 set, then near4 + far4. Same-frame, same window set as v2, last history frame.",
+  "report": "Pearson r and R2 of the estimate against the true same-frame displacement, with 95% cluster-bootstrap intervals; median condition number of the 4-anchor and 8-anchor systems.",
+  "reading": "A high R2 means a few named distances plus static reference geometry express the aligned displacement, so the v2 shortfall was the learner. A low R2 despite good conditioning means the linearization or the anchor choice fails."
+}
