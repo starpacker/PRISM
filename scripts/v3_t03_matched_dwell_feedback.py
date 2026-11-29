@@ -35,8 +35,8 @@ def freeze():
     original = physical.registered()
     fit, cal = original["fit_groups"], original["calibration_groups"]
     if (set(fit) & set(cal) or set(fit) | set(cal) != {r["cluster"] for r in cohort["train"]}
-            or original["rollout"]["seeds"] != existing["seeds"]):
-        raise ValueError("physical calibration and layout matrices use different groups or draws")
+            or original["rollout"]["draws"] != existing["draws"]):
+        raise ValueError("physical calibration and layout matrices use different groups or sample counts")
     inputs = (Path(__file__).resolve().relative_to(Path.cwd()), Path(feedback.__file__),
         Path(matrix.__file__), Path(physical.__file__), matrix.CONFIG, matrix.PREFIX, physical.CONFIG,
         physical.MODEL, physical.FIT, physical.PRED, old_dwell.PREFIX)
@@ -52,6 +52,7 @@ def freeze():
         minimum_effect=existing["minimum_brier"], max_reversal=.1, bootstrap_seed=existing["bootstrap_seed"],
         bootstrap_draws=existing["bootstrap_draws"], outcome_sha256=existing["outcomes_sha256"],
         fit_hop=2, scale_grid=[0.,.5,1.], state_bytes=32, time_half_life_ns=.2,
+        tolerance_nm=existing["tolerance_nm"], historical_matrix_seeds=existing["seeds"],
         novelty="Three inherited causal scalars: current angle, signed observed/lower-bound age and slow .6 ns mobility. "
                 "One extra float64 is either .2 ns mobility or a named current auxiliary measurement. "
                 "Changes to angular departure odds use the current extra value. Auxiliary increments condition "
@@ -62,7 +63,8 @@ def freeze():
                     "Select one shared strength for all operator types and layouts, breaking ties toward zero.",
         evaluation="Original ATLAS T03 49 onset Brier leads, 21 allowed frames, 0.1 ns grid and 5 ns horizon. "
                    "All three development tracks separately. Report common matched support and exact time fallback. "
-                   "Use original task and 0.01 minimum effect. Historical references are scored independently."))
+                   "Use original task and 0.01 minimum effect. Use the inherited dwell innovations for exact "
+                   "path parity. Historical matrix references retain their archived innovations."))
 
 
 def registered():
@@ -85,7 +87,7 @@ def r1_group(argument):
     tasks = [("T03", parent.parse_task(parent.base.rotamer_dsl(site))) for site in sites]
     bank, kinds, traces, anchors, targets = parent.physical_tables(reference, coordinates, tasks)
     contexts = parent.static_context(reference, tasks, bank, kinds)
-    manual = [matrix.manual_support(reference, coordinates, site, .05) for site in sites]
+    manual = [matrix.manual_support(reference, coordinates, site, cfg["tolerance_nm"]) for site in sites]
     groups = []
     for i, ((_, task),(target, ref), context) in enumerate(zip(tasks, targets, contexts, strict=True)):
         _, family, static = old_dwell.earlier.node_context(task.observable, reference, ref)
