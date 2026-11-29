@@ -1,0 +1,31 @@
+{
+  "task": "H3 loop displacement after core alignment, 5 ns horizon, 120 ATLAS R1 training clusters",
+  "commit": "9816423f39b30ef3934bab73e74d67171489e340",
+  "windows": 3720,
+  "coverage": {
+    "clusters": 96,
+    "event_clusters": 52
+  },
+  "event_note": "event windows are those with displacement >= 0.3 nm at the horizon; this threshold is used only for the coverage count",
+  "mean_nll": {
+    "target": -0.6228445064528948,
+    "full": -0.6671588271816329
+  },
+  "gap": {
+    "mean": 0.04687525400021048,
+    "low": 0.013529481532283427,
+    "high": 0.09282109341906424,
+    "clusters": 96,
+    "passed": false
+  },
+  "status": [
+    "REJECT",
+    "target history is sufficient"
+  ],
+  "not_run": [
+    "budget",
+    "gain",
+    "region",
+    "retention"
+  ]
+}
