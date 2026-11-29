@@ -1,0 +1,88 @@
+{
+  "arms": [
+    "anchor",
+    "static/mean",
+    "static/scale",
+    "static/both",
+    "time/mean",
+    "time/scale",
+    "time/both",
+    "global/mean",
+    "global/scale",
+    "global/both",
+    "outer/mean",
+    "outer/scale",
+    "outer/both",
+    "inner/mean",
+    "inner/scale",
+    "inner/both"
+  ],
+  "base_bytes": 16,
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 20261202,
+  "bytes": 32,
+  "calendar": "All both-source fits use exactly the prior training source projections. The already opened mdCATH 320 K development track is reused without fitting. Analysis excludes confirmatory data.",
+  "draws": 32,
+  "files": {
+    "prism/v3/t11_shape_feedback.py": "61418f978dc2964c3e4f9a3cdf28ed0253abe451ea7f0449d836a5bbd1b06a26",
+    "results/benchmark/mdcath_neural_physical_transfer_v1/controls.joblib": "7c0d1ca2eb8559abc448758311e86faec3fee6804ff4bb79a1d13927609a16b1",
+    "results/benchmark/mdcath_neural_physical_transfer_v1/prefixes.json": "6697515106e6200a9c5f0845449d26c674d9f33cecf9fc2a61b55f161e39f322",
+    "results/benchmark/mdcath_neural_physical_transfer_v1/scores.json": "e12e31232ad115b2aa83ce7385ca63d29bdc6a165b36ccb33a7af75f0c92c912",
+    "results/benchmark/mdcath_v3_t11_gyration_shape_v1/config.json": "fc0f5e24fae924646afb50923a476e1c757048a22f4a433a2e4e292867fc66ef",
+    "results/benchmark/mdcath_v3_t11_gyration_shape_v1/prefix.json.gz": "53ccd20f23bbbff3f8a082e53125545998df1304a1325bea8e7137faece1f403",
+    "results/benchmark/mdcath_v3_t11_gyration_shape_v1/summary.json": "5d4bcb069b92361b802de92f9fbc8d98277c2868c8a4f61ba4665b771e43831d",
+    "results/benchmark/mdcath_v3_t11_gyration_shape_v1/train.json.gz": "7156091f5d8f168aa9b7132f449028788f9d5a27b36ceae8f34537bf6640a777",
+    "scripts/v3_t11_shape_feedback.py": "9cd424924d2ec6345418abf7b7061565cb2329b535fab9bc8bfc92caede28506"
+  },
+  "innovation_seeds": [
+    20261128,
+    20261129,
+    20261130
+  ],
+  "leads": 9,
+  "mechanics": "Start from the bit-exact raw-nm EMA3 transition. Test capped shift of conditional mean, dispersion, or both. Shift bound is half of base sigma. Sigma multiplier is limited to [0.5,1.6]. Role-specific heads fit only physical next-state residuals with fixed ridge and Gamma regressions. All models share common static mass/length and reference anisotropy. Time adds mean and mean-square past Rg changes. Shape adds two shape scalars and generates both Rg and shape. Zero feedback still generates shape and must preserve target exactly.",
+  "minimum_brier_improvement": 0.01,
+  "modes": {
+    "global": [
+      "mean",
+      "scale",
+      "both"
+    ],
+    "inner": [
+      "mean",
+      "scale",
+      "both"
+    ],
+    "outer": [
+      "mean",
+      "scale",
+      "both"
+    ],
+    "static": [
+      "mean",
+      "scale",
+      "both"
+    ],
+    "time": [
+      "mean",
+      "scale",
+      "both"
+    ]
+  },
+  "observed_frames": 3,
+  "origins": [
+    16,
+    43,
+    70,
+    97,
+    124,
+    151,
+    178,
+    205,
+    232
+  ],
+  "readout": "Original two-frame onset at nine identifiable leads and same common random numbers. First-step physical Gaussian NLL is separate; no next-state or label input during rollout. Report all prespecified contrasts separately with cluster intervals and original minimum effect.",
+  "source_commit": "80221b460cb5c52a566fb38bc88ada0245b6836d",
+  "steps": 10,
+  "stride_ns": 1.0
+}
