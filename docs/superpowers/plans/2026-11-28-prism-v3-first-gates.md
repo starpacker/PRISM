@@ -62,3 +62,5 @@
 - [ ] Preserve confirmation cohorts for the eventual independent cross-mechanism and cross-source claims. The first gates do not establish strong generalization or an end-to-end GO.
 
 - [x] Cross five 32-byte T03 layouts with matched VAR, circular core, and shared engines plus a separate representation probe. The old shared kernel rewards the learned layout while both new kernels prefer H4, and the manual distance contrast weakens on strict matched support. Phase 01 remains open. [Matched layout matrix](../../../reports/ATLAS_V3_T03_LAYOUT_MATRIX_V1.md)
+
+- [x] Cross the same T03 layout policies with a stronger signed-dwell kernel. Calibrate the 32-byte angular departure feedback on 24 disjoint R1 physical groups, replay the original 24-byte target paths exactly at zero feedback, and preserve strict matched-support and equal-memory controls. The independent development results do not separate the learned and finite spatial choices. [Matched dwell feedback](../../../reports/ATLAS_V3_T03_MATCHED_DWELL_FEEDBACK_V1.md)
