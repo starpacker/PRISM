@@ -1,0 +1,128 @@
+{
+  "description": "A path can be affected only while it has a lower-bound core age. After any first departure the signed state turns positive and never re-enters the adjusted class. The audit checks full path, readout and CDF equality in all windows outside this initial support.",
+  "forecast": "d705dfbdaf4a631a108aca6b683ecd4bc29357c758149b2b3562aa4c70292cae",
+  "scores": "976fa5065b5e6ef33963af25c12365f55d9867beac001923be8197f366784619",
+  "source": "7a9d5375b9573602139f3e9c0e4c8b10f48e6169a637e4772e52f32445d11a17",
+  "tracks": {
+    "validation_protein": {
+      "component_swapped": {
+        "outside_support": {
+          "changed_path_groups": 0,
+          "path_groups": 1212,
+          "windows": 404
+        },
+        "within_support": {
+          "changed_path_groups": 2796,
+          "path_groups": 2829,
+          "windows": 943
+        }
+      },
+      "direct_chi1": {
+        "outside_support": {
+          "changed_path_groups": 0,
+          "means": {
+            "adjusted_brier": 0.22064335808100458,
+            "adjusted_terminal": 0.742801477192753,
+            "base_brier": 0.22064335808100458,
+            "base_terminal": 0.742801477192753,
+            "observed_terminal": 0.5879567770192771
+          },
+          "path_groups": 1008,
+          "windows": 336
+        },
+        "within_support": {
+          "changed_path_groups": 2999,
+          "means": {
+            "adjusted_brier": 0.1041844462678905,
+            "adjusted_terminal": 0.20349353720909422,
+            "base_brier": 0.10539724410660241,
+            "base_terminal": 0.28994532294846914,
+            "observed_terminal": 0.21755848779562156
+          },
+          "path_groups": 3033,
+          "windows": 1011
+        }
+      }
+    },
+    "validation_replica": {
+      "component_swapped": {
+        "outside_support": {
+          "changed_path_groups": 0,
+          "path_groups": 741,
+          "windows": 247
+        },
+        "within_support": {
+          "changed_path_groups": 1691,
+          "path_groups": 1704,
+          "windows": 568
+        }
+      },
+      "direct_chi1": {
+        "outside_support": {
+          "changed_path_groups": 0,
+          "means": {
+            "adjusted_brier": 0.22178666542988157,
+            "adjusted_terminal": 0.729137155847824,
+            "base_brier": 0.22178666542988157,
+            "base_terminal": 0.729137155847824,
+            "observed_terminal": 0.6322985781403632
+          },
+          "path_groups": 687,
+          "windows": 229
+        },
+        "within_support": {
+          "changed_path_groups": 1745,
+          "means": {
+            "adjusted_brier": 0.11434390302419738,
+            "adjusted_terminal": 0.20095915384260613,
+            "base_brier": 0.112029283080026,
+            "base_terminal": 0.2927974949998386,
+            "observed_terminal": 0.23375041685679054
+          },
+          "path_groups": 1758,
+          "windows": 586
+        }
+      }
+    },
+    "validation_replica_3": {
+      "component_swapped": {
+        "outside_support": {
+          "changed_path_groups": 0,
+          "path_groups": 816,
+          "windows": 272
+        },
+        "within_support": {
+          "changed_path_groups": 1565,
+          "path_groups": 1581,
+          "windows": 527
+        }
+      },
+      "direct_chi1": {
+        "outside_support": {
+          "changed_path_groups": 0,
+          "means": {
+            "adjusted_brier": 0.20252789243344277,
+            "adjusted_terminal": 0.7310729505902499,
+            "base_brier": 0.20252789243344277,
+            "base_terminal": 0.7310729505902499,
+            "observed_terminal": 0.6181383596562168
+          },
+          "path_groups": 726,
+          "windows": 242
+        },
+        "within_support": {
+          "changed_path_groups": 1654,
+          "means": {
+            "adjusted_brier": 0.14430475126262265,
+            "adjusted_terminal": 0.2015244297445665,
+            "base_brier": 0.13695629605076354,
+            "base_terminal": 0.2893889736561788,
+            "observed_terminal": 0.30649163615881875
+          },
+          "path_groups": 1671,
+          "windows": 557
+        }
+      }
+    }
+  }
+}
