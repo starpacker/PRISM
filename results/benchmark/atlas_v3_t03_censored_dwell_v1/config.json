@@ -1,0 +1,72 @@
+{
+  "archived": [
+    "dwell",
+    "dwell_frozen_activity",
+    "ar_var",
+    "phase_mixture"
+  ],
+  "arms": {
+    "cap71": [
+      71,
+      false
+    ],
+    "signed21": [
+      21,
+      true
+    ],
+    "signed71": [
+      71,
+      true
+    ]
+  },
+  "assessment": "Use original 49-lead Brier, original two layouts and registered thresholds, common innovations and original bridge. Rank reversals vs both legacy AR/VAR and representation remain separate. Log conditional native departure by known/censored elapsed-age groups after free paths are sealed. Parent tight state uses exactly the same 21 observations and persistent bytes. Historical AR/VAR rank comparison uses three samples; historical VAR21 is a larger-storage direct reference. Only previously exposed development tracks; final confirmation is excluded.",
+  "commit": "15cdb0324df4962259b3fbb2c3b5ebbe229bcb44",
+  "experimental": "Factorial age cap 21/71 and sign marker, with the archived original as 21 unsigned cell. A negative elapsed count means no observed entry since the start of the 21-frame prefix; that lower bound advances only while the simulated angular region remains unchanged. After a simulated region change, the observed run age is reset to positive one.",
+  "fit": "Refit only the departure classifier on the identical 10,080 R1 physical blocks. Match hyperparameters. Leave conditional destination and angular emission frozen; their inputs retain the original capped, unsigned age chart. One extra deterministic classifier feature for all new models measures sign.",
+  "layouts": [
+    "direct_chi1",
+    "component_swapped"
+  ],
+  "rollout": {
+    "age_cap": 21,
+    "criteria": {
+      "bootstrap_draws": 5000,
+      "bootstrap_seed": 20261128,
+      "core_change_abs_error_ceiling": 0.015,
+      "material_brier": 0.01,
+      "rank_reversal_max": 0.1
+    },
+    "decay": 0.8908987181403393,
+    "draws": 32,
+    "history": 21,
+    "horizon": 50,
+    "seeds": [
+      20261128,
+      20261129,
+      20261130
+    ],
+    "stride_ns": 0.1,
+    "tracks": {
+      "validation_protein": 51,
+      "validation_replica": 30,
+      "validation_replica_3": 30
+    }
+  },
+  "sources": {
+    "prism/v3/angular_censor.py": "a14ca521b38c90790039bbecc218410ce2cc849dd06448141331d8099c902af3",
+    "prism/v3/angular_dwell.py": "9415829a2c286e45f15140e827090c3546e7b2b01d834fd35b3b00ccc0bc9972",
+    "prism/v3/angular_phase.py": "35ade40e6a7d460109973c42686241fbc1aaf45149eedcc808058a987283131b",
+    "results/benchmark/atlas_proposed_t03_rollout_v1/fit.json": "f4213f92d94130cf8b876ad1bd5d097ac50c44d58a7d027cdcb4861392296a1d",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/config.json": "2688b5dfed9e944b1a28efd964fb7198c300abce850ed0d9a53909370229a488",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/fit.json": "3788db4261e58acc63c48fef722c5e23ba48f34268420e8b708de81845e8d8bb",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/forecasts.json.gz": "8409a89f321639fb55c651c6d946c07ea212038eb950f92681246952100fe4b3",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/model.joblib": "56915968f718a97a0ff133851f30483c18077587eb686c483c1958e2a75f5b0d",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/prefixes.json.gz": "e67dbe775f303d11670ab01f66af0f2e271f53e0093648c2a783d9bdf0c04332",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/scores.json.gz": "3f4f2a9e7e28864066fb6df827a0b0e95d6ef6c9ee105c10e82095c86e8b9774",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/train_blocks.json.gz": "a7ac7a26f5fe3b2395e779e20e7e9a12541fcf37f766cacfefe54fb18f68c644",
+    "scripts/v3_score_t03_angular_dwell.py": "877138932d635bc10e5babbfd201d0a8484e623a8aacbeee6c576ed0052d979a",
+    "scripts/v3_score_t03_censored_dwell.py": "350cfad6080ad9190ba5a646c909a7dd685e631f993ce1cabc79d57bdd87ec58"
+  },
+  "state_bytes": 24,
+  "truth_sha": "4c7effbe8037ec298e2dfc5c71f250b78b43e94de32f7b4218a476ce519902ad"
+}
