@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "supersedes": "g4_label_spec_v1.json (its result is kept unchanged: gap +0.0278 [+0.0181, +0.0372], REJECT)",
+  "contract_digest": "daa1b6d22e2716ad4a6842f80e06031329ee10319471e378587a547b6bb6fdae",
+  "status": "Frozen before any v2 arm was fitted. The v1 gap result was seen first, so v2 is a retrospective redesign on the same 8,428 collected windows, not an outcome-blind test.",
+  "reason": "v1 full arm included all-edge and other-pair summaries that do not depend on the chosen region. v2 keeps only summaries tied to the queried segment pair.",
+  "data": "results/v3/task_admission_v1/g4_windows.json.gz, unchanged. No new trajectory frames are read.",
+  "arms": {
+    "target": "Same as v1.",
+    "region_full": "Target arm plus the 3-frame retained-fraction histories of segment-1 internal edges, segment-2 internal edges and the pair's three native-length terciles, plus missing-value flags. No all-edge or other-pair summaries.",
+    "wrong_region": "Same columns as region_full, but the five summaries come from the group's other chosen pair at the same replica and origin. Static columns and the target pair history stay those of the queried pair. Edge counts and distances are not matched, which makes this a weaker control than a distance-matched swap."
+  },
+  "windows": "Gap uses all windows. Region gate uses only windows whose group has two chosen pairs. The gap on that subset is reported too.",
+  "model": "Same model, folds, seed and NLL as v1.",
+  "gates": "gap_v2 = NLL(target) - NLL(region_full). region = NLL(wrong_region) - NLL(region_full). Margins from Contract (0.02 and 0.01). Budget, gain and retention NOT_RUN."
+}
