@@ -32,6 +32,7 @@ def freeze():
     cfg=pure.registered()
     original=pure.checked()
     compare,cases=matched.config()
+    _,protocol,_=oriented.registered()
     if (compare["sequence_folds"]!=cfg["sequence_folds"] or len(cases)!=96
             or any(c["replicas"]!=[0,1] or c["track"]!="train" for c in cases)):
         raise ValueError("physical and geometric source cohorts differ")
@@ -43,6 +44,7 @@ def freeze():
                  "recursions","calibration_origins","calibration_seeds","half_ns","stay_pool","destination_pool")},
         commit=base.prior.git("rev-parse","HEAD"),sources={str(p):digest(p) for p in sources},arms=ARMS,
         fit_penalty=.002,time_half_ns=3.,strengths=[0.,.5,1.],storage=dict(base=14,feedback=22),
+        frame_cap=protocol["max_frames"],
         physics="Freeze the existing count/history law and its physical depth policy. Multiply masses for negative, "
                 "zero and positive increments by fitted odds without changing destination conditional on sign. "
                 "A single additional f64 stores either a bounded soft O–N measurement or a causal absolute-count-step "
@@ -94,8 +96,11 @@ def measure(job):
                 entries=[r for r in training["traces"] if (r["temp"],r["replica"])==(temp,replica) and r["query"] in supports]
                 if not entries:
                     continue
-                raw=native[str(temp)][str(replica)]["coords"]
-                coords=np.asarray(raw,dtype=float)/10.
+                trajectory=native[str(temp)][str(replica)]
+                raw=trajectory["coords"]
+                if len(raw)!=len(trajectory["dssp"]) or len(raw)!=trajectory.attrs["numFrames"]:
+                    raise ValueError("native coordinates and DSSP use different physical indices")
+                coords=np.asarray(raw[:doc["frame_cap"]],dtype=float)/10.
                 for q in entries:
                     key=identity(q)
                     allowed=expected[key]
