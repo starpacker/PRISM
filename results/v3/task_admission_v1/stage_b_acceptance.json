@@ -1,0 +1,14 @@
+{
+  "frozen_by": "user decision in session, after the T16 empirical-block calibration had been scored with the same provisional band",
+  "marginal_calibration_band": 0.05,
+  "layout_ranking_reversal_cap": 0.1,
+  "reversal_substantive_margin": 0.01,
+  "min_propagators_for_ranking": 3,
+  "not_a_drag": [
+    "free-rollout score no worse than the strongest same-information control by more than a registered margin",
+    "marginal first-passage CDF gap within the band at every registered cell, or the cell is reported as failed",
+    "layout rankings agree across at least three propagators with reversal rate at or below the cap"
+  ],
+  "note": "The 0.05 band was proposed before the T16 calibration was computed. The user confirmed it afterwards, so it is not a post-hoc choice, but the T16 blocks result (10/18 cells inside) was already seen.",
+  "contract_digest": "daa1b6d22e2716ad4a6842f80e06031329ee10319471e378587a547b6bb6fdae"
+}
