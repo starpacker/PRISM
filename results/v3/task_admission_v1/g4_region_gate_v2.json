@@ -1,0 +1,56 @@
+{
+  "task": "MDCATH-G4 v2, region-tied summaries",
+  "commit": "9b003fd426c0aae1450982f82a9808d61a978177",
+  "spec_sha256": "6a57d3e0751d6b6f97cf079d5dd4acbdabe35ed474049a96ecd37299ec3c6356",
+  "windows_all": 8428,
+  "windows_two_pairs": 7988,
+  "coverage_all": {
+    "clusters": 302,
+    "event_clusters": 264
+  },
+  "coverage_two_pairs": {
+    "clusters": 272,
+    "event_clusters": 235
+  },
+  "mean_nll_all": {
+    "target": -0.360076729435107,
+    "own": -0.3714114961362647
+  },
+  "mean_nll_two_pairs": {
+    "target": -0.3684690476568078,
+    "own": -0.3749746973067649,
+    "wrong": -0.3840411869233006
+  },
+  "gap_all_windows": {
+    "mean": 0.011289302896221128,
+    "low": 0.005936224686933758,
+    "high": 0.016352905278287536,
+    "clusters": 302,
+    "passed": false
+  },
+  "gap_two_pair_windows": {
+    "mean": 0.006748174801984412,
+    "low": 0.0013230388604444417,
+    "high": 0.011851487626455432,
+    "clusters": 272,
+    "passed": false
+  },
+  "region": {
+    "mean": -0.009151927419684163,
+    "low": -0.017506324631674095,
+    "high": -0.0013268368601192446,
+    "clusters": 272,
+    "passed": false
+  },
+  "status": [
+    "REJECT",
+    "target history is sufficient"
+  ],
+  "not_run": [
+    "budget",
+    "gain",
+    "retention"
+  ],
+  "wall_s": 15.34957120474428,
+  "caveat": "Retrospective: the v1 gap was seen first. The wrong-region control is the group's other pair, with different edge counts and distances, so a pass overstates region specificity."
+}
