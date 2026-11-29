@@ -1,0 +1,53 @@
+{
+  "config": "195c4f02611bc21aa79b70abc1c510bd9d744f9624399be351b853e06c2b91e5",
+  "development": {
+    "validation_protein": {
+      "exact_components": 3427200,
+      "trajectories": 51
+    },
+    "validation_replica": {
+      "exact_components": 2016000,
+      "trajectories": 30
+    },
+    "validation_replica_3": {
+      "exact_components": 2016000,
+      "trajectories": 30
+    }
+  },
+  "development_worker_s": 4.676185616292059,
+  "exact": true,
+  "r1": [
+    {
+      "components": 3225600,
+      "fold": 0,
+      "queries": 48,
+      "seconds": 1.9429593468084931
+    },
+    {
+      "components": 3225600,
+      "fold": 1,
+      "queries": 48,
+      "seconds": 1.95216553658247
+    },
+    {
+      "components": 3225600,
+      "fold": 2,
+      "queries": 48,
+      "seconds": 1.9340256657451391
+    },
+    {
+      "components": 3225600,
+      "fold": 3,
+      "queries": 48,
+      "seconds": 1.936736660078168
+    },
+    {
+      "components": 3225600,
+      "fold": 4,
+      "queries": 48,
+      "seconds": 1.7053194930776954
+    }
+  ],
+  "state_bytes": 20,
+  "wall_s": 2.885691152885556
+}
