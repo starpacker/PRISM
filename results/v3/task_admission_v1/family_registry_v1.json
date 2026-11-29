@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "contract_digest": "daa1b6d22e2716ad4a6842f80e06031329ee10319471e378587a547b6bb6fdae",
+  "status": "Rules only. No counts, labels or scores were read when this file was written.",
+  "budget_rule": "For a task whose direct target is a scalar but whose internal structure is the object of choice, the budget gate compares the byte size of the full internal decomposition written as a direct AST (one executable term per registered component) with the layout byte budget. The gate passes when that size exceeds the budget on at least one registered query. A task with no registered decomposition leaves the gate NOT_RUN.",
+  "families": {
+    "H1-G4": {
+      "question": "Do the native contacts between two named secondary-structure segments persist, rearrange or form new edges?",
+      "static_eligibility": "A segment is a maximal run of consecutive residues with the same regular secondary-structure class in the reference, at least 4 residues long. A segment pair is eligible when the reference has at least 8 native edges between the two segments (existing C-alpha rule, separation >= 4, cutoff 0.8 nm). Labels, edge-state time series and events are not read to define eligibility.",
+      "cohort": "Canonical T16 expansion fit and calibration groups only (192 + 128). Unseen and R4 stay unread.",
+      "label": "Fraction of the frame-zero inter-segment edges retained at the horizon, plus lost and new-edge counts. Labels are not defined in this file.",
+      "control": "Strongest same-byte target history plus simple contact dynamics.",
+      "coverage_floor": "30 clusters with an eligible pair and 10 event-bearing clusters, from Contract."
+    },
+    "H2": {
+      "question": "Gated local events such as a contact break or chi1 flip with a remote gate.",
+      "static_eligibility": "Not defined here.",
+      "cohort_limit": "CypA Phe113 and AdK LID/NMP are single-protein existence checks. They cannot reach the 30-cluster floor and can never be ADMIT under this contract.",
+      "status": "NOT_RUN"
+    },
+    "H3": {
+      "question": "Frame-dependent variables: hinge angle, aligned loop displacement, regional SASA.",
+      "static_eligibility": "Not defined here.",
+      "precondition": "Static expressiveness oracle of design v2.0 section 4.2 first.",
+      "status": "NOT_RUN"
+    },
+    "H4": {
+      "question": "Competing or ordered events.",
+      "role": "propagator stress test, not a selection test",
+      "status": "NOT_RUN"
+    }
+  }
+}
