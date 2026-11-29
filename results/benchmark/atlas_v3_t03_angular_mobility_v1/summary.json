@@ -1,0 +1,569 @@
+{
+  "forecast": "6d3e6798913dded227b26dd9374ceb345e606c171844824854e2dcf5bbb6986e",
+  "scores": "028cbf32f8581c741f0acf8300fb9920f09e78424545711458b31925ef435cfe",
+  "selected": "hold_ema",
+  "tracks": {
+    "validation_protein": {
+      "arms": {
+        "base": {
+          "physical": 0.07747725536152945,
+          "physical_step_error": 0.03982403087272592,
+          "physical_vs_base": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "rank": {
+            "ar_var": {
+              "material": 44,
+              "resolved": 43,
+              "reversed": 8
+            },
+            "hazard": {
+              "material": 40,
+              "resolved": 39,
+              "reversed": 3
+            },
+            "legacy_representation": {
+              "material": 35,
+              "resolved": 33,
+              "reversed": 11
+            },
+            "multinomial": {
+              "material": 40,
+              "resolved": 39,
+              "reversed": 4
+            }
+          },
+          "swapped": 0.1948339837076034,
+          "task": 0.12824453322382345,
+          "task_vs_base": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "terminal": 0.4123836613239675
+        },
+        "hold_ema": {
+          "physical": 0.07684668395469291,
+          "physical_step_error": 0.028510106068056124,
+          "physical_vs_base": {
+            "ci95": [
+              -0.0013816562925482376,
+              0.00013554785199945937
+            ],
+            "delta": -0.0006305714068365415
+          },
+          "rank": {
+            "ar_var": {
+              "material": 44,
+              "resolved": 41,
+              "reversed": 7
+            },
+            "hazard": {
+              "material": 40,
+              "resolved": 37,
+              "reversed": 3
+            },
+            "legacy_representation": {
+              "material": 35,
+              "resolved": 32,
+              "reversed": 11
+            },
+            "multinomial": {
+              "material": 40,
+              "resolved": 37,
+              "reversed": 4
+            }
+          },
+          "swapped": 0.1947648390422479,
+          "task": 0.12750893255926785,
+          "task_vs_base": {
+            "ci95": [
+              -0.0026421623037778184,
+              0.0012411906957054105
+            ],
+            "delta": -0.0007356006645556079
+          },
+          "terminal": 0.385128209041519
+        },
+        "refit_dispersion": {
+          "physical": 0.07719799979618387,
+          "physical_step_error": 0.03397865250323835,
+          "physical_vs_base": {
+            "ci95": [
+              -0.001024131561962416,
+              0.0005119924753973561
+            ],
+            "delta": -0.0002792555653455711
+          },
+          "rank": {
+            "ar_var": {
+              "material": 44,
+              "resolved": 40,
+              "reversed": 7
+            },
+            "hazard": {
+              "material": 40,
+              "resolved": 37,
+              "reversed": 4
+            },
+            "legacy_representation": {
+              "material": 35,
+              "resolved": 32,
+              "reversed": 11
+            },
+            "multinomial": {
+              "material": 40,
+              "resolved": 37,
+              "reversed": 4
+            }
+          },
+          "swapped": 0.1948694229351845,
+          "task": 0.1284404134629893,
+          "task_vs_base": {
+            "ci95": [
+              -0.0020762422447302264,
+              0.0027159193732450484
+            ],
+            "delta": 0.0001958802391658391
+          },
+          "terminal": 0.40541268842996964
+        },
+        "refit_ema": {
+          "physical": 0.07724173786878957,
+          "physical_step_error": 0.03481369775735573,
+          "physical_vs_base": {
+            "ci95": [
+              -0.0010271719036046628,
+              0.0005750841121660759
+            ],
+            "delta": -0.0002355174927398664
+          },
+          "rank": {
+            "ar_var": {
+              "material": 44,
+              "resolved": 40,
+              "reversed": 7
+            },
+            "hazard": {
+              "material": 40,
+              "resolved": 36,
+              "reversed": 3
+            },
+            "legacy_representation": {
+              "material": 35,
+              "resolved": 31,
+              "reversed": 10
+            },
+            "multinomial": {
+              "material": 40,
+              "resolved": 37,
+              "reversed": 4
+            }
+          },
+          "swapped": 0.19482818721452494,
+          "task": 0.1286058393785444,
+          "task_vs_base": {
+            "ci95": [
+              -0.001789113476697528,
+              0.0028577678262892013
+            ],
+            "delta": 0.00036130615472094925
+          },
+          "terminal": 0.40834466000448877
+        }
+      },
+      "clusters": 51,
+      "lower_bound_terminal": {
+        "base": 0.28994532294846914,
+        "hold_ema": 0.24297829831157722,
+        "native": 0.21755848779562156,
+        "refit_dispersion": 0.27361278502356745,
+        "refit_ema": 0.2728267284905287
+      },
+      "lower_bound_windows": 1011,
+      "native_terminal": 0.31978154111998947,
+      "windows": 1347
+    },
+    "validation_replica": {
+      "arms": {
+        "base": {
+          "physical": 0.08055721325858588,
+          "physical_step_error": 0.02751119127497759,
+          "physical_vs_base": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "rank": {
+            "ar_var": {
+              "material": 22,
+              "resolved": 21,
+              "reversed": 3
+            },
+            "hazard": {
+              "material": 15,
+              "resolved": 14,
+              "reversed": 3
+            },
+            "legacy_representation": {
+              "material": 19,
+              "resolved": 17,
+              "reversed": 6
+            },
+            "multinomial": {
+              "material": 23,
+              "resolved": 21,
+              "reversed": 2
+            }
+          },
+          "swapped": 0.2097347218179112,
+          "task": 0.13689173101682844,
+          "task_vs_base": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "terminal": 0.4177953565210509
+        },
+        "hold_ema": {
+          "physical": 0.0808915736684427,
+          "physical_step_error": 0.017865532656055783,
+          "physical_vs_base": {
+            "ci95": [
+              -0.0006013668730363153,
+              0.0013716141153502113
+            ],
+            "delta": 0.0003343604098568318
+          },
+          "rank": {
+            "ar_var": {
+              "material": 22,
+              "resolved": 21,
+              "reversed": 3
+            },
+            "hazard": {
+              "material": 15,
+              "resolved": 14,
+              "reversed": 3
+            },
+            "legacy_representation": {
+              "material": 19,
+              "resolved": 17,
+              "reversed": 6
+            },
+            "multinomial": {
+              "material": 23,
+              "resolved": 21,
+              "reversed": 2
+            }
+          },
+          "swapped": 0.2097006263813989,
+          "task": 0.13882632145294904,
+          "task_vs_base": {
+            "ci95": [
+              -0.000810195398206543,
+              0.004826883736294778
+            ],
+            "delta": 0.0019345904361206053
+          },
+          "terminal": 0.3918626175778953
+        },
+        "refit_dispersion": {
+          "physical": 0.08230120769068253,
+          "physical_step_error": 0.027011321475886495,
+          "physical_vs_base": {
+            "ci95": [
+              0.00033859918898235274,
+              0.0031354489747529015
+            ],
+            "delta": 0.0017439944320966469
+          },
+          "rank": {
+            "ar_var": {
+              "material": 22,
+              "resolved": 20,
+              "reversed": 3
+            },
+            "hazard": {
+              "material": 15,
+              "resolved": 13,
+              "reversed": 3
+            },
+            "legacy_representation": {
+              "material": 19,
+              "resolved": 17,
+              "reversed": 6
+            },
+            "multinomial": {
+              "material": 23,
+              "resolved": 20,
+              "reversed": 2
+            }
+          },
+          "swapped": 0.20985946560676402,
+          "task": 0.14025689198856098,
+          "task_vs_base": {
+            "ci95": [
+              0.0002346282233149805,
+              0.006573885213042992
+            ],
+            "delta": 0.0033651609717324994
+          },
+          "terminal": 0.42131237987835213
+        },
+        "refit_ema": {
+          "physical": 0.08195056719057371,
+          "physical_step_error": 0.02472604938708265,
+          "physical_vs_base": {
+            "ci95": [
+              0.00022318513620359507,
+              0.002585195088431171
+            ],
+            "delta": 0.0013933539319878293
+          },
+          "rank": {
+            "ar_var": {
+              "material": 22,
+              "resolved": 20,
+              "reversed": 3
+            },
+            "hazard": {
+              "material": 15,
+              "resolved": 13,
+              "reversed": 3
+            },
+            "legacy_representation": {
+              "material": 19,
+              "resolved": 17,
+              "reversed": 6
+            },
+            "multinomial": {
+              "material": 23,
+              "resolved": 20,
+              "reversed": 2
+            }
+          },
+          "swapped": 0.20992198456684139,
+          "task": 0.1409814837797273,
+          "task_vs_base": {
+            "ci95": [
+              0.0011878474924688924,
+              0.0070623249062950096
+            ],
+            "delta": 0.0040897527628988425
+          },
+          "terminal": 0.4199442508366119
+        }
+      },
+      "clusters": 30,
+      "lower_bound_terminal": {
+        "base": 0.2927974949998386,
+        "hold_ema": 0.24531390752146617,
+        "native": 0.23375041685679054,
+        "refit_dispersion": 0.2820189182543796,
+        "refit_ema": 0.28088250098582457
+      },
+      "lower_bound_windows": 586,
+      "native_terminal": 0.354017501017501,
+      "windows": 815
+    },
+    "validation_replica_3": {
+      "arms": {
+        "base": {
+          "physical": 0.08863216745362389,
+          "physical_step_error": 0.01854074624440523,
+          "physical_vs_base": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "rank": {
+            "ar_var": {
+              "material": 27,
+              "resolved": 25,
+              "reversed": 4
+            },
+            "hazard": {
+              "material": 23,
+              "resolved": 21,
+              "reversed": 4
+            },
+            "legacy_representation": {
+              "material": 15,
+              "resolved": 14,
+              "reversed": 3
+            },
+            "multinomial": {
+              "material": 26,
+              "resolved": 23,
+              "reversed": 2
+            }
+          },
+          "swapped": 0.2174256918080332,
+          "task": 0.14747127005137395,
+          "task_vs_base": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "terminal": 0.42898042521253577
+        },
+        "hold_ema": {
+          "physical": 0.08918543613581574,
+          "physical_step_error": 0.011523192900803662,
+          "physical_vs_base": {
+            "ci95": [
+              -0.0003775359088119336,
+              0.001562456892218396
+            ],
+            "delta": 0.0005532686821918544
+          },
+          "rank": {
+            "ar_var": {
+              "material": 27,
+              "resolved": 26,
+              "reversed": 5
+            },
+            "hazard": {
+              "material": 23,
+              "resolved": 21,
+              "reversed": 4
+            },
+            "legacy_representation": {
+              "material": 15,
+              "resolved": 14,
+              "reversed": 3
+            },
+            "multinomial": {
+              "material": 26,
+              "resolved": 24,
+              "reversed": 3
+            }
+          },
+          "swapped": 0.21749885558457818,
+          "task": 0.1478725105629934,
+          "task_vs_base": {
+            "ci95": [
+              -0.0019369291030910314,
+              0.003027584291430976
+            ],
+            "delta": 0.000401240511619462
+          },
+          "terminal": 0.4095396244394584
+        },
+        "refit_dispersion": {
+          "physical": 0.09007302766811735,
+          "physical_step_error": 0.018285724696421927,
+          "physical_vs_base": {
+            "ci95": [
+              0.0003772914568870019,
+              0.0026320310440547637
+            ],
+            "delta": 0.001440860214493497
+          },
+          "rank": {
+            "ar_var": {
+              "material": 27,
+              "resolved": 26,
+              "reversed": 6
+            },
+            "hazard": {
+              "material": 23,
+              "resolved": 21,
+              "reversed": 3
+            },
+            "legacy_representation": {
+              "material": 15,
+              "resolved": 14,
+              "reversed": 3
+            },
+            "multinomial": {
+              "material": 26,
+              "resolved": 24,
+              "reversed": 3
+            }
+          },
+          "swapped": 0.21742620974603566,
+          "task": 0.15065952200337154,
+          "task_vs_base": {
+            "ci95": [
+              7.914446196734209e-05,
+              0.006746303110188588
+            ],
+            "delta": 0.0031882519519976257
+          },
+          "terminal": 0.4313848811967018
+        },
+        "refit_ema": {
+          "physical": 0.0898202417505012,
+          "physical_step_error": 0.018713714795806295,
+          "physical_vs_base": {
+            "ci95": [
+              -7.503826951630807e-05,
+              0.0025636181145140802
+            ],
+            "delta": 0.0011880742968773347
+          },
+          "rank": {
+            "ar_var": {
+              "material": 27,
+              "resolved": 26,
+              "reversed": 5
+            },
+            "hazard": {
+              "material": 23,
+              "resolved": 20,
+              "reversed": 4
+            },
+            "legacy_representation": {
+              "material": 15,
+              "resolved": 13,
+              "reversed": 3
+            },
+            "multinomial": {
+              "material": 26,
+              "resolved": 23,
+              "reversed": 3
+            }
+          },
+          "swapped": 0.21744955797472118,
+          "task": 0.14874033439567488,
+          "task_vs_base": {
+            "ci95": [
+              -0.0012772920870326105,
+              0.004192578165392782
+            ],
+            "delta": 0.001269064344300956
+          },
+          "terminal": 0.4329258517834151
+        }
+      },
+      "clusters": 30,
+      "lower_bound_terminal": {
+        "base": 0.2893889736561789,
+        "hold_ema": 0.24477952287340188,
+        "native": 0.30649163615881886,
+        "refit_dispersion": 0.27591969069539374,
+        "refit_ema": 0.27455333824230554
+      },
+      "lower_bound_windows": 557,
+      "native_terminal": 0.4094573075877424,
+      "windows": 799
+    }
+  },
+  "wall_s": 6.972282919101417
+}
