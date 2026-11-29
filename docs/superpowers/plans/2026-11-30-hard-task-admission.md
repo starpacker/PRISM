@@ -6,8 +6,10 @@
 
 ## Stage A · Admission gates (code first, data later)
 
-- [x] Define the outcome-blind admission contract in `prism/v3/task_admission.py` with four gates and coverage floors. Thresholds are contract fields, frozen before any cluster is scored.
-- [ ] Freeze the contract file `results/v3/task_admission_v1/contract.json` (thresholds, seeds, cluster rosters) before scoring any family.
+- [x] Define the outcome-blind admission contract in `prism/v3/task_admission.py` with five gates (budget, gap, gain, region, retention) and coverage floors. Thresholds are contract fields, frozen before any cluster is scored.
+- [x] Freeze the contract file `results/v3/task_admission_v1/contract.json` (v1) before scoring.
+- [x] Contract v2 (`contract_v2.json`, supersedes v1) adds the region gate. This was a retroactive amendment: the first H1 pass had already shown that a same-operator wrong-region layout kept about 89% of the gain. Cluster rosters are still to be frozen per family.
+- [x] Retrospective H1 pass on ATLAS-Q3 subgroup memory (32 B, R1 leave-cluster-out, 120 clusters, 720 rows): gain +0.0260 [0.0204, 0.0315] passes, region +0.0029 [0.0014, 0.0042] fails the 0.01 margin. Status `NOT_SELECTIVE`. Budget, gap and retention were `NOT_RUN`. The budget gate has no registered rule for target-internal refinement, so that rule must be registered before any new family relies on it. Result: `results/v3/task_admission_v1/h1_q3_r1.json`.
 - [ ] Register candidate families with static eligibility rules only.
   - H1 budget-bound aggregates: region contact retention, loss and exchange (extends Q3 and MDCATH-G4).
   - H2 gated local events: contact break, chi1 flip or entrance opening with a remote gate. Known positives CypA Phe113 and AdK LID/NMP are existence checks, not cohort evidence.
@@ -15,7 +17,7 @@
   - H4 competing or ordered events: kept as a propagator stress test, not a selection test.
   - Deferred with reason: T14 (no independent cavity evaluator or labels, status unmeasured), T16 (target observables are directly executable, so it tests calibration only).
 - [ ] Score each family on training clusters: budget binding, closure gap, in-dictionary gain, propagator retention. Report full denominators and cluster counts.
-- [ ] Publish the admission table. Statuses: `ADMIT`, `ENGINE_LIMITED`, `REJECT`, `INSUFFICIENT`.
+- [ ] Publish the admission table. Statuses: `ADMIT`, `ENGINE_LIMITED`, `REJECT`, `INSUFFICIENT`, `NOT_SELECTIVE`.
 
 ## Stage B · Propagator hardening
 

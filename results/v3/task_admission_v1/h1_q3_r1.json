@@ -1,0 +1,36 @@
+{
+  "task": "ATLAS-Q3 contact subgroup memory, 32 B, R1 leave-cluster-out",
+  "retrospective": true,
+  "rows": 720,
+  "clusters": 120,
+  "gain": {
+    "mean": 0.026003299978552642,
+    "low": 0.020387075220440764,
+    "high": 0.031502280777415625,
+    "clusters": 120,
+    "passed": true
+  },
+  "region": {
+    "mean": 0.0028711450294279833,
+    "low": 0.001356429187625915,
+    "high": 0.004212040386144883,
+    "clusters": 120,
+    "passed": false
+  },
+  "budget": "NOT_RUN",
+  "gap": "NOT_RUN",
+  "retention": "NOT_RUN",
+  "status": [
+    "NOT_SELECTIVE",
+    "gain comes from layout structure, not from the chosen region"
+  ],
+  "contract_v2_digest": "daa1b6d22e2716ad4a6842f80e06031329ee10319471e378587a547b6bb6fdae",
+  "not_run_reason": {
+    "budget": "direct target is a scalar that fits 32 B; the budget comparison is undefined for target-internal refinement and no rule was registered for it",
+    "gap": "no full-history NLL probe was run for this retrospective pass",
+    "retention": "no free rollout was scored for the subgroup-memory layouts"
+  },
+  "event_clusters_note": "aggregate task without events; event floor is evaluated with event_clusters = clusters",
+  "finding": "gain passes but wrong-region layout keeps most of it: gain comes from the subgroup decomposition, not from region choice",
+  "revision": "status recomputed after decide() fix (unrun gates no longer map to REJECT); gain and region values unchanged"
+}

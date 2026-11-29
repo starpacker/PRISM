@@ -1,0 +1,14 @@
+{
+ "contract": {
+  "min_clusters": 30,
+  "min_event_clusters": 10,
+  "gap_margin_nats": 0.02,
+  "gain_margin": 0.01,
+  "retention_floor": 0.5,
+  "alpha": 0.05,
+  "n_boot": 2000,
+  "seed": 20261130
+ },
+ "digest": "08d5c0a4afbd4cc60df0995b11abc47631638dad8290462244875fa7e7d52453",
+ "note": "frozen before any admission scoring; Q3 R1 scores were seen in earlier reports, so this first pass is retrospective"
+}

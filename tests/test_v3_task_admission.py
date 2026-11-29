@@ -79,20 +79,39 @@ def test_retention_ratio_and_degenerate_cases():
     assert not none["passed"] and np.isnan(none["ratio"])
 
 
+def test_region_gate_separates_structure_gain_from_region_choice():
+    group = clusters(8, 5)
+    c = contract()
+    # wrong-region layout is as good as the searched one: structure explains the gain
+    structural = ta.gate_region(np.full(40, 0.152), np.full(40, 0.150), group, c)
+    selective = ta.gate_region(np.full(40, 0.170), np.full(40, 0.150), group, c)
+    assert not structural["passed"] and selective["passed"]
+    with pytest.raises(ValueError):
+        ta.Contract(region_margin=0.0)
+
+
 def _gates(c, **over):
-    gates = dict(contract=c, budget=0.5, gap=dict(passed=True), gain=dict(passed=True), retention=dict(passed=True))
+    gates = dict(contract=c, budget=0.5, gap=dict(passed=True), gain=dict(passed=True),
+                 region=dict(passed=True), retention=dict(passed=True))
     gates.update(over)
     return gates
 
 
 @pytest.mark.parametrize("over, status", [
     ({}, ta.ADMIT),
+    (dict(region=dict(passed=False)), ta.NOT_SELECTIVE),
+    (dict(region=None), ta.INSUFFICIENT),
     (dict(budget=0.0), ta.REJECT),
     (dict(gap=dict(passed=False)), ta.REJECT),
     (dict(gain=dict(passed=False)), ta.REJECT),
     (dict(retention=dict(passed=False)), ta.ENGINE_LIMITED),
     (dict(gap=None), ta.INSUFFICIENT),
     (dict(retention=None), ta.INSUFFICIENT),
+    (dict(budget=None), ta.INSUFFICIENT),
+    # a measured failure decides even when other gates were not run
+    (dict(budget=None, gap=None, retention=None, region=dict(passed=False)), ta.NOT_SELECTIVE),
+    (dict(budget=None, gap=None, retention=None), ta.INSUFFICIENT),
+    (dict(gap=None, gain=dict(passed=False)), ta.REJECT),
 ])
 def test_decide_status_paths(over, status):
     c = contract()

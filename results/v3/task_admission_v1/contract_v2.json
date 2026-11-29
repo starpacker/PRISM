@@ -1,0 +1,16 @@
+{
+ "contract": {
+  "min_clusters": 30,
+  "min_event_clusters": 10,
+  "gap_margin_nats": 0.02,
+  "gain_margin": 0.01,
+  "region_margin": 0.01,
+  "retention_floor": 0.5,
+  "alpha": 0.05,
+  "n_boot": 2000,
+  "seed": 20261130
+ },
+ "digest": "daa1b6d22e2716ad4a6842f80e06031329ee10319471e378587a547b6bb6fdae",
+ "supersedes_digest": "08d5c0a4afbd4cc60df0995b11abc47631638dad8290462244875fa7e7d52453",
+ "amendment": "v2 adds region_margin and the region gate. Added AFTER the first H1 pass showed that a wrong-region layout (swap_refit) retained 89% of the gain; v1 results are kept unchanged in h1_q3_r1.json"
+}
