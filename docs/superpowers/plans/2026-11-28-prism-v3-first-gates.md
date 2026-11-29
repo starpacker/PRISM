@@ -80,3 +80,5 @@
 - [x] Decompose short-history T11 geometry effects into feedback on drift and dispersion around exact EMA3. Report the large gains over the old homoscedastic anchor and the smaller, mode-dependent incremental shape gain against matched temporal and static feedback. [Shape feedback](../../../reports/MDCATH_V3_T11_SHAPE_FEEDBACK_V1.md)
 
 - [x] Use grouped native T11 free paths to teach one shape/time action. Fit on R0–R2 and independently score R3, R4 and the unseen development cohort. Report hard binding interventions, replica rank instability, and the retrospective ceiling of the five tested actions. [Conditional T11 layout](../../../reports/MDCATH_V3_T11_LAYOUT_POLICY_V1.md)
+
+- [x] Transfer the compact contact layout family to the existing three-temperature native T15 task and audit the original CRPS and labels. Establish a stronger 20-byte target-history control, with excess contact retention and absent performance transfer for the tested spatial kernels. [Native T15 layouts](../../../reports/MDCATH_V3_T15_NATIVE_CONTACTS_V1.md)
