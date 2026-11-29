@@ -1,0 +1,710 @@
+{
+  "oracle": {
+    "validation_protein": {
+      "gap": {
+        "attention": {
+          "ci95": [
+            -0.0024348015606509843,
+            -0.001378267849284543
+          ],
+          "delta": -0.001892646395814509,
+          "relative_gain": 0.010711430959688073
+        },
+        "finite_search": {
+          "ci95": [
+            -0.0024327983746472073,
+            -0.0013770094674727374
+          ],
+          "delta": -0.0018888522338043946,
+          "relative_gain": 0.010690187453439859
+        },
+        "fixed_boundary": {
+          "ci95": [
+            -0.001080460510520424,
+            0.001633035218603401
+          ],
+          "delta": 0.0002386734579108462,
+          "relative_gain": -0.0013672644910702747
+        },
+        "shared_boundary": {
+          "ci95": [
+            -0.0027365550040598713,
+            -0.0018004306344874866
+          ],
+          "delta": -0.0022512826425747376,
+          "relative_gain": 0.012715324234786496
+        }
+      },
+      "oracle_risk": 0.17480142958128433,
+      "queries": 102,
+      "winners": {
+        "boundary": 16,
+        "collective": 18,
+        "hub": 11,
+        "swap": 24,
+        "toggling": 33
+      }
+    },
+    "validation_replica": {
+      "gap": {
+        "attention": {
+          "ci95": [
+            -0.0034439593944224156,
+            -0.0016952982406402029
+          ],
+          "delta": -0.0025082361529307666,
+          "relative_gain": 0.016344086275156378
+        },
+        "finite_search": {
+          "ci95": [
+            -0.003267255254260157,
+            -0.0015654925815647713
+          ],
+          "delta": -0.0023630815591891337,
+          "relative_gain": 0.01541281289911467
+        },
+        "fixed_boundary": {
+          "ci95": [
+            -0.0029837177410245164,
+            0.0002959536332988814
+          ],
+          "delta": -0.001353001659034305,
+          "relative_gain": 0.00888325559345371
+        },
+        "shared_boundary": {
+          "ci95": [
+            -0.0031857610655319263,
+            -0.001835281813842669
+          ],
+          "delta": -0.0024629121851308796,
+          "relative_gain": 0.016053488934754223
+        }
+      },
+      "oracle_risk": 0.15095621029602055,
+      "queries": 60,
+      "winners": {
+        "boundary": 11,
+        "collective": 12,
+        "hub": 14,
+        "swap": 12,
+        "toggling": 11
+      }
+    },
+    "validation_replica_3": {
+      "gap": {
+        "attention": {
+          "ci95": [
+            -0.0027335575964999863,
+            -0.0011585786395907642
+          ],
+          "delta": -0.0018638647786634415,
+          "relative_gain": 0.010428152533655588
+        },
+        "finite_search": {
+          "ci95": [
+            -0.002851637891785053,
+            -0.0012008712898800647
+          ],
+          "delta": -0.0019382004161868295,
+          "relative_gain": 0.010839545430949782
+        },
+        "fixed_boundary": {
+          "ci95": [
+            -0.0031181982588660965,
+            0.0015959394298410497
+          ],
+          "delta": -0.0004596861683583577,
+          "relative_gain": 0.002592267464808673
+        },
+        "shared_boundary": {
+          "ci95": [
+            -0.0029963912303701086,
+            -0.0013470422681379423
+          ],
+          "delta": -0.002036515920801281,
+          "relative_gain": 0.011383124117274823
+        }
+      },
+      "oracle_risk": 0.1768700742050776,
+      "queries": 60,
+      "winners": {
+        "boundary": 11,
+        "collective": 12,
+        "hub": 9,
+        "swap": 9,
+        "toggling": 19
+      }
+    }
+  },
+  "prefix": "5d8bc8bd9cf773535134791954cb3010492cfb4cf5c8e27600fbf44233a6b4c7",
+  "replica": {
+    "matches": {
+      "same_collective_binding": 0,
+      "same_role_winner": 21,
+      "same_static_winner": 36,
+      "same_toggling_binding": 0
+    },
+    "pair_signs": {
+      "boundary-hub": {
+        "agree": 42,
+        "correlation": 0.5353107681538862,
+        "n": 60
+      },
+      "boundary-swap": {
+        "agree": 42,
+        "correlation": 0.48264997421879635,
+        "n": 60
+      },
+      "hub-swap": {
+        "agree": 37,
+        "correlation": 0.16017284043004332,
+        "n": 60
+      }
+    },
+    "queries": [
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -1.0,
+        "system": "1a62_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -0.5,
+        "system": "1a62_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -1.0,
+        "system": "1ail_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "1ail_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -0.5,
+        "system": "1b2s_E",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -0.5,
+        "system": "1b2s_E",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "1bxy_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "1bxy_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "1by2_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "1by2_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "1ctf_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "1ctf_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "1fk5_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -1.0,
+        "system": "1fk5_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -1.0,
+        "system": "1g2r_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -1.0,
+        "system": "1g2r_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -0.5,
+        "system": "1upt_D",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "1upt_D",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "1vr8_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "1vr8_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "1y0n_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "1y0n_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -0.5,
+        "system": "2g7o_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "2g7o_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -0.5,
+        "system": "2i9x_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "2i9x_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "2p6v_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "2p6v_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "2qhq_B",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "2qhq_B",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "2qsk_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "2qsk_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "2wzo_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "2wzo_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "2xdg_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "2xdg_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -0.5,
+        "system": "2zfz_D",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "2zfz_D",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "3fn2_B",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -0.5,
+        "system": "3fn2_B",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "3kde_C",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "3kde_C",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -1.0,
+        "system": "3o0g_D",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "3o0g_D",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "3zfn_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "3zfn_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "3zzo_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "3zzo_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -0.5,
+        "system": "4jmu_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "4jmu_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "4qb0_A",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -1.0,
+        "system": "4qb0_A",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "5dje_B",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "5dje_B",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "6cka_B",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "6cka_B",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 0.5,
+        "system": "6fub_B",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "6fub_B",
+        "task": "Q3.1"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": true,
+        "same_static_winner": true,
+        "same_toggling_binding": false,
+        "static_rank_correlation": 1.0,
+        "system": "7bwf_B",
+        "task": "Q3.0"
+      },
+      {
+        "same_collective_binding": false,
+        "same_role_winner": false,
+        "same_static_winner": false,
+        "same_toggling_binding": false,
+        "static_rank_correlation": -1.0,
+        "system": "7bwf_B",
+        "task": "Q3.1"
+      }
+    ],
+    "static_rho": 0.36666666666666664
+  },
+  "scope": "Retrospective labels describe realized opportunity and replica agreement only. No model uses this output.",
+  "scores": "56e9a44e4cee1526e31543115c5f1d5fe0e8335ac424d70698b5e768f12e8557"
+}
