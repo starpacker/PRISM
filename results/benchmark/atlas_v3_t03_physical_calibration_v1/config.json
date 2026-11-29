@@ -1,0 +1,278 @@
+{
+  "archived": [
+    "dwell",
+    "signed21",
+    "ar_var"
+  ],
+  "arms": [
+    "base",
+    "uniform",
+    "conditional"
+  ],
+  "calibration": "The observed native labels for calibration are physical four-region angular occupancy and count of physical region changes along a path, including jumps through gaps. Average the normalized categorical Brier and the Brier over four jump-count thresholds at five physical leads, assigning half weight to each statistic and equal cluster weight. No first-passage task labels, named target or task-specific preference enter training/calibration.",
+  "calibration_groups": [
+    "ATLAS:1f3u_G",
+    "ATLAS:1g2r_A",
+    "ATLAS:1ijt_A",
+    "ATLAS:1jif_A",
+    "ATLAS:1z21_A",
+    "ATLAS:2gib_B",
+    "ATLAS:2i5u_A",
+    "ATLAS:2lis_A",
+    "ATLAS:2o4t_A",
+    "ATLAS:3bpj_B",
+    "ATLAS:3fn2_B",
+    "ATLAS:3fpn_A",
+    "ATLAS:3ga3_A",
+    "ATLAS:3ipf_A",
+    "ATLAS:3kde_C",
+    "ATLAS:3l9a_X",
+    "ATLAS:3omd_B",
+    "ATLAS:3wx4_A",
+    "ATLAS:4ftf_A",
+    "ATLAS:5btz_A",
+    "ATLAS:5dje_B",
+    "ATLAS:5n6y_C",
+    "ATLAS:5w82_E",
+    "ATLAS:6o2v_A"
+  ],
+  "calibration_seeds": [
+    20261205,
+    20261206
+  ],
+  "commit": "196d43386430a3af9d0fc6294867a7937c80beee",
+  "design": "Refit the signed 21-frame dwell transition, destination and emissions on 96 R1 source-disjoint groups. A separate 24 R1 source-disjoint groups choose grid factors for the departure odds. Use one core factor or factors for cores with lower-bound / known age; gap has a separate factor. All arms use the same fitted base, mapped static context, detached emissions, 21 observed samples and closed-loop physical state of angle, signed age and circular movement EMA.",
+  "equilibrium_leads": [
+    1,
+    5,
+    15,
+    30,
+    50
+  ],
+  "evaluation": "Original two layouts and same native T03 49-lead Brier, readout and risk windows across the three exposed development protocols. Preserve legacy AR/VAR and both old and matched representation rankings, evaluated only after path and selection seals. No confirmation split.",
+  "fit_groups": [
+    "ATLAS:1a62_A",
+    "ATLAS:1ail_A",
+    "ATLAS:1b2s_E",
+    "ATLAS:1bxy_A",
+    "ATLAS:1by2_A",
+    "ATLAS:1ctf_A",
+    "ATLAS:1doi_A",
+    "ATLAS:1dtd_B",
+    "ATLAS:1egw_B",
+    "ATLAS:1fk5_A",
+    "ATLAS:1g6g_A",
+    "ATLAS:1i4m_A",
+    "ATLAS:1j2l_A",
+    "ATLAS:1kpt_A",
+    "ATLAS:1l2p_A",
+    "ATLAS:1m8s_A",
+    "ATLAS:1m9z_A",
+    "ATLAS:1mk0_A",
+    "ATLAS:1njh_A",
+    "ATLAS:1ok0_A",
+    "ATLAS:1pcf_C",
+    "ATLAS:1qau_A",
+    "ATLAS:1tov_A",
+    "ATLAS:1u07_A",
+    "ATLAS:1upt_D",
+    "ATLAS:1utg_A",
+    "ATLAS:1vbw_A",
+    "ATLAS:1vr8_A",
+    "ATLAS:1wq8_A",
+    "ATLAS:1wqj_B",
+    "ATLAS:1x6i_A",
+    "ATLAS:1y0n_A",
+    "ATLAS:1yu5_X",
+    "ATLAS:1z7k_B",
+    "ATLAS:2ad6_A",
+    "ATLAS:2b1y_A",
+    "ATLAS:2bw3_B",
+    "ATLAS:2cwy_A",
+    "ATLAS:2d28_C",
+    "ATLAS:2e6x_A",
+    "ATLAS:2ftx_A",
+    "ATLAS:2fyg_A",
+    "ATLAS:2g7o_A",
+    "ATLAS:2i9x_A",
+    "ATLAS:2nqw_A",
+    "ATLAS:2oxl_B",
+    "ATLAS:2oy9_B",
+    "ATLAS:2p6v_A",
+    "ATLAS:2qhq_B",
+    "ATLAS:2qsk_A",
+    "ATLAS:2qwo_B",
+    "ATLAS:2wzo_A",
+    "ATLAS:2xdg_A",
+    "ATLAS:2xeu_A",
+    "ATLAS:2y7b_A",
+    "ATLAS:2zfz_D",
+    "ATLAS:3a7l_A",
+    "ATLAS:3agn_A",
+    "ATLAS:3b4q_B",
+    "ATLAS:3bqp_B",
+    "ATLAS:3c0f_B",
+    "ATLAS:3e9v_A",
+    "ATLAS:3emi_A",
+    "ATLAS:3g28_A",
+    "ATLAS:3hgl_A",
+    "ATLAS:3hms_A",
+    "ATLAS:3ino_A",
+    "ATLAS:3o0g_D",
+    "ATLAS:3onj_A",
+    "ATLAS:3po8_A",
+    "ATLAS:3tbn_A",
+    "ATLAS:3ueb_E",
+    "ATLAS:3zfn_A",
+    "ATLAS:3zrg_B",
+    "ATLAS:3zzo_A",
+    "ATLAS:4cv4_A",
+    "ATLAS:4ebg_A",
+    "ATLAS:4gn0_A",
+    "ATLAS:4jmu_A",
+    "ATLAS:4jo7_A",
+    "ATLAS:4ksn_C",
+    "ATLAS:4myy_A",
+    "ATLAS:4qb0_A",
+    "ATLAS:4rr9_A",
+    "ATLAS:4u5h_G",
+    "ATLAS:4wrp_A",
+    "ATLAS:4xqm_A",
+    "ATLAS:5b1n_A",
+    "ATLAS:5b5i_B",
+    "ATLAS:5cyz_C",
+    "ATLAS:5v0m_A",
+    "ATLAS:6c0h_A",
+    "ATLAS:6cka_B",
+    "ATLAS:6fub_B",
+    "ATLAS:6l4p_B",
+    "ATLAS:7bwf_B"
+  ],
+  "grid": [
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      0.8,
+      0.8,
+      1.0
+    ],
+    [
+      0.6,
+      0.6,
+      1.0
+    ],
+    [
+      1.25,
+      1.25,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      2.5
+    ],
+    [
+      0.8,
+      0.8,
+      2.5
+    ],
+    [
+      0.6,
+      0.6,
+      2.5
+    ],
+    [
+      1.25,
+      1.25,
+      2.5
+    ],
+    [
+      0.65,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.65,
+      1.0
+    ],
+    [
+      0.8,
+      1.15,
+      2.5
+    ],
+    [
+      1.15,
+      0.8,
+      2.5
+    ],
+    [
+      0.65,
+      1.0,
+      2.5
+    ],
+    [
+      1.0,
+      0.65,
+      2.5
+    ]
+  ],
+  "jump_thresholds": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "layout_roles": [
+    "direct_chi1",
+    "component_swapped"
+  ],
+  "rollout": {
+    "age_cap": 21,
+    "criteria": {
+      "bootstrap_draws": 5000,
+      "bootstrap_seed": 20261128,
+      "core_change_abs_error_ceiling": 0.015,
+      "material_brier": 0.01,
+      "rank_reversal_max": 0.1
+    },
+    "decay": 0.8908987181403393,
+    "draws": 32,
+    "history": 21,
+    "horizon": 50,
+    "seeds": [
+      20261128,
+      20261129,
+      20261130
+    ],
+    "stride_ns": 0.1,
+    "tracks": {
+      "validation_protein": 51,
+      "validation_replica": 30,
+      "validation_replica_3": 30
+    }
+  },
+  "sources": {
+    "prism/v3/angular_censor.py": "a14ca521b38c90790039bbecc218410ce2cc849dd06448141331d8099c902af3",
+    "prism/v3/angular_dwell.py": "9415829a2c286e45f15140e827090c3546e7b2b01d834fd35b3b00ccc0bc9972",
+    "prism/v3/angular_multistep.py": "ae7d7145fb90ec331803ef9d32e356732a8089dc2f6c8c80bdf3fc9f24f675bd",
+    "prism/v3/angular_phase.py": "35ade40e6a7d460109973c42686241fbc1aaf45149eedcc808058a987283131b",
+    "results/benchmark/atlas_proposed_t03_rollout_v1/fit.json": "f4213f92d94130cf8b876ad1bd5d097ac50c44d58a7d027cdcb4861392296a1d",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/config.json": "2688b5dfed9e944b1a28efd964fb7198c300abce850ed0d9a53909370229a488",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/model.joblib": "56915968f718a97a0ff133851f30483c18077587eb686c483c1958e2a75f5b0d",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/prefixes.json.gz": "e67dbe775f303d11670ab01f66af0f2e271f53e0093648c2a783d9bdf0c04332",
+    "results/benchmark/atlas_v3_t03_angular_dwell_v1/train_blocks.json.gz": "a7ac7a26f5fe3b2395e779e20e7e9a12541fcf37f766cacfefe54fb18f68c644",
+    "results/benchmark/atlas_v3_t03_censored_dwell_v1/config.json": "fe05211880141d674801b7c6cb6e8e72efb62bfe429fd74d84925e9579d40307",
+    "results/benchmark/atlas_v3_t03_censored_dwell_v1/scores.json.gz": "b672c96c60f6429eda0dfbc8d43d4295bccaa949e9b5ba4b620df4594f57abea",
+    "results/benchmark/atlas_v3_t03_censored_dwell_v1/summary.json": "f1f5258a1bebe7a1ac5e532c3d183be65d3c579d7842c914f5b44d0932a3ac0a",
+    "results/benchmark/atlas_v3_t03_dwell_reference_v1/config.json": "00e26e0bbadfa9d5e98f97196a283cbda9a417e65124f0000d336bae316a275a",
+    "results/benchmark/atlas_v3_t03_dwell_reference_v1/scores.json.gz": "1411fd82742cdbe054a29d4c30430dca96414bf3f532c44a295536e714054a2e",
+    "scripts/v3_calibrate_t03_physical_paths.py": "f8c3410ec29e303aed99b715a89a45d3c335f43fc3e412a16dba27618a23fcb5",
+    "scripts/v3_score_t03_censored_dwell.py": "350cfad6080ad9190ba5a646c909a7dd685e631f993ce1cabc79d57bdd87ec58"
+  },
+  "state_bytes": 24,
+  "truth_sha": "4c7effbe8037ec298e2dfc5c71f250b78b43e94de32f7b4218a476ce519902ad"
+}
