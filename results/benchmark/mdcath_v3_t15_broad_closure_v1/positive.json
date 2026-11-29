@@ -1,0 +1,39 @@
+{
+  "config": "8f193600900c57173c1a5512f0a1daff57ce9c57b82027cb3634d1c3628e0689",
+  "controls": {
+    "13": {
+      "full": 3.5186243915469433,
+      "history": 4.092816987815458,
+      "passed": true,
+      "sham": 4.151003574345293
+    },
+    "27": {
+      "full": 3.5175264117189284,
+      "history": 4.101696471882356,
+      "passed": true,
+      "sham": 4.152630859487401
+    }
+  },
+  "fit": "a0cdbc6e51ae1b688b9846ba66335bbfd82152199fef86bec50509051a1f2423",
+  "training": [
+    {
+      "calibration_windows": 1440,
+      "fit_windows": 5749,
+      "temperature": 320,
+      "wall_s": 15.046769607812166
+    },
+    {
+      "calibration_windows": 1440,
+      "fit_windows": 5760,
+      "temperature": 413,
+      "wall_s": 15.27441284712404
+    },
+    {
+      "calibration_windows": 1440,
+      "fit_windows": 5758,
+      "temperature": 450,
+      "wall_s": 15.38115122821182
+    }
+  ],
+  "wall_s": 21.63577184546739
+}
