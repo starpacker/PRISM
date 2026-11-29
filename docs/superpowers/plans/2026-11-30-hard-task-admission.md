@@ -44,5 +44,6 @@ Definition of "not a drag" (frozen with the contract):
 | H1 ATLAS-Q3 subgroup memory (32 B) | R1 leave-cluster-out, 120 clusters. Gain +0.0260 passes. Region +0.0029 fails the 0.01 margin. Budget, gap and retention not run. Retrospective. | `NOT_SELECTIVE` |
 | T16 auxiliary-geometry layout | 8-fold leave-cluster-out on 96 fit clusters (23 event-bearing). Gain over target history +0.0006 [−0.0003, +0.0018], needs 0.01. Not outcome-blind, because the dev result was seen first. | `REJECT` |
 | ATLAS-T03 χ1 + Cα distance closure | Gap gate on R2/R3 development tracks (same 30 groups). 3 of 18 MLP cells pass, all Cα distance at 0.1 or 0.5 ns. Source closure certificate was not registered. | no status (gap only) |
+| H1 mdCATH T15 native-contact subgroups (MDCATH-G2/G4 family) | Dev-track evidence only, from `reports/MDCATH_V3_T15_REPRESENTATION_V1.md`: given the full target history, the long-range subgroup adds +0.00043 [−0.00041, +0.00128] (unseen) and −0.00047 [−0.00128, +0.00038] (R4) CRPS. Long-range minus swapped region is +0.00044 and −0.00070, both intervals include 0. No candidate reached the registered 5%. No training-cluster score exists, so this is not an admission score. | `INSUFFICIENT` (evidence points to `REJECT`) |
 
 No task is `ADMIT`. H2, H3, H4 and MDCATH-G4 have not been scored.
