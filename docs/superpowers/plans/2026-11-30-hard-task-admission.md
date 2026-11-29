@@ -36,3 +36,13 @@ Definition of "not a drag" (frozen with the contract):
 - [ ] Controls: task-blind, pooled fusion, same-operator wrong region, direct AST, finite search at equal scoring budget, strongest same-byte target history.
 - [ ] Report retained-variable maps, per-variable deletion curves, task and region swaps, and cross-protein and cross-replica consistency.
 - [ ] Unseen-protein and independent-replica tracks are reported separately. Confirmation stays sealed until the strategy and statistics are frozen.
+
+## Admission results so far
+
+| Family / task | Evidence | Status |
+| --- | --- | --- |
+| H1 ATLAS-Q3 subgroup memory (32 B) | R1 leave-cluster-out, 120 clusters. Gain +0.0260 passes. Region +0.0029 fails the 0.01 margin. Budget, gap and retention not run. Retrospective. | `NOT_SELECTIVE` |
+| T16 auxiliary-geometry layout | 8-fold leave-cluster-out on 96 fit clusters (23 event-bearing). Gain over target history +0.0006 [−0.0003, +0.0018], needs 0.01. Not outcome-blind, because the dev result was seen first. | `REJECT` |
+| ATLAS-T03 χ1 + Cα distance closure | Gap gate on R2/R3 development tracks (same 30 groups). 3 of 18 MLP cells pass, all Cα distance at 0.1 or 0.5 ns. Source closure certificate was not registered. | no status (gap only) |
+
+No task is `ADMIT`. H2, H3, H4 and MDCATH-G4 have not been scored.

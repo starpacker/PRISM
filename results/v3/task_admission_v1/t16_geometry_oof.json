@@ -1,0 +1,42 @@
+{
+  "task": "T16 auxiliary-geometry layout vs target history, leave-cluster-out on fit clusters",
+  "commit": "875e32c87cdf600ada8fb65a60a8c212a4c5c7cd",
+  "contract_digest": "daa1b6d22e2716ad4a6842f80e06031329ee10319471e378587a547b6bb6fdae",
+  "folds": 8,
+  "windows": 289,
+  "coverage": {
+    "clusters": 96,
+    "event_clusters": 23
+  },
+  "mean_loss": {
+    "static": 0.04068787293810576,
+    "history": 0.04007274568975755,
+    "geometry": 0.04006291529772751,
+    "swap": 0.039737533821575154
+  },
+  "gain": {
+    "mean": 0.0005985781163274946,
+    "low": -0.0002538757621705453,
+    "high": 0.0017567467690354777,
+    "clusters": 96,
+    "passed": false
+  },
+  "region": {
+    "mean": -0.00017933858915190098,
+    "low": -0.001683527547604173,
+    "high": 0.0013607144321830863,
+    "clusters": 96,
+    "passed": false
+  },
+  "not_run": [
+    "budget",
+    "gap",
+    "retention"
+  ],
+  "status": [
+    "REJECT",
+    "no searched layout beats the same-byte target history"
+  ],
+  "wall_s": 0.6834724694490433,
+  "caveat": "The dev-track result for this layout (geometry minus history about 0) was seen before this pass, so this is not outcome-blind. T16 observables are directly executable, so the budget gate is undefined."
+}
