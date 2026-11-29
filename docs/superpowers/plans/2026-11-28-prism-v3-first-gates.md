@@ -88,3 +88,5 @@
 - [x] Match T15 physical rollout and direct-endpoint inputs across static graph and known native simulation clock. Retain exact zero feedback, four physical leads, and the strongly improved positive time-context control. [Matched T15 dynamics](../../../reports/MDCATH_V3_T15_CONTEXT_DYNAMICS_V1.md)
 
 - [x] Co-generate T15 subgroup soft contacts from the fixed clock kernel under integer feasibility and match 36-byte temporal feedback. Score hard-fixed representation gains, disjoint region swap and the improved R4 time control with unseen uncertainty. [Soft feedback](../../../reports/MDCATH_V3_T15_SOFT_FEEDBACK_V1.md)
+
+- [x] Audit T15 omitted backbone geometry and observed DSSP after conditioning on the complete legal target prefix and known clock. Replay exact integer-count forecasts at 1/4/16 ns with capacity checks and group-disjoint shuffled controls. Retain meaningful uncertainty about omitted information and the unmet endpoint CRPS gate. [Broad conditional probes](../../../reports/MDCATH_V3_T15_BROAD_CLOSURE_V1.md)
