@@ -44,8 +44,9 @@ def freeze():
     pointer.experiment.registered()
     train = {r["cluster"] for r in cohort["train"]}
     unseen = {r["cluster"] for r in cohort["development"] if r["track"] == "validation_protein"}
-    if len(train) != 120 or train & unseen or len({r["xtc"] for group in cohort.values()
-            if isinstance(group, list) for r in group if "xtc" in r}) < 231:
+    train_rows, dev_rows = cohort["train"], cohort["development"]
+    if (len(train) != 120 or len(train_rows) != 120 or len(dev_rows) != 111 or train & unseen
+            or len({r["xtc"] for r in (*train_rows, *dev_rows)}) != 231):
         raise ValueError("unexpected canonical training or development partition")
     sources = (Path(__file__).resolve().relative_to(Path.cwd()), Path(kernel.__file__),
         Path(parent.__file__), Path(pointer.__file__), Path(metrics.__file__),
