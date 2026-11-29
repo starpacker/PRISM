@@ -50,6 +50,7 @@ Definition of "not a drag" (frozen with the contract):
 | ATLAS T03 side-chain switch | Gain −0.0064 [−0.0155, +0.0024]. Region +0.0065 [−0.0014, +0.0153]. | `REJECT` (retrospective) |
 | ATLAS T04 contact | Gain +0.0061 [−0.0083, +0.0217]. Region +0.0179 [+0.0025, +0.0342]. | `REJECT` (retrospective) |
 | ATLAS T11 gyration first passage | 78 clusters, 16 event-bearing. Gain −0.0012 [−0.0113, +0.0089]. Region +0.0122 [−0.0004, +0.0262]. | `REJECT` (retrospective) |
+| MDCATH-G4 retained inter-segment contacts (450 K, 20 ns, 302 clusters, 264 event-bearing, 8,428 windows) | Frozen spec before any frame was read. 8-fold leave-cluster-out. Gap (target-history NLL minus full-summary NLL) is +0.0278 nat [+0.0181, +0.0372]. The mean clears the 0.02 margin and the lower bound does not. Gain, region, budget and retention not run. The `decide()` reason text "target history is sufficient" overstates this: the failure is on the lower bound only. The full arm includes pooled all-edge and other-pair summaries that are not region-specific, so the gap does not show that choosing a region matters. | `REJECT` by the registered rule (narrow) |
 
 All five ATLAS rows come from `scripts/v3_admission_auxiliary_opportunity.py` on stored per-window scores. The summary report was read before this pass, so these are not outcome-blind. Budget, gap and retention were not run.
 

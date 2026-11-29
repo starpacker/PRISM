@@ -1,0 +1,36 @@
+{
+  "task": "MDCATH-G4 retained inter-segment contacts, 450 K, 20 ns horizon, fit + calibration groups",
+  "commit": "b72eb264a950ac88af650b5a08678cca3919307d",
+  "spec_sha256": "7396bd0b5eadc55dc6d0c9eacf4c26b83d967fb304c51d39d1cd0f559f9a8ade",
+  "windows": 8428,
+  "coverage": {
+    "clusters": 302,
+    "event_clusters": 264
+  },
+  "skipped_groups": 18,
+  "event_windows": 3593,
+  "label_mean": 0.6321260109285672,
+  "mean_nll": {
+    "target": -0.360076729435107,
+    "full": -0.3891694869554457
+  },
+  "gap": {
+    "mean": 0.027756708531541083,
+    "low": 0.01814411059093317,
+    "high": 0.03722557680768095,
+    "clusters": 302,
+    "passed": false
+  },
+  "status": [
+    "REJECT",
+    "target history is sufficient"
+  ],
+  "not_run": [
+    "budget",
+    "gain",
+    "region",
+    "retention"
+  ],
+  "wall_s": 5.212675672955811,
+  "caveat": "The full arm is a registered summary family, so a failed gap does not bound every possible layout."
+}
