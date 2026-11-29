@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "family": "H3-loop",
+  "supersedes": "h3_loop_spec_v1.json (results kept: oracle R2 near4 0.086, gap +0.0469 [+0.0135, +0.0928], REJECT)",
+  "contract_digest": "daa1b6d22e2716ad4a6842f80e06031329ee10319471e378587a547b6bb6fdae",
+  "status": "Frozen before any v2 arm was fitted. The v1 oracle and gap results were seen first, so v2 is a post-hoc correction of a test-design flaw, not an outcome-blind test.",
+  "flaw": "v1 anchor arms received current anchor-to-centroid distances but not the reference distances, so displacement from the reference could not be formed from them.",
+  "data": "h3_loop_windows.json.gz, unchanged. Reference anchor distances are recomputed from the reference PDB with the v1 loop and anchor rules, which are static.",
+  "check": "Recomputed loops must equal the stored loops for every cluster, and the median absolute difference between stored near-anchor distance and its reference distance must be below 0.3 nm. Otherwise v2 aborts.",
+  "features": "For each anchor k, current distance minus reference distance, for every history frame. The reference distances themselves are added to both arms as static columns.",
+  "arms": {
+    "oracle": [
+      "near4_diff + static + ref",
+      "near4_diff + far4_diff + static + ref"
+    ],
+    "gap_target": "v1 target arm plus the 4 near reference distances as static columns.",
+    "gap_full": "gap_target plus 3-frame histories of the 4 near-anchor differences."
+  },
+  "model": "Unchanged from v1."
+}
