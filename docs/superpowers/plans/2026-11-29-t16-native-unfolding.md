@@ -1,0 +1,10 @@
+# T16 Native Thermal-Unfolding Benchmark
+
+**Goal** · Make the registered T16 first-passage task executable on the original mdCATH grouped cohorts. Establish the amount of native support for a joint physical event before screening auxiliary variables.
+
+**Design** · Use the embedded protein PDB as the common reference across replicas. Project the existing native contact fraction rule, PSF-mass-weighted radius of gyration relative to its reference, and loss of reference helix or strand identity. Apply the existing first-passage semantics to the continuous minimum of three signed margins. Preserve physical times and censoring. This is a versioned instantiation of the registered T16 template. Other tasks and the public TaskSpec grammar are unchanged.
+
+- [ ] Verify joint synchrony, earliest identifiable onset and right censoring, including an insufficient observable future. Implement the vectorized physical-path readout and the static reference adapter.
+- [ ] Freeze T16 before event coverage is read. Use 1 ns grid, three legal frames, fixed starts at 2/52/102/152/202 ns, and 20/50/100/200 ns horizons with 100 ns primary. Freeze thresholds, reference conventions, group rosters and source fingerprints. Keep the original historical test and final relational confirmation sealed.
+- [ ] Project exact Q, Rg and secondary structure using deterministic atom indexing and the registered source trajectories. Seal reduced physical paths and audit against archived geometry and observed secondary structure. Recompute trajectory and risk records byte-for-byte. Report eligibility, data censoring, event-bearing sequence clusters, unique trajectory onsets, all three component events and the asynchronous contrast.
+- [ ] Use coverage on 450 K training and two development tracks to decide whether the original benchmark supports the next stage. For 100 ns require at least 12 event-bearing fit clusters, five calibration clusters and eight per development track. Coverage is an input to the representation experiment, not permission to train large rollout-supervised Proposers.
