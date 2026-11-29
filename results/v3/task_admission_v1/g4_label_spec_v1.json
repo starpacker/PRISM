@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "contract_digest": "daa1b6d22e2716ad4a6842f80e06031329ee10319471e378587a547b6bb6fdae",
+  "status": "Frozen before any G4 trajectory frame was read. Only static eligibility counts existed.",
+  "cohort": "T16 expansion fit and calibration groups, 450 K, the replicas registered for each track. Unseen and R4 are not read. Insertion-coded groups are excluded.",
+  "queries": "At most 2 eligible segment pairs per group, the pairs with the most native edges, ties by segment order.",
+  "grid": "1 ns frames, 3 legal history frames ending at origin o in {2,52,102,152,202}, horizon 20 frames. A window needs frame o+20 to exist.",
+  "label": "Retained fraction at o+20 of the pair's frame-zero native edges (C-alpha, separation >= 4, cutoff 0.8 nm).",
+  "event": "Retained fraction at the horizon <= 0.75. An event-bearing cluster has at least one event window.",
+  "target_arm": "Pair retained fraction at the 3 history frames plus static: log edge count, both segment lengths, mean native edge length, log1p(origin)/5.",
+  "full_arm": "Target arm plus retained fractions at the 3 frames of: segment-1 internal edges, segment-2 internal edges, all native edges, edges of the group's other eligible pairs, and the pair's edges split into 3 native-length terciles; plus missing-value flags. This is a registered summary family, not an upper bound over all information.",
+  "model": "HistGradientBoostingRegressor, max_iter 80, learning_rate .08, max_leaf_nodes 7, min_samples_leaf 60, l2 3, no early stopping, random_state 20261130. Same capacity for both arms. Gaussian NLL with sigma^2 from 3-fold grouped inner residuals.",
+  "validation": "8-fold leave-cluster-out over all fit and calibration clusters, fold by seeded permutation of cluster names.",
+  "gate": "gap = NLL(target arm) - NLL(full arm), cluster bootstrap, margin 0.02 nat from Contract. Budget, gain, region and retention are NOT_RUN in this stage."
+}
