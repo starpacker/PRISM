@@ -1,0 +1,850 @@
+{
+  "forecast": "ee18f694debe29faf8e498408f246d01742eb7bf52746b9243cbef6c5f30042c",
+  "scores": "1411fd82742cdbe054a29d4c30430dca96414bf3f532c44a295536e714054a2e",
+  "tracks": {
+    "validation_protein": {
+      "clusters": 51,
+      "events": 422,
+      "matched_state_minus_swapped": {
+        "hazard": {
+          "ci95": [
+            -0.05852408321888164,
+            -0.030149253739781393
+          ],
+          "delta": -0.04401078957125726
+        },
+        "multinomial": {
+          "ci95": [
+            -0.04613007407326318,
+            -0.02549634748906564
+          ],
+          "delta": -0.0354344812471032
+        }
+      },
+      "matched_state_vs_inputs": {
+        "component_swapped": {
+          "hazard": {
+            "H21": {
+              "ci95": [
+                0.0016530072234494453,
+                0.010350150272418519
+              ],
+              "delta": 0.0059060997132569185
+            },
+            "H3": {
+              "ci95": [
+                -0.0014561682071122883,
+                0.006069376684954532
+              ],
+              "delta": 0.0021795015273412704
+            },
+            "static": {
+              "ci95": [
+                0.001971244415753874,
+                0.01107657436726475
+              ],
+              "delta": 0.0063344797488050185
+            }
+          },
+          "multinomial": {
+            "H21": {
+              "ci95": [
+                -0.001442595957552194,
+                0.0006021400415667367
+              ],
+              "delta": -0.000385382626407291
+            },
+            "H3": {
+              "ci95": [
+                -0.0008555424696525838,
+                4.3218925451508985e-06
+              ],
+              "delta": -0.00042465918962490364
+            },
+            "static": {
+              "ci95": [
+                -0.000911140985699909,
+                0.0005444506486746931
+              ],
+              "delta": -0.00017708964914101556
+            }
+          }
+        },
+        "direct_chi1": {
+          "hazard": {
+            "H21": {
+              "ci95": [
+                -0.009866339154537516,
+                0.0005220084476910029
+              ],
+              "delta": -0.004740792516365997
+            },
+            "H3": {
+              "ci95": [
+                -0.02225133580753902,
+                -0.009822104374097378
+              ],
+              "delta": -0.015870344726356234
+            },
+            "static": {
+              "ci95": [
+                -0.022883216286542763,
+                -0.007858733756639385
+              ],
+              "delta": -0.015257111097613935
+            }
+          },
+          "multinomial": {
+            "H21": {
+              "ci95": [
+                -0.0240352309085202,
+                -0.012926317635441175
+              ],
+              "delta": -0.018478504682240826
+            },
+            "H3": {
+              "ci95": [
+                -0.025650040097224536,
+                -0.01389158123555894
+              ],
+              "delta": -0.019806691940878033
+            },
+            "static": {
+              "ci95": [
+                -0.02589420286040264,
+                -0.014145317107250433
+              ],
+              "delta": -0.019989216470526143
+            }
+          }
+        }
+      },
+      "means": {
+        "component_swapped": {
+          "hazard/H21": 0.15962408784063667,
+          "hazard/H3": 0.1633506860265523,
+          "hazard/state": 0.1655301875538936,
+          "hazard/static": 0.15919570780508857,
+          "multinomial/H21": 0.15975339863332094,
+          "multinomial/H3": 0.15979267519653856,
+          "multinomial/state": 0.15936801600691364,
+          "multinomial/static": 0.15954510565605468
+        },
+        "direct_chi1": {
+          "hazard/H21": 0.1262601904990023,
+          "hazard/H3": 0.1373897427089925,
+          "hazard/state": 0.12151939798263633,
+          "hazard/static": 0.13677650908025027,
+          "multinomial/H21": 0.14241203944205125,
+          "multinomial/H3": 0.14374022670068848,
+          "multinomial/state": 0.12393353475981043,
+          "multinomial/static": 0.14392275123033657
+        }
+      },
+      "rank": {
+        "ar_var": {
+          "AR_VAR": {
+            "material": 44,
+            "resolved": 44,
+            "reversed": 0,
+            "unresolved": 0
+          },
+          "hazard": {
+            "material": 40,
+            "resolved": 36,
+            "reversed": 10,
+            "unresolved": 4
+          },
+          "legacy_probe": {
+            "material": 35,
+            "resolved": 32,
+            "reversed": 10,
+            "unresolved": 3
+          },
+          "multinomial": {
+            "material": 40,
+            "resolved": 35,
+            "reversed": 10,
+            "unresolved": 5
+          }
+        },
+        "dwell": {
+          "AR_VAR": {
+            "material": 44,
+            "resolved": 42,
+            "reversed": 7,
+            "unresolved": 2
+          },
+          "hazard": {
+            "material": 40,
+            "resolved": 38,
+            "reversed": 5,
+            "unresolved": 2
+          },
+          "legacy_probe": {
+            "material": 35,
+            "resolved": 34,
+            "reversed": 11,
+            "unresolved": 1
+          },
+          "multinomial": {
+            "material": 40,
+            "resolved": 38,
+            "reversed": 4,
+            "unresolved": 2
+          }
+        },
+        "signed21": {
+          "AR_VAR": {
+            "material": 44,
+            "resolved": 41,
+            "reversed": 7,
+            "unresolved": 3
+          },
+          "hazard": {
+            "material": 40,
+            "resolved": 37,
+            "reversed": 3,
+            "unresolved": 3
+          },
+          "legacy_probe": {
+            "material": 35,
+            "resolved": 32,
+            "reversed": 11,
+            "unresolved": 3
+          },
+          "multinomial": {
+            "material": 40,
+            "resolved": 37,
+            "reversed": 4,
+            "unresolved": 3
+          }
+        },
+        "signed71": {
+          "AR_VAR": {
+            "material": 44,
+            "resolved": 39,
+            "reversed": 6,
+            "unresolved": 5
+          },
+          "hazard": {
+            "material": 40,
+            "resolved": 36,
+            "reversed": 3,
+            "unresolved": 4
+          },
+          "legacy_probe": {
+            "material": 35,
+            "resolved": 30,
+            "reversed": 10,
+            "unresolved": 5
+          },
+          "multinomial": {
+            "material": 40,
+            "resolved": 36,
+            "reversed": 4,
+            "unresolved": 4
+          }
+        }
+      },
+      "reference_pairs": {
+        "AR_VAR/hazard": {
+          "both": 36,
+          "left_material": 44,
+          "minimum_unresolved_to_meet_both": 3,
+          "minimum_worst_rate_if_all_resolved": 0.125,
+          "opposite": 10,
+          "right_material": 40
+        },
+        "AR_VAR/legacy_probe": {
+          "both": 32,
+          "left_material": 44,
+          "minimum_unresolved_to_meet_both": 3,
+          "minimum_worst_rate_if_all_resolved": 0.13636363636363635,
+          "opposite": 10,
+          "right_material": 35
+        },
+        "AR_VAR/multinomial": {
+          "both": 35,
+          "left_material": 44,
+          "minimum_unresolved_to_meet_both": 3,
+          "minimum_worst_rate_if_all_resolved": 0.125,
+          "opposite": 10,
+          "right_material": 40
+        },
+        "multinomial/hazard": {
+          "both": 35,
+          "left_material": 40,
+          "minimum_unresolved_to_meet_both": 0,
+          "minimum_worst_rate_if_all_resolved": 0.05,
+          "opposite": 3,
+          "right_material": 40
+        }
+      },
+      "windows": 1347
+    },
+    "validation_replica": {
+      "clusters": 30,
+      "events": 287,
+      "matched_state_minus_swapped": {
+        "hazard": {
+          "ci95": [
+            -0.013428702113883141,
+            0.004293331560484147
+          ],
+          "delta": -0.004366246649001012
+        },
+        "multinomial": {
+          "ci95": [
+            -0.041235547700948054,
+            -0.016756480438554048
+          ],
+          "delta": -0.028569737266753385
+        }
+      },
+      "matched_state_vs_inputs": {
+        "component_swapped": {
+          "hazard": {
+            "H21": {
+              "ci95": [
+                -0.014542111817817976,
+                -0.004268120716690036
+              ],
+              "delta": -0.009291590538662941
+            },
+            "H3": {
+              "ci95": [
+                -0.004641703835402605,
+                0.0028720989624028683
+              ],
+              "delta": -0.0009914378923332166
+            },
+            "static": {
+              "ci95": [
+                -7.024724604964522e-05,
+                0.004413327137403534
+              ],
+              "delta": 0.002035188334640065
+            }
+          },
+          "multinomial": {
+            "H21": {
+              "ci95": [
+                -0.0005775568478157213,
+                0.002592917634417268
+              ],
+              "delta": 0.0009550980519861369
+            },
+            "H3": {
+              "ci95": [
+                -3.3330735434051156e-05,
+                0.0009371249426112505
+              ],
+              "delta": 0.0004440658754929532
+            },
+            "static": {
+              "ci95": [
+                -0.0009345374083822565,
+                0.0013387017347463186
+              ],
+              "delta": 0.00011953911974889238
+            }
+          }
+        },
+        "direct_chi1": {
+          "hazard": {
+            "H21": {
+              "ci95": [
+                -0.007632311802344897,
+                0.004938874133841927
+              ],
+              "delta": -0.0014115424841843862
+            },
+            "H3": {
+              "ci95": [
+                -0.008273848991378147,
+                0.006288172013454901
+              ],
+              "delta": -0.0007479832893919467
+            },
+            "static": {
+              "ci95": [
+                -0.006844435729992099,
+                0.005991229820411283
+              ],
+              "delta": -0.00019554783303129495
+            }
+          },
+          "multinomial": {
+            "H21": {
+              "ci95": [
+                -0.023107736435321942,
+                -0.007377288262230393
+              ],
+              "delta": -0.015064593990818602
+            },
+            "H3": {
+              "ci95": [
+                -0.022267598505065864,
+                -0.006614168700770931
+              ],
+              "delta": -0.014350745308551693
+            },
+            "static": {
+              "ci95": [
+                -0.02208439233602146,
+                -0.006361432440999736
+              ],
+              "delta": -0.014061758977173397
+            }
+          }
+        }
+      },
+      "means": {
+        "component_swapped": {
+          "hazard/H21": 0.13943983683108538,
+          "hazard/H3": 0.1311396841847556,
+          "hazard/state": 0.13014824629242244,
+          "hazard/static": 0.12811305795778236,
+          "multinomial/H21": 0.15889633721686472,
+          "multinomial/H3": 0.15940736939335795,
+          "multinomial/state": 0.15985143526885093,
+          "multinomial/static": 0.15973189614910197
+        },
+        "direct_chi1": {
+          "hazard/H21": 0.1271935421276058,
+          "hazard/H3": 0.12652998293281337,
+          "hazard/state": 0.1257819996434214,
+          "hazard/static": 0.1259775474764527,
+          "multinomial/H21": 0.14634629199291613,
+          "multinomial/H3": 0.1456324433106492,
+          "multinomial/state": 0.13128169800209752,
+          "multinomial/static": 0.14534345697927092
+        }
+      },
+      "rank": {
+        "ar_var": {
+          "AR_VAR": {
+            "material": 22,
+            "resolved": 22,
+            "reversed": 0,
+            "unresolved": 0
+          },
+          "hazard": {
+            "material": 15,
+            "resolved": 11,
+            "reversed": 3,
+            "unresolved": 4
+          },
+          "legacy_probe": {
+            "material": 19,
+            "resolved": 14,
+            "reversed": 5,
+            "unresolved": 5
+          },
+          "multinomial": {
+            "material": 23,
+            "resolved": 16,
+            "reversed": 5,
+            "unresolved": 7
+          }
+        },
+        "dwell": {
+          "AR_VAR": {
+            "material": 22,
+            "resolved": 19,
+            "reversed": 3,
+            "unresolved": 3
+          },
+          "hazard": {
+            "material": 15,
+            "resolved": 13,
+            "reversed": 3,
+            "unresolved": 2
+          },
+          "legacy_probe": {
+            "material": 19,
+            "resolved": 16,
+            "reversed": 6,
+            "unresolved": 3
+          },
+          "multinomial": {
+            "material": 23,
+            "resolved": 20,
+            "reversed": 2,
+            "unresolved": 3
+          }
+        },
+        "signed21": {
+          "AR_VAR": {
+            "material": 22,
+            "resolved": 20,
+            "reversed": 3,
+            "unresolved": 2
+          },
+          "hazard": {
+            "material": 15,
+            "resolved": 13,
+            "reversed": 3,
+            "unresolved": 2
+          },
+          "legacy_probe": {
+            "material": 19,
+            "resolved": 17,
+            "reversed": 6,
+            "unresolved": 2
+          },
+          "multinomial": {
+            "material": 23,
+            "resolved": 20,
+            "reversed": 2,
+            "unresolved": 3
+          }
+        },
+        "signed71": {
+          "AR_VAR": {
+            "material": 22,
+            "resolved": 20,
+            "reversed": 3,
+            "unresolved": 2
+          },
+          "hazard": {
+            "material": 15,
+            "resolved": 13,
+            "reversed": 3,
+            "unresolved": 2
+          },
+          "legacy_probe": {
+            "material": 19,
+            "resolved": 17,
+            "reversed": 6,
+            "unresolved": 2
+          },
+          "multinomial": {
+            "material": 23,
+            "resolved": 20,
+            "reversed": 2,
+            "unresolved": 3
+          }
+        }
+      },
+      "reference_pairs": {
+        "AR_VAR/hazard": {
+          "both": 11,
+          "left_material": 22,
+          "minimum_unresolved_to_meet_both": 0,
+          "minimum_worst_rate_if_all_resolved": 0.09090909090909091,
+          "opposite": 3,
+          "right_material": 15
+        },
+        "AR_VAR/legacy_probe": {
+          "both": 14,
+          "left_material": 22,
+          "minimum_unresolved_to_meet_both": 2,
+          "minimum_worst_rate_if_all_resolved": 0.13636363636363635,
+          "opposite": 5,
+          "right_material": 19
+        },
+        "AR_VAR/multinomial": {
+          "both": 16,
+          "left_material": 22,
+          "minimum_unresolved_to_meet_both": 1,
+          "minimum_worst_rate_if_all_resolved": 0.13043478260869565,
+          "opposite": 5,
+          "right_material": 23
+        },
+        "multinomial/hazard": {
+          "both": 12,
+          "left_material": 23,
+          "minimum_unresolved_to_meet_both": 0,
+          "minimum_worst_rate_if_all_resolved": 0.043478260869565216,
+          "opposite": 1,
+          "right_material": 15
+        }
+      },
+      "windows": 815
+    },
+    "validation_replica_3": {
+      "clusters": 30,
+      "events": 324,
+      "matched_state_minus_swapped": {
+        "hazard": {
+          "ci95": [
+            -0.02708734909301246,
+            -0.012958099794334207
+          ],
+          "delta": -0.019990645955538285
+        },
+        "multinomial": {
+          "ci95": [
+            -0.048092738189966046,
+            -0.02500116456055425
+          ],
+          "delta": -0.03638450705984718
+        }
+      },
+      "matched_state_vs_inputs": {
+        "component_swapped": {
+          "hazard": {
+            "H21": {
+              "ci95": [
+                -0.011440069961723759,
+                -0.0015376379581777415
+              ],
+              "delta": -0.006281624639339932
+            },
+            "H3": {
+              "ci95": [
+                -0.0023126462856577833,
+                0.0021113701229414357
+              ],
+              "delta": -1.297040235973858e-06
+            },
+            "static": {
+              "ci95": [
+                0.0027747943674124335,
+                0.009050754998517868
+              ],
+              "delta": 0.005883022670006972
+            }
+          },
+          "multinomial": {
+            "H21": {
+              "ci95": [
+                -0.003038089555190243,
+                -3.4928872611412553e-06
+              ],
+              "delta": -0.0014275020597815495
+            },
+            "H3": {
+              "ci95": [
+                -0.00025951371842647956,
+                0.0008669693459715294
+              ],
+              "delta": 0.0002979374494466663
+            },
+            "static": {
+              "ci95": [
+                0.00023788050552690646,
+                0.0024317325247020668
+              ],
+              "delta": 0.0013177647668511715
+            }
+          }
+        },
+        "direct_chi1": {
+          "hazard": {
+            "H21": {
+              "ci95": [
+                -0.014038251689395384,
+                -0.002015213438173558
+              ],
+              "delta": -0.007860352695592007
+            },
+            "H3": {
+              "ci95": [
+                -0.013914121424957395,
+                -0.0018413608060551697
+              ],
+              "delta": -0.0077842275327297495
+            },
+            "static": {
+              "ci95": [
+                -0.01616890711401832,
+                -0.0028748271090168137
+              ],
+              "delta": -0.009267222909773238
+            }
+          },
+          "multinomial": {
+            "H21": {
+              "ci95": [
+                -0.029110498904590523,
+                -0.010481785325532612
+              ],
+              "delta": -0.019245856765925926
+            },
+            "H3": {
+              "ci95": [
+                -0.02927419493047102,
+                -0.011715438063452112
+              ],
+              "delta": -0.020175842775231087
+            },
+            "static": {
+              "ci95": [
+                -0.0287945619202514,
+                -0.011591399372145626
+              ],
+              "delta": -0.020031525578226118
+            }
+          }
+        }
+      },
+      "means": {
+        "component_swapped": {
+          "hazard/H21": 0.15379106966155995,
+          "hazard/H3": 0.14751074206245599,
+          "hazard/state": 0.14750944502222002,
+          "hazard/static": 0.14162642235221304,
+          "multinomial/H21": 0.17886473180007748,
+          "multinomial/H3": 0.17713929229084932,
+          "multinomial/state": 0.17743722974029594,
+          "multinomial/static": 0.17611946497344483
+        },
+        "direct_chi1": {
+          "hazard/H21": 0.13537915176227372,
+          "hazard/H3": 0.1353030265994115,
+          "hazard/state": 0.1275187990666817,
+          "hazard/static": 0.13678602197645492,
+          "multinomial/H21": 0.16029857944637477,
+          "multinomial/H3": 0.16122856545567982,
+          "multinomial/state": 0.14105272268044883,
+          "multinomial/static": 0.1610842482586749
+        }
+      },
+      "rank": {
+        "ar_var": {
+          "AR_VAR": {
+            "material": 27,
+            "resolved": 27,
+            "reversed": 0,
+            "unresolved": 0
+          },
+          "hazard": {
+            "material": 23,
+            "resolved": 20,
+            "reversed": 8,
+            "unresolved": 3
+          },
+          "legacy_probe": {
+            "material": 15,
+            "resolved": 14,
+            "reversed": 5,
+            "unresolved": 1
+          },
+          "multinomial": {
+            "material": 26,
+            "resolved": 23,
+            "reversed": 7,
+            "unresolved": 3
+          }
+        },
+        "dwell": {
+          "AR_VAR": {
+            "material": 27,
+            "resolved": 24,
+            "reversed": 4,
+            "unresolved": 3
+          },
+          "hazard": {
+            "material": 23,
+            "resolved": 20,
+            "reversed": 3,
+            "unresolved": 3
+          },
+          "legacy_probe": {
+            "material": 15,
+            "resolved": 12,
+            "reversed": 2,
+            "unresolved": 3
+          },
+          "multinomial": {
+            "material": 26,
+            "resolved": 22,
+            "reversed": 1,
+            "unresolved": 4
+          }
+        },
+        "signed21": {
+          "AR_VAR": {
+            "material": 27,
+            "resolved": 26,
+            "reversed": 5,
+            "unresolved": 1
+          },
+          "hazard": {
+            "material": 23,
+            "resolved": 21,
+            "reversed": 4,
+            "unresolved": 2
+          },
+          "legacy_probe": {
+            "material": 15,
+            "resolved": 14,
+            "reversed": 3,
+            "unresolved": 1
+          },
+          "multinomial": {
+            "material": 26,
+            "resolved": 24,
+            "reversed": 3,
+            "unresolved": 2
+          }
+        },
+        "signed71": {
+          "AR_VAR": {
+            "material": 27,
+            "resolved": 26,
+            "reversed": 5,
+            "unresolved": 1
+          },
+          "hazard": {
+            "material": 23,
+            "resolved": 22,
+            "reversed": 4,
+            "unresolved": 1
+          },
+          "legacy_probe": {
+            "material": 15,
+            "resolved": 15,
+            "reversed": 3,
+            "unresolved": 0
+          },
+          "multinomial": {
+            "material": 26,
+            "resolved": 24,
+            "reversed": 2,
+            "unresolved": 2
+          }
+        }
+      },
+      "reference_pairs": {
+        "AR_VAR/hazard": {
+          "both": 20,
+          "left_material": 27,
+          "minimum_unresolved_to_meet_both": 5,
+          "minimum_worst_rate_if_all_resolved": 0.17391304347826086,
+          "opposite": 8,
+          "right_material": 23
+        },
+        "AR_VAR/legacy_probe": {
+          "both": 14,
+          "left_material": 27,
+          "minimum_unresolved_to_meet_both": 2,
+          "minimum_worst_rate_if_all_resolved": 0.13333333333333333,
+          "opposite": 5,
+          "right_material": 15
+        },
+        "AR_VAR/multinomial": {
+          "both": 23,
+          "left_material": 27,
+          "minimum_unresolved_to_meet_both": 3,
+          "minimum_worst_rate_if_all_resolved": 0.14814814814814814,
+          "opposite": 7,
+          "right_material": 26
+        },
+        "multinomial/hazard": {
+          "both": 20,
+          "left_material": 26,
+          "minimum_unresolved_to_meet_both": 0,
+          "minimum_worst_rate_if_all_resolved": 0.038461538461538464,
+          "opposite": 1,
+          "right_material": 23
+        }
+      },
+      "windows": 799
+    }
+  },
+  "wall_s": 1.0411947965621948
+}
