@@ -1,0 +1,1142 @@
+{
+  "audit": {
+    "dssp_audited": 1020646,
+    "dssp_disagreements": 0,
+    "max_rg_disagreement_nm": 0.015586538597691657,
+    "mean_trajectory_abs_rg_nm": 0.0031988340360290485,
+    "trajectory_archive_checks": 1584
+  },
+  "cells": {
+    "calibration": {
+      "320": {
+        "100": {
+          "asynchronous_only": 0,
+          "complete": 247,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 1,
+            "q": 2,
+            "rg": 1
+          },
+          "eligible": 249,
+          "eligible_clusters": 24,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 480,
+          "statuses": {
+            "administrative_censor": 247,
+            "data_censored": 2,
+            "missing_prefix": 4,
+            "out_of_risk": 227
+          }
+        },
+        "20": {
+          "asynchronous_only": 0,
+          "complete": 249,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 0,
+            "rg": 0
+          },
+          "eligible": 249,
+          "eligible_clusters": 24,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 480,
+          "statuses": {
+            "administrative_censor": 249,
+            "missing_prefix": 4,
+            "out_of_risk": 227
+          }
+        },
+        "200": {
+          "asynchronous_only": 0,
+          "complete": 246,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 2,
+            "q": 2,
+            "rg": 1
+          },
+          "eligible": 249,
+          "eligible_clusters": 24,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 480,
+          "statuses": {
+            "administrative_censor": 246,
+            "data_censored": 3,
+            "missing_prefix": 4,
+            "out_of_risk": 227
+          }
+        },
+        "50": {
+          "asynchronous_only": 0,
+          "complete": 248,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 0,
+            "rg": 1
+          },
+          "eligible": 249,
+          "eligible_clusters": 24,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 480,
+          "statuses": {
+            "administrative_censor": 248,
+            "data_censored": 1,
+            "missing_prefix": 4,
+            "out_of_risk": 227
+          }
+        }
+      },
+      "413": {
+        "100": {
+          "asynchronous_only": 1,
+          "complete": 96,
+          "complete_event_rate": 0.010416666666666666,
+          "component_windows": {
+            "dssp": 15,
+            "q": 16,
+            "rg": 4
+          },
+          "eligible": 98,
+          "eligible_clusters": 22,
+          "event_clusters": 1,
+          "event_onset_count": 1,
+          "observed_event_windows": 1,
+          "onset_median_ns": 83.0,
+          "planned": 480,
+          "statuses": {
+            "administrative_censor": 95,
+            "data_censored": 2,
+            "event": 1,
+            "missing_prefix": 6,
+            "out_of_risk": 376
+          }
+        },
+        "20": {
+          "asynchronous_only": 0,
+          "complete": 98,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 1,
+            "q": 1,
+            "rg": 0
+          },
+          "eligible": 98,
+          "eligible_clusters": 22,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 480,
+          "statuses": {
+            "administrative_censor": 98,
+            "missing_prefix": 6,
+            "out_of_risk": 376
+          }
+        },
+        "200": {
+          "asynchronous_only": 2,
+          "complete": 93,
+          "complete_event_rate": 0.03225806451612903,
+          "component_windows": {
+            "dssp": 31,
+            "q": 25,
+            "rg": 7
+          },
+          "eligible": 98,
+          "eligible_clusters": 22,
+          "event_clusters": 2,
+          "event_onset_count": 3,
+          "observed_event_windows": 3,
+          "onset_median_ns": 97.0,
+          "planned": 480,
+          "statuses": {
+            "administrative_censor": 90,
+            "data_censored": 5,
+            "event": 3,
+            "missing_prefix": 6,
+            "out_of_risk": 376
+          }
+        },
+        "50": {
+          "asynchronous_only": 0,
+          "complete": 97,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 2,
+            "q": 7,
+            "rg": 2
+          },
+          "eligible": 98,
+          "eligible_clusters": 22,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 480,
+          "statuses": {
+            "administrative_censor": 97,
+            "data_censored": 1,
+            "missing_prefix": 6,
+            "out_of_risk": 376
+          }
+        }
+      },
+      "450": {
+        "100": {
+          "asynchronous_only": 2,
+          "complete": 65,
+          "complete_event_rate": 0.06153846153846154,
+          "component_windows": {
+            "dssp": 18,
+            "q": 18,
+            "rg": 6
+          },
+          "eligible": 65,
+          "eligible_clusters": 19,
+          "event_clusters": 4,
+          "event_onset_count": 4,
+          "observed_event_windows": 4,
+          "onset_median_ns": 53.5,
+          "planned": 480,
+          "statuses": {
+            "administrative_censor": 61,
+            "event": 4,
+            "missing_prefix": 14,
+            "out_of_risk": 401
+          }
+        },
+        "20": {
+          "asynchronous_only": 0,
+          "complete": 65,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 2,
+            "q": 2,
+            "rg": 1
+          },
+          "eligible": 65,
+          "eligible_clusters": 19,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 480,
+          "statuses": {
+            "administrative_censor": 65,
+            "missing_prefix": 14,
+            "out_of_risk": 401
+          }
+        },
+        "200": {
+          "asynchronous_only": 0,
+          "complete": 60,
+          "complete_event_rate": 0.08333333333333333,
+          "component_windows": {
+            "dssp": 21,
+            "q": 22,
+            "rg": 8
+          },
+          "eligible": 65,
+          "eligible_clusters": 19,
+          "event_clusters": 6,
+          "event_onset_count": 7,
+          "observed_event_windows": 7,
+          "onset_median_ns": 67.0,
+          "planned": 480,
+          "statuses": {
+            "administrative_censor": 55,
+            "data_censored": 3,
+            "event": 7,
+            "missing_prefix": 14,
+            "out_of_risk": 401
+          }
+        },
+        "50": {
+          "asynchronous_only": 0,
+          "complete": 65,
+          "complete_event_rate": 0.03076923076923077,
+          "component_windows": {
+            "dssp": 8,
+            "q": 8,
+            "rg": 3
+          },
+          "eligible": 65,
+          "eligible_clusters": 19,
+          "event_clusters": 2,
+          "event_onset_count": 2,
+          "observed_event_windows": 2,
+          "onset_median_ns": 31.5,
+          "planned": 480,
+          "statuses": {
+            "administrative_censor": 63,
+            "event": 2,
+            "missing_prefix": 14,
+            "out_of_risk": 401
+          }
+        }
+      }
+    },
+    "fit": {
+      "320": {
+        "100": {
+          "asynchronous_only": 0,
+          "complete": 809,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 2,
+            "q": 3,
+            "rg": 5
+          },
+          "eligible": 824,
+          "eligible_clusters": 99,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 1920,
+          "statuses": {
+            "administrative_censor": 809,
+            "data_censored": 15,
+            "missing_prefix": 36,
+            "out_of_risk": 1060
+          }
+        },
+        "20": {
+          "asynchronous_only": 0,
+          "complete": 824,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 0,
+            "rg": 0
+          },
+          "eligible": 824,
+          "eligible_clusters": 99,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 1920,
+          "statuses": {
+            "administrative_censor": 824,
+            "missing_prefix": 36,
+            "out_of_risk": 1060
+          }
+        },
+        "200": {
+          "asynchronous_only": 1,
+          "complete": 796,
+          "complete_event_rate": 0.001256281407035176,
+          "component_windows": {
+            "dssp": 5,
+            "q": 10,
+            "rg": 15
+          },
+          "eligible": 824,
+          "eligible_clusters": 99,
+          "event_clusters": 1,
+          "event_onset_count": 1,
+          "observed_event_windows": 1,
+          "onset_median_ns": 110.0,
+          "planned": 1920,
+          "statuses": {
+            "administrative_censor": 795,
+            "data_censored": 28,
+            "event": 1,
+            "missing_prefix": 36,
+            "out_of_risk": 1060
+          }
+        },
+        "50": {
+          "asynchronous_only": 0,
+          "complete": 816,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 1,
+            "q": 1,
+            "rg": 2
+          },
+          "eligible": 824,
+          "eligible_clusters": 99,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 1920,
+          "statuses": {
+            "administrative_censor": 816,
+            "data_censored": 8,
+            "missing_prefix": 36,
+            "out_of_risk": 1060
+          }
+        }
+      },
+      "413": {
+        "100": {
+          "asynchronous_only": 3,
+          "complete": 287,
+          "complete_event_rate": 0.024390243902439025,
+          "component_windows": {
+            "dssp": 44,
+            "q": 49,
+            "rg": 19
+          },
+          "eligible": 291,
+          "eligible_clusters": 77,
+          "event_clusters": 7,
+          "event_onset_count": 7,
+          "observed_event_windows": 7,
+          "onset_median_ns": 74.0,
+          "planned": 1920,
+          "statuses": {
+            "administrative_censor": 280,
+            "data_censored": 4,
+            "event": 7,
+            "missing_prefix": 26,
+            "out_of_risk": 1603
+          }
+        },
+        "20": {
+          "asynchronous_only": 0,
+          "complete": 291,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 1,
+            "q": 0,
+            "rg": 2
+          },
+          "eligible": 291,
+          "eligible_clusters": 77,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 1920,
+          "statuses": {
+            "administrative_censor": 291,
+            "missing_prefix": 26,
+            "out_of_risk": 1603
+          }
+        },
+        "200": {
+          "asynchronous_only": 5,
+          "complete": 281,
+          "complete_event_rate": 0.10320284697508897,
+          "component_windows": {
+            "dssp": 88,
+            "q": 108,
+            "rg": 41
+          },
+          "eligible": 291,
+          "eligible_clusters": 77,
+          "event_clusters": 21,
+          "event_onset_count": 27,
+          "observed_event_windows": 29,
+          "onset_median_ns": 145.0,
+          "planned": 1920,
+          "statuses": {
+            "administrative_censor": 252,
+            "data_censored": 10,
+            "event": 29,
+            "missing_prefix": 26,
+            "out_of_risk": 1603
+          }
+        },
+        "50": {
+          "asynchronous_only": 0,
+          "complete": 289,
+          "complete_event_rate": 0.0034602076124567475,
+          "component_windows": {
+            "dssp": 11,
+            "q": 16,
+            "rg": 6
+          },
+          "eligible": 291,
+          "eligible_clusters": 77,
+          "event_clusters": 1,
+          "event_onset_count": 1,
+          "observed_event_windows": 1,
+          "onset_median_ns": 38.0,
+          "planned": 1920,
+          "statuses": {
+            "administrative_censor": 288,
+            "data_censored": 2,
+            "event": 1,
+            "missing_prefix": 26,
+            "out_of_risk": 1603
+          }
+        }
+      },
+      "450": {
+        "100": {
+          "asynchronous_only": 2,
+          "complete": 121,
+          "complete_event_rate": 0.33884297520661155,
+          "component_windows": {
+            "dssp": 66,
+            "q": 71,
+            "rg": 47
+          },
+          "eligible": 123,
+          "eligible_clusters": 58,
+          "event_clusters": 30,
+          "event_onset_count": 41,
+          "observed_event_windows": 41,
+          "onset_median_ns": 60.0,
+          "planned": 1920,
+          "statuses": {
+            "administrative_censor": 80,
+            "data_censored": 2,
+            "event": 41,
+            "missing_prefix": 35,
+            "out_of_risk": 1762
+          }
+        },
+        "20": {
+          "asynchronous_only": 0,
+          "complete": 123,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 5,
+            "q": 8,
+            "rg": 0
+          },
+          "eligible": 123,
+          "eligible_clusters": 58,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 1920,
+          "statuses": {
+            "administrative_censor": 123,
+            "missing_prefix": 35,
+            "out_of_risk": 1762
+          }
+        },
+        "200": {
+          "asynchronous_only": 4,
+          "complete": 114,
+          "complete_event_rate": 0.5263157894736842,
+          "component_windows": {
+            "dssp": 80,
+            "q": 83,
+            "rg": 67
+          },
+          "eligible": 123,
+          "eligible_clusters": 58,
+          "event_clusters": 42,
+          "event_onset_count": 61,
+          "observed_event_windows": 61,
+          "onset_median_ns": 77.0,
+          "planned": 1920,
+          "statuses": {
+            "administrative_censor": 54,
+            "data_censored": 8,
+            "event": 61,
+            "missing_prefix": 35,
+            "out_of_risk": 1762
+          }
+        },
+        "50": {
+          "asynchronous_only": 1,
+          "complete": 123,
+          "complete_event_rate": 0.0975609756097561,
+          "component_windows": {
+            "dssp": 35,
+            "q": 45,
+            "rg": 14
+          },
+          "eligible": 123,
+          "eligible_clusters": 58,
+          "event_clusters": 9,
+          "event_onset_count": 12,
+          "observed_event_windows": 12,
+          "onset_median_ns": 33.5,
+          "planned": 1920,
+          "statuses": {
+            "administrative_censor": 111,
+            "event": 12,
+            "missing_prefix": 35,
+            "out_of_risk": 1762
+          }
+        }
+      }
+    },
+    "replica4": {
+      "320": {
+        "100": {
+          "asynchronous_only": 0,
+          "complete": 37,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 0,
+            "rg": 0
+          },
+          "eligible": 37,
+          "eligible_clusters": 12,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 37,
+            "missing_prefix": 2,
+            "out_of_risk": 81
+          }
+        },
+        "20": {
+          "asynchronous_only": 0,
+          "complete": 37,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 0,
+            "rg": 0
+          },
+          "eligible": 37,
+          "eligible_clusters": 12,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 37,
+            "missing_prefix": 2,
+            "out_of_risk": 81
+          }
+        },
+        "200": {
+          "asynchronous_only": 0,
+          "complete": 37,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 0,
+            "rg": 1
+          },
+          "eligible": 37,
+          "eligible_clusters": 12,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 37,
+            "missing_prefix": 2,
+            "out_of_risk": 81
+          }
+        },
+        "50": {
+          "asynchronous_only": 0,
+          "complete": 37,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 0,
+            "rg": 0
+          },
+          "eligible": 37,
+          "eligible_clusters": 12,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 37,
+            "missing_prefix": 2,
+            "out_of_risk": 81
+          }
+        }
+      },
+      "413": {
+        "100": {
+          "asynchronous_only": 1,
+          "complete": 18,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 2,
+            "q": 2,
+            "rg": 1
+          },
+          "eligible": 18,
+          "eligible_clusters": 8,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 18,
+            "missing_prefix": 2,
+            "out_of_risk": 100
+          }
+        },
+        "20": {
+          "asynchronous_only": 0,
+          "complete": 18,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 0,
+            "rg": 0
+          },
+          "eligible": 18,
+          "eligible_clusters": 8,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 18,
+            "missing_prefix": 2,
+            "out_of_risk": 100
+          }
+        },
+        "200": {
+          "asynchronous_only": 0,
+          "complete": 18,
+          "complete_event_rate": 0.05555555555555555,
+          "component_windows": {
+            "dssp": 2,
+            "q": 3,
+            "rg": 1
+          },
+          "eligible": 18,
+          "eligible_clusters": 8,
+          "event_clusters": 1,
+          "event_onset_count": 1,
+          "observed_event_windows": 1,
+          "onset_median_ns": 105.0,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 17,
+            "event": 1,
+            "missing_prefix": 2,
+            "out_of_risk": 100
+          }
+        },
+        "50": {
+          "asynchronous_only": 0,
+          "complete": 18,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 1,
+            "q": 2,
+            "rg": 1
+          },
+          "eligible": 18,
+          "eligible_clusters": 8,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 18,
+            "missing_prefix": 2,
+            "out_of_risk": 100
+          }
+        }
+      },
+      "450": {
+        "100": {
+          "asynchronous_only": 0,
+          "complete": 11,
+          "complete_event_rate": 0.09090909090909091,
+          "component_windows": {
+            "dssp": 3,
+            "q": 2,
+            "rg": 1
+          },
+          "eligible": 11,
+          "eligible_clusters": 6,
+          "event_clusters": 1,
+          "event_onset_count": 1,
+          "observed_event_windows": 1,
+          "onset_median_ns": 75.0,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 10,
+            "event": 1,
+            "out_of_risk": 109
+          }
+        },
+        "20": {
+          "asynchronous_only": 0,
+          "complete": 11,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 0,
+            "rg": 0
+          },
+          "eligible": 11,
+          "eligible_clusters": 6,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 11,
+            "out_of_risk": 109
+          }
+        },
+        "200": {
+          "asynchronous_only": 0,
+          "complete": 11,
+          "complete_event_rate": 0.2727272727272727,
+          "component_windows": {
+            "dssp": 4,
+            "q": 4,
+            "rg": 3
+          },
+          "eligible": 11,
+          "eligible_clusters": 6,
+          "event_clusters": 3,
+          "event_onset_count": 3,
+          "observed_event_windows": 3,
+          "onset_median_ns": 107.0,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 8,
+            "event": 3,
+            "out_of_risk": 109
+          }
+        },
+        "50": {
+          "asynchronous_only": 0,
+          "complete": 11,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 0,
+            "rg": 0
+          },
+          "eligible": 11,
+          "eligible_clusters": 6,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 11,
+            "out_of_risk": 109
+          }
+        }
+      }
+    },
+    "unseen": {
+      "320": {
+        "100": {
+          "asynchronous_only": 0,
+          "complete": 45,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 1,
+            "rg": 0
+          },
+          "eligible": 46,
+          "eligible_clusters": 17,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 45,
+            "data_censored": 1,
+            "missing_prefix": 2,
+            "out_of_risk": 72
+          }
+        },
+        "20": {
+          "asynchronous_only": 0,
+          "complete": 46,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 0,
+            "rg": 0
+          },
+          "eligible": 46,
+          "eligible_clusters": 17,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 46,
+            "missing_prefix": 2,
+            "out_of_risk": 72
+          }
+        },
+        "200": {
+          "asynchronous_only": 0,
+          "complete": 44,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 2,
+            "rg": 1
+          },
+          "eligible": 46,
+          "eligible_clusters": 17,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 44,
+            "data_censored": 2,
+            "missing_prefix": 2,
+            "out_of_risk": 72
+          }
+        },
+        "50": {
+          "asynchronous_only": 0,
+          "complete": 46,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 0,
+            "rg": 0
+          },
+          "eligible": 46,
+          "eligible_clusters": 17,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 46,
+            "missing_prefix": 2,
+            "out_of_risk": 72
+          }
+        }
+      },
+      "413": {
+        "100": {
+          "asynchronous_only": 0,
+          "complete": 18,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 2,
+            "q": 2,
+            "rg": 1
+          },
+          "eligible": 18,
+          "eligible_clusters": 9,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 18,
+            "missing_prefix": 6,
+            "out_of_risk": 96
+          }
+        },
+        "20": {
+          "asynchronous_only": 0,
+          "complete": 18,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 0,
+            "rg": 0
+          },
+          "eligible": 18,
+          "eligible_clusters": 9,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 18,
+            "missing_prefix": 6,
+            "out_of_risk": 96
+          }
+        },
+        "200": {
+          "asynchronous_only": 1,
+          "complete": 18,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 3,
+            "q": 5,
+            "rg": 1
+          },
+          "eligible": 18,
+          "eligible_clusters": 9,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 18,
+            "missing_prefix": 6,
+            "out_of_risk": 96
+          }
+        },
+        "50": {
+          "asynchronous_only": 0,
+          "complete": 18,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 1,
+            "rg": 1
+          },
+          "eligible": 18,
+          "eligible_clusters": 9,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 18,
+            "missing_prefix": 6,
+            "out_of_risk": 96
+          }
+        }
+      },
+      "450": {
+        "100": {
+          "asynchronous_only": 0,
+          "complete": 7,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 2,
+            "q": 2,
+            "rg": 1
+          },
+          "eligible": 7,
+          "eligible_clusters": 5,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 7,
+            "missing_prefix": 2,
+            "out_of_risk": 111
+          }
+        },
+        "20": {
+          "asynchronous_only": 0,
+          "complete": 7,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 0,
+            "q": 0,
+            "rg": 0
+          },
+          "eligible": 7,
+          "eligible_clusters": 5,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 7,
+            "missing_prefix": 2,
+            "out_of_risk": 111
+          }
+        },
+        "200": {
+          "asynchronous_only": 0,
+          "complete": 6,
+          "complete_event_rate": 0.16666666666666666,
+          "component_windows": {
+            "dssp": 5,
+            "q": 5,
+            "rg": 2
+          },
+          "eligible": 7,
+          "eligible_clusters": 5,
+          "event_clusters": 1,
+          "event_onset_count": 1,
+          "observed_event_windows": 1,
+          "onset_median_ns": 195.0,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 5,
+            "data_censored": 1,
+            "event": 1,
+            "missing_prefix": 2,
+            "out_of_risk": 111
+          }
+        },
+        "50": {
+          "asynchronous_only": 0,
+          "complete": 7,
+          "complete_event_rate": 0.0,
+          "component_windows": {
+            "dssp": 1,
+            "q": 1,
+            "rg": 1
+          },
+          "eligible": 7,
+          "eligible_clusters": 5,
+          "event_clusters": 0,
+          "event_onset_count": 0,
+          "observed_event_windows": 0,
+          "onset_median_ns": null,
+          "planned": 120,
+          "statuses": {
+            "administrative_censor": 7,
+            "missing_prefix": 2,
+            "out_of_risk": 111
+          }
+        }
+      }
+    }
+  },
+  "coverage_gate": {
+    "calibration": false,
+    "fit": true,
+    "replica4": false,
+    "unseen": false
+  },
+  "coverage_supported": false,
+  "labels": "ad8d92c4d057cf92efc3b7959f3be22a821d09739dc5c542bc16fb8fdfa91623",
+  "sources": [
+    "2a7b448efadc2e26e9c779f74725c9213729878474b7993eabf55af57c4c6124",
+    "ecf0c204846889392c77584c2c5045d3ca79fd49d66d518d792c76458e23d979"
+  ],
+  "wall_s": 1.198235602118075
+}
