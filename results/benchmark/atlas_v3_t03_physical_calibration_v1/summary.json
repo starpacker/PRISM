@@ -1,0 +1,1132 @@
+{
+  "forecast": "d705dfbdaf4a631a108aca6b683ecd4bc29357c758149b2b3562aa4c70292cae",
+  "raw": "976fa5065b5e6ef33963af25c12365f55d9867beac001923be8197f366784619",
+  "tracks": {
+    "validation_protein": {
+      "clusters": 51,
+      "contrasts": {
+        "conditional": {
+          "all": {
+            "ci95": [
+              -0.004513145107450182,
+              0.0004300610185119994
+            ],
+            "delta": -0.0021058297067763376
+          },
+          "core": {
+            "ci95": [
+              -0.005762004181789712,
+              -0.004840794170067911
+            ],
+            "delta": -0.005290169039536542
+          },
+          "early": {
+            "ci95": [
+              -0.0002087936486192006,
+              0.0003595193162849742
+            ],
+            "delta": 5.815010059601772e-05
+          },
+          "late": {
+            "ci95": [
+              -0.008930328986040282,
+              0.0003002412833790153
+            ],
+            "delta": -0.004463359925037618
+          },
+          "prob05": {
+            "ci95": [
+              -0.007079628691403609,
+              -0.0057394079159206815
+            ],
+            "delta": -0.006379984526119791
+          },
+          "prob49": {
+            "ci95": [
+              -0.06800630259107676,
+              -0.05903217322276581
+            ],
+            "delta": -0.06345667796808035
+          },
+          "step": {
+            "ci95": [
+              -0.008910365062524104,
+              -0.007546155769867291
+            ],
+            "delta": -0.008213183601697968
+          }
+        },
+        "uniform": {
+          "all": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "core": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "early": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "late": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "prob05": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "prob49": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "step": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          }
+        }
+      },
+      "direct": {
+        "ar_var": {
+          "all": 0.16175776061262917,
+          "core": 0.1876757608313981,
+          "early": 0.08551840661652384,
+          "late": 0.2075495734301044,
+          "prob05": 0.009422578483213607,
+          "prob49": 0.36244786579523014,
+          "step": 0.2685781876287524
+        },
+        "base": {
+          "all": 0.12824453322382345,
+          "core": 0.04935715213025956,
+          "early": 0.07115531356663758,
+          "late": 0.1605077799052966,
+          "prob05": 0.08116015023623717,
+          "prob49": 0.4123836613239675,
+          "step": 0.2632299505984635
+        },
+        "conditional": {
+          "all": 0.12613870351704712,
+          "core": 0.044066983090723016,
+          "early": 0.07121346366723359,
+          "late": 0.15604441998025897,
+          "prob05": 0.0747801657101174,
+          "prob49": 0.3489269833558871,
+          "step": 0.2550167669967655
+        },
+        "dwell": {
+          "all": 0.1320303494424837,
+          "core": 0.050131561865505436,
+          "early": 0.07176130806327234,
+          "late": 0.16780418420418683,
+          "prob05": 0.08610551674809985,
+          "prob49": 0.4289274863169258,
+          "step": 0.2635817282446719
+        },
+        "signed21": {
+          "all": 0.1286003258919885,
+          "core": 0.04795101203299446,
+          "early": 0.07161169845715766,
+          "late": 0.16063022906144636,
+          "prob05": 0.08062023991211972,
+          "prob49": 0.4086473249104679,
+          "step": 0.2607720210619022
+        },
+        "uniform": {
+          "all": 0.12824453322382345,
+          "core": 0.04935715213025956,
+          "early": 0.07115531356663758,
+          "late": 0.1605077799052966,
+          "prob05": 0.08116015023623717,
+          "prob49": 0.4123836613239675,
+          "step": 0.2632299505984635
+        }
+      },
+      "events": 422,
+      "native": {
+        "core": 0.042830854226890896,
+        "prob49": 0.31978154111998947,
+        "step": 0.22340591972573762,
+        "var21": 0.14526945413393716
+      },
+      "phys": {
+        "base": {
+          "combined": 0.07747725536152943,
+          "combined_minus_base": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "jumps": 0.060862459217625904,
+          "occ": 0.09409205150543297
+        },
+        "conditional": {
+          "combined": 0.07608719916677069,
+          "combined_minus_base": {
+            "ci95": [
+              -0.0021781851425149673,
+              -0.0005926642226331282
+            ],
+            "delta": -0.0013900561947587486
+          },
+          "jumps": 0.060132973033338415,
+          "occ": 0.09204142530020298
+        },
+        "uniform": {
+          "combined": 0.07747725536152943,
+          "combined_minus_base": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "jumps": 0.060862459217625904,
+          "occ": 0.09409205150543297
+        }
+      },
+      "rank": {
+        "ar_var": {
+          "ar_var": {
+            "material": 44,
+            "resolved": 44,
+            "reversed": 0,
+            "unresolved": 0
+          },
+          "hazard": {
+            "material": 40,
+            "resolved": 36,
+            "reversed": 10,
+            "unresolved": 4
+          },
+          "multinomial": {
+            "material": 40,
+            "resolved": 35,
+            "reversed": 10,
+            "unresolved": 5
+          },
+          "representation": {
+            "material": 35,
+            "resolved": 32,
+            "reversed": 10,
+            "unresolved": 3
+          }
+        },
+        "base": {
+          "ar_var": {
+            "material": 44,
+            "resolved": 43,
+            "reversed": 8,
+            "unresolved": 1
+          },
+          "hazard": {
+            "material": 40,
+            "resolved": 39,
+            "reversed": 3,
+            "unresolved": 1
+          },
+          "multinomial": {
+            "material": 40,
+            "resolved": 39,
+            "reversed": 4,
+            "unresolved": 1
+          },
+          "representation": {
+            "material": 35,
+            "resolved": 33,
+            "reversed": 11,
+            "unresolved": 2
+          }
+        },
+        "conditional": {
+          "ar_var": {
+            "material": 44,
+            "resolved": 43,
+            "reversed": 7,
+            "unresolved": 1
+          },
+          "hazard": {
+            "material": 40,
+            "resolved": 38,
+            "reversed": 3,
+            "unresolved": 2
+          },
+          "multinomial": {
+            "material": 40,
+            "resolved": 37,
+            "reversed": 4,
+            "unresolved": 3
+          },
+          "representation": {
+            "material": 35,
+            "resolved": 33,
+            "reversed": 11,
+            "unresolved": 2
+          }
+        },
+        "dwell": {
+          "ar_var": {
+            "material": 44,
+            "resolved": 42,
+            "reversed": 7,
+            "unresolved": 2
+          },
+          "hazard": {
+            "material": 40,
+            "resolved": 38,
+            "reversed": 5,
+            "unresolved": 2
+          },
+          "multinomial": {
+            "material": 40,
+            "resolved": 38,
+            "reversed": 4,
+            "unresolved": 2
+          },
+          "representation": {
+            "material": 35,
+            "resolved": 34,
+            "reversed": 11,
+            "unresolved": 1
+          }
+        },
+        "signed21": {
+          "ar_var": {
+            "material": 44,
+            "resolved": 41,
+            "reversed": 7,
+            "unresolved": 3
+          },
+          "hazard": {
+            "material": 40,
+            "resolved": 37,
+            "reversed": 3,
+            "unresolved": 3
+          },
+          "multinomial": {
+            "material": 40,
+            "resolved": 37,
+            "reversed": 4,
+            "unresolved": 3
+          },
+          "representation": {
+            "material": 35,
+            "resolved": 32,
+            "reversed": 11,
+            "unresolved": 3
+          }
+        },
+        "uniform": {
+          "ar_var": {
+            "material": 44,
+            "resolved": 43,
+            "reversed": 8,
+            "unresolved": 1
+          },
+          "hazard": {
+            "material": 40,
+            "resolved": 39,
+            "reversed": 3,
+            "unresolved": 1
+          },
+          "multinomial": {
+            "material": 40,
+            "resolved": 39,
+            "reversed": 4,
+            "unresolved": 1
+          },
+          "representation": {
+            "material": 35,
+            "resolved": 33,
+            "reversed": 11,
+            "unresolved": 2
+          }
+        }
+      },
+      "swapped": {
+        "ar_var": 0.1944297975997572,
+        "base": 0.1948339837076034,
+        "conditional": 0.19479712828838258,
+        "dwell": 0.19487869444092817,
+        "signed21": 0.19490429490216296,
+        "uniform": 0.1948339837076034
+      },
+      "windows": 1347
+    },
+    "validation_replica": {
+      "clusters": 30,
+      "contrasts": {
+        "conditional": {
+          "all": {
+            "ci95": [
+              -0.002845582618170611,
+              0.004002142055902259
+            ],
+            "delta": 0.0005081692066771236
+          },
+          "core": {
+            "ci95": [
+              -0.005397429917310164,
+              -0.004528571656413215
+            ],
+            "delta": -0.004982102855047867
+          },
+          "early": {
+            "ci95": [
+              -0.00022161065498006274,
+              0.0006569402467007156
+            ],
+            "delta": 0.00017232909957519478
+          },
+          "late": {
+            "ci95": [
+              -0.005916323055183101,
+              0.006105644066940784
+            ],
+            "delta": -2.6333900694280878e-05
+          },
+          "prob05": {
+            "ci95": [
+              -0.007593436447169086,
+              -0.005714167323802733
+            ],
+            "delta": -0.006651275550581104
+          },
+          "prob49": {
+            "ci95": [
+              -0.07075043703081897,
+              -0.058167104934031995
+            ],
+            "delta": -0.06455556544792655
+          },
+          "step": {
+            "ci95": [
+              -0.00863093282568811,
+              -0.007208970626785546
+            ],
+            "delta": -0.007942944934135415
+          }
+        },
+        "uniform": {
+          "all": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "core": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "early": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "late": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "prob05": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "prob49": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "step": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          }
+        }
+      },
+      "direct": {
+        "ar_var": {
+          "all": 0.1650441592440357,
+          "core": 0.19016841776053794,
+          "early": 0.08233847128951297,
+          "late": 0.2067707722567749,
+          "prob05": 0.01026411076063854,
+          "prob49": 0.39467581004386576,
+          "step": 0.268176116722137
+        },
+        "base": {
+          "all": 0.13689173101682844,
+          "core": 0.041389852140489895,
+          "early": 0.0732059672548388,
+          "late": 0.16701983913145277,
+          "prob05": 0.077146134344051,
+          "prob49": 0.4177953565210509,
+          "step": 0.25441086974896304
+        },
+        "conditional": {
+          "all": 0.13739990022350562,
+          "core": 0.03640774928544203,
+          "early": 0.07337829635441398,
+          "late": 0.16699350523075854,
+          "prob05": 0.07049485879346991,
+          "prob49": 0.3532397910731245,
+          "step": 0.24646792481482768
+        },
+        "dwell": {
+          "all": 0.14176670914654105,
+          "core": 0.04211929665876662,
+          "early": 0.07316198152052103,
+          "late": 0.17643417286046234,
+          "prob05": 0.08354657893546782,
+          "prob49": 0.4353162167051057,
+          "step": 0.2550046185980047
+        },
+        "signed21": {
+          "all": 0.1384298554404825,
+          "core": 0.04150503051580149,
+          "early": 0.07377092853415552,
+          "late": 0.16936087515621392,
+          "prob05": 0.07753040490887714,
+          "prob49": 0.4182251023153801,
+          "step": 0.2542770918084808
+        },
+        "uniform": {
+          "all": 0.13689173101682844,
+          "core": 0.041389852140489895,
+          "early": 0.0732059672548388,
+          "late": 0.16701983913145277,
+          "prob05": 0.077146134344051,
+          "prob49": 0.4177953565210509,
+          "step": 0.25441086974896304
+        }
+      },
+      "events": 287,
+      "native": {
+        "core": 0.033781366026263984,
+        "prob49": 0.354017501017501,
+        "step": 0.22689967847398548,
+        "var21": 0.1591926205115025
+      },
+      "phys": {
+        "base": {
+          "combined": 0.08055721325858586,
+          "combined_minus_base": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "jumps": 0.06609570614128991,
+          "occ": 0.09501872037588183
+        },
+        "conditional": {
+          "combined": 0.08025499727694825,
+          "combined_minus_base": {
+            "ci95": [
+              -0.0014756579195142523,
+              0.0009017312624968452
+            ],
+            "delta": -0.00030221598163763716
+          },
+          "jumps": 0.06656825207810452,
+          "occ": 0.09394174247579196
+        },
+        "uniform": {
+          "combined": 0.08055721325858586,
+          "combined_minus_base": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "jumps": 0.06609570614128991,
+          "occ": 0.09501872037588183
+        }
+      },
+      "rank": {
+        "ar_var": {
+          "ar_var": {
+            "material": 22,
+            "resolved": 22,
+            "reversed": 0,
+            "unresolved": 0
+          },
+          "hazard": {
+            "material": 15,
+            "resolved": 11,
+            "reversed": 3,
+            "unresolved": 4
+          },
+          "multinomial": {
+            "material": 23,
+            "resolved": 16,
+            "reversed": 5,
+            "unresolved": 7
+          },
+          "representation": {
+            "material": 19,
+            "resolved": 14,
+            "reversed": 5,
+            "unresolved": 5
+          }
+        },
+        "base": {
+          "ar_var": {
+            "material": 22,
+            "resolved": 21,
+            "reversed": 3,
+            "unresolved": 1
+          },
+          "hazard": {
+            "material": 15,
+            "resolved": 14,
+            "reversed": 3,
+            "unresolved": 1
+          },
+          "multinomial": {
+            "material": 23,
+            "resolved": 21,
+            "reversed": 2,
+            "unresolved": 2
+          },
+          "representation": {
+            "material": 19,
+            "resolved": 17,
+            "reversed": 6,
+            "unresolved": 2
+          }
+        },
+        "conditional": {
+          "ar_var": {
+            "material": 22,
+            "resolved": 21,
+            "reversed": 3,
+            "unresolved": 1
+          },
+          "hazard": {
+            "material": 15,
+            "resolved": 14,
+            "reversed": 3,
+            "unresolved": 1
+          },
+          "multinomial": {
+            "material": 23,
+            "resolved": 21,
+            "reversed": 2,
+            "unresolved": 2
+          },
+          "representation": {
+            "material": 19,
+            "resolved": 17,
+            "reversed": 6,
+            "unresolved": 2
+          }
+        },
+        "dwell": {
+          "ar_var": {
+            "material": 22,
+            "resolved": 19,
+            "reversed": 3,
+            "unresolved": 3
+          },
+          "hazard": {
+            "material": 15,
+            "resolved": 13,
+            "reversed": 3,
+            "unresolved": 2
+          },
+          "multinomial": {
+            "material": 23,
+            "resolved": 20,
+            "reversed": 2,
+            "unresolved": 3
+          },
+          "representation": {
+            "material": 19,
+            "resolved": 16,
+            "reversed": 6,
+            "unresolved": 3
+          }
+        },
+        "signed21": {
+          "ar_var": {
+            "material": 22,
+            "resolved": 20,
+            "reversed": 3,
+            "unresolved": 2
+          },
+          "hazard": {
+            "material": 15,
+            "resolved": 13,
+            "reversed": 3,
+            "unresolved": 2
+          },
+          "multinomial": {
+            "material": 23,
+            "resolved": 20,
+            "reversed": 2,
+            "unresolved": 3
+          },
+          "representation": {
+            "material": 19,
+            "resolved": 17,
+            "reversed": 6,
+            "unresolved": 2
+          }
+        },
+        "uniform": {
+          "ar_var": {
+            "material": 22,
+            "resolved": 21,
+            "reversed": 3,
+            "unresolved": 1
+          },
+          "hazard": {
+            "material": 15,
+            "resolved": 14,
+            "reversed": 3,
+            "unresolved": 1
+          },
+          "multinomial": {
+            "material": 23,
+            "resolved": 21,
+            "reversed": 2,
+            "unresolved": 2
+          },
+          "representation": {
+            "material": 19,
+            "resolved": 17,
+            "reversed": 6,
+            "unresolved": 2
+          }
+        }
+      },
+      "swapped": {
+        "ar_var": 0.21029088792004214,
+        "base": 0.2097347218179112,
+        "conditional": 0.20965947158454643,
+        "dwell": 0.2098281941546672,
+        "signed21": 0.20981119441161644,
+        "uniform": 0.2097347218179112
+      },
+      "windows": 815
+    },
+    "validation_replica_3": {
+      "clusters": 30,
+      "contrasts": {
+        "conditional": {
+          "all": {
+            "ci95": [
+              0.0004463120840328274,
+              0.006680378992470943
+            ],
+            "delta": 0.0034918343073091986
+          },
+          "core": {
+            "ci95": [
+              -0.005081735859423289,
+              -0.004281877058821289
+            ],
+            "delta": -0.0046968361558318945
+          },
+          "early": {
+            "ci95": [
+              0.00021000103494384193,
+              0.0011647646104816843
+            ],
+            "delta": 0.0006793341201730658
+          },
+          "late": {
+            "ci95": [
+              9.67047344188256e-05,
+              0.011104336041094703
+            ],
+            "delta": 0.005560692492042856
+          },
+          "prob05": {
+            "ci95": [
+              -0.007341089463436231,
+              -0.005517094949914999
+            ],
+            "delta": -0.0063775179631157895
+          },
+          "prob49": {
+            "ci95": [
+              -0.06532982159538998,
+              -0.054116916188040175
+            ],
+            "delta": -0.05972743807677382
+          },
+          "step": {
+            "ci95": [
+              -0.007934513044361952,
+              -0.006677166323511441
+            ],
+            "delta": -0.00732707620573681
+          }
+        },
+        "uniform": {
+          "all": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "core": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "early": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "late": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "prob05": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "prob49": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "step": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          }
+        }
+      },
+      "direct": {
+        "ar_var": {
+          "all": 0.18678316084890098,
+          "core": 0.19271073702576494,
+          "early": 0.09121260981187267,
+          "late": 0.23259846206983356,
+          "prob05": 0.010024502947736645,
+          "prob49": 0.4115441198126887,
+          "step": 0.2683587552121398
+        },
+        "base": {
+          "all": 0.14747127005137395,
+          "core": 0.04132433378623177,
+          "early": 0.07859878179285189,
+          "late": 0.1792133392736001,
+          "prob05": 0.08621020583739485,
+          "prob49": 0.42898042521253577,
+          "step": 0.2548399299809407
+        },
+        "conditional": {
+          "all": 0.15096310435868313,
+          "core": 0.03662749763039987,
+          "early": 0.07927811591302496,
+          "late": 0.18477403176564297,
+          "prob05": 0.07983268787427908,
+          "prob49": 0.3692529871357619,
+          "step": 0.2475128537752039
+        },
+        "dwell": {
+          "all": 0.1466003134795663,
+          "core": 0.04242125116892968,
+          "early": 0.0783394132450615,
+          "late": 0.1784808970450436,
+          "prob05": 0.09365696540107772,
+          "prob49": 0.44729369969972327,
+          "step": 0.255931781693877
+        },
+        "signed21": {
+          "all": 0.14759435396266132,
+          "core": 0.041851525234839156,
+          "early": 0.0784246696183472,
+          "late": 0.17922318422145242,
+          "prob05": 0.08816837087474165,
+          "prob49": 0.43149962653646223,
+          "step": 0.25548857726801577
+        },
+        "uniform": {
+          "all": 0.14747127005137395,
+          "core": 0.04132433378623177,
+          "early": 0.07859878179285189,
+          "late": 0.1792133392736001,
+          "prob05": 0.08621020583739485,
+          "prob49": 0.42898042521253577,
+          "step": 0.2548399299809407
+        }
+      },
+      "events": 324,
+      "native": {
+        "core": 0.03807832576791464,
+        "prob49": 0.4094573075877424,
+        "step": 0.23629918373653552,
+        "var21": 0.16548374012309328
+      },
+      "phys": {
+        "base": {
+          "combined": 0.08863216745362387,
+          "combined_minus_base": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "jumps": 0.07120358833749653,
+          "occ": 0.10606074656975123
+        },
+        "conditional": {
+          "combined": 0.08936712119630785,
+          "combined_minus_base": {
+            "ci95": [
+              -0.00029049181741730353,
+              0.0017705755898701587
+            ],
+            "delta": 0.0007349537426839807
+          },
+          "jumps": 0.07286406445279282,
+          "occ": 0.10587017793982287
+        },
+        "uniform": {
+          "combined": 0.08863216745362387,
+          "combined_minus_base": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0
+          },
+          "jumps": 0.07120358833749653,
+          "occ": 0.10606074656975123
+        }
+      },
+      "rank": {
+        "ar_var": {
+          "ar_var": {
+            "material": 27,
+            "resolved": 27,
+            "reversed": 0,
+            "unresolved": 0
+          },
+          "hazard": {
+            "material": 23,
+            "resolved": 20,
+            "reversed": 8,
+            "unresolved": 3
+          },
+          "multinomial": {
+            "material": 26,
+            "resolved": 23,
+            "reversed": 7,
+            "unresolved": 3
+          },
+          "representation": {
+            "material": 15,
+            "resolved": 14,
+            "reversed": 5,
+            "unresolved": 1
+          }
+        },
+        "base": {
+          "ar_var": {
+            "material": 27,
+            "resolved": 25,
+            "reversed": 4,
+            "unresolved": 2
+          },
+          "hazard": {
+            "material": 23,
+            "resolved": 21,
+            "reversed": 4,
+            "unresolved": 2
+          },
+          "multinomial": {
+            "material": 26,
+            "resolved": 23,
+            "reversed": 2,
+            "unresolved": 3
+          },
+          "representation": {
+            "material": 15,
+            "resolved": 14,
+            "reversed": 3,
+            "unresolved": 1
+          }
+        },
+        "conditional": {
+          "ar_var": {
+            "material": 27,
+            "resolved": 26,
+            "reversed": 4,
+            "unresolved": 1
+          },
+          "hazard": {
+            "material": 23,
+            "resolved": 22,
+            "reversed": 6,
+            "unresolved": 1
+          },
+          "multinomial": {
+            "material": 26,
+            "resolved": 25,
+            "reversed": 5,
+            "unresolved": 1
+          },
+          "representation": {
+            "material": 15,
+            "resolved": 15,
+            "reversed": 4,
+            "unresolved": 0
+          }
+        },
+        "dwell": {
+          "ar_var": {
+            "material": 27,
+            "resolved": 24,
+            "reversed": 4,
+            "unresolved": 3
+          },
+          "hazard": {
+            "material": 23,
+            "resolved": 20,
+            "reversed": 3,
+            "unresolved": 3
+          },
+          "multinomial": {
+            "material": 26,
+            "resolved": 22,
+            "reversed": 1,
+            "unresolved": 4
+          },
+          "representation": {
+            "material": 15,
+            "resolved": 12,
+            "reversed": 2,
+            "unresolved": 3
+          }
+        },
+        "signed21": {
+          "ar_var": {
+            "material": 27,
+            "resolved": 26,
+            "reversed": 5,
+            "unresolved": 1
+          },
+          "hazard": {
+            "material": 23,
+            "resolved": 21,
+            "reversed": 4,
+            "unresolved": 2
+          },
+          "multinomial": {
+            "material": 26,
+            "resolved": 24,
+            "reversed": 3,
+            "unresolved": 2
+          },
+          "representation": {
+            "material": 15,
+            "resolved": 14,
+            "reversed": 3,
+            "unresolved": 1
+          }
+        },
+        "uniform": {
+          "ar_var": {
+            "material": 27,
+            "resolved": 25,
+            "reversed": 4,
+            "unresolved": 2
+          },
+          "hazard": {
+            "material": 23,
+            "resolved": 21,
+            "reversed": 4,
+            "unresolved": 2
+          },
+          "multinomial": {
+            "material": 26,
+            "resolved": 23,
+            "reversed": 2,
+            "unresolved": 3
+          },
+          "representation": {
+            "material": 15,
+            "resolved": 14,
+            "reversed": 3,
+            "unresolved": 1
+          }
+        }
+      },
+      "swapped": {
+        "ar_var": 0.21773848610891508,
+        "base": 0.2174256918080332,
+        "conditional": 0.21741714829042952,
+        "dwell": 0.2174939356586624,
+        "signed21": 0.21742191926128615,
+        "uniform": 0.2174256918080332
+      },
+      "windows": 799
+    }
+  },
+  "wall_s": 4.78732958715409
+}
