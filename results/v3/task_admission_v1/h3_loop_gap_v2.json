@@ -1,0 +1,31 @@
+{
+  "task": "H3 loop displacement v2 (reference anchor distances in both arms)",
+  "commit": "5dd41eb290128d8465cbd98a342f726a4cb92a1e",
+  "spec_sha256": "89f08b241ef6910ab30c62427fb025f186bc5a2a0ece6765f8c69bc599229bb1",
+  "windows": 3720,
+  "coverage": {
+    "clusters": 96,
+    "event_clusters": 52
+  },
+  "mean_nll": {
+    "target": -0.6266445097728557,
+    "full": -0.6079832831096231
+  },
+  "gap": {
+    "mean": -0.024968742590881488,
+    "low": -0.07528613051100053,
+    "high": 0.013667540569968958,
+    "clusters": 96,
+    "passed": false
+  },
+  "status": [
+    "REJECT",
+    "target history is sufficient"
+  ],
+  "not_run": [
+    "budget",
+    "gain",
+    "region",
+    "retention"
+  ]
+}
