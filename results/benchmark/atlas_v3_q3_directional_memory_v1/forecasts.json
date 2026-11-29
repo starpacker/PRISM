@@ -1,0 +1,1337 @@
+{
+  "config": "4f5712166d3d5bc372aa8ae298d552325fa2da2803e6f72fa44f512aa5934dee",
+  "folds": [
+    {
+      "calibration_risk": {
+        "boundary/native": {
+          "baseline": 0.1997736880783536,
+          "long_both": 0.2311970829433969,
+          "long_g": 0.20117191298835335,
+          "long_q": 0.22898526776332587,
+          "longer_both": 0.2993831168903129,
+          "longer_g": 0.20206459844512967,
+          "longer_q": 0.2916481923277654,
+          "slow_both_fall": 0.27570285582714554,
+          "slow_both_rise": 0.21770421347422586,
+          "slow_g_fall": 0.20066635841404923,
+          "slow_g_rise": 0.2017652932350128,
+          "slow_q_fall": 0.27112792749191,
+          "slow_q_rise": 0.2139637260996247
+        },
+        "boundary/swap": {
+          "baseline": 0.19872537544043842,
+          "long_both": 0.2332099634250727,
+          "long_g": 0.19884065881146953,
+          "long_q": 0.23314412043782098,
+          "longer_both": 0.3029508475123996,
+          "longer_g": 0.19888707061051245,
+          "longer_q": 0.3030264362266142,
+          "slow_both_fall": 0.28045517496152295,
+          "slow_both_rise": 0.2163376541526395,
+          "slow_g_fall": 0.19883652011390243,
+          "slow_g_rise": 0.19849323896659754,
+          "slow_q_fall": 0.28049959907454197,
+          "slow_q_rise": 0.21628290633072164
+        }
+      },
+      "calibration_s": 22.885029782541096,
+      "choices": {
+        "boundary/native": {
+          "directional": "slow_g_fall",
+          "longer": "long_g",
+          "selected": "baseline"
+        },
+        "boundary/swap": {
+          "directional": "slow_g_rise",
+          "longer": "long_g",
+          "selected": "slow_g_rise"
+        }
+      },
+      "clips": {
+        "directional": 6665,
+        "longer": 8734,
+        "selected": 9478,
+        "selected_swap": 4521
+      },
+      "fit_s": 11.233407934196293,
+      "index": 0,
+      "inference_s": 3.7722532842308283,
+      "model": "results/benchmark/atlas_v3_q3_directional_memory_v1/fit_0.json.gz",
+      "parent": {
+        "boundary/native": [
+          0.7,
+          0.3,
+          1.0
+        ],
+        "boundary/swap": [
+          0.7,
+          0.3,
+          0.5
+        ]
+      },
+      "path": "results/benchmark/atlas_v3_q3_directional_memory_v1/paths_0.npz",
+      "refs": [
+        [
+          "ATLAS:1g2r_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1g2r_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1pcf_C",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1pcf_C",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1vbw_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1vbw_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1wq8_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1wq8_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2ad6_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2ad6_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2bw3_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2bw3_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2gib_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2gib_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2i5u_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2i5u_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2lis_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2lis_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2nqw_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2nqw_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2oy9_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2oy9_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2xdg_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2xdg_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2xeu_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2xeu_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2zfz_D",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2zfz_D",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3fn2_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3fn2_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3g28_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3g28_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3ga3_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3ga3_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3hms_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3hms_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3ipf_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3ipf_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3po8_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3po8_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3zfn_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3zfn_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:5cyz_C",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:5cyz_C",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:5n6y_C",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:5n6y_C",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:5v0m_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:5v0m_A",
+          "Q3.1"
+        ]
+      ],
+      "sha_model": "eaf4fb0b9a3bfab9a78a4dafed0b93613037e84f618dd7f362a762e4bbdd476b",
+      "sha_path": "5c16c17531ea97525f2ec6ffdaaa17384857ef2670f42a63b3a180b237ec8bfc"
+    },
+    {
+      "calibration_risk": {
+        "boundary/native": {
+          "baseline": 0.17133450200887346,
+          "long_both": 0.20355640319600687,
+          "long_g": 0.17158794750882653,
+          "long_q": 0.20381571934486487,
+          "longer_both": 0.272776479341333,
+          "longer_g": 0.17145031854469017,
+          "longer_q": 0.2724543815467681,
+          "slow_both_fall": 0.24544849120655665,
+          "slow_both_rise": 0.1861189327388825,
+          "slow_g_fall": 0.17139876605922943,
+          "slow_g_rise": 0.17190395011347684,
+          "slow_q_fall": 0.24386214234515058,
+          "slow_q_rise": 0.1859674443479986
+        },
+        "boundary/swap": {
+          "baseline": 0.17618266378377187,
+          "long_both": 0.2104792041952381,
+          "long_g": 0.1762418639316813,
+          "long_q": 0.21062182640837554,
+          "longer_both": 0.2851712695846557,
+          "longer_g": 0.17642578262044514,
+          "longer_q": 0.28544597603628785,
+          "slow_both_fall": 0.2545471946530198,
+          "slow_both_rise": 0.19367272387603193,
+          "slow_g_fall": 0.17595954109910586,
+          "slow_g_rise": 0.17648579413566726,
+          "slow_q_fall": 0.2540123249023215,
+          "slow_q_rise": 0.19394151293002396
+        }
+      },
+      "calibration_s": 23.178459787741303,
+      "choices": {
+        "boundary/native": {
+          "directional": "slow_g_fall",
+          "longer": "longer_g",
+          "selected": "baseline"
+        },
+        "boundary/swap": {
+          "directional": "slow_g_fall",
+          "longer": "long_g",
+          "selected": "slow_g_fall"
+        }
+      },
+      "clips": {
+        "directional": 6283,
+        "longer": 5131,
+        "selected": 4795,
+        "selected_swap": 3069
+      },
+      "fit_s": 11.520335893146694,
+      "index": 1,
+      "inference_s": 3.6800643671303988,
+      "model": "results/benchmark/atlas_v3_q3_directional_memory_v1/fit_1.json.gz",
+      "parent": {
+        "boundary/native": [
+          0.7,
+          0.3,
+          0.5
+        ],
+        "boundary/swap": [
+          0.7,
+          0.3,
+          0.5
+        ]
+      },
+      "path": "results/benchmark/atlas_v3_q3_directional_memory_v1/paths_1.npz",
+      "refs": [
+        [
+          "ATLAS:1bxy_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1bxy_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1by2_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1by2_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1ctf_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1ctf_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1g6g_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1g6g_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1i4m_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1i4m_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1jif_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1jif_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1vr8_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1vr8_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2ftx_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2ftx_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2p6v_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2p6v_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3a7l_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3a7l_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3agn_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3agn_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3b4q_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3b4q_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3bpj_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3bpj_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3kde_C",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3kde_C",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3omd_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3omd_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3ueb_E",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3ueb_E",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3zzo_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3zzo_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4ebg_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4ebg_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4ksn_C",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4ksn_C",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4myy_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4myy_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:5b5i_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:5b5i_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:5w82_E",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:5w82_E",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:6c0h_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:6c0h_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:7bwf_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:7bwf_B",
+          "Q3.1"
+        ]
+      ],
+      "sha_model": "c47c5609f2924dfc58218025eb255267ac1cb26a154617a77fc2d8abcc233683",
+      "sha_path": "4f612c2ea9c36d451501d663ea0a14a6ae18131f2c3770beb13ad750ec7fa1c3"
+    },
+    {
+      "calibration_risk": {
+        "boundary/native": {
+          "baseline": 0.17043882008329295,
+          "long_both": 0.19757820562100448,
+          "long_g": 0.17089220001989644,
+          "long_q": 0.19712971896324158,
+          "longer_both": 0.26378701412149497,
+          "longer_g": 0.17144363566103119,
+          "longer_q": 0.2601535067467124,
+          "slow_both_fall": 0.23211464040736177,
+          "slow_both_rise": 0.19433140517424943,
+          "slow_g_fall": 0.17116075167432485,
+          "slow_g_rise": 0.17083468602290477,
+          "slow_q_fall": 0.22942301264603762,
+          "slow_q_rise": 0.193706190856075
+        },
+        "boundary/swap": {
+          "baseline": 0.17432284747828733,
+          "long_both": 0.20664631123974367,
+          "long_g": 0.17423980959588484,
+          "long_q": 0.206826915808792,
+          "longer_both": 0.276876629661244,
+          "longer_g": 0.17409127511850456,
+          "longer_q": 0.27729290568971227,
+          "slow_both_fall": 0.24358090374184194,
+          "slow_both_rise": 0.20094444446851126,
+          "slow_g_fall": 0.17431039940651002,
+          "slow_g_rise": 0.1741979898193902,
+          "slow_q_fall": 0.24451783429604898,
+          "slow_q_rise": 0.20119831304147773
+        }
+      },
+      "calibration_s": 23.257768967188895,
+      "choices": {
+        "boundary/native": {
+          "directional": "slow_g_rise",
+          "longer": "long_g",
+          "selected": "baseline"
+        },
+        "boundary/swap": {
+          "directional": "slow_g_rise",
+          "longer": "longer_g",
+          "selected": "longer_g"
+        }
+      },
+      "clips": {
+        "directional": 9712,
+        "longer": 10056,
+        "selected": 10320,
+        "selected_swap": 21713
+      },
+      "fit_s": 11.60032547172159,
+      "index": 2,
+      "inference_s": 3.670874127186835,
+      "model": "results/benchmark/atlas_v3_q3_directional_memory_v1/fit_2.json.gz",
+      "parent": {
+        "boundary/native": [
+          0.7,
+          0.3,
+          0.5
+        ],
+        "boundary/swap": [
+          0.7,
+          0.7,
+          1.0
+        ]
+      },
+      "path": "results/benchmark/atlas_v3_q3_directional_memory_v1/paths_2.npz",
+      "refs": [
+        [
+          "ATLAS:1ail_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1ail_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1f3u_G",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1f3u_G",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1x6i_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1x6i_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1yu5_X",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1yu5_X",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1z21_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1z21_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1z7k_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1z7k_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2b1y_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2b1y_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2cwy_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2cwy_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2d28_C",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2d28_C",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2fyg_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2fyg_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2i9x_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2i9x_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2oxl_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2oxl_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2qhq_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2qhq_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2qwo_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2qwo_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3bqp_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3bqp_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3c0f_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3c0f_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3o0g_D",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3o0g_D",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3onj_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3onj_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4jmu_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4jmu_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4qb0_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4qb0_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4rr9_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4rr9_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:5b1n_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:5b1n_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:6l4p_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:6l4p_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:6o2v_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:6o2v_A",
+          "Q3.1"
+        ]
+      ],
+      "sha_model": "3c2dcc2af1ace4f9a1757fd1203135fd115f54dbc1851b1fdc45d31cdb94b8af",
+      "sha_path": "03a06d7a493cf1837fd89ca4ca47d5662c84ae4debed8ca1d6d035e8d0e10c00"
+    },
+    {
+      "calibration_risk": {
+        "boundary/native": {
+          "baseline": 0.17843596502624703,
+          "long_both": 0.21228364082651563,
+          "long_g": 0.17889445863798867,
+          "long_q": 0.21187201396785685,
+          "longer_both": 0.2779191735886601,
+          "longer_g": 0.1800411735606482,
+          "longer_q": 0.27511251396134545,
+          "slow_both_fall": 0.24431238296399305,
+          "slow_both_rise": 0.2019672265491681,
+          "slow_g_fall": 0.17893078908409243,
+          "slow_g_rise": 0.17890020296465659,
+          "slow_q_fall": 0.24217523060601998,
+          "slow_q_rise": 0.2016966634350733
+        },
+        "boundary/swap": {
+          "baseline": 0.18140179952979998,
+          "long_both": 0.2187762061442381,
+          "long_g": 0.18150481791419615,
+          "long_q": 0.218639882873177,
+          "longer_both": 0.2885999108503779,
+          "longer_g": 0.1815434918902323,
+          "longer_q": 0.28852954548033066,
+          "slow_both_fall": 0.25285691437414265,
+          "slow_both_rise": 0.2094102639563924,
+          "slow_g_fall": 0.1814357525157807,
+          "slow_g_rise": 0.18149453693322762,
+          "slow_q_fall": 0.25241448834359026,
+          "slow_q_rise": 0.2089248423289699
+        }
+      },
+      "calibration_s": 23.067678499035537,
+      "choices": {
+        "boundary/native": {
+          "directional": "slow_g_rise",
+          "longer": "long_g",
+          "selected": "baseline"
+        },
+        "boundary/swap": {
+          "directional": "slow_g_fall",
+          "longer": "long_g",
+          "selected": "baseline"
+        }
+      },
+      "clips": {
+        "directional": 14463,
+        "longer": 14083,
+        "selected": 14706,
+        "selected_swap": 22900
+      },
+      "fit_s": 12.35380823444575,
+      "index": 3,
+      "inference_s": 3.688511550426483,
+      "model": "results/benchmark/atlas_v3_q3_directional_memory_v1/fit_3.json.gz",
+      "parent": {
+        "boundary/native": [
+          0.7,
+          0.3,
+          0.5
+        ],
+        "boundary/swap": [
+          0.7,
+          0.3,
+          1.0
+        ]
+      },
+      "path": "results/benchmark/atlas_v3_q3_directional_memory_v1/paths_3.npz",
+      "refs": [
+        [
+          "ATLAS:1a62_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1a62_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1doi_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1doi_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1dtd_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1dtd_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1fk5_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1fk5_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1ijt_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1ijt_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1j2l_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1j2l_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1kpt_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1kpt_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1l2p_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1l2p_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1m8s_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1m8s_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1tov_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1tov_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1u07_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1u07_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1y0n_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1y0n_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2qsk_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2qsk_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2wzo_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2wzo_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2y7b_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2y7b_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3e9v_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3e9v_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3fpn_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3fpn_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3l9a_X",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3l9a_X",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3tbn_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3tbn_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3wx4_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3wx4_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4ftf_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4ftf_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4u5h_G",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4u5h_G",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4wrp_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4wrp_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:6fub_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:6fub_B",
+          "Q3.1"
+        ]
+      ],
+      "sha_model": "54a30d65c2870366c4cc4dec7527af87fe3bf332318c5c012a0cb6a9e2855ba1",
+      "sha_path": "da03843c058e03f03f57fb05694c6440c43b5ef029305abe5be5a82406912462"
+    },
+    {
+      "calibration_risk": {
+        "boundary/native": {
+          "baseline": 0.19734593696640465,
+          "long_both": 0.24202967990716404,
+          "long_g": 0.19847974994176462,
+          "long_q": 0.24091023823225863,
+          "longer_both": 0.32150703807048503,
+          "longer_g": 0.199299075156094,
+          "longer_q": 0.31601932478876293,
+          "slow_both_fall": 0.2837088053982309,
+          "slow_both_rise": 0.22777766396498622,
+          "slow_g_fall": 0.19848193136030592,
+          "slow_g_rise": 0.19761550828638974,
+          "slow_q_fall": 0.2819426062237894,
+          "slow_q_rise": 0.22595261220842075
+        },
+        "boundary/swap": {
+          "baseline": 0.19932294154554567,
+          "long_both": 0.24663722789087328,
+          "long_g": 0.1996354416516618,
+          "long_q": 0.24661467628329725,
+          "longer_both": 0.32800259205401217,
+          "longer_g": 0.19962661771736478,
+          "longer_q": 0.3279360919804451,
+          "slow_both_fall": 0.29205483959581985,
+          "slow_both_rise": 0.22986249354926327,
+          "slow_g_fall": 0.19954414525141603,
+          "slow_g_rise": 0.1995174638056012,
+          "slow_q_fall": 0.29134353543628894,
+          "slow_q_rise": 0.23024959869094266
+        }
+      },
+      "calibration_s": 23.044538005255163,
+      "choices": {
+        "boundary/native": {
+          "directional": "slow_g_rise",
+          "longer": "long_g",
+          "selected": "baseline"
+        },
+        "boundary/swap": {
+          "directional": "slow_g_rise",
+          "longer": "longer_g",
+          "selected": "baseline"
+        }
+      },
+      "clips": {
+        "directional": 5521,
+        "longer": 5525,
+        "selected": 5970,
+        "selected_swap": 11883
+      },
+      "fit_s": 11.512029240839183,
+      "index": 4,
+      "inference_s": 3.6468570679426193,
+      "model": "results/benchmark/atlas_v3_q3_directional_memory_v1/fit_4.json.gz",
+      "parent": {
+        "boundary/native": [
+          0.7,
+          0.3,
+          0.5
+        ],
+        "boundary/swap": [
+          0.7,
+          0.3,
+          1.0
+        ]
+      },
+      "path": "results/benchmark/atlas_v3_q3_directional_memory_v1/paths_4.npz",
+      "refs": [
+        [
+          "ATLAS:1b2s_E",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1b2s_E",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1egw_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1egw_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1m9z_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1m9z_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1mk0_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1mk0_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1njh_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1njh_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1ok0_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1ok0_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1qau_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1qau_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1upt_D",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1upt_D",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1utg_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1utg_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1wqj_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1wqj_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2e6x_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2e6x_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2g7o_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2g7o_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2o4t_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2o4t_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3emi_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3emi_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3hgl_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3hgl_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3ino_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3ino_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3zrg_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3zrg_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4cv4_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4cv4_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4gn0_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4gn0_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4jo7_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4jo7_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4xqm_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4xqm_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:5btz_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:5btz_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:5dje_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:5dje_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:6cka_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:6cka_B",
+          "Q3.1"
+        ]
+      ],
+      "sha_model": "a3aed4e1d6b3616c24ecdaf02ddb5e79300f826aa7041874f5d8ec5e82ffc6f6",
+      "sha_path": "3826186a01ce67806a4dc828c8308f3389b1b345b415dd0788c3ae58f8126201"
+    }
+  ],
+  "wall_s": 39.278063672594726,
+  "workers": 5
+}
