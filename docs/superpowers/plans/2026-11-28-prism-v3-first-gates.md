@@ -76,3 +76,5 @@
 - [x] Vary Q3 contact subgroup width at a fixed 20-byte state and fit query-conditioned actions on calibration clusters. Archive exact quarter-specialist replay, same-width support swaps, held action interventions, and the limited retrospective opportunity against the strong specialist. [Subgroup width screen](../../../reports/ATLAS_V3_Q3_SUBGROUP_WIDTH_V1.md)
 
 - [x] Test 32-byte T11 gyration anisotropy transfer from ATLAS to native mdCATH development, with disjoint approximately mass-matched supports and the full-history representation control. Record the short-history gains against matched time but no promotion over strong memory. [Shape transfer and replay](../../../reports/MDCATH_V3_T11_GYRATION_SHAPE_V1.md)
+
+- [x] Decompose short-history T11 geometry effects into feedback on drift and dispersion around exact EMA3. Report the large gains over the old homoscedastic anchor and the smaller, mode-dependent incremental shape gain against matched temporal and static feedback. [Shape feedback](../../../reports/MDCATH_V3_T11_SHAPE_FEEDBACK_V1.md)
