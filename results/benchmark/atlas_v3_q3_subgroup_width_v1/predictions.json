@@ -1,0 +1,5458 @@
+{
+  "config": "ac6d522298f414f2e927568cae5a1dc714cc6c2b4822f7b464c733bfc14d259e",
+  "folds": [
+    {
+      "calibrated": "toggling_4",
+      "calibration_groups": [
+        "ATLAS:1bxy_A",
+        "ATLAS:1by2_A",
+        "ATLAS:1ctf_A",
+        "ATLAS:1g6g_A",
+        "ATLAS:1i4m_A",
+        "ATLAS:1jif_A",
+        "ATLAS:1vr8_A",
+        "ATLAS:2ftx_A",
+        "ATLAS:2p6v_A",
+        "ATLAS:3a7l_A",
+        "ATLAS:3agn_A",
+        "ATLAS:3b4q_B",
+        "ATLAS:3bpj_B",
+        "ATLAS:3kde_C",
+        "ATLAS:3omd_B",
+        "ATLAS:3ueb_E",
+        "ATLAS:3zzo_A",
+        "ATLAS:4ebg_A",
+        "ATLAS:4ksn_C",
+        "ATLAS:4myy_A",
+        "ATLAS:5b5i_B",
+        "ATLAS:5w82_E",
+        "ATLAS:6c0h_A",
+        "ATLAS:7bwf_B"
+      ],
+      "calibration_risks": {
+        "adaptive": 0.19379391599894172,
+        "boundary_2": 0.19811334784316625,
+        "boundary_4": 0.1997736880783536,
+        "boundary_8": 0.20004279110751455,
+        "toggling_2": 0.19462361935761205,
+        "toggling_4": 0.19250219192144055,
+        "toggling_8": 0.19346060336042556
+      },
+      "calibration_s": 10.290566076524556,
+      "decisions": {
+        "ATLAS:1g2r_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.002719789948157204,
+              0.0005316995123284367,
+              -0.006502742740710419,
+              0.0015163013095542727,
+              0.0009132950113824503,
+              -0.0004596465978134802,
+              0.0012813035571015738
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0060780520940708,
+              0.007035090109067733,
+              0.0014588414045685564,
+              -0.0027574681136203236,
+              -0.007754949858849192,
+              3.851852916668657e-05,
+              -0.004098084164404142
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:1pcf_C": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0008460238382669797,
+              0.0005400416949363396,
+              -0.0010812667814433783,
+              -0.0010657760555062511,
+              0.001726772925980973,
+              -0.0020456447187138117,
+              0.0010798490964791128
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.006042248307310925,
+              -0.00024491453954540677,
+              -0.009134030043163413,
+              0.00022878943232012248,
+              0.003187981387554665,
+              0.0013240063990176039,
+              -0.001404080943494502
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:1vbw_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "adaptive",
+            "protein_shared": "adaptive",
+            "rank": [
+              0.0034301390437763623,
+              0.005555956745165574,
+              0.008989038660447592,
+              -0.005909843828726853,
+              -0.005122825936371747,
+              -0.0005225496721079702,
+              -0.006419915012182994
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "adaptive",
+            "rank": [
+              0.0015034337465971359,
+              -0.0006989423559525553,
+              -0.0022905889011522987,
+              0.000586925411286761,
+              0.0016084086828418017,
+              -0.0018496544062894518,
+              0.0011404178226685395
+            ],
+            "sister_swap": "adaptive"
+          }
+        },
+        "ATLAS:1wq8_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0033611869949742696,
+              -0.00010365070154579135,
+              -0.004411872027196008,
+              0.0007052951850108134,
+              0.0012970246531188705,
+              -0.002602952996386622,
+              0.0017549688920244413
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0020896600040417436,
+              -0.0005432742049221759,
+              -0.0029257552578259775,
+              -6.223301091927858e-05,
+              0.0022542586865429808,
+              -0.002712130541097809,
+              0.0018994743241804593
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:2ad6_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.0086188804600448,
+              0.020243997124129418,
+              0.05316569601417541,
+              -0.02548217412890597,
+              -0.026930492078128806,
+              -0.007134802841457791,
+              -0.022481104549857297
+            ],
+            "sister_swap": "toggling_8"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.004542984927641797,
+              0.003300260046911623,
+              0.001736515179655947,
+              -0.004288562528768744,
+              -0.0017191670141398915,
+              -0.000503573694169124,
+              -0.0030684569171316274
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:2bw3_B": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.004248611711131168,
+              0.0070854203143070026,
+              0.019767531120870582,
+              -0.01036834283288951,
+              -0.008150672470517848,
+              -0.004063023063628656,
+              -0.00851952477927291
+            ],
+            "sister_swap": "toggling_8"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.0009667103419956553,
+              0.0009202311924351447,
+              0.001929025900637169,
+              -0.0032740150100843517,
+              0.0030474200877065524,
+              -0.0013867979212432604,
+              -0.002202574591446972
+            ],
+            "sister_swap": "toggling_8"
+          }
+        },
+        "ATLAS:2gib_B": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0036402279818023337,
+              0.00908849430913962,
+              0.010685918805611557,
+              -0.007397326423640355,
+              -0.009331443776350933,
+              -0.0006591082795321303,
+              -0.006026762617030024
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.007119856466375104,
+              0.0058829971817292385,
+              0.000990852249365426,
+              -0.002812720177299022,
+              -0.006277768723598871,
+              -0.0003726545619507993,
+              -0.004530562434621004
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:2i5u_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.002445324234822764,
+              0.00046914641636092895,
+              -0.003997270980539954,
+              -5.91713173482074e-05,
+              0.001043730551384685,
+              -0.0008669133240001592,
+              0.0009651544193199353
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.003511278591142525,
+              0.002531206147866836,
+              -0.004811190827323052,
+              7.3208841711833e-05,
+              -0.0008411051549946733,
+              -0.0003245042487978137,
+              -0.0001388933496055851
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:2lis_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.00223766854588522,
+              0.001288648900151654,
+              -0.0048058898540811815,
+              0.0006376820201593899,
+              0.00018116409107215865,
+              -0.0008881186390290646,
+              0.0013488449358418633
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.005697479318871725,
+              0.0073465042105208345,
+              0.002236763627485391,
+              -0.003005403023830489,
+              -0.008828355037413756,
+              0.0003281719106927499,
+              -0.003775161006326332
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:2nqw_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.003727289607787461,
+              0.0004316066535982985,
+              -0.004496612758235366,
+              7.898594604496649e-05,
+              0.002081242548701636,
+              -0.0017481609864860813,
+              -7.435101141092543e-05
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.005135699583422847,
+              0.0027383921897254524,
+              -0.0034037575300945072,
+              0.0005781173030682978,
+              -0.0029036387414838514,
+              -0.001270654968484134,
+              -0.000874157836154057
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:2oy9_B": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.003710121686509903,
+              0.0023735073295188033,
+              -0.003638657777944362,
+              -0.0004243954086277,
+              -0.0008636211570036195,
+              -0.00017377248842433655,
+              -0.0009831821840286428
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.005848281785577938,
+              0.005680362819585368,
+              0.006523915301263214,
+              -0.005286723736162522,
+              -0.007909787834844714,
+              -0.0012074695312720427,
+              -0.0036485788041472544
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:2xdg_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.005413534328343141,
+              0.007027362958304405,
+              0.006304345191851827,
+              -0.005341108994288813,
+              -0.008069263217146823,
+              -1.375291568618325e-05,
+              -0.005321117351377508
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0020898480217992053,
+              0.0031809818759979073,
+              0.0005500767273637266,
+              -0.0022028559026195807,
+              -0.002760437474002961,
+              -0.0007278962071979149,
+              -0.00012971704134036224
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:2xeu_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.004069609726014116,
+              0.00918501073720919,
+              0.014005117129918287,
+              -0.007821844719882873,
+              -0.00973076215746254,
+              -0.0014123210136213306,
+              -0.008294809702174825
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.006158056156151307,
+              0.010568458160378746,
+              0.01590499861506203,
+              -0.009970232329789221,
+              -0.013458299237357814,
+              -0.0011019753448415154,
+              -0.008101006019603516
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:2zfz_D": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.003514691747418419,
+              0.0052491730386401555,
+              -0.00315711763794074,
+              -0.0014872188500698101,
+              -0.002995252011169178,
+              0.0007227234499191887,
+              -0.001846999736797896
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.003577260831228687,
+              0.003491400704584667,
+              -0.001198479975199171,
+              -0.0009875987943649858,
+              -0.003471233184456289,
+              -0.0020535284051218534,
+              0.0006421788233289907
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:3fn2_B": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.003226494656988989,
+              0.008434688355829063,
+              0.014665685674180357,
+              -0.008968743134699374,
+              -0.008000689804439123,
+              -0.0009920814613056817,
+              -0.008365354286554227
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0036932404778267282,
+              0.005708929939974402,
+              0.0032083679296514627,
+              -0.0032919904178247772,
+              -0.005777358004330031,
+              -0.0010640288001231121,
+              -0.002477161125174616
+            ],
+            "sister_swap": "toggling_8"
+          }
+        },
+        "ATLAS:3g28_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.005728302644177178,
+              0.008109774565719565,
+              0.006712287333253544,
+              -0.0045855642111866666,
+              -0.008559183450565047,
+              -0.000700947836737021,
+              -0.0067046690446614585
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.004541119615518905,
+              0.0011852912896564735,
+              -0.006240056910897905,
+              0.0003865848779910897,
+              0.0009631512551552457,
+              -0.0006999449491639297,
+              -0.00013614517825985377
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:3ga3_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0033005449967113297,
+              0.002443991974906172,
+              -0.0017322590656223096,
+              -0.00010156926566295098,
+              -0.0033523407391975704,
+              -0.001155124970741253,
+              0.0005967570696066172
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.002134862952047215,
+              0.0009053229884057011,
+              -0.0008285885021180575,
+              -0.00019073078854885519,
+              -0.0007410683073869506,
+              -0.002921591437898852,
+              0.00164179309549976
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:3hms_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.010956118920209595,
+              0.012815042717615492,
+              0.012296061649853975,
+              -0.009092413634346826,
+              -0.0148036300440113,
+              0.0004302191991681233,
+              -0.012601398808488946
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.003429592847701057,
+              -0.0008657853216951727,
+              -0.00850923549284522,
+              0.0031591720808302414,
+              0.001192436624194066,
+              -0.001947478437318554,
+              0.0035412976991335953
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:3ipf_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.002456173740143514,
+              0.000900636928623153,
+              -0.0037053210989502253,
+              0.0005981460698432266,
+              0.00018412644605856612,
+              -0.0010379898852191113,
+              0.0006042277995008793
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0029534094900384193,
+              0.005253618104612774,
+              0.005492107104432738,
+              -0.0038975978329317523,
+              -0.004957418848574119,
+              -0.0009709507629905062,
+              -0.003873167254587531
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:3po8_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.005103015411855675,
+              0.006377935217826987,
+              0.0061552375734721596,
+              -0.004021969122987119,
+              -0.007730306823765393,
+              -0.0016482800607454501,
+              -0.004235632195656832
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.00203122759216557,
+              0.001148824347584389,
+              -0.00027249090244923536,
+              -0.0005592401880176894,
+              -0.0014046362746470116,
+              -0.002630963133115574,
+              0.0016872785584795174
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:3zfn_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.002838709488529414,
+              0.00037425929640176516,
+              -0.005572824948324964,
+              0.001693138228678529,
+              -8.687876413089948e-05,
+              -0.0020022587048633693,
+              0.002755855403709542
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.002728698723306549,
+              0.0007012224258139753,
+              -0.004026830465799734,
+              0.0011915639398277955,
+              -0.000980996624275603,
+              -0.0028442288482686136,
+              0.003230570849395635
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:5cyz_C": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0029344702415044156,
+              0.001492821881681153,
+              -0.002963769121070448,
+              -0.00042167493690748424,
+              -0.0008623675682474627,
+              0.00022344162378097523,
+              -0.0004029221207411389
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.004037752478929008,
+              0.006920326832259797,
+              0.010395591224531629,
+              -0.006314084162357772,
+              -0.007802430231258548,
+              -0.001672601522111836,
+              -0.005564554619992288
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:5n6y_C": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0026394230524712766,
+              0.002268290754060794,
+              -0.003953007586230845,
+              0.0003925021809171028,
+              -0.0012463207152720725,
+              -0.0012209439553297267,
+              0.0011200562693835276
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0035274403450578583,
+              0.0008454395688014585,
+              -0.0023280446942113855,
+              -0.0005204851771991579,
+              0.0006917802805281557,
+              -0.002696689742220138,
+              0.00048055941924317683
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:5v0m_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.003436096683634413,
+              -0.0006566456437268249,
+              -0.007845097311191537,
+              0.0023026335311298446,
+              0.0017165787199868651,
+              -0.00031641316465159616,
+              0.0013628471848188412
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.002748667894276646,
+              -0.00015706038827698878,
+              -0.0009840927823344461,
+              -0.00023730736259504554,
+              0.0012036933294067072,
+              -0.004046010049072787,
+              0.0014721093585958302
+            ],
+            "sister_swap": "boundary_2"
+          }
+        }
+      },
+      "fit_groups": [
+        "ATLAS:1a62_A",
+        "ATLAS:1ail_A",
+        "ATLAS:1b2s_E",
+        "ATLAS:1doi_A",
+        "ATLAS:1dtd_B",
+        "ATLAS:1egw_B",
+        "ATLAS:1f3u_G",
+        "ATLAS:1fk5_A",
+        "ATLAS:1ijt_A",
+        "ATLAS:1j2l_A",
+        "ATLAS:1kpt_A",
+        "ATLAS:1l2p_A",
+        "ATLAS:1m8s_A",
+        "ATLAS:1m9z_A",
+        "ATLAS:1mk0_A",
+        "ATLAS:1njh_A",
+        "ATLAS:1ok0_A",
+        "ATLAS:1qau_A",
+        "ATLAS:1tov_A",
+        "ATLAS:1u07_A",
+        "ATLAS:1upt_D",
+        "ATLAS:1utg_A",
+        "ATLAS:1wqj_B",
+        "ATLAS:1x6i_A",
+        "ATLAS:1y0n_A",
+        "ATLAS:1yu5_X",
+        "ATLAS:1z21_A",
+        "ATLAS:1z7k_B",
+        "ATLAS:2b1y_A",
+        "ATLAS:2cwy_A",
+        "ATLAS:2d28_C",
+        "ATLAS:2e6x_A",
+        "ATLAS:2fyg_A",
+        "ATLAS:2g7o_A",
+        "ATLAS:2i9x_A",
+        "ATLAS:2o4t_A",
+        "ATLAS:2oxl_B",
+        "ATLAS:2qhq_B",
+        "ATLAS:2qsk_A",
+        "ATLAS:2qwo_B",
+        "ATLAS:2wzo_A",
+        "ATLAS:2y7b_A",
+        "ATLAS:3bqp_B",
+        "ATLAS:3c0f_B",
+        "ATLAS:3e9v_A",
+        "ATLAS:3emi_A",
+        "ATLAS:3fpn_A",
+        "ATLAS:3hgl_A",
+        "ATLAS:3ino_A",
+        "ATLAS:3l9a_X",
+        "ATLAS:3o0g_D",
+        "ATLAS:3onj_A",
+        "ATLAS:3tbn_A",
+        "ATLAS:3wx4_A",
+        "ATLAS:3zrg_B",
+        "ATLAS:4cv4_A",
+        "ATLAS:4ftf_A",
+        "ATLAS:4gn0_A",
+        "ATLAS:4jmu_A",
+        "ATLAS:4jo7_A",
+        "ATLAS:4qb0_A",
+        "ATLAS:4rr9_A",
+        "ATLAS:4u5h_G",
+        "ATLAS:4wrp_A",
+        "ATLAS:4xqm_A",
+        "ATLAS:5b1n_A",
+        "ATLAS:5btz_A",
+        "ATLAS:5dje_B",
+        "ATLAS:6cka_B",
+        "ATLAS:6fub_B",
+        "ATLAS:6l4p_B",
+        "ATLAS:6o2v_A"
+      ],
+      "fit_s": 4.043257295154035,
+      "index": 0,
+      "inference_s": 11.00614920631051,
+      "model": "results/benchmark/atlas_v3_q3_subgroup_width_v1/fit_0.json.gz",
+      "model_hash": "491cc0fd0a5df4615747c840d415af13be50b9be4bfd6f7454fe637df16d6253",
+      "path_hash": "1cb8d5a053e0558edf97c1085f4fac862467feb07f8452d716120471ddffa8a3",
+      "paths": "results/benchmark/atlas_v3_q3_subgroup_width_v1/paths_0.npz",
+      "refs": [
+        [
+          "ATLAS:1g2r_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1g2r_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1pcf_C",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1pcf_C",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1vbw_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1vbw_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1wq8_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1wq8_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2ad6_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2ad6_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2bw3_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2bw3_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2gib_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2gib_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2i5u_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2i5u_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2lis_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2lis_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2nqw_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2nqw_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2oy9_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2oy9_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2xdg_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2xdg_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2xeu_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2xeu_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2zfz_D",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2zfz_D",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3fn2_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3fn2_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3g28_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3g28_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3ga3_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3ga3_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3hms_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3hms_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3ipf_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3ipf_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3po8_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3po8_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3zfn_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3zfn_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:5cyz_C",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:5cyz_C",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:5n6y_C",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:5n6y_C",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:5v0m_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:5v0m_A",
+          "Q3.1"
+        ]
+      ],
+      "scale": 0.0313878821788126,
+      "setup": [
+        0.7,
+        0.3,
+        1.0
+      ]
+    },
+    {
+      "calibrated": "toggling_4",
+      "calibration_groups": [
+        "ATLAS:1ail_A",
+        "ATLAS:1f3u_G",
+        "ATLAS:1x6i_A",
+        "ATLAS:1yu5_X",
+        "ATLAS:1z21_A",
+        "ATLAS:1z7k_B",
+        "ATLAS:2b1y_A",
+        "ATLAS:2cwy_A",
+        "ATLAS:2d28_C",
+        "ATLAS:2fyg_A",
+        "ATLAS:2i9x_A",
+        "ATLAS:2oxl_B",
+        "ATLAS:2qhq_B",
+        "ATLAS:2qwo_B",
+        "ATLAS:3bqp_B",
+        "ATLAS:3c0f_B",
+        "ATLAS:3o0g_D",
+        "ATLAS:3onj_A",
+        "ATLAS:4jmu_A",
+        "ATLAS:4qb0_A",
+        "ATLAS:4rr9_A",
+        "ATLAS:5b1n_A",
+        "ATLAS:6l4p_B",
+        "ATLAS:6o2v_A"
+      ],
+      "calibration_risks": {
+        "adaptive": 0.17269277777075864,
+        "boundary_2": 0.1713325915091969,
+        "boundary_4": 0.17133450200887348,
+        "boundary_8": 0.1723372090792544,
+        "toggling_2": 0.17109835856630626,
+        "toggling_4": 0.16991186017683776,
+        "toggling_8": 0.17144922127295273
+      },
+      "calibration_s": 10.21973855048418,
+      "decisions": {
+        "ATLAS:1bxy_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0022476504940738126,
+              0.0009351712167101168,
+              -9.421806795072286e-05,
+              -0.0010410156666458958,
+              -0.0011199781810067077,
+              -0.0012077694129436537,
+              0.0002801596177630277
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.00037013356307180243,
+              0.0004467479001356201,
+              0.0007845296804055037,
+              -0.0004945346430393759,
+              -0.0020276279682748814,
+              -0.00020379409907082092,
+              0.0011245455667721316
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:1by2_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0006176730269802381,
+              -0.001182335384445473,
+              -1.777372335939321e-05,
+              0.001067937082370248,
+              -0.0014394061745506691,
+              -0.0007719216697337011,
+              0.0017258268427387453
+            ],
+            "sister_swap": "boundary_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              -0.002612643604550564,
+              -0.0034787565014754397,
+              0.0030907525717360092,
+              0.004321862500862379,
+              -0.0031934752462391804,
+              -0.0024710980791157826,
+              0.0043433583587826185
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:1ctf_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0016606432681477963,
+              -0.0003575534373535356,
+              -0.001139003777036192,
+              0.0007895212514847382,
+              -0.002274350626602975,
+              -0.0002398626622481891,
+              0.0015606059836084053
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0011040695864178043,
+              -0.0004994310241700502,
+              -0.0009034805915079035,
+              0.0008466842588275385,
+              -0.0024189908821488086,
+              6.247119179477329e-05,
+              0.0018086774607866736
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:1g6g_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              1.2402287065510042e-05,
+              -0.0018108938876352366,
+              -0.0011957988982327847,
+              0.002299689514281426,
+              -0.002628757463135269,
+              0.0005316318090148951,
+              0.0027917266386415034
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.00030108272196282756,
+              -0.0003976773270410245,
+              -0.002045484509796224,
+              0.0002114463426527365,
+              -0.0014871782657185089,
+              0.0019808055107772542,
+              0.0014370055271629113
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:1i4m_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              2.6989878146521803e-05,
+              1.4853829007857548e-05,
+              -0.00039614772501498806,
+              0.00019157244414115432,
+              -0.0018226837811001987,
+              0.0004090703904116769,
+              0.0015763449644079594
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0011102493049055513,
+              -0.0008762815929855017,
+              -0.0010912468639086383,
+              0.0012471998118336498,
+              -0.002050221195543382,
+              -0.00023439394566518646,
+              0.001894694481363543
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:1jif_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.00035396205116722875,
+              -0.0013936055210452677,
+              -0.0014095345497103938,
+              0.002062328051558022,
+              -0.002276682656719567,
+              0.00010298661177991048,
+              0.002560546012970108
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              -0.00035877164590519307,
+              -0.0018364779281030278,
+              -0.0013232355343583571,
+              0.0023615365796551225,
+              -0.0027807492633091942,
+              0.0010251028595255275,
+              0.002912594932495162
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:1vr8_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0010253941035308306,
+              -0.0006578653989553,
+              -0.0011500679099151797,
+              0.0005398958261047456,
+              -0.001417131881838829,
+              0.0002920993698469127,
+              0.0013676758912268088
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              -0.000648139826095007,
+              -0.0012530223888567592,
+              -0.0014280084226639383,
+              0.0015109870535097052,
+              -0.0023057954584107315,
+              0.0017272198223765173,
+              0.00239675922014021
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:2ftx_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0009038143382920159,
+              -4.082164187335195e-05,
+              0.00010022391966559858,
+              0.0006922561487115041,
+              -0.002171979815141021,
+              -0.001105991571184624,
+              0.0016224986215298898
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0010147661723356393,
+              -0.00014855804643659003,
+              -0.0006903306920281295,
+              0.0001350156350996427,
+              -0.0016886991829495037,
+              0.0002314760258572375,
+              0.0011463300881217008
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:2p6v_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.001281128429378273,
+              -0.00040368618895971674,
+              -0.0008012762212197266,
+              0.00033873431897279814,
+              -0.001996577462737211,
+              0.0002962703211047154,
+              0.001285406803460876
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.00023937417753287,
+              -0.0009068658707736296,
+              0.0005874855592549315,
+              0.001242302886905991,
+              -0.0029171394437646995,
+              -0.00036183175301797085,
+              0.0021166744438625464
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:3a7l_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              -0.0008420644884888094,
+              -0.0023094698228621467,
+              -0.0020103262241564336,
+              0.003173415804433835,
+              -0.00252330468122957,
+              0.0010136785538007852,
+              0.0034980708585023767
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0017414748211523811,
+              0.0005453557820039652,
+              -0.001294508073671967,
+              -0.0011961734397637955,
+              -0.0006044771529935036,
+              0.0004968865964143309,
+              0.00031144146685854366
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:3agn_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0020860168847658335,
+              -0.0006861781517547573,
+              -0.0026489667979081124,
+              0.0006078196718037405,
+              -0.0008908437776543301,
+              0.00024361783431630274,
+              0.0012885343364313288
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0003079344248870349,
+              -0.001444011416176212,
+              -0.0014319152516076297,
+              0.0018994751174981847,
+              -0.002344958169797362,
+              0.00044171018595259474,
+              0.002571765109243413
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:3b4q_B": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0013266216328388061,
+              -5.860821924070325e-05,
+              0.0007603187352548292,
+              0.00034507222793731803,
+              -0.0015677146139749442,
+              -0.001995627125346916,
+              0.0011899373625316092
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              8.433736614399054e-05,
+              8.880398723027119e-05,
+              -0.00048028423147024015,
+              0.0005461466669322751,
+              -0.001571814326362443,
+              -0.0003683354099279849,
+              0.001701145947454122
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:3bpj_B": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0028445025266375015,
+              0.0011274592173489335,
+              -0.00027613442438824913,
+              -0.0008089027411907788,
+              -0.001053328038504692,
+              -0.0021682879752043527,
+              0.0003346914353016422
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0016431500914581188,
+              0.0014874534097707134,
+              0.0013639164270112644,
+              -0.0013114389002547913,
+              -0.0016817920835483868,
+              -0.001840838198270533,
+              0.0003395492538336068
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:3kde_C": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_8",
+            "rank": [
+              -0.0009766860048176554,
+              0.00041040867379855836,
+              0.001385745556831815,
+              -0.00039594155821420774,
+              -0.0017641180335510225,
+              -0.00016783062833337743,
+              0.001508421994285856
+            ],
+            "sister_swap": "toggling_8"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.0012267297386652093,
+              0.000993676067705003,
+              0.0025613680127551837,
+              -0.0025296346758323556,
+              -0.0012463047298528743,
+              -0.0006656542637251509,
+              -0.0003401801497150735
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:3omd_B": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0014025177518673763,
+              -0.0011286858008207137,
+              -0.002555393035794206,
+              0.0008939201092396236,
+              -0.0011750385707046279,
+              0.001006438545785368,
+              0.0015562410004271794
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0025239481420956974,
+              -1.0229670237274589e-05,
+              -0.0033660856482020146,
+              -0.000594406578587603,
+              -0.0007216181898127698,
+              0.0017231808908663964,
+              0.00044521105387754396
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:3ueb_E": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0003029557358512566,
+              -0.0014219441786711964,
+              0.0017233689218063356,
+              0.0014961610054282349,
+              -0.001339810704199003,
+              -0.0027619343909569237,
+              0.0020012036107412918
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0004247765133764981,
+              -0.00046692430523286163,
+              0.0018501621217088709,
+              -0.0002782110835639088,
+              -0.0011178194665589741,
+              -0.0013865862397865886,
+              0.0009746024600569205
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:3zzo_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.000438816409338888,
+              -0.0012572740264789628,
+              -0.0015207266816537237,
+              0.0010655870957725574,
+              -0.0026393828587074736,
+              0.001970202584380456,
+              0.0019427774773482826
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              -0.0016120203706563307,
+              -0.001439049907504356,
+              0.00184882254752924,
+              0.0022721192795210577,
+              -0.004084344307777919,
+              -0.00023801608266046074,
+              0.003252488841548812
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:4ebg_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0035639376742518957,
+              0.0001897814700192073,
+              -0.0035263598400937907,
+              -0.0006615224741129596,
+              0.0004934717727458698,
+              -0.00014509044593808256,
+              8.578184312783171e-05
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.001772779901408311,
+              -0.000843907655859279,
+              -0.0013867953562510785,
+              0.0009706350021372704,
+              -0.0014146586065572184,
+              -0.0007342250579755454,
+              0.0016361717730975604
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:4ksn_C": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0025518757117385864,
+              0.0012243709314922156,
+              0.002200799758267999,
+              -0.002279051711597909,
+              -0.0003657049041031464,
+              -0.002728304027172472,
+              -0.0006039857586253162
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              -0.004590374964982334,
+              -0.000956225343056593,
+              0.01277449654225793,
+              -0.0004380393768276641,
+              -0.0028314032793065073,
+              -0.006467484735333377,
+              0.002509031157248467
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:4myy_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0011873466853305672,
+              0.00010764996951691926,
+              0.0013032616160204063,
+              0.0010505930701696835,
+              -0.003171259129670362,
+              -0.002407626184125945,
+              0.0019300339727588056
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_2",
+            "rank": [
+              -0.0022868701856513973,
+              0.00041963084989559833,
+              0.00300750277248617,
+              0.0002253018107027919,
+              -0.002869548129024854,
+              -0.0007278623538176546,
+              0.002231845235409334
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:5b5i_B": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              -0.0013656756837067776,
+              -0.0009026143885929394,
+              0.006362324158890018,
+              0.0008538593352819999,
+              -0.002671547782302626,
+              -0.0045178042773455435,
+              0.0022414586377758573
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0009661760588201928,
+              -0.000354164143648059,
+              0.0027347823431734153,
+              0.0001153534526078649,
+              -0.0022757934885199236,
+              -0.002467932618095265,
+              0.0012815783956617894
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:5w82_E": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_2",
+            "rank": [
+              -0.0031279459416739593,
+              -3.076377154643581e-05,
+              0.004295446788894304,
+              0.0022922019002644023,
+              -0.004848437170611994,
+              -0.002226925460128376,
+              0.003646423654802134
+            ],
+            "sister_swap": "toggling_8"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.001501387455871461,
+              0.004617591965566305,
+              0.004808163725503074,
+              -0.007127398333116107,
+              0.00014113180225540844,
+              -0.0012885247351983257,
+              -0.002652351880881969
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:6c0h_A": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0019969836890860377,
+              0.0020039782149664526,
+              0.0008787449506824739,
+              -0.0017420635640006449,
+              -0.000883817459123253,
+              -0.0021446853373402247,
+              -0.00010914049427086596
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0003704391790822479,
+              -0.0003442462637289354,
+              0.001332515908447601,
+              -0.0005973676501460861,
+              -0.0010126618101713595,
+              -0.0005362709019481628,
+              0.0007875915384646435
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:7bwf_B": {
+          "Q3.0": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0004946388542739794,
+              -0.00041985411926750006,
+              -8.729294154691454e-05,
+              0.0012293705389545273,
+              -0.002051543765912044,
+              -0.0011609138394536042,
+              0.001995595272951572
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_4",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0014864986657050529,
+              0.0003416063125260313,
+              0.0021080212917193404,
+              -0.00027732697418859394,
+              -0.002056867691513446,
+              -0.0027996669285753986,
+              0.0011977353243270263
+            ],
+            "sister_swap": "toggling_4"
+          }
+        }
+      },
+      "fit_groups": [
+        "ATLAS:1a62_A",
+        "ATLAS:1b2s_E",
+        "ATLAS:1doi_A",
+        "ATLAS:1dtd_B",
+        "ATLAS:1egw_B",
+        "ATLAS:1fk5_A",
+        "ATLAS:1g2r_A",
+        "ATLAS:1ijt_A",
+        "ATLAS:1j2l_A",
+        "ATLAS:1kpt_A",
+        "ATLAS:1l2p_A",
+        "ATLAS:1m8s_A",
+        "ATLAS:1m9z_A",
+        "ATLAS:1mk0_A",
+        "ATLAS:1njh_A",
+        "ATLAS:1ok0_A",
+        "ATLAS:1pcf_C",
+        "ATLAS:1qau_A",
+        "ATLAS:1tov_A",
+        "ATLAS:1u07_A",
+        "ATLAS:1upt_D",
+        "ATLAS:1utg_A",
+        "ATLAS:1vbw_A",
+        "ATLAS:1wq8_A",
+        "ATLAS:1wqj_B",
+        "ATLAS:1y0n_A",
+        "ATLAS:2ad6_A",
+        "ATLAS:2bw3_B",
+        "ATLAS:2e6x_A",
+        "ATLAS:2g7o_A",
+        "ATLAS:2gib_B",
+        "ATLAS:2i5u_A",
+        "ATLAS:2lis_A",
+        "ATLAS:2nqw_A",
+        "ATLAS:2o4t_A",
+        "ATLAS:2oy9_B",
+        "ATLAS:2qsk_A",
+        "ATLAS:2wzo_A",
+        "ATLAS:2xdg_A",
+        "ATLAS:2xeu_A",
+        "ATLAS:2y7b_A",
+        "ATLAS:2zfz_D",
+        "ATLAS:3e9v_A",
+        "ATLAS:3emi_A",
+        "ATLAS:3fn2_B",
+        "ATLAS:3fpn_A",
+        "ATLAS:3g28_A",
+        "ATLAS:3ga3_A",
+        "ATLAS:3hgl_A",
+        "ATLAS:3hms_A",
+        "ATLAS:3ino_A",
+        "ATLAS:3ipf_A",
+        "ATLAS:3l9a_X",
+        "ATLAS:3po8_A",
+        "ATLAS:3tbn_A",
+        "ATLAS:3wx4_A",
+        "ATLAS:3zfn_A",
+        "ATLAS:3zrg_B",
+        "ATLAS:4cv4_A",
+        "ATLAS:4ftf_A",
+        "ATLAS:4gn0_A",
+        "ATLAS:4jo7_A",
+        "ATLAS:4u5h_G",
+        "ATLAS:4wrp_A",
+        "ATLAS:4xqm_A",
+        "ATLAS:5btz_A",
+        "ATLAS:5cyz_C",
+        "ATLAS:5dje_B",
+        "ATLAS:5n6y_C",
+        "ATLAS:5v0m_A",
+        "ATLAS:6cka_B",
+        "ATLAS:6fub_B"
+      ],
+      "fit_s": 3.6479434818029404,
+      "index": 1,
+      "inference_s": 10.873476100154221,
+      "model": "results/benchmark/atlas_v3_q3_subgroup_width_v1/fit_1.json.gz",
+      "model_hash": "8b43d2417df2506e5463fb1bf7013b4ab6faeb6990328e58323e179528716c77",
+      "path_hash": "b00c0b45c1abdb108e1cb8a48090585113a8518587324239bf8418ae62fc7ece",
+      "paths": "results/benchmark/atlas_v3_q3_subgroup_width_v1/paths_1.npz",
+      "refs": [
+        [
+          "ATLAS:1bxy_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1bxy_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1by2_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1by2_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1ctf_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1ctf_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1g6g_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1g6g_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1i4m_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1i4m_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1jif_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1jif_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1vr8_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1vr8_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2ftx_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2ftx_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2p6v_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2p6v_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3a7l_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3a7l_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3agn_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3agn_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3b4q_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3b4q_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3bpj_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3bpj_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3kde_C",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3kde_C",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3omd_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3omd_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3ueb_E",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3ueb_E",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3zzo_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3zzo_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4ebg_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4ebg_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4ksn_C",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4ksn_C",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4myy_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4myy_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:5b5i_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:5b5i_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:5w82_E",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:5w82_E",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:6c0h_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:6c0h_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:7bwf_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:7bwf_B",
+          "Q3.1"
+        ]
+      ],
+      "scale": 0.03332372213108726,
+      "setup": [
+        0.7,
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "calibrated": "boundary_2",
+      "calibration_groups": [
+        "ATLAS:1a62_A",
+        "ATLAS:1doi_A",
+        "ATLAS:1dtd_B",
+        "ATLAS:1fk5_A",
+        "ATLAS:1ijt_A",
+        "ATLAS:1j2l_A",
+        "ATLAS:1kpt_A",
+        "ATLAS:1l2p_A",
+        "ATLAS:1m8s_A",
+        "ATLAS:1tov_A",
+        "ATLAS:1u07_A",
+        "ATLAS:1y0n_A",
+        "ATLAS:2qsk_A",
+        "ATLAS:2wzo_A",
+        "ATLAS:2y7b_A",
+        "ATLAS:3e9v_A",
+        "ATLAS:3fpn_A",
+        "ATLAS:3l9a_X",
+        "ATLAS:3tbn_A",
+        "ATLAS:3wx4_A",
+        "ATLAS:4ftf_A",
+        "ATLAS:4u5h_G",
+        "ATLAS:4wrp_A",
+        "ATLAS:6fub_B"
+      ],
+      "calibration_risks": {
+        "adaptive": 0.17146149697376245,
+        "boundary_2": 0.16900431495216917,
+        "boundary_4": 0.17043882008329292,
+        "boundary_8": 0.17214171926375718,
+        "toggling_2": 0.1706528573999703,
+        "toggling_4": 0.16951585336650568,
+        "toggling_8": 0.17103208827472124
+      },
+      "calibration_s": 10.26515725441277,
+      "decisions": {
+        "ATLAS:1ail_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0023678011333120425,
+              0.0006034417607089946,
+              -0.002386541454876851,
+              0.00012554257186665958,
+              -0.001293908927589867,
+              0.000506980709545081,
+              7.668420703396879e-05
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0039261168416157115,
+              0.0005849998563859924,
+              -0.005038291222316796,
+              0.0015901743254973263,
+              -0.0004470510772300408,
+              -0.0006669176609307365,
+              5.096893697854388e-05
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:1f3u_G": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0009891933205414686,
+              -0.0019923154046315307,
+              -0.0011856705141434914,
+              0.0021742390270805935,
+              0.002180694201233631,
+              -0.005985309103808545,
+              0.0038191684737277926
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0034241149387751035,
+              9.788504641705548e-05,
+              -0.001066445955933997,
+              -0.0007897440905474877,
+              -0.000992920693774496,
+              -0.0008661755803525351,
+              0.00019328633541637749
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:1x6i_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              -0.0005812140731059198,
+              -0.0013769471528331358,
+              -0.0013332574452497754,
+              0.0023804608684258274,
+              0.00045673043914018496,
+              -0.002382173671006214,
+              0.00283640103462899
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.002975933233877738,
+              0.0002102152449662901,
+              -0.002933273690679707,
+              0.0005993965064051923,
+              -0.00143631200073528,
+              -2.310030543987095e-06,
+              0.0005863507367097592
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:1yu5_X": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0013908826802270157,
+              -0.00178487458110509,
+              -0.0034430506245412807,
+              0.0036808153700868523,
+              0.002122673900620436,
+              -0.006041728129553789,
+              0.004075281384265754
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0036963975369189626,
+              0.0014219260122772096,
+              -0.002860711487266088,
+              -0.000785529558326694,
+              -0.0020525922703493967,
+              0.0012465231107938643,
+              -0.0006660133440478372
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:1z21_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0024215199766529573,
+              0.00034469272658416996,
+              -0.002541860417713107,
+              0.00025804485800874215,
+              -0.0013761920389107948,
+              0.0004628028186813151,
+              0.00043099207669672346
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.00158377877194438,
+              -0.0002888783523310583,
+              -0.001202381676258072,
+              0.0003980630327332706,
+              -0.0013063658526284948,
+              -1.58389497751376e-05,
+              0.0008316230263151226
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:1z7k_B": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0026774555747867013,
+              0.001627283941905501,
+              -0.0025867807471346227,
+              -0.00035915410146321525,
+              -0.0008012659545619818,
+              0.0008360191387667207,
+              -0.0013935578522990396
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0031487185499240837,
+              0.0007492712923229618,
+              -0.001458809092402957,
+              -0.0009239960265603855,
+              -0.0016975124187754928,
+              0.0005728940033516508,
+              -0.000390566307859818
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:2b1y_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0011573697968741813,
+              -0.0016887554294516612,
+              -0.003114128903006178,
+              0.0038852105134048447,
+              0.0023999875728506724,
+              -0.0065732672900779485,
+              0.0039335837394059905
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.00026712786690380463,
+              -0.000911044774644702,
+              -0.002865572780874268,
+              0.0038760013106812615,
+              0.0027194265844459583,
+              -0.006425360506548329,
+              0.0033394223000361863
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:2cwy_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0024060136815543458,
+              0.00011247563095262807,
+              -0.00234839408521128,
+              0.0004789300911892813,
+              -0.000548674527819386,
+              -0.0005106895281228708,
+              0.00041033873745728664
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0008128962917059051,
+              -0.000918237857701205,
+              -0.0021182148775189696,
+              0.0015727155190319224,
+              -8.770905481256838e-05,
+              -0.0011536741543075656,
+              0.0018922241336024443
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:2d28_C": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "boundary_8",
+            "rank": [
+              -0.0005365867914645921,
+              -0.0019128602135962145,
+              -0.0011230672036597964,
+              0.0026580816414414595,
+              0.0013780195957735645,
+              -0.0029979193078101783,
+              0.002534332279315742
+            ],
+            "sister_swap": "boundary_4"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_8",
+            "rank": [
+              -0.0011302044723133413,
+              -0.0014653220351932364,
+              0.000387342756353292,
+              0.0010928148530815172,
+              -0.0006226292129387519,
+              -0.0002908331982452578,
+              0.0020288313092557864
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:2fyg_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.00270506974198428,
+              -0.0002297795156228453,
+              -0.001994817792303494,
+              0.0002350493209368546,
+              -0.0011443873822559146,
+              -0.0004401008977166109,
+              0.0008689665249777321
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.00023880664206897702,
+              -0.0009698717058534928,
+              -0.0010968617144403955,
+              0.0009739738813777296,
+              -0.0016170261941277813,
+              0.0008158766326201444,
+              0.0016551024583548288
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:2i9x_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.002474462438494611,
+              0.000909336234689821,
+              -0.0007795683621629553,
+              -0.0013213422033109864,
+              -0.001827637502102331,
+              0.0011416412066588887,
+              -0.0005968918122669879
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0008346334168009202,
+              -0.001877533097150932,
+              -0.0018532328824368309,
+              0.0027045614111695527,
+              0.0014128527887193464,
+              -0.004991946488821239,
+              0.0037706648517191045
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:2oxl_B": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.003314694045225197,
+              0.0008652863720618878,
+              -0.004321927500661125,
+              0.0007319519289471144,
+              -0.0018066042771881017,
+              0.0015527280525719789,
+              -0.0003361286209569264
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0056162198697343015,
+              0.0013941094185254607,
+              -0.0045975000653955865,
+              -4.1775609219440004e-05,
+              -0.0013332936034205043,
+              0.00013046093775645766,
+              -0.0011682209479806573
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:2qhq_B": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              -0.0012003991929184442,
+              -0.0015266592824447953,
+              -0.000679989423887034,
+              0.0022003873669431437,
+              0.0005925385637995148,
+              -0.0014838855221633782,
+              0.0020980074906709976
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.00032649082626825155,
+              -0.0008995722856489083,
+              -0.0011897904477376818,
+              0.0009549265543478708,
+              -0.0014991417998690534,
+              0.0006221186068048341,
+              0.0016849685458346889
+            ],
+            "sister_swap": "boundary_4"
+          }
+        },
+        "ATLAS:2qwo_B": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0008053347401750925,
+              -0.001391325948262434,
+              -0.002194535506800224,
+              0.0024070682506068344,
+              -0.0007220800193521327,
+              -0.0021393757355274135,
+              0.0032349142191602344
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0020112115646388072,
+              -0.00014250812630629768,
+              -0.0026307675853478115,
+              0.0009464412553675207,
+              -0.0012594818658085076,
+              0.0002307443460705229,
+              0.0008443604113857729
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:3bqp_B": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.002498506464263001,
+              -0.0001991187305026874,
+              -0.0024449188914833163,
+              0.0008906156425031297,
+              -0.0004088089856760551,
+              -0.0013584569140618586,
+              0.0010221814149577709
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.001505434153070707,
+              -0.0015860469804501538,
+              -0.0017584580201018358,
+              0.002011391032565666,
+              0.0010199068469949487,
+              -0.0045356239464234135,
+              0.003343396914344
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:3c0f_B": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0035007829609693406,
+              0.0010922651752904968,
+              -0.0023255701444931474,
+              -0.0006696940419938019,
+              -0.001522286682290167,
+              0.0005210625337033597,
+              -0.0005965598011860518
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0002827624023829609,
+              -0.00024788357949454926,
+              -0.0012857328584899332,
+              0.0007203363391161989,
+              -0.0012012455979217608,
+              0.000988065390891508,
+              0.0007436979035156038
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:3o0g_D": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              -0.0011541018702655088,
+              -0.0015006424016137244,
+              -0.0001647252131650131,
+              0.001408128466841767,
+              0.00012924000332363095,
+              -0.0008911115707550246,
+              0.0021732125856338577
+            ],
+            "sister_swap": "boundary_4"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              -0.00018432172219569787,
+              -0.0014284019579372483,
+              -0.0013876708813707502,
+              0.0017610646747571723,
+              -0.00048727678292633273,
+              -0.0004971820229597974,
+              0.0022237886926326353
+            ],
+            "sister_swap": "boundary_4"
+          }
+        },
+        "ATLAS:3onj_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0016175939419691596,
+              0.00016805887659327256,
+              -0.0015987012578493637,
+              0.0002952515280156513,
+              -0.0014101520835211304,
+              0.0004023194254828888,
+              0.0005256295693095564
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0015877275936530687,
+              0.0004823206288857235,
+              -0.002031993957548533,
+              0.00017846956133276337,
+              -0.00137241705369188,
+              0.0010081666806363648,
+              0.00014772654673251423
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:4jmu_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0009362150953358207,
+              -0.00137908600133013,
+              -0.0015965531349784493,
+              0.0019054621090174146,
+              0.0011596009611745373,
+              -0.003397359179773276,
+              0.002371720150554043
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0014512955071646016,
+              -0.0005032058793904939,
+              -0.0016000055747740181,
+              0.0005865827746298171,
+              -0.0006531684821628142,
+              -0.0004853377035232123,
+              0.0012038393580560956
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:4qb0_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.003413499020181056,
+              0.0006758773599160896,
+              -0.0024427817758505975,
+              -0.0004054142965670058,
+              -0.0019980217478833364,
+              0.0005912640731367659,
+              0.00016557736706705555
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "boundary_4",
+            "rank": [
+              -0.0007463177093148176,
+              -0.002693298561197342,
+              -0.001192572288460566,
+              0.0034054061361756425,
+              0.00043825234123328195,
+              -0.004352363011593754,
+              0.005140893093157475
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:4rr9_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              -0.000640190007677515,
+              -0.0011951980015421561,
+              -0.0007507313445892574,
+              0.0008342262317731115,
+              -0.0014394235771581182,
+              0.0014674040494177193,
+              0.001723912649776236
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              -0.0001536919670802482,
+              -0.0011902834032216805,
+              -0.002066671397391869,
+              0.001999970140962998,
+              -0.0010440924159894993,
+              0.0005085485903463333,
+              0.0019462204523739575
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:5b1n_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.008035234292355021,
+              0.0030607751137895008,
+              -0.005265186543053103,
+              -0.001904390184324269,
+              -0.001496404077104079,
+              0.0009681400613843108,
+              -0.0033981686630473328
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0019323903945719452,
+              -0.001099977542783462,
+              -0.002764441232036006,
+              0.002291311565097208,
+              0.00035801634593494677,
+              -0.003765268889569587,
+              0.003047969358784901
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:6l4p_B": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "boundary_8",
+            "rank": [
+              -0.0014759106610577506,
+              -0.002356933002318831,
+              -0.0003399892768754739,
+              0.0026443051696620414,
+              0.0009230339994243499,
+              -0.0028844638547510463,
+              0.003489957625916676
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "boundary_8",
+            "rank": [
+              -0.0016675118360937038,
+              -0.002235077022950966,
+              -0.00026259702088803224,
+              0.0025564299076451663,
+              0.0016929661174766297,
+              -0.0030086282385627253,
+              0.0029244180933736047
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:6o2v_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0016236230225305768,
+              -0.00019276144896975816,
+              -0.0005024565420201428,
+              -0.0003676302193281545,
+              -0.0015388503539704736,
+              0.0004411079773941,
+              0.0005369675643638906
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.00014851267160130295,
+              -0.0006263737422150286,
+              -0.0005558554974669371,
+              0.00012873426148181654,
+              -0.0016050833012057593,
+              0.0012674603139724088,
+              0.001242605293832225
+            ],
+            "sister_swap": "toggling_4"
+          }
+        }
+      },
+      "fit_groups": [
+        "ATLAS:1b2s_E",
+        "ATLAS:1bxy_A",
+        "ATLAS:1by2_A",
+        "ATLAS:1ctf_A",
+        "ATLAS:1egw_B",
+        "ATLAS:1g2r_A",
+        "ATLAS:1g6g_A",
+        "ATLAS:1i4m_A",
+        "ATLAS:1jif_A",
+        "ATLAS:1m9z_A",
+        "ATLAS:1mk0_A",
+        "ATLAS:1njh_A",
+        "ATLAS:1ok0_A",
+        "ATLAS:1pcf_C",
+        "ATLAS:1qau_A",
+        "ATLAS:1upt_D",
+        "ATLAS:1utg_A",
+        "ATLAS:1vbw_A",
+        "ATLAS:1vr8_A",
+        "ATLAS:1wq8_A",
+        "ATLAS:1wqj_B",
+        "ATLAS:2ad6_A",
+        "ATLAS:2bw3_B",
+        "ATLAS:2e6x_A",
+        "ATLAS:2ftx_A",
+        "ATLAS:2g7o_A",
+        "ATLAS:2gib_B",
+        "ATLAS:2i5u_A",
+        "ATLAS:2lis_A",
+        "ATLAS:2nqw_A",
+        "ATLAS:2o4t_A",
+        "ATLAS:2oy9_B",
+        "ATLAS:2p6v_A",
+        "ATLAS:2xdg_A",
+        "ATLAS:2xeu_A",
+        "ATLAS:2zfz_D",
+        "ATLAS:3a7l_A",
+        "ATLAS:3agn_A",
+        "ATLAS:3b4q_B",
+        "ATLAS:3bpj_B",
+        "ATLAS:3emi_A",
+        "ATLAS:3fn2_B",
+        "ATLAS:3g28_A",
+        "ATLAS:3ga3_A",
+        "ATLAS:3hgl_A",
+        "ATLAS:3hms_A",
+        "ATLAS:3ino_A",
+        "ATLAS:3ipf_A",
+        "ATLAS:3kde_C",
+        "ATLAS:3omd_B",
+        "ATLAS:3po8_A",
+        "ATLAS:3ueb_E",
+        "ATLAS:3zfn_A",
+        "ATLAS:3zrg_B",
+        "ATLAS:3zzo_A",
+        "ATLAS:4cv4_A",
+        "ATLAS:4ebg_A",
+        "ATLAS:4gn0_A",
+        "ATLAS:4jo7_A",
+        "ATLAS:4ksn_C",
+        "ATLAS:4myy_A",
+        "ATLAS:4xqm_A",
+        "ATLAS:5b5i_B",
+        "ATLAS:5btz_A",
+        "ATLAS:5cyz_C",
+        "ATLAS:5dje_B",
+        "ATLAS:5n6y_C",
+        "ATLAS:5v0m_A",
+        "ATLAS:5w82_E",
+        "ATLAS:6c0h_A",
+        "ATLAS:6cka_B",
+        "ATLAS:7bwf_B"
+      ],
+      "fit_s": 4.106596656143665,
+      "index": 2,
+      "inference_s": 10.895073608495295,
+      "model": "results/benchmark/atlas_v3_q3_subgroup_width_v1/fit_2.json.gz",
+      "model_hash": "a62c09c57d01a7255c94cb9d44b2738cff8b3497f0c88d5c7bf8e37832082e8a",
+      "path_hash": "5c0242df142dad35ed0bcf9ded8b0086ae73736fff5656657e6cceb6c7b70d4f",
+      "paths": "results/benchmark/atlas_v3_q3_subgroup_width_v1/paths_2.npz",
+      "refs": [
+        [
+          "ATLAS:1ail_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1ail_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1f3u_G",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1f3u_G",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1x6i_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1x6i_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1yu5_X",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1yu5_X",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1z21_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1z21_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1z7k_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1z7k_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2b1y_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2b1y_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2cwy_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2cwy_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2d28_C",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2d28_C",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2fyg_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2fyg_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2i9x_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2i9x_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2oxl_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2oxl_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2qhq_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2qhq_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2qwo_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2qwo_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3bqp_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3bqp_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3c0f_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3c0f_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3o0g_D",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3o0g_D",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3onj_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3onj_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4jmu_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4jmu_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4qb0_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4qb0_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4rr9_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4rr9_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:5b1n_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:5b1n_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:6l4p_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:6l4p_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:6o2v_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:6o2v_A",
+          "Q3.1"
+        ]
+      ],
+      "scale": 0.03561457365000603,
+      "setup": [
+        0.7,
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "calibrated": "boundary_2",
+      "calibration_groups": [
+        "ATLAS:1b2s_E",
+        "ATLAS:1egw_B",
+        "ATLAS:1m9z_A",
+        "ATLAS:1mk0_A",
+        "ATLAS:1njh_A",
+        "ATLAS:1ok0_A",
+        "ATLAS:1qau_A",
+        "ATLAS:1upt_D",
+        "ATLAS:1utg_A",
+        "ATLAS:1wqj_B",
+        "ATLAS:2e6x_A",
+        "ATLAS:2g7o_A",
+        "ATLAS:2o4t_A",
+        "ATLAS:3emi_A",
+        "ATLAS:3hgl_A",
+        "ATLAS:3ino_A",
+        "ATLAS:3zrg_B",
+        "ATLAS:4cv4_A",
+        "ATLAS:4gn0_A",
+        "ATLAS:4jo7_A",
+        "ATLAS:4xqm_A",
+        "ATLAS:5btz_A",
+        "ATLAS:5dje_B",
+        "ATLAS:6cka_B"
+      ],
+      "calibration_risks": {
+        "adaptive": 0.17969281680937646,
+        "boundary_2": 0.1779522559773984,
+        "boundary_4": 0.17843596502624703,
+        "boundary_8": 0.1810882533967677,
+        "toggling_2": 0.17821762116470286,
+        "toggling_4": 0.17986320884216467,
+        "toggling_8": 0.18044584147666654
+      },
+      "calibration_s": 10.330990560352802,
+      "decisions": {
+        "ATLAS:1a62_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0009635218853102967,
+              -0.0026920157417661857,
+              -0.0012365214392649278,
+              0.0015761004895005566,
+              -0.00018515548746347957,
+              0.0006774552536057822,
+              0.0008966150400779038
+            ],
+            "sister_swap": "toggling_8"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_8",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0016106164653639148,
+              0.0010128608315521834,
+              -0.0009009869997390056,
+              -0.001639550170262929,
+              -0.0009811727695070817,
+              0.0008383023363386481,
+              5.993030625427555e-05
+            ],
+            "sister_swap": "boundary_4"
+          }
+        },
+        "ATLAS:1doi_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_8",
+            "rank": [
+              0.000575236677369432,
+              -0.0001492584747443455,
+              -0.0005490562806581349,
+              -0.000882864162675594,
+              -0.001887682434968419,
+              0.001937315369877714,
+              0.0009563093057993674
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_8",
+            "rank": [
+              0.001664852454925335,
+              0.0011365427755600623,
+              -0.002161119063822408,
+              -0.0008641217303125585,
+              -0.0010102865958574194,
+              0.00036153957123691576,
+              0.0008725925882701231
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:1dtd_B": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0014627824401067763,
+              -0.000995124422963655,
+              -0.0010116393815600652,
+              0.0013626400759425988,
+              0.0008887471184686913,
+              -0.0009987904252276786,
+              -0.0007086154047667144
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.00255094460212357,
+              -0.0006366602807792293,
+              7.101599621638739e-05,
+              -0.0010090980688344101,
+              0.00014354270967885564,
+              -0.0017100378242575626,
+              0.000590292865852393
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:1fk5_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0005241640395423439,
+              -0.0006082973140337205,
+              -0.001013103070103253,
+              0.00027205665281342334,
+              -0.001342949676785607,
+              0.001370672741705395,
+              0.0007974566268614386
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0012520724400838052,
+              0.0001014196198044383,
+              -0.0014011632979580736,
+              0.0007994896653354646,
+              0.0004599528460939222,
+              -0.0003506335851043477,
+              -0.0008611376882552222
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:1ijt_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0020486778413395033,
+              -0.00034712097784166086,
+              -0.0015156901824792221,
+              -0.0009777849494803494,
+              -0.0007832366820137908,
+              0.0002643978350173014,
+              0.0013107571154582472
+            ],
+            "sister_swap": "boundary_4"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0012133740237571505,
+              -0.0017513403678582767,
+              -0.0012948685650986563,
+              0.00013286745391013002,
+              -0.0007398989279206872,
+              0.0013622078974601622,
+              0.0010776584857501317
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:1j2l_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0028688196367767167,
+              0.00038971653758676343,
+              -0.002898728345343898,
+              0.0010720784514827353,
+              0.0017481777534231488,
+              -0.003253862432775957,
+              7.379839885056065e-05
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0026332785135706185,
+              -0.002626812561882396,
+              -0.0012647168217943443,
+              0.0013154749208096903,
+              0.0010107125922052082,
+              -0.002662223174400258,
+              0.0015942865314914813
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:1kpt_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0019020779425434529,
+              -0.001999192155228048,
+              -0.0008952838668949448,
+              0.00016878553255717757,
+              -0.0001412329541821109,
+              -4.956296693687601e-06,
+              0.0009698017978981071
+            ],
+            "sister_swap": "boundary_4"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0015171121077304898,
+              -0.001903776392547376,
+              -0.0006409791514959516,
+              1.1985078928071491e-05,
+              -0.00047968747357894447,
+              0.00045193696966582637,
+              0.0010434088612978497
+            ],
+            "sister_swap": "boundary_4"
+          }
+        },
+        "ATLAS:1l2p_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0033783848028345587,
+              -0.0018676484364000396,
+              -0.002044497615044271,
+              0.0033957090461990067,
+              0.003988067977737512,
+              -0.005818351707347311,
+              -0.0010316640679794659
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.003020567905285757,
+              -0.004472011064966707,
+              -0.00038774418650275354,
+              0.003657780462870826,
+              0.0036666836645785623,
+              -0.00526285710401324,
+              -0.00022241967725254497
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:1m8s_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0010520021465504708,
+              -0.0017632145909770164,
+              -0.0016024554425067299,
+              0.0006622603080611621,
+              -0.0009142741402554087,
+              0.0009241582422403187,
+              0.0016415234768872267
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.001155487135650304,
+              -0.0007233233463403283,
+              -0.0012377126950788475,
+              -0.00038183092126792143,
+              -0.0011184304738784652,
+              0.0012805157266237326,
+              0.0010252945742915357
+            ],
+            "sister_swap": "boundary_4"
+          }
+        },
+        "ATLAS:1tov_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.001511327777830027,
+              -0.002089919710262953,
+              -0.0012326215264458118,
+              0.0012893289009125787,
+              0.00021985740105163532,
+              -0.000490506034112254,
+              0.000792533191026735
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.001981956601519212,
+              -0.0012869228767376367,
+              -0.0016209899003357111,
+              0.00034027766687995235,
+              5.329918681704109e-05,
+              -0.000452742574161604,
+              0.0009851218960187356
+            ],
+            "sister_swap": "boundary_4"
+          }
+        },
+        "ATLAS:1u07_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.001798876283424901,
+              -1.9682571795548985e-05,
+              -0.0013359673488683502,
+              -0.00015464090900314028,
+              -8.169303084065808e-05,
+              -0.0006324948854908352,
+              0.00042560246257367394
+            ],
+            "sister_swap": "boundary_4"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.00197317041102532,
+              -0.0028100750987770013,
+              -0.0011581291993015335,
+              0.0014381568336902543,
+              0.0006587714778308978,
+              -0.0013833993040026247,
+              0.0012815048795346664
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:1y0n_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0009567146245287938,
+              -0.0018609479965758734,
+              7.832157491980784e-05,
+              0.0010249468324259954,
+              -0.0006077179865126188,
+              -0.0005575799054522932,
+              0.0009662628566661706
+            ],
+            "sister_swap": "boundary_4"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0009160133738674387,
+              -0.0026087303641751207,
+              -0.0009536743540347395,
+              0.002092153824366471,
+              0.0002209474328533535,
+              -0.0003879197479953537,
+              0.0007212098351179277
+            ],
+            "sister_swap": "boundary_4"
+          }
+        },
+        "ATLAS:2qsk_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.002323369898795463,
+              -0.0022494830060425957,
+              -0.0010830418343423921,
+              1.1475981588441328e-05,
+              -4.595690488627175e-05,
+              -0.0008718683619137089,
+              0.0019155042268010664
+            ],
+            "sister_swap": "boundary_4"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "toggling_4",
+            "rank": [
+              0.0022535315020524157,
+              -0.0017879166380390908,
+              -0.0007560692527393077,
+              -0.0007453895277079305,
+              -0.0005916083564900198,
+              -0.00040979290150481673,
+              0.0020372451744287722
+            ],
+            "sister_swap": "boundary_4"
+          }
+        },
+        "ATLAS:2wzo_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0014659264294345146,
+              -0.0009443040151732896,
+              -0.0012346659177231442,
+              -0.000351042636524243,
+              -0.0007893668865593391,
+              0.0009053676773409737,
+              0.0009480853492045006
+            ],
+            "sister_swap": "toggling_8"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_8",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.001732897579577341,
+              0.001773045394010242,
+              -0.0016216470022568192,
+              -0.0017013478288758807,
+              -0.0009160438913225443,
+              0.0006561632469323881,
+              7.693250193531166e-05
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:2y7b_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.0017231337069791614,
+              0.00013028122541562388,
+              -0.0006128004708464809,
+              -0.0013843540507131509,
+              -0.001017952686137376,
+              0.0003978314229932179,
+              0.0007638608523090221
+            ],
+            "sister_swap": "toggling_8"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.002102302415693648,
+              -0.0007957932968824326,
+              0.00034275891955558606,
+              -0.0015520429482957624,
+              -0.0006432021580037581,
+              -4.7091199254629696e-05,
+              0.0005930682671872987
+            ],
+            "sister_swap": "toggling_8"
+          }
+        },
+        "ATLAS:3e9v_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0010378597331973266,
+              -0.0002774405419889782,
+              -0.0009018250132902273,
+              -0.0004104199048785683,
+              -0.0009173288617962238,
+              0.0010851050275590861,
+              0.00038404956119758246
+            ],
+            "sister_swap": "toggling_8"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_8",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0023118983819760534,
+              0.0002891522805055735,
+              -0.0009961183986837419,
+              -0.00104177277851723,
+              -4.4381146640142704e-05,
+              -0.0006566686421530402,
+              0.0001378903035125325
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:3fpn_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.001500524236906902,
+              -0.001413436308246929,
+              -0.0012151978032345831,
+              0.0006449446182815852,
+              -2.8783938260620184e-05,
+              4.607293437018894e-05,
+              0.0004658762601834098
+            ],
+            "sister_swap": "boundary_4"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0006321863560696868,
+              -0.0014170283627202187,
+              -0.0009675196467703376,
+              0.00037134850279109855,
+              -0.0013122398247507562,
+              0.00143469382553086,
+              0.0012585591498496722
+            ],
+            "sister_swap": "boundary_4"
+          }
+        },
+        "ATLAS:3l9a_X": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.003322809037991572,
+              0.005798033810734874,
+              -0.005508209159428396,
+              -0.0003658706573141867,
+              0.0018371504707847457,
+              -0.0038721113115339862,
+              -0.0012118021912344312
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0007444904027324158,
+              -0.0019944317822304563,
+              -0.002680350398936904,
+              0.00401495537439802,
+              0.0007991737908242824,
+              -0.001316636265270089,
+              0.0004327988784826862
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:3tbn_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              -0.000523823205921649,
+              -0.003176628922103057,
+              -0.0003796664483195335,
+              0.0028180214825797916,
+              -0.0012829412549500779,
+              0.0014941163164778335,
+              0.0010509220322366339
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0013707107032914024,
+              0.0002588658728710703,
+              -0.0006552243919739412,
+              -0.00022138939054229209,
+              -0.0003212457287088768,
+              -0.00013216278811651661,
+              -0.00029955427682086864
+            ],
+            "sister_swap": "boundary_4"
+          }
+        },
+        "ATLAS:3wx4_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0007612757117991405,
+              -9.309961990593607e-05,
+              -0.0008291154056200475,
+              0.00015505922651184328,
+              -0.0006187925016369867,
+              0.0007437967370554893,
+              -0.00011912414820348135
+            ],
+            "sister_swap": "adaptive"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "adaptive",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0011015155406299867,
+              0.0007894035933794034,
+              0.0002749124160618304,
+              -0.0005584200421344745,
+              -8.854403474344686e-05,
+              -7.100458713318381e-05,
+              -0.0014478628860601671
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:4ftf_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0018093412062021262,
+              0.0005863107503894077,
+              -2.5715323856030908e-05,
+              -0.0011512736983668099,
+              -0.0003295689028004754,
+              -0.00048333936821681126,
+              -0.0004057546633514212
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0025438717046878563,
+              0.0003480842592815254,
+              -0.0007277427820145671,
+              -0.001094350559057197,
+              0.00030183288383609777,
+              -0.0011541605935351672,
+              -0.0002175349131985713
+            ],
+            "sister_swap": "toggling_8"
+          }
+        },
+        "ATLAS:4u5h_G": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0010112060938113547,
+              -0.0012908666433323437,
+              -0.0006466566139683795,
+              0.0010243610379400087,
+              5.277988049041921e-05,
+              -8.212983207613956e-05,
+              -6.86939228649554e-05
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0019392449353016997,
+              0.0016526722259086759,
+              -0.003164025322930413,
+              0.00019738795069651884,
+              0.0001643687649106759,
+              -0.000908404558994209,
+              0.00011875600510715092
+            ],
+            "sister_swap": "boundary_4"
+          }
+        },
+        "ATLAS:4wrp_A": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "toggling_8",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.002696217476890331,
+              0.0017775400850517532,
+              -0.0005932321315061031,
+              -0.0019866360794012607,
+              0.00022449217495012526,
+              -0.0013933582693942815,
+              -0.0007250232565905563
+            ],
+            "sister_swap": "boundary_4"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0006648364725130511,
+              -0.0023397603135375685,
+              -0.002130647797724625,
+              0.002905769176959238,
+              0.00044169225043027026,
+              -9.273901923439695e-05,
+              0.000550849230594035
+            ],
+            "sister_swap": "toggling_8"
+          }
+        },
+        "ATLAS:6fub_B": {
+          "Q3.0": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0025411052485660116,
+              -0.00021267629035156264,
+              -0.005215995841637224,
+              0.003396396398815826,
+              0.0022683346341080034,
+              -0.003263913966130614,
+              0.00048674981662969645
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "boundary_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0018268000077170448,
+              0.001296724593467885,
+              -0.0018880590399585656,
+              -0.0006750974274981531,
+              -0.00015881683535323845,
+              -0.00016805624933810613,
+              -0.00023349504903682274
+            ],
+            "sister_swap": "boundary_2"
+          }
+        }
+      },
+      "fit_groups": [
+        "ATLAS:1ail_A",
+        "ATLAS:1bxy_A",
+        "ATLAS:1by2_A",
+        "ATLAS:1ctf_A",
+        "ATLAS:1f3u_G",
+        "ATLAS:1g2r_A",
+        "ATLAS:1g6g_A",
+        "ATLAS:1i4m_A",
+        "ATLAS:1jif_A",
+        "ATLAS:1pcf_C",
+        "ATLAS:1vbw_A",
+        "ATLAS:1vr8_A",
+        "ATLAS:1wq8_A",
+        "ATLAS:1x6i_A",
+        "ATLAS:1yu5_X",
+        "ATLAS:1z21_A",
+        "ATLAS:1z7k_B",
+        "ATLAS:2ad6_A",
+        "ATLAS:2b1y_A",
+        "ATLAS:2bw3_B",
+        "ATLAS:2cwy_A",
+        "ATLAS:2d28_C",
+        "ATLAS:2ftx_A",
+        "ATLAS:2fyg_A",
+        "ATLAS:2gib_B",
+        "ATLAS:2i5u_A",
+        "ATLAS:2i9x_A",
+        "ATLAS:2lis_A",
+        "ATLAS:2nqw_A",
+        "ATLAS:2oxl_B",
+        "ATLAS:2oy9_B",
+        "ATLAS:2p6v_A",
+        "ATLAS:2qhq_B",
+        "ATLAS:2qwo_B",
+        "ATLAS:2xdg_A",
+        "ATLAS:2xeu_A",
+        "ATLAS:2zfz_D",
+        "ATLAS:3a7l_A",
+        "ATLAS:3agn_A",
+        "ATLAS:3b4q_B",
+        "ATLAS:3bpj_B",
+        "ATLAS:3bqp_B",
+        "ATLAS:3c0f_B",
+        "ATLAS:3fn2_B",
+        "ATLAS:3g28_A",
+        "ATLAS:3ga3_A",
+        "ATLAS:3hms_A",
+        "ATLAS:3ipf_A",
+        "ATLAS:3kde_C",
+        "ATLAS:3o0g_D",
+        "ATLAS:3omd_B",
+        "ATLAS:3onj_A",
+        "ATLAS:3po8_A",
+        "ATLAS:3ueb_E",
+        "ATLAS:3zfn_A",
+        "ATLAS:3zzo_A",
+        "ATLAS:4ebg_A",
+        "ATLAS:4jmu_A",
+        "ATLAS:4ksn_C",
+        "ATLAS:4myy_A",
+        "ATLAS:4qb0_A",
+        "ATLAS:4rr9_A",
+        "ATLAS:5b1n_A",
+        "ATLAS:5b5i_B",
+        "ATLAS:5cyz_C",
+        "ATLAS:5n6y_C",
+        "ATLAS:5v0m_A",
+        "ATLAS:5w82_E",
+        "ATLAS:6c0h_A",
+        "ATLAS:6l4p_B",
+        "ATLAS:6o2v_A",
+        "ATLAS:7bwf_B"
+      ],
+      "fit_s": 4.015691977925599,
+      "index": 3,
+      "inference_s": 10.963322415016592,
+      "model": "results/benchmark/atlas_v3_q3_subgroup_width_v1/fit_3.json.gz",
+      "model_hash": "c57844e4a97bc0e699dea2cff30e8c210845373b4f1da778dcf316478d9475b1",
+      "path_hash": "7ff7ee52eaf4df27ccfbce8441f30b2e6c258d7514465b7e81b0cf2a7e3fce3a",
+      "paths": "results/benchmark/atlas_v3_q3_subgroup_width_v1/paths_3.npz",
+      "refs": [
+        [
+          "ATLAS:1a62_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1a62_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1doi_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1doi_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1dtd_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1dtd_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1fk5_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1fk5_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1ijt_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1ijt_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1j2l_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1j2l_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1kpt_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1kpt_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1l2p_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1l2p_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1m8s_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1m8s_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1tov_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1tov_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1u07_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1u07_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1y0n_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1y0n_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2qsk_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2qsk_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2wzo_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2wzo_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2y7b_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2y7b_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3e9v_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3e9v_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3fpn_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3fpn_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3l9a_X",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3l9a_X",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3tbn_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3tbn_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3wx4_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3wx4_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4ftf_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4ftf_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4u5h_G",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4u5h_G",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4wrp_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4wrp_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:6fub_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:6fub_B",
+          "Q3.1"
+        ]
+      ],
+      "scale": 0.03324811891463937,
+      "setup": [
+        0.7,
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "calibrated": "toggling_2",
+      "calibration_groups": [
+        "ATLAS:1g2r_A",
+        "ATLAS:1pcf_C",
+        "ATLAS:1vbw_A",
+        "ATLAS:1wq8_A",
+        "ATLAS:2ad6_A",
+        "ATLAS:2bw3_B",
+        "ATLAS:2gib_B",
+        "ATLAS:2i5u_A",
+        "ATLAS:2lis_A",
+        "ATLAS:2nqw_A",
+        "ATLAS:2oy9_B",
+        "ATLAS:2xdg_A",
+        "ATLAS:2xeu_A",
+        "ATLAS:2zfz_D",
+        "ATLAS:3fn2_B",
+        "ATLAS:3g28_A",
+        "ATLAS:3ga3_A",
+        "ATLAS:3hms_A",
+        "ATLAS:3ipf_A",
+        "ATLAS:3po8_A",
+        "ATLAS:3zfn_A",
+        "ATLAS:5cyz_C",
+        "ATLAS:5n6y_C",
+        "ATLAS:5v0m_A"
+      ],
+      "calibration_risks": {
+        "adaptive": 0.19844257044133293,
+        "boundary_2": 0.1957931145664394,
+        "boundary_4": 0.1973459369664046,
+        "boundary_8": 0.19755696111262588,
+        "toggling_2": 0.19507360110867,
+        "toggling_4": 0.19576399325252172,
+        "toggling_8": 0.19626699381642787
+      },
+      "calibration_s": 10.111929398030043,
+      "decisions": {
+        "ATLAS:1b2s_E": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.001416899532262873,
+              0.0015651359377622655,
+              -0.000920849662801679,
+              -0.0005522610388764566,
+              -0.002076289664136264,
+              -0.00028156880696828717,
+              0.0008489337027576102
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.002560378847172147,
+              0.0005771787899265324,
+              -0.0002945930797256302,
+              0.0005067485764751495,
+              -0.0006406986711964468,
+              -0.0021120682433327393,
+              -0.0005969462193190186
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:1egw_B": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0024794839273808234,
+              0.0041075992191132,
+              0.002739960343441972,
+              -0.005573223882630434,
+              0.00030835305852646084,
+              -0.003089255183234468,
+              -0.0009729174825975739
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0035292873346421515,
+              -0.00014344059815807775,
+              0.0005200188858553693,
+              0.0031196751243001415,
+              0.00014084333213069966,
+              -0.005318488914501001,
+              -0.0018478951642693084
+            ],
+            "sister_swap": "toggling_8"
+          }
+        },
+        "ATLAS:1m9z_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0011475494245271993,
+              -0.0009156192222360182,
+              -0.0010979666771993707,
+              0.0021416950076937617,
+              -0.0018054415984386004,
+              4.833779754766145e-05,
+              0.0004814452681053752
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.0008893035387189246,
+              -0.0013954573383014777,
+              -0.002235580370958042,
+              0.0020272120369908037,
+              -0.0009133153282692842,
+              0.0003664846722031608,
+              0.0012613527896159068
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:1mk0_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0009277381248645077,
+              -0.0006934947619300693,
+              -0.001925168013609578,
+              0.0023634241451410843,
+              -0.0023774909307426083,
+              0.0004157279863984749,
+              0.0012892634498782272
+            ],
+            "sister_swap": "toggling_8"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_8",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.003082886701907567,
+              0.003901578774517593,
+              0.00123084331042687,
+              -0.004299280689260336,
+              -0.0029945762763918995,
+              0.00010983900526177238,
+              -0.0010312908264615325
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:1njh_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0011774988002225318,
+              0.0015317269695209247,
+              -0.0010600486448787043,
+              -0.000463146163658824,
+              -0.0026556654910812128,
+              0.0005603556158033515,
+              0.000909278914072011
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              -0.0006695363957402991,
+              -0.0017859864496083434,
+              -0.0036010899805926136,
+              0.0026254524797725072,
+              -0.0010335279191713022,
+              0.0008831982537249067,
+              0.003581490011615175
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:1ok0_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0032628542844893938,
+              -3.5589973845396076e-05,
+              0.00106123594547793,
+              0.0027663473313706065,
+              -0.00012652288750698403,
+              -0.005424685408302486,
+              -0.0015036392916831004
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0007298627748693337,
+              0.0010876743312476862,
+              -0.001258219483771169,
+              -0.000932336669238816,
+              -0.003256899196934488,
+              0.0020061715862986,
+              0.0016237466575289065
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:1qau_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.00052366694089331,
+              -0.0009133859123864812,
+              -0.0018715250454317731,
+              0.0009770826146279412,
+              -0.0019787867140514,
+              0.0015887529513692684,
+              0.001674195164979133
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.003141857913830902,
+              0.002370247422340337,
+              0.0011636811585007817,
+              -0.0023695058106553675,
+              -0.002591108577850995,
+              0.00011826358533239905,
+              -0.00183343569149805
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:1upt_D": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.0015268948569168695,
+              0.0011369522571787322,
+              0.0013610984885310288,
+              0.0013339155955626486,
+              -0.00026471626526277075,
+              -0.004822799045410123,
+              -0.0002713458875163346
+            ],
+            "sister_swap": "adaptive"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "adaptive",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.007110083916235854,
+              0.005735463952027534,
+              0.003706208155343818,
+              -0.004940974950102249,
+              -0.0015986593297326896,
+              -0.003981416818312261,
+              -0.006030704925460017
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:1utg_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.0025995764183887136,
+              0.0022175744984305385,
+              0.0005558028335212495,
+              -0.0014195725577967405,
+              -0.0016475739230050713,
+              -0.001758702313781552,
+              -0.0005471049557571209
+            ],
+            "sister_swap": "toggling_8"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.005748490143663444,
+              0.006170766092368905,
+              0.003644890596512011,
+              -0.005451811898224668,
+              -0.0023062361578178947,
+              -0.003586993735908716,
+              -0.004219105040593047
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:1wqj_B": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.0029178089924910737,
+              0.0033176223097092627,
+              0.0015584248977328088,
+              -0.0027918073970317437,
+              -0.0018742008339214249,
+              -0.0014414593318469002,
+              -0.0016863886371330432
+            ],
+            "sister_swap": "toggling_8"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.0037594461424778278,
+              0.0023467592268848377,
+              0.001026144238139542,
+              -0.0029521077496722586,
+              -0.0029142608559403955,
+              0.000255414158946432,
+              -0.001521395160835981
+            ],
+            "sister_swap": "toggling_8"
+          }
+        },
+        "ATLAS:2e6x_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.002087253179567189,
+              0.0021104462976273596,
+              0.00047915057895740406,
+              -0.001568587059154354,
+              -0.0012245451054586898,
+              -0.002195011696576318,
+              0.00031129380503743084
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.00034508810916439054,
+              0.0005772992579510241,
+              -0.00017172082096142242,
+              -0.0004505484280279793,
+              0.00021067137791814042,
+              -0.002487277786059792,
+              0.0019764882900156298
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:2g7o_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.008758085027626738,
+              0.007719681520808974,
+              0.006067781388092103,
+              -0.008612009224311386,
+              -0.0019587137632554683,
+              -0.003957508747178106,
+              -0.008017316201782887
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.004105957164844392,
+              0.0019640776909064617,
+              0.0006670009982981891,
+              0.0008112665251925613,
+              0.0002991341627585981,
+              -0.006869012088499274,
+              -0.0009784244535009578
+            ],
+            "sister_swap": "toggling_8"
+          }
+        },
+        "ATLAS:2o4t_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.0024291583992105087,
+              0.0008244925032578542,
+              0.00019136724406349133,
+              -0.00018610616001561047,
+              -0.0003082853412467127,
+              -0.0015620649425224134,
+              -0.0013885617027471215
+            ],
+            "sister_swap": "toggling_8"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_8",
+            "rank": [
+              -3.443361173545976e-05,
+              0.0017364312988919191,
+              0.0007053419373438116,
+              -0.0021561616166435155,
+              -0.0006388925408846849,
+              -0.0014191329703258791,
+              0.0018068475033538394
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:3emi_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_4",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.002621738196636974,
+              0.003112098075930546,
+              -0.000982275244364204,
+              -0.002462888626228398,
+              -0.0029443533036054024,
+              -5.3581242752716394e-05,
+              0.0007092621443832586
+            ],
+            "sister_swap": "toggling_8"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.0013663329013847043,
+              0.00495020566829236,
+              -0.00019356497050080658,
+              -0.0068651403089602615,
+              -0.003074562244032279,
+              0.001380375471019776,
+              0.0024363534827965766
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:3hgl_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.004257098337266566,
+              0.0011199986626945484,
+              -0.001516843382939444,
+              0.0010621200374960965,
+              -0.001921990277923251,
+              -0.0031957924773252707,
+              0.00019540910073073594
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "boundary_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              -0.0021916833733732276,
+              -0.0009234223957610526,
+              -0.0023758706586306123,
+              0.0004881206483493862,
+              0.0007368863120535417,
+              -0.002309003563061502,
+              0.006574973030423476
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:3ino_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0016911706047792376,
+              0.0005373470504933392,
+              -0.000372161033906314,
+              -0.0010606876555602168,
+              -0.0023322826597882546,
+              0.0015622899385622161,
+              -2.567624458000759e-05
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              -0.0018714737982811393,
+              -0.002759154200389772,
+              -0.004237226142279403,
+              0.0037915330574475273,
+              -0.0009626008290919138,
+              0.0009175008745795721,
+              0.005121421038015162
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:3zrg_B": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.003172269083397662,
+              0.0024921455762082416,
+              0.0011709634045422635,
+              -0.0026162243732994776,
+              -0.0001410682016277703,
+              -0.004159691274724679,
+              8.160578550373823e-05
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.00037582013310911565,
+              0.0016928908957852921,
+              -0.0002355000059365229,
+              -0.001016599850018675,
+              -0.0005122242507590978,
+              -0.002387251068975964,
+              0.002082864146795883
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:4cv4_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_4",
+            "rank": [
+              -0.0007544349046895444,
+              -0.0026331741836529907,
+              -0.005016062959365296,
+              0.004187584316275757,
+              -0.001670987221083623,
+              0.0006400360268649728,
+              0.005247038925650753
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_4",
+            "rank": [
+              0.002390280795382992,
+              0.00013320628977719798,
+              -0.0004951763239657578,
+              0.00019705976631947746,
+              -0.0011675060939670043,
+              -0.0006547556864308031,
+              -0.00040310874711613144
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:4gn0_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.006848288926490728,
+              0.006493637771768599,
+              0.004105080816727107,
+              -0.007699138272487191,
+              -0.002226558821030421,
+              -0.002158898277455395,
+              -0.005362412144013455
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_8",
+            "rank": [
+              0.0017853389449197946,
+              0.0001688912999505376,
+              -0.0006541114155394762,
+              0.0013155732456429916,
+              -0.0006499246146917157,
+              -0.002060359587048934,
+              9.459212676680875e-05
+            ],
+            "sister_swap": "toggling_8"
+          }
+        },
+        "ATLAS:4jo7_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.002221872663245214,
+              6.639306613527324e-05,
+              -0.002351568864020719,
+              0.00015814834139975785,
+              0.0012867848264855862,
+              -0.005482699658290837,
+              0.004101069625045612
+            ],
+            "sister_swap": "toggling_8"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_8",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.005907499359115887,
+              0.005224567903263207,
+              0.0042898904297391065,
+              -0.005407777762975586,
+              -0.0012492389410642644,
+              -0.0034403702644906246,
+              -0.005324570723587766
+            ],
+            "sister_swap": "toggling_2"
+          }
+        },
+        "ATLAS:4xqm_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0019241788087840358,
+              -2.1545179003118302e-05,
+              -0.0009116734694893779,
+              0.0012427375316648658,
+              -0.0018933306493849958,
+              -0.00037668517617002743,
+              3.631813359862026e-05
+            ],
+            "sister_swap": "toggling_4"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_4",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.001502544445379837,
+              0.0007087717822246364,
+              -0.00048099901215706135,
+              -0.00070983954229508,
+              -0.0022525974507250903,
+              0.0009459630035190722,
+              0.0002861567740536997
+            ],
+            "sister_swap": "toggling_4"
+          }
+        },
+        "ATLAS:5btz_A": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0010306538570331297,
+              -0.0012452086374573116,
+              -0.0030510883361842414,
+              0.002735644677044022,
+              -0.001984177255223041,
+              0.00025269830987166304,
+              0.002261477384915796
+            ],
+            "sister_swap": "boundary_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "boundary_2",
+            "protein_shared": "boundary_2",
+            "rank": [
+              0.0007326902330338427,
+              -0.0008683735031349273,
+              -0.0039105314760725625,
+              0.0010426347899853527,
+              -0.0018075945788053225,
+              0.0010075659554221446,
+              0.003803608579571474
+            ],
+            "sister_swap": "boundary_2"
+          }
+        },
+        "ATLAS:5dje_B": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "boundary_4",
+            "protein_shared": "toggling_2",
+            "rank": [
+              -0.0020663404643693176,
+              -0.0030584941115905043,
+              -0.0027919322601151317,
+              0.004467064478748736,
+              0.0009533991651445118,
+              -0.0025094081899516567,
+              0.0050057113821333704
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0014403651830970858,
+              -0.0012160988191861175,
+              -0.0016536910073184595,
+              0.0034334753816954717,
+              -0.0002681228965205072,
+              -0.0031937303219356566,
+              0.001457802480168172
+            ],
+            "sister_swap": "boundary_4"
+          }
+        },
+        "ATLAS:6cka_B": {
+          "Q3.0": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              0.0006563839305156332,
+              0.0010929391754167244,
+              -0.0004438430671159155,
+              0.0006966260733481603,
+              -0.00022345081901414257,
+              -0.0029777662494284715,
+              0.0011991109562780409
+            ],
+            "sister_swap": "toggling_2"
+          },
+          "Q3.1": {
+            "calibrated": "toggling_2",
+            "conditional": "toggling_2",
+            "protein_shared": "toggling_2",
+            "rank": [
+              -0.0023019686013385,
+              -0.0023433287456712014,
+              -0.0005839955233293021,
+              0.0036513030168108546,
+              0.0032233552769643835,
+              -0.005640739071220556,
+              0.003995373647784289
+            ],
+            "sister_swap": "toggling_2"
+          }
+        }
+      },
+      "fit_groups": [
+        "ATLAS:1a62_A",
+        "ATLAS:1ail_A",
+        "ATLAS:1bxy_A",
+        "ATLAS:1by2_A",
+        "ATLAS:1ctf_A",
+        "ATLAS:1doi_A",
+        "ATLAS:1dtd_B",
+        "ATLAS:1f3u_G",
+        "ATLAS:1fk5_A",
+        "ATLAS:1g6g_A",
+        "ATLAS:1i4m_A",
+        "ATLAS:1ijt_A",
+        "ATLAS:1j2l_A",
+        "ATLAS:1jif_A",
+        "ATLAS:1kpt_A",
+        "ATLAS:1l2p_A",
+        "ATLAS:1m8s_A",
+        "ATLAS:1tov_A",
+        "ATLAS:1u07_A",
+        "ATLAS:1vr8_A",
+        "ATLAS:1x6i_A",
+        "ATLAS:1y0n_A",
+        "ATLAS:1yu5_X",
+        "ATLAS:1z21_A",
+        "ATLAS:1z7k_B",
+        "ATLAS:2b1y_A",
+        "ATLAS:2cwy_A",
+        "ATLAS:2d28_C",
+        "ATLAS:2ftx_A",
+        "ATLAS:2fyg_A",
+        "ATLAS:2i9x_A",
+        "ATLAS:2oxl_B",
+        "ATLAS:2p6v_A",
+        "ATLAS:2qhq_B",
+        "ATLAS:2qsk_A",
+        "ATLAS:2qwo_B",
+        "ATLAS:2wzo_A",
+        "ATLAS:2y7b_A",
+        "ATLAS:3a7l_A",
+        "ATLAS:3agn_A",
+        "ATLAS:3b4q_B",
+        "ATLAS:3bpj_B",
+        "ATLAS:3bqp_B",
+        "ATLAS:3c0f_B",
+        "ATLAS:3e9v_A",
+        "ATLAS:3fpn_A",
+        "ATLAS:3kde_C",
+        "ATLAS:3l9a_X",
+        "ATLAS:3o0g_D",
+        "ATLAS:3omd_B",
+        "ATLAS:3onj_A",
+        "ATLAS:3tbn_A",
+        "ATLAS:3ueb_E",
+        "ATLAS:3wx4_A",
+        "ATLAS:3zzo_A",
+        "ATLAS:4ebg_A",
+        "ATLAS:4ftf_A",
+        "ATLAS:4jmu_A",
+        "ATLAS:4ksn_C",
+        "ATLAS:4myy_A",
+        "ATLAS:4qb0_A",
+        "ATLAS:4rr9_A",
+        "ATLAS:4u5h_G",
+        "ATLAS:4wrp_A",
+        "ATLAS:5b1n_A",
+        "ATLAS:5b5i_B",
+        "ATLAS:5w82_E",
+        "ATLAS:6c0h_A",
+        "ATLAS:6fub_B",
+        "ATLAS:6l4p_B",
+        "ATLAS:6o2v_A",
+        "ATLAS:7bwf_B"
+      ],
+      "fit_s": 4.170127118006349,
+      "index": 4,
+      "inference_s": 10.687553820200264,
+      "model": "results/benchmark/atlas_v3_q3_subgroup_width_v1/fit_4.json.gz",
+      "model_hash": "3108bb9c0dc3ace4f7dab017cb8af30bebe57fcf8bdc181ae873c045bccbd821",
+      "path_hash": "d4e6a22387095407ccc5b4a5feba7fff767182352183cebceddfa75fd90d62bc",
+      "paths": "results/benchmark/atlas_v3_q3_subgroup_width_v1/paths_4.npz",
+      "refs": [
+        [
+          "ATLAS:1b2s_E",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1b2s_E",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1egw_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1egw_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1m9z_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1m9z_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1mk0_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1mk0_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1njh_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1njh_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1ok0_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1ok0_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1qau_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1qau_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1upt_D",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1upt_D",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1utg_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1utg_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:1wqj_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:1wqj_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2e6x_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2e6x_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2g7o_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2g7o_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:2o4t_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:2o4t_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3emi_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3emi_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3hgl_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3hgl_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3ino_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3ino_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:3zrg_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:3zrg_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4cv4_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4cv4_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4gn0_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4gn0_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4jo7_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4jo7_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:4xqm_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:4xqm_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:5btz_A",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:5btz_A",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:5dje_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:5dje_B",
+          "Q3.1"
+        ],
+        [
+          "ATLAS:6cka_B",
+          "Q3.0"
+        ],
+        [
+          "ATLAS:6cka_B",
+          "Q3.1"
+        ]
+      ],
+      "scale": 0.031628599800588145,
+      "setup": [
+        0.7,
+        0.3,
+        0.5
+      ]
+    }
+  ],
+  "projected": "8418165b4e65d37494f298cf41055c49142e380d7f86de389ed94392158e0671",
+  "wall_s": 26.24558027088642,
+  "workers": 5
+}
