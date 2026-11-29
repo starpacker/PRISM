@@ -1,0 +1,372 @@
+{
+  "criteria": {
+    "material_brier": 0.01,
+    "maximum_reversal_fraction": 0.1
+  },
+  "purpose": "Exploratory concordance diagnostic from already scored development clusters; old gates are unchanged. The bound treats both reference margins as fixed, resolves all nonconflicts correctly, and allows abstention only on their material disagreements. The full-resolution rates use the original per-reference material denominators.",
+  "raw_sha": "b672c96c60f6429eda0dfbc8d43d4295bccaa949e9b5ba4b620df4594f57abea",
+  "source_sha": "6f799daac610fffa00fdea3114a4094f06036ffffa1bbafe2d1a5ef2d40fc924",
+  "tracks": {
+    "validation_protein": {
+      "conditional_bound": {
+        "minimum_unresolved_to_meet_both": 3,
+        "minimum_worst_rate_if_all_resolved": 0.13636363636363635
+      },
+      "conflict_clusters": [
+        {
+          "ar_var": 0.08082045028659612,
+          "cluster": "ATLAS:1dk8_A",
+          "representation": -0.032239314470862084
+        },
+        {
+          "ar_var": 0.07809510522959183,
+          "cluster": "ATLAS:1qdd_A",
+          "representation": -0.057791821712701585
+        },
+        {
+          "ar_var": -0.03571003401360544,
+          "cluster": "ATLAS:1ve0_A",
+          "representation": 0.04235765444582624
+        },
+        {
+          "ar_var": 0.03637650017393321,
+          "cluster": "ATLAS:1yoc_B",
+          "representation": -0.055393440721846716
+        },
+        {
+          "ar_var": -0.015413692520277349,
+          "cluster": "ATLAS:2jdd_A",
+          "representation": 0.015970105525370776
+        },
+        {
+          "ar_var": 0.04978354978354979,
+          "cluster": "ATLAS:2pw8_I",
+          "representation": -0.03918038104122473
+        },
+        {
+          "ar_var": -0.14420217026542761,
+          "cluster": "ATLAS:3rjs_A",
+          "representation": 0.015498073327452237
+        },
+        {
+          "ar_var": -0.2433851888969874,
+          "cluster": "ATLAS:5wfy_A",
+          "representation": 0.015151349319357243
+        },
+        {
+          "ar_var": -0.0684969858479106,
+          "cluster": "ATLAS:5yrv_I",
+          "representation": 0.02717477059323112
+        },
+        {
+          "ar_var": 0.07549331116375121,
+          "cluster": "ATLAS:6anz_A",
+          "representation": -0.025942560836501653
+        }
+      ],
+      "material": {
+        "agree": 22,
+        "ar_var": 44,
+        "both": 32,
+        "conflict": 10,
+        "representation": 35
+      },
+      "models": {
+        "cap71": {
+          "against_ar": {
+            "agree": 3,
+            "conflict": 3
+          },
+          "unresolved": {
+            "agree": 4,
+            "conflict": 1
+          },
+          "with_ar": {
+            "agree": 15,
+            "conflict": 6
+          }
+        },
+        "dwell": {
+          "against_ar": {
+            "agree": 4,
+            "conflict": 3
+          },
+          "unresolved": {
+            "agree": 0,
+            "conflict": 1
+          },
+          "with_ar": {
+            "agree": 18,
+            "conflict": 6
+          }
+        },
+        "dwell_frozen_activity": {
+          "against_ar": {
+            "agree": 3,
+            "conflict": 4
+          },
+          "unresolved": {
+            "agree": 1,
+            "conflict": 0
+          },
+          "with_ar": {
+            "agree": 18,
+            "conflict": 6
+          }
+        },
+        "signed21": {
+          "against_ar": {
+            "agree": 4,
+            "conflict": 3
+          },
+          "unresolved": {
+            "agree": 1,
+            "conflict": 1
+          },
+          "with_ar": {
+            "agree": 17,
+            "conflict": 6
+          }
+        },
+        "signed71": {
+          "against_ar": {
+            "agree": 3,
+            "conflict": 3
+          },
+          "unresolved": {
+            "agree": 3,
+            "conflict": 1
+          },
+          "with_ar": {
+            "agree": 16,
+            "conflict": 6
+          }
+        }
+      }
+    },
+    "validation_replica": {
+      "conditional_bound": {
+        "minimum_unresolved_to_meet_both": 2,
+        "minimum_worst_rate_if_all_resolved": 0.13636363636363635
+      },
+      "conflict_clusters": [
+        {
+          "ar_var": -0.13793154761904763,
+          "cluster": "ATLAS:1vr8_A",
+          "representation": 0.012828292811455281
+        },
+        {
+          "ar_var": -0.18922061011904764,
+          "cluster": "ATLAS:2xdg_A",
+          "representation": 0.029695746848147322
+        },
+        {
+          "ar_var": -0.04712080144557824,
+          "cluster": "ATLAS:2zfz_D",
+          "representation": 0.018931551616086388
+        },
+        {
+          "ar_var": -0.15202226258807094,
+          "cluster": "ATLAS:3o0g_D",
+          "representation": 0.016582624036769415
+        },
+        {
+          "ar_var": 0.10500883045525901,
+          "cluster": "ATLAS:4qb0_A",
+          "representation": -0.02899658171365047
+        }
+      ],
+      "material": {
+        "agree": 9,
+        "ar_var": 22,
+        "both": 14,
+        "conflict": 5,
+        "representation": 19
+      },
+      "models": {
+        "cap71": {
+          "against_ar": {
+            "agree": 0,
+            "conflict": 1
+          },
+          "unresolved": {
+            "agree": 2,
+            "conflict": 0
+          },
+          "with_ar": {
+            "agree": 7,
+            "conflict": 4
+          }
+        },
+        "dwell": {
+          "against_ar": {
+            "agree": 0,
+            "conflict": 1
+          },
+          "unresolved": {
+            "agree": 2,
+            "conflict": 0
+          },
+          "with_ar": {
+            "agree": 7,
+            "conflict": 4
+          }
+        },
+        "dwell_frozen_activity": {
+          "against_ar": {
+            "agree": 0,
+            "conflict": 1
+          },
+          "unresolved": {
+            "agree": 1,
+            "conflict": 0
+          },
+          "with_ar": {
+            "agree": 8,
+            "conflict": 4
+          }
+        },
+        "signed21": {
+          "against_ar": {
+            "agree": 0,
+            "conflict": 1
+          },
+          "unresolved": {
+            "agree": 1,
+            "conflict": 0
+          },
+          "with_ar": {
+            "agree": 8,
+            "conflict": 4
+          }
+        },
+        "signed71": {
+          "against_ar": {
+            "agree": 0,
+            "conflict": 1
+          },
+          "unresolved": {
+            "agree": 1,
+            "conflict": 0
+          },
+          "with_ar": {
+            "agree": 8,
+            "conflict": 4
+          }
+        }
+      }
+    },
+    "validation_replica_3": {
+      "conditional_bound": {
+        "minimum_unresolved_to_meet_both": 2,
+        "minimum_worst_rate_if_all_resolved": 0.13333333333333333
+      },
+      "conflict_clusters": [
+        {
+          "ar_var": 0.057187588577097506,
+          "cluster": "ATLAS:1fk5_A",
+          "representation": -0.010449548095069264
+        },
+        {
+          "ar_var": 0.033497397801713284,
+          "cluster": "ATLAS:1y0n_A",
+          "representation": -0.03240369059332769
+        },
+        {
+          "ar_var": 0.047680067397329294,
+          "cluster": "ATLAS:2g7o_A",
+          "representation": -0.03800551397394441
+        },
+        {
+          "ar_var": -0.06708789821732264,
+          "cluster": "ATLAS:2wzo_A",
+          "representation": 0.013949772049563056
+        },
+        {
+          "ar_var": -0.11998147473275024,
+          "cluster": "ATLAS:2xdg_A",
+          "representation": 0.016774632256791957
+        }
+      ],
+      "material": {
+        "agree": 9,
+        "ar_var": 27,
+        "both": 14,
+        "conflict": 5,
+        "representation": 15
+      },
+      "models": {
+        "cap71": {
+          "against_ar": {
+            "agree": 0,
+            "conflict": 2
+          },
+          "unresolved": {
+            "agree": 0,
+            "conflict": 1
+          },
+          "with_ar": {
+            "agree": 9,
+            "conflict": 2
+          }
+        },
+        "dwell": {
+          "against_ar": {
+            "agree": 0,
+            "conflict": 1
+          },
+          "unresolved": {
+            "agree": 0,
+            "conflict": 2
+          },
+          "with_ar": {
+            "agree": 9,
+            "conflict": 2
+          }
+        },
+        "dwell_frozen_activity": {
+          "against_ar": {
+            "agree": 0,
+            "conflict": 1
+          },
+          "unresolved": {
+            "agree": 0,
+            "conflict": 2
+          },
+          "with_ar": {
+            "agree": 9,
+            "conflict": 2
+          }
+        },
+        "signed21": {
+          "against_ar": {
+            "agree": 0,
+            "conflict": 1
+          },
+          "unresolved": {
+            "agree": 0,
+            "conflict": 1
+          },
+          "with_ar": {
+            "agree": 9,
+            "conflict": 3
+          }
+        },
+        "signed71": {
+          "against_ar": {
+            "agree": 0,
+            "conflict": 2
+          },
+          "unresolved": {
+            "agree": 0,
+            "conflict": 0
+          },
+          "with_ar": {
+            "agree": 9,
+            "conflict": 3
+          }
+        }
+      }
+    }
+  }
+}
