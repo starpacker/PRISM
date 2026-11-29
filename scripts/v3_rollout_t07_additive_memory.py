@@ -17,8 +17,8 @@ from scripts import v3_audit_t07_spatial_memory as prior
 
 
 origin, T07 = prior.origin, prior.T07
-read, readz, write, digest, seal, committed = prior.read, prior.readz, prior.write, prior.digest, prior.seal_gzip, prior.committed
-DEST = prior.DEST.with_name("mdcath_v3_t07_additive_memory_v1")
+read, readz, write, digest, seal = prior.read, prior.readz, prior.write, prior.digest, prior.seal_gzip
+DEST = prior.DEST.with_name("mdcath_v3_t07_additive_memory_v2")
 CONFIG, PREFIX, PRED, RAW, SUMMARY, AUDIT = (DEST/f for f in (
     "config.json", "prefixes.json.gz", "forecasts.json.gz", "scores.json.gz", "summary.json", "audit.json"))
 ARMS = ("target_h3", "target_ema", "target_variance", "end_q24", "end_g24", "interior_g24", "end_qg32", "interior_qg32", "forget_g32")
@@ -34,6 +34,11 @@ CONTRASTS = (("end_g24", "target_h3"), ("end_g24", "target_ema"), ("end_g24", "e
 
 def training_file(fold):
     return DEST/f"r1_{fold}.json.gz"
+
+
+def committed(*paths):
+    for path in paths:
+        prior.committed(path)
 
 
 def freeze():
