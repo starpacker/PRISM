@@ -1,0 +1,590 @@
+{
+  "predictions": "fdd8d27b855824a259cbe904a0e5c3de9873bd6e76519c17650c8a88a3b9d7cd",
+  "raw": "c21ef9f33ba64ced1bc83e8b95d8dcc4814dd9484b6c0af30f3a7059bfa6603f",
+  "tracks": {
+    "held_r1": {
+      "learned_after_minus_static": {
+        "brier": {
+          "adjusted_ci": [
+            -0.0004306002075532462,
+            0.0003299548828817991
+          ],
+          "ci95": [
+            -0.00034037553581919676,
+            0.00022364131516385935
+          ],
+          "clusters": 24,
+          "delta": -6.580421905862312e-05,
+          "material_favorable_clusters": 0,
+          "material_unfavorable_clusters": 0
+        },
+        "nll": {
+          "ci95": [
+            -0.0028223552246717087,
+            0.00056322859336574
+          ],
+          "clusters": 24,
+          "delta": -0.0010962582628943232
+        }
+      },
+      "learned_minus_finite": {
+        "brier": {
+          "adjusted_ci": [
+            -0.0008258989734551095,
+            0.0010042599185579853
+          ],
+          "ci95": [
+            -0.0005870612936654103,
+            0.0008013107695430215
+          ],
+          "clusters": 24,
+          "delta": 0.00012708974461543226,
+          "material_favorable_clusters": 0,
+          "material_unfavorable_clusters": 0
+        },
+        "nll": {
+          "ci95": [
+            -0.0034940413224813457,
+            0.003289071655645915
+          ],
+          "clusters": 24,
+          "delta": -0.00013299183001558814
+        }
+      },
+      "learned_minus_fixed_target": {
+        "brier": {
+          "adjusted_ci": [
+            -0.0030488407876134035,
+            0.006183718860971995
+          ],
+          "ci95": [
+            -0.0020831997269080697,
+            0.004953013836826603
+          ],
+          "clusters": 24,
+          "delta": 0.0013593056444061102,
+          "material_favorable_clusters": 2,
+          "material_unfavorable_clusters": 4
+        },
+        "nll": {
+          "ci95": [
+            -0.012129370623284093,
+            0.02340238583916912
+          ],
+          "clusters": 24,
+          "delta": 0.0053842556258108035
+        }
+      },
+      "manual_after_minus_static": {
+        "brier": {
+          "adjusted_ci": [
+            -0.00020866875977024622,
+            0.0002891127214278893
+          ],
+          "ci95": [
+            -0.00014542901189692098,
+            0.00022137235785938758
+          ],
+          "clusters": 24,
+          "delta": 3.996346411154781e-05,
+          "material_favorable_clusters": 0,
+          "material_unfavorable_clusters": 0
+        },
+        "nll": {
+          "ci95": [
+            -0.0004721254474021402,
+            0.0009796882854680577
+          ],
+          "clusters": 24,
+          "delta": 0.000250510064748578
+        }
+      },
+      "manual_minus_fixed_target": {
+        "brier": {
+          "adjusted_ci": [
+            -0.0031202982049730777,
+            0.006284705261441355
+          ],
+          "ci95": [
+            -0.00206505947285067,
+            0.0050760167225905265
+          ],
+          "clusters": 24,
+          "delta": 0.0013905158906604455,
+          "material_favorable_clusters": 2,
+          "material_unfavorable_clusters": 2
+        },
+        "nll": {
+          "ci95": [
+            -0.011453288085551606,
+            0.02445870838320479
+          ],
+          "clusters": 24,
+          "delta": 0.006425451735985836
+        }
+      },
+      "manual_minus_strict_swap": {
+        "brier": {
+          "adjusted_ci": [
+            -0.0007186335017417539,
+            6.848016319253732e-05
+          ],
+          "ci95": [
+            -0.0005783587752379757,
+            6.967829241415312e-06
+          ],
+          "clusters": 17,
+          "delta": -0.0002578548831211145,
+          "material_favorable_clusters": 0,
+          "material_unfavorable_clusters": 0
+        },
+        "nll": {
+          "ci95": [
+            -0.0029147423008030154,
+            0.0001590945623678473
+          ],
+          "clusters": 17,
+          "delta": -0.0013135798774683827
+        }
+      }
+    },
+    "validation_protein": {
+      "learned_after_minus_static": {
+        "brier": {
+          "adjusted_ci": [
+            -0.00012270308908117857,
+            0.0004192838242041917
+          ],
+          "ci95": [
+            -4.727736872052495e-05,
+            0.0003476112296869034
+          ],
+          "clusters": 51,
+          "delta": 0.00015394005156050064,
+          "material_favorable_clusters": 0,
+          "material_unfavorable_clusters": 0
+        },
+        "nll": {
+          "ci95": [
+            -0.00035671183846300335,
+            0.0016879078368792588
+          ],
+          "clusters": 51,
+          "delta": 0.0006774831906684401
+        }
+      },
+      "learned_minus_finite": {
+        "brier": {
+          "adjusted_ci": [
+            -0.0004883803891640973,
+            0.000903954225617596
+          ],
+          "ci95": [
+            -0.0003496976260727121,
+            0.0007031219057898827
+          ],
+          "clusters": 51,
+          "delta": 0.0001671560373145525,
+          "material_favorable_clusters": 0,
+          "material_unfavorable_clusters": 0
+        },
+        "nll": {
+          "ci95": [
+            -0.0008061068690819992,
+            0.004394863389716823
+          ],
+          "clusters": 51,
+          "delta": 0.0017340377896132536
+        }
+      },
+      "learned_minus_fixed_target": {
+        "brier": {
+          "adjusted_ci": [
+            -0.005687650823477927,
+            0.00081624576694229
+          ],
+          "ci95": [
+            -0.004734679855345583,
+            -6.45597467220512e-06
+          ],
+          "clusters": 51,
+          "delta": -0.002234412252776141,
+          "material_favorable_clusters": 6,
+          "material_unfavorable_clusters": 3
+        },
+        "nll": {
+          "ci95": [
+            -0.01831222003883131,
+            0.006130803227792153
+          ],
+          "clusters": 51,
+          "delta": -0.0054329366795019245
+        }
+      },
+      "manual_after_minus_static": {
+        "brier": {
+          "adjusted_ci": [
+            -9.834863493085026e-05,
+            0.0005003410936291842
+          ],
+          "ci95": [
+            -2.485739731158136e-05,
+            0.0004203843988480036
+          ],
+          "clusters": 51,
+          "delta": 0.00018123415445891737,
+          "material_favorable_clusters": 0,
+          "material_unfavorable_clusters": 0
+        },
+        "nll": {
+          "ci95": [
+            -0.0005719943229166987,
+            0.0013665105288911713
+          ],
+          "clusters": 51,
+          "delta": 0.0003872276670260259
+        }
+      },
+      "manual_minus_fixed_target": {
+        "brier": {
+          "adjusted_ci": [
+            -0.005878421382540852,
+            0.0008133621296415725
+          ],
+          "ci95": [
+            -0.004873754123413365,
+            5.015153508364519e-07
+          ],
+          "clusters": 51,
+          "delta": -0.002307460326451984,
+          "material_favorable_clusters": 7,
+          "material_unfavorable_clusters": 3
+        },
+        "nll": {
+          "ci95": [
+            -0.019309785314770858,
+            0.0058060999169521265
+          ],
+          "clusters": 51,
+          "delta": -0.006089843255642885
+        }
+      },
+      "manual_minus_strict_swap": {
+        "brier": {
+          "adjusted_ci": [
+            -0.0002126320527854398,
+            0.0004164635095760078
+          ],
+          "ci95": [
+            -0.0001319478386148018,
+            0.00032115073108780604
+          ],
+          "clusters": 39,
+          "delta": 9.637788738848603e-05,
+          "material_favorable_clusters": 0,
+          "material_unfavorable_clusters": 0
+        },
+        "nll": {
+          "ci95": [
+            -0.0009814593995779038,
+            0.0010037641346240169
+          ],
+          "clusters": 39,
+          "delta": 8.384651043840987e-05
+        }
+      }
+    },
+    "validation_replica": {
+      "learned_after_minus_static": {
+        "brier": {
+          "adjusted_ci": [
+            -0.0005594846768327108,
+            0.0006212580493778866
+          ],
+          "ci95": [
+            -0.0004226432447301732,
+            0.0004516852824935008
+          ],
+          "clusters": 30,
+          "delta": 2.0092209750237453e-05,
+          "material_favorable_clusters": 0,
+          "material_unfavorable_clusters": 0
+        },
+        "nll": {
+          "ci95": [
+            -0.000977074898449762,
+            0.0024818641775770684
+          ],
+          "clusters": 30,
+          "delta": 0.0006958397463105514
+        }
+      },
+      "learned_minus_finite": {
+        "brier": {
+          "adjusted_ci": [
+            -0.0007209646164221188,
+            0.0011748095221345023
+          ],
+          "ci95": [
+            -0.0004791398031164097,
+            0.0009430973418137681
+          ],
+          "clusters": 30,
+          "delta": 0.0002365917259207422,
+          "material_favorable_clusters": 0,
+          "material_unfavorable_clusters": 0
+        },
+        "nll": {
+          "ci95": [
+            -0.001789797687089536,
+            0.004584250594244136
+          ],
+          "clusters": 30,
+          "delta": 0.0013803683649852452
+        }
+      },
+      "learned_minus_fixed_target": {
+        "brier": {
+          "adjusted_ci": [
+            -0.004865421790676656,
+            0.0030999692437981285
+          ],
+          "ci95": [
+            -0.0036946877993952547,
+            0.0022258267905465134
+          ],
+          "clusters": 30,
+          "delta": -0.0006128971731083238,
+          "material_favorable_clusters": 3,
+          "material_unfavorable_clusters": 1
+        },
+        "nll": {
+          "ci95": [
+            -0.011717963740389182,
+            0.015969137916337008
+          ],
+          "clusters": 30,
+          "delta": 0.002087218357766063
+        }
+      },
+      "manual_after_minus_static": {
+        "brier": {
+          "adjusted_ci": [
+            -0.00013225311628732925,
+            0.0005392211985987256
+          ],
+          "ci95": [
+            -6.684989689983723e-05,
+            0.0004358692167090198
+          ],
+          "clusters": 30,
+          "delta": 0.0001595113914520364,
+          "material_favorable_clusters": 0,
+          "material_unfavorable_clusters": 0
+        },
+        "nll": {
+          "ci95": [
+            -0.0003922641816167345,
+            0.002112632534777267
+          ],
+          "clusters": 30,
+          "delta": 0.0007535280402528361
+        }
+      },
+      "manual_minus_fixed_target": {
+        "brier": {
+          "adjusted_ci": [
+            -0.004831335391882939,
+            0.003328681979818256
+          ],
+          "ci95": [
+            -0.003714475496104448,
+            0.0023269009996110456
+          ],
+          "clusters": 30,
+          "delta": -0.0006066244424915132,
+          "material_favorable_clusters": 3,
+          "material_unfavorable_clusters": 1
+        },
+        "nll": {
+          "ci95": [
+            -0.011863593381274058,
+            0.016077855130005533
+          ],
+          "clusters": 30,
+          "delta": 0.0021605803827934172
+        }
+      },
+      "manual_minus_strict_swap": {
+        "brier": {
+          "adjusted_ci": [
+            -0.0016986987190193844,
+            0.0008371828191089096
+          ],
+          "ci95": [
+            -0.0012107412363219483,
+            0.0006275450277547096
+          ],
+          "clusters": 18,
+          "delta": -0.00018386394007386178,
+          "material_favorable_clusters": 0,
+          "material_unfavorable_clusters": 0
+        },
+        "nll": {
+          "ci95": [
+            -0.00452693140245776,
+            0.002581213687303417
+          ],
+          "clusters": 18,
+          "delta": -0.0006585986376989537
+        }
+      }
+    },
+    "validation_replica_3": {
+      "learned_after_minus_static": {
+        "brier": {
+          "adjusted_ci": [
+            -0.0002776254594864047,
+            0.0005756999664801595
+          ],
+          "ci95": [
+            -0.00015942102532216573,
+            0.00047213794985021007
+          ],
+          "clusters": 30,
+          "delta": 0.00017397348067871247,
+          "material_favorable_clusters": 0,
+          "material_unfavorable_clusters": 0
+        },
+        "nll": {
+          "ci95": [
+            -0.0012396365488894598,
+            0.001708708508563534
+          ],
+          "clusters": 30,
+          "delta": 0.0003104849505809223
+        }
+      },
+      "learned_minus_finite": {
+        "brier": {
+          "adjusted_ci": [
+            -0.00015516804225849452,
+            0.0011433295737315354
+          ],
+          "ci95": [
+            2.8128400910331594e-05,
+            0.000997879406751677
+          ],
+          "clusters": 30,
+          "delta": 0.0005334659784097691,
+          "material_favorable_clusters": 0,
+          "material_unfavorable_clusters": 0
+        },
+        "nll": {
+          "ci95": [
+            -0.00022361461411171782,
+            0.004895484434864804
+          ],
+          "clusters": 30,
+          "delta": 0.002420787227556329
+        }
+      },
+      "learned_minus_fixed_target": {
+        "brier": {
+          "adjusted_ci": [
+            -0.002505762029846597,
+            0.005734870225286094
+          ],
+          "ci95": [
+            -0.0015789365063178405,
+            0.004649742891653177
+          ],
+          "clusters": 30,
+          "delta": 0.0014659299373866754,
+          "material_favorable_clusters": 3,
+          "material_unfavorable_clusters": 5
+        },
+        "nll": {
+          "ci95": [
+            -0.010371888015643371,
+            0.0246129772296132
+          ],
+          "clusters": 30,
+          "delta": 0.006353362113578598
+        }
+      },
+      "manual_after_minus_static": {
+        "brier": {
+          "adjusted_ci": [
+            -0.0004145190802253496,
+            0.00017349417879407926
+          ],
+          "ci95": [
+            -0.0003199420957210624,
+            0.00011204089033870305
+          ],
+          "clusters": 30,
+          "delta": -9.081350360201095e-05,
+          "material_favorable_clusters": 0,
+          "material_unfavorable_clusters": 0
+        },
+        "nll": {
+          "ci95": [
+            -0.0008250185023897473,
+            0.0007615530948447828
+          ],
+          "clusters": 30,
+          "delta": -2.5744502417773288e-05
+        }
+      },
+      "manual_minus_fixed_target": {
+        "brier": {
+          "adjusted_ci": [
+            -0.0025846712067898237,
+            0.005243239507116834
+          ],
+          "ci95": [
+            -0.0017201400738395024,
+            0.004184706579405453
+          ],
+          "clusters": 30,
+          "delta": 0.0011835648814335464,
+          "material_favorable_clusters": 2,
+          "material_unfavorable_clusters": 5
+        },
+        "nll": {
+          "ci95": [
+            -0.010047164840221973,
+            0.023772757546991822
+          ],
+          "clusters": 30,
+          "delta": 0.006016047032047123
+        }
+      },
+      "manual_minus_strict_swap": {
+        "brier": {
+          "adjusted_ci": [
+            -0.0009487512416104785,
+            0.00039578957896736744
+          ],
+          "ci95": [
+            -0.0007313738366671569,
+            0.00028497761015624807
+          ],
+          "clusters": 18,
+          "delta": -0.00016926516732187824,
+          "material_favorable_clusters": 0,
+          "material_unfavorable_clusters": 0
+        },
+        "nll": {
+          "ci95": [
+            -0.0025583454230488265,
+            0.0015552923968683375
+          ],
+          "clusters": 18,
+          "delta": -0.0003517661839262931
+        }
+      }
+    }
+  }
+}
