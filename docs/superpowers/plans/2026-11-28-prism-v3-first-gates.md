@@ -60,3 +60,5 @@
 - [ ] Select a registered collective or compound task with a cross-replica conditional benefit over intact target history. Use matched static and same-operator region controls to localize the useful information before supervised Proposer training.
 - [ ] Train conditional and compound layouts with separate future-risk and closure targets. Demonstrate a reproducible gain over same-budget extended target history, pooled fusion, swapped support and training-only finite search in independent rollout.
 - [ ] Preserve confirmation cohorts for the eventual independent cross-mechanism and cross-source claims. The first gates do not establish strong generalization or an end-to-end GO.
+
+- [x] Cross five 32-byte T03 layouts with matched VAR, circular core, and shared engines plus a separate representation probe. The old shared kernel rewards the learned layout while both new kernels prefer H4, and the manual distance contrast weakens on strict matched support. Phase 01 remains open. [Matched layout matrix](../../../reports/ATLAS_V3_T03_LAYOUT_MATRIX_V1.md)
