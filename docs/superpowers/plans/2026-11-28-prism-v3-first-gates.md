@@ -84,3 +84,5 @@
 - [x] Transfer the compact contact layout family to the existing three-temperature native T15 task and audit the original CRPS and labels. Establish a stronger 20-byte target-history control, with excess contact retention and absent performance transfer for the tested spatial kernels. [Native T15 layouts](../../../reports/MDCATH_V3_T15_NATIVE_CONTACTS_V1.md)
 
 - [x] Run independent T15 endpoint quantile critics on the exact compact states and intact three-frame target modes. Match static contact-graph descriptors, rebind and score the original endpoint, and retain the unresolved conditional gain for the tested subgroups. [T15 representation critic](../../../reports/MDCATH_V3_T15_REPRESENTATION_V1.md)
+
+- [x] Match T15 physical rollout and direct-endpoint inputs across static graph and known native simulation clock. Retain exact zero feedback, four physical leads, and the strongly improved positive time-context control. [Matched T15 dynamics](../../../reports/MDCATH_V3_T15_CONTEXT_DYNAMICS_V1.md)
