@@ -1,0 +1,66 @@
+{
+  "binding": "The same native target coordinates and common static quantities are available to all arms. The auxiliary averages nonnative C-alpha distances over a named group of 6\u201312 pairs between different regular SSEs, picked by reference distance. The control reassigns those pairs to disjoint atom support with matched static distances and sequence separation. Both arms preserve the target histories and fall back exactly to the history-only probe where a valid paired binding is absent.",
+  "bootstrap_draws": 6000,
+  "bootstrap_seed": 161843,
+  "commit": "769ebb052b9cd062e416f6975a761dc97aa2362f",
+  "draws": 64,
+  "dwell": 5,
+  "event_thresholds": [
+    0.65,
+    1.1,
+    0.35
+  ],
+  "float64_state_bytes": 72,
+  "horizon": 100,
+  "independence": "Generate all forecasts using three physically projected frames, their declared time and static references only. Prognosis is evaluated on the original 100 ns eligible windows with identifiable onset CDF Brier and physical CRPS. Censoring masks leads whose onset status was unobserved, with a known first onset determining all later leads. Keep unseen and independent R4 separate. Seal predictions before scoring. Do not open historical test or confirmation.",
+  "independent_labels": {
+    "results/benchmark/mdcath_v3_t16_unfolding_expansion_v1/development.json.gz": "469c9c9845c1f5865dbd7cec4586e79d6bf16186",
+    "results/benchmark/mdcath_v3_t16_unfolding_expansion_v1/labels.json.gz": "94a2c38ca8d1cd7b6bed231ff9ee01c0544a54c5"
+  },
+  "lead_count": 96,
+  "minimum_brier_gain": 0.01,
+  "native_thresholds": [
+    0.8,
+    1.05,
+    0.25
+  ],
+  "noise_scales": [
+    0.65,
+    0.85,
+    1.0,
+    1.2
+  ],
+  "origins": [
+    2,
+    52,
+    102,
+    152,
+    202
+  ],
+  "permutations": 8,
+  "physical_leads": [
+    1,
+    20,
+    50,
+    100
+  ],
+  "seeds": [
+    161131,
+    161671,
+    162317
+  ],
+  "sources": {
+    "prism/v3/t16_dual_critics.py": "b88d861c58111f5b4be01de66d4b95c13ae625d317710a5d3b1284a90cca4e67",
+    "prism/v3/t16_unfolding.py": "d2d68c5ad3c71c9f4dae9f099bffa2630fd09ce5f45bab39952d7854c701c609",
+    "results/benchmark/mdcath_v3_t16_unfolding_expansion_v1/audit.json": "8da43c444e28e0003503fbbcf566f462a90146bfe8ca28b9be1c0bb6b20465a6",
+    "results/benchmark/mdcath_v3_t16_unfolding_expansion_v1/config.json": "4267d3b16003c0db2078a8f85f34d9a0d49e60d3e24475d4035f4d85ce2c2f3e",
+    "results/benchmark/mdcath_v3_t16_unfolding_expansion_v1/summary.json": "b2646d33839a4d5c18fb1665b1c167d3cf53a41e4b1f6903562bf3e7e1f88df8",
+    "results/benchmark/mdcath_v3_t16_unfolding_expansion_v1/train.json.gz": "c0099e53780e864cd9f9fcf2edfd19eb144be67cd1eac50653aa6af5fa67c352",
+    "scripts/v3_mdcath_t16_dual_critics.py": "582660d256502fb342dce84ad662a24a5175bed16af62139ba836c6e036740aa",
+    "scripts/v3_mdcath_t16_expansion.py": "941b3a04ccc5468ec1ced3c8f4c84299ff39f66c40cae69a28513714ea6fa5ad"
+  },
+  "stride_ns": 1,
+  "temperature": 450,
+  "training": "Only fit groups train trajectories and direct right-censored hazards. The calibration cohort chooses one shared direct model family on the target-only arm. Each physical kernel uses calibration endpoint CRPS and no event loss for its innovation scale. The diagonal arm uses the same nonlinear conditional mean, one-step marginal innovation variances and calibration scale as the full-covariance arm. Full-path re-pairing of the state arm keeps all three empirical marginal paths exactly.",
+  "widths": 3
+}
