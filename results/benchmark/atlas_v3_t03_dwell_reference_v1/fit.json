@@ -1,0 +1,81 @@
+{
+  "config": "00e26e0bbadfa9d5e98f97196a283cbda9a417e65124f0000d336bae316a275a",
+  "models": [
+    {
+      "layout": "direct_chi1",
+      "onset_rows": 3226,
+      "path": "results/benchmark/atlas_v3_t03_dwell_reference_v1/direct_chi1_static.joblib",
+      "pooled_lead_rows": 126578,
+      "seconds": 3.3733347170054913,
+      "sha": "ce0e5dd21504da44305d2c9b5afa6c9102b957ca0991c6a4834b649c07c51f09",
+      "width": "static"
+    },
+    {
+      "layout": "direct_chi1",
+      "onset_rows": 3226,
+      "path": "results/benchmark/atlas_v3_t03_dwell_reference_v1/direct_chi1_H3.joblib",
+      "pooled_lead_rows": 126578,
+      "seconds": 3.6229358138516545,
+      "sha": "8db80590cc69ea67a794794b1a1f020e2caf3245029ed5f4b5c12ef2cbdb6d30",
+      "width": "H3"
+    },
+    {
+      "layout": "direct_chi1",
+      "onset_rows": 3226,
+      "path": "results/benchmark/atlas_v3_t03_dwell_reference_v1/direct_chi1_H21.joblib",
+      "pooled_lead_rows": 126578,
+      "seconds": 6.397843474522233,
+      "sha": "9169b8ac5c62b6f59f6275010ced45041d1f3e3eea5f84fcba3474bb30a3bbfd",
+      "width": "H21"
+    },
+    {
+      "layout": "direct_chi1",
+      "onset_rows": 3226,
+      "path": "results/benchmark/atlas_v3_t03_dwell_reference_v1/direct_chi1_state.joblib",
+      "pooled_lead_rows": 126578,
+      "seconds": 3.892118220217526,
+      "sha": "c80e29a638e4598622fc68367eb9cebbca8e7f0f71de5179a32c2b120005c197",
+      "width": "state"
+    },
+    {
+      "layout": "component_swapped",
+      "onset_rows": 3226,
+      "path": "results/benchmark/atlas_v3_t03_dwell_reference_v1/component_swapped_static.joblib",
+      "pooled_lead_rows": 126578,
+      "seconds": 3.4427411407232285,
+      "sha": "6b1f7a3372a56ed7dd8e62112f414a0b9f9340879331b0dfbddf59bfeb005216",
+      "width": "static"
+    },
+    {
+      "layout": "component_swapped",
+      "onset_rows": 3226,
+      "path": "results/benchmark/atlas_v3_t03_dwell_reference_v1/component_swapped_H3.joblib",
+      "pooled_lead_rows": 126578,
+      "seconds": 3.87053591478616,
+      "sha": "8e47363eb5e26e7ca0faf67936ac99c24a0340b842d1512777495e00c9456d80",
+      "width": "H3"
+    },
+    {
+      "layout": "component_swapped",
+      "onset_rows": 3226,
+      "path": "results/benchmark/atlas_v3_t03_dwell_reference_v1/component_swapped_H21.joblib",
+      "pooled_lead_rows": 126578,
+      "seconds": 5.741914253681898,
+      "sha": "3fb140a4de12a66788d65532137cab3715bccfd253df73e4c5a4511faff0394e",
+      "width": "H21"
+    },
+    {
+      "layout": "component_swapped",
+      "onset_rows": 3226,
+      "path": "results/benchmark/atlas_v3_t03_dwell_reference_v1/component_swapped_state.joblib",
+      "pooled_lead_rows": 126578,
+      "seconds": 4.190174073912203,
+      "sha": "dac2e088bbc1cddd96dc149efc8c08da3958db35ade98d1211a7e1a7508cc473",
+      "width": "state"
+    }
+  ],
+  "train": "b2a53adac40abb6ef3dde3c1df4909effc402029b8496d2606e382d8a18734ba",
+  "wall_s": 6.518647788092494,
+  "worker_s": 34.531597608700395,
+  "workers": 8
+}
