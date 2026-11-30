@@ -1,0 +1,31 @@
+{
+ "name": "H4c predictive admission: does helix/strand nativeness history improve future-Q forecasts beyond Q history?",
+ "status": "Frozen before any coordinate frame is read for this study. The roster reuses results/v4/h4_reorganization/roster_v1.json (train 400 / validation 300). The mdCATH test split is excluded: it was read once for the H4c confirmation and is not reused for any fitting or selection.",
+ "rationale": "H4c found that at matched Q, helix and strand native retention diverge with temperature in mixed alpha/beta domains. If this is a dynamically relevant degree of freedom, (q_H, q_E) history should carry information about the future of Q beyond Q's own history; if not, it is descriptive of the ensemble only.",
+ "observables": "per frame: Q (repository convention, |i-j|>=4, <0.8 nm); q_H, q_E = mean per-residue native fraction over reference-DSSP helix / strand residues with >=3 native edges; control q_A, q_B = same over a random partition of kept residues with |A|=|H|, |B|=|E| (rng seeded by sha256(system)) drawn from all kept residues",
+ "temperatures_K": [
+  413,
+  450
+ ],
+ "replicas": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "windows": "origins t = 9, 19, 29, ... (every 10 frames) with history frames t-9..t; horizons h = 10 and 50 frames (1 ns stride); windows whose t+h exceeds the trajectory are dropped",
+ "arms": {
+  "A0_target_history": "Q lags 0..9, mean of Q lags, temperature",
+  "A1_helix_strand": "A0 + q_H, q_E at lags 0, 4, 9 (missing class -> NaN, native HGB handling)",
+  "A2_random_partition": "A0 + q_A, q_B at lags 0, 4, 9 (same count, region-blind control)"
+ },
+ "model": "sklearn HistGradientBoostingRegressor, loss=quantile, quantiles 0.1..0.9 step 0.1, max_iter=300, learning_rate=0.05, random_state=0; target = Q(t+h) - Q(t)",
+ "score": "quantile score = 2 * mean pinball loss over the 9 quantiles (CRPS approximation); averaged per cluster, clusters equally weighted; primary = mean over the two horizons",
+ "protocols": {
+  "discovery": "train split, 5-fold GroupKFold by cluster (out-of-fold predictions)",
+  "replication": "fit on all train clusters, score validation clusters"
+ },
+ "gate": "ADMIT if in BOTH protocols: (A0-A1)/A0 >= 0.05 with paired cluster-bootstrap 95% CI of (A0-A1) excluding 0, AND (A2-A1) CI excluding 0 with A1 better. Otherwise REJECT (or NOT_SELECTIVE if A1 passes vs A0 but not vs A2). Reported descriptively: per-horizon, per temperature, mixed-domain subset.",
+ "bootstrap": "10000 draws over clusters, seed 20261130"
+}
