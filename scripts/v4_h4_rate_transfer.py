@@ -90,16 +90,13 @@ def windows(doms, T, horizons, with_T=False):
     return np.asarray(X), np.asarray(y), np.asarray(cl), np.asarray(hh)
 
 
-def _fit_q(args):
-    X, y, a = args
-    from sklearn.ensemble import HistGradientBoostingRegressor
-    return HistGradientBoostingRegressor(loss="quantile", quantile=float(a), max_iter=300,
-                                         learning_rate=.05, random_state=0).fit(X, y)
-
-
 def fit(X, y):
-    with ProcessPoolExecutor(9) as ex:
-        return list(ex.map(_fit_q, [(X, y, a) for a in QS]))
+    """Serial over quantiles in the main process; HGB itself is OpenMP-parallel.
+    (A fork pool crashed: libgomp is already initialized in the parent by predict.)"""
+    from sklearn.ensemble import HistGradientBoostingRegressor
+    X, y = np.ascontiguousarray(X, np.float32), np.asarray(y, np.float32)
+    return [HistGradientBoostingRegressor(loss="quantile", quantile=float(a), max_iter=300,
+                                          learning_rate=.05, random_state=0).fit(X, y) for a in QS]
 
 
 def predict(models, X):
