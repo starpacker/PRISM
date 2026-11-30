@@ -1,6 +1,6 @@
 {
   "name": "H4 thermal reorganization of the partially unfolded ensemble at matched global nativeness",
-  "status": "Frozen before any mdCATH coordinate frame is read for this study. Only split membership, cluster ids and file names were used to build the roster.",
+  "status": "Frozen before any mdCATH coordinate frame is read for this study (see amendments). Only split membership, cluster ids and file names were used to build the roster.",
   "masterplan_hypothesis": "H4 (PRISM_Research_Masterplan_v4.0 0.1, T04): does a change of temperature only change the time scale, or does it change which regions keep native structure along the way?",
   "null_rate_scaling": "If temperature only rescales time, then at the same global native-contact fraction Q the per-residue native-contact fractions q_i are exchangeable between temperatures. Replicas at temperature A and at temperature B are then draws from one distribution of signatures.",
   "cohort": {
@@ -10,8 +10,20 @@
     "replication": "same rule on split=validation; first 300",
     "sealed": "split=test is not read",
     "overlap_disclosure": "Discovery and replication clusters may coincide with clusters used by earlier PRISM forecasting studies (T07, T11, T15, T16). This study does not tune anything on those studies' outcomes; it is a new descriptive question.",
-    "temperatures_K": [320, 348, 379, 413, 450],
-    "replicas": [0, 1, 2, 3, 4]
+    "temperatures_K": [
+      320,
+      348,
+      379,
+      413,
+      450
+    ],
+    "replicas": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
   },
   "observables": {
     "reference": "embedded mdCATH pdbProteinAtoms, C-alpha atoms by name",
@@ -25,12 +37,34 @@
     "ss_classes": "reference DSSP (mdtraj simplified, on the embedded reference C-alpha/backbone) H vs E; residual means per class"
   },
   "bins": {
-    "Q_edges": [0.35, 0.45, 0.55, 0.65, 0.75],
+    "Q_edges": [
+      0.35,
+      0.45,
+      0.55,
+      0.65,
+      0.75
+    ],
     "min_frames_per_replica": 10,
     "min_replicas_per_temperature": 3,
     "primary_cell_rule": "Among bins eligible for both temperatures of the pair, choose the bin maximizing the minimum per-replica frame count over all eligible replicas; ties go to the higher-Q bin. Uses Q coverage only, never residuals."
   },
-  "pairs": {"primary": [413, 450], "secondary": [[379, 413], [379, 450]], "multiplicity": "Holm across the three pairs on the global test"},
+  "pairs": {
+    "primary": [
+      413,
+      450
+    ],
+    "secondary": [
+      [
+        379,
+        413
+      ],
+      [
+        379,
+        450
+      ]
+    ],
+    "multiplicity": "Holm across the three pairs on the global test"
+  },
   "statistics": {
     "signature_distance": "mean over residues of squared difference of residual vectors",
     "D_between_minus_within": "D = mean over cross-temperature replica pairs of d - 0.5*(mean within-A pairs + mean within-B pairs). Under the null with independent replicas, E[D]=0 even if noise variance differs between temperatures.",
@@ -49,5 +83,12 @@
     "Adjacent-bin consistency: D at every eligible bin, not only the primary cell",
     "Coverage denominators: domains read, failed, eligible per pair and per split"
   ],
-  "not_claimed": "This is a statement about the composition of the partially unfolded ensemble at matched Q in unbiased mdCATH simulations (CHARMM22*, TIP3P per mdCATH). It is not a transition-path or committor analysis, not a free-energy claim, and not biological causality (evidence tier E3 at most)."
+  "not_claimed": "This is a statement about the composition of the partially unfolded ensemble at matched Q in unbiased mdCATH simulations (CHARMM22*, TIP3P per mdCATH). It is not a transition-path or committor analysis, not a free-energy claim, and not biological causality (evidence tier E3 at most).",
+  "amendments": [
+    {
+      "id": 1,
+      "when": "after collection, before any statistic was read; triggered by a NaN in one domain",
+      "change": "Domains whose residual signature is empty (no residue with >= 3 native edges) are counted as failures. Affects 4aqrD00 (train) only."
+    }
+  ]
 }

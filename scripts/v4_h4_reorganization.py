@@ -176,8 +176,13 @@ def analyze_pair(dom, pair, mode, s, bin_override=None):
                 diff_map=diff_map, **out)
 
 
+def usable(d):
+    """Amendment 1: an empty residual signature (no residue with >= 3 native edges) is a failure."""
+    return "failure" not in d and d.get("n_residues_kept", 0) > 0
+
+
 def summarize(doms, pair, mode, s):
-    res = [(d["system"], analyze_pair(d, pair, mode, s)) for d in doms if "failure" not in d]
+    res = [(d["system"], analyze_pair(d, pair, mode, s)) for d in doms if usable(d)]
     res = [(k, r) for k, r in res if r is not None]
     if len(res) < 5:
         return dict(n_eligible=len(res), status="INSUFFICIENT")
@@ -207,7 +212,7 @@ def summarize(doms, pair, mode, s):
 def adjacent_bins(doms, pair, mode, s):
     out = {}
     for b in range(len(s["bins"]["Q_edges"]) - 1):
-        D = [r["D"] for d in doms if "failure" not in d
+        D = [r["D"] for d in doms if usable(d)
              for r in [analyze_pair(d, pair, mode, s, bin_override=b)] if r is not None]
         out[b] = dict(n=len(D), **(dict(zip(("mean", "ci"), ro.bootstrap_mean(D))) if len(D) >= 5 else {}))
     return out
@@ -220,8 +225,8 @@ def run_analysis():
     result = {"spec_sha256": sha256(SPEC.read_bytes()).hexdigest(),
               "raw_sha256": sha256(RAW.read_bytes()).hexdigest(), "splits": {}}
     for split, doms in blob["splits"].items():
-        sr = {"n_read": len(doms), "n_failed": sum("failure" in d for d in doms),
-              "failures": [[d["system"], d["failure"]] for d in doms if "failure" in d]}
+        sr = {"n_read": len(doms), "n_failed": sum(not usable(d) for d in doms),
+              "failures": [[d["system"], d.get("failure", "empty_signature")] for d in doms if not usable(d)]}
         for mode in ("hard", "tol"):
             for pair in pairs:
                 key = f"{mode}_{pair[0]}_{pair[1]}"

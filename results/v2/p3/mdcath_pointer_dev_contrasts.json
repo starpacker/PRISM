@@ -1,0 +1,186 @@
+{
+ "source_sha256": "f5bb912c4c4558793612f0278fa645dd2c5bad6cbc4fffcdf51b9b61469d7d76",
+ "attribution_sha256": "ff307360be5959401e75e07b7aa15b9ca927e8766935e661d7024f3f1a239cbc",
+ "analysis_source_sha256": "edfa6a8d6cd3fc4253e20ec6e161a87546801862b031d1ac9704ba3570de6505",
+ "seed": 20261131,
+ "paired": {
+  "train_fixed-target_only": {
+   "mean": -0.0013140226330351223,
+   "lo": -0.007629120658862898,
+   "hi": 0.005465204716758404,
+   "prob_improves": 0.6597
+  },
+  "greedy_map-target_only": {
+   "mean": -0.0004881411286429549,
+   "lo": -0.0014644233859288924,
+   "hi": 0.0,
+   "prob_improves": 0.6649
+  },
+  "utility_argmin-target_only": {
+   "mean": 0.0018131631160807349,
+   "lo": -3.1393688162628663e-05,
+   "hi": 0.00410463233490041,
+   "prob_improves": 0.0266
+  },
+  "zero_history-target_only": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "prob_improves": 0.0
+  },
+  "task_swap-train_fixed": {
+   "mean": 0.0029040821948601997,
+   "lo": -0.0014583392013135105,
+   "hi": 0.007611870128564617,
+   "prob_improves": 0.1115
+  },
+  "beam_map-zero_history": {
+   "mean": -0.0005717301251069173,
+   "lo": -0.0015480123823928549,
+   "hi": 0.0,
+   "prob_improves": 0.9112
+  }
+ },
+ "choice_counts": {
+  "target_only": {
+   "none": 108
+  },
+  "train_fixed": {
+   "1": 54,
+   "0+2": 54
+  },
+  "per_window_oracle": {
+   "none": 23,
+   "0": 7,
+   "1": 15,
+   "2": 3,
+   "3": 8,
+   "0+1": 7,
+   "0+2": 8,
+   "0+3": 14,
+   "1+2": 8,
+   "1+3": 9,
+   "2+3": 6
+  },
+  "greedy_map": {
+   "none": 99,
+   "1": 8,
+   "1+2": 1
+  },
+  "beam_map": {
+   "none": 98,
+   "1": 8,
+   "0+1": 1,
+   "1+2": 1
+  },
+  "utility_argmin": {
+   "none": 21,
+   "1": 1,
+   "2": 6,
+   "0+1": 13,
+   "0+2": 4,
+   "0+3": 1,
+   "1+2": 16,
+   "2+3": 46
+  },
+  "task_swap": {
+   "none": 79,
+   "0": 26,
+   "1": 1,
+   "0+3": 2
+  },
+  "zero_history": {
+   "none": 108
+  }
+ },
+ "per_protein": {
+  "0": {
+   "3pmsA01": {
+    "argmin": "1",
+    "target_minus_best": 0.02764401589826966,
+    "best": 0.05337075370245828,
+    "target": 0.08101476960072794
+   },
+   "2lmeA00": {
+    "argmin": "1+2",
+    "target_minus_best": 0.023129713241127753,
+    "best": 0.18160008774703584,
+    "target": 0.2047298009881636
+   },
+   "2j22A00": {
+    "argmin": "2+3",
+    "target_minus_best": 0.0008168062291198236,
+    "best": 0.07744622025457656,
+    "target": 0.07826302648369639
+   },
+   "2wu5D00": {
+    "argmin": "none",
+    "target_minus_best": 0.0,
+    "best": 0.08801301620718976,
+    "target": 0.08801301620718976
+   },
+   "4dckA01": {
+    "argmin": "1",
+    "target_minus_best": 0.005923213492591145,
+    "best": 0.07907689090230063,
+    "target": 0.08500010439489178
+   },
+   "1sknP00": {
+    "argmin": "3",
+    "target_minus_best": 0.00536089459191863,
+    "best": 0.1536073193059234,
+    "target": 0.15896821389784202
+   }
+  },
+  "1": {
+   "3pmsA01": {
+    "argmin": "0+3",
+    "target_minus_best": 0.0016231714660933372,
+    "best": 0.02731527962025236,
+    "target": 0.0289384510863457
+   },
+   "2lmeA00": {
+    "argmin": "0+2",
+    "target_minus_best": 0.0035433654702060544,
+    "best": 0.03825509774732855,
+    "target": 0.0417984632175346
+   },
+   "2j22A00": {
+    "argmin": "none",
+    "target_minus_best": 0.0,
+    "best": 0.030315077306057956,
+    "target": 0.030315077306057956
+   },
+   "2wu5D00": {
+    "argmin": "3",
+    "target_minus_best": 0.004948348521176087,
+    "best": 0.053432222334245265,
+    "target": 0.05838057085542135
+   },
+   "4dckA01": {
+    "argmin": "0+2",
+    "target_minus_best": 0.002110576350802147,
+    "best": 0.032224916734602885,
+    "target": 0.03433549308540503
+   },
+   "1sknP00": {
+    "argmin": "1+2",
+    "target_minus_best": 0.005206501501197253,
+    "best": 0.0844287984977727,
+    "target": 0.08963529999896995
+   }
+  }
+ },
+ "eval_best_pair_vs_target": {
+  "0": {
+   "best_pair_minus_target": -0.0037673184309260227,
+   "n_proteins_pair_helps": 2,
+   "n_proteins": 6
+  },
+  "1": {
+   "best_pair_minus_target": -0.0020827383473963,
+   "n_proteins_pair_helps": 4,
+   "n_proteins": 6
+  }
+ }
+}

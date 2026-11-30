@@ -1,0 +1,167 @@
+{
+ "source_sha256": "ffcfe3713c0ea26ee40e896fd7b2d721023bf3307bd2f6766a3b4826607d7303",
+ "analysis_source_sha256": "42ad29b030e43894dc683019e642bb3cb6b70a0c7a74758e8360a1af679e3717",
+ "seed": 20261203,
+ "library_labels": [
+  "none",
+  "0",
+  "1",
+  "2",
+  "3",
+  "0+1",
+  "0+2",
+  "0+3",
+  "1+2",
+  "1+3",
+  "2+3"
+ ],
+ "design": {
+  "within_protein": "select on even-numbered windows, score on odd, and the reverse; symmetrised",
+  "cross_protein": "select on all training proteins, apply unchanged to each validation protein",
+  "why": "per-protein adaptation is the deployment unit; task-level selection is the fallback"
+ },
+ "per_task": {
+  "0": {
+   "train": {
+    "proteins": 60,
+    "selection_blocks": 120,
+    "gain_vs_target": {
+     "mean": 0.0003609703560622319,
+     "lo": -0.00020813623169757244,
+     "hi": 0.0009140091727490217,
+     "prob_improves": 0.1003
+    },
+    "pair_only_gain": {
+     "mean": 0.0004576514093582456,
+     "lo": -0.00011798369823886958,
+     "hi": 0.0010149265525900375,
+     "prob_improves": 0.0577
+    },
+    "fraction_blocks_improving": 0.25833333333333336,
+    "picks": {
+     "none": 46,
+     "0": 9,
+     "1": 15,
+     "2": 12,
+     "3": 9,
+     "0+1": 7,
+     "0+2": 5,
+     "0+3": 5,
+     "1+2": 5,
+     "1+3": 3,
+     "2+3": 4
+    }
+   },
+   "validation": {
+    "proteins": 20,
+    "selection_blocks": 40,
+    "gain_vs_target": {
+     "mean": 0.00180390426171527,
+     "lo": 0.0009495735051902234,
+     "hi": 0.0027092381421808943,
+     "prob_improves": 0.0
+    },
+    "pair_only_gain": {
+     "mean": 0.0008040557942156993,
+     "lo": 0.00011789397208745001,
+     "hi": 0.0014910173479280543,
+     "prob_improves": 0.0116
+    },
+    "fraction_blocks_improving": 0.05,
+    "picks": {
+     "none": 13,
+     "0": 1,
+     "1": 6,
+     "2": 8,
+     "3": 2,
+     "0+1": 2,
+     "0+2": 2,
+     "0+3": 2,
+     "1+2": 2,
+     "1+3": 1,
+     "2+3": 1
+    }
+   },
+   "cross_protein": {
+    "selected": "none",
+    "validation_gain": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "proteins_improving": 0,
+    "proteins": 20
+   }
+  },
+  "1": {
+   "train": {
+    "proteins": 60,
+    "selection_blocks": 120,
+    "gain_vs_target": {
+     "mean": 0.00032230250770112686,
+     "lo": -0.00026330540367435943,
+     "hi": 0.0009207484767400841,
+     "prob_improves": 0.1433
+    },
+    "pair_only_gain": {
+     "mean": 0.00036484669059490683,
+     "lo": -0.00021444213857608566,
+     "hi": 0.0009566937131385634,
+     "prob_improves": 0.1107
+    },
+    "fraction_blocks_improving": 0.30833333333333335,
+    "picks": {
+     "none": 35,
+     "0": 8,
+     "1": 14,
+     "2": 7,
+     "3": 21,
+     "0+1": 4,
+     "0+2": 8,
+     "0+3": 8,
+     "1+2": 5,
+     "1+3": 8,
+     "2+3": 2
+    }
+   },
+   "validation": {
+    "proteins": 20,
+    "selection_blocks": 40,
+    "gain_vs_target": {
+     "mean": -0.00036584073544195585,
+     "lo": -0.0013747386405098916,
+     "hi": 0.0006305045802971551,
+     "prob_improves": 0.7691
+    },
+    "pair_only_gain": {
+     "mean": -0.0006693364839325166,
+     "lo": -0.0015168114949564385,
+     "hi": 0.00016331276745019306,
+     "prob_improves": 0.9418
+    },
+    "fraction_blocks_improving": 0.375,
+    "picks": {
+     "none": 7,
+     "0": 2,
+     "1": 7,
+     "2": 4,
+     "3": 5,
+     "0+1": 5,
+     "0+3": 6,
+     "1+2": 3,
+     "1+3": 1
+    }
+   },
+   "cross_protein": {
+    "selected": "none",
+    "validation_gain": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "proteins_improving": 0,
+    "proteins": 20
+   }
+  }
+ }
+}

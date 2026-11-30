@@ -1,0 +1,44 @@
+{
+  "source": "data/splits/global_canonical.json",
+  "sha256": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+  "git_commit": "e9ea0e5927caaabbc16cd7b6ed117e16014da485",
+  "read_with_code": {
+    "commit": "6827e1aa2a327f38e256c70dbb3648db2835c448",
+    "dirty": true,
+    "dirty_paths": [
+      "PRISM_Research_Design_v2.0.md",
+      "prism/v2/",
+      "reports/FRAMEWORK_AND_RESULTS_BRIEF.md",
+      "reports/V2_P0_AUDIT.md",
+      "reports/V2_P1_ORACLE.md",
+      "results/v2/",
+      "scripts/v2_mdcath_parallel.py",
+      "scripts/v2_p0_audit.py",
+      "scripts/v2_synthetic_oracle.py",
+      "tests/test_v2_dynamics.py",
+      "tests/test_v2_inventory.py",
+      "tests/test_v2_labels.py",
+      "tests/test_v2_operators.py",
+      "tests/test_v2_oracle.py",
+      "tests/test_v2_synthetic.py",
+      "tests/test_v2_taskspec.py"
+    ],
+    "source_hash": "25709bdeebfb6178bbd8df3ff8fda5ed1a698b5d401b040101fbab975af9a02f"
+  },
+  "seed": 20261125,
+  "n_systems": 6787,
+  "counts": {
+    "ATLAS": {
+      "train": 995,
+      "validation": 197,
+      "test": 197
+    },
+    "mdCATH": {
+      "train": 3751,
+      "validation": 828,
+      "test": 819
+    }
+  },
+  "protocol": "grouped by sequence-similarity cluster and dataset; frozen before any trajectory fitting",
+  "declaration": "test folds are excluded from model selection, thresholds, normalisation and statistical-rule fitting for every stage"
+}

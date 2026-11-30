@@ -1,0 +1,28 @@
+{
+  "H": 4,
+  "L": 8,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 31019,
+  "bootstrap_unit": "test trajectory stratified by simulation seed",
+  "contrast": "off-diagonal mean minus diagonal, averaged equally across tasks",
+  "dimension": 1,
+  "families": [
+    "ou_modes",
+    "oscillator",
+    "xor_gate"
+  ],
+  "fold_sizes": [
+    48,
+    8,
+    8
+  ],
+  "n_steps": 260,
+  "scope": "canonical basis, fixed budget; extensions add fast_position and input_a targets",
+  "seeds": [
+    20261130,
+    20261201,
+    20261202
+  ],
+  "selection": "per-task minimum validation mean path CRPS, tie by feature order",
+  "window_step": 12
+}

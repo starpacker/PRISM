@@ -1,0 +1,183 @@
+# PRISM v2 task registry (design v2.0 §6)
+# code_commit: 6827e1aa2a327f38e256c70dbb3648db2835c448
+tasks:
+  - id: T01
+    name: "residue-pair distance"
+    declared_status: ready
+    coverage_status: ready
+    datasets: [ATLAS, mdCATH]
+    horizon_ns: "0.5-50"
+    evaluator: pair_distance
+    data_support: "ATLAS: 4167/4167 replicas span >= 50 ns (before history); mdCATH: 134887/134950 replicas span >= 50 ns (before history)"
+    missing_features: ""
+    notes: "continuous future path and distance distribution"
+  - id: T02
+    name: "local backbone torsion"
+    declared_status: ready
+    coverage_status: ready
+    datasets: [ATLAS]
+    horizon_ns: "0.1-5"
+    evaluator: torsion_path
+    data_support: "ATLAS: 4167/4167 replicas span >= 5 ns (before history)"
+    missing_features: ""
+    notes: "circular phi/psi path; basin transition is a derived label"
+  - id: T03
+    name: "sidechain rotamer transition"
+    declared_status: ready
+    coverage_status: ready
+    datasets: [ATLAS]
+    horizon_ns: "0.5-10"
+    evaluator: rotamer_basin
+    data_support: "ATLAS: 4167/4167 replicas span >= 10 ns (before history)"
+    missing_features: ""
+    notes: "needs dihedral atom quadruplets; missing atoms drop the site"
+  - id: T04
+    name: "local contact formation/breaking"
+    declared_status: ready
+    coverage_status: ready
+    datasets: [ATLAS, mdCATH]
+    horizon_ns: "1-50"
+    evaluator: contact_state
+    data_support: "ATLAS: 4167/4167 replicas span >= 50 ns (before history); mdCATH: 134887/134950 replicas span >= 50 ns (before history)"
+    missing_features: ""
+    notes: "threshold + dwell define a stable state"
+  - id: T05
+    name: "hydrogen-bond formation/breaking"
+    declared_status: partial
+    coverage_status: partial
+    datasets: [ATLAS, mdCATH]
+    horizon_ns: "1-20"
+    evaluator: hbond_state
+    data_support: "ATLAS: 4167/4167 replicas span >= 20 ns (before history); mdCATH: 134929/134950 replicas span >= 20 ns (before history)"
+    missing_features: ""
+    notes: "both datasets carry H; mdCATH sampling interval is 1 ns"
+  - id: T06
+    name: "loop motion"
+    declared_status: planned
+    coverage_status: planned
+    datasets: [ATLAS, mdCATH]
+    horizon_ns: "1-50"
+    evaluator: aligned_displacement
+    data_support: "ATLAS: 4167/4167 replicas span >= 50 ns (before history); mdCATH: 134887/134950 replicas span >= 50 ns (before history)"
+    missing_features: ""
+    notes: "requires a stable core definition per system"
+  - id: T07
+    name: "local secondary-structure change"
+    declared_status: ready
+    coverage_status: ready
+    datasets: [ATLAS, mdCATH]
+    horizon_ns: "1-100"
+    evaluator: dssp_state
+    data_support: "ATLAS: 4167/4167 replicas span >= 100 ns (before history); mdCATH: 134830/134950 replicas span >= 100 ns (before history)"
+    missing_features: ""
+    notes: "mdCATH ships dssp; ATLAS computed with mdtraj"
+  - id: T08
+    name: "local flexibility"
+    declared_status: planned
+    coverage_status: planned
+    datasets: [ATLAS, mdCATH]
+    horizon_ns: "5-100"
+    evaluator: window_rmsf
+    data_support: "ATLAS: 4167/4167 replicas span >= 100 ns (before history); mdCATH: 134830/134950 replicas span >= 100 ns (before history)"
+    missing_features: ""
+    notes: "outcome is a distribution over the window"
+  - id: T09
+    name: "domain hinge"
+    declared_status: planned
+    coverage_status: planned
+    datasets: [ATLAS, mdCATH]
+    horizon_ns: "5-100"
+    evaluator: domain_pose
+    data_support: "ATLAS: 4167/4167 replicas span >= 100 ns (before history); mdCATH: 134830/134950 replicas span >= 100 ns (before history)"
+    missing_features: ""
+    notes: "needs per-system domain annotation"
+  - id: T10
+    name: "long-range contact network rearrangement"
+    declared_status: planned
+    coverage_status: planned
+    datasets: [ATLAS, mdCATH]
+    horizon_ns: "5-100"
+    evaluator: network_state
+    data_support: "ATLAS: 4167/4167 replicas span >= 100 ns (before history); mdCATH: 134830/134950 replicas span >= 100 ns (before history)"
+    missing_features: ""
+    notes: "non-local correlation is not causal allostery"
+  - id: T11
+    name: "global compactness"
+    declared_status: ready
+    coverage_status: ready
+    datasets: [ATLAS, mdCATH]
+    horizon_ns: "5-100"
+    evaluator: rg_threshold
+    data_support: "ATLAS: 4167/4167 replicas span >= 100 ns (before history); mdCATH: 134830/134950 replicas span >= 100 ns (before history)"
+    missing_features: ""
+    notes: "threshold crossing of Rg"
+  - id: T12
+    name: "SASA / interface exposure"
+    declared_status: planned
+    coverage_status: planned
+    datasets: [ATLAS, mdCATH]
+    horizon_ns: "1-50"
+    evaluator: sasa
+    data_support: "ATLAS: 4167/4167 replicas span >= 50 ns (before history); mdCATH: 134887/134950 replicas span >= 50 ns (before history)"
+    missing_features: ""
+    notes: "geometric definition; mdtraj shrake_rupley"
+  - id: T13
+    name: "pocket entrance opening"
+    declared_status: planned
+    coverage_status: planned
+    datasets: [ATLAS]
+    horizon_ns: "1-20"
+    evaluator: pocket_proxy
+    data_support: "ATLAS: 4167/4167 replicas span >= 20 ns (before history)"
+    missing_features: ""
+    notes: "proxy only; not evidence of druggability"
+  - id: T14
+    name: "cryptic pocket appearance"
+    declared_status: blocked
+    coverage_status: blocked
+    datasets: [ATLAS, mdCATH]
+    horizon_ns: "5-100"
+    evaluator: cavity_evaluator
+    data_support: "ATLAS: 4167/4167 replicas span >= 100 ns (before history); mdCATH: 134830/134950 replicas span >= 100 ns (before history)"
+    missing_features: ""
+    notes: "requires a cavity evaluator not present locally; must be validated separately before use"
+  - id: T15
+    name: "native-contact formation"
+    declared_status: ready
+    coverage_status: ready
+    datasets: [mdCATH]
+    horizon_ns: "10-100"
+    evaluator: native_q
+    data_support: "mdCATH: 134830/134950 replicas span >= 100 ns (before history)"
+    missing_features: ""
+    notes: "reference structure is legal static information"
+  - id: T16
+    name: "thermal unfolding"
+    declared_status: partial
+    coverage_status: partial
+    datasets: [mdCATH]
+    horizon_ns: "20-200"
+    evaluator: unfolding_survival
+    data_support: "mdCATH: 129163/134950 replicas span >= 200 ns (before history)"
+    missing_features: ""
+    notes: "mdCATH samples every 1 ns; short replicas require right censoring"
+  - id: T17
+    name: "folding first passage"
+    declared_status: blocked
+    coverage_status: blocked
+    datasets: [FastFolding]
+    horizon_ns: "100-10000"
+    evaluator: folding_survival
+    data_support: ""
+    missing_features: ""
+    notes: "FastFolding is not installed locally; no guessed time scales"
+  - id: T18
+    name: "folding path and cooperative events"
+    declared_status: blocked
+    coverage_status: blocked
+    datasets: [FastFolding]
+    horizon_ns: "100-10000"
+    evaluator: path_order
+    data_support: ""
+    missing_features: ""
+    notes: "requires folding trajectories; blocked with T17"

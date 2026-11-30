@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "cut_both": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "cut_distance_to_rg": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "cut_rg_to_distance": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "joint": []
+  },
+  "cohort": "cb7ad69401c4275638f82b31e9773d3d2053fe5be6755eaa9c1e896c1d741a74",
+  "coverage": "d1f35a18bb9c23d4a0c550bb32a09d4127226aac6ed5b8713e8e4a3f3fb451d6",
+  "intervention": "omit selected centered predictor contributions for generated lags only; retain observed lag contributions and fitted innovations",
+  "parent": "f5bf11033b6e19dd945d9efefb144e07e847d748241c62a01e28205702a4ae55",
+  "primary": "time-dependent T11 Brier, paired against unchanged joint VAR, bootstrap by protein",
+  "replay": "cd7070ef616fb034a7a8507a07eb4f126441951b564cbdc76c420b138bc97e46",
+  "scope": "same already-scored development windows; diagnostic only"
+}

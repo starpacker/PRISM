@@ -1,0 +1,31 @@
+{
+  "bootstrap_seed": 41019,
+  "budgets": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "cost": "number of retained scalar history values d * H",
+  "fixed": "one shape (d,H) and mapping per family/budget selected by macro validation CRPS",
+  "history": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "horizon": 8,
+  "joint": "select subset and H together on validation for each task and budget",
+  "n_steps": 260,
+  "n_test": 8,
+  "n_train": 32,
+  "n_validation": 8,
+  "scope": "synthetic search reference, no learned routing",
+  "seeds": [
+    20261209,
+    20261210,
+    20261211
+  ],
+  "sequential": "select mapping at H=1 on validation among feasible subsets, then select its H",
+  "window_step": 16
+}

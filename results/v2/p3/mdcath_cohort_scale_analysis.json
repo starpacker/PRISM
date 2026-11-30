@@ -1,0 +1,262 @@
+{
+ "source_sha256": "ffcfe3713c0ea26ee40e896fd7b2d721023bf3307bd2f6766a3b4826607d7303",
+ "analysis_source_sha256": "b82c6fb88f68c22d3ae302eaa841a0eaba23e7b5110116338bee67bf88934a33",
+ "seed": 20261202,
+ "library_labels": [
+  "none",
+  "0",
+  "1",
+  "2",
+  "3",
+  "0+1",
+  "0+2",
+  "0+3",
+  "1+2",
+  "1+3",
+  "2+3"
+ ],
+ "per_task": {
+  "0": {
+   "train": {
+    "windows": 540,
+    "proteins": 60,
+    "class_crps": {
+     "target_only": 0.07100874006510162,
+     "singles": 0.07186048359396092,
+     "pairs": 0.0714390404060779
+    },
+    "class_bootstrap": {
+     "target_only": {
+      "mean": 0.07101381463559069,
+      "lo": 0.05981417320372145,
+      "hi": 0.08404730117418208
+     },
+     "singles": {
+      "mean": 0.07186607696116275,
+      "lo": 0.06048069403158127,
+      "hi": 0.08505459473151405
+     },
+     "pairs": {
+      "mean": 0.07144818192763312,
+      "lo": 0.060312863146887954,
+      "hi": 0.0844974620578852
+     }
+    },
+    "pairs_minus_target": {
+     "mean": 0.00043030034097626957,
+     "lo": -0.0002391609205272783,
+     "hi": 0.0010425619034266295,
+     "prob_pairs_better": 0.0953
+    },
+    "singles_minus_target": {
+     "mean": 0.0008517435288592917,
+     "lo": -8.139170610286492e-05,
+     "hi": 0.0017917305042506335
+    },
+    "proteins_where_best_pair_beats_target": 25,
+    "proteins_where_oracle_beats_target": 33,
+    "per_protein_oracle_gap": {
+     "mean": 0.0014270879649161058,
+     "lo": 0.0009085881347750399,
+     "hi": 0.002030093974633107,
+     "quantiles": [
+      0.0,
+      0.00029947219203978886,
+      0.002170379892621038
+     ]
+    },
+    "per_protein_pair_gap": {
+     "mean": -0.00012776741969935623,
+     "lo": -0.0007383169671945518,
+     "hi": 0.0005370020560631857
+    },
+    "per_window_oracle_gap": 0.005078134762785359,
+    "per_window_oracle_share_of_target": 0.07151422146245191,
+    "per_window_best_context_gap": 0.0035113781479281557
+   },
+   "validation": {
+    "windows": 180,
+    "proteins": 20,
+    "class_crps": {
+     "target_only": 0.08118284030382183,
+     "singles": 0.08252672711577246,
+     "pairs": 0.08188453608881191
+    },
+    "class_bootstrap": {
+     "target_only": {
+      "mean": 0.08137237518772832,
+      "lo": 0.05899960992966373,
+      "hi": 0.1087969802129509
+     },
+     "singles": {
+      "mean": 0.08271227174257725,
+      "lo": 0.0592330651577492,
+      "hi": 0.111658894115604
+     },
+     "pairs": {
+      "mean": 0.0820727130201853,
+      "lo": 0.05961389590667907,
+      "hi": 0.10945776414982371
+     }
+    },
+    "pairs_minus_target": {
+     "mean": 0.0007016957849900474,
+     "lo": 0.00015749211227192192,
+     "hi": 0.0012485270559860406,
+     "prob_pairs_better": 0.0066
+    },
+    "singles_minus_target": {
+     "mean": 0.0013438868119506064,
+     "lo": -0.0004813760824828936,
+     "hi": 0.0035466866945194357
+    },
+    "proteins_where_best_pair_beats_target": 10,
+    "proteins_where_oracle_beats_target": 16,
+    "per_protein_oracle_gap": {
+     "mean": 0.0011769570754295866,
+     "lo": 0.0007010855965578618,
+     "hi": 0.0017020553542295186,
+     "quantiles": [
+      0.0001471264187170307,
+      0.0008570157166321868,
+      0.00217721334055301
+     ]
+    },
+    "per_protein_pair_gap": {
+     "mean": -0.00038728188639179894,
+     "lo": -0.0009353220010938183,
+     "hi": 0.00015177895100136117
+    },
+    "per_window_oracle_gap": 0.005318790250980166,
+    "per_window_oracle_share_of_target": 0.06551618828652603,
+    "per_window_best_context_gap": 0.00367032596597116
+   },
+   "rank_transfer_context_only": {
+    "spearman": 0.9151515151515152,
+    "null_abs_95": 0.6363636363636362,
+    "null_prob_ge_observed": 0.0005
+   }
+  },
+  "1": {
+   "train": {
+    "windows": 540,
+    "proteins": 60,
+    "class_crps": {
+     "target_only": 0.06552557349102847,
+     "singles": 0.06566974693857354,
+     "pairs": 0.06600393754739871
+    },
+    "class_bootstrap": {
+     "target_only": {
+      "mean": 0.0655332628523787,
+      "lo": 0.055802187142920956,
+      "hi": 0.07764965215100907
+     },
+     "singles": {
+      "mean": 0.0656778108225272,
+      "lo": 0.055644534777615676,
+      "hi": 0.07820730582329516
+     },
+     "pairs": {
+      "mean": 0.06600887853902591,
+      "lo": 0.0562839230736278,
+      "hi": 0.07809918395669292
+     }
+    },
+    "pairs_minus_target": {
+     "mean": 0.0004783640563702368,
+     "lo": -0.00015646139728951757,
+     "hi": 0.001088669526055373,
+     "prob_pairs_better": 0.0689
+    },
+    "singles_minus_target": {
+     "mean": 0.00014417344754508177,
+     "lo": -0.0005706345734460162,
+     "hi": 0.0009172353970242413
+    },
+    "proteins_where_best_pair_beats_target": 31,
+    "proteins_where_oracle_beats_target": 41,
+    "per_protein_oracle_gap": {
+     "mean": 0.0016414837696767262,
+     "lo": 0.0011830759905024392,
+     "hi": 0.002157906916205646,
+     "quantiles": [
+      0.0,
+      0.0013272862612556877,
+      0.002457766935392838
+     ]
+    },
+    "per_protein_pair_gap": {
+     "mean": -5.441774860476256e-06,
+     "lo": -0.0006015740412230349,
+     "hi": 0.0006254998635880498
+    },
+    "per_window_oracle_gap": 0.005004386010613208,
+    "per_window_oracle_share_of_target": 0.07637302115789021,
+    "per_window_best_context_gap": 0.004221990675852112
+   },
+   "validation": {
+    "windows": 180,
+    "proteins": 20,
+    "class_crps": {
+     "target_only": 0.05324950026598663,
+     "singles": 0.0528215393642502,
+     "pairs": 0.05266113010932786
+    },
+    "class_bootstrap": {
+     "target_only": {
+      "mean": 0.05323752066942477,
+      "lo": 0.046703209059903196,
+      "hi": 0.06053409860048775
+     },
+     "singles": {
+      "mean": 0.0528053016762265,
+      "lo": 0.04570378945801835,
+      "hi": 0.060719301130561634
+     },
+     "pairs": {
+      "mean": 0.052648095242423414,
+      "lo": 0.04621561349135873,
+      "hi": 0.059898490865012546
+     }
+    },
+    "pairs_minus_target": {
+     "mean": -0.0005883701566587601,
+     "lo": -0.0013212368747229286,
+     "hi": 0.00010068183102612287,
+     "prob_pairs_better": 0.9507
+    },
+    "singles_minus_target": {
+     "mean": -0.00042796090173641277,
+     "lo": -0.0015200173307985487,
+     "hi": 0.0006665894606136191
+    },
+    "proteins_where_best_pair_beats_target": 14,
+    "proteins_where_oracle_beats_target": 19,
+    "per_protein_oracle_gap": {
+     "mean": 0.0020605993559719574,
+     "lo": 0.0013152129180383821,
+     "hi": 0.0028286511561635475,
+     "quantiles": [
+      0.00027710814965390546,
+      0.0019495529517510254,
+      0.003436992822037367
+     ]
+    },
+    "per_protein_pair_gap": {
+     "mean": 0.0008947992583748499,
+     "lo": 0.00020697018093408453,
+     "hi": 0.0016256830133297483
+    },
+    "per_window_oracle_gap": 0.00513058289108632,
+    "per_window_oracle_share_of_target": 0.09634987869291807,
+    "per_window_best_context_gap": 0.004593563887663771
+   },
+   "rank_transfer_context_only": {
+    "spearman": -0.6363636363636362,
+    "null_abs_95": 0.6484848484848483,
+    "null_prob_ge_observed": 0.0569
+   }
+  }
+ }
+}

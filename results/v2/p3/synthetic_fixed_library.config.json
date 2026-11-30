@@ -1,0 +1,27 @@
+{
+  "controls": [
+    "task_blind",
+    "task_shuffle",
+    "validation_oracle",
+    "persistence"
+  ],
+  "dimension": 1,
+  "evaluation_seeds": [
+    20261206,
+    20261207,
+    20261208
+  ],
+  "history": 4,
+  "horizon": 8,
+  "policy": "least-squares task ID \u00d7 candidate utility table; choose lowest predicted CRPS",
+  "scope": "seen synthetic families and task IDs, independent rollout trajectories",
+  "score_trajectories": 8,
+  "steps": 260,
+  "trace_seeds": [
+    20261203,
+    20261204,
+    20261205
+  ],
+  "train_trajectories": 32,
+  "window_step": 12
+}
