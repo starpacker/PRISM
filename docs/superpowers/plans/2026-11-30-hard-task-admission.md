@@ -56,4 +56,12 @@ Definition of "not a drag" (frozen with the contract):
 
 All five ATLAS rows come from `scripts/v3_admission_auxiliary_opportunity.py` on stored per-window scores. The summary report was read before this pass, so these are not outcome-blind. Budget, gap and retention were not run.
 
-No task is `ADMIT`. H2, H3, H4 and MDCATH-G4 have not been scored.
+No task is `ADMIT`. H2, H3, H4 and MDCATH-G4 have not been scored as admission tasks.
+
+## H4 environment reorganization — direct descriptive study (not an admission score)
+
+Separate from the admission program, [`reports/V4_H4_THERMAL_REORGANIZATION_V1.md`](../../../reports/V4_H4_THERMAL_REORGANIZATION_V1.md) tests the masterplan H4/T04 null (temperature only rescales time) directly on mdCATH multi-temperature trajectories, at matched global nativeness Q, with no propagator and no fitting. Frozen spec `results/v4/h4_reorganization/spec_v1.json`; 400 discovery (train) + 300 replication (validation) domains, test sealed.
+
+- 413↔450 K: whole-signature between-minus-within statistic D≈0 (≤2% of cross-temperature distance exceeds replica noise, CI includes 0 in both splits). The rate-scaling null is **not rejected** at this adjacent-temperature step.
+- 379↔450 K: a positive D replicates (Wilcoxon p=1.1e−5) but decays to a CI touching 0 once domains are restricted to <0.01 Q-mismatch. Ensemble shift is partly a Q-mismatch confound; **marginal**.
+- H4c (direction, replicated `GO`, tier E3): at matched Q, strand residues keep native contacts above the global mean and helix below it, and this split **strengthens** with temperature. delta_HE = −0.0147 [−0.0231,−0.0059] (discovery), −0.0115 [−0.0188,−0.0040] (replication), driven by helices losing extra contacts at 450 K. delta_CO (contact-order shift) is null, so it is not a simple "long-range breaks first" effect.
