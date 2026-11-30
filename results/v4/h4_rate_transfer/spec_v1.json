@@ -1,0 +1,18 @@
+{
+ "name": "H4 rate-scaling transfer: forecast Q dynamics at an unseen temperature (450 K) by Arrhenius time rescaling of a 413 K model",
+ "status": "Frozen before any coordinate frame is read for this study. Roster = results/v4/h4_reorganization/roster_v1.json (train 400 fit clusters / validation 300 scoring clusters). mdCATH test split not used.",
+ "hypothesis": "H4 found no whole-ensemble reorganization 413<->450 K at matched Q. If temperature mainly rescales time, Q(t+h) at T given Q history should follow the 413 K law at effective horizon s(T)*h, with log s linear in 1/T. Then a 413 K model plus an Arrhenius-extrapolated s(450) forecasts 450 K without any 450 K data.",
+ "data": "per trajectory Q series (|i-j|>=4, <0.8 nm, Calpha) for 320/348/379/413/450 K, replicas 0-4",
+ "windows": "origins every 10 frames from frame 9; features Q lags 0,1,2,4,9 and mean of lags 0..9 (1 ns stride); target dQ = Q(t+h)-Q(t)",
+ "base_model": "HistGradientBoostingRegressor quantile loss, quantiles 0.1..0.9, max_iter 300, lr 0.05, random_state 0; horizon h is an input feature; training horizons {2,5,10,20,35,50,75,100,150,200}",
+ "arms": {
+  "R0_no_scaling": "base model fit on 413 K train clusters, evaluated at h_eff = h",
+  "R1_arrhenius": "same base model, h_eff = s450*h; s_T for T in {320,348,379} chosen on train clusters by grid log-spaced 0.05..20 (61 points) minimizing mean quantile score at h in {10,50}; s413 = 1; log s = a + b/T fit by least squares on the four temperatures; s450 extrapolated",
+  "R2_temperature_feature": "HGB with temperature as an extra feature, fit on 320-413 K train clusters, all training horizons; evaluated at h",
+  "O1_scaling_oracle": "base 413 K model with s chosen on 450 K TRAIN clusters (uses 450 K data; isolates rate-scaling sufficiency from Arrhenius extrapolation error); not deployable",
+  "O2_in_temperature": "base model refit on 450 K train clusters (uses 450 K data); upper reference, not deployable"
+ },
+ "score": "2 x mean pinball loss over 9 quantiles; 450 K validation clusters, cluster-equal; primary = mean of h=10 and h=50",
+ "gate": "GO for rate-scaling transfer if R1 beats both R0 and R2 by >=5% relative with paired cluster-bootstrap 95% CI of the difference excluding 0. Reported: gap closed = (R0-R1)/(R0-O2); scaling sufficiency = (O1-O2)/O2.",
+ "bootstrap": "10000 draws over validation clusters, seed 20261130"
+}
