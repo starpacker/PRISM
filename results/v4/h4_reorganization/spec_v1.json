@@ -1,0 +1,53 @@
+{
+  "name": "H4 thermal reorganization of the partially unfolded ensemble at matched global nativeness",
+  "status": "Frozen before any mdCATH coordinate frame is read for this study. Only split membership, cluster ids and file names were used to build the roster.",
+  "masterplan_hypothesis": "H4 (PRISM_Research_Masterplan_v4.0 0.1, T04): does a change of temperature only change the time scale, or does it change which regions keep native structure along the way?",
+  "null_rate_scaling": "If temperature only rescales time, then at the same global native-contact fraction Q the per-residue native-contact fractions q_i are exchangeable between temperatures. Replicas at temperature A and at temperature B are then draws from one distribution of signatures.",
+  "cohort": {
+    "source": "configs/local.toml mdcath root, read-only",
+    "split_file": "data/splits/global_canonical.json",
+    "discovery": "mdCATH systems with split=train; one system per cluster (lexicographically smallest system id); clusters ordered by sha256(cluster) ascending; first 400",
+    "replication": "same rule on split=validation; first 300",
+    "sealed": "split=test is not read",
+    "overlap_disclosure": "Discovery and replication clusters may coincide with clusters used by earlier PRISM forecasting studies (T07, T11, T15, T16). This study does not tune anything on those studies' outcomes; it is a new descriptive question.",
+    "temperatures_K": [320, 348, 379, 413, 450],
+    "replicas": [0, 1, 2, 3, 4]
+  },
+  "observables": {
+    "reference": "embedded mdCATH pdbProteinAtoms, C-alpha atoms by name",
+    "native_edges": "prism.v3.t15_native_contacts.native_edges: reference C-alpha pairs with |i-j|>=4 and distance < 0.8 nm",
+    "contact_formed_primary": "frame C-alpha distance < 0.8 nm (repository Q convention used by T15/T16)",
+    "contact_formed_sensitivity": "frame distance < 1.2 x native distance (tolerant definition)",
+    "Q": "fraction of native edges formed",
+    "q_i": "fraction of residue i's native edges formed; only residues with >= 3 native edges",
+    "residual": "r_i = q_i - Q per frame, then averaged over the frames of a replica that fall in the bin",
+    "surviving_contact_order": "CO_s = mean sequence separation of formed native edges divided by mean separation of all native edges, averaged over bin frames",
+    "ss_classes": "reference DSSP (mdtraj simplified, on the embedded reference C-alpha/backbone) H vs E; residual means per class"
+  },
+  "bins": {
+    "Q_edges": [0.35, 0.45, 0.55, 0.65, 0.75],
+    "min_frames_per_replica": 10,
+    "min_replicas_per_temperature": 3,
+    "primary_cell_rule": "Among bins eligible for both temperatures of the pair, choose the bin maximizing the minimum per-replica frame count over all eligible replicas; ties go to the higher-Q bin. Uses Q coverage only, never residuals."
+  },
+  "pairs": {"primary": [413, 450], "secondary": [[379, 413], [379, 450]], "multiplicity": "Holm across the three pairs on the global test"},
+  "statistics": {
+    "signature_distance": "mean over residues of squared difference of residual vectors",
+    "D_between_minus_within": "D = mean over cross-temperature replica pairs of d - 0.5*(mean within-A pairs + mean within-B pairs). Under the null with independent replicas, E[D]=0 even if noise variance differs between temperatures.",
+    "relative_effect": "R = D / (0.5*(within-A + within-B)); reported, not tested",
+    "domain_test": "exact permutation of temperature labels across pooled replicas (all relabelings preserving group sizes); one-sided p for D > 0. Reported as descriptive; exchangeability can fail under unequal noise, so the cohort test below does not rely on it.",
+    "cohort_test_primary": "mean of D across eligible domains, 95% percentile bootstrap over domains (10000 draws, seed 20261130), and one-sample Wilcoxon signed-rank on per-domain D (two-sided). GO for H4 reorganization requires: discovery CI excludes 0 with D>0, and replication CI excludes 0 with D>0.",
+    "fraction_explained": "share of the mean cross-temperature distance that exceeds replica noise: mean D / mean between distance"
+  },
+  "directional_hypotheses": {
+    "H4b_contact_order": "Delta_CO = CO_s(450) - CO_s(413) per domain at the primary cell. Two-sided. Discovery estimates the sign; replication must reproduce the sign with a domain-bootstrap CI excluding 0.",
+    "H4c_ss_class": "Delta_HE = [mean residual(H) - mean residual(E)] at 450 minus the same at 413, domains with >= 3 residues in each class. Two-sided, same discovery/replication rule."
+  },
+  "controls_and_sensitivity": [
+    "Q-mismatch confound: regress per-domain D on |mean Q(450) - mean Q(413)| within the primary cell; report slope and the intercept-only estimate after restricting to domains with mismatch < 0.01",
+    "Tolerant contact definition (1.2 x native) recomputed end to end with its own Q bins and cell rule",
+    "Adjacent-bin consistency: D at every eligible bin, not only the primary cell",
+    "Coverage denominators: domains read, failed, eligible per pair and per split"
+  ],
+  "not_claimed": "This is a statement about the composition of the partially unfolded ensemble at matched Q in unbiased mdCATH simulations (CHARMM22*, TIP3P per mdCATH). It is not a transition-path or committor analysis, not a free-energy claim, and not biological causality (evidence tier E3 at most)."
+}
