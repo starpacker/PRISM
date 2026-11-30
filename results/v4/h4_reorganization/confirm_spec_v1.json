@@ -1,0 +1,15 @@
+{
+ "name": "H4c sealed-test confirmation v1",
+ "status": "FROZEN, NOT RUN. Written after discovery/replication analyses (sections 3-7 of reports/V4_H4_THERMAL_REORGANIZATION_V1.md). The mdCATH test split has not been read by this study. Running it consumes the sealed split once; requires user approval.",
+ "cohort": "spec_v1.json rules applied to split=test; first 300 clusters by sha256 order; one system per cluster",
+ "code": "scripts/v4_h4_reorganization.py (collect/analyze), v4_h4_loss_order.py, v4_h4_composition.py, v4_h4_attribution_degree.py, unchanged; split name is the only change",
+ "predictions": {
+  "P1": "delta_HE (413->450, primary cell) < 0, domain-bootstrap 95% CI excludes 0",
+  "P2": "mixed alpha/beta domains: helix residual slope/K < 0 and strand residual slope/K > 0, both CIs exclude 0",
+  "P3": "mainly-alpha domains: helix residual slope/K CI includes 0",
+  "P4": "413<->450 whole-signature D: CI includes 0 (rate-scaling null not rejected)",
+  "P5": "is_helix coefficient < 0 with helix/strand/native_sep/degree regression (reported; not a gate)"
+ },
+ "decision": "CONFIRMED if P1, P2 hold; P3, P4 reported as consistency checks; any failure is reported as a failure, no re-analysis",
+ "multiplicity": "P1 and P2 are a joint gate (both must hold); no other tests gate the decision"
+}
