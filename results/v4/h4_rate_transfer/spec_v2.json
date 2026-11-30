@@ -1,0 +1,20 @@
+{
+ "name": "H4 rate-scaling transfer v2: downward extrapolation to held-out 320 K, gap-fraction gate",
+ "status": "Frozen before scoring 320 K validation clusters. Reuses series_v1.json.gz (Q series already collected for all temperatures). Disclosure: in v1, 320 K TRAIN clusters were used to choose s320; 320 K VALIDATION clusters have never been scored. Here 320 K train is used only by the non-deployable oracles O1/O2.",
+ "motivation": "v1 (450 K) NO_GO had no power: R0-vs-refit headroom was 2.8% < the 5% gate. v2 states the gate as the fraction of the R0-to-refit gap closed, and adds a power precondition.",
+ "base_model": "as v1: HGB quantile (0.1..0.9), features Q lags 0,1,2,4,9 + mean + horizon, fit on 413 K train clusters, training horizons 2..200",
+ "arms": {
+  "R0_no_scaling": "base at h_eff = h",
+  "R1_arrhenius": "s_T chosen on train clusters for T in {348,379,450} (s413=1, same grid as v1); log s = a + b/T fit on {348,379,413,450}; s320 extrapolated. No 320 K data.",
+  "R2_temperature_feature": "HGB with temperature feature fit on 348-450 K train clusters. No 320 K data.",
+  "O1_scaling_oracle": "s chosen on 320 K train clusters (not deployable)",
+  "O2_in_temperature": "refit on 320 K train clusters (not deployable)"
+ },
+ "score": "as v1, on 320 K validation clusters, cluster-equal, mean of h=10 and h=50",
+ "gate": {
+  "power_precondition": "R0 - O2 paired cluster-bootstrap 95% CI excludes 0 with R0 worse; otherwise INSUFFICIENT",
+  "GO": "gap_closed = mean(R0-R1)/mean(R0-O2) has bootstrap 2.5% quantile >= 0.5 AND R2 - R1 CI excludes 0 with R1 better",
+  "otherwise": "NO_GO"
+ },
+ "bootstrap": "10000 draws over validation clusters, seed 20261130; gap_closed is the ratio of resampled means"
+}
