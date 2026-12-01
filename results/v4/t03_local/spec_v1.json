@@ -1,0 +1,27 @@
+{
+ "name": "T03 non-local local instability: does remote native-contact history improve forecasts of a single helix segment's native retention beyond its own history?",
+ "status": "Frozen before any coordinate frame is read for this study. Roster = results/v4/h4_reorganization/roster_v1.json (train 400 / validation 300). mdCATH test not used (read once for H4c confirmation).",
+ "target_segment": "static rule from reference only: the longest contiguous run of reference-DSSP 'H' residues among kept residues (>=3 native edges); ties -> lowest start index; require length >= 6 else the domain is ineligible",
+ "edge_sets": {
+  "S_target": "native edges with at least one endpoint in the segment",
+  "N_neighborhood": "native edges not in S, with at least one endpoint in a residue that shares a native edge with the segment",
+  "R_random": "random edges from (all - S - N), count = |N| (or all of them if fewer), rng seeded by sha256(system)",
+  "G_rest": "all native edges not in S"
+ },
+ "series": "per frame fraction formed (frame Calpha distance < 0.8 nm) of each edge set; 413 and 450 K, replicas 0-4",
+ "windows": "origins every 10 frames from frame 9; history 10 frames; horizons 10 and 50",
+ "arms": {
+  "L0_target_history": "q_S lags 0..9, their mean, temperature",
+  "L1_neighborhood": "L0 + q_N lags 0,4,9",
+  "L2_random_region": "L0 + q_R lags 0,4,9 (same-count wrong-region control)",
+  "L3_global_rest": "L0 + q_G lags 0,4,9"
+ },
+ "model": "HistGradientBoostingRegressor quantile 0.1..0.9, max_iter 300, lr 0.05, random_state 0; target q_S(t+h)-q_S(t)",
+ "score": "2 x mean pinball over 9 quantiles; cluster-equal; primary = mean of h=10 and h=50",
+ "protocols": {
+  "discovery": "train, 5-fold GroupKFold by cluster",
+  "replication": "fit all train, score validation"
+ },
+ "gate": "ADMIT for an arm X in {L1, L3} if in BOTH protocols (L0-X)/L0 >= 0.05 with paired cluster-bootstrap CI of L0-X excluding 0. Region selectivity (reported, decides ADMIT vs NOT_SELECTIVE for L1): L2-L1 CI excludes 0 with L1 better in both protocols.",
+ "bootstrap": "10000 draws over clusters, seed 20261130"
+}
