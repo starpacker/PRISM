@@ -1,6 +1,10 @@
 # PRISM 项目状态
 
-**当前研发重心是 v3.0 的渐进 Proposer。** 分开检验布局中可用的任务信息和共享动力学的自由 rollout，同时用双编码器将 DSL 与具名残基和相互作用区域对齐。ATLAS 先行评审使用冻结的训练和开发轨；mdCATH 与 FastFolding 的跨源试验及最终确认另行冻结。[v3.0 设计](PRISM_Research_Design_v3.0.md) · [首批实施门槛](docs/superpowers/plans/2026-11-28-prism-v3-first-gates.md)
+截至 2026-12-06，M0–M3 先导已完成。v4 的温度外推和局部螺旋任务保留原判定，v5 已归档 FastFolding 坐标审计。全项目进展、证据边界和投稿定位见[项目总览](PROJECT_OVERVIEW.md)。
+
+## v3.0 开发记录
+
+**渐进 Proposer。** 分开检验布局中可用的任务信息和共享动力学的自由 rollout，同时用双编码器将 DSL 与具名残基和相互作用区域对齐。ATLAS 先行评审使用冻结的训练和开发轨。mdCATH 与 FastFolding 的跨源试验及最终确认另行冻结。[v3.0 设计](PRISM_Research_Design_v3.0.md) · [首批实施门槛](docs/superpowers/plans/2026-11-28-prism-v3-first-gates.md)
 
 **v3.0 首批独立核分。** ATLAS T03 在 2,961 个开发窗完成四布局与三推进器的交叉对照。未见蛋白上，直接 χ1 相对错区的 Brier 差在表示探针、匹配三帧的 AR/VAR 及共享推进器下分别为 −0.01314、−0.03267 和 +0.04790。共享核与 AR/VAR 的 42 个实质排序比较有 31 个反转，当前共享核未过阶段 01 门槛。通用 AND 已逐窗复验 3,234 个原生起点。1,409 个双位点开发窗的固定双 χ1 自由 rollout 未显示全局创新耦合相对独立推进或窗内路径重配的稳定优势。两项核分均沿用开发集，确认集继续封存。[单点核分矩阵](reports/ATLAS_V3_T03_CRITICS_V1.md) · [联合任务](reports/ATLAS_V3_JOINT_PASSAGE_V1.md)
 

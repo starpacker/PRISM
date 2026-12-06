@@ -1,6 +1,8 @@
 # PRISM
 
-按任务、物理时间尺度与计算预算研究动力学的空间保留和有限历史。研究规范见 [RESEARCH_PLAN.md](RESEARCH_PLAN.md)，当前状态见 [PROJECT_STATUS.md](PROJECT_STATUS.md)。
+PRISM 研究蛋白质构象变化需要保留哪些物理坐标和多少历史，以及这些变量能否支持独立动力学生成和可检验的机制预测。
+
+从[项目总览](PROJECT_OVERVIEW.md)了解终极目标、已验证进展和顶刊投稿所需的证据。逐项实验见[项目状态](PROJECT_STATUS.md)，阶段验收依据为[研究计划](RESEARCH_PLAN.md)，机制发现目标见 [v4.0 总纲](PRISM_Research_Masterplan_v4.0.md)。
 
 ## 本地复现
 
