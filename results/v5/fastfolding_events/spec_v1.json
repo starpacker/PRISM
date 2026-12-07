@@ -50,6 +50,8 @@
     "no Goal 4.2 execution",
     "no causal claims"
   ],
-  "revision": "1.1",
-  "amendment": "Physical-time off-by-one correction discovered in acceptance audit. Original five-sample outputs preserved at bc6fc2e. This tightens 1 ns dwell at 200 ps from five to six samples; all other thresholds unchanged. Re-register before rerunning."
+  "revision": "1.2",
+  "amendment": "Physical-time off-by-one correction discovered in acceptance audit. Original five-sample outputs preserved at bc6fc2e. This tightens 1 ns dwell at 200 ps from five to six samples; all other thresholds unchanged. Re-register before rerunning.",
+  "pathway_observation_scope": "Every qualified unfolded-origin observation, including right/gap-censored observations; start at qualification, not last departure. Store fixed initial Q/RMSD bin, first regional formation, first intermediate entry among REGION_0_ONLY/REGION_2_ONLY/BOTH/NEITHER, and separate first exclusive entry. Do not condition on completed folding.",
+  "review_correction": "Independent review found completed-transition selection and missing simultaneous/neither accounting; corrected before final acceptance, no change to physical thresholds or candidate admission rules."
 }

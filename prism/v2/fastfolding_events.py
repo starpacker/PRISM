@@ -21,7 +21,8 @@ def extract_episodes(labels, dwell_frames):
     if (not isinstance(dwell_frames, (int, np.integer)) or isinstance(dwell_frames, bool)
             or dwell_frames < 1 or x.ndim != 1 or not np.isin(x, [-2,-1,0,1]).all()):
         raise ValueError('Require one-dimensional labels in {-2,-1,0,1} and positive integer dwell')
-    episodes, gaps = [], []
+    episodes, gaps, observations = [], [], []
+    origin_confirmed = None
     origin = None
     departure = None
     run_label, run_start, run_length = None, 0, 0
@@ -32,6 +33,7 @@ def extract_episodes(labels, dwell_frames):
         if label == -2:
             if origin is not None:
                 gaps.append(dict(source=origin, departure=i if departure is None else departure, end=i))
+                observations.append(dict(source=origin,origin_confirmed=origin_confirmed,end=i,censoring='gap'))
             else:
                 unresolved += pending_left
             origin, departure = None, None
@@ -55,16 +57,20 @@ def extract_episodes(labels, dwell_frames):
                 unresolved += pending_left - dwell_frames
                 pending_left = 0
                 origin = label
+                origin_confirmed = i
             elif label != origin:
                 episodes.append(dict(source=origin, target=label, departure=departure,
                                      arrival=run_start, confirmed=i, path_frames=run_start-departure))
+                observations.append(dict(source=origin,origin_confirmed=origin_confirmed,end=i+1,censoring=None))
                 origin, departure = label, None
+                origin_confirmed = i
     unresolved += pending_left
     right = None
     if origin is not None:
         right = dict(source=origin, departure=len(x) if departure is None else departure, end=len(x))
+        observations.append(dict(source=origin,origin_confirmed=origin_confirmed,end=len(x),censoring='right'))
     return dict(episodes=episodes, right_censored=right, gap_censored=gaps,
-                left_unresolved_frames=unresolved)
+                left_unresolved_frames=unresolved, observations=observations)
 
 
 def geometry_observables(xyz_nm, reference_nm):
@@ -166,7 +172,12 @@ def regional_pathway(regional_q, intermediate, dwell_frames, q_min):
     entry,frame='UNRESOLVED',None
     if available:
         frame,k=min(available);entry=('REGION_0_ONLY','REGION_2_ONLY')[k]
-    return dict(formation_frames=times,order=order,competing_entry=entry,
+    states={'REGION_0_ONLY':a & ~b,'REGION_2_ONLY':b & ~a,'BOTH':a & b,'NEITHER':valid & ~a & ~b}
+    intermediate_entries={k:_first_dwell(intermediate & mask,dwell_frames) for k,mask in states.items()}
+    exclusive_entry,exclusive_frame=entry,frame
+    first_entries=[(t,k) for k,t in intermediate_entries.items() if t is not None]
+    if first_entries: frame,entry=min(first_entries)
+    return dict(exclusive_entry=exclusive_entry,exclusive_entry_frame=exclusive_frame,intermediate_entry_frames=intermediate_entries,formation_frames=times,order=order,competing_entry=entry,
                 competing_entry_frame=frame,right_censored=any(t is None for t in times),
                 missing_target_frames=int((~valid).sum()))
 

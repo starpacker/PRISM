@@ -138,7 +138,7 @@ def test_ordered_regional_events_keep_ties_and_censoring():
     assert r['competing_entry']=='REGION_0_ONLY'
     tied=regional_pathway(np.ones((3,3)),np.ones(3,dtype=bool),2,.7)
     assert tied['order']=='TIED'
-    assert tied['competing_entry']=='UNRESOLVED'
+    assert tied['competing_entry']=='BOTH'
     censored=regional_pathway(np.zeros((3,3)),np.ones(3,dtype=bool),2,.7)
     assert censored['order']=='UNRESOLVED'
     assert censored['right_censored'] is True
@@ -163,3 +163,38 @@ def test_static_reference_histidine_aliases_are_not_unknown(tmp_path):
     p=tmp_path/'reference.pdb'
     p.write_text(''.join(f'ATOM  {i:5d}  CA  {res} A{i:4d}    {0.:8.3f}{0.:8.3f}{0.:8.3f}\n' for i,res in enumerate(['HSD','HSE','HSP','HID','HIE','HIP','HIS'],1)))
     assert pdb_sequence(p)[0]=='HHHHHHH'
+
+
+def test_physical_dwell_rejects_five_samples_at_200ps():
+    from prism.v2.fastfolding_events import physical_dwell_frames
+    n=physical_dwell_frames(200,{'dwell_ps':1000})
+    assert (n-1)*200>=1000 and (n-2)*200<1000
+    assert extract_episodes([0]*n+[1]*(n-1),n)['episodes']==[]
+    assert len(extract_episodes([0]*n+[1]*n,n)['episodes'])==1
+
+
+def test_censored_unfolded_origin_remains_available_for_regional_events():
+    from prism.v2.fastfolding_events import regional_pathway
+    result=extract_episodes([0,0,0,0,0,0],2)
+    assert result['episodes']==[]
+    observation=result['observations'][0]
+    assert observation==dict(source=0,origin_confirmed=1,end=6,censoring='right')
+    q=np.zeros((6,3));q[2:,0]=.9
+    pathway=regional_pathway(q[1:],np.ones(5,bool),2,.7)
+    assert pathway['formation_frames'][0]==1
+    assert pathway['competing_entry']=='REGION_0_ONLY'
+
+
+def test_both_and_neither_intermediate_entries_are_retained():
+    from prism.v2.fastfolding_events import regional_pathway
+    q=np.array([[0,0,0],[0,0,0],[1,0,1],[1,0,1]],float)
+    result=regional_pathway(q,np.ones(4,bool),2,.7)
+    assert result['intermediate_entry_frames']==dict(REGION_0_ONLY=None,REGION_2_ONLY=None,BOTH=2,NEITHER=0)
+
+
+def test_first_both_entry_is_not_relabelled_by_later_exclusive_entry():
+    from prism.v2.fastfolding_events import regional_pathway
+    q=np.array([[1,0,1],[1,0,1],[1,0,0],[1,0,0]],float)
+    r=regional_pathway(q,np.ones(4,bool),2,.7)
+    assert r['competing_entry']=='BOTH' and r['competing_entry_frame']==0
+    assert r['exclusive_entry']=='REGION_0_ONLY' and r['exclusive_entry_frame']==2

@@ -5,7 +5,7 @@ import subprocess
 import time
 import numpy as np
 from prism.v2.fastfolding_clock_link import read_linked_frame
-from prism.v2.fastfolding_events import geometry_observables,basin_labels,physical_dwell_frames,extract_episodes,regional_pathway
+from prism.v2.fastfolding_events import geometry_observables,basin_labels,physical_dwell_frames,extract_episodes,regional_pathway,target_bin
 from scripts.v5_fastfolding_event_inventory import digest
 
 
@@ -70,14 +70,16 @@ def main():
                 labels=basin_labels(obs['q'],obs['rmsd_nm'],np.ones(stop-first,bool),spec)
                 dwell=physical_dwell_frames(c['step_ps'],spec);episodes=extract_episodes(labels,dwell)
                 pathways=[]
-                for episode in episodes['episodes']:
-                    if episode['source']!=0:continue
-                    lo,hi=episode['departure'],episode['confirmed']+1
-                    pathways.append(regional_pathway(obs['regional_q'][lo:hi],labels[lo:hi]==-1,dwell,spec['regional_formation']['q_min']))
+                for observation in episodes['observations']:
+                    if observation['source']!=0:continue
+                    lo,hi=observation['origin_confirmed'],observation['end']
+                    pathway=regional_pathway(obs['regional_q'][lo:hi],labels[lo:hi]==-1,dwell,spec['regional_formation']['q_min'])
+                    pathway.update(initial_target_bin=list(target_bin(obs['q'][lo],obs['rmsd_nm'][lo],spec['comparable_initial_targets']['q_bin_width'],spec['comparable_initial_targets']['rmsd_nm_bin_width'])),observation_start=lo,observation_end=hi,censoring=observation['censoring'])
+                    pathways.append(pathway)
                 dwell_runs=[];lo=0
                 for j in range(1,len(labels)+1):
                     if j==len(labels) or labels[j]!=labels[lo]:
-                        dwell_runs.append(dict(label=int(labels[lo]),frames=j-lo,duration_ps=(j-lo)*c['step_ps'],
+                        dwell_runs.append(dict(label=int(labels[lo]),frames=j-lo,duration_ps=(j-lo-1)*c['step_ps'],
                                                boundary_censored=lo==0 or j==len(labels)));lo=j
                 row.update(duration_ps=(stop-first-1)*c['step_ps'],dwell_frames=dwell,
                            observables={k:v.tolist() for k,v in obs.items()},labels=labels.tolist(),episodes=episodes,
