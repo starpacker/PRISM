@@ -88,3 +88,15 @@ def test_static_contacts_use_cartesian_atom_pairs():
     a=np.array([[0,0,0],[1,0,0]],float)
     b=np.array([[0,0,0],[0,.1,0],[1,.1,0]],float)
     assert gap.static_contact_count(a,b)==3
+
+
+def test_fold_fitted_hazard_produces_normalized_heldout_distribution():
+    from scripts.v5_atlas_nonlocal_gap_models import fit_hazard,predict_hazard
+    from threadpoolctl import threadpool_limits
+    x=np.array([[0.],[1.],[2.],[3.],[4.],[5.]])
+    t=np.array([1,50,4,50,3,50]);c=np.array(['a','a','b','b','c','c'])
+    with threadpool_limits(limits=1):
+        model=fit_hazard(x,t,c,dict(kind='logistic',C=.1,max_iter=400))
+        p=predict_hazard(model,np.array([[.2],[1.2]]))
+    assert p.shape==(2,50) and np.all(p>0)
+    assert np.allclose(p.sum(axis=1),1)
