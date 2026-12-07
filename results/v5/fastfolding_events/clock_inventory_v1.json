@@ -1,0 +1,221 @@
+{
+  "stage": "CLOCK_PROVENANCE_AUDIT",
+  "code_commit": "1a182735b2c81a0fcdcd5436bc2143deacfb4fcf",
+  "inputs": {
+    "results/v5/fastfolding_audit_v1.json": "77bef0954ccf3cbe54aa6b7cd341584892bbdbfadb3fb44bc656479ab446420a",
+    "/liuyutian/PRISM/scripts/v5_fastfolding_clock_inventory.py": "d58420bd4db743c1b4f6940b35531bfa54910c71d81bb67c3fb7b45e9fba65ea"
+  },
+  "tested_mapping": {
+    "index_offset": 10000,
+    "first_time_ps": 200,
+    "step_ps": 200
+  },
+  "mapping_origin": "Previously registered local clock-link protocol; each alias filename tested, not inferred from frame counts",
+  "aliases": [
+    {
+      "alias": "BBA_325K_102ms",
+      "count": 510650,
+      "unparsed": 0,
+      "observed_raw_index_range": [
+        0,
+        509999
+      ],
+      "nominal_grid_violations": 650
+    },
+    {
+      "alias": "BBA_325K_223ms",
+      "count": 1114545,
+      "unparsed": 0,
+      "observed_raw_index_range": [
+        0,
+        1109999
+      ],
+      "nominal_grid_violations": 4545
+    },
+    {
+      "alias": "BBL_298K_157ms",
+      "count": 782232,
+      "unparsed": 0,
+      "observed_raw_index_range": [
+        0,
+        787055
+      ],
+      "nominal_grid_violations": 8447
+    },
+    {
+      "alias": "BBL_298K_272ms",
+      "count": 1361618,
+      "unparsed": 0,
+      "observed_raw_index_range": [
+        0,
+        1359999
+      ],
+      "nominal_grid_violations": 1618
+    },
+    {
+      "alias": "Homeodomain_360K_129ms",
+      "count": 645806,
+      "unparsed": 0,
+      "observed_raw_index_range": [
+        0,
+        641611
+      ],
+      "nominal_grid_violations": 5806
+    },
+    {
+      "alias": "Homeodomain_360K_198ms",
+      "count": 985374,
+      "unparsed": 0,
+      "observed_raw_index_range": [
+        0,
+        989999
+      ],
+      "nominal_grid_violations": 219
+    },
+    {
+      "alias": "NTL9_355K_376ms",
+      "count": 1883599,
+      "unparsed": 0,
+      "observed_raw_index_range": [
+        0,
+        1879999
+      ],
+      "nominal_grid_violations": 3599
+    },
+    {
+      "alias": "chignolin",
+      "count": 494340,
+      "unparsed": 0,
+      "observed_raw_index_range": [
+        0,
+        521830
+      ],
+      "nominal_grid_violations": 34312
+    },
+    {
+      "alias": "chignolin_340K_106ms",
+      "count": 526845,
+      "unparsed": 0,
+      "observed_raw_index_range": [
+        0,
+        522101
+      ],
+      "nominal_grid_violations": 36845
+    }
+  ],
+  "trajectories": [
+    {
+      "trajectory": "1FME-0-protein",
+      "reference_sha256": "5c178ec77bbe566d996287881e02e71bbceab6fade181406614bc36e82a5802e",
+      "matched_aliases": [],
+      "rejected_aliases": [],
+      "physical_clock_status": "NO_VERIFIED_LOCAL_TIMESTAMP_LINK",
+      "verified_full_duration_ps": null,
+      "limitation": "Only sampled raw geometry/topology correspondence is established; do not extend timing across unverified source intervals or infer dwell times from counts."
+    },
+    {
+      "trajectory": "1FME-1-protein",
+      "reference_sha256": "9c6c5469aad5977a54d39b6495a53c582dc7229c60b1c9b41e051f0ba3d6c4a9",
+      "matched_aliases": [],
+      "rejected_aliases": [],
+      "physical_clock_status": "NO_VERIFIED_LOCAL_TIMESTAMP_LINK",
+      "verified_full_duration_ps": null,
+      "limitation": "Only sampled raw geometry/topology correspondence is established; do not extend timing across unverified source intervals or infer dwell times from counts."
+    },
+    {
+      "trajectory": "2F4K-0-protein",
+      "reference_sha256": "e389943f3e8dca3bd5ab4ca1a498e1dd138e2633d334d6c6504c6c3751aa8c0c",
+      "matched_aliases": [],
+      "rejected_aliases": [],
+      "physical_clock_status": "NO_VERIFIED_LOCAL_TIMESTAMP_LINK",
+      "verified_full_duration_ps": null,
+      "limitation": "Only sampled raw geometry/topology correspondence is established; do not extend timing across unverified source intervals or infer dwell times from counts."
+    },
+    {
+      "trajectory": "2JOF-0-protein",
+      "reference_sha256": "efe2afcca7dc582228de3b47e73f13959d065c6745ce598910987fe5de67b5ae",
+      "matched_aliases": [],
+      "rejected_aliases": [],
+      "physical_clock_status": "NO_VERIFIED_LOCAL_TIMESTAMP_LINK",
+      "verified_full_duration_ps": null,
+      "limitation": "Only sampled raw geometry/topology correspondence is established; do not extend timing across unverified source intervals or infer dwell times from counts."
+    },
+    {
+      "trajectory": "2WAV-0-protein",
+      "reference_sha256": "0fcfaf011afa5c03da27ddb5a380073372ba5543847b02eaaed2fbdcf1e418b4",
+      "matched_aliases": [],
+      "rejected_aliases": [],
+      "physical_clock_status": "NO_VERIFIED_LOCAL_TIMESTAMP_LINK",
+      "verified_full_duration_ps": null,
+      "limitation": "Only sampled raw geometry/topology correspondence is established; do not extend timing across unverified source intervals or infer dwell times from counts."
+    },
+    {
+      "trajectory": "2WAV-1-protein",
+      "reference_sha256": "e53350900da1a967ec3171b8a33509ad6e7f36d83bb1d9ff190a3c2dca02359c",
+      "matched_aliases": [],
+      "rejected_aliases": [],
+      "physical_clock_status": "NO_VERIFIED_LOCAL_TIMESTAMP_LINK",
+      "verified_full_duration_ps": null,
+      "limitation": "Only sampled raw geometry/topology correspondence is established; do not extend timing across unverified source intervals or infer dwell times from counts."
+    },
+    {
+      "trajectory": "A3D-0-protein",
+      "reference_sha256": "899470d62587f57b1793886fb128670da5046e74aa59c93435947b1470f95911",
+      "matched_aliases": [],
+      "rejected_aliases": [],
+      "physical_clock_status": "NO_VERIFIED_LOCAL_TIMESTAMP_LINK",
+      "verified_full_duration_ps": null,
+      "limitation": "Only sampled raw geometry/topology correspondence is established; do not extend timing across unverified source intervals or infer dwell times from counts."
+    },
+    {
+      "trajectory": "A3D-1-protein",
+      "reference_sha256": "5933116ff56e530562446caf94d71413a1b9ca4b786cdcee5cdeb97cc0d2fcca",
+      "matched_aliases": [],
+      "rejected_aliases": [],
+      "physical_clock_status": "NO_VERIFIED_LOCAL_TIMESTAMP_LINK",
+      "verified_full_duration_ps": null,
+      "limitation": "Only sampled raw geometry/topology correspondence is established; do not extend timing across unverified source intervals or infer dwell times from counts."
+    },
+    {
+      "trajectory": "CLN025-0-protein",
+      "reference_sha256": "42e8603ad55aac6b2d29ea35062aab965c82d48e8418a26240d0b6c4bb01ef61",
+      "matched_aliases": [],
+      "rejected_aliases": [],
+      "physical_clock_status": "NO_VERIFIED_LOCAL_TIMESTAMP_LINK",
+      "verified_full_duration_ps": null,
+      "limitation": "Only sampled raw geometry/topology correspondence is established; do not extend timing across unverified source intervals or infer dwell times from counts."
+    },
+    {
+      "trajectory": "GTT-0-protein",
+      "reference_sha256": "eb91f80c57e6c500fefa861d111b90aa520cd41674a6965ceaca3659f1ecd6c0",
+      "matched_aliases": [],
+      "rejected_aliases": [],
+      "physical_clock_status": "NO_VERIFIED_LOCAL_TIMESTAMP_LINK",
+      "verified_full_duration_ps": null,
+      "limitation": "Only sampled raw geometry/topology correspondence is established; do not extend timing across unverified source intervals or infer dwell times from counts."
+    },
+    {
+      "trajectory": "GTT-1-protein",
+      "reference_sha256": "3577b0c56cd7be582530b6a29c7c5f43347daf0e6498bf03164411fcc958b565",
+      "matched_aliases": [],
+      "rejected_aliases": [],
+      "physical_clock_status": "NO_VERIFIED_LOCAL_TIMESTAMP_LINK",
+      "verified_full_duration_ps": null,
+      "limitation": "Only sampled raw geometry/topology correspondence is established; do not extend timing across unverified source intervals or infer dwell times from counts."
+    },
+    {
+      "trajectory": "NTL9-0-protein",
+      "reference_sha256": "39abfd1076afae0048649515b93c064607e09fd3a42eb6e5065ffafe8f68a27e",
+      "matched_aliases": [],
+      "rejected_aliases": [],
+      "physical_clock_status": "NO_VERIFIED_LOCAL_TIMESTAMP_LINK",
+      "verified_full_duration_ps": null,
+      "limitation": "Only sampled raw geometry/topology correspondence is established; do not extend timing across unverified source intervals or infer dwell times from counts."
+    }
+  ],
+  "wall_seconds": 634.0894000818953,
+  "cpu_seconds": 39.982104379,
+  "gpu_hours": 0,
+  "downloaded_bytes": 0,
+  "training_cost": 0
+}

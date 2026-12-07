@@ -1,6 +1,6 @@
 {
   "stage": "STATIC_SOURCE_SCREEN",
-  "code_commit": "31ba0035173964cc0c9c60813d3c1754f2ebf51e",
+  "code_commit": "1a182735b2c81a0fcdcd5436bc2143deacfb4fcf",
   "inputs": {
     "/liuyutian/protein_jepa/datasets/ATLAS/16pk_A/16pk_A.pdb": "a26903bdb3f1c86e706f078c688d33b27d20dae9c8a3d290a011f1abe94bda9f",
     "/liuyutian/protein_jepa/datasets/ATLAS/1a62_A/1a62_A.pdb": "895e1b285104395d06bf19261632e8596bfc8faa8784c0208580454677725893",
@@ -1507,7 +1507,7 @@
     "results/benchmark/atlas_confirmation_roster_v1/config.json": "b847e2303f0fea1e6f09ebfcd567478c02ff12588f9d1ab1d0bb3ad000e0ed12",
     "results/v5/fastfolding_audit_v1.json": "77bef0954ccf3cbe54aa6b7cd341584892bbdbfadb3fb44bc656479ab446420a",
     "/liuyutian/protein_jepa_frame/artifacts/ipa_gle_clean/local_msa_queries_seqcanon5298_v1/queries.fasta": "32a32c876a46a0bdec472ea2caebcf6f0bae282b178bfac097d7c07fc39cbc9f",
-    "/liuyutian/PRISM/scripts/v5_fastfolding_static_screen.py": "b8f12b31bdcc33329c5b9af3591da318719ca2aca2de2d8902d174f63bd17874"
+    "/liuyutian/PRISM/scripts/v5_fastfolding_static_screen.py": "f274637688606460bd5de4f94c53a4bdfeed956991665de5469f87c6ce72ca7f"
   },
   "mmseqs_version": "0a0e39f2ea281ada5688b14943b1030a4d780213",
   "missing_sequences": [],
@@ -1528,7 +1528,7 @@
     "--format-output",
     "query,target,pident,qcov,tcov,evalue"
   ],
-  "hits_tsv": "FastFolding:1FME-0-protein\tFastFolding:1FME-0-protein\t100.000\t1.000\t1.000\t9.283E-14\nFastFolding:1FME-0-protein\tFastFolding:1FME-1-protein\t100.000\t1.000\t1.000\t9.283E-14\nFastFolding:2WAV-0-protein\tFastFolding:2WAV-0-protein\t100.000\t1.000\t1.000\t3.741E-26\nFastFolding:2WAV-0-protein\tFastFolding:2WAV-1-protein\t100.000\t1.000\t1.000\t3.741E-26\nFastFolding:2WAV-0-protein\tmdCATH:1balA00\t95.500\t0.957\t0.882\t5.564E-23\nFastFolding:CLN025-0-protein\tFastFolding:CLN025-0-protein\t100.000\t1.000\t1.000\t7.336E-04\nFastFolding:GTT-1-protein\tFastFolding:GTT-0-protein\t100.000\t1.000\t1.000\t4.722E-21\nFastFolding:GTT-1-protein\tFastFolding:GTT-1-protein\t100.000\t1.000\t1.000\t4.722E-21\nFastFolding:GTT-1-protein\tATLAS:7lp1_A\t46.800\t0.914\t0.821\t3.174E-06\nFastFolding:2F4K-0-protein\tFastFolding:2F4K-0-protein\t100.000\t1.000\t1.000\t3.482E-17\nFastFolding:A3D-1-protein\tFastFolding:A3D-0-protein\t100.000\t1.000\t1.000\t5.372E-41\nFastFolding:A3D-1-protein\tFastFolding:A3D-1-protein\t100.000\t1.000\t1.000\t5.372E-41\nFastFolding:2JOF-0-protein\tFastFolding:2JOF-0-protein\t100.000\t1.000\t1.000\t4.371E-10\nFastFolding:2WAV-1-protein\tFastFolding:2WAV-0-protein\t100.000\t1.000\t1.000\t3.741E-26\nFastFolding:2WAV-1-protein\tFastFolding:2WAV-1-protein\t100.000\t1.000\t1.000\t3.741E-26\nFastFolding:2WAV-1-protein\tmdCATH:1balA00\t95.500\t0.957\t0.882\t5.564E-23\nFastFolding:GTT-0-protein\tFastFolding:GTT-0-protein\t100.000\t1.000\t1.000\t4.722E-21\nFastFolding:GTT-0-protein\tFastFolding:GTT-1-protein\t100.000\t1.000\t1.000\t4.722E-21\nFastFolding:GTT-0-protein\tATLAS:7lp1_A\t46.800\t0.914\t0.821\t3.174E-06\nFastFolding:1FME-1-protein\tFastFolding:1FME-0-protein\t100.000\t1.000\t1.000\t9.283E-14\nFastFolding:1FME-1-protein\tFastFolding:1FME-1-protein\t100.000\t1.000\t1.000\t9.283E-14\nFastFolding:A3D-0-protein\tFastFolding:A3D-0-protein\t100.000\t1.000\t1.000\t5.372E-41\nFastFolding:A3D-0-protein\tFastFolding:A3D-1-protein\t100.000\t1.000\t1.000\t5.372E-41\nFastFolding:NTL9-0-protein\tFastFolding:NTL9-0-protein\t100.000\t1.000\t1.000\t1.198E-21\nFastFolding:NTL9-0-protein\tATLAS:2hba_A\t100.000\t1.000\t0.750\t1.198E-21\nFastFolding:NTL9-0-protein\tmdCATH:2hbaA00\t100.000\t1.000\t0.750\t1.198E-21\n",
+  "hits_tsv": "FastFolding:1FME-0-protein\tFastFolding:1FME-0-protein\t100.000\t1.000\t1.000\t9.283E-14\nFastFolding:1FME-0-protein\tFastFolding:1FME-1-protein\t100.000\t1.000\t1.000\t9.283E-14\nFastFolding:A3D-0-protein\tFastFolding:A3D-0-protein\t100.000\t1.000\t1.000\t5.372E-41\nFastFolding:A3D-0-protein\tFastFolding:A3D-1-protein\t100.000\t1.000\t1.000\t5.372E-41\nFastFolding:GTT-0-protein\tFastFolding:GTT-0-protein\t100.000\t1.000\t1.000\t1.968E-22\nFastFolding:GTT-0-protein\tFastFolding:GTT-1-protein\t100.000\t1.000\t1.000\t1.968E-22\nFastFolding:GTT-0-protein\tATLAS:7lp1_A\t50.000\t0.914\t0.821\t1.282E-07\nFastFolding:2JOF-0-protein\tFastFolding:2JOF-0-protein\t100.000\t1.000\t1.000\t4.371E-10\nFastFolding:2WAV-0-protein\tFastFolding:2WAV-0-protein\t100.000\t1.000\t1.000\t2.149E-27\nFastFolding:2WAV-0-protein\tFastFolding:2WAV-1-protein\t100.000\t1.000\t1.000\t2.149E-27\nFastFolding:2WAV-0-protein\tmdCATH:1balA00\t97.700\t0.957\t0.882\t3.190E-24\nFastFolding:NTL9-0-protein\tFastFolding:NTL9-0-protein\t100.000\t1.000\t1.000\t1.198E-21\nFastFolding:NTL9-0-protein\tATLAS:2hba_A\t100.000\t1.000\t0.750\t1.198E-21\nFastFolding:NTL9-0-protein\tmdCATH:2hbaA00\t100.000\t1.000\t0.750\t1.198E-21\nFastFolding:1FME-1-protein\tFastFolding:1FME-0-protein\t100.000\t1.000\t1.000\t9.283E-14\nFastFolding:1FME-1-protein\tFastFolding:1FME-1-protein\t100.000\t1.000\t1.000\t9.283E-14\nFastFolding:2WAV-1-protein\tFastFolding:2WAV-0-protein\t100.000\t1.000\t1.000\t2.149E-27\nFastFolding:2WAV-1-protein\tFastFolding:2WAV-1-protein\t100.000\t1.000\t1.000\t2.149E-27\nFastFolding:2WAV-1-protein\tmdCATH:1balA00\t97.700\t0.957\t0.882\t3.190E-24\nFastFolding:CLN025-0-protein\tFastFolding:CLN025-0-protein\t100.000\t1.000\t1.000\t7.336E-04\nFastFolding:GTT-1-protein\tFastFolding:GTT-0-protein\t100.000\t1.000\t1.000\t1.968E-22\nFastFolding:GTT-1-protein\tFastFolding:GTT-1-protein\t100.000\t1.000\t1.000\t1.968E-22\nFastFolding:GTT-1-protein\tATLAS:7lp1_A\t50.000\t0.914\t0.821\t1.282E-07\nFastFolding:2F4K-0-protein\tFastFolding:2F4K-0-protein\t100.000\t1.000\t1.000\t1.986E-18\nFastFolding:A3D-1-protein\tFastFolding:A3D-0-protein\t100.000\t1.000\t1.000\t5.372E-41\nFastFolding:A3D-1-protein\tFastFolding:A3D-1-protein\t100.000\t1.000\t1.000\t5.372E-41\n",
   "exact_edges": [
     [
       "FastFolding:1FME-0-protein",
@@ -1661,7 +1661,7 @@
     {
       "key": "FastFolding:2F4K-0-protein",
       "trajectory": "2F4K-0-protein",
-      "sequence": "LSDEDFKAVFGMTRSAFANLPLWXQQXLXKEKGLF",
+      "sequence": "LSDEDFKAVFGMTRSAFANLPLWXQQHLXKEKGLF",
       "residue_keys": [
         "LEU X  42A",
         "SER X  43A",
@@ -1744,7 +1744,7 @@
     {
       "key": "FastFolding:2WAV-0-protein",
       "trajectory": "2WAV-0-protein",
-      "sequence": "GSQNNDALSPAIRRLLAEWNLDASAIKGTGVGGRLTREDVEKXLAKA",
+      "sequence": "GSQNNDALSPAIRRLLAEWNLDASAIKGTGVGGRLTREDVEKHLAKA",
       "residue_keys": [
         "GLY A 124A",
         "SER A 125A",
@@ -1807,7 +1807,7 @@
     {
       "key": "FastFolding:2WAV-1-protein",
       "trajectory": "2WAV-1-protein",
-      "sequence": "GSQNNDALSPAIRRLLAEWNLDASAIKGTGVGGRLTREDVEKXLAKA",
+      "sequence": "GSQNNDALSPAIRRLLAEWNLDASAIKGTGVGGRLTREDVEKHLAKA",
       "residue_keys": [
         "GLY A 124A",
         "SER A 125A",
@@ -2070,7 +2070,7 @@
     {
       "key": "FastFolding:GTT-0-protein",
       "trajectory": "GTT-0-protein",
-      "sequence": "GSKLPPGWEKRMSRDGRVYYFNXITGTTQFERPSG",
+      "sequence": "GSKLPPGWEKRMSRDGRVYYFNHITGTTQFERPSG",
       "residue_keys": [
         "GLY P   1A",
         "SER P   2A",
@@ -2121,7 +2121,7 @@
     {
       "key": "FastFolding:GTT-1-protein",
       "trajectory": "GTT-1-protein",
-      "sequence": "GSKLPPGWEKRMSRDGRVYYFNXITGTTQFERPSG",
+      "sequence": "GSKLPPGWEKRMSRDGRVYYFNHITGTTQFERPSG",
       "residue_keys": [
         "GLY P   1A",
         "SER P   2A",
@@ -2227,8 +2227,8 @@
   ],
   "coordinate_trajectories_opened": false,
   "confirmation_outcomes_opened": false,
-  "wall_seconds": 17.656693844124675,
-  "cpu_seconds": 4.814671574,
+  "wall_seconds": 42.47011841181666,
+  "cpu_seconds": 11.592298099999999,
   "downloaded_bytes": 0,
   "gpu_hours": 0
 }

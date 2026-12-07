@@ -194,3 +194,29 @@ are still live; no candidate table or coverage results are claimed here.
 Integrity has now completed 10/12 sources; GTT-0 source scan took 206.58 s.
 Clock inventory is still scanning explicit timestamp exports. Both live
 processes were re-polled, without restarting either on observation timeout.
+
+## Clock inventory terminal and native-reference provenance
+
+Timestamp inventory session 37509 completed in 634.09 s wall time. All nine
+aliases contain filenames violating the old uniform clock mapping, so this
+first inventory skipped anchor matching for every alias. This establishes a
+problem with full-clock extrapolation, not an absence of valid timestamped
+subsets. A follow-up must verify consistent anchors and characterize the
+violating filenames. Do not claim the existing certified short windows are
+invalid solely from the full-directory result.
+
+Located local FoldFlow experimental-reference inputs and find_native.py.
+The latter selects near-experimental MD frames from target trajectories;
+those min_RMSD products must not define evaluation-native references.
+`native_inventory_v1.json` records direct static-reference candidate sequences,
+coordinates, hashes, exact matches and genuine variants. Experimental identity
+and modified-residue correspondence still require explicit verification.
+
+Corrected static screening to normalize HSD/HSE/HSP and HID/HIE/HIP to H.
+The original parser had encoded noncanonical histidine names as X. Repeated
+full static screening finds the same connected components and no sealed
+members; grouped roles were revalidated before event fitting/scoring (none
+has occurred). NLE remains nonstandard, not silently converted. Added a
+histidine-alias regression; targeted event/coverage suite: 28 passed in 0.53 s.
+All earlier static outputs remain recoverable in Git history. Integrity
+session 1170 is still live, with 11/12 trajectories complete.

@@ -1,6 +1,6 @@
 {
   "schema": "goal4.1-source-roles-v1",
-  "screen_sha256": "60f27cf14ddd6689c6b07d38f58e33b0567b95dc2f1ea1756c47aea2c31beff9",
+  "screen_sha256": "50aff471d28dc819f69ed30b354198c2bc20ad5f4a99c880906187127bb96d38",
   "rule": "Sort connected static components by SHA256(goal4.1-v1: + comma-joined members); first floor(3N/5) train, remaining coverage evaluation",
   "frozen_before_dynamic_reads": true,
   "independent_replica_claim": false,
@@ -117,5 +117,6 @@
       "role": "coverage_evaluation",
       "dynamic_access": "DEVELOPMENT_AUDIT_ONLY"
     }
-  ]
+  ],
+  "histidine_normalization_revalidation": "All CHARMM/AMBER histidine aliases mapped to H; components unchanged; no event fitting or scoring before revalidation"
 }

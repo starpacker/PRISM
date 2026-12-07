@@ -32,7 +32,7 @@ def digest(p):
 def pdb_sequence(p):
     lines = Path(p).read_text().splitlines()
     keys = [line[17:27] for line in lines if line.startswith('ATOM') and line[12:16] == ' CA ']
-    return ''.join(seq1(key[:3]) for key in keys), keys
+    return ''.join(seq1(key[:3], custom_map={'HSD':'H','HSE':'H','HSP':'H','HID':'H','HIE':'H','HIP':'H'}) for key in keys), keys
 
 
 def main():
@@ -72,7 +72,7 @@ def main():
                     residues = [line[17:20].strip() for i,line in enumerate(records) if i == 0 or keys[i] != keys[i-1]]
                     if len(residues) != g.attrs['numResidues']:
                         raise ValueError('Topology residue count mismatch')
-                    seq = ''.join(seq1(r,custom_map={'HSD':'H','HSE':'H','HSP':'H'}) for r in residues)
+                    seq = ''.join(seq1(r,custom_map={'HSD':'H','HSE':'H','HSP':'H','HID':'H','HIE':'H','HIP':'H'}) for r in residues)
                 inputs[str(p)+':pdbProteinAtoms'] = sha256(content.encode()).hexdigest()
         else:
             p = Path(config['paths']['atlas']) / row['system'] / (row['system']+'.pdb')

@@ -156,3 +156,10 @@ def test_comparable_target_bins_are_fixed_and_missing_rejected():
     from prism.v2.fastfolding_events import target_bin
     assert target_bin(.12,.23,.05,.1)==(2,2)
     with pytest.raises(ValueError): target_bin(np.nan,.2,.05,.1)
+
+
+def test_static_reference_histidine_aliases_are_not_unknown(tmp_path):
+    from scripts.v5_fastfolding_static_screen import pdb_sequence
+    p=tmp_path/'reference.pdb'
+    p.write_text(''.join(f'ATOM  {i:5d}  CA  {res} A{i:4d}    {0.:8.3f}{0.:8.3f}{0.:8.3f}\n' for i,res in enumerate(['HSD','HSE','HSP','HID','HIE','HIP','HIS'],1)))
+    assert pdb_sequence(p)[0]=='HHHHHHH'
