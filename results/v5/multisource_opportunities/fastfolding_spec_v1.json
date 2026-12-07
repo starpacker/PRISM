@@ -1,0 +1,12 @@
+{
+  "scope": "Bounded FastFolding recovery and reuse of frozen CLN025 long evaluation windows only",
+  "primary_source": "1FME-1-protein",
+  "primary_role": "Frozen train/development",
+  "anomaly_rule": "Use all five previously frozen BBA_325K_102ms anomaly samples from clock_anchors_v1; compare geometry against original-offset raw index and timestamp-derived raw index. Test nominal sibling independently; never select a timestamp only for nominal-grid agreement. Frame-identity hypotheses are not clock certificates.",
+  "long_window_config": "results/benchmark/fastfolding_cln025_long_v1.config.json",
+  "long_window_config_sha256": "5944155d58ae13e8b7da1c169d820e7230738ea9be5989e5a8a43ff93c2d6478",
+  "CLN025_role": "Coverage evaluation only: no threshold fitting or development choices; original first-frame list and102ns observed span preserved",
+  "long_label_rule": "Apply Goal4.1 spec revision1.2 unchanged;1ns dwell spans six200ps observations. Do not import historical counts under incompatible rules.",
+  "recovery_rule": "Original source physical-clock provenance must be available to certify new continuous segments. Otherwise RECOVERY_PARTIAL/BLOCKED, preserving known individually verified windows",
+  "maximum_new_source_scan": "No exhaustive source/cache scan. Bounded metadata discovery and fixed anomaly samples; optional registered long-window per-frame revalidation only."
+}
