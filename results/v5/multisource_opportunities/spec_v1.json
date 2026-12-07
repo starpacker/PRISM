@@ -1,0 +1,129 @@
+{
+  "schema": "goal4.1-R-multisource-spec-v1",
+  "registered_before_new_event_results": true,
+  "reference_commit": "648bcd9bb6ff57de3f0bffbef15f3fb7aef8ce6a",
+  "code_commit": "648bcd9bb6ff57de3f0bffbef15f3fb7aef8ce6a",
+  "budget": {
+    "started_utc": "2026-12-07 12:45:08 UTC",
+    "deadline_utc": "2026-12-07 14:45:08 UTC",
+    "maximum_wall_seconds": 7200,
+    "guidelines_minutes": {
+      "ATLAS": 30,
+      "mdCATH": 45,
+      "FastFolding": 25,
+      "integration": 20
+    },
+    "on_expiry": "Stop dynamic reads and checkpoint RESOURCE_LIMIT_REACHED; do not manufacture a scientific result"
+  },
+  "seed": 20261207,
+  "input_sha256": {
+    "goal_01.md": "06d3481d8b3a28195d57bf48ef1ff15ea21fde381b887dbacdfaf92fd12f0822",
+    "data/splits/global_canonical.json": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+    "results/benchmark/development_tasks_release_v1/index.json": "f8b3676c62677d6bcdb5e4399abca799c77ccd367b013568b57be9c22c306084",
+    "results/benchmark/mdcath_t07_unseen_expansion_v1.config.json": "cbd9bc31b0100e273dda1c586864bf79f4c92950287c759a6f77facaab18b5b0",
+    "results/benchmark/atlas_t03_rotamer_v1/config.json": "d19def0b017c9719ddeabf902998a96dedd34af69b01490b5cb7b64e70522947",
+    "results/benchmark/atlas_v3_joint_angular_v1/config.json": "1f2b5ea82fbead5d267ce528c4989219905486b1f2afb2ad2a164f9487ec9686",
+    "results/v5/fastfolding_events/spec_v1.json": "5544e4be1896715bbd8755f9cc57ac94151e18442fc6b4f68fe85da0caa27edc",
+    "results/v5/fastfolding_events/source_roles_v1.json": "fee64c2de117205feb8045d6994c16c6d4add2e6d10c7257c14820de55878b5c",
+    "results/v5/fastfolding_events/acceptance_audit_v1.json": "1e0d94c930374b1eb5112a085283f533a6991f623e23a4752c2bd216614b1f00"
+  },
+  "restrictions": [
+    "No predictive model fitting/scoring",
+    "No neural training/GPU experiment",
+    "No data/model download",
+    "No OpenMM or new MD",
+    "No sealed confirmation outcome access",
+    "No original data writes",
+    "No repeat exhaustive integrity scans",
+    "No Goal4.2 execution"
+  ],
+  "prioritization": {
+    "frozen_order": [
+      "verified physical clock/provenance",
+      "independent cluster and mother-source coverage",
+      "event counts and branch balance/censoring",
+      "physical interpretability",
+      "strong target-history observability",
+      "equal-budget and wrong-region control availability",
+      "gap-test feasibility"
+    ],
+    "tie_break": "lexicographic task ID; no predictive score fields accepted",
+    "maximum_selections": 3,
+    "go_condition": "At least one representation-discovery candidate meets all applicable prerequisites; stress-test-only eligibility cannot trigger GO"
+  },
+  "inherited_coverage_floors": {
+    "ATLAS": {
+      "positive_events": 50,
+      "positive_clusters": 10
+    },
+    "mdCATH_T07": {
+      "distinct_region_episodes": 50,
+      "positive_clusters": 10
+    },
+    "FastFolding": "spec_v1 revision1.2 directional20, each branch10, independent mother sources2; no weakening"
+  },
+  "new_competing_protocol": {
+    "dataset": "mdCATH",
+    "cohort": "All128 frozen unseen-expansion domains, only non-heldout queries; all static failures remain in denominator. Canonical and all sealed-source membership must be checked before dynamic reads. Historical train96 sources may be reused separately, never pooled as independence.",
+    "static_regions": "Choose first and last nonoverlapping eligible registered H/E regions in residue order, each >=6 residues and separated by >=10 sequence positions. Exclude heldout queries. No outcome-dependent choice.",
+    "observable": "Fraction of residues losing original reference DSSP class; reuse T07 native DSSP/identity evaluator. New task is competition/recovery, not repeat continuous globalQ/localhelix prediction.",
+    "temperature_K": [
+      320,
+      413,
+      450
+    ],
+    "temperatures_pooled": false,
+    "sampling_ns": 1,
+    "prefix_ns": 2,
+    "origins_ns": [
+      2,
+      36,
+      68
+    ],
+    "horizon_ns": 16,
+    "destabilized_loss_fraction_min": 0.25,
+    "initial_eligibility": "Both regions <0.25 loss at origin and preceding sample; full historical prefix and future clock available",
+    "dwell_ns": 2,
+    "dwell_observations": 3,
+    "event_onset": "First sample of qualifying run confirmed within horizon. No sub-ns ordering claim.",
+    "categories": [
+      "REGION_A_FIRST",
+      "REGION_B_FIRST",
+      "SIMULTANEOUS",
+      "CENSORED",
+      "UNRESOLVED"
+    ],
+    "recovery": "After first qualifying destabilization retain subsequent qualifying recovery below0.25, persistent/no-recovery, censoring and insufficient follow-up separately; never require completed unfolding for risk eligibility",
+    "new_competing_floors": {
+      "each_exclusive_branch_events": 50,
+      "each_exclusive_branch_positive_clusters": 10,
+      "minimum_total_eligible_origins": 100,
+      "maximum_censoring_rate": 0.8
+    },
+    "independence": "Overlapping windows/regions not independent episodes; deduplicate source/region/onset and retain all origin outcomes. Bootstrap/ESS not fit; ESS unresolved unless audited. Numerical replicas are source labels, not independence certificates."
+  },
+  "ATLAS_protocol": {
+    "reuse": "Original T03 single-site/T04/contact and paired AST risk sets/coverage labels only; do not load model score/probability files. Register any new region/gating definitions separately before new dynamic labels.",
+    "coupled_role": "AND/OR/order/delay competitors are propagator stress tests unless future representation-specific evidence qualifies them",
+    "static_auxiliary_survey": "Named nonlocal contacts/distances/orientations/connectivity; must be executable from static topology + permitted prefix. Geometry alone does not prove causal gating.",
+    "cryptic_pocket": "Deferred LABEL_UNRESOLVED without validated independent cavity evaluator; no distance substitute",
+    "previously_rejected": "Continuous global Q/localhelix protocols, original T03/additional-coordinate claims and rejected loop expressiveness/gap tasks retain their published status; event coverage alone does not reverse rejection"
+  },
+  "FastFolding_protocol": {
+    "priority_source": "1FME-1-protein",
+    "alias": "BBA_325K_102ms",
+    "role": "Frozen train/development only",
+    "procedure": "Bounded local provenance/script discovery; assess duplicate timestamp candidates using origin evidence, not nominal-grid choice. Certify only continuous source/clock-consistent segments, split ambiguity/gaps. Reuse existing audits and verified windows.",
+    "fallback_status": [
+      "RECOVERY_BLOCKED",
+      "RECOVERY_PARTIAL"
+    ],
+    "CLN025": "Preserve coverage-evaluation role; optional remeasurement of prior frozen long windows only, no threshold/choice development."
+  },
+  "scientific_outcomes": [
+    "GO_TO_GOAL_4_2",
+    "PARTIAL_OPPORTUNITY",
+    "NO_ELIGIBLE_TASK",
+    "RESOURCE_LIMIT_REACHED"
+  ]
+}
