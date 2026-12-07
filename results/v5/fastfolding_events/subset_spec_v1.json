@@ -1,0 +1,13 @@
+{
+  "scope": "Supplementary scoring of all previously frozen CLN025 and 1FME-1 native-clock development windows; not replacement for full-source coverage",
+  "inputs": {
+    "results/benchmark/fastfolding_cln025_native_v1.config.json": "872df609a41e8e99bd596a4625951475b0096d136faad38966fdbea2e8d415ae",
+    "results/benchmark/fastfolding_t01_linked_native_v1.config.json": "6d11d5dc5cf22528277a28ee41b8583c261499c980fee3a21cdaf9985bf72009"
+  },
+  "window_rule": "Use every candidate_first_frames for CLN025-0 and 1FME-1 from the old configs, exactly 91 consecutive raw frames each; reverify every frame clock/identity/geometry and cache correspondence before scoring",
+  "selection": "No new windows chosen using observables or outcomes",
+  "thresholds": "Unchanged spec_v1 fixed basins and 1000 ps dwell; no fitting",
+  "independence": "Merge overlapping intervals before episode counts; retain censoring at gaps; independent mother-source and ESS remain unverified",
+  "native_reference": "Direct local static experimental-reference candidate, exact residue sequence; never target-MD min_RMSD selection",
+  "outputs": "Per-window raw observables, labels, completed and censored episodes, regional order; subset-only exposure and counts. No full-source inference or task admission."
+}
