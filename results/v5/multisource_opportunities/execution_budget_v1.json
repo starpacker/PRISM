@@ -1,0 +1,31 @@
+{
+  "started_utc": "2026-12-07 12:45:08 UTC",
+  "audit_utc": "2026-12-07 13:59:04 UTC",
+  "deadline_utc": "2026-12-07 14:45:08 UTC",
+  "measured_elapsed_wall_seconds": 4436.708308,
+  "wall_cap_seconds": 7200,
+  "budget_exceeded": false,
+  "measured_stage_costs": {
+    "atlas_coverage_v1": {
+      "wall_seconds": 1.8910412630066276,
+      "cpu_seconds": 1.5355574420000004
+    },
+    "atlas_expressiveness_v1": {
+      "wall_seconds": 7.150611042976379,
+      "cpu_seconds": 5.010345415000001
+    },
+    "mdcath_coverage_v1": {
+      "wall_seconds": 30.634413631632924,
+      "cpu_seconds": 9.795714597
+    },
+    "fastfolding_recovery_v1": {
+      "wall_seconds": 53.07943402789533,
+      "cpu_seconds": 14.119696002
+    },
+    "decision_v1": {
+      "integration_wall_seconds": 0.10009763762354851,
+      "integration_cpu_seconds": 0.06671485999999982
+    }
+  },
+  "note": "Total wall includes reading/implementation/review/waits. Per-stage parent CPU is measured; no exhaustive aggregate CPU meter. Historical stages reused; no new dataset/model download or GPU experiment."
+}

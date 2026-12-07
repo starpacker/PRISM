@@ -1,0 +1,14 @@
+{
+  "dataset": "mdCATH",
+  "physical_sampling_ns": 1,
+  "primary_source_title": "mdCATH: A Large-Scale MD Dataset for Data-Driven Computational Biophysics",
+  "doi": "10.1038/s41597-024-04140-z",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11604666/",
+  "evidence_quote": "records coordinates and forces every 1 ns",
+  "locator": "Article abstract; Table1 caption independently states1frame corresponds to1ns",
+  "verification_scope": "Primary article indexed abstract/table corroborates the inherited1ns native T07 interval. It does not certify every local file timestamp/continuity or independent replicas. Local protein-only HDF5 lacks per-frame times; fixed source stat/topology and registered import protocol remain necessary.",
+  "access_limit": "Publisher page unavailable and PMC full HTML returned a browser challenge; primary-source indexed abstract/table excerpts inspected. No full-text inspection claim.",
+  "local_readme": "/liuyutian/protein_jepa/datasets/mdCATH/repo/README.md",
+  "local_readme_sha256": "73fad1f8acb7cae01fbb11f7e7429597205b2d3a0644f47a4ce2575f2eec9321",
+  "new_trajectory_or_model_downloads": 0
+}

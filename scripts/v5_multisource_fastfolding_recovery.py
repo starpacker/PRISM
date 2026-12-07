@@ -10,8 +10,17 @@ from scripts.v5_fastfolding_subset_events import json_safe
 from scripts.v5_multisource_opportunity_screen import BASE,check_budget,digest,_first_run
 
 
+def verify_roles(records):
+    by={r['trajectory']:r['role'] for r in records}
+    if len(by)!=len(records) or by.get('1FME-1-protein')!='train_development' or by.get('CLN025-0-protein')!='coverage_evaluation':
+        raise ValueError('Frozen FastFolding source roles prohibit this phase')
+    return by
+
+
 def recover():
     check_budget();start,cpu=time.perf_counter(),time.process_time()
+    rolespath=Path('results/v5/fastfolding_events/source_roles_v1.json')
+    verify_roles(json.loads(rolespath.read_text())['sources'])
     regpath=BASE/'fastfolding_spec_v1.json';registration=json.loads(regpath.read_text())
     source=Path('/liuyutian/folddata/FastFolding/1FME-1-protein');alias=Path('/liuyutian/folddata/preprocessed/preprocessedfold/BBA_325K_102ms')
     rawref=(source/'1FME-1-protein_ref.pdb').read_bytes()

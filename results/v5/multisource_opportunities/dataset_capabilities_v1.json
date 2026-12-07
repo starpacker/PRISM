@@ -1,6 +1,6 @@
 {
   "schema": "goal4.1-R-capability-matrix-v1",
-  "stage": "EXISTING_ASSET_INVENTORY_NOT_FINAL_SCREEN",
+  "stage": "COMPLETED_BOUNDED_SCREEN_WITH_EXPLICIT_SCOPE",
   "code_commit": "9880e113d80de0252c7215d91f68da6d95e4a837",
   "input_sha256": {
     "goal_01.md": "06d3481d8b3a28195d57bf48ef1ff15ea21fde381b887dbacdfaf92fd12f0822",
@@ -25,7 +25,7 @@
         "test": 197
       },
       "scientifically_eligible_systems": null,
-      "eligibility_status": "SCREENING_NOT_COMPLETED",
+      "eligibility_status": "No representation-discovery task certified; system-level eligibility is task-specific, not inferred from directories",
       "independent_mother_count": null,
       "independence_note": "A numeric replica, directory, temperature or frame count is not evidence of independent mother trajectories; development protocols and source identity are recorded separately",
       "cross_dataset_note": "Canonical components may span datasets; per-dataset cluster counts are not additive",
@@ -74,7 +74,29 @@
         "Five original auxiliary task claims rejected under hard-task admission",
         "Aligned-loop expressiveness unresolved/rejected gap evidence",
         "Cryptic pockets deferred: no validated independent cavity evaluator/labels"
-      ]
+      ],
+      "task_registry_entries": 23,
+      "screening_status_counts": {
+        "PREVIOUSLY_REJECTED": 6,
+        "COVERAGE_ONLY": 3,
+        "ELIGIBLE_AS_PROPAGATOR_STRESS_TEST": 10,
+        "INSUFFICIENT_EVENTS": 2,
+        "LABEL_UNRESOLVED": 1,
+        "EXPRESSIVENESS_LIMITED": 1
+      },
+      "available_system_index": {
+        "path": "data/splits/global_canonical.json",
+        "filter_dataset": "ATLAS",
+        "sha256": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679"
+      },
+      "simulation_conditions": {
+        "temperature_K": 300,
+        "temperature_provenance": "Existing frozen source protocol; no pooling of conditions",
+        "forcefield": null,
+        "ensemble": null,
+        "pressure_bar": null,
+        "note": "Other original simulation parameters were not independently re-certified in this bounded screen; source dataset/protocol references retained."
+      }
     },
     {
       "dataset": "mdCATH",
@@ -86,7 +108,7 @@
         "test": 819
       },
       "scientifically_eligible_systems": null,
-      "eligibility_status": "SCREENING_NOT_COMPLETED",
+      "eligibility_status": "No representation-discovery task certified; system-level eligibility is task-specific, not inferred from directories",
       "independent_mother_count": null,
       "independence_note": "A numeric replica, directory, temperature or frame count is not evidence of independent mother trajectories; development protocols and source identity are recorded separately",
       "cross_dataset_note": "Canonical components may span datasets; per-dataset cluster counts are not additive",
@@ -140,7 +162,36 @@
         "Continuous global Q and local-helix predictive protocols rejected; will not rerun",
         "Temperature-induced destabilization is not physiological functional switching",
         "No sub-ns event-order resolution"
-      ]
+      ],
+      "task_registry_entries": 6,
+      "screening_status_counts": {
+        "INSUFFICIENT_EVENTS": 6
+      },
+      "published_sampling_corrobation": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11604666/",
+        "artifact": "results/v5/multisource_opportunities/sampling_provenance_v1.json",
+        "sha256": "50cb1ae9edc4078cb382331b2d4c627cc5d5f94eca71f04c03885b572c1da766",
+        "scope": "Primary article indexed abstract/table corroborates the inherited1ns native T07 interval. It does not certify every local file timestamp/continuity or independent replicas. Local protein-only HDF5 lacks per-frame times; fixed source stat/topology and registered import protocol remain necessary."
+      },
+      "available_system_index": {
+        "path": "data/splits/global_canonical.json",
+        "filter_dataset": "mdCATH",
+        "sha256": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679"
+      },
+      "simulation_conditions": {
+        "temperature_K": [
+          320,
+          348,
+          379,
+          413,
+          450
+        ],
+        "temperature_provenance": "Existing frozen source protocol; no pooling of conditions",
+        "forcefield": null,
+        "ensemble": null,
+        "pressure_bar": null,
+        "note": "Other original simulation parameters were not independently re-certified in this bounded screen; source dataset/protocol references retained."
+      }
     },
     {
       "dataset": "FastFolding",
@@ -148,7 +199,7 @@
       "canonical_clusters": null,
       "canonical_split_counts": null,
       "scientifically_eligible_systems": null,
-      "eligibility_status": "SCREENING_NOT_COMPLETED",
+      "eligibility_status": "No representation-discovery task certified; system-level eligibility is task-specific, not inferred from directories",
       "independent_mother_count": null,
       "independence_note": "A numeric replica, directory, temperature or frame count is not evidence of independent mother trajectories; development protocols and source identity are recorded separately",
       "cross_dataset_note": "Canonical components may span datasets; per-dataset cluster counts are not additive",
@@ -193,11 +244,57 @@
         "All40 previous full-source task entries INVALID_PHYSICAL_CLOCK",
         "Previous short subset completed folding/unfolding counts zero; no global event absence claim",
         "Mother trajectory and sequence-variant/reference limitations remain explicit"
-      ]
+      ],
+      "task_registry_entries": 44,
+      "screening_status_counts": {
+        "INVALID_PHYSICAL_CLOCK": 40,
+        "INSUFFICIENT_INDEPENDENCE": 4
+      },
+      "available_cached_systems": [
+        "1FME-0-protein",
+        "1FME-1-protein",
+        "2F4K-0-protein",
+        "2JOF-0-protein",
+        "2WAV-0-protein",
+        "2WAV-1-protein",
+        "A3D-0-protein",
+        "A3D-1-protein",
+        "CLN025-0-protein",
+        "GTT-0-protein",
+        "GTT-1-protein",
+        "NTL9-0-protein"
+      ],
+      "source_role_index": {
+        "path": "results/v5/fastfolding_events/source_roles_v1.json",
+        "sha256": "fee64c2de117205feb8045d6994c16c6d4add2e6d10c7257c14820de55878b5c"
+      },
+      "simulation_conditions": {
+        "verified_temperature_K": null,
+        "candidate_alias_temperatures_K": {
+          "BBA_325K_102ms": 325,
+          "chignolin_340K_106ms": 340
+        },
+        "forcefield": null,
+        "ensemble": null,
+        "note": "Alias names are not an independent simulation-condition or physical-clock certificate."
+      }
     }
   ],
-  "dynamic_trajectories_opened_in_this_stage": false,
   "downloads": 0,
   "gpu_experiments": 0,
-  "predictive_models_fit_or_scored": 0
+  "predictive_models_fit_or_scored": 0,
+  "completed_screen_evidence": {
+    "results/v5/multisource_opportunities/spec_v1.json": "a48323b497423d0838bee1b93399b201626b7fd9f2d374673b7ca9c9be92f107",
+    "results/v5/multisource_opportunities/atlas_coverage_v1.json": "3b8a7e52ec34c0b152da3a001a88a115ae8bded535a07e58112208a66d12b77b",
+    "results/v5/multisource_opportunities/atlas_expressiveness_v1.json": "4d77ee3d67228720d3312539f9c97ad01f1bb2c36041a84a095a8709d122b214",
+    "results/v5/multisource_opportunities/mdcath_coverage_v1.json": "b7ce4c238fffe023aa4edc01f2f94f5f16d70b48f713cfd581dad4986c0c2315",
+    "results/v5/multisource_opportunities/fastfolding_recovery_v1.json": "61315df8eed5f0568b7ec2ce15f81df1f559eab58e0eb647677b34440951131a"
+  },
+  "inventory_stage_only_dynamic_reads": false,
+  "completed_screen_dynamic_reads": {
+    "mdcath_native_dssp_sources": 321,
+    "atlas_permitted_xtc_prefixes": 141,
+    "CLN025_raw_clock_linked_frames": 4088,
+    "full_integrity_rescans": 0
+  }
 }

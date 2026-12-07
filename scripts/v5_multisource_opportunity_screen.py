@@ -122,6 +122,16 @@ def sealed_sources():
     return clusters,accessions,{str(atlas_path):digest(atlas_path),'git:relational_confirmation':sha256(raw).hexdigest()}
 
 
+def exposure_groups(records,temperature):
+    rows=[r for r in records if r.get('temperature_K')==temperature and 'outcomes' in r]
+    measured={r['cluster'] for r in rows}
+    eligible={r['cluster'] for r in rows if any(o['eligible'] for o in r['outcomes'])}
+    positive={r['cluster'] for r in rows if any(o['eligible'] and o['category'] in ('REGION_A_FIRST','REGION_B_FIRST','SIMULTANEOUS') for o in r['outcomes'])}
+    return dict(eligible_cluster_count=len(eligible),eligible_clusters=sorted(eligible),
+                non_event_bearing_clusters=sorted(eligible-positive),zero_eligible_origin_clusters=sorted(measured-eligible),
+                eligible_source_records=len({(r['system'],r['replica']) for r in rows if any(o['eligible'] for o in r['outcomes'])}))
+
+
 def screen_mdcath():
     from collections import Counter
     from hashlib import sha256
@@ -210,6 +220,7 @@ def screen_mdcath():
             unresolved_origins=categories['UNRESOLVED'],recovery_counts=dict(Counter(o['recovery'] for _,o in eligible if o['recovery'])),
             independent_mother_sources=None,effective_sample_size=None,
             independence='One registered replica3 source per protein/temperature; no pooled temperatures, no independent-replica certification. Origins2/36/68 with16ns future are disjoint.')
+    for temp in protocol['temperature_K']:summary[str(temp)].update(exposure_groups(results,temp))
     out=dict(schema='goal4.1-R-mdcath-coverage-v1',code_commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),
              inputs={**{str(p):digest(p) for p in (BASE/'spec_v1.json',pairpath,parent,canonicalpath,Path(__file__))},**sealed_hashes},
              source_guards=guards,records=results,by_temperature=summary,raw_series_artifact=str(BASE/'mdcath_region_series_v1.json'),

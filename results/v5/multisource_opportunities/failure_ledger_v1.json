@@ -1,0 +1,38 @@
+{
+  "implementation_failures": [
+    {
+      "stage": "initial unit tests",
+      "error": "Missing new module before implementation",
+      "resolution": "Expected red test; implemented module and reran"
+    },
+    {
+      "stage": "clock segmentation",
+      "error": "Duplicate index rows could form apparently valid segments",
+      "resolution": "Reject all duplicate-index candidates; dedicated regression passes"
+    },
+    {
+      "stage": "prefix operator audit",
+      "error": "atom() received unsupported positions/names API keywords",
+      "resolution": "Use existing position/name API; all282target programs executed successfully"
+    },
+    {
+      "stage": "registry export",
+      "error": "Recovery-specific fields absent from first-row CSV fieldnames",
+      "resolution": "Union schema plus atomic publish; heterogeneous-field regression passes"
+    },
+    {
+      "stage": "native lineage assertion",
+      "error": "Relative lookup key differed from absolute __file__ hash key",
+      "resolution": "Use resolved source path; hash and denominator checks passed"
+    }
+  ],
+  "review_corrections": [
+    "Completed-stage dynamic read metadata separated from inventory-only false flag",
+    "Exact numerical stress ranking explicitly provisional; no selection authorization",
+    "Priority ledger expressiveness/history text aligned with unresolved top-level status",
+    "Static registered groups separated from risk-eligible/non-event/zero-exposure groups; no event-label changes",
+    "Recovery risk uses observed confirmation landmark and variable administrative followup; insufficient support is not a negative label"
+  ],
+  "scientific_results_discarded": false,
+  "previous_negative_evidence_preserved": true
+}

@@ -1,0 +1,15 @@
+{
+  "command": "python -m pytest -q",
+  "result": "665 passed",
+  "exit_code": 0,
+  "wall_seconds": 12.45,
+  "tested_implementation_sha256": {
+    "scripts/v5_multisource_opportunity_screen.py": "6c621b756f81807e8556eae176b9187fe8f40976e94cc7391b6b752a55866407",
+    "scripts/v5_multisource_fastfolding_recovery.py": "7aacd581dfd0c5cd7a330ca68350f6e83db1d7b7e924647a2dbfa00b517fdabb",
+    "scripts/v5_multisource_expressiveness.py": "0afedb18abd201d0962f41c73f2b3d397b0cf37f42cd73fe2695edf41df2046b",
+    "scripts/v5_multisource_registry.py": "b39d027d5bd65c8a3403cda9222f69703bbbaefe45be9e8891e63aac5d464dfa",
+    "tests/test_v5_multisource_opportunity_screen.py": "1bc0ad3663a759dcea8415508fa5b759c727918f87d8bffffc306dce5fafae62"
+  },
+  "audit_implementation_sha256": "980e0e020395dbc26cc526e1fe8363dc7b4f8b782c5f8de7c5cf67d0ec4c30a8",
+  "log_sha256": "55cf17cad5b057b95cdde25805c9c7ba84b1cc79516851d78d72cc98bf673abe"
+}

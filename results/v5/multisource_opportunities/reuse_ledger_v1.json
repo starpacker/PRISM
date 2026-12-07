@@ -1,0 +1,28 @@
+{
+  "required_reading_sha256": {
+    "PROJECT_OVERVIEW.md": "8ab32f3140671a4a0b77b3cb658d03f04a927495e0b64d9b2032080bd6161c3f",
+    "PROJECT_STATUS.md": "28acaad6df102f70e303245901dc5e45ddb9d6ac5213b5514c71dcaf58071461",
+    "PRISM_Research_Masterplan_v4.0.md": "811c7444498d1a57245d1080c2292518bac6ba25d46c9b9768bf2703545d3628",
+    "RESEARCH_PLAN.md": "16f67c25da4057ecfe04347b088b487b074f559010328abfcda2c8c3d6c3f06d",
+    "reports/M0_report.md": "7bc6dbc1f9efda7a62d3e838bfa66a6e3e7e36ae348b4d1f35ce82efafbeddc1",
+    "reports/BENCHMARK_V1.md": "4c5021afb9b9a963151feb653c311b9e3acae7b3b9494831ba29f43ecbc06509",
+    "reports/V5_FASTFOLDING_EVENT_AUDIT_V1.md": "e8a220953147eb376d6f97a0bcb48d2520bf21734c33319c18202198810fa418",
+    "reports/ATLAS_T03_ROTAMER_V1.md": "bb551980d9e16a60c1640a63b288ebda881a7a1019aebb823640bdebbae67156",
+    "reports/ATLAS_V3_JOINT_PASSAGE_V1.md": "2f6d41045ecd2dc2a86aff25fcc80db824b09a293b0344d4cf2591a9101a9dd9",
+    "reports/MDCATH_T07_UNSEEN_EXPANSION_V1.md": "8f44f77ec45102190dc72899e6c4add1093707a3ec925462f2a213a713518fb0",
+    "reports/V4_T03_LOCAL_HELIX_V1.md": "97b71eba367aa618dbfeabdb4a98541771a2e9bab160f3b268f55e39c61f83ba",
+    "reports/FASTFOLDING_MOTHER_SOURCES_V1.md": "960f2710eb4b79edca8d7edf9662254d2bf3c45a450440ec23f27b7c09573660",
+    "docs/superpowers/plans/2026-11-30-hard-task-admission.md": "924e24a6c4e432270eec3671d4175058a2b79b65b15e82599f35e254fe853a2d",
+    "results/benchmark/development_tasks_release_v1/index.json": "f8b3676c62677d6bcdb5e4399abca799c77ccd367b013568b57be9c22c306084",
+    "data/splits/global_canonical.json": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+    "results/v5/fastfolding_events/source_roles_v1.json": "fee64c2de117205feb8045d6994c16c6d4add2e6d10c7257c14820de55878b5c"
+  },
+  "reuse_notes": {
+    "ATLAS": "Independent native label audit and existing risk sets reused; no new predictive scores. Prefix executability checked separately.",
+    "mdCATH": "Frozen128domain cohort, nonheldout query identities and native DSSP/reference mapping reused. New competing/recovery labels, not repeated continuous Q/local-helix scoring.",
+    "FastFolding": "Prior20,764,978-frame integrity/role/reference audit reused; no repeat full scan; only bounded anomaly samples and4088registered long-window frames reverified."
+  },
+  "scientific_status": "PARTIAL_OPPORTUNITY",
+  "ranking_note": "Qualitative rules were frozen; exact numeric stress display is descriptive/provisional, not a preregistered selection",
+  "data_or_model_downloads": 0
+}
