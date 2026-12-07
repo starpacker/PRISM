@@ -1,6 +1,6 @@
 {
   "schema": "prism-goal4.1-R2-atlas-nonlocal-gap-v1",
-  "registered_at_utc": "2026-12-07 18:07:00 UTC",
+  "registered_at_utc": "2026-12-07T18:02:09.128533+00:00",
   "start_utc": "2026-12-07 17:58:00 UTC",
   "deadline_utc": "2026-12-07 19:28:00 UTC",
   "max_elapsed_seconds": 5400,
@@ -92,13 +92,14 @@
         "min_samples_leaf": 40
       }
     ],
-    "fit_weights": "equal cluster total weight, retained risk rows normalized within each event window; rescale weights to mean1",
+    "fit_weights": "each event window weight1/(windows in its training cluster); each retained risk row within that window shares that weight; global rescaling to mean1. No normalization by observed event time.",
     "capacity": "same learner grids C/D, identical target history and feature dimensions; A/B same classes/grid; E bounded empirical reference",
     "strong_A_controls": "fold-fitted legacy circular duration and VAR21, with original72bins/pseudocount16/ridge1e-4;96 deterministic stochastic paths per origin; categorical event PMF smoothed with total1 pseudocount uniform across50bins; inner selected alongside hazard learners",
     "hazard_probability_clip": 1e-06,
     "threads": 2,
     "max_fit_seconds": 3600,
-    "model_serialization": "save final per-outer selected models, fold grids and reproducibility fingerprints"
+    "model_serialization": "save final per-outer selected models, fold grids and reproducibility fingerprints",
+    "comparison_populations": "full candidate cohort A/E gap; separate matched cohort A/B/C/D/E all fit identical matched training origins and cluster folds. No C trained on extra unmatched windows versus D. Legacy target controls fit only traces for training-fold matched/candidate site keys, respectively."
   },
   "statistics": {
     "contract": {
@@ -146,5 +147,7 @@
     "scripts/v2_benchmark_atlas_rotamer.py": "75b3de12555426e638199920fe0ab2ae3277bed440478069f287b979c9271e8b",
     "scripts/v5_multisource_expressiveness.py": "0afedb18abd201d0962f41c73f2b3d397b0cf37f42cd73fe2695edf41df2046b",
     "prism/v3/task_admission.py": "22b49afdb8ae466275da44aa5930480e67320276158ccbc7cbff30160ab896d6"
-  }
+  },
+  "registration_note": "Corrected human-written timestamp before any fitting, scoring or new trajectory/event read; authoritative Git registration68f8478.",
+  "pre_fit_correction": "Proper cluster-weighted hazard likelihood clarified before any fitting/scoring; numerical choice does not weight windows inversely by future event time."
 }

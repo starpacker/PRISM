@@ -1,0 +1,25 @@
+.......FF                                                                [100%]
+=================================== FAILURES ===================================
+__________ test_hazard_rows_stop_at_event_and_keep_survivor_exposure ___________
+
+    def test_hazard_rows_stop_at_event_and_keep_survivor_exposure():
+        x=np.array([[10.,0.],[20.,0.]])
+>       design,y,weights,owners=gap.hazard_rows(x,np.array([2,50]),np.array(['a','b']))
+                                ^^^^^^^^^^^^^^^
+E       AttributeError: module 'scripts.v5_atlas_nonlocal_gap' has no attribute 'hazard_rows'. Did you mean: 'hazard_pmf'?
+
+tests/test_v5_atlas_nonlocal_gap.py:77: AttributeError
+________________ test_static_contacts_use_cartesian_atom_pairs _________________
+
+    def test_static_contacts_use_cartesian_atom_pairs():
+        a=np.array([[0,0,0],[1,0,0]],float)
+        b=np.array([[0,0,0],[0,.1,0],[1,.1,0]],float)
+>       assert gap.static_contact_count(a,b)==3
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'scripts.v5_atlas_nonlocal_gap' has no attribute 'static_contact_count'
+
+tests/test_v5_atlas_nonlocal_gap.py:90: AttributeError
+=========================== short test summary info ============================
+FAILED tests/test_v5_atlas_nonlocal_gap.py::test_hazard_rows_stop_at_event_and_keep_survivor_exposure
+FAILED tests/test_v5_atlas_nonlocal_gap.py::test_static_contacts_use_cartesian_atom_pairs
+2 failed, 7 passed in 1.45s

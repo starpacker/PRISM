@@ -1,0 +1,77 @@
+FFFFFFF                                                                  [100%]
+=================================== FAILURES ===================================
+_______________ test_first_passage_survival_likelihood_is_proper _______________
+
+    def test_first_passage_survival_likelihood_is_proper():
+        hazard=np.full((2,49),.1)
+>       pmf=gap.hazard_pmf(hazard)
+            ^^^^^^^^^^^^^^
+E       AttributeError: module 'scripts.v5_atlas_nonlocal_gap' has no attribute 'hazard_pmf'
+
+tests/test_v5_atlas_nonlocal_gap.py:9: AttributeError
+____________ test_circular_state_budget_and_reduced_memory_are_real ____________
+
+    def test_circular_state_budget_and_reduced_memory_are_real():
+        theta=np.linspace(-1,1,21); aux=np.linspace(.3,.7,21)
+>       a=gap.layout_features(theta,aux,'A')
+          ^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'scripts.v5_atlas_nonlocal_gap' has no attribute 'layout_features'
+
+tests/test_v5_atlas_nonlocal_gap.py:20: AttributeError
+_____________ test_outer_groups_never_cross_and_folds_reproducible _____________
+
+    def test_outer_groups_never_cross_and_folds_reproducible():
+        clusters=np.repeat([f'c{i}' for i in range(30)],3)
+>       f=gap.group_folds(clusters,5,7)
+          ^^^^^^^^^^^^^^^
+E       AttributeError: module 'scripts.v5_atlas_nonlocal_gap' has no attribute 'group_folds'
+
+tests/test_v5_atlas_nonlocal_gap.py:35: AttributeError
+___________ test_regions_must_be_physically_distinct_and_exact_size ____________
+
+    def test_regions_must_be_physically_distinct_and_exact_size():
+        candidate=dict(residues=[20,21],centroid=[0,0,0],distance_nm=.6,seq_sep=20)
+        same=dict(residues=[22,23],centroid=[.1,0,0],distance_nm=.61,seq_sep=22)
+        far=dict(residues=[50,51],centroid=[.7,0,0],distance_nm=.65,seq_sep=35)
+        xyz={20:np.array([0,0,0]),21:np.array([0,.1,0]),22:np.array([.1,0,0]),23:np.array([.1,.1,0]),50:np.array([.7,0,0]),51:np.array([.7,.1,0])}
+>       assert not gap.valid_match(candidate,same,xyz)
+                   ^^^^^^^^^^^^^^^
+E       AttributeError: module 'scripts.v5_atlas_nonlocal_gap' has no attribute 'valid_match'
+
+tests/test_v5_atlas_nonlocal_gap.py:46: AttributeError
+_____________ test_future_mutation_does_not_change_prefix_features _____________
+
+    def test_future_mutation_does_not_change_prefix_features():
+        theta=np.linspace(-1,1,71);d=np.linspace(.3,.8,71)
+>       x=gap.layout_features(theta[:21],d[:21],'C')
+          ^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'scripts.v5_atlas_nonlocal_gap' has no attribute 'layout_features'
+
+tests/test_v5_atlas_nonlocal_gap.py:53: AttributeError
+_________ test_insufficient_controls_never_become_a_positive_decision __________
+
+    def test_insufficient_controls_never_become_a_positive_decision():
+        good=dict(passed=True);bad=dict(passed=False)
+>       assert gap.scientific_decision(True,False,good,good,good)=='INSUFFICIENT_COVERAGE_OR_CONTROLS'
+               ^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'scripts.v5_atlas_nonlocal_gap' has no attribute 'scientific_decision'
+
+tests/test_v5_atlas_nonlocal_gap.py:60: AttributeError
+_________________ test_sealed_and_nontraining_sources_rejected _________________
+
+    def test_sealed_and_nontraining_sources_rejected():
+        good=dict(split='train',cluster='c1',system='1abc_A',replica=1,track='train')
+>       gap.assert_train(good,set(),set())
+        ^^^^^^^^^^^^^^^^
+E       AttributeError: module 'scripts.v5_atlas_nonlocal_gap' has no attribute 'assert_train'
+
+tests/test_v5_atlas_nonlocal_gap.py:68: AttributeError
+=========================== short test summary info ============================
+FAILED tests/test_v5_atlas_nonlocal_gap.py::test_first_passage_survival_likelihood_is_proper
+FAILED tests/test_v5_atlas_nonlocal_gap.py::test_circular_state_budget_and_reduced_memory_are_real
+FAILED tests/test_v5_atlas_nonlocal_gap.py::test_outer_groups_never_cross_and_folds_reproducible
+FAILED tests/test_v5_atlas_nonlocal_gap.py::test_regions_must_be_physically_distinct_and_exact_size
+FAILED tests/test_v5_atlas_nonlocal_gap.py::test_future_mutation_does_not_change_prefix_features
+FAILED tests/test_v5_atlas_nonlocal_gap.py::test_insufficient_controls_never_become_a_positive_decision
+FAILED tests/test_v5_atlas_nonlocal_gap.py::test_sealed_and_nontraining_sources_rejected
+7 failed in 0.23s
