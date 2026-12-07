@@ -130,3 +130,49 @@ def physical_dwell_frames(step_ps, spec):
     if step_ps is None or not np.isfinite(step_ps) or step_ps<=0:
         raise ValueError('Verified positive physical clock required')
     return int(np.ceil(spec['dwell_ps']/step_ps))
+
+
+def _first_dwell(mask, dwell):
+    count=0
+    for i,value in enumerate(mask):
+        count=count+1 if value else 0
+        if count==dwell:
+            return i-dwell+1
+    return None
+
+
+def regional_pathway(regional_q, intermediate, dwell_frames, q_min):
+    """Score ONE registered nonoverlapping episode, with frame-relative times.
+
+    The caller must supply only the episode from its qualified unfolded origin
+    to its qualified folded destination (or censoring boundary). Missing Q
+    interrupts dwell. Intermediate entry requires the supplied basin mask at
+    every dwell frame; simultaneous regional formation is retained as tied.
+    """
+    q=np.asarray(regional_q,float); intermediate=np.asarray(intermediate,bool)
+    if (q.ndim!=2 or q.shape[1]!=3 or intermediate.shape!=(len(q),)
+            or not isinstance(dwell_frames,(int,np.integer)) or isinstance(dwell_frames,bool)
+            or dwell_frames<1 or not np.isfinite(q_min) or not 0<=q_min<=1):
+        raise ValueError('Require frame-by-three Q, frame mask and positive integer dwell')
+    valid=np.isfinite(q[:,0]) & np.isfinite(q[:,2])
+    a=valid & (q[:,0]>=q_min); b=valid & (q[:,2]>=q_min)
+    times=[_first_dwell(a,dwell_frames),_first_dwell(b,dwell_frames)]
+    if any(t is None for t in times): order='UNRESOLVED'
+    elif times[0]==times[1]: order='TIED'
+    else: order='REGION_0_FIRST' if times[0]<times[1] else 'REGION_2_FIRST'
+    entries=[_first_dwell(intermediate & a & ~b,dwell_frames),
+             _first_dwell(intermediate & b & ~a,dwell_frames)]
+    available=[(t,k) for k,t in enumerate(entries) if t is not None]
+    entry,frame='UNRESOLVED',None
+    if available:
+        frame,k=min(available);entry=('REGION_0_ONLY','REGION_2_ONLY')[k]
+    return dict(formation_frames=times,order=order,competing_entry=entry,
+                competing_entry_frame=frame,right_censored=any(t is None for t in times),
+                missing_target_frames=int((~valid).sum()))
+
+
+def target_bin(q, rmsd_nm, q_width, rmsd_width):
+    """Zero-origin bins; never estimated from evaluation outcomes."""
+    if not np.isfinite([q,rmsd_nm,q_width,rmsd_width]).all() or q_width<=0 or rmsd_width<=0:
+        raise ValueError('Require finite targets and positive bin widths')
+    return int(np.floor(q/q_width)),int(np.floor(rmsd_nm/rmsd_width))

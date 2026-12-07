@@ -158,3 +158,21 @@ this checkpoint. Partial integrity output remains uncommitted. Targeted unit
 suite with registered basin predicates: 27 passed in 0.54 s. Full regression
 suite has not run; current interpreter lacks mdtraj, scikit-learn and joblib.
 No new downloads in this checkpoint.
+
+## Executable pathway definitions checkpoint
+
+`regional_pathway` now provides first dwell-qualified regional formation order
+(region 0, region 2, tied or unresolved) and competing intermediate entry,
+with intermediate membership required for the complete entry dwell. This
+function consumes exactly one pre-extracted episode, not overlapping windows.
+Missing observations interrupt dwell. `target_bin` implements the fixed,
+zero-origin Q/RMSD comparability bins from the registered specification.
+Synthetic known-order, tie, censoring, intermediate masking and invalid-target
+cases pass; the three new tests first failed before implementation.
+
+Fresh full regression after this change: 636 passed in 21.89 s; see
+regression_pathways_v1.json and its log. Source hashes identify the tested code
+before this checkpoint commit. Existing 633-test evidence remains preserved.
+Integrity session 1170 and clock session 37509 are still live; integrity has
+9 completed records. Their unverified results do not yet establish physical
+event counts. No new downloads occurred at this checkpoint.

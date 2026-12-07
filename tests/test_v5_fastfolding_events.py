@@ -127,3 +127,32 @@ def test_registered_basins_and_clock_fail_closed():
     np.testing.assert_array_equal(basin_labels([.8,.2,.5,np.nan,.9],[.25,.6,.4,.1,.1],[1,1,1,1,0],spec),[1,0,-1,-2,-2])
     assert physical_dwell_frames(200,spec)==5
     with pytest.raises(ValueError): physical_dwell_frames(None,spec)
+
+
+def test_ordered_regional_events_keep_ties_and_censoring():
+    from prism.v2.fastfolding_events import regional_pathway
+    q=np.array([[0,0,0],[.8,0,0],[.9,0,0],[.8,0,.8],[.9,0,.9]])
+    r=regional_pathway(q,np.ones(5,dtype=bool),2,.7)
+    assert r['order']=='REGION_0_FIRST'
+    assert r['formation_frames']==[1,3]
+    assert r['competing_entry']=='REGION_0_ONLY'
+    tied=regional_pathway(np.ones((3,3)),np.ones(3,dtype=bool),2,.7)
+    assert tied['order']=='TIED'
+    assert tied['competing_entry']=='UNRESOLVED'
+    censored=regional_pathway(np.zeros((3,3)),np.ones(3,dtype=bool),2,.7)
+    assert censored['order']=='UNRESOLVED'
+    assert censored['right_censored'] is True
+
+
+def test_competing_intermediate_requires_dwell_in_intermediate():
+    from prism.v2.fastfolding_events import regional_pathway
+    q=np.array([[.8,0,0],[.8,0,0],[0,0,.8],[0,0,.8]])
+    r=regional_pathway(q,np.array([0,0,1,1],bool),2,.7)
+    assert r['competing_entry']=='REGION_2_ONLY'
+    assert r['competing_entry_frame']==2
+
+
+def test_comparable_target_bins_are_fixed_and_missing_rejected():
+    from prism.v2.fastfolding_events import target_bin
+    assert target_bin(.12,.23,.05,.1)==(2,2)
+    with pytest.raises(ValueError): target_bin(np.nan,.2,.05,.1)
