@@ -1,0 +1,150 @@
+{
+  "schema": "prism-goal4.1-R2-atlas-nonlocal-gap-v1",
+  "registered_at_utc": "2026-12-07 18:07:00 UTC",
+  "start_utc": "2026-12-07 17:58:00 UTC",
+  "deadline_utc": "2026-12-07 19:28:00 UTC",
+  "max_elapsed_seconds": 5400,
+  "reference_commit": "78344350a2d395e2d946b97f6d424d575a61a885",
+  "seed": 20261207,
+  "task": {
+    "stride_ns": 0.1,
+    "prefix_frames": 21,
+    "prefix_ns": 2,
+    "horizon_frames": 50,
+    "onset_leads": [
+      1,
+      49
+    ],
+    "rotamer_centers_deg": [
+      -60,
+      60,
+      180
+    ],
+    "halfwidth_deg": 45,
+    "dwell_observations": 2,
+    "origin_rule": "existing coverage.window_origins; complete nonoverlapping windows",
+    "risk_rule": "same non-gap core in last2 prefix samples",
+    "nll": "negative log discrete first-onset probability for bins1..49 or survivor bin50; complete50-observation future required; no event by49 is administratively censored/survivor, never event at50; log probabilities clipped via hazards1e-6..1-1e-6"
+  },
+  "cohort": {
+    "initial": "existing T03 original30 R1; train only",
+    "expansion": "once if full nonlocal or matched cohort fails any coverage floor; original30 plus deterministic static canonical-training-only additions from existing120-cluster scaling roster, SHA256(seed:cluster) order; cap120 total; no event selection",
+    "max_clusters": 120,
+    "nonlocal_full_cohort": "all eligible windows with a static candidate; unmatched retained; all original-site windows additionally retained in denominator",
+    "replication": "only if adequate train full gap, matched gain and region LCB gates all pass and dynamic/cost validity; existing development tracks separate; otherwise NOT_RUN"
+  },
+  "regions": {
+    "eligible": "same chain, abs(sequence residue index difference)>=12, static CA<=0.8nm",
+    "edges": "eligible partner residues linked if abs(sequence index diff)<=3 AND CA distance<=0.65nm; connected components define contiguous contact-graph patches",
+    "candidate_rank": "descending count target-sidechain/region-heavy-atom static contacts<=0.45nm, ascending targetCA-to-regionCA-centroid distance, ascending residue list; static only",
+    "operator": "Euclidean distance target CA to arithmetic centroid of region CA atoms, nm",
+    "wrong_match": {
+      "same_operator": true,
+      "exact_region_size": true,
+      "max_radial_distance_difference_nm": 0.15,
+      "max_sequence_separation_ratio": 2.0,
+      "min_centroid_separation_nm": 0.6,
+      "min_any_residue_sequence_separation": 6,
+      "min_interregion_CA_distance_nm": 0.45,
+      "tie": "minimum radial difference, minimum absolute log sequence-separation ratio, ascending residue list"
+    },
+    "random_control": "uniform seeded draw among other valid matched components if available, diagnostic only; otherwise explicitly unavailable",
+    "selection": "highest-priority candidate fixed by static criteria, no predictive auxiliary selection; wrong region is never substituted for candidate if unmatched",
+    "probe": "top4 static nonlocal region distances plus2 local CA distances to +/-2 same-chain residues; missing channels zero padded with static availability masks"
+  },
+  "layouts": {
+    "A": "last21 target chi1 sin/cos (42float64 slots)",
+    "B": "last14 target chi1 sin/cos (28 slots),14 zero slots",
+    "C": "last14 target sin/cos plus last14 candidate region distance (42slots)",
+    "D": "same as C replacing candidate by valid wrong region",
+    "E": "last21 target sin/cos plus six21-frame distance channels (168slots); static availability masks",
+    "derived": "target rot.features on retained history only; four distance summaries(last,mean,std,last-first) per channel; unused slots zero padded; A/B/C/D raw width42, target summary12+aux summary4=16; E width168+target summary12+six*4+six masks=210; no task/site/cluster IDs as input"
+  },
+  "predictive": {
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "fold_assignment": "sorted unique canonical clusters shuffled seed20261207, round-robin; inner seed20261207+outerfold+1",
+    "tuning_metric": "equal-cluster event-time NLL; all preprocessing fitted on inner training only; final refit outer training",
+    "hazard_lead_features": "lead/49,(lead/49)^2",
+    "learners": [
+      {
+        "kind": "logistic",
+        "C": 0.1,
+        "max_iter": 400
+      },
+      {
+        "kind": "logistic",
+        "C": 1.0,
+        "max_iter": 400
+      },
+      {
+        "kind": "hgb",
+        "leaves": 7,
+        "max_iter": 60,
+        "l2": 1.0,
+        "min_samples_leaf": 40
+      },
+      {
+        "kind": "hgb",
+        "leaves": 15,
+        "max_iter": 60,
+        "l2": 1.0,
+        "min_samples_leaf": 40
+      }
+    ],
+    "fit_weights": "equal cluster total weight, retained risk rows normalized within each event window; rescale weights to mean1",
+    "capacity": "same learner grids C/D, identical target history and feature dimensions; A/B same classes/grid; E bounded empirical reference",
+    "strong_A_controls": "fold-fitted legacy circular duration and VAR21, with original72bins/pseudocount16/ridge1e-4;96 deterministic stochastic paths per origin; categorical event PMF smoothed with total1 pseudocount uniform across50bins; inner selected alongside hazard learners",
+    "hazard_probability_clip": 1e-06,
+    "threads": 2,
+    "max_fit_seconds": 3600,
+    "model_serialization": "save final per-outer selected models, fold grids and reproducibility fingerprints"
+  },
+  "statistics": {
+    "contract": {
+      "min_clusters": 30,
+      "min_event_clusters": 10,
+      "gap_margin_nats": 0.02,
+      "gain_margin": 0.01,
+      "region_margin": 0.01,
+      "retention_floor": 0.5,
+      "alpha": 0.05,
+      "n_boot": 2000,
+      "seed": 20261130
+    },
+    "minimum_positive_windows": 50,
+    "minimum_clusters": 30,
+    "minimum_event_clusters": 10,
+    "coverage_scope": "each paired comparison separately; full gap and matched gap/gain/region separate",
+    "bootstrap": "paired cluster means then equal-cluster percentile95% interval with2000resamples and inheritedseed20261130",
+    "passing": "LCB>=margin for gap.02nats, gain.01Brier, region.01Brier; adequate coverage required; report memory_loss B-A and compensation B-C with intervals",
+    "cost_constraints": "A/C/D dynamic state336bytes exact; C/D raw+derived width identical, exact region size/atomic leaves/mapping serializer length; no total-cost upper bound or equal-runtime claim; report all overhead; formal total-budget binding remains NOT_CERTIFIED",
+    "outcome_priority": "resource incomplete -> RESOURCE_LIMIT_REACHED; inadequate full gap coverage -> INSUFFICIENT_COVERAGE_OR_CONTROLS; adequate full gap fails -> NO_DEMONSTRATED_INFORMATION_GAP; matched/cost invalid -> INSUFFICIENT_COVERAGE_OR_CONTROLS; gap passes gain fails -> GAP_PRESENT_BUT_COORDINATES_INSUFFICIENT; gap/gain pass region fails -> GAIN_NOT_REGION_SPECIFIC; all pass -> REPRESENTATION_CANDIDATE_FOUND (not ADMIT)"
+  },
+  "figures": {
+    "backend": "Python/matplotlib consistent with required Python workflow",
+    "effect": "all measured cluster differences plus paired mean95%CI for full gap and matched gain/region, with margin lines",
+    "budget": "only actual A/B/C/D/E layouts, paired subset risk vs measured retained dynamic bytes; static/derived overhead annotated; no invented intermediate points"
+  },
+  "forbidden": [
+    "sealed confirmation access",
+    "GPU training",
+    "downloads",
+    "MD/OpenMM",
+    "FastFolding recovery",
+    "mdCATH expansion",
+    "proposer/propagator redesign"
+  ],
+  "sources": {
+    "data/splits/global_canonical.json": "71296e0013693548f477f8cd3685f72ca2b047fa20df116cf5c099c767d67679",
+    "results/benchmark/atlas_t03_rotamer_v1/config.json": "d19def0b017c9719ddeabf902998a96dedd34af69b01490b5cb7b64e70522947",
+    "results/benchmark/atlas_cluster_scaling_v1/config.json": "f57c303a0c56d487863371a7d1247d13dc85f18e3bdf52a1eb4506ca4e731c34",
+    "results/benchmark/atlas_confirmation_roster_v1/config.json": "b847e2303f0fea1e6f09ebfcd567478c02ff12588f9d1ab1d0bb3ad000e0ed12",
+    "results/v3/task_admission_v1/contract_v2.json": "ec759338ff69844d4e76f3a47b7481454c1d572469b0ed9bc4dc488593804939",
+    "results/v5/multisource_opportunities/atlas_coverage_v1.json": "3b8a7e52ec34c0b152da3a001a88a115ae8bded535a07e58112208a66d12b77b",
+    "results/v5/multisource_opportunities/atlas_expressiveness_v1.json": "4d77ee3d67228720d3312539f9c97ad01f1bb2c36041a84a095a8709d122b214",
+    "scripts/v2_benchmark_atlas_rotamer.py": "75b3de12555426e638199920fe0ab2ae3277bed440478069f287b979c9271e8b",
+    "scripts/v5_multisource_expressiveness.py": "0afedb18abd201d0962f41c73f2b3d397b0cf37f42cd73fe2695edf41df2046b",
+    "prism/v3/task_admission.py": "22b49afdb8ae466275da44aa5930480e67320276158ccbc7cbff30160ab896d6"
+  }
+}
