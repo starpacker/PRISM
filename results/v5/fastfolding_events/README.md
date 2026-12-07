@@ -139,3 +139,22 @@ Its physical clock remains unverified. Targeted regressions including the new
 source-index and abnormal-geometry tests: 26 passed in 1.24 s. Revalidate the
 live process before resuming; never restart solely because observation times
 out. The source scan is I/O limited (first trajectory 71 s wall time).
+
+## Timestamp inventory in progress
+
+`python -m scripts.v5_fastfolding_clock_inventory` is running in unified exec
+session 37509. It inventories all explicit timestamp filenames under the
+existing preprocessedfold root, checks their mapping against the previously
+registered 10000-index-offset/200-ps protocol, and tests five predetermined
+source/sidecar geometry and topology anchors for each possible source alias.
+It records both rejected links and successful partial links. An anchor match
+is deliberately not extrapolated into a full-source clock or valid duration.
+The reference PDB title identifies MDAnalysis frame 0; native status must be
+verified separately. Files in a directory named native are not by themselves
+sufficient evidence of a physically validated native reference.
+
+Integrity session 1170 remains live and has completed 6/12 trajectories at
+this checkpoint. Partial integrity output remains uncommitted. Targeted unit
+suite with registered basin predicates: 27 passed in 0.54 s. Full regression
+suite has not run; current interpreter lacks mdtraj, scikit-learn and joblib.
+No new downloads in this checkpoint.
