@@ -64,7 +64,7 @@ def read_linked_frame(pdb, reference_pdb, sidecar, sidecar_filename, *, raw_inde
             ca_indices.append(i)
             residues.append(int(atom_residue[1:5]))
             chains.append(_CHAIN_ORDER.index(atom_residue[:1].decode("ascii")))
-            residues_aa.append(_AA_ORDER.index(seq1(resname.decode("ascii"))))
+            residues_aa.append(_AA_ORDER.index(seq1(resname.decode("ascii"), custom_map={"HSD":"H","HSE":"H","HSP":"H","HID":"H","HIE":"H","HIP":"H"})))
     identities = {"residue_index": residues, "chain_index": chains, "aatype": residues_aa,
                   "bb_mask": [1] * len(ca_indices)}
     if not ca_indices or any(not np.array_equal(features.get(key), value)

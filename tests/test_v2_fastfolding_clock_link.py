@@ -64,3 +64,14 @@ def test_clock_link_rejects_non_numpy_pickle_globals():
             raw_index=20, index_offset=10000, step_ps=200, first_time_ps=200,
             tolerance_angstrom=.005,
         )
+
+
+def test_clock_link_normalizes_protonated_histidine_names():
+    frame = _pdb_frame().replace(b'ALA', b'HIE')
+    sidecar = pickle.dumps({
+        'bb_positions': np.array([(v,0.,0.) for v in (0.,3.8,6.2)]),
+        'bb_mask':np.ones(3),'aatype':np.full(3,8),
+        'residue_index':np.arange(1,4),'chain_index':np.full(3,26)},protocol=5)
+    xyz,error=read_linked_frame(frame,frame,sidecar,'protein_frame10000_200ps.pkl',
+        raw_index=0,index_offset=10000,step_ps=200,first_time_ps=200,tolerance_angstrom=.005)
+    assert xyz.shape==(3,3) and error<1e-10

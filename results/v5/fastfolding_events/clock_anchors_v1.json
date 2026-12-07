@@ -1,0 +1,824 @@
+{
+  "code_commit": "b9e863bd005ed5f5c3f29faa2c7a6937a3706691",
+  "inputs": {
+    "results/v5/fastfolding_audit_v1.json": "77bef0954ccf3cbe54aa6b7cd341584892bbdbfadb3fb44bc656479ab446420a",
+    "results/v5/fastfolding_events/clock_inventory_v1.json": "f7ff11bd87e731b71c69eba6c083bfe40b0f4205ae6ac6d496de4b4da037c138",
+    "/liuyutian/PRISM/scripts/v5_fastfolding_clock_anchors.py": "07d8a9dd53a14772503c71661466bf8b40215403a53d291e94af35ea9c0e5f74"
+  },
+  "trajectories": [
+    {
+      "trajectory": "1FME-0-protein",
+      "checks": [
+        {
+          "alias": "BBA_325K_223ms",
+          "raw_index": 0,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBA_325K_223ms/protein_frame10000_200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar C-alpha geometry differs by 3.94362 \u00c5"
+        },
+        {
+          "alias": "BBA_325K_223ms",
+          "raw_index": 100,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBA_325K_223ms/protein_frame10100_20200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar C-alpha geometry differs by 4.04747 \u00c5"
+        },
+        {
+          "alias": "BBA_325K_223ms",
+          "raw_index": 1000,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBA_325K_223ms/protein_frame11000_200200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar C-alpha geometry differs by 3.48014 \u00c5"
+        },
+        {
+          "alias": "BBA_325K_223ms",
+          "raw_index": 557272,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBA_325K_223ms/protein_frame567272_111454600ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar C-alpha geometry differs by 4.25455 \u00c5"
+        },
+        {
+          "alias": "BBA_325K_223ms",
+          "raw_index": 1114544,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBA_325K_223ms/protein_frame1124544_222909000ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "[Errno 2] No such file or directory: '/liuyutian/folddata/preprocessed/preprocessedfold/BBA_325K_223ms/protein_frame1124544_222909000ps.pkl'"
+        }
+      ],
+      "full_clock_verified": false,
+      "limitation": "Aliases are candidate physical-system labels. Only successful exact-time geometry/topology anchors establish correspondence; no extrapolation or interpolation."
+    },
+    {
+      "trajectory": "1FME-1-protein",
+      "checks": [
+        {
+          "alias": "BBA_325K_102ms",
+          "raw_index": 0,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBA_325K_102ms/protein_frame10000_200ps.pkl",
+          "status": "VERIFIED_ANCHOR",
+          "time_ps": 200,
+          "raw_sha256": "7ae6df32fb42a78f9f69e76d2e37151aedb46d8ec6cd20f2ac1f4a9cdce51f60",
+          "sidecar_sha256": "3bef8edcc6d954c75829dd5433d15e1825ec254dd07388106743f6f952bd4c57",
+          "max_pair_distance_error_angstrom": 0.0008726904040265993
+        },
+        {
+          "alias": "BBA_325K_102ms",
+          "raw_index": 100,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBA_325K_102ms/protein_frame10100_20200ps.pkl",
+          "status": "VERIFIED_ANCHOR",
+          "time_ps": 20200,
+          "raw_sha256": "8e13ab28f804e2968abe5c7574c0b0a73979169428a52f1199238657aa82176b",
+          "sidecar_sha256": "1d3656219a3c022747d2227ce349b4c2c7656d3ea46354f388bc886a88e80cdd",
+          "max_pair_distance_error_angstrom": 0.0015284407847673265
+        },
+        {
+          "alias": "BBA_325K_102ms",
+          "raw_index": 1000,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBA_325K_102ms/protein_frame11000_200200ps.pkl",
+          "status": "VERIFIED_ANCHOR",
+          "time_ps": 200200,
+          "raw_sha256": "e4f3136c8b3d979f2a205d5af96bfa21f97918039bc2522c550c4b9067fc06ae",
+          "sidecar_sha256": "592491137208a1262fdbfcbdbeba8af81ecce1d7a3f5ba8ab61594c66d9767b5",
+          "max_pair_distance_error_angstrom": 0.0017305201217219235
+        },
+        {
+          "alias": "BBA_325K_102ms",
+          "raw_index": 255325,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBA_325K_102ms/protein_frame265325_51065200ps.pkl",
+          "status": "VERIFIED_ANCHOR",
+          "time_ps": 51065200,
+          "raw_sha256": "4d1956133cb9d884a095ca3afcde4a590362ce05355e982828206dd28d07d8d5",
+          "sidecar_sha256": "67f3c807812e91275d4e2cf2deb5ee1a15918f41ea7c1f7db3e060c7cc1084ae",
+          "max_pair_distance_error_angstrom": 0.002130740952914323
+        },
+        {
+          "alias": "BBA_325K_102ms",
+          "raw_index": 510649,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBA_325K_102ms/protein_frame520649_102130000ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "[Errno 2] No such file or directory: '/liuyutian/folddata/preprocessed/preprocessedfold/BBA_325K_102ms/protein_frame520649_102130000ps.pkl'"
+        }
+      ],
+      "full_clock_verified": false,
+      "limitation": "Aliases are candidate physical-system labels. Only successful exact-time geometry/topology anchors establish correspondence; no extrapolation or interpolation."
+    },
+    {
+      "trajectory": "2F4K-0-protein",
+      "checks": [],
+      "full_clock_verified": false,
+      "limitation": "Aliases are candidate physical-system labels. Only successful exact-time geometry/topology anchors establish correspondence; no extrapolation or interpolation."
+    },
+    {
+      "trajectory": "2JOF-0-protein",
+      "checks": [],
+      "full_clock_verified": false,
+      "limitation": "Aliases are candidate physical-system labels. Only successful exact-time geometry/topology anchors establish correspondence; no extrapolation or interpolation."
+    },
+    {
+      "trajectory": "2WAV-0-protein",
+      "checks": [
+        {
+          "alias": "BBL_298K_272ms",
+          "raw_index": 0,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_272ms/protein_frame10000_200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        },
+        {
+          "alias": "BBL_298K_272ms",
+          "raw_index": 100,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_272ms/protein_frame10100_20200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        },
+        {
+          "alias": "BBL_298K_272ms",
+          "raw_index": 1000,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_272ms/protein_frame11000_200200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        },
+        {
+          "alias": "BBL_298K_272ms",
+          "raw_index": 680809,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_272ms/protein_frame690809_136162000ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        },
+        {
+          "alias": "BBL_298K_272ms",
+          "raw_index": 1361617,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_272ms/protein_frame1371617_272323600ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "[Errno 2] No such file or directory: '/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_272ms/protein_frame1371617_272323600ps.pkl'"
+        },
+        {
+          "alias": "BBL_298K_157ms",
+          "raw_index": 0,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_157ms/protein_frame10000_200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        },
+        {
+          "alias": "BBL_298K_157ms",
+          "raw_index": 100,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_157ms/protein_frame10100_20200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        },
+        {
+          "alias": "BBL_298K_157ms",
+          "raw_index": 1000,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_157ms/protein_frame11000_200200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        },
+        {
+          "alias": "BBL_298K_157ms",
+          "raw_index": 680809,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_157ms/protein_frame690809_136162000ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        },
+        {
+          "alias": "BBL_298K_157ms",
+          "raw_index": 1361617,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_157ms/protein_frame1371617_272323600ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "[Errno 2] No such file or directory: '/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_157ms/protein_frame1371617_272323600ps.pkl'"
+        }
+      ],
+      "full_clock_verified": false,
+      "limitation": "Aliases are candidate physical-system labels. Only successful exact-time geometry/topology anchors establish correspondence; no extrapolation or interpolation."
+    },
+    {
+      "trajectory": "2WAV-1-protein",
+      "checks": [
+        {
+          "alias": "BBL_298K_157ms",
+          "raw_index": 0,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_157ms/protein_frame10000_200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        },
+        {
+          "alias": "BBL_298K_157ms",
+          "raw_index": 100,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_157ms/protein_frame10100_20200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        },
+        {
+          "alias": "BBL_298K_157ms",
+          "raw_index": 1000,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_157ms/protein_frame11000_200200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        },
+        {
+          "alias": "BBL_298K_157ms",
+          "raw_index": 394264,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_157ms/protein_frame404264_78853000ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        },
+        {
+          "alias": "BBL_298K_157ms",
+          "raw_index": 788527,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_157ms/protein_frame798527_157705600ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "[Errno 2] No such file or directory: '/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_157ms/protein_frame798527_157705600ps.pkl'"
+        },
+        {
+          "alias": "BBL_298K_272ms",
+          "raw_index": 0,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_272ms/protein_frame10000_200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        },
+        {
+          "alias": "BBL_298K_272ms",
+          "raw_index": 100,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_272ms/protein_frame10100_20200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        },
+        {
+          "alias": "BBL_298K_272ms",
+          "raw_index": 1000,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_272ms/protein_frame11000_200200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        },
+        {
+          "alias": "BBL_298K_272ms",
+          "raw_index": 394264,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_272ms/protein_frame404264_78853000ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        },
+        {
+          "alias": "BBL_298K_272ms",
+          "raw_index": 788527,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/BBL_298K_272ms/protein_frame798527_157705600ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar backbone identity differs from the PDB"
+        }
+      ],
+      "full_clock_verified": false,
+      "limitation": "Aliases are candidate physical-system labels. Only successful exact-time geometry/topology anchors establish correspondence; no extrapolation or interpolation."
+    },
+    {
+      "trajectory": "A3D-0-protein",
+      "checks": [],
+      "full_clock_verified": false,
+      "limitation": "Aliases are candidate physical-system labels. Only successful exact-time geometry/topology anchors establish correspondence; no extrapolation or interpolation."
+    },
+    {
+      "trajectory": "A3D-1-protein",
+      "checks": [],
+      "full_clock_verified": false,
+      "limitation": "Aliases are candidate physical-system labels. Only successful exact-time geometry/topology anchors establish correspondence; no extrapolation or interpolation."
+    },
+    {
+      "trajectory": "CLN025-0-protein",
+      "checks": [
+        {
+          "alias": "chignolin",
+          "raw_index": 0,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin/protein_frame10000_200ps.pkl",
+          "status": "VERIFIED_ANCHOR",
+          "time_ps": 200,
+          "raw_sha256": "94ce4dc05e4eb4e10db6b4a1f94b5f77de130ca0e351b22af1b5c0115659ff76",
+          "sidecar_sha256": "c5755304faaf4862b36b2905c6088a6c625fdce20fd841773ba3caf790151fe4",
+          "max_pair_distance_error_angstrom": 1.5004687421438234e-06
+        },
+        {
+          "alias": "chignolin",
+          "raw_index": 100,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin/protein_frame10100_20200ps.pkl",
+          "status": "VERIFIED_ANCHOR",
+          "time_ps": 20200,
+          "raw_sha256": "74370e5d34f1af5d9f7a8861684edb92ddc6052f0f9b0532b6bf8540b54f3827",
+          "sidecar_sha256": "94fcfd25cc5adf55b38b7e5c152b310b60d4c685bf789d84aefd2af699e4d08b",
+          "max_pair_distance_error_angstrom": 0.0013789161168586972
+        },
+        {
+          "alias": "chignolin",
+          "raw_index": 1000,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin/protein_frame11000_200200ps.pkl",
+          "status": "VERIFIED_ANCHOR",
+          "time_ps": 200200,
+          "raw_sha256": "f740baf218687ed554ef96140cfbe9b145216322d6fa0c824e037c665753529e",
+          "sidecar_sha256": "36f4027f15fe3b0a5dbac733adbf98b7a17567cbd4e986fa620ae298459da996",
+          "max_pair_distance_error_angstrom": 0.0017219518386411004
+        },
+        {
+          "alias": "chignolin",
+          "raw_index": 267371,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin/protein_frame277371_53474400ps.pkl",
+          "status": "VERIFIED_ANCHOR",
+          "time_ps": 53474400,
+          "raw_sha256": "cf6348ba5fd9c54eec283217122a0787157d61292bc7fb6dc8bbe06699f09345",
+          "sidecar_sha256": "fa80c7f4797a107f5a975019502a9b88bd653d6b9a2e67f9b42a3ecd3bd81738",
+          "max_pair_distance_error_angstrom": 0.0007563860727088922
+        },
+        {
+          "alias": "chignolin",
+          "raw_index": 534742,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin/protein_frame544742_106948600ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "[Errno 2] No such file or directory: '/liuyutian/folddata/preprocessed/preprocessedfold/chignolin/protein_frame544742_106948600ps.pkl'"
+        },
+        {
+          "alias": "chignolin_340K_106ms",
+          "raw_index": 0,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin_340K_106ms/protein_frame10000_200ps.pkl",
+          "status": "VERIFIED_ANCHOR",
+          "time_ps": 200,
+          "raw_sha256": "94ce4dc05e4eb4e10db6b4a1f94b5f77de130ca0e351b22af1b5c0115659ff76",
+          "sidecar_sha256": "c5755304faaf4862b36b2905c6088a6c625fdce20fd841773ba3caf790151fe4",
+          "max_pair_distance_error_angstrom": 1.5004687421438234e-06
+        },
+        {
+          "alias": "chignolin_340K_106ms",
+          "raw_index": 100,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin_340K_106ms/protein_frame10100_20200ps.pkl",
+          "status": "VERIFIED_ANCHOR",
+          "time_ps": 20200,
+          "raw_sha256": "74370e5d34f1af5d9f7a8861684edb92ddc6052f0f9b0532b6bf8540b54f3827",
+          "sidecar_sha256": "94fcfd25cc5adf55b38b7e5c152b310b60d4c685bf789d84aefd2af699e4d08b",
+          "max_pair_distance_error_angstrom": 0.0013789161168586972
+        },
+        {
+          "alias": "chignolin_340K_106ms",
+          "raw_index": 1000,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin_340K_106ms/protein_frame11000_200200ps.pkl",
+          "status": "VERIFIED_ANCHOR",
+          "time_ps": 200200,
+          "raw_sha256": "f740baf218687ed554ef96140cfbe9b145216322d6fa0c824e037c665753529e",
+          "sidecar_sha256": "36f4027f15fe3b0a5dbac733adbf98b7a17567cbd4e986fa620ae298459da996",
+          "max_pair_distance_error_angstrom": 0.0017219518386411004
+        },
+        {
+          "alias": "chignolin_340K_106ms",
+          "raw_index": 267371,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin_340K_106ms/protein_frame277371_53474400ps.pkl",
+          "status": "VERIFIED_ANCHOR",
+          "time_ps": 53474400,
+          "raw_sha256": "cf6348ba5fd9c54eec283217122a0787157d61292bc7fb6dc8bbe06699f09345",
+          "sidecar_sha256": "fa80c7f4797a107f5a975019502a9b88bd653d6b9a2e67f9b42a3ecd3bd81738",
+          "max_pair_distance_error_angstrom": 0.0007563860727088922
+        },
+        {
+          "alias": "chignolin_340K_106ms",
+          "raw_index": 534742,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/chignolin_340K_106ms/protein_frame544742_106948600ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "[Errno 2] No such file or directory: '/liuyutian/folddata/preprocessed/preprocessedfold/chignolin_340K_106ms/protein_frame544742_106948600ps.pkl'"
+        }
+      ],
+      "full_clock_verified": false,
+      "limitation": "Aliases are candidate physical-system labels. Only successful exact-time geometry/topology anchors establish correspondence; no extrapolation or interpolation."
+    },
+    {
+      "trajectory": "GTT-0-protein",
+      "checks": [],
+      "full_clock_verified": false,
+      "limitation": "Aliases are candidate physical-system labels. Only successful exact-time geometry/topology anchors establish correspondence; no extrapolation or interpolation."
+    },
+    {
+      "trajectory": "GTT-1-protein",
+      "checks": [],
+      "full_clock_verified": false,
+      "limitation": "Aliases are candidate physical-system labels. Only successful exact-time geometry/topology anchors establish correspondence; no extrapolation or interpolation."
+    },
+    {
+      "trajectory": "NTL9-0-protein",
+      "checks": [
+        {
+          "alias": "NTL9_355K_376ms",
+          "raw_index": 0,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/NTL9_355K_376ms/protein_frame10000_200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar C-alpha geometry differs by 20.4629 \u00c5"
+        },
+        {
+          "alias": "NTL9_355K_376ms",
+          "raw_index": 100,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/NTL9_355K_376ms/protein_frame10100_20200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar C-alpha geometry differs by 31.0969 \u00c5"
+        },
+        {
+          "alias": "NTL9_355K_376ms",
+          "raw_index": 1000,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/NTL9_355K_376ms/protein_frame11000_200200ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "Clock-sidecar C-alpha geometry differs by 31.2217 \u00c5"
+        },
+        {
+          "alias": "NTL9_355K_376ms",
+          "raw_index": 2780414,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/NTL9_355K_376ms/protein_frame2790414_556083000ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "[Errno 2] No such file or directory: '/liuyutian/folddata/preprocessed/preprocessedfold/NTL9_355K_376ms/protein_frame2790414_556083000ps.pkl'"
+        },
+        {
+          "alias": "NTL9_355K_376ms",
+          "raw_index": 5560827,
+          "sidecar": "/liuyutian/folddata/preprocessed/preprocessedfold/NTL9_355K_376ms/protein_frame5570827_1112165600ps.pkl",
+          "status": "REJECTED_OR_MISSING",
+          "reason": "[Errno 2] No such file or directory: '/liuyutian/folddata/preprocessed/preprocessedfold/NTL9_355K_376ms/protein_frame5570827_1112165600ps.pkl'"
+        }
+      ],
+      "full_clock_verified": false,
+      "limitation": "Aliases are candidate physical-system labels. Only successful exact-time geometry/topology anchors establish correspondence; no extrapolation or interpolation."
+    }
+  ],
+  "anomaly_samples": [
+    {
+      "alias": "BBA_325K_102ms",
+      "scanned_until_sample": 3571,
+      "samples": [
+        {
+          "filename": "protein_frame511222_102114600ps.pkl",
+          "export_index": 511222,
+          "time_ps": 102114600,
+          "expected_by_prior_mapping_ps": 100244600,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame511114_102093000ps.pkl",
+          "export_index": 511114,
+          "time_ps": 102093000,
+          "expected_by_prior_mapping_ps": 100223000,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame510938_102057800ps.pkl",
+          "export_index": 510938,
+          "time_ps": 102057800,
+          "expected_by_prior_mapping_ps": 100187800,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame510874_102045000ps.pkl",
+          "export_index": 510874,
+          "time_ps": 102045000,
+          "expected_by_prior_mapping_ps": 100175000,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame511025_102075200ps.pkl",
+          "export_index": 511025,
+          "time_ps": 102075200,
+          "expected_by_prior_mapping_ps": 100205200,
+          "normal_timestamp_sibling_exists": true
+        }
+      ],
+      "sampling_rule": "First five off-grid filenames in filesystem iteration order; diagnostic, not statistical sample"
+    },
+    {
+      "alias": "BBA_325K_223ms",
+      "scanned_until_sample": 1289,
+      "samples": [
+        {
+          "filename": "protein_frame1116949_222481000ps.pkl",
+          "export_index": 1116949,
+          "time_ps": 222481000,
+          "expected_by_prior_mapping_ps": 221390000,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame1114999_222091000ps.pkl",
+          "export_index": 1114999,
+          "time_ps": 222091000,
+          "expected_by_prior_mapping_ps": 221000000,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame1118666_222824400ps.pkl",
+          "export_index": 1118666,
+          "time_ps": 222824400,
+          "expected_by_prior_mapping_ps": 221733400,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame1117906_222672400ps.pkl",
+          "export_index": 1117906,
+          "time_ps": 222672400,
+          "expected_by_prior_mapping_ps": 221581400,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame1118852_222861600ps.pkl",
+          "export_index": 1118852,
+          "time_ps": 222861600,
+          "expected_by_prior_mapping_ps": 221770600,
+          "normal_timestamp_sibling_exists": true
+        }
+      ],
+      "sampling_rule": "First five off-grid filenames in filesystem iteration order; diagnostic, not statistical sample"
+    },
+    {
+      "alias": "BBL_298K_157ms",
+      "scanned_until_sample": 497,
+      "samples": [
+        {
+          "filename": "protein_frame791637_156622000ps.pkl",
+          "export_index": 791637,
+          "time_ps": 156622000,
+          "expected_by_prior_mapping_ps": 156327600,
+          "normal_timestamp_sibling_exists": false
+        },
+        {
+          "filename": "protein_frame794864_157267400ps.pkl",
+          "export_index": 794864,
+          "time_ps": 157267400,
+          "expected_by_prior_mapping_ps": 156973000,
+          "normal_timestamp_sibling_exists": false
+        },
+        {
+          "filename": "protein_frame794990_157292600ps.pkl",
+          "export_index": 794990,
+          "time_ps": 157292600,
+          "expected_by_prior_mapping_ps": 156998200,
+          "normal_timestamp_sibling_exists": false
+        },
+        {
+          "filename": "protein_frame791230_156540600ps.pkl",
+          "export_index": 791230,
+          "time_ps": 156540600,
+          "expected_by_prior_mapping_ps": 156246200,
+          "normal_timestamp_sibling_exists": false
+        },
+        {
+          "filename": "protein_frame795611_157416800ps.pkl",
+          "export_index": 795611,
+          "time_ps": 157416800,
+          "expected_by_prior_mapping_ps": 157122400,
+          "normal_timestamp_sibling_exists": false
+        }
+      ],
+      "sampling_rule": "First five off-grid filenames in filesystem iteration order; diagnostic, not statistical sample"
+    },
+    {
+      "alias": "BBL_298K_272ms",
+      "scanned_until_sample": 3822,
+      "samples": [
+        {
+          "filename": "protein_frame1362101_272096800ps.pkl",
+          "export_index": 1362101,
+          "time_ps": 272096800,
+          "expected_by_prior_mapping_ps": 270420400,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame1363186_272313800ps.pkl",
+          "export_index": 1363186,
+          "time_ps": 272313800,
+          "expected_by_prior_mapping_ps": 270637400,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame1362479_272172400ps.pkl",
+          "export_index": 1362479,
+          "time_ps": 272172400,
+          "expected_by_prior_mapping_ps": 270496000,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame1361805_272037600ps.pkl",
+          "export_index": 1361805,
+          "time_ps": 272037600,
+          "expected_by_prior_mapping_ps": 270361200,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame1361734_272023400ps.pkl",
+          "export_index": 1361734,
+          "time_ps": 272023400,
+          "expected_by_prior_mapping_ps": 270347000,
+          "normal_timestamp_sibling_exists": true
+        }
+      ],
+      "sampling_rule": "First five off-grid filenames in filesystem iteration order; diagnostic, not statistical sample"
+    },
+    {
+      "alias": "Homeodomain_360K_129ms",
+      "scanned_until_sample": 535,
+      "samples": [
+        {
+          "filename": "protein_frame646723_128183600ps.pkl",
+          "export_index": 646723,
+          "time_ps": 128183600,
+          "expected_by_prior_mapping_ps": 127344800,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame648987_128636400ps.pkl",
+          "export_index": 648987,
+          "time_ps": 128636400,
+          "expected_by_prior_mapping_ps": 127797600,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame650490_128937000ps.pkl",
+          "export_index": 650490,
+          "time_ps": 128937000,
+          "expected_by_prior_mapping_ps": 128098200,
+          "normal_timestamp_sibling_exists": false
+        },
+        {
+          "filename": "protein_frame649153_128669600ps.pkl",
+          "export_index": 649153,
+          "time_ps": 128669600,
+          "expected_by_prior_mapping_ps": 127830800,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame650304_128899800ps.pkl",
+          "export_index": 650304,
+          "time_ps": 128899800,
+          "expected_by_prior_mapping_ps": 128061000,
+          "normal_timestamp_sibling_exists": false
+        }
+      ],
+      "sampling_rule": "First five off-grid filenames in filesystem iteration order; diagnostic, not statistical sample"
+    },
+    {
+      "alias": "Homeodomain_360K_198ms",
+      "scanned_until_sample": 25464,
+      "samples": [
+        {
+          "filename": "protein_frame990254_198007000ps.pkl",
+          "export_index": 990254,
+          "time_ps": 198007000,
+          "expected_by_prior_mapping_ps": 196051000,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame990323_198020800ps.pkl",
+          "export_index": 990323,
+          "time_ps": 198020800,
+          "expected_by_prior_mapping_ps": 196064800,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame990231_198002400ps.pkl",
+          "export_index": 990231,
+          "time_ps": 198002400,
+          "expected_by_prior_mapping_ps": 196046400,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame990309_198018000ps.pkl",
+          "export_index": 990309,
+          "time_ps": 198018000,
+          "expected_by_prior_mapping_ps": 196062000,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame990375_198031200ps.pkl",
+          "export_index": 990375,
+          "time_ps": 198031200,
+          "expected_by_prior_mapping_ps": 196075200,
+          "normal_timestamp_sibling_exists": true
+        }
+      ],
+      "sampling_rule": "First five off-grid filenames in filesystem iteration order; diagnostic, not statistical sample"
+    },
+    {
+      "alias": "NTL9_355K_376ms",
+      "scanned_until_sample": 3754,
+      "samples": [
+        {
+          "filename": "protein_frame1886487_376577800ps.pkl",
+          "export_index": 1886487,
+          "time_ps": 376577800,
+          "expected_by_prior_mapping_ps": 375297600,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame1884616_376203600ps.pkl",
+          "export_index": 1884616,
+          "time_ps": 376203600,
+          "expected_by_prior_mapping_ps": 374923400,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame1885014_376283200ps.pkl",
+          "export_index": 1885014,
+          "time_ps": 376283200,
+          "expected_by_prior_mapping_ps": 375003000,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame1886873_376655000ps.pkl",
+          "export_index": 1886873,
+          "time_ps": 376655000,
+          "expected_by_prior_mapping_ps": 375374800,
+          "normal_timestamp_sibling_exists": true
+        },
+        {
+          "filename": "protein_frame1885607_376401800ps.pkl",
+          "export_index": 1885607,
+          "time_ps": 376401800,
+          "expected_by_prior_mapping_ps": 375121600,
+          "normal_timestamp_sibling_exists": true
+        }
+      ],
+      "sampling_rule": "First five off-grid filenames in filesystem iteration order; diagnostic, not statistical sample"
+    },
+    {
+      "alias": "chignolin",
+      "scanned_until_sample": 117,
+      "samples": [
+        {
+          "filename": "protein_frame518810_103396000ps.pkl",
+          "export_index": 518810,
+          "time_ps": 103396000,
+          "expected_by_prior_mapping_ps": 101762200,
+          "normal_timestamp_sibling_exists": false
+        },
+        {
+          "filename": "protein_frame502626_100159200ps.pkl",
+          "export_index": 502626,
+          "time_ps": 100159200,
+          "expected_by_prior_mapping_ps": 98525400,
+          "normal_timestamp_sibling_exists": false
+        },
+        {
+          "filename": "protein_frame524718_104577600ps.pkl",
+          "export_index": 524718,
+          "time_ps": 104577600,
+          "expected_by_prior_mapping_ps": 102943800,
+          "normal_timestamp_sibling_exists": false
+        },
+        {
+          "filename": "protein_frame510661_101766200ps.pkl",
+          "export_index": 510661,
+          "time_ps": 101766200,
+          "expected_by_prior_mapping_ps": 100132400,
+          "normal_timestamp_sibling_exists": false
+        },
+        {
+          "filename": "protein_frame527185_105071000ps.pkl",
+          "export_index": 527185,
+          "time_ps": 105071000,
+          "expected_by_prior_mapping_ps": 103437200,
+          "normal_timestamp_sibling_exists": false
+        }
+      ],
+      "sampling_rule": "First five off-grid filenames in filesystem iteration order; diagnostic, not statistical sample"
+    },
+    {
+      "alias": "chignolin_340K_106ms",
+      "scanned_until_sample": 52,
+      "samples": [
+        {
+          "filename": "protein_frame526349_104849600ps.pkl",
+          "export_index": 526349,
+          "time_ps": 104849600,
+          "expected_by_prior_mapping_ps": 103270000,
+          "normal_timestamp_sibling_exists": false
+        },
+        {
+          "filename": "protein_frame527782_106187600ps.pkl",
+          "export_index": 527782,
+          "time_ps": 106187600,
+          "expected_by_prior_mapping_ps": 103556600,
+          "normal_timestamp_sibling_exists": false
+        },
+        {
+          "filename": "protein_frame526393_104858400ps.pkl",
+          "export_index": 526393,
+          "time_ps": 104858400,
+          "expected_by_prior_mapping_ps": 103278800,
+          "normal_timestamp_sibling_exists": false
+        },
+        {
+          "filename": "protein_frame508917_101363200ps.pkl",
+          "export_index": 508917,
+          "time_ps": 101363200,
+          "expected_by_prior_mapping_ps": 99783600,
+          "normal_timestamp_sibling_exists": false
+        },
+        {
+          "filename": "protein_frame521371_103854000ps.pkl",
+          "export_index": 521371,
+          "time_ps": 103854000,
+          "expected_by_prior_mapping_ps": 102274400,
+          "normal_timestamp_sibling_exists": false
+        }
+      ],
+      "sampling_rule": "First five off-grid filenames in filesystem iteration order; diagnostic, not statistical sample"
+    }
+  ],
+  "wall_seconds": 0.43125778157263994,
+  "full_clock_verified": false,
+  "training_cost": 0,
+  "gpu_hours": 0,
+  "downloaded_bytes": 0
+}

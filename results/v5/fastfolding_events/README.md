@@ -220,3 +220,28 @@ has occurred). NLE remains nonstandard, not silently converted. Added a
 histidine-alias regression; targeted event/coverage suite: 28 passed in 0.53 s.
 All earlier static outputs remain recoverable in Git history. Integrity
 session 1170 is still live, with 11/12 trajectories complete.
+
+## Completed integrity, partial clocks and motion diagnostics
+
+Integrity session 1170 completed normally: 12 sources, 20,764,978 cached frames,
+all finite, no missing/extra raw indices, no flagged adjacent C-alpha distances,
+all hashes matching provenance. Wall time 1255.06 s; parent CPU 155.37 s.
+Raw topology/cache coordinate correspondence remains sampled at five indices
+per source. No complete raw-source topology or PBC certification is implied.
+The run began before histidine screening correction; the corrected screen
+retains the same connected source components and no sealed overlap.
+
+`clock_anchors_v1.json` supplements the whole-directory timestamp inventory:
+1FME-1 and CLN025 have matching exact-time geometry/topology anchors; other
+tested mappings fail or lack files. Sampled anomalous filenames often have a
+normal-timestamp sibling at the same numeric export index. Full-source clock
+remains unverified even where anchors succeed. Fixed the clock-link parser's
+histidine aliases and added a regression; BBL anchors still fail backbone
+identity and cannot be accepted on alias name alone.
+
+`rigid_motion_v1.json` records raw, COM, centered and proper-rotation-aligned
+motion on 100 fixed adjacent pairs per source. Alignment is temporary analysis,
+not a rewrite of cached coordinates. No data-dependent event selection occurs.
+Fresh complete regression: 642 passed in 16.95 s. No new downloads or training.
+Next: characterize accepted clock subsets, determine whether registered physical
+episodes can be scored there, then generate coverage/registry and final report.
