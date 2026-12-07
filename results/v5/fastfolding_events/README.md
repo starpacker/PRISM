@@ -120,3 +120,22 @@ ledger. The local HDF5 files and large trajectory caches were not copied.
 Added cache-mutation regressions; combined targeted suite: 24 passed in 0.37 s.
 Per-source clock/index integrity, basin registration and real coverage remain
 pending; no acceptance gate or candidate admission is claimed.
+
+## Full-cache integrity audit in progress
+
+`python -m scripts.v5_fastfolding_integrity` scans all cached frames in bounded
+chunks for finite coordinates, adjacent C-alpha distances (diagnostic range
+0.25–0.50 nm), raw/centered/COM steps, all source filename indices, and five
+fixed raw-PDB/cache topology-coordinate comparisons per trajectory. No repairs
+are made. Centered steps retain rotation. PBC remains unresolved without box
+metadata; large raw displacements alone do not diagnose discontinuity.
+
+At this checkpoint the process is running (unified exec session 1170), writing
+`integrity_v1.json` after each trajectory. That partial output is not yet a
+12-trajectory audit and is deliberately not committed until the run completes.
+The first source 1FME-0 has 1,114,545 finite frames, complete source indices,
+no flagged adjacent-residue distances, and five matching raw/cache samples.
+Its physical clock remains unverified. Targeted regressions including the new
+source-index and abnormal-geometry tests: 26 passed in 1.24 s. Revalidate the
+live process before resuming; never restart solely because observation times
+out. The source scan is I/O limited (first trajectory 71 s wall time).
