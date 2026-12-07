@@ -176,3 +176,21 @@ before this checkpoint commit. Existing 633-test evidence remains preserved.
 Integrity session 1170 and clock session 37509 are still live; integrity has
 9 completed records. Their unverified results do not yet establish physical
 event counts. No new downloads occurred at this checkpoint.
+
+## Coverage assembly guard checkpoint
+
+`scripts/v5_fastfolding_event_audit.py` can assemble explicit unmeasured
+coverage and all five candidate classes when complete source audits establish
+that full physical clocks remain unresolved. It rejects missing/duplicate
+source records, stale source-role screens, sealed components and any resolved
+clock needing actual event scoring. This is an unresolved-record assembler,
+not a substitute for real event extraction on a physically valid source.
+Event counts, occupancy, time distributions, censoring and ESS remain null;
+none is converted to zero. Cache/reference hash failures override clock
+status. Four new regression tests passed in 0.05 s after first failing with a
+missing-module error. Coverage generation has NOT run because input audits
+are still live; no candidate table or coverage results are claimed here.
+
+Integrity has now completed 10/12 sources; GTT-0 source scan took 206.58 s.
+Clock inventory is still scanning explicit timestamp exports. Both live
+processes were re-polled, without restarting either on observation timeout.
