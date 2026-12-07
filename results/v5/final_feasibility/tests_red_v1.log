@@ -1,0 +1,81 @@
+FFFFFFF                                                                  [100%]
+=================================== FAILURES ===================================
+_________ test_static_pair_reproduces_registered_128_domain_selection __________
+
+    def test_static_pair_reproduces_registered_128_domain_selection():
+        original=json.load(open('results/benchmark/mdcath_t07_unseen_expansion_v1.config.json'))
+        prior=json.load(open('results/v5/multisource_opportunities/mdcath_static_pairs_v1.json'))
+        expected={r['system']:r['selected_pair'] for r in prior['domains']}
+>       assert all(f.select_pair(c['queries'])==expected[c['system']] for c in original['domains'])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_v5_final_feasibility.py:13: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = <list_iterator object at 0x7abb519165c0>
+
+>   assert all(f.select_pair(c['queries'])==expected[c['system']] for c in original['domains'])
+               ^^^^^^^^^^^^^
+E   AttributeError: module 'scripts.v5_final_feasibility' has no attribute 'select_pair'
+
+tests/test_v5_final_feasibility.py:13: AttributeError
+______ test_three_sample_dwell_last_onset_is14_and_simultaneous_preserved ______
+
+    def test_three_sample_dwell_last_onset_is14_and_simultaneous_preserved():
+        a=np.zeros(20);b=np.zeros(20);a[16:19]=.3;b[16:19]=.3
+>       out=f.label(a,b,2)
+            ^^^^^^^
+E       AttributeError: module 'scripts.v5_final_feasibility' has no attribute 'label'
+
+tests/test_v5_final_feasibility.py:18: AttributeError
+_____________________ test_unknown_future_is_not_negative ______________________
+
+    def test_unknown_future_is_not_negative():
+        a=np.zeros(20);b=np.zeros(20);a[5]=np.nan
+>       out=f.label(a,b,2)
+            ^^^^^^^
+E       AttributeError: module 'scripts.v5_final_feasibility' has no attribute 'label'
+
+tests/test_v5_final_feasibility.py:26: AttributeError
+_________________ test_transitive_accession_component_excluded _________________
+
+    def test_transitive_accession_component_excluded():
+        rows=[dict(cluster='x',system='1abcA00',split='train'),dict(cluster='y',system='1abcB00',split='train'),dict(cluster='y',system='2defA00',split='test')]
+>       allowed=f.allowed_components(rows,set(),set())
+                ^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'scripts.v5_final_feasibility' has no attribute 'allowed_components'
+
+tests/test_v5_final_feasibility.py:32: AttributeError
+__________ test_training_replica_policy_never_opens_reserved_sources ___________
+
+    def test_training_replica_policy_never_opens_reserved_sources():
+>       f.assert_replica(0);f.assert_replica(1)
+        ^^^^^^^^^^^^^^^^
+E       AttributeError: module 'scripts.v5_final_feasibility' has no attribute 'assert_replica'
+
+tests/test_v5_final_feasibility.py:37: AttributeError
+___________ test_competing_hazards_form_a_proper43_bin_distribution ____________
+
+    def test_competing_hazards_form_a_proper43_bin_distribution():
+>       h=np.tile([.7,.1,.15,.05],(2,14,1));p=f.competing_pmf(h)
+                                              ^^^^^^^^^^^^^^^
+E       AttributeError: module 'scripts.v5_final_feasibility' has no attribute 'competing_pmf'
+
+tests/test_v5_final_feasibility.py:43: AttributeError
+____________ test_mandatory_gate_stops_even_if_other_gates_not_run _____________
+
+    def test_mandatory_gate_stops_even_if_other_gates_not_run():
+>       assert not f.coverage_gate(dict(clusters=100,eligible_origins=1000,A_events=49,B_events=100,A_clusters=20,B_clusters=20,censoring_rate=.5))['passed']
+                   ^^^^^^^^^^^^^^^
+E       AttributeError: module 'scripts.v5_final_feasibility' has no attribute 'coverage_gate'
+
+tests/test_v5_final_feasibility.py:54: AttributeError
+=========================== short test summary info ============================
+FAILED tests/test_v5_final_feasibility.py::test_static_pair_reproduces_registered_128_domain_selection
+FAILED tests/test_v5_final_feasibility.py::test_three_sample_dwell_last_onset_is14_and_simultaneous_preserved
+FAILED tests/test_v5_final_feasibility.py::test_unknown_future_is_not_negative
+FAILED tests/test_v5_final_feasibility.py::test_transitive_accession_component_excluded
+FAILED tests/test_v5_final_feasibility.py::test_training_replica_policy_never_opens_reserved_sources
+FAILED tests/test_v5_final_feasibility.py::test_competing_hazards_form_a_proper43_bin_distribution
+FAILED tests/test_v5_final_feasibility.py::test_mandatory_gate_stops_even_if_other_gates_not_run
+7 failed in 0.21s
