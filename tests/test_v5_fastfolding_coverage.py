@@ -40,3 +40,30 @@ def test_empty_contact_observable_exports_null_not_nonstandard_nan():
     result=json_safe({'regional_q':[[float('nan'),.2]],'count':0})
     assert result=={'regional_q':[[None,.2]],'count':0}
     assert 'NaN' not in json.dumps(result,allow_nan=False)
+
+
+def test_coverage_command_keeps_inputs_and_censored_branch_records(tmp_path,monkeypatch):
+    import json,hashlib
+    from pathlib import Path
+    from scripts.v5_fastfolding_event_audit import main
+    monkeypatch.chdir(tmp_path)
+    base=Path('results/v5/fastfolding_events');base.mkdir(parents=True)
+    sources,integrity,clock=records()
+    def save(name,value):
+        path=base/(name+'.json');path.write_text(json.dumps(value));return path
+    Path('results/v5/fastfolding_audit_v1.json').write_text(json.dumps(sources))
+    save('integrity_v1',integrity);save('clock_inventory_v1',clock)
+    screen=save('static_screen_v1',dict(complete=True,trajectories=[dict(sealed_members=[])]))
+    save('source_roles_v1',dict(screen_sha256=hashlib.sha256(screen.read_bytes()).hexdigest()))
+    save('spec_v1',{})
+    save('native_inventory_v1',dict(trajectories=[dict(trajectory='name',status='EXACT_STATIC_SEQUENCE_MATCH')]))
+    save('subset_events_v1',dict(windows=[dict(trajectory='name',status='VERIFIED_CLOCK_SUBSET',labels=[0,0],duration_ps=200,
+         episodes=dict(episodes=[],right_censored={}),dwell_runs=[],transition_path_times_ps=[],folded_to_unfolded=0,unfolded_to_folded=0,
+         observables=dict(regional_q=[[0,0,0],[0,0,0]]),pathways=[dict(initial_target_bin=[0,6],competing_entry='UNRESOLVED',order='UNRESOLVED',censoring='right')])]))
+    main()
+    out=json.loads((base/'coverage_v1.json').read_text())
+    row=out['trajectories'][0]
+    assert row['physical_clock_status']=='PARTIAL_VERIFIED_CLOCK_FULL_SOURCE_UNRESOLVED'
+    assert row['valid_physical_duration_ps'] is None
+    assert row['verified_subset']['comparable_target_branch_records']['0,6']['censoring_counts']=={'right':1}
+    assert str(screen) in out['input_sha256']

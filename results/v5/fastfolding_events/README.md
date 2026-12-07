@@ -273,3 +273,23 @@ must be supplemented with the separately scoped verified-subset evidence in
 the final report; neither unknown nor censored counts may be reported as a
 full-source zero. Fresh full regression: 643 passed in 12.91 s. Final report,
 requirement audit and push remain pending. No new downloads or training.
+
+## Final negative audit delivery
+
+Independent review identified censored-origin pathway selection, missing
+both/neither entry accounting, unused target bins and stale partial-clock
+statuses. All were corrected; a coverage-command runtime shadowing bug found
+in review also received an end-to-end regression. Dwell revision1.1 requires
+six observations to span1ns at200ps; revision1.2 retains all qualified-origin
+observations, their censoring and first-state/branch records. Original outputs
+are preserved in prior commits. Final full tests:648 passed in13.44s.
+
+The final report and acceptance_audit_v1.json explicitly pass the five audit
+gates as negative coverage ACCOUNTING. Whole-source physical event metrics
+remain unmeasurable, not zero. The reverified180ns short subset contains zero
+completed passages; its regional and censoring records are retained without
+conditioning on completed folding. Full-source registry:40 candidates, none
+eligible. Do not proceed to Goal4.2. Stage notes above are historical and do
+not supersede the final report/acceptance artifact. Original raw data and cache
+remain unchanged. No source dataset or weight download or neural research
+training was performed; dependency download ledger stays below50MB.

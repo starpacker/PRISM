@@ -1,0 +1,27 @@
+{
+  "base_commit": "578b68bc8c768eeb3321542876738a31ffb7a579",
+  "command": "python -m pytest -q",
+  "result": "648 passed",
+  "exit_code": 0,
+  "wall_seconds": 13.44,
+  "tested_source_sha256": {
+    "scripts/v5_fastfolding_native_inventory.py": "f131e461876a18218bee752719d4aa41701cd0b7a593e1770596ac8b7b2a843f",
+    "scripts/v5_fastfolding_event_audit.py": "15731de83b295f857ff380098ae983db0ded6474325781c3dc1457ab8ca396cf",
+    "scripts/v5_fastfolding_rigid_motion.py": "434ba76e3b3d483dadf05a4cb69191ea2bd8c66954b30d35a8da32bce4fd199f",
+    "scripts/v5_fastfolding_cache.py": "13adcf8293f1a52075ce08c48fa5d0cea2c944833dd29847d2e4035eb201f57f",
+    "scripts/v5_fastfolding_clock_anchors.py": "07d8a9dd53a14772503c71661466bf8b40215403a53d291e94af35ea9c0e5f74",
+    "scripts/v5_fastfolding_static_screen.py": "f274637688606460bd5de4f94c53a4bdfeed956991665de5469f87c6ce72ca7f",
+    "scripts/v5_fastfolding_clock_inventory.py": "d58420bd4db743c1b4f6940b35531bfa54910c71d81bb67c3fb7b45e9fba65ea",
+    "scripts/v5_fastfolding_integrity.py": "f218bbe802050f9ba28f6054c4c3453b06a8e5e7f7add14da85324215a9e92fb",
+    "scripts/v5_fastfolding_subset_events.py": "ad2b7eeb3ee0f6b72b9a7db28c71def94c8c0f9c5b42018da1b427a2ed590d19",
+    "scripts/v5_fastfolding_event_inventory.py": "48e58c90b1a2ea9d1778f6fe910c1549aaee8430a50a1c237678d0678c9f3670",
+    "prism/v2/fastfolding_events.py": "fc27b57fa3aee84fb4867e4fb4464cecc88fbb220b57c28ec0dc29c04c9d162a",
+    "prism/v2/fastfolding_clock_link.py": "d2882a807b7572253318f016dc4162e058bfb562738b028166d23321dc3d6ac0",
+    "tests/test_v5_fastfolding_integrity.py": "c458b2fd7eeaa323d00277ce6e0651e30eac1c0a02aea5012fa98711aeca9922",
+    "tests/test_v5_fastfolding_events.py": "1112b7111e31eb922cb789f17661cae44006210ffdbd7048a7483c8d9d48e35b",
+    "tests/test_v5_fastfolding_coverage.py": "5e3e3bb25e7bb58f67dba7bbef0e7a671c60f034b9120fc7d8eb19d54523e13b",
+    "tests/test_v2_fastfolding_clock_link.py": "ccdc184defcd81dffac74794ead6f85076eb25319d7b2c8403ca50850aa2f551"
+  },
+  "log_sha256": "570013d4b6fa35b6b3807741d2495970c159afd2e9087e311a763c2c0a42c720",
+  "preceding_delivery_test_failure": "Synthetic end-to-end invocation outside a Git worktree exposed cwd-dependent version lookup. Fixed lookup to repository containing script; all final tests pass."
+}

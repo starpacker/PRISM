@@ -1,0 +1,49 @@
+{
+  "scope": "COMPLETE_NEGATIVE_AUDIT_NOT_PHYSICAL_DATA_ADMISSION",
+  "requirements": {
+    "4.1.1": "integrity_v1.json, clock_inventory_v1.json, clock_anchors_v1.json, rigid_motion_v1.json, native_inventory_v1.json; explicit unknown clock/PBC/lineage limits retained",
+    "4.1.2": "geometry_observables implements six deterministic CA observables; subset_events_v1.json records raw per-frame values with null empty contact sets",
+    "4.1.3": "spec_v1 revision1.2 and pre-scoring Git registrations; fixed thresholds/no data fitting; source_roles and static_screen; synthetic observation/recrossing/censoring tests",
+    "4.1.4": "coverage_v1 records all metrics for 12 sources/8 proteins; unknown full-source values are null with reasons; all known registered short windows scored separately, including censored regional observations and fixed-bin branch records",
+    "4.1.5": "candidate_tasks_v1.csv has 40 records covering every protein and five classes, all invalid full-source clocks; no positive admission",
+    "restrictions": "No dataset/weight download, neural research training, Proposer change, confirmation trajectory access or Goal4.2 work; original sources unchanged; prior versions and negative results retained in Git"
+  },
+  "gates": {
+    "4.1-A": "PASS",
+    "4.1-B": "PASS",
+    "4.1-C": "PASS",
+    "4.1-D": "PASS",
+    "4.1-E": "PASS"
+  },
+  "gate_C_interpretation": "Complete accounting, including allowed INVALID_PHYSICAL_CLOCK outcomes and explicit unmeasurable metrics; not complete physically scored trajectories",
+  "verified_trajectories": 12,
+  "proteins": 8,
+  "verified_subset_frames": 910,
+  "verified_subset_duration_ps": 180000,
+  "candidates": 40,
+  "eligible_candidates": 0,
+  "independent_review": "Prior scientific/runtime findings addressed in 578b68b and final worktree; dedicated first-entry/censored-origin/coverage-command regressions pass",
+  "input_sha256": {
+    "results/v5/fastfolding_events/regression_subset_v1.json": "46ac9d52adaa1241150384630e2f74128926535d84a10104f639e14b29b5d677",
+    "results/v5/fastfolding_events/regression_clock_v1.json": "93f7973934d2f5f50aea955d5748dcb8607ce7b5f5d6d284094a8c0bb6e31bff",
+    "results/v5/fastfolding_events/regression_dependency_downloads_v1.json": "4f5901eede4ba7b6b064517093d68d92648ee64b938023e46c8f9f46f52409f8",
+    "results/v5/fastfolding_events/regression_delivery_v1.json": "dcda3ae132668923c66d796ca14a41162bc8cd7a9adf1b3eea767a12d811befc",
+    "results/v5/fastfolding_events/subset_spec_v1.json": "f4d9c0b7f2000022659c552c992065ca14d49d176f3c44b0c06d0ea5bf41968a",
+    "results/v5/fastfolding_events/rigid_motion_v1.json": "75cd75f0fc3c2b4e3581a709f95a1f3a6917ae3b8dfcf8a50cbd656ce6640ce6",
+    "results/v5/fastfolding_events/spec_v1.json": "5544e4be1896715bbd8755f9cc57ac94151e18442fc6b4f68fe85da0caa27edc",
+    "results/v5/fastfolding_events/clock_anchors_v1.json": "80b7d6837d64c29635f4a9aeae352f69d4646fd964717f0bc64ea0a8c2f2b4f8",
+    "results/v5/fastfolding_events/integrity_v1.json": "f125ac80fc705d366bd9b0dc7185f55d46294fd82ac81c83982f9252f2aa1352",
+    "results/v5/fastfolding_events/clock_inventory_v1.json": "f7ff11bd87e731b71c69eba6c083bfe40b0f4205ae6ac6d496de4b4da037c138",
+    "results/v5/fastfolding_events/download_ledger_v1.json": "d81e10f5eadb0eb62927c4c517da7b353f23e61aab925bbc3a6b3389dc218dea",
+    "results/v5/fastfolding_events/regression_pathways_v1.json": "1dcc63fc46b3dfd59116d5edf25864cbf7d784567174e1f64430503b9f54ae8c",
+    "results/v5/fastfolding_events/source_roles_v1.json": "fee64c2de117205feb8045d6994c16c6d4add2e6d10c7257c14820de55878b5c",
+    "results/v5/fastfolding_events/regression_v1.json": "a1eba02f7a9502eef803461216899efd734d696a7232483f53ca09cbe19d8914",
+    "results/v5/fastfolding_events/coverage_v1.json": "6b34dbd162c0bcf3b6c362c9d4ef63a5d2617daf0d5160f4343bfec51566d692",
+    "results/v5/fastfolding_events/candidate_tasks_v1.csv": "522791e9fc11be5bcf1f07ebea05e23f46b7edf908a2a761ad19f081f772655b",
+    "results/v5/fastfolding_events/static_screen_v1.json": "50aff471d28dc819f69ed30b354198c2bc20ad5f4a99c880906187127bb96d38",
+    "results/v5/fastfolding_events/native_inventory_v1.json": "d4de4de5f2c5b1ebbd028954147c9b3c42865c21e61c3acc01a55f3c0a84b132",
+    "results/v5/fastfolding_events/subset_events_v1.json": "f2f6bbd44d31b3d58327302cfca1b6f45ca8acd2d060239ba572c34935b5cbb3",
+    "results/v5/fastfolding_events/inventory_preflight_v1.json": "ff3b7c5d0553c78d8e04965cc4b08f1c4f839120a896a60ce951664b7bdb6ea9"
+  },
+  "recommendation": "Do not proceed to Goal 4.2; establish usable physical clocks and independent event/region coverage first"
+}

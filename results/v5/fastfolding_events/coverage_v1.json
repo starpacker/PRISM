@@ -1,15 +1,17 @@
 {
   "schema": "goal4.1-event-coverage-v1",
   "scope": "UNRESOLVED_PHYSICAL_CLOCK_COVERAGE",
-  "code_commit": "50f5ab14cd56eba8152ede1d90187530c4657239",
+  "code_commit": "578b68bc8c768eeb3321542876738a31ffb7a579",
   "input_sha256": {
     "results/v5/fastfolding_audit_v1.json": "77bef0954ccf3cbe54aa6b7cd341584892bbdbfadb3fb44bc656479ab446420a",
     "results/v5/fastfolding_events/integrity_v1.json": "f125ac80fc705d366bd9b0dc7185f55d46294fd82ac81c83982f9252f2aa1352",
     "results/v5/fastfolding_events/clock_inventory_v1.json": "f7ff11bd87e731b71c69eba6c083bfe40b0f4205ae6ac6d496de4b4da037c138",
     "results/v5/fastfolding_events/static_screen_v1.json": "50aff471d28dc819f69ed30b354198c2bc20ad5f4a99c880906187127bb96d38",
     "results/v5/fastfolding_events/source_roles_v1.json": "fee64c2de117205feb8045d6994c16c6d4add2e6d10c7257c14820de55878b5c",
-    "results/v5/fastfolding_events/spec_v1.json": "64fc090bc64c72e12d676110729e9cd62bb5544ba5470a8435de99417b8f1741",
-    "/liuyutian/PRISM/scripts/v5_fastfolding_event_audit.py": "bbf7a6232cd2773207c250751d9a5f7dadd8304f550def41e14871f2752bf68a"
+    "results/v5/fastfolding_events/spec_v1.json": "5544e4be1896715bbd8755f9cc57ac94151e18442fc6b4f68fe85da0caa27edc",
+    "results/v5/fastfolding_events/subset_events_v1.json": "f2f6bbd44d31b3d58327302cfca1b6f45ca8acd2d060239ba572c34935b5cbb3",
+    "results/v5/fastfolding_events/native_inventory_v1.json": "d4de4de5f2c5b1ebbd028954147c9b3c42865c21e61c3acc01a55f3c0a84b132",
+    "/liuyutian/PRISM/scripts/v5_fastfolding_event_audit.py": "15731de83b295f857ff380098ae983db0ded6474325781c3dc1457ab8ca396cf"
   },
   "trajectories": [
     {
@@ -35,7 +37,11 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "1FME-0-protein": "EXACT_STATIC_SEQUENCE_MATCH"
+      },
+      "verified_subset": null
     },
     {
       "trajectory": "1FME-1-protein",
@@ -43,7 +49,7 @@
       "cache_frames": 510650,
       "n_residues": 28,
       "integrity_status": "NO_DETECTED_FAILURE_WITH_SAMPLED_SOURCE_CORRESPONDENCE",
-      "physical_clock_status": "NO_VERIFIED_LOCAL_TIMESTAMP_LINK",
+      "physical_clock_status": "PARTIAL_VERIFIED_CLOCK_FULL_SOURCE_UNRESOLVED",
       "coverage_status": "INVALID_PHYSICAL_CLOCK",
       "native_reference_status": "UNRESOLVED_REFERENCE_PROVENANCE",
       "reason": "No verified continuous full-source physical clock. No physical event scoring; MDAnalysis frame-0 reference is not certified native.",
@@ -60,7 +66,59 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "1FME-1-protein": "EXACT_STATIC_SEQUENCE_MATCH"
+      },
+      "verified_subset": {
+        "scope": "FROZEN_SHORT_WINDOWS_ONLY",
+        "windows": 2,
+        "valid_physical_duration_ps": 36000,
+        "folded_to_unfolded": 0,
+        "unfolded_to_folded": 0,
+        "nonoverlapping_completed_episodes": 0,
+        "independent_transition_episodes": null,
+        "intermediate_occupancy": 0.0,
+        "right_censored_observations": 2,
+        "right_censoring_rate": 1.0,
+        "dwell_time_distribution_ps": [
+          {
+            "label": 0,
+            "frames": 91,
+            "duration_ps": 18000,
+            "boundary_censored": true
+          },
+          {
+            "label": 0,
+            "frames": 91,
+            "duration_ps": 18000,
+            "boundary_censored": true
+          }
+        ],
+        "transition_path_time_distribution_ps": [],
+        "competing_pathway_counts": {
+          "UNRESOLVED": 2
+        },
+        "event_order_distribution": {
+          "UNRESOLVED": 2
+        },
+        "effective_sample_size": null,
+        "regional_reason": "No completed folding episodes in verified short windows",
+        "comparable_target_branch_records": {
+          "0,9": {
+            "origin_observations": 2,
+            "entry_counts": {
+              "UNRESOLVED": 2
+            },
+            "censoring_counts": {
+              "right": 2
+            }
+          }
+        },
+        "first_passage_status": "INSUFFICIENT_EVENTS",
+        "regional_pathway_status": "INSUFFICIENT_EVENTS",
+        "caveat": "Subset metrics cannot be extrapolated to full sources; no independent-source or gap-test admission"
+      }
     },
     {
       "trajectory": "2F4K-0-protein",
@@ -85,7 +143,11 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "2F4K-0-protein": "EXACT_STATIC_SEQUENCE_MATCH"
+      },
+      "verified_subset": null
     },
     {
       "trajectory": "2JOF-0-protein",
@@ -110,7 +172,11 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "2JOF-0-protein": "SEQUENCE_VARIANT_REQUIRES_REGISTERED_MAPPING"
+      },
+      "verified_subset": null
     },
     {
       "trajectory": "2WAV-0-protein",
@@ -135,7 +201,11 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "2WAV-0-protein": "EXACT_STATIC_SEQUENCE_MATCH"
+      },
+      "verified_subset": null
     },
     {
       "trajectory": "2WAV-1-protein",
@@ -160,7 +230,11 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "2WAV-1-protein": "EXACT_STATIC_SEQUENCE_MATCH"
+      },
+      "verified_subset": null
     },
     {
       "trajectory": "A3D-0-protein",
@@ -185,7 +259,11 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "A3D-0-protein": "EXACT_STATIC_SEQUENCE_MATCH"
+      },
+      "verified_subset": null
     },
     {
       "trajectory": "A3D-1-protein",
@@ -210,7 +288,11 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "A3D-1-protein": "EXACT_STATIC_SEQUENCE_MATCH"
+      },
+      "verified_subset": null
     },
     {
       "trajectory": "CLN025-0-protein",
@@ -218,7 +300,7 @@
       "cache_frames": 534743,
       "n_residues": 10,
       "integrity_status": "NO_DETECTED_FAILURE_WITH_SAMPLED_SOURCE_CORRESPONDENCE",
-      "physical_clock_status": "NO_VERIFIED_LOCAL_TIMESTAMP_LINK",
+      "physical_clock_status": "PARTIAL_VERIFIED_CLOCK_FULL_SOURCE_UNRESOLVED",
       "coverage_status": "INVALID_PHYSICAL_CLOCK",
       "native_reference_status": "UNRESOLVED_REFERENCE_PROVENANCE",
       "reason": "No verified continuous full-source physical clock. No physical event scoring; MDAnalysis frame-0 reference is not certified native.",
@@ -235,7 +317,387 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "CLN025-0-protein": "EXACT_STATIC_SEQUENCE_MATCH"
+      },
+      "verified_subset": {
+        "scope": "FROZEN_SHORT_WINDOWS_ONLY",
+        "windows": 8,
+        "valid_physical_duration_ps": 144000,
+        "folded_to_unfolded": 0,
+        "unfolded_to_folded": 0,
+        "nonoverlapping_completed_episodes": 0,
+        "independent_transition_episodes": null,
+        "intermediate_occupancy": 0.10576923076923077,
+        "right_censored_observations": 8,
+        "right_censoring_rate": 1.0,
+        "dwell_time_distribution_ps": [
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": true
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 4,
+            "duration_ps": 600,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 6,
+            "duration_ps": 1000,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 2,
+            "duration_ps": 200,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 5,
+            "duration_ps": 800,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 7,
+            "duration_ps": 1200,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 30,
+            "duration_ps": 5800,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 9,
+            "duration_ps": 1600,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 4,
+            "duration_ps": 600,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 2,
+            "duration_ps": 200,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 2,
+            "duration_ps": 200,
+            "boundary_censored": true
+          },
+          {
+            "label": 1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": true
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 2,
+            "duration_ps": 200,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 3,
+            "duration_ps": 400,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 74,
+            "duration_ps": 14600,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 9,
+            "duration_ps": 1600,
+            "boundary_censored": true
+          },
+          {
+            "label": 1,
+            "frames": 10,
+            "duration_ps": 1800,
+            "boundary_censored": true
+          },
+          {
+            "label": -1,
+            "frames": 6,
+            "duration_ps": 1000,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 21,
+            "duration_ps": 4000,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 46,
+            "duration_ps": 9000,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 6,
+            "duration_ps": 1000,
+            "boundary_censored": true
+          },
+          {
+            "label": 1,
+            "frames": 91,
+            "duration_ps": 18000,
+            "boundary_censored": true
+          },
+          {
+            "label": 1,
+            "frames": 8,
+            "duration_ps": 1400,
+            "boundary_censored": true
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 5,
+            "duration_ps": 800,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 76,
+            "duration_ps": 15000,
+            "boundary_censored": true
+          },
+          {
+            "label": 1,
+            "frames": 91,
+            "duration_ps": 18000,
+            "boundary_censored": true
+          },
+          {
+            "label": 1,
+            "frames": 67,
+            "duration_ps": 13200,
+            "boundary_censored": true
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 3,
+            "duration_ps": 400,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 11,
+            "duration_ps": 2000,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 7,
+            "duration_ps": 1200,
+            "boundary_censored": true
+          },
+          {
+            "label": 1,
+            "frames": 91,
+            "duration_ps": 18000,
+            "boundary_censored": true
+          }
+        ],
+        "transition_path_time_distribution_ps": [],
+        "competing_pathway_counts": null,
+        "event_order_distribution": null,
+        "effective_sample_size": null,
+        "regional_reason": "Empty required native contact sets",
+        "comparable_target_branch_records": null,
+        "first_passage_status": "INSUFFICIENT_EVENTS",
+        "regional_pathway_status": "LABEL_UNRESOLVED",
+        "caveat": "Subset metrics cannot be extrapolated to full sources; no independent-source or gap-test admission"
+      }
     },
     {
       "trajectory": "GTT-0-protein",
@@ -260,7 +722,11 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "GTT-0-protein": "SEQUENCE_VARIANT_REQUIRES_REGISTERED_MAPPING"
+      },
+      "verified_subset": null
     },
     {
       "trajectory": "GTT-1-protein",
@@ -285,7 +751,11 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "GTT-1-protein": "SEQUENCE_VARIANT_REQUIRES_REGISTERED_MAPPING"
+      },
+      "verified_subset": null
     },
     {
       "trajectory": "NTL9-0-protein",
@@ -310,7 +780,11 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "NTL9-0-protein": "EXACT_STATIC_SEQUENCE_MATCH"
+      },
+      "verified_subset": null
     }
   ],
   "proteins": [
@@ -334,7 +808,60 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "1FME-0-protein": "EXACT_STATIC_SEQUENCE_MATCH",
+        "1FME-1-protein": "EXACT_STATIC_SEQUENCE_MATCH"
+      },
+      "verified_subset": {
+        "scope": "FROZEN_SHORT_WINDOWS_ONLY",
+        "windows": 2,
+        "valid_physical_duration_ps": 36000,
+        "folded_to_unfolded": 0,
+        "unfolded_to_folded": 0,
+        "nonoverlapping_completed_episodes": 0,
+        "independent_transition_episodes": null,
+        "intermediate_occupancy": 0.0,
+        "right_censored_observations": 2,
+        "right_censoring_rate": 1.0,
+        "dwell_time_distribution_ps": [
+          {
+            "label": 0,
+            "frames": 91,
+            "duration_ps": 18000,
+            "boundary_censored": true
+          },
+          {
+            "label": 0,
+            "frames": 91,
+            "duration_ps": 18000,
+            "boundary_censored": true
+          }
+        ],
+        "transition_path_time_distribution_ps": [],
+        "competing_pathway_counts": {
+          "UNRESOLVED": 2
+        },
+        "event_order_distribution": {
+          "UNRESOLVED": 2
+        },
+        "effective_sample_size": null,
+        "regional_reason": "No completed folding episodes in verified short windows",
+        "comparable_target_branch_records": {
+          "0,9": {
+            "origin_observations": 2,
+            "entry_counts": {
+              "UNRESOLVED": 2
+            },
+            "censoring_counts": {
+              "right": 2
+            }
+          }
+        },
+        "first_passage_status": "INSUFFICIENT_EVENTS",
+        "regional_pathway_status": "INSUFFICIENT_EVENTS",
+        "caveat": "Subset metrics cannot be extrapolated to full sources; no independent-source or gap-test admission"
+      }
     },
     {
       "protein": "2F4K",
@@ -355,7 +882,11 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "2F4K-0-protein": "EXACT_STATIC_SEQUENCE_MATCH"
+      },
+      "verified_subset": null
     },
     {
       "protein": "2JOF",
@@ -376,7 +907,11 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "2JOF-0-protein": "SEQUENCE_VARIANT_REQUIRES_REGISTERED_MAPPING"
+      },
+      "verified_subset": null
     },
     {
       "protein": "2WAV",
@@ -398,7 +933,12 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "2WAV-0-protein": "EXACT_STATIC_SEQUENCE_MATCH",
+        "2WAV-1-protein": "EXACT_STATIC_SEQUENCE_MATCH"
+      },
+      "verified_subset": null
     },
     {
       "protein": "A3D",
@@ -420,7 +960,12 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "A3D-0-protein": "EXACT_STATIC_SEQUENCE_MATCH",
+        "A3D-1-protein": "EXACT_STATIC_SEQUENCE_MATCH"
+      },
+      "verified_subset": null
     },
     {
       "protein": "CLN025",
@@ -441,7 +986,387 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "CLN025-0-protein": "EXACT_STATIC_SEQUENCE_MATCH"
+      },
+      "verified_subset": {
+        "scope": "FROZEN_SHORT_WINDOWS_ONLY",
+        "windows": 8,
+        "valid_physical_duration_ps": 144000,
+        "folded_to_unfolded": 0,
+        "unfolded_to_folded": 0,
+        "nonoverlapping_completed_episodes": 0,
+        "independent_transition_episodes": null,
+        "intermediate_occupancy": 0.10576923076923077,
+        "right_censored_observations": 8,
+        "right_censoring_rate": 1.0,
+        "dwell_time_distribution_ps": [
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": true
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 4,
+            "duration_ps": 600,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 6,
+            "duration_ps": 1000,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 2,
+            "duration_ps": 200,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 5,
+            "duration_ps": 800,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 7,
+            "duration_ps": 1200,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 30,
+            "duration_ps": 5800,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 9,
+            "duration_ps": 1600,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 4,
+            "duration_ps": 600,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 2,
+            "duration_ps": 200,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 0,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 2,
+            "duration_ps": 200,
+            "boundary_censored": true
+          },
+          {
+            "label": 1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": true
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 2,
+            "duration_ps": 200,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 3,
+            "duration_ps": 400,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 74,
+            "duration_ps": 14600,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 9,
+            "duration_ps": 1600,
+            "boundary_censored": true
+          },
+          {
+            "label": 1,
+            "frames": 10,
+            "duration_ps": 1800,
+            "boundary_censored": true
+          },
+          {
+            "label": -1,
+            "frames": 6,
+            "duration_ps": 1000,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 21,
+            "duration_ps": 4000,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 46,
+            "duration_ps": 9000,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 6,
+            "duration_ps": 1000,
+            "boundary_censored": true
+          },
+          {
+            "label": 1,
+            "frames": 91,
+            "duration_ps": 18000,
+            "boundary_censored": true
+          },
+          {
+            "label": 1,
+            "frames": 8,
+            "duration_ps": 1400,
+            "boundary_censored": true
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 5,
+            "duration_ps": 800,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 76,
+            "duration_ps": 15000,
+            "boundary_censored": true
+          },
+          {
+            "label": 1,
+            "frames": 91,
+            "duration_ps": 18000,
+            "boundary_censored": true
+          },
+          {
+            "label": 1,
+            "frames": 67,
+            "duration_ps": 13200,
+            "boundary_censored": true
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 3,
+            "duration_ps": 400,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 11,
+            "duration_ps": 2000,
+            "boundary_censored": false
+          },
+          {
+            "label": -1,
+            "frames": 1,
+            "duration_ps": 0,
+            "boundary_censored": false
+          },
+          {
+            "label": 1,
+            "frames": 7,
+            "duration_ps": 1200,
+            "boundary_censored": true
+          },
+          {
+            "label": 1,
+            "frames": 91,
+            "duration_ps": 18000,
+            "boundary_censored": true
+          }
+        ],
+        "transition_path_time_distribution_ps": [],
+        "competing_pathway_counts": null,
+        "event_order_distribution": null,
+        "effective_sample_size": null,
+        "regional_reason": "Empty required native contact sets",
+        "comparable_target_branch_records": null,
+        "first_passage_status": "INSUFFICIENT_EVENTS",
+        "regional_pathway_status": "LABEL_UNRESOLVED",
+        "caveat": "Subset metrics cannot be extrapolated to full sources; no independent-source or gap-test admission"
+      }
     },
     {
       "protein": "GTT",
@@ -463,7 +1388,12 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "GTT-0-protein": "SEQUENCE_VARIANT_REQUIRES_REGISTERED_MAPPING",
+        "GTT-1-protein": "SEQUENCE_VARIANT_REQUIRES_REGISTERED_MAPPING"
+      },
+      "verified_subset": null
     },
     {
       "protein": "NTL9",
@@ -484,14 +1414,18 @@
       "transition_path_time_distribution_ps": null,
       "right_censoring_rate": null,
       "unresolved_transition_count": null,
-      "effective_sample_size": null
+      "effective_sample_size": null,
+      "native_reference_correspondence": {
+        "NTL9-0-protein": "EXACT_STATIC_SEQUENCE_MATCH"
+      },
+      "verified_subset": null
     }
   ],
   "confirmation_outcomes_opened": false,
   "predictive_performance_opened": false,
   "physical_event_scoring_executed": false,
-  "wall_seconds": 0.008637236431241035,
-  "cpu_seconds": 0.0038137690000000016,
+  "wall_seconds": 0.012031634338200092,
+  "cpu_seconds": 0.009580898000000004,
   "training_cost": 0,
   "gpu_hours": 0,
   "downloaded_bytes": 0

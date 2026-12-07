@@ -1,12 +1,12 @@
 {
   "scope": "PREVIOUSLY_FROZEN_SHORT_WINDOW_SUBSET_ONLY",
-  "code_commit": "50f5ab14cd56eba8152ede1d90187530c4657239",
+  "code_commit": "578b68bc8c768eeb3321542876738a31ffb7a579",
   "inputs": {
-    "results/v5/fastfolding_events/spec_v1.json": "64fc090bc64c72e12d676110729e9cd62bb5544ba5470a8435de99417b8f1741",
+    "results/v5/fastfolding_events/spec_v1.json": "5544e4be1896715bbd8755f9cc57ac94151e18442fc6b4f68fe85da0caa27edc",
     "results/v5/fastfolding_events/subset_spec_v1.json": "f4d9c0b7f2000022659c552c992065ca14d49d176f3c44b0c06d0ea5bf41968a",
     "results/v5/fastfolding_events/static_screen_v1.json": "50aff471d28dc819f69ed30b354198c2bc20ad5f4a99c880906187127bb96d38",
     "results/v5/fastfolding_events/native_inventory_v1.json": "d4de4de5f2c5b1ebbd028954147c9b3c42865c21e61c3acc01a55f3c0a84b132",
-    "/liuyutian/PRISM/scripts/v5_fastfolding_subset_events.py": "9dd9f80afbcd76ba11db7504bc7a497b267c53cbaec0a4c7ce6924cd12e2b32d",
+    "/liuyutian/PRISM/scripts/v5_fastfolding_subset_events.py": "ad2b7eeb3ee0f6b72b9a7db28c71def94c8c0f9c5b42018da1b427a2ed590d19",
     "results/benchmark/fastfolding_cln025_native_v1.config.json": "872df609a41e8e99bd596a4625951475b0096d136faad38966fdbea2e8d415ae",
     "results/benchmark/fastfolding_t01_linked_native_v1.config.json": "6d11d5dc5cf22528277a28ee41b8583c261499c980fee3a21cdaf9985bf72009"
   },
@@ -748,7 +748,7 @@
       "failures": [],
       "status": "VERIFIED_CLOCK_SUBSET",
       "duration_ps": 18000,
-      "dwell_frames": 5,
+      "dwell_frames": 6,
       "observables": {
         "q": [
           0.0,
@@ -2502,7 +2502,15 @@
           "end": 91
         },
         "gap_censored": [],
-        "left_unresolved_frames": 27
+        "left_unresolved_frames": 33,
+        "observations": [
+          {
+            "source": 0,
+            "origin_confirmed": 38,
+            "end": 91,
+            "censoring": "right"
+          }
+        ]
       },
       "folded_to_unfolded": 0,
       "unfolded_to_folded": 0,
@@ -2511,185 +2519,212 @@
         {
           "label": 0,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": true
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 0,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 0,
           "frames": 4,
-          "duration_ps": 800,
+          "duration_ps": 600,
           "boundary_censored": false
         },
         {
           "label": -1,
           "frames": 6,
-          "duration_ps": 1200,
+          "duration_ps": 1000,
           "boundary_censored": false
         },
         {
           "label": 0,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 0,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 0,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": -1,
           "frames": 2,
-          "duration_ps": 400,
-          "boundary_censored": false
-        },
-        {
-          "label": 0,
-          "frames": 1,
-          "duration_ps": 200,
-          "boundary_censored": false
-        },
-        {
-          "label": -1,
-          "frames": 1,
           "duration_ps": 200,
           "boundary_censored": false
         },
         {
           "label": 0,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 0,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
+          "boundary_censored": false
+        },
+        {
+          "label": 0,
+          "frames": 1,
+          "duration_ps": 0,
+          "boundary_censored": false
+        },
+        {
+          "label": -1,
+          "frames": 1,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 0,
           "frames": 5,
-          "duration_ps": 1000,
-          "boundary_censored": false
-        },
-        {
-          "label": -1,
-          "frames": 1,
-          "duration_ps": 200,
-          "boundary_censored": false
-        },
-        {
-          "label": 0,
-          "frames": 7,
-          "duration_ps": 1400,
-          "boundary_censored": false
-        },
-        {
-          "label": -1,
-          "frames": 30,
-          "duration_ps": 6000,
-          "boundary_censored": false
-        },
-        {
-          "label": 0,
-          "frames": 1,
-          "duration_ps": 200,
-          "boundary_censored": false
-        },
-        {
-          "label": -1,
-          "frames": 9,
-          "duration_ps": 1800,
-          "boundary_censored": false
-        },
-        {
-          "label": 0,
-          "frames": 4,
           "duration_ps": 800,
           "boundary_censored": false
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 0,
-          "frames": 2,
-          "duration_ps": 400,
+          "frames": 7,
+          "duration_ps": 1200,
+          "boundary_censored": false
+        },
+        {
+          "label": -1,
+          "frames": 30,
+          "duration_ps": 5800,
+          "boundary_censored": false
+        },
+        {
+          "label": 0,
+          "frames": 1,
+          "duration_ps": 0,
+          "boundary_censored": false
+        },
+        {
+          "label": -1,
+          "frames": 9,
+          "duration_ps": 1600,
+          "boundary_censored": false
+        },
+        {
+          "label": 0,
+          "frames": 4,
+          "duration_ps": 600,
           "boundary_censored": false
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 0,
-          "frames": 1,
+          "frames": 2,
           "duration_ps": 200,
           "boundary_censored": false
         },
         {
           "label": -1,
+          "frames": 1,
+          "duration_ps": 0,
+          "boundary_censored": false
+        },
+        {
+          "label": 0,
+          "frames": 1,
+          "duration_ps": 0,
+          "boundary_censored": false
+        },
+        {
+          "label": -1,
           "frames": 2,
-          "duration_ps": 400,
+          "duration_ps": 200,
           "boundary_censored": true
         }
       ],
-      "pathways": [],
+      "pathways": [
+        {
+          "exclusive_entry": "UNRESOLVED",
+          "exclusive_entry_frame": null,
+          "intermediate_entry_frames": {
+            "REGION_0_ONLY": null,
+            "REGION_2_ONLY": null,
+            "BOTH": null,
+            "NEITHER": null
+          },
+          "formation_frames": [
+            null,
+            null
+          ],
+          "order": "UNRESOLVED",
+          "competing_entry": "UNRESOLVED",
+          "competing_entry_frame": null,
+          "right_censored": true,
+          "missing_target_frames": 53,
+          "initial_target_bin": [
+            0,
+            6
+          ],
+          "observation_start": 38,
+          "observation_end": 91,
+          "censoring": "right"
+        }
+      ],
       "transition_path_times_ps": [],
       "effective_sample_size": null,
       "independent_transition_episodes": null,
@@ -3432,7 +3467,7 @@
       "failures": [],
       "status": "VERIFIED_CLOCK_SUBSET",
       "duration_ps": 18000,
-      "dwell_frames": 5,
+      "dwell_frames": 6,
       "observables": {
         "q": [
           1.0,
@@ -5186,7 +5221,15 @@
           "end": 91
         },
         "gap_censored": [],
-        "left_unresolved_frames": 7
+        "left_unresolved_frames": 7,
+        "observations": [
+          {
+            "source": 1,
+            "origin_confirmed": 12,
+            "end": 91,
+            "censoring": "right"
+          }
+        ]
       },
       "folded_to_unfolded": 0,
       "unfolded_to_folded": 0,
@@ -5195,43 +5238,43 @@
         {
           "label": 1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": true
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 1,
           "frames": 2,
-          "duration_ps": 400,
+          "duration_ps": 200,
           "boundary_censored": false
         },
         {
           "label": -1,
           "frames": 3,
-          "duration_ps": 600,
+          "duration_ps": 400,
           "boundary_censored": false
         },
         {
           "label": 1,
           "frames": 74,
-          "duration_ps": 14800,
+          "duration_ps": 14600,
           "boundary_censored": false
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 1,
           "frames": 9,
-          "duration_ps": 1800,
+          "duration_ps": 1600,
           "boundary_censored": true
         }
       ],
@@ -5978,7 +6021,7 @@
       "failures": [],
       "status": "VERIFIED_CLOCK_SUBSET",
       "duration_ps": 18000,
-      "dwell_frames": 5,
+      "dwell_frames": 6,
       "observables": {
         "q": [
           0.9,
@@ -7732,7 +7775,15 @@
           "end": 91
         },
         "gap_censored": [],
-        "left_unresolved_frames": 0
+        "left_unresolved_frames": 0,
+        "observations": [
+          {
+            "source": 1,
+            "origin_confirmed": 5,
+            "end": 91,
+            "censoring": "right"
+          }
+        ]
       },
       "folded_to_unfolded": 0,
       "unfolded_to_folded": 0,
@@ -7741,43 +7792,43 @@
         {
           "label": 1,
           "frames": 10,
-          "duration_ps": 2000,
+          "duration_ps": 1800,
           "boundary_censored": true
         },
         {
           "label": -1,
           "frames": 6,
-          "duration_ps": 1200,
+          "duration_ps": 1000,
           "boundary_censored": false
         },
         {
           "label": 1,
           "frames": 21,
-          "duration_ps": 4200,
+          "duration_ps": 4000,
           "boundary_censored": false
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 1,
           "frames": 46,
-          "duration_ps": 9200,
+          "duration_ps": 9000,
           "boundary_censored": false
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 1,
           "frames": 6,
-          "duration_ps": 1200,
+          "duration_ps": 1000,
           "boundary_censored": true
         }
       ],
@@ -8524,7 +8575,7 @@
       "failures": [],
       "status": "VERIFIED_CLOCK_SUBSET",
       "duration_ps": 18000,
-      "dwell_frames": 5,
+      "dwell_frames": 6,
       "observables": {
         "q": [
           0.9,
@@ -10278,7 +10329,15 @@
           "end": 91
         },
         "gap_censored": [],
-        "left_unresolved_frames": 0
+        "left_unresolved_frames": 0,
+        "observations": [
+          {
+            "source": 1,
+            "origin_confirmed": 5,
+            "end": 91,
+            "censoring": "right"
+          }
+        ]
       },
       "folded_to_unfolded": 0,
       "unfolded_to_folded": 0,
@@ -10287,7 +10346,7 @@
         {
           "label": 1,
           "frames": 91,
-          "duration_ps": 18200,
+          "duration_ps": 18000,
           "boundary_censored": true
         }
       ],
@@ -11034,7 +11093,7 @@
       "failures": [],
       "status": "VERIFIED_CLOCK_SUBSET",
       "duration_ps": 18000,
-      "dwell_frames": 5,
+      "dwell_frames": 6,
       "observables": {
         "q": [
           1.0,
@@ -12788,7 +12847,15 @@
           "end": 91
         },
         "gap_censored": [],
-        "left_unresolved_frames": 0
+        "left_unresolved_frames": 0,
+        "observations": [
+          {
+            "source": 1,
+            "origin_confirmed": 5,
+            "end": 91,
+            "censoring": "right"
+          }
+        ]
       },
       "folded_to_unfolded": 0,
       "unfolded_to_folded": 0,
@@ -12797,31 +12864,31 @@
         {
           "label": 1,
           "frames": 8,
-          "duration_ps": 1600,
+          "duration_ps": 1400,
           "boundary_censored": true
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 1,
           "frames": 5,
-          "duration_ps": 1000,
+          "duration_ps": 800,
           "boundary_censored": false
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 1,
           "frames": 76,
-          "duration_ps": 15200,
+          "duration_ps": 15000,
           "boundary_censored": true
         }
       ],
@@ -13568,7 +13635,7 @@
       "failures": [],
       "status": "VERIFIED_CLOCK_SUBSET",
       "duration_ps": 18000,
-      "dwell_frames": 5,
+      "dwell_frames": 6,
       "observables": {
         "q": [
           1.0,
@@ -15322,7 +15389,15 @@
           "end": 91
         },
         "gap_censored": [],
-        "left_unresolved_frames": 0
+        "left_unresolved_frames": 0,
+        "observations": [
+          {
+            "source": 1,
+            "origin_confirmed": 5,
+            "end": 91,
+            "censoring": "right"
+          }
+        ]
       },
       "folded_to_unfolded": 0,
       "unfolded_to_folded": 0,
@@ -15331,7 +15406,7 @@
         {
           "label": 1,
           "frames": 91,
-          "duration_ps": 18200,
+          "duration_ps": 18000,
           "boundary_censored": true
         }
       ],
@@ -16078,7 +16153,7 @@
       "failures": [],
       "status": "VERIFIED_CLOCK_SUBSET",
       "duration_ps": 18000,
-      "dwell_frames": 5,
+      "dwell_frames": 6,
       "observables": {
         "q": [
           0.8,
@@ -17832,7 +17907,15 @@
           "end": 91
         },
         "gap_censored": [],
-        "left_unresolved_frames": 0
+        "left_unresolved_frames": 0,
+        "observations": [
+          {
+            "source": 1,
+            "origin_confirmed": 5,
+            "end": 91,
+            "censoring": "right"
+          }
+        ]
       },
       "folded_to_unfolded": 0,
       "unfolded_to_folded": 0,
@@ -17841,43 +17924,43 @@
         {
           "label": 1,
           "frames": 67,
-          "duration_ps": 13400,
+          "duration_ps": 13200,
           "boundary_censored": true
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 1,
           "frames": 3,
-          "duration_ps": 600,
+          "duration_ps": 400,
           "boundary_censored": false
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 1,
           "frames": 11,
-          "duration_ps": 2200,
+          "duration_ps": 2000,
           "boundary_censored": false
         },
         {
           "label": -1,
           "frames": 1,
-          "duration_ps": 200,
+          "duration_ps": 0,
           "boundary_censored": false
         },
         {
           "label": 1,
           "frames": 7,
-          "duration_ps": 1400,
+          "duration_ps": 1200,
           "boundary_censored": true
         }
       ],
@@ -18624,7 +18707,7 @@
       "failures": [],
       "status": "VERIFIED_CLOCK_SUBSET",
       "duration_ps": 18000,
-      "dwell_frames": 5,
+      "dwell_frames": 6,
       "observables": {
         "q": [
           0.9,
@@ -20378,7 +20461,15 @@
           "end": 91
         },
         "gap_censored": [],
-        "left_unresolved_frames": 0
+        "left_unresolved_frames": 0,
+        "observations": [
+          {
+            "source": 1,
+            "origin_confirmed": 5,
+            "end": 91,
+            "censoring": "right"
+          }
+        ]
       },
       "folded_to_unfolded": 0,
       "unfolded_to_folded": 0,
@@ -20387,7 +20478,7 @@
         {
           "label": 1,
           "frames": 91,
-          "duration_ps": 18200,
+          "duration_ps": 18000,
           "boundary_censored": true
         }
       ],
@@ -21134,7 +21225,7 @@
       "failures": [],
       "status": "VERIFIED_CLOCK_SUBSET",
       "duration_ps": 18000,
-      "dwell_frames": 5,
+      "dwell_frames": 6,
       "observables": {
         "q": [
           0.0,
@@ -22888,7 +22979,15 @@
           "end": 91
         },
         "gap_censored": [],
-        "left_unresolved_frames": 0
+        "left_unresolved_frames": 0,
+        "observations": [
+          {
+            "source": 0,
+            "origin_confirmed": 5,
+            "end": 91,
+            "censoring": "right"
+          }
+        ]
       },
       "folded_to_unfolded": 0,
       "unfolded_to_folded": 0,
@@ -22897,11 +22996,38 @@
         {
           "label": 0,
           "frames": 91,
-          "duration_ps": 18200,
+          "duration_ps": 18000,
           "boundary_censored": true
         }
       ],
-      "pathways": [],
+      "pathways": [
+        {
+          "exclusive_entry": "UNRESOLVED",
+          "exclusive_entry_frame": null,
+          "intermediate_entry_frames": {
+            "REGION_0_ONLY": null,
+            "REGION_2_ONLY": null,
+            "BOTH": null,
+            "NEITHER": null
+          },
+          "formation_frames": [
+            null,
+            null
+          ],
+          "order": "UNRESOLVED",
+          "competing_entry": "UNRESOLVED",
+          "competing_entry_frame": null,
+          "right_censored": true,
+          "missing_target_frames": 0,
+          "initial_target_bin": [
+            0,
+            9
+          ],
+          "observation_start": 5,
+          "observation_end": 91,
+          "censoring": "right"
+        }
+      ],
       "transition_path_times_ps": [],
       "effective_sample_size": null,
       "independent_transition_episodes": null,
@@ -23644,7 +23770,7 @@
       "failures": [],
       "status": "VERIFIED_CLOCK_SUBSET",
       "duration_ps": 18000,
-      "dwell_frames": 5,
+      "dwell_frames": 6,
       "observables": {
         "q": [
           0.0,
@@ -25398,7 +25524,15 @@
           "end": 91
         },
         "gap_censored": [],
-        "left_unresolved_frames": 0
+        "left_unresolved_frames": 0,
+        "observations": [
+          {
+            "source": 0,
+            "origin_confirmed": 5,
+            "end": 91,
+            "censoring": "right"
+          }
+        ]
       },
       "folded_to_unfolded": 0,
       "unfolded_to_folded": 0,
@@ -25407,19 +25541,46 @@
         {
           "label": 0,
           "frames": 91,
-          "duration_ps": 18200,
+          "duration_ps": 18000,
           "boundary_censored": true
         }
       ],
-      "pathways": [],
+      "pathways": [
+        {
+          "exclusive_entry": "UNRESOLVED",
+          "exclusive_entry_frame": null,
+          "intermediate_entry_frames": {
+            "REGION_0_ONLY": null,
+            "REGION_2_ONLY": null,
+            "BOTH": null,
+            "NEITHER": null
+          },
+          "formation_frames": [
+            null,
+            null
+          ],
+          "order": "UNRESOLVED",
+          "competing_entry": "UNRESOLVED",
+          "competing_entry_frame": null,
+          "right_censored": true,
+          "missing_target_frames": 0,
+          "initial_target_bin": [
+            0,
+            9
+          ],
+          "observation_start": 5,
+          "observation_end": 91,
+          "censoring": "right"
+        }
+      ],
       "transition_path_times_ps": [],
       "effective_sample_size": null,
       "independent_transition_episodes": null,
       "independence_reason": "Nonoverlapping short observations from one mother source per protein; lineage/episode independence not certified"
     }
   ],
-  "wall_seconds": 1.1072326637804508,
-  "cpu_seconds": 1.1039877329999999,
+  "wall_seconds": 1.0993689326569438,
+  "cpu_seconds": 1.0960061250000002,
   "training_cost": 0,
   "gpu_hours": 0,
   "downloaded_bytes": 0,

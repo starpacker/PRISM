@@ -77,9 +77,9 @@ def main():
             row['verified_subset']=None
             continue
         if 'trajectory' in row: row['physical_clock_status']='PARTIAL_VERIFIED_CLOCK_FULL_SOURCE_UNRESOLVED'
-        paths=[v for w in windows for v in w['pathways']]
+        pathway_records=[v for w in windows for v in w['pathways']]
         branches={}
-        for path in paths:
+        for path in pathway_records:
             key=','.join(map(str,path['initial_target_bin']))
             group=branches.setdefault(key,dict(origin_observations=0,entry_counts={},censoring_counts={}))
             group['origin_observations']+=1
@@ -98,13 +98,13 @@ def main():
             right_censored_observations=right,right_censoring_rate=right/(right+completed) if right+completed else None,
             dwell_time_distribution_ps=[r for w in windows for r in w['dwell_runs']],
             transition_path_time_distribution_ps=[v for w in windows for v in w['transition_path_times_ps']],
-            competing_pathway_counts=None if regional_missing else dict(Counter(v['competing_entry'] for v in paths)),event_order_distribution=None if regional_missing else dict(Counter(v['order'] for v in paths)),effective_sample_size=None,
+            competing_pathway_counts=None if regional_missing else dict(Counter(v['competing_entry'] for v in pathway_records)),event_order_distribution=None if regional_missing else dict(Counter(v['order'] for v in pathway_records)),effective_sample_size=None,
             regional_reason='Empty required native contact sets' if regional_missing else 'No completed folding episodes in verified short windows',
             comparable_target_branch_records=None if regional_missing else branches,
             first_passage_status='INSUFFICIENT_EVENTS',regional_pathway_status='LABEL_UNRESOLVED' if regional_missing else 'INSUFFICIENT_EVENTS',
             caveat='Subset metrics cannot be extrapolated to full sources; no independent-source or gap-test admission')
     result=dict(schema='goal4.1-event-coverage-v1',scope='UNRESOLVED_PHYSICAL_CLOCK_COVERAGE',
-                code_commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),
+                code_commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True,cwd=Path(__file__).resolve().parents[1]).strip(),
                 input_sha256={str(p):digest(p) for p in (*paths.values(),Path(__file__))},
                 trajectories=rows,proteins=proteins,confirmation_outcomes_opened=False,
                 predictive_performance_opened=False,physical_event_scoring_executed=False,
