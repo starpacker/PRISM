@@ -32,3 +32,11 @@ def test_hash_failure_overrides_clock_status():
 def test_resolved_clock_cannot_be_silently_skipped():
     source,integrity,clock=records();clock['trajectories'][0]['verified_full_duration_ps']=1800
     with pytest.raises(ValueError,match='Resolved'):assemble_coverage(source,integrity,clock)
+
+
+def test_empty_contact_observable_exports_null_not_nonstandard_nan():
+    import json
+    from scripts.v5_fastfolding_subset_events import json_safe
+    result=json_safe({'regional_q':[[float('nan'),.2]],'count':0})
+    assert result=={'regional_q':[[None,.2]],'count':0}
+    assert 'NaN' not in json.dumps(result,allow_nan=False)

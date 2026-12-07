@@ -245,3 +245,31 @@ not a rewrite of cached coordinates. No data-dependent event selection occurs.
 Fresh complete regression: 642 passed in 16.95 s. No new downloads or training.
 Next: characterize accepted clock subsets, determine whether registered physical
 episodes can be scored there, then generate coverage/registry and final report.
+
+## Verified physical short-window scoring
+
+`subset_spec_v1.json` was committed at 50f5ab1 before new event scoring.
+`python -m scripts.v5_fastfolding_subset_events` reverified all 910 raw frames,
+clock sidecars and cached coordinates in the ten previously frozen windows.
+No window was selected or omitted based on the new event results. Static
+experimental-reference candidate coordinates (not selected MD min_RMSD frames)
+were used, with the fixed registered basin predicates. No parameters were fit.
+
+All ten windows verify: CLN025 has eight 18 ns windows (144 ns) and 1FME-1 two
+18 ns windows (36 ns). Under the new rules both directions have zero completed
+transitions. All qualified-origin observation intervals end right censored.
+Intermediate occupancy, raw per-frame observables/labels, dwell runs and full
+frame hashes are in subset_events_v1.json. Empty regional contact sets export
+JSON null, not a false zero. This is a 180 ns verified subset, not full-source
+exposure, independent replicas, statistical ESS, or a task-admission result.
+The initial run took 33.90 s wall and 4.09 s CPU; a repeat after correcting
+standard JSON serialization is recorded in the delivered JSON.
+
+The unresolved full-source assembler now also ran successfully, creating
+coverage_v1.json for all 12 sources/8 proteins and candidate_tasks_v1.csv with
+40 records (all five classes per protein). Those records intentionally retain
+null full-source metrics and INVALID_PHYSICAL_CLOCK screening status. They
+must be supplemented with the separately scoped verified-subset evidence in
+the final report; neither unknown nor censored counts may be reported as a
+full-source zero. Fresh full regression: 643 passed in 12.91 s. Final report,
+requirement audit and push remain pending. No new downloads or training.
