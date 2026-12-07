@@ -1,0 +1,121 @@
+{
+  "schema": "goal4.1-source-roles-v1",
+  "screen_sha256": "60f27cf14ddd6689c6b07d38f58e33b0567b95dc2f1ea1756c47aea2c31beff9",
+  "rule": "Sort connected static components by SHA256(goal4.1-v1: + comma-joined members); first floor(3N/5) train, remaining coverage evaluation",
+  "frozen_before_dynamic_reads": true,
+  "independent_replica_claim": false,
+  "unseen_protein_claim": false,
+  "notes": "Replica and source independence remain unverified. Correlated or common-lineage groups found in subsequent provenance audit must be merged and roles refrozen before trajectory fitting or event scoring.",
+  "sources": [
+    {
+      "trajectory": "1FME-0-protein",
+      "component_members": [
+        "FastFolding:1FME-0-protein",
+        "FastFolding:1FME-1-protein"
+      ],
+      "role": "train_development",
+      "dynamic_access": "DEVELOPMENT_AUDIT_ONLY"
+    },
+    {
+      "trajectory": "1FME-1-protein",
+      "component_members": [
+        "FastFolding:1FME-0-protein",
+        "FastFolding:1FME-1-protein"
+      ],
+      "role": "train_development",
+      "dynamic_access": "DEVELOPMENT_AUDIT_ONLY"
+    },
+    {
+      "trajectory": "2F4K-0-protein",
+      "component_members": [
+        "FastFolding:2F4K-0-protein"
+      ],
+      "role": "train_development",
+      "dynamic_access": "DEVELOPMENT_AUDIT_ONLY"
+    },
+    {
+      "trajectory": "2JOF-0-protein",
+      "component_members": [
+        "FastFolding:2JOF-0-protein"
+      ],
+      "role": "train_development",
+      "dynamic_access": "DEVELOPMENT_AUDIT_ONLY"
+    },
+    {
+      "trajectory": "2WAV-0-protein",
+      "component_members": [
+        "FastFolding:2WAV-0-protein",
+        "FastFolding:2WAV-1-protein",
+        "mdCATH:1balA00"
+      ],
+      "role": "coverage_evaluation",
+      "dynamic_access": "DEVELOPMENT_AUDIT_ONLY"
+    },
+    {
+      "trajectory": "2WAV-1-protein",
+      "component_members": [
+        "FastFolding:2WAV-0-protein",
+        "FastFolding:2WAV-1-protein",
+        "mdCATH:1balA00"
+      ],
+      "role": "coverage_evaluation",
+      "dynamic_access": "DEVELOPMENT_AUDIT_ONLY"
+    },
+    {
+      "trajectory": "A3D-0-protein",
+      "component_members": [
+        "FastFolding:A3D-0-protein",
+        "FastFolding:A3D-1-protein"
+      ],
+      "role": "coverage_evaluation",
+      "dynamic_access": "DEVELOPMENT_AUDIT_ONLY"
+    },
+    {
+      "trajectory": "A3D-1-protein",
+      "component_members": [
+        "FastFolding:A3D-0-protein",
+        "FastFolding:A3D-1-protein"
+      ],
+      "role": "coverage_evaluation",
+      "dynamic_access": "DEVELOPMENT_AUDIT_ONLY"
+    },
+    {
+      "trajectory": "CLN025-0-protein",
+      "component_members": [
+        "FastFolding:CLN025-0-protein"
+      ],
+      "role": "coverage_evaluation",
+      "dynamic_access": "DEVELOPMENT_AUDIT_ONLY"
+    },
+    {
+      "trajectory": "GTT-0-protein",
+      "component_members": [
+        "ATLAS:7lp1_A",
+        "FastFolding:GTT-0-protein",
+        "FastFolding:GTT-1-protein"
+      ],
+      "role": "train_development",
+      "dynamic_access": "DEVELOPMENT_AUDIT_ONLY"
+    },
+    {
+      "trajectory": "GTT-1-protein",
+      "component_members": [
+        "ATLAS:7lp1_A",
+        "FastFolding:GTT-0-protein",
+        "FastFolding:GTT-1-protein"
+      ],
+      "role": "train_development",
+      "dynamic_access": "DEVELOPMENT_AUDIT_ONLY"
+    },
+    {
+      "trajectory": "NTL9-0-protein",
+      "component_members": [
+        "ATLAS:2hba_A",
+        "FastFolding:NTL9-0-protein",
+        "mdCATH:2hbaA00"
+      ],
+      "role": "coverage_evaluation",
+      "dynamic_access": "DEVELOPMENT_AUDIT_ONLY"
+    }
+  ]
+}

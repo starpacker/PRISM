@@ -6,6 +6,7 @@ import subprocess
 from tempfile import TemporaryDirectory
 import time
 import tomllib
+import h5py
 
 from Bio.SeqUtils import seq1
 from Bio import SeqIO
@@ -58,8 +59,21 @@ def main():
         if row['dataset'] == 'mdCATH':
             seq = cached.get(row['system'])
             if seq is None:
-                missing_sequences.append(key)
-                seq = ''
+                p = Path(config['paths']['mdcath']) / ('mdcath_dataset_'+row['system']+'.h5')
+                with h5py.File(p, 'r') as handle:
+                    if handle.attrs.get('layout') != 'mdcath-only-protein-v1.0' or len(handle) != 1:
+                        raise ValueError('Unexpected HDF5 layout')
+                    g = handle[next(iter(handle))]
+                    content = g['pdbProteinAtoms'][()].decode()
+                    records = [line for line in content.splitlines() if line.startswith(('ATOM  ','HETATM'))]
+                    if len(records) != g.attrs['numProteinAtoms']:
+                        raise ValueError('Topology atom count mismatch')
+                    keys = [(line[72:76].strip(),line[21:22],line[22:27].strip()) for line in records]
+                    residues = [line[17:20].strip() for i,line in enumerate(records) if i == 0 or keys[i] != keys[i-1]]
+                    if len(residues) != g.attrs['numResidues']:
+                        raise ValueError('Topology residue count mismatch')
+                    seq = ''.join(seq1(r,custom_map={'HSD':'H','HSE':'H','HSP':'H'}) for r in residues)
+                inputs[str(p)+':pdbProteinAtoms'] = sha256(content.encode()).hexdigest()
         else:
             p = Path(config['paths']['atlas']) / row['system'] / (row['system']+'.pdb')
             seq, _ = pdb_sequence(p)

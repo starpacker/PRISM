@@ -97,3 +97,26 @@ CPU is not included in the parent-process CPU measurement. No downloads,
 training, or GPU use occurred. This artifact does not freeze train/test
 roles or satisfy leakage prevention until the 100 missing static sequences
 are supplied from local topology and the complete screen is rerun.
+
+## Complete static screening and provisional grouped roles
+
+The 100 missing sequences have now been read from local HDF5 static topology
+fields (`pdbProteinAtoms`, atom/residue count attributes), with every sequence
+checked against its canonical hash. No dynamic HDF5 dataset was read.
+`static_screen_v1.json` now covers all canonical entries, retains input hashes,
+and finds no sealed-component overlap. The earlier incomplete result remains
+in Git commit 31ba003. Complete screening took 17.66 s wall time.
+
+`source_roles_v1.json` groups connected sequence/source components before any
+trajectory coordinate reads, assigning a deterministic 60% of components to
+training/development and the rest to coverage evaluation. These assignments
+must be merged/refrozen if provenance reveals additional common lineage;
+they do not certify independent replicas or unseen proteins. Basin fitting
+must never use the evaluation components. Existing confirmation sets stay
+sealed, including their dynamic trajectories.
+
+Installed h5py 3.16.0 from a verified-size 5,400,417-byte wheel; see the download
+ledger. The local HDF5 files and large trajectory caches were not copied.
+Added cache-mutation regressions; combined targeted suite: 24 passed in 0.37 s.
+Per-source clock/index integrity, basin registration and real coverage remain
+pending; no acceptance gate or candidate admission is claimed.

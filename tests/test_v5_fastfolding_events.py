@@ -95,3 +95,25 @@ def test_invalid_geometry_rejected(mode):
     elif mode == 'shape': ref = ref[:-1]
     else: xyz,ref = xyz[:,:3],ref[:3]
     with pytest.raises(ValueError): geometry_observables(xyz,ref)
+
+
+def test_static_cache_rejects_sequence_mutation(tmp_path):
+    import hashlib
+    import json
+    from scripts.v5_fastfolding_static_screen import read_cache
+    fasta = tmp_path/'queries.fasta'
+    fasta.write_text('>test\nAAAA\n')
+    metadata = dict(query_fasta_sha256=hashlib.sha256(fasta.read_bytes()).hexdigest(),
+                    proteins=[dict(protein_id='test',sequence_sha256=hashlib.sha256(b'CCCC').hexdigest())])
+    (tmp_path/'metadata.json').write_text(json.dumps(metadata))
+    with pytest.raises(ValueError, match='record mismatch'):
+        read_cache(tmp_path)
+
+
+def test_static_cache_rejects_fasta_mutation(tmp_path):
+    import json
+    from scripts.v5_fastfolding_static_screen import read_cache
+    (tmp_path/'queries.fasta').write_text('>test\nAAAA\n')
+    (tmp_path/'metadata.json').write_text(json.dumps(dict(query_fasta_sha256='changed')))
+    with pytest.raises(ValueError, match='FASTA changed'):
+        read_cache(tmp_path)
