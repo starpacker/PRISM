@@ -110,3 +110,16 @@ def test_prediction_coverage_counts_missing_identities_not_nonempty_archive():
     assert counts['missing_origins']==1
     assert not counts['complete']
     assert prediction_coverage([row],[expected[0]],['A'])['complete']
+
+
+def test_fitting_cap_is_checked_independently_of_absolute_deadline():
+    from scripts.v5_atlas_nonlocal_gap_models import check_fit_budget
+    check_fit_budget(start=10.,now=3609.)
+    with pytest.raises(TimeoutError):check_fit_budget(start=10.,now=3610.)
+
+
+def test_replay_can_use_a_fresh_output_directory(tmp_path):
+    import os,subprocess,sys
+    env=dict(os.environ,PRISM_ATLAS_GAP_OUTPUT=str(tmp_path/'fresh'))
+    found=subprocess.check_output([sys.executable,'-c','from scripts.v5_atlas_nonlocal_gap import BASE; print(BASE)'],env=env,text=True).strip()
+    assert found==str(tmp_path/'fresh')

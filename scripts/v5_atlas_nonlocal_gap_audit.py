@@ -11,6 +11,8 @@ import numpy as np
 
 from scripts import v5_atlas_nonlocal_gap as g
 from scripts.v5_atlas_nonlocal_gap_evaluate import prediction_coverage
+from scripts.v5_atlas_nonlocal_gap_models import predict_hazard,legacy_pmf
+from threadpoolctl import threadpool_limits
 
 
 def run():
@@ -26,6 +28,10 @@ def run():
     expected=g.digest(g.SPEC)
     require('spec_identity',all(d['spec_sha256']==expected for d in (static,cohort,features,pred,cost,summary)),expected)
     require('decision_summary_identity',decision['summary_sha256']==g.digest(base/'summary_v1.json'),'Decision points to exact evaluated summary.')
+    for source,h in pred['source_sha256'].items():
+        relative=str(Path(source).resolve().relative_to(Path.cwd()))
+        snapshot=subprocess.check_output(['git','show','e6d122fb5538e7addff28b552f0f88ff52d85561:'+relative])
+        require('fitting_source_lineage_'+Path(source).name,g.sha256(snapshot).hexdigest()==h,'Actual loaded fitting source matches pre-fit checkpoint e6d122f; any later runtime guard changes separately documented.')
     oldhead='78344350a2d395e2d946b97f6d424d575a61a885'
     changed=subprocess.check_output(['git','diff','--name-only',oldhead],text=True).splitlines()
     require('old_scientific_evidence_preserved',all(not p.startswith(('results/benchmark/','results/v3/','results/v5/multisource_opportunities/','reports/ATLAS_','prism/')) for p in changed),'No historical evidence/core code changed; new goal artifacts only.')
@@ -43,6 +49,13 @@ def run():
         for path,h in pred[pop]['model_hashes'].items():
             require('model_hash_'+Path(path).stem,g.digest(path)==h,'Serialized selected outer model unchanged.')
             model=joblib.load(path)
+            stem=Path(path).stem;arm=stem.rsplit('_',1)[1];fold_index=int(stem.split('_fold')[1].split('_')[0])
+            selected=next(r for r in rows if r['outer_fold']==fold_index)
+            key=lambda r:(r['system'],r['replica'],r['query'],r['origin'])
+            feature=next(r for r in registered if key(r)==key(selected))
+            with threadpool_limits(limits=2):
+                replay=legacy_pmf(model['model'],[feature],model['kind'])[0] if model['kind'] in ('var21','angular_duration') else predict_hazard(model['model'],np.array([feature['features'][arm]]))[0]
+            require('replay_'+stem,np.allclose(replay,selected['predictions'][arm],rtol=0,atol=1e-12),'Selected model replay on one real heldout prefix per outer fold/arm; no future supplied.')
             if model['kind'] not in ('var21','angular_duration'):
                 scaler=model['model'].get('scaler')
                 require('finite_scaler_'+Path(path).stem,scaler is None or all(np.isfinite(getattr(scaler,k)).all() for k in ('mean_','scale_','var_')),'Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified.')
@@ -50,6 +63,7 @@ def run():
     for case in static['cases']:
         g.assert_train(dict(canon[case['system']],track=case['track'],replica=case['replica']),seals,accessions)
         require('canonical_role_'+case['system'],canon[case['system']]['cluster']==case['cluster'],'Unsealed canonical-training R1 only.')
+    require('static_source_identity_and_CA_uniqueness',all(r['source_XTC_stat_unchanged'] and r['all_operator_CA_selectors_unique'] for r in g.read(base/'static_source_budget_v1.json')['sources']),'All120 registered sources checked; static geometric and executable selector supports agree.')
     require('coverage_ledger_exact',g.cohort_counts(features['rows'])==cohort['full'] and g.cohort_counts([r for r in features['rows'] if r['matched']])==cohort['matched'],'Exposure counts derived from actual risk-eligible origins, not static sources.')
     require('original_T03_training_coverage_reproduced',sum(r['initial_basin'] is not None for r in cohort['all_registered_origins'] if any(c['system']==r['system'] and c['initial_cohort'] for c in static['cases']))==815,'Original30 R1/60sites recover815 eligible T03 windows; static candidate filter applied separately.')
     require('frozen_coverage_not_relaxed',s['statistics']['minimum_clusters']==30 and s['statistics']['minimum_event_clusters']==10 and s['statistics']['minimum_positive_windows']==50,'Inherited coverage and effect margins preserved.')

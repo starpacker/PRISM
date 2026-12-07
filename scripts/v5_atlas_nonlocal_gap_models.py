@@ -17,6 +17,18 @@ from scripts import v2_benchmark_atlas_controls as controls
 from scripts import v5_atlas_nonlocal_gap as g
 
 
+_FIT_STARTED=None
+
+
+def check_fit_budget(start=None,now=None):
+    """Boundary guard independent of the absolute whole-goal deadline."""
+    g.check_budget()
+    started=_FIT_STARTED if start is None else start
+    current=time.perf_counter() if now is None else now
+    if started is not None and current-started>=g.spec()['predictive']['max_fit_seconds']:
+        raise TimeoutError('Registered3600-second predictive fitting cap reached')
+
+
 def equal_cluster_mean(values,clusters):
     groups=np.unique(clusters)
     return float(np.mean([np.mean(np.asarray(values)[np.asarray(clusters)==c]) for c in groups]))
@@ -68,6 +80,7 @@ def legacy_pmf(model,rows,kind):
     """Original circular dynamics controls with96 prefix-only paths and PMF smoothing."""
     result=[]
     for start in range(0,len(rows),24):
+        check_fit_budget()
         chunk=rows[start:start+24];h=np.array([r['prefix'] for r in chunk]);n=len(h)
         keys=[int.from_bytes(g.sha256(json.dumps([r['system'],r['query'],r['origin']]).encode()).digest()[:4],'little') for r in chunk]
         if kind=='var21':
@@ -106,7 +119,7 @@ def nested_population(name,rows,series,arms,modeldir):
     predictions={a:np.full((len(rows),50),np.nan) for a in arms};logs=[];costs=[];selected_models={}
     modeldir.mkdir(parents=True,exist_ok=True)
     for fold in range(5):
-        g.check_budget();train=np.flatnonzero(outer!=fold);test=np.flatnonzero(outer==fold)
+        check_fit_budget();train=np.flatnonzero(outer!=fold);test=np.flatnonzero(outer==fold)
         if set(clusters[train])&set(clusters[test]):raise ValueError('Outer group leakage')
         inner=g.group_folds(clusters[train],3,seed+fold+1)
         records={a:{key:np.full(len(train),np.nan) for key in grid+(['var21','angular_duration'] if a=='A' else [])} for a in arms}
@@ -117,7 +130,7 @@ def nested_population(name,rows,series,arms,modeldir):
             foldlog['inner_folds'].append(dict(fold=infold,train_clusters=sorted(set(clusters[itrain])),validation_clusters=sorted(set(clusters[ival]))))
             for arm in arms:
                 for config,key in zip(configs,grid,strict=True):
-                    g.check_budget();t0=time.perf_counter();cpu=time.process_time()
+                    check_fit_budget();t0=time.perf_counter();cpu=time.process_time()
                     fitted=fit_hazard(features[arm][itrain],onsets[itrain],clusters[itrain],config)
                     fitwall=time.perf_counter()-t0;fitcpu=time.process_time()-cpu;t0=time.perf_counter();cpu=time.process_time()
                     pmf=predict_hazard(fitted,features[arm][ival]);nll,_=g.risks(pmf,onsets[ival]);records[arm][key][loc]=nll
@@ -134,6 +147,7 @@ def nested_population(name,rows,series,arms,modeldir):
                                       inference_wall_seconds=time.perf_counter()-t0,inference_cpu_seconds=time.process_time()-cpu,train_windows=len(itrain),prediction_windows=len(ival),stage='tuning',shared_fit_cost='half allocation per legacy kind'))
                 del legacy
         for arm in arms:
+            check_fit_budget()
             scores={key:equal_cluster_mean(values,clusters[train]) for key,values in records[arm].items()}
             if not all(np.isfinite(v) for v in scores.values()):raise ValueError('Missing inner predictions')
             chosen=min(scores,key=lambda key:(scores[key],list(records[arm]).index(key)))
@@ -142,7 +156,7 @@ def nested_population(name,rows,series,arms,modeldir):
             if chosen in ('var21','angular_duration'):
                 fitted=fit_legacy(series,clusters[train],{(rows[i]['system'],rows[i]['query']) for i in train})
             else:fitted=fit_hazard(features[arm][train],onsets[train],clusters[train],configs[grid.index(chosen)])
-            fitwall=time.perf_counter()-t0;fitcpu=time.process_time()-cpu;t0=time.perf_counter();cpu=time.process_time()
+            fitwall=time.perf_counter()-t0;fitcpu=time.process_time()-cpu;check_fit_budget();t0=time.perf_counter();cpu=time.process_time()
             pmf=legacy_pmf(fitted,[rows[i] for i in test],chosen) if chosen in ('var21','angular_duration') else predict_hazard(fitted,features[arm][test])
             predictions[arm][test]=pmf
             costs.append(dict(population=name,outer=fold,inner=None,arm=arm,learner=chosen,fit_wall_seconds=fitwall,fit_cpu_seconds=fitcpu,
@@ -165,7 +179,8 @@ def nested_population(name,rows,series,arms,modeldir):
 
 
 def run():
-    g.check_budget();t0=time.perf_counter();cpu=time.process_time()
+    global _FIT_STARTED
+    g.check_budget();t0=time.perf_counter();_FIT_STARTED=t0;cpu=time.process_time()
     cohort=g.read(g.BASE/'cohort_v1.json')
     if cohort['feature_sha256']!=g.digest(g.BASE/'features_v1.json.gz'):raise ValueError('Feature archive changed')
     with gzip.open(g.BASE/'features_v1.json.gz','rt') as f:data=json.load(f)
@@ -174,10 +189,12 @@ def run():
     with threadpool_limits(limits=g.spec()['predictive']['threads']):
         full=nested_population('full',rows,series,('A','E'),directory)
         matched=nested_population('matched',[r for r in rows if r['matched']],series,g.ARMS,directory)
+    check_fit_budget()
     out=dict(spec_sha256=g.digest(g.SPEC),cohort_sha256=g.digest(g.BASE/'cohort_v1.json'),
              source_sha256={str(Path(__file__)):g.digest(__file__),str(Path(g.__file__)):g.digest(g.__file__)},
              full=full,matched=matched,wall_seconds=time.perf_counter()-t0,cpu_seconds=time.process_time()-cpu,
-             nature='empirical predictive-information feasibility; no generated dynamical rollout or ADMIT')
+             nature='empirical predictive-information feasibility with existing prefix-only target-angle path controls; no auxiliary propagator/retention experiment or ADMIT')
+    check_fit_budget()
     with gzip.open(g.BASE/'oof_predictions_v1.json.gz','xt') as f:json.dump(out,f,separators=(',',':'),allow_nan=False)
     print('OOF complete',out['wall_seconds'],flush=True)
 

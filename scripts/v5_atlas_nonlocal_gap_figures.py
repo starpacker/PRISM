@@ -31,20 +31,22 @@ def main(qa_tools):
                   uncertainty='Equal-cluster mean and paired2000-resample percentile95% interval; conditional on frozen OOF fitting. Descriptive only below coverage floors.',
                   points='Every available comparison cluster shown; no independent-mother or prospective-confirmation interpretation.',
                   multiple_comparisons='No multiplicity correction; fixed conjunctive registered gates; exploratory memory endpoints separately labelled.',
-                  exports=['editable PDF','editable SVG','300dpi PNG'],minimum_font_pt=7,
+                  exports=['editable PDF','editable SVG','600dpi PNG'],minimum_font_pt=7,
                   source_data=['results/v5/atlas_nonlocal_gap/figure_effects_source_v1.csv','results/v5/atlas_nonlocal_gap/figure_budget_source_v1.csv'])
     (out/'figure_contract_v1.json').write_text(json.dumps(contract,indent=2)+'\n')
     def save(fig,name):
         fig.canvas.draw()
         module.require_matplotlib_panel_alignment(fig,json_out=str(out/(name+'.alignment.json')),
                 overlay_svg=str(out/(name+'.alignment.svg')),tolerance_pt=1.5,gutter_tolerance_pt=1.5,strict=True)
-        for ext in ('pdf','svg','png'):fig.savefig(out/(name+'.'+ext),dpi=300)
+        fig.savefig(out/(name+'.pdf'))
+        fig.savefig(out/(name+'.svg'))
+        fig.savefig(out/(name+'.png'),dpi=600)
         plt.close(fig)
     fig,axes=plt.subplots(1,3,figsize=(7.2,3.0));fig.subplots_adjust(left=.085,right=.98,bottom=.24,top=.81,wspace=.50)
     names=[('full_gap','Information gap','NLL difference (nats)'),('gain','Auxiliary gain','CDF Brier difference'),('region','Region specificity','CDF Brier difference')]
     for i,(ax,(name,title,unit)) in enumerate(zip(axes,names,strict=True)):
         effect=summary['effects'][name];values=np.array(list(effect['cluster_values'].values()));n=len(values)
-        jitter=np.linspace(-.13,.13,n);jitter=np.random.default_rng(20261207).permutation(jitter)
+        jitter=np.linspace(-.13,.13,n);jitter=np.roll(jitter,n//3)  # deterministic display offsets; measured values unchanged
         ax.scatter(jitter,values,s=9,color='#A4AAB0',alpha=.8,zorder=2,rasterized=False)
         mean,low,high=effect['mean'],effect['low'],effect['high']
         ax.errorbar([.38],[mean],yerr=[[mean-low],[high-mean]],fmt='o',color='#246B87',capsize=3,markersize=4,lw=1.3,zorder=4)

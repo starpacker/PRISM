@@ -1,0 +1,103 @@
+{
+  "population": "matched",
+  "outer_fold": 3,
+  "train_clusters": [
+    "ATLAS:1ctf_A",
+    "ATLAS:1fk5_A",
+    "ATLAS:1tov_A",
+    "ATLAS:3fpn_A",
+    "ATLAS:7bwf_B"
+  ],
+  "heldout_clusters": [
+    "ATLAS:1f3u_G"
+  ],
+  "train_origins": 63,
+  "heldout_origins": 14,
+  "inner_folds": [
+    {
+      "fold": 0,
+      "train_clusters": [
+        "ATLAS:1ctf_A",
+        "ATLAS:1tov_A",
+        "ATLAS:7bwf_B"
+      ],
+      "validation_clusters": [
+        "ATLAS:1fk5_A",
+        "ATLAS:3fpn_A"
+      ]
+    },
+    {
+      "fold": 1,
+      "train_clusters": [
+        "ATLAS:1ctf_A",
+        "ATLAS:1fk5_A",
+        "ATLAS:3fpn_A"
+      ],
+      "validation_clusters": [
+        "ATLAS:1tov_A",
+        "ATLAS:7bwf_B"
+      ]
+    },
+    {
+      "fold": 2,
+      "train_clusters": [
+        "ATLAS:1fk5_A",
+        "ATLAS:1tov_A",
+        "ATLAS:3fpn_A",
+        "ATLAS:7bwf_B"
+      ],
+      "validation_clusters": [
+        "ATLAS:1ctf_A"
+      ]
+    }
+  ],
+  "selection": {
+    "A": {
+      "inner_equal_cluster_nll": {
+        "logistic_C0.1": 2.678371811222116,
+        "logistic_C1.0": 5.133894912382131,
+        "hgb_leaves7": 3.730953323360642,
+        "hgb_leaves15": 3.8221351337603293,
+        "var21": 2.937527916742199,
+        "angular_duration": 3.9580134108154623
+      },
+      "chosen": "logistic_C0.1"
+    },
+    "B": {
+      "inner_equal_cluster_nll": {
+        "logistic_C0.1": 2.5350687548777198,
+        "logistic_C1.0": 3.667496512934045,
+        "hgb_leaves7": 3.882405092474304,
+        "hgb_leaves15": 3.644547174717153
+      },
+      "chosen": "logistic_C0.1"
+    },
+    "C": {
+      "inner_equal_cluster_nll": {
+        "logistic_C0.1": 3.322306433056813,
+        "logistic_C1.0": 7.286736482904961,
+        "hgb_leaves7": 3.827507522666618,
+        "hgb_leaves15": 3.783625898162267
+      },
+      "chosen": "logistic_C0.1"
+    },
+    "D": {
+      "inner_equal_cluster_nll": {
+        "logistic_C0.1": 2.712033190171934,
+        "logistic_C1.0": 3.7257720764655176,
+        "hgb_leaves7": 4.367693306651056,
+        "hgb_leaves15": 4.260511764077452
+      },
+      "chosen": "logistic_C0.1"
+    },
+    "E": {
+      "inner_equal_cluster_nll": {
+        "logistic_C0.1": 2.8921542009334664,
+        "logistic_C1.0": 7.177488350423604,
+        "hgb_leaves7": 3.982715231259374,
+        "hgb_leaves15": 3.832266864457105
+      },
+      "chosen": "logistic_C0.1"
+    }
+  }
+}

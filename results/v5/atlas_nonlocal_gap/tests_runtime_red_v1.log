@@ -1,0 +1,28 @@
+...........FF                                                            [100%]
+=================================== FAILURES ===================================
+________ test_fitting_cap_is_checked_independently_of_absolute_deadline ________
+
+    def test_fitting_cap_is_checked_independently_of_absolute_deadline():
+>       from scripts.v5_atlas_nonlocal_gap_models import check_fit_budget
+E       ImportError: cannot import name 'check_fit_budget' from 'scripts.v5_atlas_nonlocal_gap_models' (/liuyutian/PRISM/scripts/v5_atlas_nonlocal_gap_models.py)
+
+tests/test_v5_atlas_nonlocal_gap.py:116: ImportError
+_________________ test_replay_can_use_a_fresh_output_directory _________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-501/test_replay_can_use_a_fresh_ou0')
+
+    def test_replay_can_use_a_fresh_output_directory(tmp_path):
+        import os,subprocess,sys
+        env=dict(os.environ,PRISM_ATLAS_GAP_OUTPUT=str(tmp_path/'fresh'))
+        found=subprocess.check_output([sys.executable,'-c','from scripts.v5_atlas_nonlocal_gap import BASE; print(BASE)'],env=env,text=True).strip()
+>       assert found==str(tmp_path/'fresh')
+E       AssertionError: assert 'results/v5/a..._nonlocal_gap' == '/tmp/pytest-...esh_ou0/fresh'
+E         
+E         - /tmp/pytest-of-root/pytest-501/test_replay_can_use_a_fresh_ou0/fresh
+E         + results/v5/atlas_nonlocal_gap
+
+tests/test_v5_atlas_nonlocal_gap.py:125: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_v5_atlas_nonlocal_gap.py::test_fitting_cap_is_checked_independently_of_absolute_deadline
+FAILED tests/test_v5_atlas_nonlocal_gap.py::test_replay_can_use_a_fresh_output_directory
+2 failed, 11 passed in 3.21s

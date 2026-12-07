@@ -1,0 +1,21 @@
+{
+  "archetype": "quantitative grid",
+  "backend": "Python/matplotlib",
+  "width_mm": 183,
+  "conclusion": "Paired training-cluster evidence is bounded by the frozen full-gap test and limited matched-region coverage.",
+  "figure1": "Different panels show full-cohort information gap, matched-cohort gain and strict mapping-parity region contrast; units/subsets differ explicitly.",
+  "figure2": "Only evaluated layouts on the same6-cluster matched cohort; unequal static/compute overhead prevents a complete equal-cost claim.",
+  "uncertainty": "Equal-cluster mean and paired2000-resample percentile95% interval; conditional on frozen OOF fitting. Descriptive only below coverage floors.",
+  "points": "Every available comparison cluster shown; no independent-mother or prospective-confirmation interpretation.",
+  "multiple_comparisons": "No multiplicity correction; fixed conjunctive registered gates; exploratory memory endpoints separately labelled.",
+  "exports": [
+    "editable PDF",
+    "editable SVG",
+    "600dpi PNG"
+  ],
+  "minimum_font_pt": 7,
+  "source_data": [
+    "results/v5/atlas_nonlocal_gap/figure_effects_source_v1.csv",
+    "results/v5/atlas_nonlocal_gap/figure_budget_source_v1.csv"
+  ]
+}

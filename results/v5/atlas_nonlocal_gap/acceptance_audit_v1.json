@@ -1,0 +1,1268 @@
+{
+  "schema": "prism-goal4.1-R2-acceptance-audit-v1",
+  "timestamp_utc": "2026-12-07T18:33:03.151947+00:00",
+  "elapsed_seconds": 2103.151947,
+  "scientific_outcome": "NO_DEMONSTRATED_INFORMATION_GAP",
+  "checks": {
+    "preregistered_sources_unchanged": {
+      "status": "PASS",
+      "details": "All prior registration/operator/contract/canonical/confirmation hashes match."
+    },
+    "spec_identity": {
+      "status": "PASS",
+      "details": "a20cab276c65d3c9ac4d3bdbe8ea03f036c66d743e204c7f6f09baf01188cef0"
+    },
+    "decision_summary_identity": {
+      "status": "PASS",
+      "details": "Decision points to exact evaluated summary."
+    },
+    "fitting_source_lineage_v5_atlas_nonlocal_gap_models.py": {
+      "status": "PASS",
+      "details": "Actual loaded fitting source matches pre-fit checkpoint e6d122f; any later runtime guard changes separately documented."
+    },
+    "fitting_source_lineage_v5_atlas_nonlocal_gap.py": {
+      "status": "PASS",
+      "details": "Actual loaded fitting source matches pre-fit checkpoint e6d122f; any later runtime guard changes separately documented."
+    },
+    "old_scientific_evidence_preserved": {
+      "status": "PASS",
+      "details": "No historical evidence/core code changed; new goal artifacts only."
+    },
+    "full_complete_pmf_identity": {
+      "status": "PASS",
+      "details": {
+        "expected_origins": 1772,
+        "present_origins": 1772,
+        "missing_origins": 0,
+        "unexpected_origins": 0,
+        "invalid_predictions": 0,
+        "missing_identities": [],
+        "unexpected_identities": [],
+        "invalid": [],
+        "complete": true
+      }
+    },
+    "full_outer_cluster_union": {
+      "status": "PASS",
+      "details": "All comparison clusters held out exactly once."
+    },
+    "full_outer0_disjoint": {
+      "status": "PASS",
+      "details": "All sites/trajectory windows grouped by canonical sequence cluster."
+    },
+    "full_outer0_inner0_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "full_outer0_inner1_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "full_outer0_inner2_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "full_outer1_disjoint": {
+      "status": "PASS",
+      "details": "All sites/trajectory windows grouped by canonical sequence cluster."
+    },
+    "full_outer1_inner0_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "full_outer1_inner1_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "full_outer1_inner2_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "full_outer2_disjoint": {
+      "status": "PASS",
+      "details": "All sites/trajectory windows grouped by canonical sequence cluster."
+    },
+    "full_outer2_inner0_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "full_outer2_inner1_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "full_outer2_inner2_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "full_outer3_disjoint": {
+      "status": "PASS",
+      "details": "All sites/trajectory windows grouped by canonical sequence cluster."
+    },
+    "full_outer3_inner0_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "full_outer3_inner1_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "full_outer3_inner2_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "full_outer4_disjoint": {
+      "status": "PASS",
+      "details": "All sites/trajectory windows grouped by canonical sequence cluster."
+    },
+    "full_outer4_inner0_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "full_outer4_inner1_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "full_outer4_inner2_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "model_hash_full_fold0_A": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_full_fold0_A": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_full_fold0_A": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_full_fold0_E": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_full_fold0_E": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_full_fold0_E": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_full_fold1_A": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_full_fold1_A": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_full_fold1_A": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_full_fold1_E": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_full_fold1_E": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_full_fold1_E": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_full_fold2_A": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_full_fold2_A": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_full_fold2_A": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_full_fold2_E": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_full_fold2_E": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_full_fold2_E": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_full_fold3_A": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_full_fold3_A": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_full_fold3_A": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_full_fold3_E": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_full_fold3_E": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_full_fold3_E": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_full_fold4_A": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_full_fold4_A": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_full_fold4_A": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_full_fold4_E": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_full_fold4_E": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_full_fold4_E": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "matched_complete_pmf_identity": {
+      "status": "PASS",
+      "details": {
+        "expected_origins": 77,
+        "present_origins": 77,
+        "missing_origins": 0,
+        "unexpected_origins": 0,
+        "invalid_predictions": 0,
+        "missing_identities": [],
+        "unexpected_identities": [],
+        "invalid": [],
+        "complete": true
+      }
+    },
+    "matched_outer_cluster_union": {
+      "status": "PASS",
+      "details": "All comparison clusters held out exactly once."
+    },
+    "matched_outer0_disjoint": {
+      "status": "PASS",
+      "details": "All sites/trajectory windows grouped by canonical sequence cluster."
+    },
+    "matched_outer0_inner0_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "matched_outer0_inner1_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "matched_outer0_inner2_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "matched_outer1_disjoint": {
+      "status": "PASS",
+      "details": "All sites/trajectory windows grouped by canonical sequence cluster."
+    },
+    "matched_outer1_inner0_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "matched_outer1_inner1_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "matched_outer1_inner2_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "matched_outer2_disjoint": {
+      "status": "PASS",
+      "details": "All sites/trajectory windows grouped by canonical sequence cluster."
+    },
+    "matched_outer2_inner0_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "matched_outer2_inner1_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "matched_outer2_inner2_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "matched_outer3_disjoint": {
+      "status": "PASS",
+      "details": "All sites/trajectory windows grouped by canonical sequence cluster."
+    },
+    "matched_outer3_inner0_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "matched_outer3_inner1_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "matched_outer3_inner2_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "matched_outer4_disjoint": {
+      "status": "PASS",
+      "details": "All sites/trajectory windows grouped by canonical sequence cluster."
+    },
+    "matched_outer4_inner0_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "matched_outer4_inner1_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "matched_outer4_inner2_disjoint": {
+      "status": "PASS",
+      "details": "Inner selection and normalization use outer training clusters only."
+    },
+    "model_hash_matched_fold0_A": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold0_A": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold0_A": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold0_B": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold0_B": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold0_B": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold0_C": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold0_C": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold0_C": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold0_D": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold0_D": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold0_D": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold0_E": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold0_E": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold0_E": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold1_A": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold1_A": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold1_A": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold1_B": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold1_B": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold1_B": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold1_C": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold1_C": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold1_C": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold1_D": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold1_D": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold1_D": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold1_E": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold1_E": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold1_E": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold2_A": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold2_A": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold2_A": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold2_B": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold2_B": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold2_B": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold2_C": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold2_C": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold2_C": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold2_D": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold2_D": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold2_D": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold2_E": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold2_E": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold2_E": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold3_A": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold3_A": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold3_A": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold3_B": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold3_B": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold3_B": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold3_C": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold3_C": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold3_C": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold3_D": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold3_D": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold3_D": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold3_E": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold3_E": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold3_E": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold4_A": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold4_A": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "model_hash_matched_fold4_B": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold4_B": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold4_B": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold4_C": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold4_C": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold4_C": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold4_D": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold4_D": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold4_D": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "model_hash_matched_fold4_E": {
+      "status": "PASS",
+      "details": "Serialized selected outer model unchanged."
+    },
+    "replay_matched_fold4_E": {
+      "status": "PASS",
+      "details": "Selected model replay on one real heldout prefix per outer fold/arm; no future supplied."
+    },
+    "finite_scaler_matched_fold4_E": {
+      "status": "PASS",
+      "details": "Weighted constant-column warnings produce finite fitted scaling; all scored PMFs separately verified."
+    },
+    "canonical_role_1a62_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1ail_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1b2s_E": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1bxy_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1by2_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1ctf_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2xdg_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2p6v_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2qhq_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2wzo_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2g7o_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3zfn_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3kde_C": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_4qb0_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1fk5_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1upt_D": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1g2r_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_7bwf_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_4jmu_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1y0n_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_6cka_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2zfz_D": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1vr8_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2i9x_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2qsk_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_5dje_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3fn2_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3zzo_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3o0g_D": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_6fub_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3po8_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_6o2v_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3hgl_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1jif_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3bqp_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_6c0h_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_4gn0_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2o4t_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2xeu_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3agn_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_5w82_E": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3b4q_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3c0f_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3g28_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1u07_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1g6g_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2fyg_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3omd_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2oxl_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_5n6y_C": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3l9a_X": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1wq8_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1f3u_G": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1ok0_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3zrg_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2ad6_D": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1x6j_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2y7b_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2cwy_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2nqw_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_5b1n_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1utg_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2gib_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1vbw_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3emi_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3ipf_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3ga3_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1l2p_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2ftx_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3wx4_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_4cv4_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1doi_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2bw3_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3onj_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1dtd_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3hms_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2i5u_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_5btz_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3klr_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1egw_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_5cyz_C": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_5v0m_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3ino_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3o79_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_4myy_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2rjw_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1mk0_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3e9v_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2b1y_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_6l4p_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1qau_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_4xqm_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1z7k_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_4rr9_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3ueb_E": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1z21_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2oy9_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_4wrp_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3fpn_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1kpt_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_4ebg_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1j2l_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1njh_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1wqj_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1m8s_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2qwo_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3tbn_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1pcf_C": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_3bpj_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1m9z_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_4u5h_G": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1ijt_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_4ksn_C": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2d28_C": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_1tov_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2lis_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_4jo7_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_2e6x_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_4ftf_A": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "canonical_role_5b5i_B": {
+      "status": "PASS",
+      "details": "Unsealed canonical-training R1 only."
+    },
+    "static_source_identity_and_CA_uniqueness": {
+      "status": "PASS",
+      "details": "All120 registered sources checked; static geometric and executable selector supports agree."
+    },
+    "coverage_ledger_exact": {
+      "status": "PASS",
+      "details": "Exposure counts derived from actual risk-eligible origins, not static sources."
+    },
+    "original_T03_training_coverage_reproduced": {
+      "status": "PASS",
+      "details": "Original30 R1/60sites recover815 eligible T03 windows; static candidate filter applied separately."
+    },
+    "frozen_coverage_not_relaxed": {
+      "status": "PASS",
+      "details": "Inherited coverage and effect margins preserved."
+    },
+    "no_false_positive_from_small_matched_cohort": {
+      "status": "PASS",
+      "details": "Current matched6 / strict4 clusters cannot satisfy30-cluster criterion."
+    },
+    "strict_mapping_cost_failures_visible": {
+      "status": "PASS",
+      "details": "Two variable-length mapping failures preserved; no post-score rematching."
+    },
+    "per_layout_mapping_billed": {
+      "status": "PASS",
+      "details": "Complete per-layout operator/history/mask serialization, shared PDB bytes and minimal leaves separately recorded."
+    },
+    "matched_projection_equality": {
+      "status": "PASS",
+      "details": "Each layout independently recomputed on identical77 legal prefixes;14target frames C/D; zero deviation from fitted features."
+    },
+    "cost_limits_measured": {
+      "status": "PASS",
+      "details": "Actual fitting elapsed below3600s; supplemental external watchdog confirms normal pre-cap exit."
+    },
+    "no_unapproved_replication": {
+      "status": "PASS",
+      "details": "Training gates fail; previously examined development cohorts not relabelled confirmation."
+    },
+    "figures_have_measured_sources": {
+      "status": "PASS",
+      "details": "No unmeasured risk-curve points."
+    },
+    "figure_exports_paired_effects_v1": {
+      "status": "PASS",
+      "details": "Editable PDF/SVG, preview, alignment and collision QA present; visual inspection recorded separately."
+    },
+    "figure_exports_risk_state_budget_v1": {
+      "status": "PASS",
+      "details": "Editable PDF/SVG, preview, alignment and collision QA present; visual inspection recorded separately."
+    },
+    "full_regression": {
+      "status": "PASS",
+      "details": {
+        "command": "python -m pytest -q",
+        "exit_code": 0,
+        "passed": 678,
+        "wall_seconds": 14.69,
+        "recorded_at_utc": "2026-12-07T18:32:01.788837+00:00",
+        "log_sha256": "36308c07dfef44cf6dff3822133259cbbf187f780931637df011e05e7de73487",
+        "source_sha256": {
+          "scripts/v5_atlas_nonlocal_gap.py": "8ea9e0d0843ccd20ac8c121d0a82c2d0cfa5d402a2f0e412d5749990eb307e12",
+          "scripts/v5_atlas_nonlocal_gap_audit.py": "d23e61e0f87860e1d0d46d4bf53e1fce070cff0feb312cd9b06eaf4d69675d20",
+          "scripts/v5_atlas_nonlocal_gap_cost.py": "f0e5880a08a12e6b7511598a938ce1dd0533df3ad3c092609ab340d02c642390",
+          "scripts/v5_atlas_nonlocal_gap_evaluate.py": "9851212edbcb55252fb9dc0be7e502d1abf6daf4a01559e35d0176cfa78181ee",
+          "scripts/v5_atlas_nonlocal_gap_figures.py": "de601233e71526756ffcb3a908cb002fd230dbfdfd3f04583bc9730b252c6dee",
+          "scripts/v5_atlas_nonlocal_gap_models.py": "666dd2611faa4a779120d72e97a551f3fcfd5f3009752c2642c7b5d9bcbab80d",
+          "scripts/v5_atlas_nonlocal_gap_report.py": "5f14cee59da9bef1e52fa5a0a9dd68460e55d9b1f66b6cb535bfd23e47f0df71",
+          "tests/test_v5_atlas_nonlocal_gap.py": "7d0871914be3fac8b523989061a13f9cb8593ca3146a0c66fc642d6dedcb2e2b"
+        },
+        "scientific_note": "Includes ordinary synthetic implementation tests; no new auxiliary research fitting or development replication after frozen experiment."
+      }
+    },
+    "elapsed_execution_budget": {
+      "status": "PASS",
+      "details": "Entire goal wall clock within90minutes including design, code, tests, fits and review."
+    }
+  },
+  "scientific_limitations": [
+    "Geometry-matched6 clusters/25 events fail30clusters/50positivewindows/10eventclusters",
+    "Two geometry matches fail exact mapping serializer parity; strict region comparison only4clusters",
+    "Full total-cost equality and free-rollout retention not certified"
+  ],
+  "scientific_goal": "targeted predictive feasibility only; no ADMIT, causal gate, free-rollout retention or exact full-state sufficiency claim",
+  "artifacts": {
+    "results/v5/atlas_nonlocal_gap/artifact_metadata_errata_v1.json": "378e4e5c3579ac1e47477bd536cfda77ec34c888c0c33efd69185a5ba2af44b7",
+    "results/v5/atlas_nonlocal_gap/budget_ledger_v1.json": "28d30ba6bffe11a54be79be1060aac2525503c914d6c07b4ac2a2721fe214a04",
+    "results/v5/atlas_nonlocal_gap/cohort_v1.json": "f19ef4abc67e8e52af0a4e25c386a10d1a3325a8cbb00c697f37200d68822fc5",
+    "results/v5/atlas_nonlocal_gap/decision_v1.json": "5e43868020eda6e92c6d3e4c012e48ce47f4b8f2031082a50e2bed08f8bf5d9e",
+    "results/v5/atlas_nonlocal_gap/environment_v1.json": "d28714cfa628a5e46c17cbc2958e136dc0f06b10566260a1aa7921b875d41dd8",
+    "results/v5/atlas_nonlocal_gap/execution_v1.json": "5fd4e1d0e656aa88199019e11077a6846b89c21a156bebf80593c8a1ea653aeb",
+    "results/v5/atlas_nonlocal_gap/extraction_v1.log": "cefe4273def46d6b51cb85a316f35ff817f07e5d607f5db15db34b07c4eedbfd",
+    "results/v5/atlas_nonlocal_gap/feature_costs_matched_v1.json": "a5bfb447d685776609425e011a8852e187dd7ea58cc1811d9b049b042584e88a",
+    "results/v5/atlas_nonlocal_gap/feature_costs_matched_v1.log": "19a160fe01ece70e94b708623e5021d33216dd989ce172e33346f790dab3a64d",
+    "results/v5/atlas_nonlocal_gap/feature_costs_v1.json": "790e02f921fbe9dba07c76cc5a7e1a0264e406f3f823e442f4157b643d781ed3",
+    "results/v5/atlas_nonlocal_gap/feature_costs_v1.log": "ff1546c88a6ea2a5e5c8e53cb0c5f2071ed43a1166521a5cb31830858184f7c0",
+    "results/v5/atlas_nonlocal_gap/features_v1.json.gz": "aa6f3c5331eb1988ac59b7eb8b9a3a64f9899d3015fd69541998f404228c4318",
+    "results/v5/atlas_nonlocal_gap/figure_budget_source_v1.csv": "217766b865ab902dd186d48ead1df064449c00a8bb26ce6b9e9b845ac7065407",
+    "results/v5/atlas_nonlocal_gap/figure_effects_source_v1.csv": "d1386d3aac384f09abe70ce670d2f3caf30a2038c2e99b01f93fa028bea644da",
+    "results/v5/atlas_nonlocal_gap/fitting_resource_observation_v1.json": "20a87d579895743847135ac10eebf3ba6a959ec9f87c3ba6b218d1205ab2465b",
+    "results/v5/atlas_nonlocal_gap/fitting_v1.log": "2f8ee8404c0a731495466ac979d55982c5d9598f127a6e9b118c0b37d784bf34",
+    "results/v5/atlas_nonlocal_gap/fitting_watchdog_v1.json": "756db35b384370e3f06bf916551ba98fce3defeef758c4431deedfa2859ec8b3",
+    "results/v5/atlas_nonlocal_gap/full_fold0_predictions_v1.json.gz": "5d6831daa0892da7ff727df9556fc213e1d4f72a5c7c476d8a1b068bf5d27751",
+    "results/v5/atlas_nonlocal_gap/full_fold0_selection_v1.json": "11dba24dc240df4b8c91ba4b5e2a2b064f6bf94de3ef3facb2bcd9af3b1e1685",
+    "results/v5/atlas_nonlocal_gap/full_fold1_predictions_v1.json.gz": "d98b28d7ad6e7175d92bc70c44cbdd2089f71642acfb8ab707afb006428792ab",
+    "results/v5/atlas_nonlocal_gap/full_fold1_selection_v1.json": "6a810fa17d0ee5dd3a54f7727d8b6883f694155bd8ee4c0bb9b9f119597e1ea6",
+    "results/v5/atlas_nonlocal_gap/full_fold2_predictions_v1.json.gz": "fbb917e72f6f3e1c467d683ed142cf7d930b8453ea4baf3b0f630ff8fde7abf1",
+    "results/v5/atlas_nonlocal_gap/full_fold2_selection_v1.json": "9eb3e31f9fe1a6687f19dd267e2b32373f6165109d8e84dff1a469751afefd91",
+    "results/v5/atlas_nonlocal_gap/full_fold3_predictions_v1.json.gz": "e5032f259b81aa35884cf525a4d14a8c18525a4fc07b3a6eb096479c49d6dfe3",
+    "results/v5/atlas_nonlocal_gap/full_fold3_selection_v1.json": "0351ca1c4e11248a8c8df5f1f8866826236c655ae81d053beb11bfc34c474445",
+    "results/v5/atlas_nonlocal_gap/full_fold4_predictions_v1.json.gz": "a9191b300995845103256286367142fdc389dbe97896897b32ed424fe5d907b9",
+    "results/v5/atlas_nonlocal_gap/full_fold4_selection_v1.json": "2c6dabc18b295b9995603eb3092a5754bcf292d9a1f76a4552ec0d1c9f4c8dee",
+    "results/v5/atlas_nonlocal_gap/matched_fold0_predictions_v1.json.gz": "1aae3579953f1f471828e0b0aa98f3307cf1c1a3b019dae7ac2f4e8c2a75ffe8",
+    "results/v5/atlas_nonlocal_gap/matched_fold0_selection_v1.json": "cf1f55eb9b0c84c6a810b53833b2d5279d489a3e3ae2168502cdef115400a3ad",
+    "results/v5/atlas_nonlocal_gap/matched_fold1_predictions_v1.json.gz": "459754fc7584420308b81e822f0fb43cb9069df5647048c2e972e4f198e99b6f",
+    "results/v5/atlas_nonlocal_gap/matched_fold1_selection_v1.json": "fb5c324cc8e6c7bd760638c3168645f955d3c28d4ef4f74d3d44bb745ba0ef2c",
+    "results/v5/atlas_nonlocal_gap/matched_fold2_predictions_v1.json.gz": "7df8d12f2e7884158d0d3e40bd0a2d682bec34eeedfbc4a5020e681563b5797d",
+    "results/v5/atlas_nonlocal_gap/matched_fold2_selection_v1.json": "465b4f12bd4cb38a48bd18a4847273c985cb10205e22f71ee9a4975e76459290",
+    "results/v5/atlas_nonlocal_gap/matched_fold3_predictions_v1.json.gz": "37aab615d98c0ee722f558d636796c1d3e929955a44f661cab2917c2928737ea",
+    "results/v5/atlas_nonlocal_gap/matched_fold3_selection_v1.json": "2572a977ef18e4841a178f95bcf9a682214a4703324fdb48304a1a67c3e9346b",
+    "results/v5/atlas_nonlocal_gap/matched_fold4_predictions_v1.json.gz": "b4c9f116951bd5e3592b9399bed89ce40c679021770cf2f16d0da61d8db3e444",
+    "results/v5/atlas_nonlocal_gap/matched_fold4_selection_v1.json": "8fba6bcae9ec700a3dd9072ec449bb56160bf805235ae4c34c51205623302600",
+    "results/v5/atlas_nonlocal_gap/oof_predictions_v1.json.gz": "a585c2a886b940f4bb65dc4fa9f902a75b2ea66cf5a9a66a2e5ef2d203679dc9",
+    "results/v5/atlas_nonlocal_gap/physical_exposure_v1.json": "4f8e7da693fff1934ba6954cc6c3df55b225f465906779d25eb65975a23f4aa1",
+    "results/v5/atlas_nonlocal_gap/region_matches_initial_static_v1.json": "ccd7a651729774a99c835f54959b6c0bfead42986b3afe340d36bfeacb263d73",
+    "results/v5/atlas_nonlocal_gap/region_matches_v1.json": "ba33df25489b8c1c9290f52ac6a46fbfc08001aa01dcfee78b975da43e42856b",
+    "results/v5/atlas_nonlocal_gap/review_v1.json": "bb59eade5238d19786b1959b949ecfd7eff739fa3949185d97cb33703aa9d9bc",
+    "results/v5/atlas_nonlocal_gap/spec_v1.json": "a20cab276c65d3c9ac4d3bdbe8ea03f036c66d743e204c7f6f09baf01188cef0",
+    "results/v5/atlas_nonlocal_gap/static_source_budget_v1.json": "95d4f9e739a55e3e4d55da321364d93406c67d30b4eeda2069090c42c82ee47f",
+    "results/v5/atlas_nonlocal_gap/summary_v1.json": "bb8f9134f49ca12dd0529155b672334cf2bda3debedae890a0ef6592d5ce4bb8",
+    "results/v5/atlas_nonlocal_gap/tests_coverage_red_v1.log": "be0ba3f64c8537183de9b1fcaf2d09001564b0a30f2f2db58b36deb8974f0265",
+    "results/v5/atlas_nonlocal_gap/tests_hazard_red_v1.log": "45ed203e6f5451be425db470a41be9333344f1eb8b1a49e1e4d24f011205b6ef",
+    "results/v5/atlas_nonlocal_gap/tests_pre_fit_v1.log": "79b6354217c95e7a2c11a277ddb6472f4cd80bd68ecd4a41c534dafb6bd7f7d8",
+    "results/v5/atlas_nonlocal_gap/tests_red_v1.log": "c42c3dc3da3f16f7851c6e52ce2f7e100b7e2f080eb914ed6b6cc7bece8ca455",
+    "results/v5/atlas_nonlocal_gap/tests_runtime_red_v1.log": "4a13e1618d65144efc6393a00c637984a4364c3b4b8de6bbd7e001ff6907390f",
+    "results/v5/atlas_nonlocal_gap/tests_static_red_v1.log": "9f3baf2adf53137794c3babbbed77fc3da0f9c903d1a26e2a6b2a24da818d5e1",
+    "results/v5/atlas_nonlocal_gap/tests_v1.json": "dfc940a5f4ea774f98ea347b42ba2d3e361cc3e0b198336a3ec6680f0ec36236",
+    "results/v5/atlas_nonlocal_gap/tests_v1.log": "36308c07dfef44cf6dff3822133259cbbf187f780931637df011e05e7de73487"
+  },
+  "raw_resources_read_only": true,
+  "downloads_bytes": 0,
+  "GPU_training": 0,
+  "new_MD_runs": 0,
+  "sealed_confirmation_native_access": 0
+}

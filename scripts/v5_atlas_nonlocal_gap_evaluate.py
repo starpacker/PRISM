@@ -6,6 +6,8 @@ import gzip
 import json
 from pathlib import Path
 import struct
+import joblib
+import pickle
 import subprocess
 import time
 import tomllib
@@ -125,6 +127,10 @@ def summarize():
                  gain_strict_cost_subset=effect(matched,'A','C','brier',.01,is_valid))
     all_costs=[r for p in ('full','matched') for r in prediction[p].get('costs',[])]
     fitted_models=[m for p in ('full','matched') for m in prediction[p].get('model_hashes',{})]
+    serialized_model_costs={}
+    for path in fitted_models:
+        model=joblib.load(path)
+        serialized_model_costs[path]=dict(compressed_joblib_bytes=Path(path).stat().st_size,uncompressed_pickle_bytes=len(pickle.dumps(model,protocol=5)),note='Serialized fitted estimator, scaling and role metadata; serialization size is not an exact Python resident-memory measurement')
     models_valid=all(g.digest(path)==prediction[p]['model_hashes'][path] for p in ('full','matched') for path in prediction[p].get('model_hashes',{}))
     if not models_valid:raise ValueError('Selected model hash mismatch')
     totals={k:float(sum(r[k] for r in all_costs)) for k in ('fit_wall_seconds','fit_cpu_seconds','inference_wall_seconds','inference_cpu_seconds')}
@@ -138,6 +144,7 @@ def summarize():
         GAIN_NOT_REGION_SPECIFIC='No physical-region discovery claim; no Goal4.2.',
         REPRESENTATION_CANDIDATE_FOUND='Recommend Goal4.2 and free-rollout retention only after separately authorized; not ADMIT.')[outcome]
     cost=dict(schema='prism-atlas-nonlocal-gap-budget-ledger-v1',spec_sha256=g.digest(g.SPEC),mappings=maps,
+              static_region_registration_wall_seconds=static['wall_seconds'],
               actual_native_extraction=dict(sources=cohort['training_clusters_read'],wall_seconds=cohort['wall_seconds'],
                   summed_source_wall_seconds=sum(r['wall_seconds'] for r in cohort['sources']),
                   summed_source_cpu_seconds=sum(r['cpu_seconds'] for r in cohort['sources']),
@@ -145,6 +152,9 @@ def summarize():
                   label_readout_seconds=sum(r['label_readout_seconds'] for r in cohort['sources']),
                   native_read_scope='complete all-atom R1 sources at registered0.1ns stride; source/clock-validated, training only',
                   allocation='shared loader cost, not per-layout standalone; whole all-atom prefixes copied; minimal leaf counts are computational requirements, not measured native I/O savings'),
+              shared_static_source_budget=g.read(g.BASE/'static_source_budget_v1.json'),
+              physical_exposure=g.read(g.BASE/'physical_exposure_v1.json'),
+              environment=g.read(g.BASE/'environment_v1.json'),
               per_layout_projection_benchmark=g.read(g.BASE/'feature_costs_v1.json'),
               matched_projection_benchmark=g.read(g.BASE/'feature_costs_matched_v1.json'),
               state={a:dict(retained_dynamic_float64_bytes=g.state_bytes(a),raw_feature_vector_bytes=(210 if a=='E' else 58)*8,
@@ -152,9 +162,9 @@ def summarize():
                             target_angle_observations=21 if a in ('A','E') else 14,
                             auxiliary_distance_observations=126 if a=='E' else 14 if a in ('C','D') else 0,
                             initial_core_access='same last2 target samples included in retained state; no extra future access') for a in g.ARMS},
-              model_total=totals,models=all_costs,whole_nested_process_wall_seconds=prediction['wall_seconds'],whole_nested_process_cpu_seconds=prediction['cpu_seconds'],
+              model_total=totals,selected_model_serialized_storage=serialized_model_costs,models=all_costs,whole_nested_process_wall_seconds=prediction['wall_seconds'],whole_nested_process_cpu_seconds=prediction['cpu_seconds'],
               fitting_cap_seconds=g.spec()['predictive']['max_fit_seconds'],fitting_elapsed_below_cap=prediction['wall_seconds']<g.spec()['predictive']['max_fit_seconds'],
-              computational_guard_limitation='This run checks absolute deadline between work units; legacy generation/final refits not preempted; independent3600s fit cap was not programmatically checked in original run. Actual measured elapsed checked post-run.',
+              computational_guard_limitation='Original model loop checks absolute deadline between work units; independent external live-process watchdog installed during this run for3600s cap. Actual elapsed/normal pre-cap exit verified. Original loop does not preempt individual model calls.',
               geometry_matches=sum(r['geometry_matched'] for r in maps),strict_serializer_parity_matches=len(valid),
               complete_total_cost_equality='NOT_CERTIFIED; measured overheads reported, no scalar-count/runtime equality claim',
               downloads_bytes=0,gpu_training_runs=0,new_MD_runs=0)

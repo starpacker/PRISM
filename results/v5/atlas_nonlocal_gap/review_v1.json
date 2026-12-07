@@ -1,0 +1,40 @@
+{
+  "schema": "prism-goal4.1-R2-independent-review-v1",
+  "review_scope": "Read-only fresh-context scientific/code review of spec, native cohort, nested predictive implementation, final OOF predictions, summary/decision and accounting",
+  "reviewer": "Independent internal reviewer",
+  "scientific_verification": {
+    "gap_mean": 0.023672455324935643,
+    "low": -0.0274150508277278,
+    "high": 0.0872048461760052,
+    "clusters": 92,
+    "decision": "NO_DEMONSTRATED_INFORMATION_GAP"
+  },
+  "findings": [
+    {
+      "issue": "Mapping serializer parity fails two of six matches",
+      "resolution": "Preserved all6 descriptive results, strict region subset4, no rematching/refitting"
+    },
+    {
+      "issue": "Separate3600s guard missing in original model loop",
+      "resolution": "Original1080.546s run verified below cap, external live-process watchdog normal exit; internal boundary/replay guard added including final write boundary; no preemption claim"
+    },
+    {
+      "issue": "Minimal leaves do not measure actual all-atom loader costs",
+      "resolution": "Shared native extraction/cache and full static/mapping/feature overhead separately billed"
+    },
+    {
+      "issue": "Initial timing populations differed",
+      "resolution": "Additional identical77-prefix all-arm benchmark; no equal-compute claim"
+    },
+    {
+      "issue": "Missing predictions inferred from nonempty archive",
+      "resolution": "Explicit expected identity/PMF audit added; current full and matched zero missing"
+    },
+    {
+      "issue": "Renew expired administrative timestamps for replay",
+      "resolution": "Documented fresh output environment and renewed administrative clocks with unchanged numerical protocol"
+    }
+  ],
+  "conclusion": "No critical leakage or likelihood bug found; final gap independently recomputed; frozen small matched coverage blocks positive region claim; no auxiliary development/replication after failed gap.",
+  "changes_after_review": "Runtime/write-boundary guard, cost/audit/report bookkeeping only; no new scientific model fitting, feature/cohort choice or threshold change."
+}

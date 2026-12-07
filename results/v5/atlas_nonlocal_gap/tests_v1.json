@@ -1,0 +1,19 @@
+{
+  "command": "python -m pytest -q",
+  "exit_code": 0,
+  "passed": 678,
+  "wall_seconds": 14.69,
+  "recorded_at_utc": "2026-12-07T18:32:01.788837+00:00",
+  "log_sha256": "36308c07dfef44cf6dff3822133259cbbf187f780931637df011e05e7de73487",
+  "source_sha256": {
+    "scripts/v5_atlas_nonlocal_gap.py": "8ea9e0d0843ccd20ac8c121d0a82c2d0cfa5d402a2f0e412d5749990eb307e12",
+    "scripts/v5_atlas_nonlocal_gap_audit.py": "d23e61e0f87860e1d0d46d4bf53e1fce070cff0feb312cd9b06eaf4d69675d20",
+    "scripts/v5_atlas_nonlocal_gap_cost.py": "f0e5880a08a12e6b7511598a938ce1dd0533df3ad3c092609ab340d02c642390",
+    "scripts/v5_atlas_nonlocal_gap_evaluate.py": "9851212edbcb55252fb9dc0be7e502d1abf6daf4a01559e35d0176cfa78181ee",
+    "scripts/v5_atlas_nonlocal_gap_figures.py": "de601233e71526756ffcb3a908cb002fd230dbfdfd3f04583bc9730b252c6dee",
+    "scripts/v5_atlas_nonlocal_gap_models.py": "666dd2611faa4a779120d72e97a551f3fcfd5f3009752c2642c7b5d9bcbab80d",
+    "scripts/v5_atlas_nonlocal_gap_report.py": "5f14cee59da9bef1e52fa5a0a9dd68460e55d9b1f66b6cb535bfd23e47f0df71",
+    "tests/test_v5_atlas_nonlocal_gap.py": "7d0871914be3fac8b523989061a13f9cb8593ca3146a0c66fc642d6dedcb2e2b"
+  },
+  "scientific_note": "Includes ordinary synthetic implementation tests; no new auxiliary research fitting or development replication after frozen experiment."
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "reviewed_at": "2026-12-07T18:31:45.799737+00:00",
+  "figures": [
+    "paired_effects_v1",
+    "risk_state_budget_v1"
+  ],
+  "inspection": "Both complete rendered figures and all panels inspected. All measured cluster points retained, correct signs/units/margins, CIs and effective cluster counts visible. Equal-byte A/C/D plotted at identical336-byte positions; no invented curve or data points.",
+  "automatic": {
+    "panel_alignment": "PASS for three comparable panels; single-panel exempt",
+    "pdf_minimum_font_pt": 7,
+    "collision_failures": 0,
+    "collision_warnings": 0,
+    "source_preflight": "20pass,1warn,0fail"
+  },
+  "reviewed_warning": "No TIFF submission raster: intentional editable PDF/SVG quantitative report figures plus600dpi PNG preview; not a final journal submission package."
+}

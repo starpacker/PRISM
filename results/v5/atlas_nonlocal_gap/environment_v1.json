@@ -1,0 +1,47 @@
+{
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:09:02) [GCC 11.2.0]",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "cpu_model": "Intel(R) Xeon(R) Platinum 8458P",
+  "available_logical_cpus": 176,
+  "per_predictive_process_thread_limit": 2,
+  "versions": {
+    "numpy": "2.3.3",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1",
+    "mdtraj": "1.11.2",
+    "matplotlib": "3.10.8",
+    "joblib": "1.6.0"
+  },
+  "BLAS_inventory": [
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 176,
+      "prefix": "libgomp",
+      "filepath": "/opt/conda/lib/python3.13/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 64,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/conda/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-8fb3d286.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 64,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/conda/lib/python3.13/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "environment_policy": "No proxy environment changes; no new dependencies installed; no downloads or online logging enabled",
+  "timing_note": "Prefix projection benchmarks ran concurrently with the two-thread fit on the same host; single-pass elapsed measurements are descriptive hardware-specific costs, not performance/equal-compute certification."
+}

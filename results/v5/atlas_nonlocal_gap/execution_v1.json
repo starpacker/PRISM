@@ -22,5 +22,19 @@
       "scientific_protocol_changed": false
     }
   ],
-  "warnings": "sklearn StandardScaler weighted near-constant-column variance rounding raised sqrt RuntimeWarnings; final scaler and prediction finiteness must be checked explicitly."
+  "warnings": "sklearn StandardScaler weighted near-constant-column variance rounding raised sqrt RuntimeWarnings; final scaler and prediction finiteness must be checked explicitly.",
+  "registration_lineage": [
+    {
+      "commit": "68f84783566574b390403b5093453fc86fbd60ae",
+      "scope": "initial numerical protocol before trajectory/event reads"
+    },
+    {
+      "commit": "5c3515439c8a4ec2d1f8301f3a7fd91996344553",
+      "scope": "correct actual registration timestamp; clarify unbiased hazard row weighting and separate full/matched fitting populations; all before extraction/fit; static metadata hash lineage preserved"
+    },
+    {
+      "commit": "e6d122fb5538e7addff28b552f0f88ff52d85561",
+      "scope": "native training features/cohort and exact fitting source before predictive run"
+    }
+  ]
 }

@@ -1,0 +1,539 @@
+{
+  "schema": "prism-atlas-nonlocal-gap-summary-v1",
+  "spec_sha256": "a20cab276c65d3c9ac4d3bdbe8ea03f036c66d743e204c7f6f09baf01188cef0",
+  "prediction_sha256": "a585c2a886b940f4bb65dc4fa9f902a75b2ea66cf5a9a66a2e5ef2d203679dc9",
+  "cohort": {
+    "initial": {
+      "full": {
+        "windows": 474,
+        "clusters": 24,
+        "positives": 148,
+        "event_clusters": 20
+      },
+      "matched": {
+        "windows": 40,
+        "clusters": 3,
+        "positives": 11,
+        "event_clusters": 3
+      }
+    },
+    "full": {
+      "windows": 1772,
+      "clusters": 92,
+      "positives": 481,
+      "event_clusters": 74
+    },
+    "matched": {
+      "windows": 77,
+      "clusters": 6,
+      "positives": 25,
+      "event_clusters": 6
+    },
+    "strict_cost_region": {
+      "windows": 51,
+      "clusters": 4,
+      "positives": 13,
+      "event_clusters": 4
+    },
+    "all_registered_origins": 3360,
+    "exclusions": {
+      "ELIGIBLE_UNMATCHED": 1695,
+      "NO_STATIC_CANDIDATE": 1454,
+      "INELIGIBLE_ORIGIN": 134,
+      "ELIGIBLE_MATCHED": 77
+    },
+    "source_clusters": 120
+  },
+  "full_arm_risks": {
+    "A": {
+      "nll": {
+        "mean": 1.6864925480435544,
+        "low": 1.441027293620891,
+        "high": 1.9448455020485818,
+        "clusters": 92
+      },
+      "brier": {
+        "mean": 0.13077779381443974,
+        "low": 0.11152153225406394,
+        "high": 0.15052970616609546,
+        "clusters": 92
+      },
+      "dynamic_state_bytes": 336,
+      "feature_vector_bytes": 464
+    },
+    "E": {
+      "nll": {
+        "mean": 1.6628200927186185,
+        "low": 1.4310430334906794,
+        "high": 1.893951671016547,
+        "clusters": 92
+      },
+      "brier": {
+        "mean": 0.13088728117655474,
+        "low": 0.11230862281556837,
+        "high": 0.14958503581119875,
+        "clusters": 92
+      },
+      "dynamic_state_bytes": 1344,
+      "feature_vector_bytes": 1680
+    }
+  },
+  "matched_five_arm_risks": {
+    "A": {
+      "nll": {
+        "mean": 8.217815014014937,
+        "low": 1.9465935402920442,
+        "high": 16.985675240832244,
+        "clusters": 6
+      },
+      "brier": {
+        "mean": 0.3069928951297432,
+        "low": 0.11382948946098762,
+        "high": 0.5569774780690703,
+        "clusters": 6
+      },
+      "dynamic_state_bytes": 336,
+      "feature_vector_bytes": 464
+    },
+    "B": {
+      "nll": {
+        "mean": 4.2988781593356515,
+        "low": 1.7925168125705282,
+        "high": 7.414421204734196,
+        "clusters": 6
+      },
+      "brier": {
+        "mean": 0.2722654742890684,
+        "low": 0.1030956957747607,
+        "high": 0.4879650479854978,
+        "clusters": 6
+      },
+      "dynamic_state_bytes": 224,
+      "feature_vector_bytes": 464
+    },
+    "C": {
+      "nll": {
+        "mean": 2.7349756234310334,
+        "low": 1.5969494878274257,
+        "high": 3.913284686215229,
+        "clusters": 6
+      },
+      "brier": {
+        "mean": 0.18998350102585845,
+        "low": 0.10375527663711796,
+        "high": 0.2800725771949211,
+        "clusters": 6
+      },
+      "dynamic_state_bytes": 336,
+      "feature_vector_bytes": 464
+    },
+    "D": {
+      "nll": {
+        "mean": 2.6128657126877446,
+        "low": 1.6860286906347124,
+        "high": 3.521533479343719,
+        "clusters": 6
+      },
+      "brier": {
+        "mean": 0.17660776358943528,
+        "low": 0.13114160328267196,
+        "high": 0.22876523101734533,
+        "clusters": 6
+      },
+      "dynamic_state_bytes": 336,
+      "feature_vector_bytes": 464
+    },
+    "E": {
+      "nll": {
+        "mean": 3.0083996492659733,
+        "low": 1.4597407704902443,
+        "high": 4.872824658495053,
+        "clusters": 6
+      },
+      "brier": {
+        "mean": 0.18344554671517685,
+        "low": 0.10357894954280807,
+        "high": 0.26681094654860177,
+        "clusters": 6
+      },
+      "dynamic_state_bytes": 1344,
+      "feature_vector_bytes": 1680
+    }
+  },
+  "effects": {
+    "full_gap": {
+      "status": "MEASURED",
+      "metric": "nll",
+      "contrast": "A-E",
+      "mean": 0.023672455324935643,
+      "low": -0.02741505082772779,
+      "high": 0.0872048461760052,
+      "margin": 0.02,
+      "coverage": {
+        "windows": 1772,
+        "clusters": 92,
+        "positives": 481,
+        "event_clusters": 74
+      },
+      "coverage_passed": true,
+      "numerical_lcb_clears_margin": false,
+      "passed": false,
+      "cluster_values": {
+        "ATLAS:1a62_A": 0.08052996602009822,
+        "ATLAS:1b2s_E": -0.061345742856382564,
+        "ATLAS:1bxy_A": 0.08913001654439205,
+        "ATLAS:1by2_A": -0.13112152885888168,
+        "ATLAS:1ctf_A": -0.05157395629740431,
+        "ATLAS:1doi_A": -0.14836796623307025,
+        "ATLAS:1dtd_B": -0.010521763334167173,
+        "ATLAS:1f3u_G": -0.13273007341799065,
+        "ATLAS:1fk5_A": -0.17892956773481444,
+        "ATLAS:1g2r_A": 0.3700824014979935,
+        "ATLAS:1g6g_A": 0.03236926076444798,
+        "ATLAS:1i4m_A": -0.09135060119228419,
+        "ATLAS:1ijt_A": -0.12828336317263292,
+        "ATLAS:1j2l_A": 0.011531863110008197,
+        "ATLAS:1jif_A": 0.058811052677900495,
+        "ATLAS:1kpt_A": -0.06404049145544526,
+        "ATLAS:1m8s_A": -0.052187703134888894,
+        "ATLAS:1m9z_A": -0.8090818323717324,
+        "ATLAS:1mk0_A": -0.11963310787979185,
+        "ATLAS:1ok0_A": -0.09429420883693565,
+        "ATLAS:1pcf_C": 0.45787614238736163,
+        "ATLAS:1qau_A": -0.0073397480614588355,
+        "ATLAS:1tov_A": -0.08406005337999145,
+        "ATLAS:1u07_A": 0.05128195888202837,
+        "ATLAS:1upt_D": -0.008252367118649169,
+        "ATLAS:1utg_A": 0.044845278534209276,
+        "ATLAS:1vbw_A": 0.046912026486298324,
+        "ATLAS:1vr8_A": 0.14173046943938192,
+        "ATLAS:1wq8_A": -0.3254433165805407,
+        "ATLAS:1wqj_B": -0.07669342414047883,
+        "ATLAS:1y0n_A": -0.11150739493963184,
+        "ATLAS:1z21_A": -0.08426467652343679,
+        "ATLAS:1z7k_B": 0.011526850886219738,
+        "ATLAS:2cwy_A": -0.06045194166678406,
+        "ATLAS:2d28_C": 0.052828049298494974,
+        "ATLAS:2e6x_A": 0.12987045986502882,
+        "ATLAS:2ftx_A": -0.07069196559990669,
+        "ATLAS:2fyg_A": 0.07660974201385148,
+        "ATLAS:2i5u_A": 0.2776250666819409,
+        "ATLAS:2i9x_A": -0.17501772056507867,
+        "ATLAS:2lis_A": 0.02424228256694262,
+        "ATLAS:2oy9_B": -0.0221131932415394,
+        "ATLAS:2qhq_B": 0.023898999758387936,
+        "ATLAS:2qsk_A": -0.012645797768221731,
+        "ATLAS:2qwo_B": -0.04121612409519876,
+        "ATLAS:2xdg_A": -0.09597153605184919,
+        "ATLAS:2xeu_A": -0.08316936122569674,
+        "ATLAS:2y7b_A": -0.08281680581194006,
+        "ATLAS:2zfz_D": -0.045200495393560504,
+        "ATLAS:3a7l_A": -0.22063630359236322,
+        "ATLAS:3agn_A": 0.11639718105625597,
+        "ATLAS:3b4q_B": -0.013553861259797196,
+        "ATLAS:3bqp_B": -0.023907782061543204,
+        "ATLAS:3c0f_B": 0.155530627272813,
+        "ATLAS:3fn2_B": -0.1229393814779924,
+        "ATLAS:3fpn_A": -0.029857636325622796,
+        "ATLAS:3ga3_A": 0.02401806926393029,
+        "ATLAS:3hgl_A": 0.005695800955762276,
+        "ATLAS:3hms_A": -0.04987303385766585,
+        "ATLAS:3ino_A": -0.020098937619791105,
+        "ATLAS:3ipf_A": -0.07756323700129077,
+        "ATLAS:3l9a_X": -0.04184533752198265,
+        "ATLAS:3o0g_D": 0.1265716220599147,
+        "ATLAS:3po8_A": 0.0330798488115382,
+        "ATLAS:3tbn_A": -0.010609918665342185,
+        "ATLAS:3ueb_E": 1.2734790390019899,
+        "ATLAS:3wx4_A": -0.07321488353526366,
+        "ATLAS:3zfn_A": 0.13229740760215936,
+        "ATLAS:3zrg_B": 0.0335677186258177,
+        "ATLAS:3zzo_A": 0.0030121433169277875,
+        "ATLAS:4ebg_A": -0.06351947762891182,
+        "ATLAS:4ftf_A": 0.541596101191184,
+        "ATLAS:4gn0_A": 0.059715309832061546,
+        "ATLAS:4jmu_A": 0.026834911900027625,
+        "ATLAS:4jo7_A": -0.06726497683810848,
+        "ATLAS:4ksn_C": -0.10298244002629986,
+        "ATLAS:4myy_A": -0.07030599825050018,
+        "ATLAS:4rr9_A": 0.016449461464267612,
+        "ATLAS:4u5h_G": 0.023877067534219296,
+        "ATLAS:4wrp_A": -0.07744917094752615,
+        "ATLAS:4xqm_A": -0.007482188233178281,
+        "ATLAS:5b1n_A": 0.03379809613483557,
+        "ATLAS:5b5i_B": -0.008253746398482543,
+        "ATLAS:5btz_A": -0.023903654313561458,
+        "ATLAS:5cyz_C": -0.06471413171810927,
+        "ATLAS:5dje_B": -0.008134134982835871,
+        "ATLAS:5v0m_A": 0.36033153223783376,
+        "ATLAS:6cka_B": -0.002654743809123581,
+        "ATLAS:6fub_B": 1.8489419508020029,
+        "ATLAS:6l4p_B": -0.13677974770315696,
+        "ATLAS:6o2v_A": 0.14954933517012267,
+        "ATLAS:7bwf_B": 0.009283330954263647
+      },
+      "uncertainty": "paired equal-cluster percentile95% interval,2000 bootstrap resamples; descriptive when floors fail"
+    },
+    "matched_gap": {
+      "status": "MEASURED",
+      "metric": "nll",
+      "contrast": "A-E",
+      "mean": 5.209415364748964,
+      "low": -0.7049246005539079,
+      "high": 14.206087634693896,
+      "margin": 0.02,
+      "coverage": {
+        "windows": 77,
+        "clusters": 6,
+        "positives": 25,
+        "event_clusters": 6
+      },
+      "coverage_passed": false,
+      "numerical_lcb_clears_margin": false,
+      "passed": false,
+      "cluster_values": {
+        "ATLAS:1ctf_A": 0.26029140449677507,
+        "ATLAS:1f3u_G": -0.7460880133503777,
+        "ATLAS:1fk5_A": 26.548011768908395,
+        "ATLAS:1tov_A": -1.4293957382966045,
+        "ATLAS:3fpn_A": -0.46099376140333775,
+        "ATLAS:7bwf_B": 7.084666528138935
+      },
+      "uncertainty": "paired equal-cluster percentile95% interval,2000 bootstrap resamples; descriptive when floors fail"
+    },
+    "gain": {
+      "status": "MEASURED",
+      "metric": "brier",
+      "contrast": "A-C",
+      "mean": 0.11700939410388482,
+      "low": -0.00037199997173655133,
+      "high": 0.32128440190913937,
+      "margin": 0.01,
+      "coverage": {
+        "windows": 77,
+        "clusters": 6,
+        "positives": 25,
+        "event_clusters": 6
+      },
+      "coverage_passed": false,
+      "numerical_lcb_clears_margin": false,
+      "passed": false,
+      "cluster_values": {
+        "ATLAS:1ctf_A": 0.0037935482931818706,
+        "ATLAS:1f3u_G": -0.024661935087044447,
+        "ATLAS:1fk5_A": 0.6166033074130294,
+        "ATLAS:1tov_A": 0.051279212151396386,
+        "ATLAS:3fpn_A": 0.009905703486383572,
+        "ATLAS:7bwf_B": 0.045136528366362116
+      },
+      "uncertainty": "paired equal-cluster percentile95% interval,2000 bootstrap resamples; descriptive when floors fail"
+    },
+    "region_geometry_only": {
+      "status": "MEASURED",
+      "metric": "brier",
+      "contrast": "D-C",
+      "mean": -0.013375737436423195,
+      "low": -0.06262317779985112,
+      "high": 0.03309269232727647,
+      "margin": 0.01,
+      "coverage": {
+        "windows": 77,
+        "clusters": 6,
+        "positives": 25,
+        "event_clusters": 6
+      },
+      "coverage_passed": false,
+      "numerical_lcb_clears_margin": false,
+      "passed": false,
+      "cluster_values": {
+        "ATLAS:1ctf_A": 0.058400083022651046,
+        "ATLAS:1f3u_G": 0.02234714993520912,
+        "ATLAS:1fk5_A": -0.09741771459990031,
+        "ATLAS:1tov_A": -0.007369137267045646,
+        "ATLAS:3fpn_A": 0.04172601942428143,
+        "ATLAS:7bwf_B": -0.09794082513373481
+      },
+      "uncertainty": "paired equal-cluster percentile95% interval,2000 bootstrap resamples; descriptive when floors fail"
+    },
+    "region": {
+      "status": "MEASURED",
+      "metric": "brier",
+      "contrast": "D-C",
+      "mean": -0.0011651873550033685,
+      "low": -0.06263178109385487,
+      "high": 0.05006305122346624,
+      "margin": 0.01,
+      "coverage": {
+        "windows": 51,
+        "clusters": 4,
+        "positives": 13,
+        "event_clusters": 4
+      },
+      "coverage_passed": false,
+      "numerical_lcb_clears_margin": false,
+      "passed": false,
+      "cluster_values": {
+        "ATLAS:1ctf_A": 0.058400083022651046,
+        "ATLAS:1fk5_A": -0.09741771459990031,
+        "ATLAS:1tov_A": -0.007369137267045646,
+        "ATLAS:3fpn_A": 0.04172601942428143
+      },
+      "uncertainty": "paired equal-cluster percentile95% interval,2000 bootstrap resamples; descriptive when floors fail"
+    },
+    "memory_loss": {
+      "status": "MEASURED",
+      "metric": "brier",
+      "contrast": "B-A",
+      "mean": -0.03472742084067487,
+      "low": -0.07111499503346264,
+      "high": -0.004373736566746234,
+      "margin": null,
+      "coverage": {
+        "windows": 77,
+        "clusters": 6,
+        "positives": 25,
+        "event_clusters": 6
+      },
+      "coverage_passed": false,
+      "numerical_lcb_clears_margin": false,
+      "passed": false,
+      "cluster_values": {
+        "ATLAS:1ctf_A": 0.015095528290056935,
+        "ATLAS:1f3u_G": -0.0013718987112625834,
+        "ATLAS:1fk5_A": -0.1180859560934919,
+        "ATLAS:1tov_A": -0.05031251997128561,
+        "ATLAS:3fpn_A": -0.03539251158052716,
+        "ATLAS:7bwf_B": -0.018297166977538946
+      },
+      "uncertainty": "paired equal-cluster percentile95% interval,2000 bootstrap resamples; descriptive when floors fail"
+    },
+    "auxiliary_compensation": {
+      "status": "MEASURED",
+      "metric": "brier",
+      "contrast": "B-C",
+      "mean": 0.08228197326320992,
+      "low": -0.012630375986688461,
+      "high": 0.2513072331718244,
+      "margin": null,
+      "coverage": {
+        "windows": 77,
+        "clusters": 6,
+        "positives": 25,
+        "event_clusters": 6
+      },
+      "coverage_passed": false,
+      "numerical_lcb_clears_margin": false,
+      "passed": false,
+      "cluster_values": {
+        "ATLAS:1ctf_A": 0.018889076583238806,
+        "ATLAS:1f3u_G": -0.02603383379830703,
+        "ATLAS:1fk5_A": 0.49851735131953756,
+        "ATLAS:1tov_A": 0.0009666921801107771,
+        "ATLAS:3fpn_A": -0.025486808094143592,
+        "ATLAS:7bwf_B": 0.026839361388823146
+      },
+      "uncertainty": "paired equal-cluster percentile95% interval,2000 bootstrap resamples; descriptive when floors fail"
+    },
+    "gain_strict_cost_subset": {
+      "status": "MEASURED",
+      "metric": "brier",
+      "contrast": "A-C",
+      "mean": 0.1703954428359978,
+      "low": 0.006849625889782725,
+      "high": 0.46492890643136797,
+      "margin": 0.01,
+      "coverage": {
+        "windows": 51,
+        "clusters": 4,
+        "positives": 13,
+        "event_clusters": 4
+      },
+      "coverage_passed": false,
+      "numerical_lcb_clears_margin": false,
+      "passed": false,
+      "cluster_values": {
+        "ATLAS:1ctf_A": 0.0037935482931818706,
+        "ATLAS:1fk5_A": 0.6166033074130294,
+        "ATLAS:1tov_A": 0.051279212151396386,
+        "ATLAS:3fpn_A": 0.009905703486383572
+      },
+      "uncertainty": "paired equal-cluster percentile95% interval,2000 bootstrap resamples; descriptive when floors fail"
+    }
+  },
+  "selected_models": {
+    "full": {
+      "A": {
+        "hgb_leaves7": 2,
+        "logistic_C0.1": 3
+      },
+      "E": {
+        "hgb_leaves7": 4,
+        "logistic_C0.1": 1
+      }
+    },
+    "matched": {
+      "A": {
+        "logistic_C0.1": 4,
+        "var21": 1
+      },
+      "B": {
+        "logistic_C0.1": 5
+      },
+      "C": {
+        "hgb_leaves15": 2,
+        "logistic_C0.1": 3
+      },
+      "D": {
+        "hgb_leaves15": 1,
+        "logistic_C0.1": 4
+      },
+      "E": {
+        "hgb_leaves7": 1,
+        "logistic_C0.1": 4
+      }
+    }
+  },
+  "missing_predictions": {
+    "full": 0,
+    "matched": 0
+  },
+  "prediction_completeness_audit": {
+    "full": {
+      "expected_origins": 1772,
+      "present_origins": 1772,
+      "missing_origins": 0,
+      "unexpected_origins": 0,
+      "invalid_predictions": 0,
+      "missing_identities": [],
+      "unexpected_identities": [],
+      "invalid": [],
+      "complete": true
+    },
+    "matched": {
+      "expected_origins": 77,
+      "present_origins": 77,
+      "missing_origins": 0,
+      "unexpected_origins": 0,
+      "invalid_predictions": 0,
+      "missing_identities": [],
+      "unexpected_identities": [],
+      "invalid": [],
+      "complete": true
+    }
+  },
+  "matching": {
+    "total_static_sites": 240,
+    "candidate_sites": 132,
+    "geometry_valid_sites": 6,
+    "strict_mapping_parity_sites": 4,
+    "random_valid_sites": 0,
+    "comparison_policy": "All6 geometry-matched sites retained in descriptive five-arm results; exact-serializer failures excluded from formal region comparison only; no refitting/region rematching after outcomes"
+  },
+  "bootstrap_note": "No bootstrap refitting: uncertainty of paired OOF cluster losses conditional on frozen procedure; no independent mother-source count asserted",
+  "source_and_replica_scope": "ATLAS native R1 only, one registered source per sequence cluster; not independent-replica replication",
+  "replication": {
+    "status": "NOT_RUN",
+    "reason": "Training continuation gates fail; prior development cohorts remain development, sealed confirmation never accessed"
+  },
+  "summary_wall_seconds": 0.7325360421091318
+}

@@ -12,6 +12,7 @@ from datetime import datetime, timezone
 from hashlib import sha256
 import gzip
 import json
+import os
 from pathlib import Path
 import subprocess
 import time
@@ -27,7 +28,7 @@ from scripts import v2_benchmark_atlas_shared_kernel as kernel
 from scripts import v2_benchmark_task_coverage as coverage
 from scripts.v5_multisource_opportunity_screen import sealed_sources
 
-BASE=Path('results/v5/atlas_nonlocal_gap')
+BASE=Path(os.environ.get('PRISM_ATLAS_GAP_OUTPUT','results/v5/atlas_nonlocal_gap'))
 SPEC=BASE/'spec_v1.json'
 ARMS=('A','B','C','D','E')
 
