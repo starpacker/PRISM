@@ -166,6 +166,7 @@ def fit(arms):
     if arms not in (['A','E'],['B','C']):raise ValueError('Only frozen arm stages allowed')
     fitting_budget(start=True);start=time.perf_counter();cpu=time.process_time()
     with gzip.open(g.BASE/'features_v1.json.gz','rt') as inp:data=json.load(inp)
+    if data['spec_sha256']!=g.digest(g.SPEC):raise ValueError('Frozen specification changed after feature extraction')
     if data['coverage_sha256']!=g.digest(g.BASE/'coverage_v1.json'):raise ValueError('Coverage changed after feature freeze')
     rows=data['rows'];clusters=np.array([r['cluster'] for r in rows]);target=np.array([r['outcome_bin'] for r in rows]);seed=g.spec()['seed'];outer=group_folds(clusters,5,seed)
     X={a:np.array([r['features'][a] for r in rows]) for a in arms};cfgs=g.spec()['predictive']['learners'];pred={a:np.full((len(rows),43),np.nan) for a in arms};logs=[];costs=[]
