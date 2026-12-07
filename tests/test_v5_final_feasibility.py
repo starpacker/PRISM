@@ -52,3 +52,28 @@ def test_competing_hazards_form_a_proper43_bin_distribution():
 
 def test_mandatory_gate_stops_even_if_other_gates_not_run():
     assert not f.coverage_gate(dict(clusters=100,eligible_origins=1000,A_events=49,B_events=100,A_clusters=20,B_clusters=20,censoring_rate=.5))['passed']
+
+
+def test_dssp_hash_is_content_stable_across_object_and_fixed_strings():
+    a=np.array([[b'H',b'E'],[b'C',b' ']],dtype=object)
+    assert f.dssp_digest(a)==f.dssp_digest(a.astype('S1'))
+
+
+def test_prefix_features_are_nested_and_reject_future_frames():
+    from scripts.v5_final_feasibility_models import prefix_features
+    static=dict(reference_ca=np.array([[i*.1,0,0] for i in range(15)]),A=list(range(6)),B=list(range(9,15)),codes=np.array(['H']*6+['C']*3+['E']*6),typeA='H',typeB='E')
+    coords=np.stack([static['reference_ca']]*3);dssp=np.array([[b'H']*6+[b'C']*3+[b'E']*6]*3)
+    features=prefix_features(coords,dssp,static)
+    assert [len(features[a]) for a in ('A','B','C','E')]==[28,46,82,130]
+    assert np.array_equal(features['A'],features['B'][:28])
+    assert np.array_equal(features['B'],features['C'][:46])
+    assert np.array_equal(features['C'],features['E'][:82])
+    with pytest.raises(ValueError):prefix_features(np.r_[coords,coords[:1]],np.r_[dssp,dssp[:1]],static)
+
+
+def test_joint_hazard_training_rows_stop_at_first_cause():
+    from scripts.v5_final_feasibility_models import risk_rows
+    x=np.zeros((2,3));design,y,weights,owner=risk_rows(x,np.array([28,42]),np.array(['a','b']))
+    assert len(y)==15 and y[0]==3 and not y[1:].any()
+    assert (owner==0).sum()==1 and (owner==1).sum()==14
+    assert weights[0]==pytest.approx(weights[-1])

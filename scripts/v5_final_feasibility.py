@@ -52,6 +52,10 @@ def allowed_components(rows,sealed,accessions):
     return [find('c:'+r['cluster']) not in blocked for r in rows]
 
 
+def dssp_digest(codes):
+    return sha256(np.asarray(codes,dtype='S1').tobytes()).hexdigest()
+
+
 def select_pair(queries):
     candidates=sorted((q for q in queries if not q['heldout_query'] and len(q['residues'])>=6),key=lambda q:q['residues'][0])
     if len(candidates)<2 or candidates[-1]['residues'][0]-candidates[0]['residues'][-1]<10:return None
@@ -104,6 +108,7 @@ def freeze_static():
     for p,h in s['source_sha256'].items():
         if digest(p)!=h:raise ValueError(f'Preregistered source changed:{p}')
     canonical=read('data/splits/global_canonical.json')['systems'];sealed,accessions,hashes=sealed_sources()
+    if hashes!=s['cohort']['sealed_roster_hashes']:raise ValueError('Sealed rosters changed after preregistration')
     allowed=allowed_components(canonical,sealed,accessions)
     permitted={r['system']:r for r,a in zip(canonical,allowed,strict=True) if a and r['dataset']=='mdCATH' and r['split']=='train'}
     cases=[]
@@ -156,7 +161,7 @@ def coverage():
                         result={k:v for k,v in result.items() if k not in ('recovery','recovery_onset')}
                         outcomes.append(dict(**meta,origin=origin,region_ids=[q['query'] for q in case['selected_pair']],**result))
                     series.append(dict(**meta,region_loss=[[float(x) if np.isfinite(x) else None for x in v] for v in vals]))
-                    sources.append(dict(**meta,status='MEASURED',native_frames=nframes,frames_read=len(codes),native_dssp_sha256=sha256(codes.tobytes()).hexdigest(),
+                    sources.append(dict(**meta,status='MEASURED',native_frames=nframes,frames_read=len(codes),native_dssp_sha256=dssp_digest(codes),
                          sampling_ns=1,clock_support='Inherited mdCATH/T07 documented1ns sampling; local HDF5 lacks per-frame timestamps',wall_seconds=time.perf_counter()-t0,cpu_seconds=time.process_time()-c0))
                 except (ValueError,KeyError,OSError,IndexError) as exc:
                     sources.append(dict(**meta,status='SOURCE_FAILURE',reason=str(exc),wall_seconds=time.perf_counter()-t0,cpu_seconds=time.process_time()-c0))

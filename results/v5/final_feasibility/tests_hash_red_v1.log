@@ -1,0 +1,14 @@
+.......F                                                                 [100%]
+=================================== FAILURES ===================================
+_______ test_dssp_hash_is_content_stable_across_object_and_fixed_strings _______
+
+    def test_dssp_hash_is_content_stable_across_object_and_fixed_strings():
+        a=np.array([[b'H',b'E'],[b'C',b' ']],dtype=object)
+>       assert f.dssp_digest(a)==f.dssp_digest(a.astype('S1'))
+               ^^^^^^^^^^^^^
+E       AttributeError: module 'scripts.v5_final_feasibility' has no attribute 'dssp_digest'
+
+tests/test_v5_final_feasibility.py:59: AttributeError
+=========================== short test summary info ============================
+FAILED tests/test_v5_final_feasibility.py::test_dssp_hash_is_content_stable_across_object_and_fixed_strings
+1 failed, 7 passed in 0.38s

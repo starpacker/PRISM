@@ -1,0 +1,20 @@
+........FF                                                               [100%]
+=================================== FAILURES ===================================
+___________ test_prefix_features_are_nested_and_reject_future_frames ___________
+
+    def test_prefix_features_are_nested_and_reject_future_frames():
+>       from scripts.v5_final_feasibility_models import prefix_features
+E       ModuleNotFoundError: No module named 'scripts.v5_final_feasibility_models'
+
+tests/test_v5_final_feasibility.py:63: ModuleNotFoundError
+_____________ test_joint_hazard_training_rows_stop_at_first_cause ______________
+
+    def test_joint_hazard_training_rows_stop_at_first_cause():
+>       from scripts.v5_final_feasibility_models import risk_rows
+E       ModuleNotFoundError: No module named 'scripts.v5_final_feasibility_models'
+
+tests/test_v5_final_feasibility.py:75: ModuleNotFoundError
+=========================== short test summary info ============================
+FAILED tests/test_v5_final_feasibility.py::test_prefix_features_are_nested_and_reject_future_frames
+FAILED tests/test_v5_final_feasibility.py::test_joint_hazard_training_rows_stop_at_first_cause
+2 failed, 8 passed in 0.38s
