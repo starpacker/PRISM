@@ -65,3 +65,49 @@ def extract_episodes(labels, dwell_frames):
         right = dict(source=origin, departure=len(x) if departure is None else departure, end=len(x))
     return dict(episodes=episodes, right_censored=right, gap_censored=gaps,
                 left_unresolved_frames=unresolved)
+
+
+def geometry_observables(xyz_nm, reference_nm):
+    """C-alpha geometry for a bounded chunk; inputs and outputs use nm.
+
+    Native contacts: |i-j| >= 4 and reference distance < 0.8 nm;
+    formation: distance <= 1.2 times its native distance. Regions are
+    contiguous sequence thirds, with no secondary-structure interpretation.
+    Empty contact sets yield NaN, never a zero-contact basin label.
+    Reference must be a separately registered static native structure.
+    This function neither selects nor validates a native reference.
+    """
+    x, ref = np.asarray(xyz_nm, dtype=float), np.asarray(reference_nm, dtype=float)
+    if (x.ndim != 3 or x.shape[2] != 3 or ref.shape != x.shape[1:]
+            or len(ref) < 4 or not np.isfinite(x).all() or not np.isfinite(ref).all()):
+        raise ValueError('Require finite (frames,residues,3) and matching reference, >=4 residues')
+    n, t = len(ref), len(x)
+    centered = x - x.mean(axis=1, keepdims=True)
+    target = ref - ref.mean(axis=0)
+    u, _, vh = np.linalg.svd(centered.transpose(0,2,1) @ target)
+    correction = np.broadcast_to(np.eye(3), (t,3,3)).copy()
+    correction[:,2,2] = np.linalg.det(u @ vh)
+    aligned = centered @ (u @ correction @ vh)
+    pairs = np.array([(i,j) for i in range(n) for j in range(i+4,n)], dtype=int).reshape(-1,2)
+    native_dist = np.linalg.norm(ref[pairs[:,0]]-ref[pairs[:,1]], axis=-1)
+    pairs, native_dist = pairs[native_dist < .8], native_dist[native_dist < .8]
+    formed = np.linalg.norm(x[:,pairs[:,0]]-x[:,pairs[:,1]], axis=-1) <= 1.2*native_dist
+    regions = np.array_split(np.arange(n), 3)
+    membership = np.empty(n, dtype=int)
+    for k, indices in enumerate(regions):
+        membership[indices] = k
+    def contact_mean(mask):
+        return formed[:,mask].mean(axis=1) if np.any(mask) else np.full(t,np.nan)
+    regional_q = np.stack([contact_mean((membership[pairs[:,0]] == k) &
+                                        (membership[pairs[:,1]] == k)) for k in range(3)], axis=1)
+    cross_q = np.stack([contact_mean((membership[pairs[:,0]] == a) &
+                                     (membership[pairs[:,1]] == b)) for a,b in ((0,1),(0,2),(1,2))], axis=1)
+    local = []
+    for indices in regions:
+        local.append(np.linalg.norm(x[:,indices[3:]]-x[:,indices[:-3]], axis=-1).mean(axis=1)
+                     if len(indices) > 3 else np.full(t,np.nan))
+    return dict(q=contact_mean(np.ones(len(pairs),dtype=bool)),
+                rg_nm=np.sqrt(np.mean(np.sum(centered**2, axis=-1), axis=1)),
+                rmsd_nm=np.sqrt(np.mean(np.sum((aligned-target)**2,axis=-1),axis=1)),
+                regional_q=regional_q, interregion_q=cross_q,
+                regional_i_i3_distance_nm=np.stack(local,axis=1))

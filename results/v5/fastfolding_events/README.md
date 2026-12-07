@@ -52,3 +52,22 @@ collection before implementation. These checks do not establish real-data
 coverage, statistical independence, physical timing, or leakage prevention.
 The full regression suite remains pending. No trajectory coordinates were
 read at this checkpoint.
+
+## Geometry evaluator checkpoint
+
+`geometry_observables` now computes native-contact Q (reference distance
+<0.8 nm, sequence separation >=4, formation <=1.2 reference distance),
+equal-mass C-alpha Rg, proper-rotation aligned RMSD, sequence-third internal
+Q, the three inter-third Q values, and per-third mean i-to-i+3 C-alpha
+distance. Empty contact sets yield NaN. Sequence thirds are deterministic
+candidate regions, not atomistic secondary-structure assignments. A separately
+registered native reference is required; cache reference naming alone does not
+validate native status. These implementation constants are not yet a frozen
+real-data transition spec. The contact definition is a proposed Goal 4.1
+audit observable, not a change to any previously registered task metric.
+
+New tests check translation/rotation invariance, reflection rejection,
+analytical Rg, contact formation thresholds, regional masks, absent contacts
+and invalid inputs. The two initial new tests failed before implementation;
+the final combined event/audit/clock test invocation passed 22 tests in 0.38 s.
+No physical trajectory observations or coverage results have been computed.

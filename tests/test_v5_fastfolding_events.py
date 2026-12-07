@@ -39,3 +39,59 @@ def test_nonoverlapping_alternating_episodes():
 def test_bad_inputs_rejected(labels, dwell):
     with pytest.raises(ValueError):
         extract_episodes(labels, dwell)
+
+
+def test_observables_rigid_transform_invariance():
+    from prism.v2.fastfolding_events import geometry_observables
+    rng = np.random.default_rng(12)
+    ref = rng.normal(size=(12,3)) * .3
+    rotation = np.array([[0,-1,0],[1,0,0],[0,0,1]])
+    x = np.stack([ref, ref @ rotation + 3])
+    out = geometry_observables(x, ref)
+    np.testing.assert_allclose(out['rmsd_nm'], 0, atol=1e-7)
+    for key, value in out.items():
+        np.testing.assert_allclose(value[0], value[1], atol=1e-7, equal_nan=True)
+    np.testing.assert_allclose(out['q'], 1)
+    assert out['regional_q'].shape == (2,3)
+    assert out['interregion_q'].shape == (2,3)
+    assert out['regional_i_i3_distance_nm'].shape == (2,3)
+
+
+def test_absent_native_contacts_are_unresolved():
+    from prism.v2.fastfolding_events import geometry_observables
+    ref = np.arange(30).reshape(10,3).astype(float)
+    out = geometry_observables(ref[None], ref)
+    assert np.isnan(out['q']).all()
+    assert np.isnan(out['regional_q']).all()
+
+
+def test_rmsd_disallows_reflection_and_matches_rg():
+    from prism.v2.fastfolding_events import geometry_observables
+    ref = np.random.default_rng(21).normal(size=(12,3))
+    mirror = ref * [-1,1,1]
+    out = geometry_observables(mirror[None],ref)
+    assert out['rmsd_nm'][0] > .1
+    assert out['rg_nm'][0] == pytest.approx(np.sqrt(((ref-ref.mean(0))**2).sum(1).mean()))
+
+
+def test_contact_thresholds_and_regional_masks():
+    from prism.v2.fastfolding_events import geometry_observables
+    # Twelve residues with unique, collinear positions; all contacts native.
+    ref = np.zeros((12,3))
+    ref[:,0] = np.arange(12)*.05
+    out = geometry_observables(np.stack([ref,ref*1.3]),ref)
+    np.testing.assert_allclose(out['q'],[1,0])
+    # Each sequence third has only four residues: separation >=4 is absent.
+    assert np.isnan(out['regional_q']).all()
+    np.testing.assert_allclose(out['interregion_q'],[[1,1,1],[0,0,0]])
+
+
+@pytest.mark.parametrize('mode', ['nan','shape','small'])
+def test_invalid_geometry_rejected(mode):
+    from prism.v2.fastfolding_events import geometry_observables
+    ref = np.zeros((12,3))
+    xyz = ref[None].copy()
+    if mode == 'nan': xyz[0,0,0] = np.nan
+    elif mode == 'shape': ref = ref[:-1]
+    else: xyz,ref = xyz[:,:3],ref[:3]
+    with pytest.raises(ValueError): geometry_observables(xyz,ref)
