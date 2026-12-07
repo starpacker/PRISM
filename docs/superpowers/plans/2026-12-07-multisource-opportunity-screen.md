@@ -21,3 +21,13 @@ non-predictive-ranking helpers implemented;6 synthetic tests pass after initial
 missing-module failure. Frozen mdCATH static-pair manifest derives solely from
 existing registered query identities and includes all128 domains/failures.
 Native DSSP extraction and source-sealing guard integration remain next.
+
+Native mdCATH competing screening completed: all128 frozen sources pass static
+canonical/ATLAS+relational-confirmation exclusions;21 fail static pair rules,
+107 pairs measured separately at320/413/450K. Source file stat, sequence hash,
+reference residue keys, coordinate unit and DSSP shape were checked before
+region label use. No sealed dynamic data, model forecasts or scores opened.
+Wall30.63s / CPU9.80s. Eligible origins187/108/68;A-first15/17/19,
+B-first9/14/12;one simultaneous at413K. All exclusive branches below50.
+Raw region series and per-origin categories/recovery remain archived.
+ATLAS reuse and FastFolding bounded recovery remain pending.
