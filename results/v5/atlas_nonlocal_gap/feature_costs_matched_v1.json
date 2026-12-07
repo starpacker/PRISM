@@ -1,0 +1,101 @@
+{
+  "spec_sha256": "a20cab276c65d3c9ac4d3bdbe8ea03f036c66d743e204c7f6f09baf01188cef0",
+  "feature_archive_sha256": "aa6f3c5331eb1988ac59b7eb8b9a3a64f9899d3015fd69541998f404228c4318",
+  "per_arm": {
+    "A": {
+      "wall_seconds": 0.0632271384820342,
+      "cpu_seconds": 0.06325683599999943,
+      "calls": 77,
+      "max_abs_feature_error": 0.0,
+      "max_all_atom_input_prefix_bytes": 968184,
+      "min_operator_coordinate_floats_per_origin": 19404
+    },
+    "B": {
+      "wall_seconds": 0.05753275938332081,
+      "cpu_seconds": 0.05756407799999885,
+      "calls": 77,
+      "max_abs_feature_error": 0.0,
+      "max_all_atom_input_prefix_bytes": 645456,
+      "min_operator_coordinate_floats_per_origin": 12936
+    },
+    "C": {
+      "wall_seconds": 0.07688490767031908,
+      "cpu_seconds": 0.076921499,
+      "calls": 77,
+      "max_abs_feature_error": 0.0,
+      "max_all_atom_input_prefix_bytes": 645456,
+      "min_operator_coordinate_floats_per_origin": 21840
+    },
+    "D": {
+      "wall_seconds": 0.07224650960415602,
+      "cpu_seconds": 0.0722711909999969,
+      "calls": 77,
+      "max_abs_feature_error": 0.0,
+      "max_all_atom_input_prefix_bytes": 645456,
+      "min_operator_coordinate_floats_per_origin": 21840
+    },
+    "E": {
+      "wall_seconds": 0.11801932752132416,
+      "cpu_seconds": 0.11807526099999843,
+      "calls": 77,
+      "max_abs_feature_error": 0.0,
+      "max_all_atom_input_prefix_bytes": 968184,
+      "min_operator_coordinate_floats_per_origin": 59346
+    }
+  },
+  "source_loads": [
+    {
+      "system": "1ctf_A",
+      "wall_seconds": 0.12653112690895796,
+      "cpu_seconds": 0.126533518,
+      "full_shared_xyz_bytes": 26210184,
+      "all_atoms": 1091,
+      "frames": 1001
+    },
+    {
+      "system": "1fk5_A",
+      "wall_seconds": 0.12431001383811235,
+      "cpu_seconds": 0.12431553500000003,
+      "full_shared_xyz_bytes": 29789760,
+      "all_atoms": 1240,
+      "frames": 1001
+    },
+    {
+      "system": "7bwf_B",
+      "wall_seconds": 0.20417785178869963,
+      "cpu_seconds": 0.20418349299999994,
+      "full_shared_xyz_bytes": 34354320,
+      "all_atoms": 1430,
+      "frames": 1001
+    },
+    {
+      "system": "1f3u_G",
+      "wall_seconds": 0.16114723589271307,
+      "cpu_seconds": 0.16111352600000028,
+      "full_shared_xyz_bytes": 43291248,
+      "all_atoms": 1802,
+      "frames": 1001
+    },
+    {
+      "system": "3fpn_A",
+      "wall_seconds": 0.15993793867528439,
+      "cpu_seconds": 0.15994305600000036,
+      "full_shared_xyz_bytes": 46150104,
+      "all_atoms": 1921,
+      "frames": 1001
+    },
+    {
+      "system": "1tov_A",
+      "wall_seconds": 0.12077017780393362,
+      "cpu_seconds": 0.12077452200000005,
+      "full_shared_xyz_bytes": 35603568,
+      "all_atoms": 1482,
+      "frames": 1001
+    }
+  ],
+  "wall_seconds": 1.6013654451817274,
+  "cpu_seconds": 1.593448978,
+  "methodology": "Single measured projection pass per legal layout/prefix, same implementation/operators, min14 or21 permitted frames. Benchmark input uses views into shared source all-atom cache; read-only raw-source reads and shared allocation charged separately. No independent per-layout native-I/O saving measured.",
+  "source_role": "same already-authorized92 R1 training sources; no new cluster expansion or future-label read",
+  "scope": "matched77 identical origins all arms"
+}

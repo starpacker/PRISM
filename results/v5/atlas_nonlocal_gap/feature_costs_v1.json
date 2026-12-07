@@ -1,0 +1,788 @@
+{
+  "spec_sha256": "a20cab276c65d3c9ac4d3bdbe8ea03f036c66d743e204c7f6f09baf01188cef0",
+  "feature_archive_sha256": "aa6f3c5331eb1988ac59b7eb8b9a3a64f9899d3015fd69541998f404228c4318",
+  "per_arm": {
+    "A": {
+      "wall_seconds": 1.2956467540934682,
+      "cpu_seconds": 1.295829698000019,
+      "calls": 1772,
+      "max_abs_feature_error": 0.0,
+      "max_all_atom_input_prefix_bytes": 1210608,
+      "min_operator_coordinate_floats_per_origin": 446544
+    },
+    "B": {
+      "wall_seconds": 1.1926731457933784,
+      "cpu_seconds": 1.1932155429999813,
+      "calls": 1772,
+      "max_abs_feature_error": 0.0,
+      "max_all_atom_input_prefix_bytes": 807072,
+      "min_operator_coordinate_floats_per_origin": 297696
+    },
+    "C": {
+      "wall_seconds": 1.493151392787695,
+      "cpu_seconds": 1.4938343780000294,
+      "calls": 1772,
+      "max_abs_feature_error": 0.0,
+      "max_all_atom_input_prefix_bytes": 807072,
+      "min_operator_coordinate_floats_per_origin": 478506
+    },
+    "D": {
+      "wall_seconds": 0.06596905458718538,
+      "cpu_seconds": 0.06600074199999773,
+      "calls": 77,
+      "max_abs_feature_error": 0.0,
+      "max_all_atom_input_prefix_bytes": 645456,
+      "min_operator_coordinate_floats_per_origin": 21840
+    },
+    "E": {
+      "wall_seconds": 2.2001025145873427,
+      "cpu_seconds": 2.200985416999978,
+      "calls": 1772,
+      "max_abs_feature_error": 0.0,
+      "max_all_atom_input_prefix_bytes": 1210608,
+      "min_operator_coordinate_floats_per_origin": 1031625
+    }
+  },
+  "source_loads": [
+    {
+      "system": "1a62_A",
+      "wall_seconds": 0.20655224844813347,
+      "cpu_seconds": 0.20627280599999986,
+      "full_shared_xyz_bytes": 49609560,
+      "all_atoms": 2065,
+      "frames": 1001
+    },
+    {
+      "system": "1b2s_E",
+      "wall_seconds": 0.2164043840020895,
+      "cpu_seconds": 0.21641107199999987,
+      "full_shared_xyz_bytes": 34762728,
+      "all_atoms": 1447,
+      "frames": 1001
+    },
+    {
+      "system": "1bxy_A",
+      "wall_seconds": 0.10776332952082157,
+      "cpu_seconds": 0.10776660100000024,
+      "full_shared_xyz_bytes": 24168144,
+      "all_atoms": 1006,
+      "frames": 1001
+    },
+    {
+      "system": "1by2_A",
+      "wall_seconds": 0.15577523689717054,
+      "cpu_seconds": 0.15577122100000018,
+      "full_shared_xyz_bytes": 41417376,
+      "all_atoms": 1724,
+      "frames": 1001
+    },
+    {
+      "system": "1ctf_A",
+      "wall_seconds": 0.10551928821951151,
+      "cpu_seconds": 0.10552362999999998,
+      "full_shared_xyz_bytes": 26210184,
+      "all_atoms": 1091,
+      "frames": 1001
+    },
+    {
+      "system": "2xdg_A",
+      "wall_seconds": 0.122520643286407,
+      "cpu_seconds": 0.12252435200000011,
+      "full_shared_xyz_bytes": 32288256,
+      "all_atoms": 1344,
+      "frames": 1001
+    },
+    {
+      "system": "2qhq_B",
+      "wall_seconds": 0.15118197444826365,
+      "cpu_seconds": 0.1511867819999999,
+      "full_shared_xyz_bytes": 45621576,
+      "all_atoms": 1899,
+      "frames": 1001
+    },
+    {
+      "system": "3zfn_A",
+      "wall_seconds": 0.16868351493030787,
+      "cpu_seconds": 0.16868859300000016,
+      "full_shared_xyz_bytes": 55687632,
+      "all_atoms": 2318,
+      "frames": 1001
+    },
+    {
+      "system": "1fk5_A",
+      "wall_seconds": 0.09662508778274059,
+      "cpu_seconds": 0.09663058499999977,
+      "full_shared_xyz_bytes": 29789760,
+      "all_atoms": 1240,
+      "frames": 1001
+    },
+    {
+      "system": "1upt_D",
+      "wall_seconds": 0.08501674886792898,
+      "cpu_seconds": 0.084975107,
+      "full_shared_xyz_bytes": 24240216,
+      "all_atoms": 1009,
+      "frames": 1001
+    },
+    {
+      "system": "1g2r_A",
+      "wall_seconds": 0.1310658473521471,
+      "cpu_seconds": 0.13107007000000026,
+      "full_shared_xyz_bytes": 39807768,
+      "all_atoms": 1657,
+      "frames": 1001
+    },
+    {
+      "system": "7bwf_B",
+      "wall_seconds": 0.12176109198480844,
+      "cpu_seconds": 0.12176599799999988,
+      "full_shared_xyz_bytes": 34354320,
+      "all_atoms": 1430,
+      "frames": 1001
+    },
+    {
+      "system": "4jmu_A",
+      "wall_seconds": 0.14757937099784613,
+      "cpu_seconds": 0.14758436500000016,
+      "full_shared_xyz_bytes": 43507464,
+      "all_atoms": 1811,
+      "frames": 1001
+    },
+    {
+      "system": "1y0n_A",
+      "wall_seconds": 0.10477954894304276,
+      "cpu_seconds": 0.10478353200000079,
+      "full_shared_xyz_bytes": 29597568,
+      "all_atoms": 1232,
+      "frames": 1001
+    },
+    {
+      "system": "6cka_B",
+      "wall_seconds": 0.09591259621083736,
+      "cpu_seconds": 0.09591646300000001,
+      "full_shared_xyz_bytes": 27123096,
+      "all_atoms": 1129,
+      "frames": 1001
+    },
+    {
+      "system": "2zfz_D",
+      "wall_seconds": 0.09809401910752058,
+      "cpu_seconds": 0.09809214900000018,
+      "full_shared_xyz_bytes": 27627600,
+      "all_atoms": 1150,
+      "frames": 1001
+    },
+    {
+      "system": "1vr8_A",
+      "wall_seconds": 0.296339456923306,
+      "cpu_seconds": 0.2963467240000002,
+      "full_shared_xyz_bytes": 56072016,
+      "all_atoms": 2334,
+      "frames": 1001
+    },
+    {
+      "system": "2i9x_A",
+      "wall_seconds": 0.12304039765149355,
+      "cpu_seconds": 0.12304500999999934,
+      "full_shared_xyz_bytes": 33153120,
+      "all_atoms": 1380,
+      "frames": 1001
+    },
+    {
+      "system": "2qsk_A",
+      "wall_seconds": 0.10422035958617926,
+      "cpu_seconds": 0.10422461000000016,
+      "full_shared_xyz_bytes": 30486456,
+      "all_atoms": 1269,
+      "frames": 1001
+    },
+    {
+      "system": "5dje_B",
+      "wall_seconds": 0.17847167886793613,
+      "cpu_seconds": 0.17847722499999996,
+      "full_shared_xyz_bytes": 55711656,
+      "all_atoms": 2319,
+      "frames": 1001
+    },
+    {
+      "system": "3fn2_B",
+      "wall_seconds": 0.1462108390405774,
+      "cpu_seconds": 0.14621557700000043,
+      "full_shared_xyz_bytes": 41801760,
+      "all_atoms": 1740,
+      "frames": 1001
+    },
+    {
+      "system": "3zzo_A",
+      "wall_seconds": 0.12026507034897804,
+      "cpu_seconds": 0.12026945399999978,
+      "full_shared_xyz_bytes": 34186152,
+      "all_atoms": 1423,
+      "frames": 1001
+    },
+    {
+      "system": "3o0g_D",
+      "wall_seconds": 0.17861634492874146,
+      "cpu_seconds": 0.17862179299999958,
+      "full_shared_xyz_bytes": 57705648,
+      "all_atoms": 2402,
+      "frames": 1001
+    },
+    {
+      "system": "6fub_B",
+      "wall_seconds": 0.12387788109481335,
+      "cpu_seconds": 0.12388235000000059,
+      "full_shared_xyz_bytes": 35579544,
+      "all_atoms": 1481,
+      "frames": 1001
+    },
+    {
+      "system": "3po8_A",
+      "wall_seconds": 0.12538762763142586,
+      "cpu_seconds": 0.1253929170000001,
+      "full_shared_xyz_bytes": 36612576,
+      "all_atoms": 1524,
+      "frames": 1001
+    },
+    {
+      "system": "6o2v_A",
+      "wall_seconds": 0.16145209409296513,
+      "cpu_seconds": 0.16144866300000071,
+      "full_shared_xyz_bytes": 50642592,
+      "all_atoms": 2108,
+      "frames": 1001
+    },
+    {
+      "system": "3hgl_A",
+      "wall_seconds": 0.11032748315483332,
+      "cpu_seconds": 0.1103317860000006,
+      "full_shared_xyz_bytes": 31519488,
+      "all_atoms": 1312,
+      "frames": 1001
+    },
+    {
+      "system": "1jif_A",
+      "wall_seconds": 0.15500412229448557,
+      "cpu_seconds": 0.15500884599999942,
+      "full_shared_xyz_bytes": 43555512,
+      "all_atoms": 1813,
+      "frames": 1001
+    },
+    {
+      "system": "3bqp_B",
+      "wall_seconds": 0.10463554505258799,
+      "cpu_seconds": 0.10464017500000011,
+      "full_shared_xyz_bytes": 29765736,
+      "all_atoms": 1239,
+      "frames": 1001
+    },
+    {
+      "system": "4gn0_A",
+      "wall_seconds": 0.13213645946234465,
+      "cpu_seconds": 0.132141517,
+      "full_shared_xyz_bytes": 38918880,
+      "all_atoms": 1620,
+      "frames": 1001
+    },
+    {
+      "system": "2xeu_A",
+      "wall_seconds": 0.16892067901790142,
+      "cpu_seconds": 0.1689170570000007,
+      "full_shared_xyz_bytes": 23975952,
+      "all_atoms": 998,
+      "frames": 1001
+    },
+    {
+      "system": "3agn_A",
+      "wall_seconds": 0.13168015610426664,
+      "cpu_seconds": 0.13168482000000026,
+      "full_shared_xyz_bytes": 38942904,
+      "all_atoms": 1621,
+      "frames": 1001
+    },
+    {
+      "system": "3b4q_B",
+      "wall_seconds": 0.10993796866387129,
+      "cpu_seconds": 0.10994197800000016,
+      "full_shared_xyz_bytes": 32984952,
+      "all_atoms": 1373,
+      "frames": 1001
+    },
+    {
+      "system": "3c0f_B",
+      "wall_seconds": 0.11765160504728556,
+      "cpu_seconds": 0.11765587799999899,
+      "full_shared_xyz_bytes": 35002968,
+      "all_atoms": 1457,
+      "frames": 1001
+    },
+    {
+      "system": "1u07_A",
+      "wall_seconds": 0.12735577579587698,
+      "cpu_seconds": 0.12736005100000014,
+      "full_shared_xyz_bytes": 34570536,
+      "all_atoms": 1439,
+      "frames": 1001
+    },
+    {
+      "system": "1g6g_A",
+      "wall_seconds": 0.1546437917277217,
+      "cpu_seconds": 0.1546496890000011,
+      "full_shared_xyz_bytes": 48096048,
+      "all_atoms": 2002,
+      "frames": 1001
+    },
+    {
+      "system": "2fyg_A",
+      "wall_seconds": 0.14540993236005306,
+      "cpu_seconds": 0.14540703700000002,
+      "full_shared_xyz_bytes": 44948904,
+      "all_atoms": 1871,
+      "frames": 1001
+    },
+    {
+      "system": "3l9a_X",
+      "wall_seconds": 0.12885223608464003,
+      "cpu_seconds": 0.12885653899999916,
+      "full_shared_xyz_bytes": 34834800,
+      "all_atoms": 1450,
+      "frames": 1001
+    },
+    {
+      "system": "1wq8_A",
+      "wall_seconds": 0.1501676607877016,
+      "cpu_seconds": 0.15017262900000006,
+      "full_shared_xyz_bytes": 41897856,
+      "all_atoms": 1744,
+      "frames": 1001
+    },
+    {
+      "system": "1f3u_G",
+      "wall_seconds": 0.14497037325054407,
+      "cpu_seconds": 0.14497553700000054,
+      "full_shared_xyz_bytes": 43291248,
+      "all_atoms": 1802,
+      "frames": 1001
+    },
+    {
+      "system": "1ok0_A",
+      "wall_seconds": 0.09282351844012737,
+      "cpu_seconds": 0.09277816700000052,
+      "full_shared_xyz_bytes": 25849824,
+      "all_atoms": 1076,
+      "frames": 1001
+    },
+    {
+      "system": "3zrg_B",
+      "wall_seconds": 0.09255833085626364,
+      "cpu_seconds": 0.09256278799999862,
+      "full_shared_xyz_bytes": 25513488,
+      "all_atoms": 1062,
+      "frames": 1001
+    },
+    {
+      "system": "2y7b_A",
+      "wall_seconds": 0.1649926919490099,
+      "cpu_seconds": 0.16499791100000039,
+      "full_shared_xyz_bytes": 52876824,
+      "all_atoms": 2201,
+      "frames": 1001
+    },
+    {
+      "system": "2cwy_A",
+      "wall_seconds": 0.12183842435479164,
+      "cpu_seconds": 0.12184305100000081,
+      "full_shared_xyz_bytes": 37669632,
+      "all_atoms": 1568,
+      "frames": 1001
+    },
+    {
+      "system": "5b1n_A",
+      "wall_seconds": 0.09067609813064337,
+      "cpu_seconds": 0.09068041099999924,
+      "full_shared_xyz_bytes": 25825800,
+      "all_atoms": 1075,
+      "frames": 1001
+    },
+    {
+      "system": "1utg_A",
+      "wall_seconds": 0.1602268274873495,
+      "cpu_seconds": 0.16023188399999988,
+      "full_shared_xyz_bytes": 26810784,
+      "all_atoms": 1116,
+      "frames": 1001
+    },
+    {
+      "system": "1vbw_A",
+      "wall_seconds": 0.0830922331660986,
+      "cpu_seconds": 0.08308828599999885,
+      "full_shared_xyz_bytes": 25369344,
+      "all_atoms": 1056,
+      "frames": 1001
+    },
+    {
+      "system": "3ipf_A",
+      "wall_seconds": 0.10635658074170351,
+      "cpu_seconds": 0.10636055600000027,
+      "full_shared_xyz_bytes": 27339312,
+      "all_atoms": 1138,
+      "frames": 1001
+    },
+    {
+      "system": "3ga3_A",
+      "wall_seconds": 0.161800105124712,
+      "cpu_seconds": 0.16180537399999828,
+      "full_shared_xyz_bytes": 52444392,
+      "all_atoms": 2183,
+      "frames": 1001
+    },
+    {
+      "system": "2ftx_A",
+      "wall_seconds": 0.11824123654514551,
+      "cpu_seconds": 0.11824597500000067,
+      "full_shared_xyz_bytes": 33201168,
+      "all_atoms": 1382,
+      "frames": 1001
+    },
+    {
+      "system": "3wx4_A",
+      "wall_seconds": 0.1366700902581215,
+      "cpu_seconds": 0.1366674769999996,
+      "full_shared_xyz_bytes": 40048008,
+      "all_atoms": 1667,
+      "frames": 1001
+    },
+    {
+      "system": "1doi_A",
+      "wall_seconds": 0.15360472444444895,
+      "cpu_seconds": 0.1536010300000008,
+      "full_shared_xyz_bytes": 45957912,
+      "all_atoms": 1913,
+      "frames": 1001
+    },
+    {
+      "system": "1dtd_B",
+      "wall_seconds": 0.07522664312273264,
+      "cpu_seconds": 0.07523039500000017,
+      "full_shared_xyz_bytes": 21525504,
+      "all_atoms": 896,
+      "frames": 1001
+    },
+    {
+      "system": "3hms_A",
+      "wall_seconds": 0.13888766057789326,
+      "cpu_seconds": 0.13889246299999947,
+      "full_shared_xyz_bytes": 40096056,
+      "all_atoms": 1669,
+      "frames": 1001
+    },
+    {
+      "system": "2i5u_A",
+      "wall_seconds": 0.10325684305280447,
+      "cpu_seconds": 0.10326123599999981,
+      "full_shared_xyz_bytes": 31855824,
+      "all_atoms": 1326,
+      "frames": 1001
+    },
+    {
+      "system": "5btz_A",
+      "wall_seconds": 0.1651213588193059,
+      "cpu_seconds": 0.16512692300000076,
+      "full_shared_xyz_bytes": 52011960,
+      "all_atoms": 2165,
+      "frames": 1001
+    },
+    {
+      "system": "3klr_A",
+      "wall_seconds": 0.1561167873442173,
+      "cpu_seconds": 0.15610809099999834,
+      "full_shared_xyz_bytes": 45981936,
+      "all_atoms": 1914,
+      "frames": 1001
+    },
+    {
+      "system": "5cyz_C",
+      "wall_seconds": 0.13795484323054552,
+      "cpu_seconds": 0.13795431199999975,
+      "full_shared_xyz_bytes": 42522480,
+      "all_atoms": 1770,
+      "frames": 1001
+    },
+    {
+      "system": "5v0m_A",
+      "wall_seconds": 0.12533652503043413,
+      "cpu_seconds": 0.12533677799999943,
+      "full_shared_xyz_bytes": 36636600,
+      "all_atoms": 1525,
+      "frames": 1001
+    },
+    {
+      "system": "3ino_A",
+      "wall_seconds": 0.2509912131354213,
+      "cpu_seconds": 0.2509978280000009,
+      "full_shared_xyz_bytes": 55111056,
+      "all_atoms": 2294,
+      "frames": 1001
+    },
+    {
+      "system": "3o79_A",
+      "wall_seconds": 0.13290275819599628,
+      "cpu_seconds": 0.1329017609999994,
+      "full_shared_xyz_bytes": 40504464,
+      "all_atoms": 1686,
+      "frames": 1001
+    },
+    {
+      "system": "4myy_A",
+      "wall_seconds": 0.11443600989878178,
+      "cpu_seconds": 0.11444059099999926,
+      "full_shared_xyz_bytes": 32120088,
+      "all_atoms": 1337,
+      "frames": 1001
+    },
+    {
+      "system": "1mk0_A",
+      "wall_seconds": 0.12911221105605364,
+      "cpu_seconds": 0.12911161999999976,
+      "full_shared_xyz_bytes": 38630592,
+      "all_atoms": 1608,
+      "frames": 1001
+    },
+    {
+      "system": "6l4p_B",
+      "wall_seconds": 0.17529787309467793,
+      "cpu_seconds": 0.17530304200000124,
+      "full_shared_xyz_bytes": 54654600,
+      "all_atoms": 2275,
+      "frames": 1001
+    },
+    {
+      "system": "1qau_A",
+      "wall_seconds": 0.13808935042470694,
+      "cpu_seconds": 0.1380876759999996,
+      "full_shared_xyz_bytes": 41825784,
+      "all_atoms": 1741,
+      "frames": 1001
+    },
+    {
+      "system": "4xqm_A",
+      "wall_seconds": 0.12758090905845165,
+      "cpu_seconds": 0.1275799719999995,
+      "full_shared_xyz_bytes": 35075040,
+      "all_atoms": 1460,
+      "frames": 1001
+    },
+    {
+      "system": "1z7k_B",
+      "wall_seconds": 0.08121155574917793,
+      "cpu_seconds": 0.08121030400000073,
+      "full_shared_xyz_bytes": 21453432,
+      "all_atoms": 893,
+      "frames": 1001
+    },
+    {
+      "system": "4rr9_A",
+      "wall_seconds": 0.16702499333769083,
+      "cpu_seconds": 0.16701655700000018,
+      "full_shared_xyz_bytes": 51363312,
+      "all_atoms": 2138,
+      "frames": 1001
+    },
+    {
+      "system": "3ueb_E",
+      "wall_seconds": 0.14631790295243263,
+      "cpu_seconds": 0.14631562900000006,
+      "full_shared_xyz_bytes": 43387344,
+      "all_atoms": 1806,
+      "frames": 1001
+    },
+    {
+      "system": "1z21_A",
+      "wall_seconds": 0.14329035487025976,
+      "cpu_seconds": 0.14328946100000017,
+      "full_shared_xyz_bytes": 43099056,
+      "all_atoms": 1794,
+      "frames": 1001
+    },
+    {
+      "system": "2oy9_B",
+      "wall_seconds": 0.13404235150665045,
+      "cpu_seconds": 0.13395939000000112,
+      "full_shared_xyz_bytes": 38774736,
+      "all_atoms": 1614,
+      "frames": 1001
+    },
+    {
+      "system": "4wrp_A",
+      "wall_seconds": 0.15449260361492634,
+      "cpu_seconds": 0.15449714100000023,
+      "full_shared_xyz_bytes": 48624576,
+      "all_atoms": 2024,
+      "frames": 1001
+    },
+    {
+      "system": "3fpn_A",
+      "wall_seconds": 0.21430923976004124,
+      "cpu_seconds": 0.214315255999999,
+      "full_shared_xyz_bytes": 46150104,
+      "all_atoms": 1921,
+      "frames": 1001
+    },
+    {
+      "system": "1kpt_A",
+      "wall_seconds": 0.11581138987094164,
+      "cpu_seconds": 0.11581557699999934,
+      "full_shared_xyz_bytes": 35819784,
+      "all_atoms": 1491,
+      "frames": 1001
+    },
+    {
+      "system": "4ebg_A",
+      "wall_seconds": 0.13681304920464754,
+      "cpu_seconds": 0.1368122300000003,
+      "full_shared_xyz_bytes": 40480440,
+      "all_atoms": 1685,
+      "frames": 1001
+    },
+    {
+      "system": "1j2l_A",
+      "wall_seconds": 0.08864921797066927,
+      "cpu_seconds": 0.08865341699999973,
+      "full_shared_xyz_bytes": 23951928,
+      "all_atoms": 997,
+      "frames": 1001
+    },
+    {
+      "system": "1wqj_B",
+      "wall_seconds": 0.09725142829120159,
+      "cpu_seconds": 0.097250583000001,
+      "full_shared_xyz_bytes": 27603576,
+      "all_atoms": 1149,
+      "frames": 1001
+    },
+    {
+      "system": "1m8s_A",
+      "wall_seconds": 0.15531545504927635,
+      "cpu_seconds": 0.1553207659999991,
+      "full_shared_xyz_bytes": 44252208,
+      "all_atoms": 1842,
+      "frames": 1001
+    },
+    {
+      "system": "2qwo_B",
+      "wall_seconds": 0.13301261980086565,
+      "cpu_seconds": 0.13300527199999834,
+      "full_shared_xyz_bytes": 36492456,
+      "all_atoms": 1519,
+      "frames": 1001
+    },
+    {
+      "system": "3tbn_A",
+      "wall_seconds": 0.1025736890733242,
+      "cpu_seconds": 0.10256920800000202,
+      "full_shared_xyz_bytes": 30246216,
+      "all_atoms": 1259,
+      "frames": 1001
+    },
+    {
+      "system": "1pcf_C",
+      "wall_seconds": 0.0944533059373498,
+      "cpu_seconds": 0.09445757700000001,
+      "full_shared_xyz_bytes": 26402376,
+      "all_atoms": 1099,
+      "frames": 1001
+    },
+    {
+      "system": "1m9z_A",
+      "wall_seconds": 0.13556359894573689,
+      "cpu_seconds": 0.13556263599999951,
+      "full_shared_xyz_bytes": 40432392,
+      "all_atoms": 1683,
+      "frames": 1001
+    },
+    {
+      "system": "4u5h_G",
+      "wall_seconds": 0.11073522921651602,
+      "cpu_seconds": 0.11073985100000172,
+      "full_shared_xyz_bytes": 30990960,
+      "all_atoms": 1290,
+      "frames": 1001
+    },
+    {
+      "system": "1ijt_A",
+      "wall_seconds": 0.166595914401114,
+      "cpu_seconds": 0.16660137699999922,
+      "full_shared_xyz_bytes": 48792744,
+      "all_atoms": 2031,
+      "frames": 1001
+    },
+    {
+      "system": "4ksn_C",
+      "wall_seconds": 0.10535760130733252,
+      "cpu_seconds": 0.10512307999999848,
+      "full_shared_xyz_bytes": 29381352,
+      "all_atoms": 1223,
+      "frames": 1001
+    },
+    {
+      "system": "2d28_C",
+      "wall_seconds": 0.17855369672179222,
+      "cpu_seconds": 0.17855918699999762,
+      "full_shared_xyz_bytes": 57081024,
+      "all_atoms": 2376,
+      "frames": 1001
+    },
+    {
+      "system": "1tov_A",
+      "wall_seconds": 0.13006236869841814,
+      "cpu_seconds": 0.13006747200000035,
+      "full_shared_xyz_bytes": 35603568,
+      "all_atoms": 1482,
+      "frames": 1001
+    },
+    {
+      "system": "2lis_A",
+      "wall_seconds": 0.2667606631293893,
+      "cpu_seconds": 0.2667577130000005,
+      "full_shared_xyz_bytes": 55879824,
+      "all_atoms": 2326,
+      "frames": 1001
+    },
+    {
+      "system": "4jo7_A",
+      "wall_seconds": 0.1406229818239808,
+      "cpu_seconds": 0.14062717400000224,
+      "full_shared_xyz_bytes": 34906872,
+      "all_atoms": 1453,
+      "frames": 1001
+    },
+    {
+      "system": "2e6x_A",
+      "wall_seconds": 0.11750571150332689,
+      "cpu_seconds": 0.11745092099999965,
+      "full_shared_xyz_bytes": 27795768,
+      "all_atoms": 1157,
+      "frames": 1001
+    },
+    {
+      "system": "4ftf_A",
+      "wall_seconds": 0.16442495211958885,
+      "cpu_seconds": 0.16443044600000079,
+      "full_shared_xyz_bytes": 41417376,
+      "all_atoms": 1724,
+      "frames": 1001
+    },
+    {
+      "system": "5b5i_B",
+      "wall_seconds": 0.10822299681603909,
+      "cpu_seconds": 0.1082274159999983,
+      "full_shared_xyz_bytes": 27603576,
+      "all_atoms": 1149,
+      "frames": 1001
+    }
+  ],
+  "wall_seconds": 19.662306422367692,
+  "cpu_seconds": 19.506300205000002,
+  "methodology": "Single measured projection pass per legal layout/prefix, same implementation/operators, min14 or21 permitted frames. Benchmark input uses views into shared source all-atom cache; read-only raw-source reads and shared allocation charged separately. No independent per-layout native-I/O saving measured.",
+  "source_role": "same already-authorized92 R1 training sources; no new cluster expansion or future-label read"
+}

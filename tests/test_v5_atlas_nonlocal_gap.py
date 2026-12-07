@@ -100,3 +100,13 @@ def test_fold_fitted_hazard_produces_normalized_heldout_distribution():
         p=predict_hazard(model,np.array([[.2],[1.2]]))
     assert p.shape==(2,50) and np.all(p>0)
     assert np.allclose(p.sum(axis=1),1)
+
+
+def test_prediction_coverage_counts_missing_identities_not_nonempty_archive():
+    from scripts.v5_atlas_nonlocal_gap_evaluate import prediction_coverage
+    expected=[dict(system='1abc_A',query='q',origin=i,replica=1) for i in [20,91]]
+    row=dict(**expected[0],predictions={'A':np.full(50,.02).tolist()})
+    counts=prediction_coverage([row],expected,['A'])
+    assert counts['missing_origins']==1
+    assert not counts['complete']
+    assert prediction_coverage([row],[expected[0]],['A'])['complete']

@@ -1,0 +1,12 @@
+..........F                                                              [100%]
+=================================== FAILURES ===================================
+___ test_prediction_coverage_counts_missing_identities_not_nonempty_archive ____
+
+    def test_prediction_coverage_counts_missing_identities_not_nonempty_archive():
+>       from scripts.v5_atlas_nonlocal_gap_evaluate import prediction_coverage
+E       ImportError: cannot import name 'prediction_coverage' from 'scripts.v5_atlas_nonlocal_gap_evaluate' (/liuyutian/PRISM/scripts/v5_atlas_nonlocal_gap_evaluate.py)
+
+tests/test_v5_atlas_nonlocal_gap.py:106: ImportError
+=========================== short test summary info ============================
+FAILED tests/test_v5_atlas_nonlocal_gap.py::test_prediction_coverage_counts_missing_identities_not_nonempty_archive
+1 failed, 10 passed in 1.47s
