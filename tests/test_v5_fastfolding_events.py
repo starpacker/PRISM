@@ -117,3 +117,13 @@ def test_static_cache_rejects_fasta_mutation(tmp_path):
     (tmp_path/'metadata.json').write_text(json.dumps(dict(query_fasta_sha256='changed')))
     with pytest.raises(ValueError, match='FASTA changed'):
         read_cache(tmp_path)
+
+
+def test_registered_basins_and_clock_fail_closed():
+    import json
+    from pathlib import Path
+    from prism.v2.fastfolding_events import basin_labels,physical_dwell_frames
+    spec=json.loads((Path(__file__).parents[1]/'results/v5/fastfolding_events/spec_v1.json').read_text())
+    np.testing.assert_array_equal(basin_labels([.8,.2,.5,np.nan,.9],[.25,.6,.4,.1,.1],[1,1,1,1,0],spec),[1,0,-1,-2,-2])
+    assert physical_dwell_frames(200,spec)==5
+    with pytest.raises(ValueError): physical_dwell_frames(None,spec)

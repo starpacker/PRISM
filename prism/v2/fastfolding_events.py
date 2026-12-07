@@ -111,3 +111,22 @@ def geometry_observables(xyz_nm, reference_nm):
                 rmsd_nm=np.sqrt(np.mean(np.sum((aligned-target)**2,axis=-1),axis=1)),
                 regional_q=regional_q, interregion_q=cross_q,
                 regional_i_i3_distance_nm=np.stack(local,axis=1))
+
+
+def basin_labels(q, rmsd_nm, valid, spec):
+    """Apply registered fixed basin predicates; missing observations stay invalid."""
+    q,r,valid=np.asarray(q),np.asarray(rmsd_nm),np.asarray(valid,dtype=bool)
+    if q.ndim!=1 or q.shape!=r.shape or q.shape!=valid.shape:
+        raise ValueError('Basin inputs require matching one-dimensional arrays')
+    b=spec['basins']; labels=np.full(q.shape,-2,dtype=int)
+    usable=valid & np.isfinite(q) & np.isfinite(r)
+    labels[usable]=-1
+    labels[usable & (q>=b['folded']['q_min']) & (r<=b['folded']['rmsd_nm_max'])]=1
+    labels[usable & (q<=b['unfolded']['q_max']) & (r>=b['unfolded']['rmsd_nm_min'])]=0
+    return labels
+
+
+def physical_dwell_frames(step_ps, spec):
+    if step_ps is None or not np.isfinite(step_ps) or step_ps<=0:
+        raise ValueError('Verified positive physical clock required')
+    return int(np.ceil(spec['dwell_ps']/step_ps))

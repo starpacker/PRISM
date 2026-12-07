@@ -1,0 +1,53 @@
+{
+  "schema": "goal4.1-event-spec-v1",
+  "status": "REGISTERED_BEFORE_PATHWAY_SCORING",
+  "seed": null,
+  "basins": {
+    "procedure": "Fixed physical thresholds; no parameters fitted on evaluation or confirmation data. Native-reference provenance and sequence correspondence must be verified before labels are resolved.",
+    "folded": {
+      "q_min": 0.8,
+      "rmsd_nm_max": 0.25
+    },
+    "unfolded": {
+      "q_max": 0.2,
+      "rmsd_nm_min": 0.6
+    },
+    "intermediate": "finite valid frames outside both basin predicates"
+  },
+  "dwell_ps": 1000,
+  "dwell_conversion": "ceil(dwell_ps / verified_step_ps) consecutive frames; reject unverified clocks",
+  "recrossing": "Destination requires consecutive dwell; every return to origin resets departure to its last exit.",
+  "episode_extractor": "prism.v2.fastfolding_events.extract_episodes",
+  "missing_data": "label -2 terminates observation with gap censoring; a new dwell-qualified origin required",
+  "left_censoring": "Frames before first qualified origin unresolved; no inferred prior basin",
+  "right_censoring": "Origin observation with no qualified destination before end is right censored",
+  "path_time": "(arrival-departure)*verified_step_ps; departure is first nonorigin frame, arrival first qualifying destination frame",
+  "regions": "three contiguous sequence thirds; not secondary structure",
+  "regional_formation": {
+    "q_min": 0.7,
+    "dwell_ps": 1000
+  },
+  "competing_intermediates": "First dwell-qualified intermediate with exactly one of region 0 or region 2 Q >=0.7 and other <0.7; preserve simultaneous/both-neither and censored outcomes",
+  "ordered_contacts": "First dwell-qualified formation times for region 0 and region 2 after qualified unfolded origin; first, second, tied, unresolved categories retained",
+  "comparable_initial_targets": {
+    "origin": "qualified unfolded origin",
+    "q_bin_width": 0.05,
+    "rmsd_nm_bin_width": 0.1,
+    "rule": "Compare branching only within jointly occupied bins fixed by zero-origin bin boundaries; no evaluation-fitted binning"
+  },
+  "independence": "Nonoverlapping episodes are only episode counts. Independent mother-source lineage and episode autocorrelation must be established separately; otherwise ESS null. Independent-replica and unseen-protein protocols are separate and unverified until proven.",
+  "coverage_rules": {
+    "directional_min_episodes": 20,
+    "each_competing_branch_min_episodes": 10,
+    "min_independent_mother_sources": 2,
+    "rule": "All integrity, clock, native labels, independence and class-specific counts required; these screening thresholds do not replace or weaken frozen admission thresholds."
+  },
+  "unresolved_policy": "Unknown clock duration/count/rate is null, never zero. Status priority: DATA_INTEGRITY_FAILURE, INVALID_PHYSICAL_CLOCK, LABEL_UNRESOLVED, INSUFFICIENT_EVENTS, ELIGIBLE_FOR_GAP_TEST. No model scores read.",
+  "restrictions": [
+    "no training",
+    "no confirmation outcomes",
+    "no downloads of weights or datasets",
+    "no Goal 4.2 execution",
+    "no causal claims"
+  ]
+}
