@@ -71,3 +71,29 @@ analytical Rg, contact formation thresholds, regional masks, absent contacts
 and invalid inputs. The two initial new tests failed before implementation;
 the final combined event/audit/clock test invocation passed 22 tests in 0.38 s.
 No physical trajectory observations or coverage results have been computed.
+
+## Static screening checkpoint (incomplete)
+
+`python -m scripts.v5_fastfolding_static_screen` hashes all opened static
+reference PDBs and validates canonical sequence hashes. It supplements the
+existing transitive canonical groups and PDB identities with exact substring
+checks and a fresh MMseqs2 search of 12 FastFolding references against all
+available canonical sequences and each other (30% identity, 75% bilateral
+coverage). It opens no coordinate trajectories or confirmation outcomes.
+
+The canonical manifest includes 100 mdCATH systems absent from the verified
+5298-entry FASTA. Initial execution exposed this as a KeyError; the revised
+screen records every missing ID and blocks all 12 trajectories from dynamic
+access until completion. None of the available sequences links to sealed
+members, but incomplete screening is NOT evidence of no overlap. The first
+attempt also exposed that importing prepare_splits transitively requires
+h5py, unavailable in the current interpreter. The static FASTA validation
+is therefore local to this script and needs no trajectory-reading imports.
+
+`static_screen_v1.json` stores static input hashes, sequences, components,
+raw search hits, missing IDs, code version and measured wall/CPU time. The
+successful incomplete-screen run took 4.52 s wall time; MMseqs subprocess
+CPU is not included in the parent-process CPU measurement. No downloads,
+training, or GPU use occurred. This artifact does not freeze train/test
+roles or satisfy leakage prevention until the 100 missing static sequences
+are supplied from local topology and the complete screen is rerun.
