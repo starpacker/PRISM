@@ -1,0 +1,33 @@
+........................................................................ [ 10%]
+........................................................................ [ 20%]
+........................................................................ [ 31%]
+........................................................................ [ 41%]
+........................................................................ [ 52%]
+........................................................................ [ 62%]
+........................................................................ [ 73%]
+........................................................................ [ 83%]
+...............................................F........................ [ 94%]
+........................................                                 [100%]
+=================================== FAILURES ===================================
+________ test_fitting_cap_is_checked_independently_of_absolute_deadline ________
+
+    def test_fitting_cap_is_checked_independently_of_absolute_deadline():
+        from scripts.v5_atlas_nonlocal_gap_models import check_fit_budget
+>       check_fit_budget(start=10.,now=3609.)
+
+tests/test_v5_atlas_nonlocal_gap.py:117: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+scripts/v5_atlas_nonlocal_gap_models.py:25: in check_fit_budget
+    g.check_budget()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def check_budget():
+        deadline=datetime.strptime(spec()['deadline_utc'],'%Y-%m-%d %H:%M:%S UTC').replace(tzinfo=timezone.utc)
+>       if datetime.now(timezone.utc)>=deadline:raise TimeoutError('Registered90-minute execution cap reached')
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TimeoutError: Registered90-minute execution cap reached
+
+scripts/v5_atlas_nonlocal_gap.py:56: TimeoutError
+=========================== short test summary info ============================
+FAILED tests/test_v5_atlas_nonlocal_gap.py::test_fitting_cap_is_checked_independently_of_absolute_deadline
+1 failed, 687 passed in 15.90s

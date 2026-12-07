@@ -1,0 +1,15 @@
+{
+  "command": "python -m pytest -q",
+  "exit_code": 0,
+  "passed": 689,
+  "wall_seconds": 22.990753489546478,
+  "cpu_seconds": 42.393038000000004,
+  "recorded_at_utc": "2026-12-07T19:48:00.913180+00:00",
+  "log_sha256": "88b20e044abca3dcc8080e4f4f731e2bd890104c53c1063796bf0fa2d41d098d",
+  "source_sha256": {
+    "scripts/v5_final_feasibility.py": "4e04a4a8a1b23c80fcbac80b7517fdaf828403a71d2028ca47c064118589bbb4",
+    "scripts/v5_final_feasibility_models.py": "4892ec7a73a77c9b54370c2aead624fa7328ec79771f1131d29dfc911bef6735",
+    "tests/test_v5_final_feasibility.py": "77d4f0161d3659e95f525b382b52f743e6cfad737de3da87a447136b7e8224a9",
+    "tests/test_v5_atlas_nonlocal_gap.py": "4814a8880dc6c167ecd5124f13b591af9781180e95124d5adf0f0470f805119b"
+  }
+}

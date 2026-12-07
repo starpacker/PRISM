@@ -112,7 +112,9 @@ def test_prediction_coverage_counts_missing_identities_not_nonempty_archive():
     assert prediction_coverage([row],[expected[0]],['A'])['complete']
 
 
-def test_fitting_cap_is_checked_independently_of_absolute_deadline():
+def test_fitting_cap_is_checked_independently_of_absolute_deadline(monkeypatch):
+    from scripts import v5_atlas_nonlocal_gap_models as models
+    monkeypatch.setattr(models.g,'check_budget',lambda: None)
     from scripts.v5_atlas_nonlocal_gap_models import check_fit_budget
     check_fit_budget(start=10.,now=3609.)
     with pytest.raises(TimeoutError):check_fit_budget(start=10.,now=3610.)

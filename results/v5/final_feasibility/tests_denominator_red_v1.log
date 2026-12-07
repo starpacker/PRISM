@@ -1,0 +1,15 @@
+..........F                                                              [100%]
+=================================== FAILURES ===================================
+____________ test_ineligible_initial_state_is_not_an_unknown_future ____________
+
+    def test_ineligible_initial_state_is_not_an_unknown_future():
+        ineligible=f.label(np.ones(20),np.zeros(20),2)
+        unknown=f.label(np.r_[np.zeros(5),np.nan,np.zeros(14)],np.zeros(20),2)
+>       counts=f.exposure_accounting([ineligible,unknown])
+               ^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'scripts.v5_final_feasibility' has no attribute 'exposure_accounting'
+
+tests/test_v5_final_feasibility.py:85: AttributeError
+=========================== short test summary info ============================
+FAILED tests/test_v5_final_feasibility.py::test_ineligible_initial_state_is_not_an_unknown_future
+1 failed, 10 passed in 1.39s

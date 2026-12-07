@@ -77,3 +77,12 @@ def test_joint_hazard_training_rows_stop_at_first_cause():
     assert len(y)==15 and y[0]==3 and not y[1:].any()
     assert (owner==0).sum()==1 and (owner==1).sum()==14
     assert weights[0]==pytest.approx(weights[-1])
+
+
+def test_ineligible_initial_state_is_not_an_unknown_future():
+    ineligible=f.label(np.ones(20),np.zeros(20),2)
+    unknown=f.label(np.r_[np.zeros(5),np.nan,np.zeros(14)],np.zeros(20),2)
+    counts=f.exposure_accounting([ineligible,unknown])
+    assert counts['initial_state_ineligible']==1
+    assert counts['genuinely_unresolved']==1
+    assert counts['complete_eligible']==0

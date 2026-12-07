@@ -1,6 +1,12 @@
 # PRISM 项目状态
 
-截至 2026-12-06，M0–M3 先导已完成。v4 的温度外推和局部螺旋任务保留原判定，v5 已归档 FastFolding 坐标审计。全项目进展、证据边界和投稿定位见[项目总览](PROJECT_OVERVIEW.md)。
+截至 2026-12-07，最终科学可行性门槛 4.1-R3-FINAL 判定 **SCIENTIFIC_NO_GO / NO_DEMONSTRATED_INFORMATION_GAP**。**活动研究冻结，等待 PI 复核，建议原地归档。** 不自动启动新目标、调参、数据搜索或 MD；数据、代码、检查点及历史证据全部保留。见[最终报告](reports/V5_FINAL_SCIENTIFIC_FEASIBILITY.md)。
+
+## 最终科学可行性判定 · 4.1-R3-FINAL
+
+mdCATH413K，预注册400个训练簇、仅副本0/1；334域有静态区域对，233簇/650个起点可评。A-first80次（60簇）、B-first117次（89簇），删失69.38%，Gate A通过。主差 NLL(A)−NLL(E)=-0.236603 [-0.346509, -0.134779]nats，低于0.02下界门槛；Gate B失败。次差 Brier=-0.005890 [-0.010339, -0.001631]。B/C、残余缺口、具名坐标贡献、区域对照/预算可行性、开发复制及450K均 NOT_RUN。
+
+有限高维探针未优于强联合目标历史；这不证明额外物理信息不存在。当前投资限额下停止主动研发。实际 A/E 预测阶段364.281秒墙钟/468.586秒 CPU；最终回归689项通过。可复用 DSL/物理算子、受控系统证据、基准、随机核、分组与评测基础设施保留。以下历史记录中的“下一步”不再构成活动任务。[冻结协议](results/v5/final_feasibility/spec_v1.json) · [科学决策](results/v5/final_feasibility/decision_v1.json) · [完整报告](reports/V5_FINAL_SCIENTIFIC_FEASIBILITY.md)
 
 ## v3.0 开发记录
 

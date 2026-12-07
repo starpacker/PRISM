@@ -77,6 +77,15 @@ def label(a,b,origin):
             'prefix_valid':bool(prefix_ok),'historyA':past[0].tolist() if prefix_ok else None,'historyB':past[1].tolist() if prefix_ok else None}
 
 
+def exposure_accounting(outcomes):
+    # The inherited helper uses UNRESOLVED as its default pre-risk category.
+    # Its reason distinguishes a known ineligible state from missing outcomes.
+    initial=sum(r.get('reason')=='origin_not_both_intact' for r in outcomes)
+    complete=sum(r['predictive_eligible'] for r in outcomes)
+    return dict(initial_state_ineligible=initial,complete_eligible=complete,
+                genuinely_unresolved=len(outcomes)-initial-complete)
+
+
 def competing_pmf(hazard):
     h=np.asarray(hazard,float)
     if h.ndim!=3 or h.shape[1:]!=(14,4) or not np.isfinite(h).all() or (h<0).any() or not np.allclose(h.sum(-1),1):raise ValueError('Require14 normalized joint4-class hazards')
@@ -184,6 +193,74 @@ def coverage():
     write(BASE/'coverage_v1.json',result);print('GATE_A',json.dumps(c),result['gate_A'],flush=True)
 
 
+def effect(rows,left,right,metric='nll',margin=None):
+    from prism.v3.task_admission import Contract,cluster_interval,cluster_means
+    target=np.array([r['outcome_bin'] for r in rows]);clusters=[r['cluster'] for r in rows]
+    a=risks(np.array([r['predictions'][left] for r in rows]),target)[0 if metric=='nll' else 1]
+    b=risks(np.array([r['predictions'][right] for r in rows]),target)[0 if metric=='nll' else 1]
+    d=a-b;contract=Contract(**spec()['statistics']['contract']);mean,low,high,n=cluster_interval(d,clusters,contract);names,values=cluster_means(d,clusters)
+    return dict(mean=mean,low=low,high=high,clusters=n,origins=len(rows),metric=metric,contrast=left+'-'+right,margin=margin,
+                passed=bool(margin is not None and low>=margin),cluster_values=dict(zip(names.tolist(),values.tolist(),strict=True)))
+
+
+def summarize():
+    from prism.v3.task_admission import Contract,cluster_interval
+    check_budget();coverage=read(BASE/'coverage_v1.json')
+    with gzip.open(BASE/'oof_predictions_v1.json.gz','rt') as inp:raw=json.load(inp)
+    with gzip.open(BASE/'features_v1.json.gz','rt') as inp:features=json.load(inp)
+    if raw['features_sha256']!=digest(BASE/'features_v1.json.gz') or raw['spec_sha256']!=digest(SPEC):raise ValueError('Frozen prediction provenance mismatch')
+    rows=raw['rows'];identity=lambda r:(r['system'],r['replica'],r['temperature_K'],r['origin'])
+    registered={identity(r):r for r in features['rows']};seen={identity(r):r for r in rows}
+    if len(seen)!=len(rows) or set(seen)!=set(registered) or any(r['outcome_bin']!=registered[k]['outcome_bin'] for k,r in seen.items()):raise ValueError('Missing/duplicate/mismatched OOF origins')
+    total=effect(rows,'A','E','nll',.02);secondary=effect(rows,'A','E','brier')
+    pending=dict(B='NOT_RUN',C='NOT_RUN',D='NOT_RUN',development='NOT_RUN',secondary_450K='NOT_RUN')
+    out=dict(schema='prism-final-feasibility-summary-v1',spec_sha256=digest(SPEC),coverage_sha256=digest(BASE/'coverage_v1.json'),oof_sha256=digest(BASE/'oof_predictions_v1.json.gz'),
+             gate_A=coverage['gate_A'],coverage=coverage['coverage'],exposure=exposure_accounting(coverage['outcomes']),gap_total=total,secondary_brier_gain=secondary,
+             arm_risks={},calibration={},skipped_stages=pending,missing_predictions=0,temperature_K=413)
+    reason=None
+    if not total['passed']:reason='NO_DEMONSTRATED_INFORMATION_GAP'
+    elif (BASE/'oof_BC_v1.json.gz').exists():
+        with gzip.open(BASE/'oof_BC_v1.json.gz','rt') as inp:other=json.load(inp)
+        rhs={identity(r):r for r in other['rows']}
+        if set(rhs)!=set(seen) or len(rhs)!=len(other['rows']):raise ValueError('B/C origin mismatch')
+        for r in rows:r['predictions'].update(rhs[identity(r)]['predictions'])
+        out.update(gap_residual=effect(rows,'B','E','nll',.02),global_contribution=effect(rows,'A','B'),named_coordinate_contribution=effect(rows,'B','C','nll',0))
+        out['named_coordinate_contribution']['passed']=out['named_coordinate_contribution']['low']>0
+        pending.update(B='COMPLETE',C='COMPLETE')
+        if not out['gap_residual']['passed']:reason='NO_DEMONSTRATED_RESIDUAL_GAP'
+        elif not out['named_coordinate_contribution']['passed']:reason='NAMED_COORDINATES_NOT_ESTABLISHED'
+    contract=Contract(**spec()['statistics']['contract']);clusters=[r['cluster'] for r in rows];target=np.array([r['outcome_bin'] for r in rows])
+    for arm in rows[0]['predictions']:
+        pmf=np.array([r['predictions'][arm] for r in rows]);nll,brier=risks(pmf,target)
+        out['arm_risks'][arm]={metric:dict(zip(('mean','low','high','clusters'),cluster_interval(value,clusters,contract),strict=True)) for metric,value in [('nll',nll),('cause_specific_brier',brier)]}
+        cdf=np.cumsum(pmf[:,:42].reshape(-1,3,14),axis=-1);cal=[]
+        for lead in (4,8,14):
+            for cause in range(3):
+                truth=((target//14)==cause)&(target%14<lead)&(target<42);p=cdf[:,cause,lead-1]
+                macro=lambda a:float(np.mean([np.mean(a[np.array(clusters)==c]) for c in sorted(set(clusters))]))
+                bins=[]
+                for lo,hi in zip(np.arange(0,1,.2),np.arange(.2,1.01,.2),strict=True):
+                    ix=(p>=lo)&((p<hi) if hi<1 else (p<=hi))
+                    bins.append(dict(low=float(lo),high=float(hi),origins=int(ix.sum()),clusters=len(set(np.array(clusters)[ix])),mean_probability=float(p[ix].mean()) if ix.any() else None,observed_fraction=float(truth[ix].mean()) if ix.any() else None))
+                cal.append(dict(lead_ns=lead,cause=cause,equal_cluster_mean_probability=macro(p),equal_cluster_observed_fraction=macro(truth),diagnostic_origin_weighted_bins=bins))
+        out['calibration'][arm]=cal
+    name='summary_v2.json' if (BASE/'summary_v1.json').exists() else 'summary_v1.json'
+    static=read(BASE/'static_v1.json')
+    consumed=dict(static_wall_seconds=static['wall_seconds'],static_cpu_seconds=static['cpu_seconds'],coverage_wall_seconds=coverage['wall_seconds'],coverage_cpu_seconds=coverage['cpu_seconds'],provenance_correction=coverage.get('provenance_correction'),feature_wall_seconds=features['wall_seconds'],feature_cpu_seconds=features['cpu_seconds'],A_E_predictive_wall_seconds=raw['wall_seconds'],A_E_predictive_cpu_seconds=raw['cpu_seconds'])
+    if (BASE/'oof_BC_v1.json.gz').exists():consumed.update(B_C_predictive_wall_seconds=other['wall_seconds'],B_C_predictive_cpu_seconds=other['cpu_seconds'])
+    consumed['absolute_deadline_utc']=spec()['deadline_utc'];consumed['predictive_budget']=read(BASE/'fit_budget_v1.json')
+    out['resources']=consumed
+    write(BASE/name,out)
+    if reason:
+        write(BASE/'decision_v1.json',dict(project_recommendation='SCIENTIFIC_NO_GO',reason_code=reason,summary_path=str(BASE/name),summary_sha256=digest(BASE/name),
+            precise_reason='Registered lower confidence-bound requirement failed; mandatory hierarchical stop. No secondary endpoint, subgroup, added coordinate/model tuning or other dataset may rescue this result.',
+            scientific_limit='Finite empirical probe and finite sample: failure does not establish exact history sufficiency or falsify non-Markovian protein dynamics.',
+            practically_meaningful_total_improvement_compatible_with_CI=total['high']>=.02,
+            gate_A=coverage['gate_A'],gate_B=total,skipped_stages=pending,active_research='FROZEN_PENDING_PI_REVIEW',archive_action='Preserve code/data/checkpoints/negative evidence; no automatic subsequent goal, simulation or broad search',
+            resources=consumed,goal4_2_started=False,formal_admission=False,downloads=0,GPU_training=0,new_MD=0,sealed_confirmation_native_access=0))
+    print('TOTAL GAP',total['mean'],total['low'],total['high'],'PASS',total['passed'],'reason',reason or 'Further mandatory gate required',flush=True)
+
+
 if __name__=='__main__':
-    parser=ArgumentParser();parser.add_argument('stage',choices=['static','coverage']);args=parser.parse_args()
-    {'static':freeze_static,'coverage':coverage}[args.stage]()
+    parser=ArgumentParser();parser.add_argument('stage',choices=['static','coverage','summarize']);args=parser.parse_args()
+    {'static':freeze_static,'coverage':coverage,'summarize':summarize}[args.stage]()

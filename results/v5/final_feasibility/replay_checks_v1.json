@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "model_replays": [
+    {
+      "arm": "A",
+      "fold": 0,
+      "heldout_index": 1,
+      "max_abs_error": 0.0
+    },
+    {
+      "arm": "E",
+      "fold": 0,
+      "heldout_index": 1,
+      "max_abs_error": 0.0
+    },
+    {
+      "arm": "A",
+      "fold": 1,
+      "heldout_index": 28,
+      "max_abs_error": 0.0
+    },
+    {
+      "arm": "E",
+      "fold": 1,
+      "heldout_index": 28,
+      "max_abs_error": 0.0
+    },
+    {
+      "arm": "A",
+      "fold": 2,
+      "heldout_index": 11,
+      "max_abs_error": 0.0
+    },
+    {
+      "arm": "E",
+      "fold": 2,
+      "heldout_index": 11,
+      "max_abs_error": 0.0
+    },
+    {
+      "arm": "A",
+      "fold": 3,
+      "heldout_index": 24,
+      "max_abs_error": 0.0
+    },
+    {
+      "arm": "E",
+      "fold": 3,
+      "heldout_index": 24,
+      "max_abs_error": 0.0
+    },
+    {
+      "arm": "A",
+      "fold": 4,
+      "heldout_index": 0,
+      "max_abs_error": 0.0
+    },
+    {
+      "arm": "E",
+      "fold": 4,
+      "heldout_index": 0,
+      "max_abs_error": 0.0
+    }
+  ],
+  "source_sha256": "4892ec7a73a77c9b54370c2aead624fa7328ec79771f1131d29dfc911bef6735",
+  "fit_source_commit": "3cef70a5308dbfd2858fe02d183a18e5f62fec7b",
+  "all_outer_inner_clusters_disjoint": true,
+  "selected_scalers_finite": true
+}

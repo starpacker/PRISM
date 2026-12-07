@@ -1,0 +1,1455 @@
+{
+  "schema": "prism-final-feasibility-summary-v1",
+  "spec_sha256": "0567b6bb87eaf6ecdb50232a78688f035d3ffc24bbfdbb67022c0b5b082920b0",
+  "coverage_sha256": "ce27f2aadfc3376dcddaef504d28b51b196514d68d4b9e8eac41855603bc0a5d",
+  "oof_sha256": "1a6ce0e238fed650e35b142ca10ae1fee493f50899b5e90fb97de98d2db3b001",
+  "gate_A": {
+    "passed": true,
+    "checks": {
+      "clusters": true,
+      "A_events": true,
+      "B_events": true,
+      "A_event_clusters": true,
+      "B_event_clusters": true,
+      "eligible_origins": true,
+      "censoring": true
+    }
+  },
+  "coverage": {
+    "clusters": 233,
+    "eligible_origins": 650,
+    "A_events": 80,
+    "B_events": 117,
+    "A_clusters": 60,
+    "B_clusters": 89,
+    "censoring_rate": 0.6938461538461539
+  },
+  "exposure": {
+    "initial_state_ineligible": 1354,
+    "complete_eligible": 650,
+    "genuinely_unresolved": 0
+  },
+  "gap_total": {
+    "mean": -0.23660315642215404,
+    "low": -0.3465086303463413,
+    "high": -0.1347786115639338,
+    "clusters": 233,
+    "origins": 650,
+    "metric": "nll",
+    "contrast": "A-E",
+    "margin": 0.02,
+    "passed": false,
+    "cluster_values": {
+      "ATLAS:1j77_A": 0.17697606879277586,
+      "ATLAS:1ka1_A": -0.4342333505477281,
+      "ATLAS:1kop_A": -0.07757670516741738,
+      "ATLAS:1l5o_A": -0.487321400126443,
+      "ATLAS:1ouw_C": -0.12970980986874242,
+      "ATLAS:1qb7_A": 0.3090417967876162,
+      "ATLAS:1utg_A": -0.028736134284589692,
+      "ATLAS:1z2u_A": 0.4962201701124065,
+      "ATLAS:2fhz_A": 1.211049990803239,
+      "ATLAS:2fma_A": 0.4292812049016625,
+      "ATLAS:2z0x_A": -0.5593048774505811,
+      "ATLAS:2zfz_D": -0.12958185350268403,
+      "ATLAS:3bzl_D": 0.7086673593092039,
+      "ATLAS:6a9a_A": 0.031336970365844485,
+      "mdCATH:1bwvS00": -0.77690877822139,
+      "mdCATH:1byfA00": 0.4077711670589308,
+      "mdCATH:1c3yA00": -0.4386694342045052,
+      "mdCATH:1c8uA01": -2.196087074703462,
+      "mdCATH:1cjxB02": -0.3544597884039833,
+      "mdCATH:1d2nA02": 0.03284225356811121,
+      "mdCATH:1d9sA00": -0.004777515687992599,
+      "mdCATH:1divA02": -0.06238219325599981,
+      "mdCATH:1e6dM01": -0.30926714180846915,
+      "mdCATH:1eyuA00": -2.2098318249762228,
+      "mdCATH:1f7uA02": -0.22269866557877938,
+      "mdCATH:1ffsB00": 0.242385366009651,
+      "mdCATH:1fod100": -0.16827262172187307,
+      "mdCATH:1fs0E01": 0.02401939876533453,
+      "mdCATH:1gccA00": 0.3046768079215951,
+      "mdCATH:1gnlA01": 0.08457293805459068,
+      "mdCATH:1gtvA00": 0.18368554381986346,
+      "mdCATH:1gwcA02": -0.1898582345169717,
+      "mdCATH:1h8uB00": 0.159661381776965,
+      "mdCATH:1hciA03": 0.7534282434869506,
+      "mdCATH:1hluP00": 0.7329396643461026,
+      "mdCATH:1htwA00": 0.6656149864233099,
+      "mdCATH:1i1iP02": 0.07177658973520297,
+      "mdCATH:1iapA00": -0.47243000172074917,
+      "mdCATH:1inlC02": -1.8145721408764368,
+      "mdCATH:1iufA02": -3.1197921704972136,
+      "mdCATH:1j5sA02": -2.2834155040620225,
+      "mdCATH:1ja8A02": -0.6536073415095642,
+      "mdCATH:1k3eB02": 0.4758751113347687,
+      "mdCATH:1kgyA00": -0.015773261909735558,
+      "mdCATH:1khmA00": 0.2935812971965792,
+      "mdCATH:1kxlA00": -0.08764594200494263,
+      "mdCATH:1lmlA01": -0.12878126058393838,
+      "mdCATH:1lo7A00": -0.06399646790691552,
+      "mdCATH:1loxA03": 0.19287197769172781,
+      "mdCATH:1m06G00": -0.2602921891824034,
+      "mdCATH:1m56C01": 0.8087365221724325,
+      "mdCATH:1m5yA01": 0.5096815597757307,
+      "mdCATH:1mtpA02": -0.9048918235309586,
+      "mdCATH:1n88A00": -0.9552993980600215,
+      "mdCATH:1nztA01": -1.1408652453010362,
+      "mdCATH:1poxA01": 0.11698793369605201,
+      "mdCATH:1qhhA00": 0.3489326123354004,
+      "mdCATH:1qltA03": -0.11378839687877622,
+      "mdCATH:1qq3A00": 0.16646044698238852,
+      "mdCATH:1r6bX03": 0.18248558427345696,
+      "mdCATH:1s3zA00": -1.002018570304759,
+      "mdCATH:1sqgA01": -0.24044828936793872,
+      "mdCATH:1szhA01": -0.015055674744973713,
+      "mdCATH:1t0iA00": -0.06478270148788737,
+      "mdCATH:1uajA02": -0.6648930119932014,
+      "mdCATH:1v77A00": -0.635843232891125,
+      "mdCATH:1v8cA01": -0.112940466647976,
+      "mdCATH:1v9vA01": -0.8202272162928008,
+      "mdCATH:1vw4400": 0.9750559128997738,
+      "mdCATH:1vynA00": -0.6075107618247602,
+      "mdCATH:1w36B04": -0.010292188535543053,
+      "mdCATH:1whbA01": -0.13995518594472678,
+      "mdCATH:1wnhA01": -0.7441735815503611,
+      "mdCATH:1wxvA01": -1.4253328912608945,
+      "mdCATH:1wxwA01": -0.15220967748996392,
+      "mdCATH:1x74A04": 0.10333507684336285,
+      "mdCATH:1xhbA02": -1.0285454023673184,
+      "mdCATH:1y9xA01": 0.19998794051020347,
+      "mdCATH:1yfnA00": 0.19512945572072415,
+      "mdCATH:1yt3A02": -0.7982540808960064,
+      "mdCATH:1zujA00": 0.3026856107262133,
+      "mdCATH:2a06B02": 0.26211027066304854,
+      "mdCATH:2a3vB01": -0.35002562854967145,
+      "mdCATH:2a6hC03": -0.09184491649615202,
+      "mdCATH:2ar3B00": 0.0940035979072239,
+      "mdCATH:2azkA00": 0.04466425647234543,
+      "mdCATH:2bgoA00": -0.020446872057297723,
+      "mdCATH:2bvlA03": -3.8864565302260363,
+      "mdCATH:2c1dA02": -0.8116405629492125,
+      "mdCATH:2ch0A01": 0.18954661386975735,
+      "mdCATH:2cndA01": 1.1581387168900221,
+      "mdCATH:2dixA01": -0.20050553193348802,
+      "mdCATH:2e1tA01": -0.11401330436091592,
+      "mdCATH:2ec4A00": 0.6062237647281057,
+      "mdCATH:2egvA01": 0.01372862559390886,
+      "mdCATH:2ei9A00": 0.14498820626796757,
+      "mdCATH:2fhfA01": -0.22996133986504394,
+      "mdCATH:2fnuB02": -0.9465467982550959,
+      "mdCATH:2g2bA01": 0.21495428451170148,
+      "mdCATH:2gauA02": -0.5590143567053688,
+      "mdCATH:2gscE00": 0.16947508666507982,
+      "mdCATH:2h6tA02": -0.501649179706984,
+      "mdCATH:2hekA01": -0.2167729137518295,
+      "mdCATH:2hivA03": -1.0667036656385378,
+      "mdCATH:2hvrA03": -0.5435317934243049,
+      "mdCATH:2issC00": -0.04763022236663528,
+      "mdCATH:2ivgA01": 0.08954873626928876,
+      "mdCATH:2j48A00": -0.3626246429689606,
+      "mdCATH:2k2wA00": -0.9791293487725885,
+      "mdCATH:2kq1A01": 0.37337416487917086,
+      "mdCATH:2l55A00": -0.01575338699804356,
+      "mdCATH:2l9fA00": -0.4744543509656837,
+      "mdCATH:2lcjA00": 0.31997894143237793,
+      "mdCATH:2lfvA00": 0.4148304882502722,
+      "mdCATH:2ll0A00": 0.13851714301989437,
+      "mdCATH:2mkjA02": 0.17717312116951195,
+      "mdCATH:2mtcA00": 0.30959297071448616,
+      "mdCATH:2npuA00": 0.30043644943191755,
+      "mdCATH:2nqlA02": -0.005793489807658467,
+      "mdCATH:2nteA02": -2.3833676427088464,
+      "mdCATH:2nxvA01": -0.6740247617137368,
+      "mdCATH:2o8bA04": -0.21461803323712716,
+      "mdCATH:2obkA00": 0.23604916710120183,
+      "mdCATH:2q8rE00": -3.154908608147183,
+      "mdCATH:2qenA01": -0.8926728973160833,
+      "mdCATH:2qfzA02": -0.24783763825806412,
+      "mdCATH:2qi2A03": 2.2650527058401257,
+      "mdCATH:2r7dA01": -1.0685034726189546,
+      "mdCATH:2rhqB03": 0.13219111244328433,
+      "mdCATH:2v0rA00": -0.11046753006574198,
+      "mdCATH:2v7gA02": 0.5129637134361671,
+      "mdCATH:2vqeD02": -0.15890360827337444,
+      "mdCATH:2vz8A03": -1.3244754288478173,
+      "mdCATH:2wpvE00": 0.78193743474762,
+      "mdCATH:2y2zA02": -0.21106627826948562,
+      "mdCATH:2ys4A01": 0.20669601983838182,
+      "mdCATH:2z0fA04": -0.23286110806658775,
+      "mdCATH:2z4tA01": 0.5461328834746979,
+      "mdCATH:2zihC00": -0.06852745375348389,
+      "mdCATH:2zl1A00": -0.2299251834447067,
+      "mdCATH:2zuxA01": -0.22768166361476627,
+      "mdCATH:2zw5A01": -0.11865390821270805,
+      "mdCATH:2zyrA01": 0.0370481212058355,
+      "mdCATH:3a57A00": -0.09770701188704556,
+      "mdCATH:3et4A00": 0.22862707513357036,
+      "mdCATH:3evnA02": -0.015360877827887115,
+      "mdCATH:3f8mA01": 0.12142831350531151,
+      "mdCATH:3gs3A00": -0.06781661366557813,
+      "mdCATH:3h6rA00": 0.04857456015684786,
+      "mdCATH:3hl8A03": 1.2672474588189142,
+      "mdCATH:3hzrA01": -1.442883494899736,
+      "mdCATH:3jb9H00": 0.5542321715851295,
+      "mdCATH:3jvvA01": -0.0742360753655913,
+      "mdCATH:3km5A00": 0.059435131270107765,
+      "mdCATH:3kygA01": 0.290286068755337,
+      "mdCATH:3lb9A00": -0.182384169637782,
+      "mdCATH:3lcrB00": 0.06900901026382836,
+      "mdCATH:3loyA02": 0.2389041468920586,
+      "mdCATH:3ly7A01": -4.383183001654622,
+      "mdCATH:3mzkB03": 0.015451950301396344,
+      "mdCATH:3n6rA03": 0.10232194772420126,
+      "mdCATH:3ngkA00": 0.12028773990405668,
+      "mdCATH:3nv0A00": 0.08314356733471404,
+      "mdCATH:3o3mB02": -1.185611454457571,
+      "mdCATH:3ogdA01": 0.17128815766299943,
+      "mdCATH:3pr9A00": 0.29752460386082713,
+      "mdCATH:3q3eA03": -0.039104568596653344,
+      "mdCATH:3q3qA02": -0.22330856585952316,
+      "mdCATH:3q9lA00": 0.06193536609048873,
+      "mdCATH:3qauA02": -0.6355515840963174,
+      "mdCATH:3qfmA00": 0.08556308891762998,
+      "mdCATH:3rfyA02": 0.3609193278644305,
+      "mdCATH:3syxA00": 0.07405827069351223,
+      "mdCATH:3tacB01": 0.2690251560308275,
+      "mdCATH:3tufB00": -2.3219325030729294,
+      "mdCATH:3ut4A00": -0.31551104176654854,
+      "mdCATH:3vsmA01": -0.12327556247100754,
+      "mdCATH:3x0uB01": -0.2797734274043609,
+      "mdCATH:3zgzD04": -2.6710615942403493,
+      "mdCATH:4a47A00": -0.8490353198920513,
+      "mdCATH:4agrB00": 0.036599057249714795,
+      "mdCATH:4akgA02": 0.19834431889802148,
+      "mdCATH:4annA00": -0.18663758434988678,
+      "mdCATH:4ap5A01": -0.3389776290493036,
+      "mdCATH:4atgA00": -0.5194135246788493,
+      "mdCATH:4baxA01": 0.1892410893048969,
+      "mdCATH:4beqA02": -0.2832220379302414,
+      "mdCATH:4cqiA00": -0.41394796105826986,
+      "mdCATH:4cu5A00": -0.9949637870073165,
+      "mdCATH:4dhiB02": 0.386492106249621,
+      "mdCATH:4dohB02": 0.14199138713206547,
+      "mdCATH:4e79A02": -0.8361520843071593,
+      "mdCATH:4ejqA02": 0.1287494061421357,
+      "mdCATH:4etmB00": -0.06858821974376847,
+      "mdCATH:4guaA01": 0.2786421045983428,
+      "mdCATH:4hwiB01": 0.6166445844540749,
+      "mdCATH:4ij7A00": -0.19984766952245842,
+      "mdCATH:4ilyA02": -0.9047105480353793,
+      "mdCATH:4ipaA02": -2.6043717832983537,
+      "mdCATH:4it4A02": -0.5847421544648386,
+      "mdCATH:4jc0A02": -1.5649262548263025,
+      "mdCATH:4jmfB00": 0.016932806460639202,
+      "mdCATH:4jzjC01": -0.6567646454583091,
+      "mdCATH:4k3cA02": 0.2313563694967101,
+      "mdCATH:4k90A01": -0.3784843012680111,
+      "mdCATH:4ktyB04": 0.3541057870019387,
+      "mdCATH:4l4qA03": -0.2043264454013242,
+      "mdCATH:4mtlA00": -1.9551514250817186,
+      "mdCATH:4nh0A03": 0.926836590069068,
+      "mdCATH:4nl4H01": 0.22255692417861522,
+      "mdCATH:4ns5A02": -0.4105400106769182,
+      "mdCATH:4nxjB00": -0.20401538123795326,
+      "mdCATH:4oelA02": -1.5762641820829923,
+      "mdCATH:4oq1A02": 0.41326666447761173,
+      "mdCATH:4q2sA00": -0.05331322083316566,
+      "mdCATH:4tpsA00": -0.6351539416571277,
+      "mdCATH:4uejA02": 1.0408216976161624,
+      "mdCATH:4y5tB00": 0.05902203618402102,
+      "mdCATH:4zasA02": 0.6290849101971787,
+      "mdCATH:4zevA02": -0.7051006181499386,
+      "mdCATH:5a0wD02": -0.10122801543830308,
+      "mdCATH:5ahyA00": -0.8948467412182202,
+      "mdCATH:5c71A02": -0.9941582333728956,
+      "mdCATH:5cvrA02": -0.9533644393148792,
+      "mdCATH:5e3iA02": 0.08814443351915173,
+      "mdCATH:5f47B00": -1.071034365961628,
+      "mdCATH:5f64A02": -0.3153572343073918,
+      "mdCATH:5fszA00": -0.21718872963509503,
+      "mdCATH:5fusA01": 0.3344304612155642,
+      "mdCATH:5gan800": 0.10138461070634235,
+      "mdCATH:5iwhA00": 0.30986786346778117,
+      "mdCATH:5jeaJ03": 0.3291659298646351,
+      "mdCATH:5k24C00": -0.5837556684694264
+    }
+  },
+  "secondary_brier_gain": {
+    "mean": -0.0058895782886129455,
+    "low": -0.010339046837356433,
+    "high": -0.001630803337039735,
+    "clusters": 233,
+    "origins": 650,
+    "metric": "brier",
+    "contrast": "A-E",
+    "margin": null,
+    "passed": false,
+    "cluster_values": {
+      "ATLAS:1j77_A": 0.006223936860275052,
+      "ATLAS:1ka1_A": -0.010870552613714963,
+      "ATLAS:1kop_A": -0.0008464978734673912,
+      "ATLAS:1l5o_A": -0.010983549843194662,
+      "ATLAS:1ouw_C": -0.0006505601638781125,
+      "ATLAS:1qb7_A": 0.0031536997338418673,
+      "ATLAS:1utg_A": 0.0027906061500082707,
+      "ATLAS:1z2u_A": 0.019035319764998046,
+      "ATLAS:2fhz_A": 0.02909197632639306,
+      "ATLAS:2fma_A": 0.0195505759335299,
+      "ATLAS:2z0x_A": -0.020785022363390835,
+      "ATLAS:2zfz_D": 0.003875010028611861,
+      "ATLAS:3bzl_D": 0.012842714601201372,
+      "ATLAS:6a9a_A": 0.0006077505028389004,
+      "mdCATH:1bwvS00": -0.006863248238893873,
+      "mdCATH:1byfA00": 0.028217503641973635,
+      "mdCATH:1c3yA00": -0.011775700450080709,
+      "mdCATH:1c8uA01": -0.07742215913728726,
+      "mdCATH:1cjxB02": -0.008539688545512986,
+      "mdCATH:1d2nA02": 0.017393817995220273,
+      "mdCATH:1d9sA00": -0.0032524586253892852,
+      "mdCATH:1divA02": -0.013612978018792998,
+      "mdCATH:1e6dM01": 0.012703834100820682,
+      "mdCATH:1eyuA00": -0.18496792803790685,
+      "mdCATH:1f7uA02": -0.010117288581528822,
+      "mdCATH:1ffsB00": 0.02273012157273746,
+      "mdCATH:1fod100": 0.008043506668433564,
+      "mdCATH:1fs0E01": 0.0033571592656044167,
+      "mdCATH:1gccA00": 0.00920031621865497,
+      "mdCATH:1gnlA01": 0.0047290448597359005,
+      "mdCATH:1gtvA00": 0.006338252262260112,
+      "mdCATH:1gwcA02": -0.015351536783322735,
+      "mdCATH:1h8uB00": 0.009059904345896916,
+      "mdCATH:1hciA03": 0.017926195202510254,
+      "mdCATH:1hluP00": 0.06521834275086613,
+      "mdCATH:1htwA00": 0.025721137264082306,
+      "mdCATH:1i1iP02": -0.007187471114209168,
+      "mdCATH:1iapA00": -0.009979836052212449,
+      "mdCATH:1inlC02": -0.05405592135640547,
+      "mdCATH:1iufA02": -0.05230723546968794,
+      "mdCATH:1j5sA02": -0.16153271286975335,
+      "mdCATH:1ja8A02": -0.01618733386156214,
+      "mdCATH:1k3eB02": 0.0374917267286111,
+      "mdCATH:1kgyA00": -0.0021600148139221524,
+      "mdCATH:1khmA00": 0.027359124696325697,
+      "mdCATH:1kxlA00": -0.01014886291731009,
+      "mdCATH:1lmlA01": -0.01776195052394919,
+      "mdCATH:1lo7A00": 0.007859476737436982,
+      "mdCATH:1loxA03": 0.002292409593339123,
+      "mdCATH:1m06G00": -0.00772079837250921,
+      "mdCATH:1m56C01": 0.0371142433970316,
+      "mdCATH:1m5yA01": -0.007996212628492216,
+      "mdCATH:1mtpA02": -0.05122765298666895,
+      "mdCATH:1n88A00": -0.14264427458184725,
+      "mdCATH:1nztA01": -0.04149165832149185,
+      "mdCATH:1poxA01": 0.005376728464733274,
+      "mdCATH:1qhhA00": 0.017578314205688512,
+      "mdCATH:1qltA03": -0.002891848245722682,
+      "mdCATH:1qq3A00": 0.003553373076335846,
+      "mdCATH:1r6bX03": 0.0948940129653984,
+      "mdCATH:1s3zA00": -0.020526848533181423,
+      "mdCATH:1sqgA01": 0.015448552436931445,
+      "mdCATH:1szhA01": -0.002175780315111689,
+      "mdCATH:1t0iA00": -0.001038241307075627,
+      "mdCATH:1uajA02": -0.061441589782101354,
+      "mdCATH:1v77A00": -0.030315523297498658,
+      "mdCATH:1v8cA01": 0.0024560543315173475,
+      "mdCATH:1v9vA01": -0.055817456255389114,
+      "mdCATH:1vw4400": 0.0145555300983478,
+      "mdCATH:1vynA00": -0.04724621858969329,
+      "mdCATH:1w36B04": 0.009200111657593301,
+      "mdCATH:1whbA01": -0.026199828074431088,
+      "mdCATH:1wnhA01": -0.0009589795479817573,
+      "mdCATH:1wxvA01": -0.016846114655873014,
+      "mdCATH:1wxwA01": -0.007689075494462336,
+      "mdCATH:1x74A04": 0.014723000197430114,
+      "mdCATH:1xhbA02": 0.005379300519857355,
+      "mdCATH:1y9xA01": 0.009988856458955227,
+      "mdCATH:1yfnA00": -0.020512167674220722,
+      "mdCATH:1yt3A02": -0.06194796054383442,
+      "mdCATH:1zujA00": 0.010056201413288344,
+      "mdCATH:2a06B02": 0.003790452111114294,
+      "mdCATH:2a3vB01": -0.024466182383838145,
+      "mdCATH:2a6hC03": 0.0009645923998955778,
+      "mdCATH:2ar3B00": 0.013421579455495096,
+      "mdCATH:2azkA00": 0.00242867752553909,
+      "mdCATH:2bgoA00": 0.0002656744000753419,
+      "mdCATH:2bvlA03": -0.06483851812307295,
+      "mdCATH:2c1dA02": -0.019852391672217636,
+      "mdCATH:2ch0A01": 0.00978184654544011,
+      "mdCATH:2cndA01": -0.03970776355638675,
+      "mdCATH:2dixA01": -0.011417737984099277,
+      "mdCATH:2e1tA01": -0.002708896505339385,
+      "mdCATH:2ec4A00": -0.0030054067721853144,
+      "mdCATH:2egvA01": 0.0012215004594064412,
+      "mdCATH:2ei9A00": 0.003654976660402735,
+      "mdCATH:2fhfA01": -0.009507192624781812,
+      "mdCATH:2fnuB02": 0.03343675257105949,
+      "mdCATH:2g2bA01": 0.010349457661475664,
+      "mdCATH:2gauA02": -0.011932996437268651,
+      "mdCATH:2gscE00": 0.029626518613788542,
+      "mdCATH:2h6tA02": 0.00914259573808263,
+      "mdCATH:2hekA01": -0.01285646676613874,
+      "mdCATH:2hivA03": -0.04006720700526932,
+      "mdCATH:2hvrA03": -0.03073654667535422,
+      "mdCATH:2issC00": 0.00026620011077560035,
+      "mdCATH:2ivgA01": -0.0001745520674182414,
+      "mdCATH:2j48A00": -0.009609697172072874,
+      "mdCATH:2k2wA00": -0.07973159010687365,
+      "mdCATH:2kq1A01": 0.007466151675837793,
+      "mdCATH:2l55A00": -0.002927563491162041,
+      "mdCATH:2l9fA00": -0.007307742106917921,
+      "mdCATH:2lcjA00": 0.009064078923798412,
+      "mdCATH:2lfvA00": 0.017725111708413212,
+      "mdCATH:2ll0A00": 0.0016732785744674923,
+      "mdCATH:2mkjA02": 0.026326271760391047,
+      "mdCATH:2mtcA00": 0.030615912627436598,
+      "mdCATH:2npuA00": 0.014025604784390529,
+      "mdCATH:2nqlA02": 0.011024671614303762,
+      "mdCATH:2nteA02": -0.09011921440776363,
+      "mdCATH:2nxvA01": -0.01793748073648917,
+      "mdCATH:2o8bA04": -0.007042928929767878,
+      "mdCATH:2obkA00": 0.017637716202663457,
+      "mdCATH:2q8rE00": -0.0956469043342063,
+      "mdCATH:2qenA01": -0.000620963108840196,
+      "mdCATH:2qfzA02": -0.018350730736882273,
+      "mdCATH:2qi2A03": 0.07411323272930721,
+      "mdCATH:2r7dA01": 0.0009590657506392056,
+      "mdCATH:2rhqB03": 0.00843896083533811,
+      "mdCATH:2v0rA00": -0.004439239551857771,
+      "mdCATH:2v7gA02": 0.027464275561279256,
+      "mdCATH:2vqeD02": -0.01362718484770808,
+      "mdCATH:2vz8A03": -0.029108433838806836,
+      "mdCATH:2wpvE00": 0.0540736690562294,
+      "mdCATH:2y2zA02": 0.00113453170978434,
+      "mdCATH:2ys4A01": 0.004089434330865146,
+      "mdCATH:2z0fA04": -0.008829747566709258,
+      "mdCATH:2z4tA01": -0.010433938276739933,
+      "mdCATH:2zihC00": -0.006048749249260158,
+      "mdCATH:2zl1A00": -0.02172807306743635,
+      "mdCATH:2zuxA01": -0.0062513579485295265,
+      "mdCATH:2zw5A01": -0.006917669341089885,
+      "mdCATH:2zyrA01": 0.0013679642750363998,
+      "mdCATH:3a57A00": 0.012899328717964377,
+      "mdCATH:3et4A00": 0.006376797893086154,
+      "mdCATH:3evnA02": -7.504627708956543e-05,
+      "mdCATH:3f8mA01": 0.0014455014468049722,
+      "mdCATH:3gs3A00": -0.0037655793446347294,
+      "mdCATH:3h6rA00": 0.0013940485742278512,
+      "mdCATH:3hl8A03": 0.04975504907531557,
+      "mdCATH:3hzrA01": -0.053413460771932625,
+      "mdCATH:3jb9H00": 0.021673577080397854,
+      "mdCATH:3jvvA01": -0.003055482713295563,
+      "mdCATH:3km5A00": 0.001210017085185006,
+      "mdCATH:3kygA01": 0.012655910399802489,
+      "mdCATH:3lb9A00": -0.004808521193303974,
+      "mdCATH:3lcrB00": 0.0031602295884387956,
+      "mdCATH:3loyA02": 0.011021451007761559,
+      "mdCATH:3ly7A01": -0.09555231743221582,
+      "mdCATH:3mzkB03": 0.007049998197609153,
+      "mdCATH:3n6rA03": 0.006944989266321551,
+      "mdCATH:3ngkA00": 0.008276588679417534,
+      "mdCATH:3nv0A00": 0.002349139860826888,
+      "mdCATH:3o3mB02": -0.05039076934142857,
+      "mdCATH:3ogdA01": 0.006139915720364764,
+      "mdCATH:3pr9A00": 0.021462984617626874,
+      "mdCATH:3q3eA03": 0.01947182338211001,
+      "mdCATH:3q3qA02": -0.008766935397246095,
+      "mdCATH:3q9lA00": 0.0011937259168244656,
+      "mdCATH:3qauA02": -0.0034862189691210513,
+      "mdCATH:3qfmA00": 0.001816666351257299,
+      "mdCATH:3rfyA02": 0.02770287952764422,
+      "mdCATH:3syxA00": 0.003492973874887586,
+      "mdCATH:3tacB01": 0.009212893371440455,
+      "mdCATH:3tufB00": -0.07639071341196164,
+      "mdCATH:3ut4A00": -0.003798744091312617,
+      "mdCATH:3vsmA01": 0.004771291213097356,
+      "mdCATH:3x0uB01": -0.021785162611335184,
+      "mdCATH:3zgzD04": -0.006003614322171558,
+      "mdCATH:4a47A00": -0.02235268662311206,
+      "mdCATH:4agrB00": 0.0007560925976171545,
+      "mdCATH:4akgA02": 0.011271480182184991,
+      "mdCATH:4annA00": -0.009700553935756587,
+      "mdCATH:4ap5A01": -0.027609134838721308,
+      "mdCATH:4atgA00": -0.01809994052342242,
+      "mdCATH:4baxA01": 0.00789519628875458,
+      "mdCATH:4beqA02": -0.009508185019516061,
+      "mdCATH:4cqiA00": -0.017080321959171012,
+      "mdCATH:4cu5A00": -0.015358025519395233,
+      "mdCATH:4dhiB02": 0.019127380073756486,
+      "mdCATH:4dohB02": 0.0026748575539341265,
+      "mdCATH:4e79A02": -0.02259657536885512,
+      "mdCATH:4ejqA02": 0.009686060054215016,
+      "mdCATH:4etmB00": -0.003618532148745139,
+      "mdCATH:4guaA01": 0.01743404326018899,
+      "mdCATH:4hwiB01": -0.011493312308405196,
+      "mdCATH:4ij7A00": -0.0016302755639252947,
+      "mdCATH:4ilyA02": -0.023846013387950206,
+      "mdCATH:4ipaA02": -0.10979433767956379,
+      "mdCATH:4it4A02": 0.0038157419408699333,
+      "mdCATH:4jc0A02": 0.07105744861539195,
+      "mdCATH:4jmfB00": 0.009521550356424295,
+      "mdCATH:4jzjC01": -0.03556945877939236,
+      "mdCATH:4k3cA02": 0.01123028175796524,
+      "mdCATH:4k90A01": 0.005115346879080658,
+      "mdCATH:4ktyB04": 0.017780184890537478,
+      "mdCATH:4l4qA03": 0.0057930875210822205,
+      "mdCATH:4mtlA00": -0.02250878297758563,
+      "mdCATH:4nh0A03": 0.009711475961664611,
+      "mdCATH:4nl4H01": 0.006585134264389248,
+      "mdCATH:4ns5A02": -0.02220161577446042,
+      "mdCATH:4nxjB00": -0.017170088945810236,
+      "mdCATH:4oelA02": -0.057429918610126224,
+      "mdCATH:4oq1A02": 0.003333982723654964,
+      "mdCATH:4q2sA00": -0.01526910018782278,
+      "mdCATH:4tpsA00": -0.04354658243937889,
+      "mdCATH:4uejA02": 0.08146690679583488,
+      "mdCATH:4y5tB00": 0.002502027105564691,
+      "mdCATH:4zasA02": 0.030341172882529396,
+      "mdCATH:4zevA02": -0.0215746996344882,
+      "mdCATH:5a0wD02": 0.006499018087220712,
+      "mdCATH:5ahyA00": -0.03943056311791873,
+      "mdCATH:5c71A02": -0.05365149303409893,
+      "mdCATH:5cvrA02": -0.03692998918420023,
+      "mdCATH:5e3iA02": 0.009986735239016463,
+      "mdCATH:5f47B00": -0.04321605946332201,
+      "mdCATH:5f64A02": 0.000825130718057001,
+      "mdCATH:5fszA00": -0.0045606206945354374,
+      "mdCATH:5fusA01": 0.02475119946280745,
+      "mdCATH:5gan800": 0.005194897334305659,
+      "mdCATH:5iwhA00": 0.014472115826000446,
+      "mdCATH:5jeaJ03": 0.0037078207156621555,
+      "mdCATH:5k24C00": -0.015935152133815512
+    }
+  },
+  "arm_risks": {
+    "A": {
+      "nll": {
+        "mean": 2.102547253901321,
+        "low": 1.8999204962468004,
+        "high": 2.3223062221811372,
+        "clusters": 233
+      },
+      "cause_specific_brier": {
+        "mean": 0.07690500313962094,
+        "low": 0.06789693799084526,
+        "high": 0.0866353887559751,
+        "clusters": 233
+      }
+    },
+    "E": {
+      "nll": {
+        "mean": 2.3391504103234753,
+        "low": 2.098715534284231,
+        "high": 2.5984766192158633,
+        "clusters": 233
+      },
+      "cause_specific_brier": {
+        "mean": 0.08279458142823388,
+        "low": 0.07214777600182674,
+        "high": 0.09426314689434308,
+        "clusters": 233
+      }
+    }
+  },
+  "calibration": {
+    "A": [
+      {
+        "lead_ns": 4,
+        "cause": 0,
+        "equal_cluster_mean_probability": 0.07280112225457869,
+        "equal_cluster_observed_fraction": 0.07532188841201717,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 624,
+            "clusters": 229,
+            "mean_probability": 0.057293544547102004,
+            "observed_fraction": 0.04487179487179487
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 22,
+            "clusters": 19,
+            "mean_probability": 0.2655102138342826,
+            "observed_fraction": 0.22727272727272727
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 4,
+            "clusters": 4,
+            "mean_probability": 0.5158111109877783,
+            "observed_fraction": 0.25
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          }
+        ]
+      },
+      {
+        "lead_ns": 4,
+        "cause": 1,
+        "equal_cluster_mean_probability": 0.10247061654496761,
+        "equal_cluster_observed_fraction": 0.09721030042918455,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 605,
+            "clusters": 224,
+            "mean_probability": 0.08066650739828521,
+            "observed_fraction": 0.06611570247933884
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 43,
+            "clusters": 35,
+            "mean_probability": 0.2503471756471752,
+            "observed_fraction": 0.06976744186046512
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 2,
+            "clusters": 2,
+            "mean_probability": 0.49547173615456613,
+            "observed_fraction": 0.5
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          }
+        ]
+      },
+      {
+        "lead_ns": 4,
+        "cause": 2,
+        "equal_cluster_mean_probability": 0.0034588686857376988,
+        "equal_cluster_observed_fraction": 0.004291845493562232,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 649,
+            "clusters": 233,
+            "mean_probability": 0.0022444484443517954,
+            "observed_fraction": 0.0015408320493066256
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 1,
+            "clusters": 1,
+            "mean_probability": 0.414660167173933,
+            "observed_fraction": 0.0
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          }
+        ]
+      },
+      {
+        "lead_ns": 8,
+        "cause": 0,
+        "equal_cluster_mean_probability": 0.12036152989779322,
+        "equal_cluster_observed_fraction": 0.12117310443490702,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 555,
+            "clusters": 218,
+            "mean_probability": 0.07901669636414381,
+            "observed_fraction": 0.07387387387387387
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 81,
+            "clusters": 63,
+            "mean_probability": 0.26392753905599226,
+            "observed_fraction": 0.16049382716049382
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 9,
+            "clusters": 7,
+            "mean_probability": 0.4707865169796767,
+            "observed_fraction": 0.1111111111111111
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 5,
+            "clusters": 5,
+            "mean_probability": 0.6836282451604719,
+            "observed_fraction": 0.2
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          }
+        ]
+      },
+      {
+        "lead_ns": 8,
+        "cause": 1,
+        "equal_cluster_mean_probability": 0.1736955877125428,
+        "equal_cluster_observed_fraction": 0.18047210300429184,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 468,
+            "clusters": 179,
+            "mean_probability": 0.10663740002087425,
+            "observed_fraction": 0.10897435897435898
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 162,
+            "clusters": 104,
+            "mean_probability": 0.26997145589977967,
+            "observed_fraction": 0.16049382716049382
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 18,
+            "clusters": 16,
+            "mean_probability": 0.4658675335163119,
+            "observed_fraction": 0.16666666666666666
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 2,
+            "clusters": 2,
+            "mean_probability": 0.7155823545143247,
+            "observed_fraction": 0.5
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          }
+        ]
+      },
+      {
+        "lead_ns": 8,
+        "cause": 2,
+        "equal_cluster_mean_probability": 0.005073348988212353,
+        "equal_cluster_observed_fraction": 0.006437768240343348,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 649,
+            "clusters": 233,
+            "mean_probability": 0.0035740300451561646,
+            "observed_fraction": 0.0030816640986132513
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 1,
+            "clusters": 1,
+            "mean_probability": 0.4812489223423828,
+            "observed_fraction": 0.0
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          }
+        ]
+      },
+      {
+        "lead_ns": 14,
+        "cause": 0,
+        "equal_cluster_mean_probability": 0.16825290644445484,
+        "equal_cluster_observed_fraction": 0.16773962804005724,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 487,
+            "clusters": 196,
+            "mean_probability": 0.0983885206268547,
+            "observed_fraction": 0.09240246406570841
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 127,
+            "clusters": 91,
+            "mean_probability": 0.2788975928099161,
+            "observed_fraction": 0.2125984251968504
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 26,
+            "clusters": 24,
+            "mean_probability": 0.4726035059370891,
+            "observed_fraction": 0.2692307692307692
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 8,
+            "clusters": 7,
+            "mean_probability": 0.6997962591491675,
+            "observed_fraction": 0.125
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 2,
+            "clusters": 2,
+            "mean_probability": 0.8330103130734181,
+            "observed_fraction": 0.0
+          }
+        ]
+      },
+      {
+        "lead_ns": 14,
+        "cause": 1,
+        "equal_cluster_mean_probability": 0.24697193912018237,
+        "equal_cluster_observed_fraction": 0.25057224606580825,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 324,
+            "clusters": 137,
+            "mean_probability": 0.12027402972754177,
+            "observed_fraction": 0.12654320987654322
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 250,
+            "clusters": 136,
+            "mean_probability": 0.28111836938800455,
+            "observed_fraction": 0.208
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 63,
+            "clusters": 52,
+            "mean_probability": 0.4813460569845564,
+            "observed_fraction": 0.30158730158730157
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 11,
+            "clusters": 10,
+            "mean_probability": 0.640665124609947,
+            "observed_fraction": 0.36363636363636365
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 2,
+            "clusters": 2,
+            "mean_probability": 0.8570036002521083,
+            "observed_fraction": 0.5
+          }
+        ]
+      },
+      {
+        "lead_ns": 14,
+        "cause": 2,
+        "equal_cluster_mean_probability": 0.006307898713728081,
+        "equal_cluster_observed_fraction": 0.006437768240343348,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 649,
+            "clusters": 233,
+            "mean_probability": 0.004691769433638938,
+            "observed_fraction": 0.0030816640986132513
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 1,
+            "clusters": 1,
+            "mean_probability": 0.4970535285222332,
+            "observed_fraction": 0.0
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          }
+        ]
+      }
+    ],
+    "E": [
+      {
+        "lead_ns": 4,
+        "cause": 0,
+        "equal_cluster_mean_probability": 0.028064247609832182,
+        "equal_cluster_observed_fraction": 0.07532188841201717,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 643,
+            "clusters": 233,
+            "mean_probability": 0.023832939871949562,
+            "observed_fraction": 0.05287713841368585
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 7,
+            "clusters": 7,
+            "mean_probability": 0.24909619541823183,
+            "observed_fraction": 0.0
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          }
+        ]
+      },
+      {
+        "lead_ns": 4,
+        "cause": 1,
+        "equal_cluster_mean_probability": 0.05206431685684085,
+        "equal_cluster_observed_fraction": 0.09721030042918455,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 629,
+            "clusters": 230,
+            "mean_probability": 0.04011974859606815,
+            "observed_fraction": 0.06677265500794913
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 17,
+            "clusters": 13,
+            "mean_probability": 0.25938375660028856,
+            "observed_fraction": 0.11764705882352941
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 4,
+            "clusters": 4,
+            "mean_probability": 0.4932210702201699,
+            "observed_fraction": 0.0
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          }
+        ]
+      },
+      {
+        "lead_ns": 4,
+        "cause": 2,
+        "equal_cluster_mean_probability": 0.0003218016245880527,
+        "equal_cluster_observed_fraction": 0.004291845493562232,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 650,
+            "clusters": 233,
+            "mean_probability": 0.0002582990999356105,
+            "observed_fraction": 0.0015384615384615385
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          }
+        ]
+      },
+      {
+        "lead_ns": 8,
+        "cause": 0,
+        "equal_cluster_mean_probability": 0.06995415704678938,
+        "equal_cluster_observed_fraction": 0.12117310443490702,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 609,
+            "clusters": 225,
+            "mean_probability": 0.04877951661900924,
+            "observed_fraction": 0.08210180623973727
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 33,
+            "clusters": 31,
+            "mean_probability": 0.2737843783570345,
+            "observed_fraction": 0.18181818181818182
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 7,
+            "clusters": 7,
+            "mean_probability": 0.4683673243197869,
+            "observed_fraction": 0.0
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 1,
+            "clusters": 1,
+            "mean_probability": 0.6707451142105749,
+            "observed_fraction": 0.0
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          }
+        ]
+      },
+      {
+        "lead_ns": 8,
+        "cause": 1,
+        "equal_cluster_mean_probability": 0.12936547746485647,
+        "equal_cluster_observed_fraction": 0.18047210300429184,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 534,
+            "clusters": 214,
+            "mean_probability": 0.0759286186867998,
+            "observed_fraction": 0.12921348314606743
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 91,
+            "clusters": 76,
+            "mean_probability": 0.2750726591736756,
+            "observed_fraction": 0.0989010989010989
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 16,
+            "clusters": 14,
+            "mean_probability": 0.482011368925362,
+            "observed_fraction": 0.125
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 8,
+            "clusters": 8,
+            "mean_probability": 0.6964603416823618,
+            "observed_fraction": 0.125
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 1,
+            "clusters": 1,
+            "mean_probability": 0.8226929800288503,
+            "observed_fraction": 0.0
+          }
+        ]
+      },
+      {
+        "lead_ns": 8,
+        "cause": 2,
+        "equal_cluster_mean_probability": 0.0007942742362440282,
+        "equal_cluster_observed_fraction": 0.006437768240343348,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 650,
+            "clusters": 233,
+            "mean_probability": 0.0006088861217533428,
+            "observed_fraction": 0.003076923076923077
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          }
+        ]
+      },
+      {
+        "lead_ns": 14,
+        "cause": 0,
+        "equal_cluster_mean_probability": 0.1333062983881737,
+        "equal_cluster_observed_fraction": 0.16773962804005724,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 533,
+            "clusters": 215,
+            "mean_probability": 0.07203063349559476,
+            "observed_fraction": 0.10131332082551595
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 78,
+            "clusters": 60,
+            "mean_probability": 0.2757687850495804,
+            "observed_fraction": 0.23076923076923078
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 24,
+            "clusters": 22,
+            "mean_probability": 0.4765412592735571,
+            "observed_fraction": 0.25
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 13,
+            "clusters": 13,
+            "mean_probability": 0.6683200935592504,
+            "observed_fraction": 0.15384615384615385
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 2,
+            "clusters": 2,
+            "mean_probability": 0.8480436671666269,
+            "observed_fraction": 0.0
+          }
+        ]
+      },
+      {
+        "lead_ns": 14,
+        "cause": 1,
+        "equal_cluster_mean_probability": 0.23423122220659995,
+        "equal_cluster_observed_fraction": 0.25057224606580825,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 383,
+            "clusters": 169,
+            "mean_probability": 0.09974565383412637,
+            "observed_fraction": 0.14360313315926893
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 165,
+            "clusters": 115,
+            "mean_probability": 0.2787816246988823,
+            "observed_fraction": 0.24848484848484848
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 65,
+            "clusters": 52,
+            "mean_probability": 0.4885372523681003,
+            "observed_fraction": 0.15384615384615385
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 25,
+            "clusters": 25,
+            "mean_probability": 0.6680062658945642,
+            "observed_fraction": 0.32
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 12,
+            "clusters": 11,
+            "mean_probability": 0.8768798446160773,
+            "observed_fraction": 0.25
+          }
+        ]
+      },
+      {
+        "lead_ns": 14,
+        "cause": 2,
+        "equal_cluster_mean_probability": 0.0015156788270266333,
+        "equal_cluster_observed_fraction": 0.006437768240343348,
+        "diagnostic_origin_weighted_bins": [
+          {
+            "low": 0.0,
+            "high": 0.2,
+            "origins": 650,
+            "clusters": 233,
+            "mean_probability": 0.0011264580000154732,
+            "observed_fraction": 0.003076923076923077
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.8,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          },
+          {
+            "low": 0.8,
+            "high": 1.0,
+            "origins": 0,
+            "clusters": 0,
+            "mean_probability": null,
+            "observed_fraction": null
+          }
+        ]
+      }
+    ]
+  },
+  "skipped_stages": {
+    "B": "NOT_RUN",
+    "C": "NOT_RUN",
+    "D": "NOT_RUN",
+    "development": "NOT_RUN",
+    "secondary_450K": "NOT_RUN"
+  },
+  "missing_predictions": 0,
+  "temperature_K": 413,
+  "resources": {
+    "static_wall_seconds": 50.57980538159609,
+    "static_cpu_seconds": 17.487633024,
+    "coverage_wall_seconds": 36.60011983849108,
+    "coverage_cpu_seconds": 20.081549233,
+    "provenance_correction": {
+      "reason": "Initial DSSP hash used object-array pointer bytes; corrected validatedS1 content hash. Original artifact preserved; no event labels or numerical coverage changed.",
+      "wall_seconds": 4.591506881639361,
+      "cpu_seconds": 4.368491726999999,
+      "source_reads": 668
+    },
+    "feature_wall_seconds": 5.607874723151326,
+    "feature_cpu_seconds": 3.978830643,
+    "A_E_predictive_wall_seconds": 364.2811135603115,
+    "A_E_predictive_cpu_seconds": 468.586464227,
+    "absolute_deadline_utc": "2026-12-07 20:51:39 UTC",
+    "predictive_budget": {
+      "started_utc": "2026-12-07T19:37:51.153479+00:00",
+      "deadline_utc": "2026-12-07T20:22:51.153479+00:00",
+      "maximum_seconds": 2700
+    }
+  }
+}
