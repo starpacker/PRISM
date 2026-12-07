@@ -51,3 +51,23 @@ def test_roles_sealed_components_and_replica_number_not_independence():
     assert not source_allowed(dict(cluster='a',system='1abc_A',split='test'),set(),set())
     assert not source_allowed(dict(cluster='a',system='1abc_A',split='train'),{'a'},set())
     assert not source_allowed(dict(cluster='a',system='1abc_A',split='train'),set(),{'1abc'})
+
+
+def test_paired_labels_preserve_censored_delays_and_simultaneity():
+    from scripts.v5_multisource_opportunity_screen import paired_outcome
+    assert paired_outcome(10,20)['delay_ns']==1
+    assert paired_outcome(10,20)['and_onset']==20
+    assert paired_outcome(10,None)['or_onset']==10
+    assert paired_outcome(10,None)['and_onset'] is None
+    assert paired_outcome(10,None)['delay_ns'] is None
+    assert paired_outcome(10,10)['order']=='SIMULTANEOUS'
+    with pytest.raises(ValueError):paired_outcome(50,None)
+
+
+def test_repeated_origin_rows_are_not_independent_replica_evidence():
+    from scripts.v5_multisource_opportunity_screen import _label_summary
+    row=dict(track='train',system='1abc_A',cluster='a',replica=1,query='q',origin=2,event_lead=3)
+    r=_label_summary([row,row])['train']
+    assert r['deduplicated_event_keys']==1
+    assert r['source_records']==1
+    assert r['independent_mother_sources'] is None and r['effective_sample_size'] is None

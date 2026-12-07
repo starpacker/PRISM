@@ -31,3 +31,15 @@ Wall30.63s / CPU9.80s. Eligible origins187/108/68;A-first15/17/19,
 B-first9/14/12;one simultaneous at413K. All exclusive branches below50.
 Raw region series and per-origin categories/recovery remain archived.
 ATLAS reuse and FastFolding bounded recovery remain pending.
+
+ATLAS coverage reuse completed with no new dynamic trajectory reads and no
+predictive scoring. Only event/identity fields from historic containers were
+projected; predictive score values were not inspected/ranked/exported.
+Original rotamer1347/422,815/287,799/324 eligible/event counts exactly match
+the independent native audit. Static nonlocal partner rule was committed
+before event-subset composition atddcae51. Paired AND/OR/order/delay outcomes
+retain censoring and are stress-test candidates only. T04 reused certificate
+has no R3 track; absence is unmeasured, not zero. ATLAS runner wall1.89s,
+CPU1.54s. Eight focused tests pass, including censored paired delays and no
+window-derived independence certification. FastFolding bounded provenance
+recovery and final opportunity/status/control assessment remain pending.

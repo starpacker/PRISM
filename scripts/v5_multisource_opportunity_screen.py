@@ -218,8 +218,140 @@ def screen_mdcath():
     print(json.dumps({k:{v:row[v] for v in ('measured_sources','eligible_origins','branch_counts','censoring_rate')} for k,row in summary.items()},indent=2))
 
 
+def paired_outcome(a,b):
+    """Compose registered marginal labels; do not invent an unobserved delay."""
+    if any(v is not None and (not isinstance(v,(int,np.integer)) or not 1<=v<=49) for v in (a,b)):
+        raise ValueError('Marginal onset must be None or a registered lead1..49')
+    observed=[v for v in (a,b) if v is not None]
+    category=('CENSORED' if not observed else 'SIMULTANEOUS' if a==b else
+              'REGION_A_FIRST' if b is None or (a is not None and a<b) else 'REGION_B_FIRST')
+    return dict(and_onset=max(a,b) if a is not None and b is not None else None,
+                or_onset=min(observed) if observed else None,order=category,
+                delay_ns=(b-a)*.1 if a is not None and b is not None else None,
+                other_event_censored=a is None or b is None)
+
+
+def _label_summary(rows):
+    """Cluster/source scope is explicit; windows are not independent sample size."""
+    from collections import defaultdict
+    by=defaultdict(list)
+    for r in rows:by[r['track']].append(r)
+    result={}
+    for track,group in sorted(by.items()):
+        positive=[r for r in group if r['event_lead'] is not None]
+        groups={r['cluster'] for r in group};event_groups={r['cluster'] for r in positive}
+        result[track]=dict(eligible_origins=len(group),positive_events=len(positive),negative_or_censored=len(group)-len(positive),
+             clusters=len(groups),event_bearing_clusters=sorted(event_groups),non_event_bearing_clusters=sorted(groups-event_groups),
+             source_records=len({(r['system'],r['replica']) for r in group}),
+             deduplicated_event_keys=len({(r['system'],r['replica'],r['query'],r['origin']+r['event_lead']) for r in positive}),
+             censoring_rate=(len(group)-len(positive))/len(group) if group else None,effective_sample_size=None,
+             independent_mother_sources=None,coverage_floor_met=len(positive)>=50 and len(event_groups)>=10,
+             independence='Original source-role certificate distinguishes unseen proteins and known-protein replicas; no window/replica-number proof of independent mothers')
+    return result
+
+
+def screen_atlas():
+    from collections import Counter,defaultdict
+    from hashlib import sha256
+    import gzip
+    import subprocess
+    import time
+    import tomllib
+    import mdtraj as md
+    check_budget();start,cpu=time.perf_counter(),time.process_time()
+    configpath=Path('results/benchmark/atlas_t03_rotamer_v1/config.json')
+    auditpath=Path('results/benchmark/atlas_t03_rotamer_v1/native_independent_audit.json')
+    labelpath=Path('results/benchmark/atlas_t03_rotamer_v1/raw.json.gz')
+    jointpath=Path('results/benchmark/atlas_v3_joint_ast_v1/replay.json.gz')
+    contactpath=Path('results/benchmark/task_coverage_atlas_t02_t04_v2_raw.json')
+    config=json.loads(configpath.read_text());audit=json.loads(auditpath.read_text())
+    canonpath=Path('data/splits/global_canonical.json');canon={r['system']:r for r in json.loads(canonpath.read_text())['systems'] if r['dataset']=='ATLAS'}
+    clusters,accessions,sealed_hashes=sealed_sources()
+    root=Path(tomllib.loads(Path('configs/local.toml').read_text())['paths']['atlas'])
+    cases={(r['system'],r['replica']):r for r in config['cases']}
+    for case in cases.values():
+        if not source_allowed(canon[case['system']],clusters,accessions) or canon[case['system']]['cluster']!=case['cluster']:
+            raise ValueError('Registered ATLAS case is sealed or source role changed')
+    # Historic container includes score fields. Project only label/identity fields;
+    # do not inspect, compute, rank or export predictive score/probability values.
+    keep=('system','cluster','track','replica','origin','query','event_lead')
+    with gzip.open(labelpath,'rt') as stream:
+        archive=json.load(stream)
+    labels=[{k:r[k] for k in keep} for r in archive['rows']];del archive
+    for r in labels:
+        if (r['system'],r['replica']) not in cases:raise ValueError('Label source outside frozen cases')
+        if r['event_lead'] is not None and not 1<=r['event_lead']<=49:raise ValueError('Invalid native label lead')
+    summary=_label_summary(labels)
+    for track,row in summary.items():
+        old=audit['by_track'][track]
+        if (row['eligible_origins'],row['positive_events'])!=(old['eligible'],old['positive']):raise ValueError('Coverage disagrees with independent audit')
+    partners=[];native_cache={};partner_keys=set()
+    for case in cases.values():
+        check_budget();system=case['system'];path=root/case['pdb']
+        if digest(path)!=case['pdb_sha256']:raise ValueError('Static PDB changed')
+        if system not in native_cache:native_cache[system]=md.load_pdb(str(path))
+        ref=native_cache[system];residues=list(ref.topology.residues)
+        ca={a.residue.index:a.index for a in ref.topology.atoms if a.name=='CA'}
+        for q in case['queries']:
+            target=q['residue'];remote=[]
+            if target in ca:
+                for index,atom in sorted(ca.items()):
+                    if abs(index-target)>=12 and residues[index].chain.index==residues[target].chain.index:
+                        distance=float(np.linalg.norm(ref.xyz[0,atom]-ref.xyz[0,ca[target]]))
+                        if distance<=.8:remote.append(dict(residue=index,distance_nm=distance))
+            key=(system,case['replica'],q['id'])
+            if remote:partner_keys.add(key)
+            partners.append(dict(system=system,replica=case['replica'],track=case['track'],query=q['id'],target_residue=target,
+                                 partners=remote,static_eligible=bool(remote),same_operator_alternative_available=len(remote)>=2,
+                                 physical_interpretation='Static plausible nonlocal contact, no verified functional or causal gating label'))
+    static_labels=[r for r in labels if (r['system'],r['replica'],r['query']) in partner_keys]
+    paired=[];grouped=defaultdict(list)
+    for r in labels:grouped[(r['track'],r['cluster'],r['system'],r['replica'],r['origin'])].append(r)
+    for identity,group in sorted(grouped.items()):
+        if len(group)!=2:continue
+        case=cases[identity[2],identity[3]];lookup={r['query']:r for r in group}
+        qa,qb=[q['id'] for q in case['queries']]
+        if set(lookup)!={qa,qb}:raise ValueError('Paired site identity mismatch')
+        paired.append(dict(zip(('track','cluster','system','replica','origin'),identity),
+                           **paired_outcome(lookup[qa]['event_lead'],lookup[qb]['event_lead'])))
+    pair_summary={}
+    for track in summary:
+        rows=[r for r in paired if r['track']==track]
+        pair_summary[track]=dict(eligible_paired_origins=len(rows),unpaired_eligible_site_origins=sum(r['track']==track for r in labels)-2*len(rows),
+            AND=_label_summary([{**r,'query':'AND','event_lead':r['and_onset']} for r in rows]).get(track),
+            OR=_label_summary([{**r,'query':'OR','event_lead':r['or_onset']} for r in rows]).get(track),
+            competing_counts=dict(Counter(r['order'] for r in rows)),observed_delays_ns=[r['delay_ns'] for r in rows if r['delay_ns'] is not None],
+            unresolved_delay_due_to_censoring=sum(r['delay_ns'] is None for r in rows))
+    with gzip.open(jointpath,'rt') as stream:joint=json.load(stream)
+    joint_labels=[]
+    for case in joint:
+        if not source_allowed(canon[case['system']],clusters,accessions):raise ValueError('Joint source sealed')
+        for r in case['rows']:
+            if r['eligible']:joint_labels.append(dict(system=case['system'],cluster=case['cluster'],track=case['track'],replica=case['replica'],query='AND',origin=r['origin'],event_lead=r['lead']))
+    contact=json.loads(contactpath.read_text());contact_labels=[]
+    for case in contact['rows']:
+        if not source_allowed(canon[case['system']],clusters,accessions):raise ValueError('Contact source sealed')
+        if not np.isclose(case['native_stride_ns'],.01):raise ValueError('Contact native time changed')
+        for query in case['queries']:
+            if query['family']!='T04':continue
+            for r in query['risk_windows']:
+                contact_labels.append(dict(system=case['system'],cluster=case['cluster'],track=case['track'],replica=case['replica'],query=query['task_id'],origin=r['start'],event_lead=r['event_lead']))
+    result=dict(schema='goal4.1-R-atlas-coverage-v1',code_commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),
+       inputs={**{str(p):digest(p) for p in (BASE/'spec_v1.json',configpath,auditpath,labelpath,jointpath,contactpath,canonpath,Path(__file__))},**sealed_hashes},
+       original_rotamer_by_track=summary,static_nonlocal_partners=partners,nonlocal_rotamer_by_track=_label_summary(static_labels),
+       paired_by_track=pair_summary,paired_origin_labels=paired,existing_joint_AND_by_track=_label_summary(joint_labels),
+       local_contact_by_track=_label_summary(contact_labels),label_rows=labels,contact_label_rows=contact_labels,
+       physical_time=dict(native_ns=.01,sampled_ns=.1,prefix_ns=2,horizon_ns=5,last_identifiable_onset_ns=4.9,rotamer_dwell='Two consecutive future samples, inherited original registered rule, not modified'),
+       distinct_tracks='Unseen proteins, known-protein replicas and train are separate; paired events are stress tests only',
+       deferred=dict(cryptic_pocket='LABEL_UNRESOLVED: independent cavity evaluator/labels missing',aligned_loop='PREVIOUSLY_REJECTED/EXPRESSIVENESS_LIMITED: retain hard-task admission evidence; no new predictive run'),
+       wall_seconds=time.perf_counter()-start,cpu_seconds=time.process_time()-cpu,models_fit_or_scored=0,new_dynamic_trajectory_reads=0,downloads=0,gpu_experiments=0)
+    (BASE/'atlas_coverage_v1.json').write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
+    print(json.dumps(dict(rotamer=summary,paired={k:dict(eligible=v['eligible_paired_origins'],order=v['competing_counts']) for k,v in pair_summary.items()}),indent=2))
+
+
 if __name__=='__main__':
     import argparse
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('phase',choices=['mdcath'])
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('phase',choices=['mdcath','atlas'])
     args=parser.parse_args()
     if args.phase=='mdcath':screen_mdcath()
+    else:screen_atlas()
