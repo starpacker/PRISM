@@ -71,3 +71,9 @@ def test_repeated_origin_rows_are_not_independent_replica_evidence():
     assert r['deduplicated_event_keys']==1
     assert r['source_records']==1
     assert r['independent_mother_sources'] is None and r['effective_sample_size'] is None
+
+
+def test_duplicate_index_records_cannot_become_two_valid_clock_segments():
+    records=[dict(index=0,times=[0],identity_verified=True),dict(index=1,times=[200],identity_verified=True),
+             dict(index=1,times=[999],identity_verified=True),dict(index=2,times=[400],identity_verified=True)]
+    assert clock_segments(records,200)==[[0],[2]]

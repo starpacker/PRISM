@@ -43,3 +43,23 @@ has no R3 track; absence is unmeasured, not zero. ATLAS runner wall1.89s,
 CPU1.54s. Eight focused tests pass, including censored paired delays and no
 window-derived independence certification. FastFolding bounded provenance
 recovery and final opportunity/status/control assessment remain pending.
+
+Bounded FastFolding recovery completed, wall53.08s/CPU14.12s. All five
+previously frozen1FME-1 timestamp anomaly sidecars match timestamp-derived tail
+frames and reject the old fixed-offset raw frame; normal timestamp siblings
+separately match other raw frames. This is frame-identity evidence, not original
+physical-clock provenance. Known original absolute MD roots are unavailable;
+bounded local preprocessing/source search found no clock-bearing original MD
+manifest. Primary statusRECOVERY_PARTIAL, no new continuous primary segment
+certified, no full-cache rescan.
+
+Reverified all4088frames in eight original CLN025 long evaluation windows and
+applied unchanged Goal4.1revision1.2. Four registered origins qualify for
+unfolding;zero20ns/100ns first passages. Four origins are ineligible, not zero
+negative examples. Whole102ns observational episode accounting is separate
+and contains two completed transitions;never pool these with registered-origin
+risk counts or historical incompatible definitions. CLN025 remains evaluation
+only and does not control other dataset choices. All ambiguity and raw hashes
+remain in fastfolding_recovery_v1.json. Added duplicate-index ambiguity test:
+initially failed, helper now conservatively splits every duplicate index;
+nine focused tests pass. Unified registry/decision/report and full tests next.

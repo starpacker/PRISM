@@ -72,10 +72,12 @@ def competing_event(a,b,origin,horizon,dwell,threshold):
 def clock_segments(records,step):
     """No nominal-grid tie breaking: ambiguity or absent identity splits exposure."""
     if not np.isfinite(step) or step<=0:raise ValueError('Positive clock step required')
+    from collections import Counter
+    counts=Counter(r['index'] for r in records)
     segments=[];current=[];previous=None
     for r in sorted(records,key=lambda x:x['index']):
         times=r['times']
-        good=r.get('identity_verified') is True and len(times)==1 and np.isfinite(times[0])
+        good=counts[r['index']]==1 and r.get('identity_verified') is True and len(times)==1 and np.isfinite(times[0])
         if not good:
             if current:segments.append(current)
             current=[];previous=None;continue
