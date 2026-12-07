@@ -33,3 +33,22 @@ Remaining work, in dependency order:
 No gate A–E is claimed satisfied here. No Goal 4.2 work is authorized by this
 checkpoint. Runtime and CPU cost are recorded in the JSON; GPU/training and
 download costs are zero. Preserve prior negative results and `.claude/` files.
+
+## Episode extractor checkpoint
+
+`prism/v2/fastfolding_events.py` implements frame-index episode extraction,
+with labels 0/1 for basins, -1 for intermediate and -2 for missing/invalid.
+This interface does not define physical basin thresholds. Those must still be
+registered before real coverage scoring. Destination entry requires consecutive
+basin dwell; a brief origin return resets departure. Missing data censor the
+current observation and discard the origin. A new qualified origin is required
+across every gap. No overlapping-window sampling is used.
+
+`tests/test_v5_fastfolding_events.py` covers known passages, recrossing,
+repeated origin visits, gaps, unresolved starts, right censoring, nonoverlap
+and invalid inputs. Together with existing audit and clock-link unit tests:
+15 passed in 0.28 seconds. The initial missing-module test run failed at
+collection before implementation. These checks do not establish real-data
+coverage, statistical independence, physical timing, or leakage prevention.
+The full regression suite remains pending. No trajectory coordinates were
+read at this checkpoint.
