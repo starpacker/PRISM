@@ -129,7 +129,7 @@ def basin_labels(q, rmsd_nm, valid, spec):
 def physical_dwell_frames(step_ps, spec):
     if step_ps is None or not np.isfinite(step_ps) or step_ps<=0:
         raise ValueError('Verified positive physical clock required')
-    return int(np.ceil(spec['dwell_ps']/step_ps))
+    return 1 + int(np.ceil(spec['dwell_ps']/step_ps))
 
 
 def _first_dwell(mask, dwell):

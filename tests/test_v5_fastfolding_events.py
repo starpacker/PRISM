@@ -125,7 +125,7 @@ def test_registered_basins_and_clock_fail_closed():
     from prism.v2.fastfolding_events import basin_labels,physical_dwell_frames
     spec=json.loads((Path(__file__).parents[1]/'results/v5/fastfolding_events/spec_v1.json').read_text())
     np.testing.assert_array_equal(basin_labels([.8,.2,.5,np.nan,.9],[.25,.6,.4,.1,.1],[1,1,1,1,0],spec),[1,0,-1,-2,-2])
-    assert physical_dwell_frames(200,spec)==5
+    assert physical_dwell_frames(200,spec)==6
     with pytest.raises(ValueError): physical_dwell_frames(None,spec)
 
 

@@ -15,7 +15,7 @@
     "intermediate": "finite valid frames outside both basin predicates"
   },
   "dwell_ps": 1000,
-  "dwell_conversion": "ceil(dwell_ps / verified_step_ps) consecutive frames; reject unverified clocks",
+  "dwell_conversion": "1 + ceil(dwell_ps / verified_step_ps) observations, ensuring first-to-last sample spans at least dwell_ps; reject unverified clocks",
   "recrossing": "Destination requires consecutive dwell; every return to origin resets departure to its last exit.",
   "episode_extractor": "prism.v2.fastfolding_events.extract_episodes",
   "missing_data": "label -2 terminates observation with gap censoring; a new dwell-qualified origin required",
@@ -49,5 +49,7 @@
     "no downloads of weights or datasets",
     "no Goal 4.2 execution",
     "no causal claims"
-  ]
+  ],
+  "revision": "1.1",
+  "amendment": "Physical-time off-by-one correction discovered in acceptance audit. Original five-sample outputs preserved at bc6fc2e. This tightens 1 ns dwell at 200 ps from five to six samples; all other thresholds unchanged. Re-register before rerunning."
 }
