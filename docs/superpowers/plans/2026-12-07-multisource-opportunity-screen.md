@@ -15,3 +15,9 @@ Spec: results/v5/multisource_opportunities/spec_v1.json and goal_01.md.
 - [ ] Run targeted and full regression tests, record wall/CPU/input/code/seeds and all failures; independent acceptance review; report five gates separately from scientific outcome; commit/push immutable evidence.
 
 Budget start12:45:08UTC, deadline14:45:08UTC on2026-12-07. Every phase must check current UTC before dynamic reads and record actual elapsed time. At deadline stop/checkpoint and use RESOURCE_LIMIT_REACHED if a defensible scientific decision is unavailable.
+
+Checkpoint: pure physical-unit/dwell/competing/recovery/ambiguity/source-role/
+non-predictive-ranking helpers implemented;6 synthetic tests pass after initial
+missing-module failure. Frozen mdCATH static-pair manifest derives solely from
+existing registered query identities and includes all128 domains/failures.
+Native DSSP extraction and source-sealing guard integration remain next.
